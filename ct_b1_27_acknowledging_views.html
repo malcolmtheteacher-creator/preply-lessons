@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seeing Both Sides | Conversation Toolkit</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color: #f8f9fa; color: #1a1a2e; line-height: 1.7; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 30px; padding: 30px 20px; background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); border-radius: 16px; color: white; }
+        header h1 { font-size: 2.2em; margin-bottom: 6px; }
+        header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .tab-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { background-color: #ede9fe; border: 2px solid #d4ccf7; color: #1a1a2e; padding: 12px 22px; cursor: pointer; border-radius: 8px; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; white-space: nowrap; }
+        .tab-btn:hover { background-color: #ddd6fe; border-color: #6c5ce7; }
+        .tab-btn.active { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; border-color: transparent; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .card { background: white; border-radius: 14px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .card h2 { color: #6c5ce7; font-size: 1.5em; margin-bottom: 16px; }
+        .card h3 { color: #333; font-size: 1.15em; margin: 18px 0 10px; }
+        .reveal-card { background: #f5f3ff; border: 2px solid #e0dbf7; border-radius: 12px; padding: 20px; margin: 12px 0; cursor: pointer; transition: all 0.3s ease; }
+        .reveal-card:hover { border-color: #6c5ce7; transform: translateY(-2px); }
+        .reveal-card .prompt { font-weight: 700; color: #1a1a2e; font-size: 1.05em; }
+        .reveal-card .answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; color: #444; }
+        .reveal-card.open .answer { display: block; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+        .vocab-item { background: #f5f3ff; border: 1px solid #e0dbf7; border-radius: 10px; padding: 14px; cursor: pointer; transition: all 0.3s; text-align: center; }
+        .vocab-item:hover { border-color: #6c5ce7; background: #ede9fe; }
+        .vocab-item .word { font-weight: 700; color: #6c5ce7; font-size: 1.05em; }
+        .vocab-item .meaning { display: none; margin-top: 8px; font-size: 0.9em; color: #555; }
+        .vocab-item.open .meaning { display: block; }
+        .speak-prompt { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-left: 5px solid #6c5ce7; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 16px 0; font-size: 1.05em; }
+        .speak-prompt .label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .pattern-box { background: #1a1a2e; color: white; border-radius: 14px; padding: 24px; margin: 16px 0; }
+        .pattern-box .example { color: #a29bfe; font-weight: 600; }
+        .pattern-box .note { color: rgba(255,255,255,0.7); font-size: 0.9em; margin-top: 6px; }
+        .compare-box { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
+        .compare-side { padding: 20px; border-radius: 12px; }
+        .compare-side.bad { background: #fff5f5; border: 2px solid #ffcccc; }
+        .compare-side.good { background: #f0faf8; border: 2px solid #b8e6d8; }
+        .compare-side .compare-label { font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .compare-side.bad .compare-label { color: #e94560; }
+        .compare-side.good .compare-label { color: #44a08d; }
+        .timer-section { background: white; border-radius: 14px; padding: 30px; text-align: center; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .timer-display { font-size: 3.5em; font-weight: 700; font-family: 'Courier New', monospace; color: #6c5ce7; margin: 15px 0; }
+        .timer-display.warning { color: #f0a500; }
+        .timer-display.danger { color: #e94560; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+        .timer-controls { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .timer-btn { padding: 10px 28px; border: none; border-radius: 25px; font-size: 1em; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .timer-btn.start { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .timer-btn.reset { background: #eee; color: #333; }
+        .timer-btn:hover { transform: scale(1.05); }
+        .scenario-card { background: white; border: 2px solid #e0dbf7; border-radius: 14px; padding: 24px; margin: 14px 0; cursor: pointer; transition: all 0.3s; }
+        .scenario-card:hover { border-color: #6c5ce7; }
+        .scenario-card .round-label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        .scenario-card .task { font-size: 1.15em; font-weight: 600; margin: 10px 0; }
+        .scenario-card .details { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; }
+        .scenario-card.open .details { display: block; }
+        .recall-card { background: #f0faf8; border: 2px solid #d0ece7; border-radius: 12px; padding: 20px; margin: 14px 0; cursor: pointer; }
+        .recall-card .from { color: #44a08d; font-weight: 600; font-size: 0.85em; margin-bottom: 6px; }
+        .recall-card .question { font-weight: 600; color: #1a1a2e; }
+        .recall-card .recall-answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d0ece7; color: #444; }
+        .recall-card.open .recall-answer { display: block; }
+        .lesson-nav { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .nav-link { padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.95em; transition: all 0.2s; }
+        .nav-link.back { background: #eee; color: #333; }
+        .nav-link.next { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .nav-link:hover { transform: translateY(-2px); }
+        @media (max-width: 600px) { .compare-box { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Seeing Both Sides</h1>
+        <p class="subtitle">Concessive clauses, diplomatic language, and respecting other perspectives</p>
+    </header>
+
+    <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(1)">Warm-Up</button>
+        <button class="tab-btn" onclick="showTab(2)">The Pattern</button>
+        <button class="tab-btn" onclick="showTab(3)">Word Power</button>
+        <button class="tab-btn" onclick="showTab(4)">The Game</button>
+        <button class="tab-btn" onclick="showTab(5)">Wrap-Up</button>
+    </div>
+
+    <!-- TAB 1: WARM-UP -->
+    <div class="tab-content active" id="tab-1">
+        <div class="card">
+            <h2>Quick Chat</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                "Social media is bad for young people." — Do you agree or disagree? Give your honest opinion.
+            </div>
+
+            <p style="margin-top: 16px;">Now look at these two responses:</p>
+
+            <div class="compare-box">
+                <div class="compare-side bad">
+                    <div class="compare-label">Dismissive</div>
+                    <p>"No, that's wrong. Social media is fine."</p>
+                </div>
+                <div class="compare-side good">
+                    <div class="compare-label">Diplomatic</div>
+                    <p>"I can see why people think that, but in my experience, it depends on how you use it."</p>
+                </div>
+            </div>
+
+            <p>Both people disagree. But the second sounds more intelligent and more respectful. The difference isn't the opinion — it's the grammar.</p>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Think of a topic where you disagree with most people. How do you usually express that disagreement?
+            </div>
+
+            <p style="margin-top: 12px; color: #6c5ce7; font-weight: 600;">Today: the grammar structures that let you disagree respectfully — by acknowledging the other side first.</p>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE PATTERN -->
+    <div class="tab-content" id="tab-2">
+        <div class="card">
+            <h2>Concessive Clauses</h2>
+            <p>A "concessive clause" means you admit the other side has a point — BEFORE you give your own view. This is the grammar of diplomacy.</p>
+
+            <h3>1. Although / Even though + clause</h3>
+            <div class="pattern-box">
+                <p class="example">"Although social media has problems, it also connects people."</p>
+                <p class="example">"Even though some people disagree, I believe education should be free."</p>
+                <p class="note">"Although" = I accept this is true, BUT... "Even though" = same meaning, slightly stronger surprise. Both need a full clause (subject + verb) after them.</p>
+            </div>
+
+            <h3>2. While + clause</h3>
+            <div class="pattern-box">
+                <p class="example">"While I understand the argument for stricter rules, I think freedom is important."</p>
+                <p class="example">"While there are valid concerns about AI, the benefits are significant."</p>
+                <p class="note">"While" at the start = "I accept this, but..." It sounds formal and balanced. Very useful for structured opinions.</p>
+            </div>
+
+            <h3>3. Despite + noun/-ing</h3>
+            <div class="pattern-box">
+                <p class="example">"Despite the risks, I think it's worth trying."</p>
+                <p class="example">"Despite being controversial, the policy has some advantages."</p>
+                <p class="note">"Despite" is NOT followed by a clause — it needs a noun or -ing form. Compare: "Although it's risky..." vs "Despite the risk..." Same meaning, different grammar.</p>
+            </div>
+
+            <div class="reveal-card" onclick="this.classList.toggle('open')">
+                <div class="prompt">"Although", "despite", and "however" — what's the difference?</div>
+                <div class="answer">
+                    <p><strong>"Although"</strong> + clause, same sentence: "Although it rains, I'll go out."</p>
+                    <p><strong>"Despite"</strong> + noun/-ing, same sentence: "Despite the rain, I'll go out."</p>
+                    <p><strong>"However"</strong> = starts a NEW sentence: "It's raining. However, I'll go out."</p>
+                    <p>All three show contrast. "Although" and "despite" acknowledge the other side BEFORE your opinion. "However" comes AFTER your first point.</p>
+                </div>
+            </div>
+
+            <h3>4. The Concessive Pattern</h3>
+            <div class="pattern-box">
+                <p class="example">Step 1: Acknowledge → "I can see why people think..." / "There's some truth to..."</p>
+                <p class="example">Step 2: Pivot → "but" / "however" / "having said that"</p>
+                <p class="example">Step 3: Your view → "I personally believe..." / "in my opinion..."</p>
+                <p class="note">Acknowledge → Pivot → Your view. This three-step pattern makes you sound thoughtful and fair.</p>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Try it</div>
+                "Working from home is always better than going to the office." — Respond using the Acknowledge → Pivot → Your view pattern. Use "although" or "while" in your answer.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: WORD POWER -->
+    <div class="tab-content" id="tab-3">
+        <div class="card">
+            <h2>Word Power</h2>
+            <p>Tap to reveal. These are your tools for acknowledging other perspectives diplomatically.</p>
+
+            <h3>Concessive Connectors</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">although</div>
+                    <div class="meaning">+ clause — "Although it's expensive, it's worth it"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">even though</div>
+                    <div class="meaning">+ clause (stronger) — "Even though most people disagree, I still think..."</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">while</div>
+                    <div class="meaning">+ clause (formal) — "While I respect that view, I see it differently"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">despite</div>
+                    <div class="meaning">+ noun/-ing — "Despite the criticism, the project succeeded"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">regardless of</div>
+                    <div class="meaning">+ noun — "Regardless of your opinion, the facts speak for themselves"</div>
+                </div>
+            </div>
+
+            <h3>Acknowledging Phrases</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">I can see why...</div>
+                    <div class="meaning">shows empathy — "I can see why some people feel that way"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">there's some truth to</div>
+                    <div class="meaning">partial agreement — "There's some truth to that argument"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">it's fair to say</div>
+                    <div class="meaning">objective admission — "It's fair to say there are risks"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">I understand the point</div>
+                    <div class="meaning">shows listening — "I understand the point, but I disagree"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">that's a valid concern</div>
+                    <div class="meaning">respects their worry — "That's a valid concern, however..."</div>
+                </div>
+            </div>
+
+            <h3>Perspective Words</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">perspective</div>
+                    <div class="meaning">way of seeing things — "From their perspective, it makes sense"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">standpoint</div>
+                    <div class="meaning">position/viewpoint — "From a financial standpoint, it's risky"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">controversial</div>
+                    <div class="meaning">people disagree about it — "It's a controversial topic"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">debatable</div>
+                    <div class="meaning">not clearly right or wrong — "That's debatable"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">nuanced</div>
+                    <div class="meaning">not simple, has many sides — "It's a nuanced issue"</div>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Challenge</div>
+                Close all cards. From memory: give two concessive connectors, two acknowledging phrases, and two perspective words. Then combine them in a response to: "Exams are the best way to test knowledge."
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: THE GAME -->
+    <div class="tab-content" id="tab-4">
+        <div class="card">
+            <h2>The Diplomat</h2>
+            <p>In each round, you're given an opinion that many people hold. Your job: <strong>disagree respectfully</strong> in 90 seconds. Always acknowledge the other side first.</p>
+
+            <div class="timer-section">
+                <div class="timer-display" id="timer">1:30</div>
+                <div class="timer-controls">
+                    <button class="timer-btn start" onclick="toggleTimer()">Start</button>
+                    <button class="timer-btn reset" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 1</div>
+                <div class="task">"You should always follow your passion, not money."</div>
+                <div class="details">
+                    <p>Acknowledge why this sounds good, then explain why reality is more complicated.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "I can see why..." + "although..." + your own view</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 2</div>
+                <div class="task">"Children today have it too easy compared to previous generations."</div>
+                <div class="details">
+                    <p>There's probably some truth to this. Acknowledge it, then present the other side — what's harder for today's children?</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "While..." + "there's some truth to..." + "despite..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 3</div>
+                <div class="task">"Everyone should learn to code — it's the new literacy."</div>
+                <div class="details">
+                    <p>Acknowledge the value of digital skills, then question whether EVERYONE really needs to code.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "Even though..." + "that's a valid concern..." + "from my perspective..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 4 — The Big One (2 minutes)</div>
+                <div class="task">"AI will replace most human jobs within 20 years."</div>
+                <div class="details">
+                    <p>This is complex. Acknowledge the evidence, present counterarguments, and give a balanced personal view.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> at least 4 different acknowledging/concessive phrases + a clear personal conclusion</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 5: WRAP-UP -->
+    <div class="tab-content" id="tab-5">
+        <div class="card">
+            <h2>Recall Zone</h2>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-26: Defining the Undefinable</div>
+                <div class="question">How do you define an abstract concept using a relative clause?</div>
+                <div class="recall-answer">
+                    <p><strong>"It's something that..." / "It's a feeling which..." / "It's the thing that makes you..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Acknowledging views requires defining what other people believe: "Freedom is something that some people define as..."</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-25: Talking About Progress</div>
+                <div class="question">How do you talk about something that's still in progress using "still" and "yet"?</div>
+                <div class="recall-answer">
+                    <p><strong>"I still need to work on..." / "I haven't mastered... yet" / "I'm still working on..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">You can acknowledge your own uncertainty: "I still haven't fully made up my mind about this issue."</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-24: Checking You Understand</div>
+                <div class="question">How do you check your understanding of someone else's point?</div>
+                <div class="recall-answer">
+                    <p><strong>"So you're saying...?" / "So what you mean is...?" / "So basically...?"</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Before disagreeing, check you actually understand. "So you're saying X? I can see that, although I'd argue..."</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What did you learn?</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Final challenge</div>
+                "Traditional education is outdated and needs to be completely replaced by online learning." — Respond for 90 seconds. Acknowledge the argument, present at least two counterpoints, and give your conclusion. Use "although", "while", or "despite" at least twice.
+            </div>
+
+            <p style="margin-top: 16px; color: #888; font-style: italic;">Being able to disagree respectfully is one of the most powerful speaking skills. When do you find it hardest to acknowledge the other side?</p>
+        </div>
+    </div>
+
+    <div class="lesson-nav">
+        <a href="ct_b1_26_abstract_concepts.html" class="nav-link back">← CT-26</a>
+        <a href="ct_b1_28_advantages_disadvantages.html" class="nav-link next">CT-28 →</a>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + n).classList.add('active');
+        document.querySelectorAll('.tab-btn')[n - 1].classList.add('active');
+    }
+
+    let timerInterval = null, timeLeft = 90, isRunning = false;
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+        const d = document.getElementById('timer');
+        d.textContent = m + ':' + String(s).padStart(2, '0');
+        d.classList.remove('warning', 'danger');
+        if (timeLeft <= 10) d.classList.add('danger');
+        else if (timeLeft <= 20) d.classList.add('warning');
+    }
+    function toggleTimer() {
+        const btn = document.querySelector('.timer-btn.start');
+        if (isRunning) { clearInterval(timerInterval); btn.textContent = 'Continue'; isRunning = false; }
+        else { timerInterval = setInterval(() => { if (timeLeft > 0) { timeLeft--; updateDisplay(); } else { clearInterval(timerInterval); isRunning = false; btn.textContent = 'Done!'; } }, 1000); btn.textContent = 'Pause'; isRunning = true; }
+    }
+    function resetTimer() { clearInterval(timerInterval); timeLeft = 90; isRunning = false; updateDisplay(); document.querySelector('.timer-btn.start').textContent = 'Start'; }
+</script>
+</body>
+</html>

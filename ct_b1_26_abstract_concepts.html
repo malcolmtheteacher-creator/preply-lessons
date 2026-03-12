@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defining the Undefinable | Conversation Toolkit</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color: #f8f9fa; color: #1a1a2e; line-height: 1.7; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 30px; padding: 30px 20px; background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); border-radius: 16px; color: white; }
+        header h1 { font-size: 2.2em; margin-bottom: 6px; }
+        header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .tab-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { background-color: #ede9fe; border: 2px solid #d4ccf7; color: #1a1a2e; padding: 12px 22px; cursor: pointer; border-radius: 8px; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; white-space: nowrap; }
+        .tab-btn:hover { background-color: #ddd6fe; border-color: #6c5ce7; }
+        .tab-btn.active { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; border-color: transparent; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .card { background: white; border-radius: 14px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .card h2 { color: #6c5ce7; font-size: 1.5em; margin-bottom: 16px; }
+        .card h3 { color: #333; font-size: 1.15em; margin: 18px 0 10px; }
+        .reveal-card { background: #f5f3ff; border: 2px solid #e0dbf7; border-radius: 12px; padding: 20px; margin: 12px 0; cursor: pointer; transition: all 0.3s ease; }
+        .reveal-card:hover { border-color: #6c5ce7; transform: translateY(-2px); }
+        .reveal-card .prompt { font-weight: 700; color: #1a1a2e; font-size: 1.05em; }
+        .reveal-card .answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; color: #444; }
+        .reveal-card.open .answer { display: block; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+        .vocab-item { background: #f5f3ff; border: 1px solid #e0dbf7; border-radius: 10px; padding: 14px; cursor: pointer; transition: all 0.3s; text-align: center; }
+        .vocab-item:hover { border-color: #6c5ce7; background: #ede9fe; }
+        .vocab-item .word { font-weight: 700; color: #6c5ce7; font-size: 1.05em; }
+        .vocab-item .meaning { display: none; margin-top: 8px; font-size: 0.9em; color: #555; }
+        .vocab-item.open .meaning { display: block; }
+        .speak-prompt { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-left: 5px solid #6c5ce7; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 16px 0; font-size: 1.05em; }
+        .speak-prompt .label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .pattern-box { background: #1a1a2e; color: white; border-radius: 14px; padding: 24px; margin: 16px 0; }
+        .pattern-box .example { color: #a29bfe; font-weight: 600; }
+        .pattern-box .note { color: rgba(255,255,255,0.7); font-size: 0.9em; margin-top: 6px; }
+        .timer-section { background: white; border-radius: 14px; padding: 30px; text-align: center; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .timer-display { font-size: 3.5em; font-weight: 700; font-family: 'Courier New', monospace; color: #6c5ce7; margin: 15px 0; }
+        .timer-display.warning { color: #f0a500; }
+        .timer-display.danger { color: #e94560; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+        .timer-controls { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .timer-btn { padding: 10px 28px; border: none; border-radius: 25px; font-size: 1em; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .timer-btn.start { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .timer-btn.reset { background: #eee; color: #333; }
+        .timer-btn:hover { transform: scale(1.05); }
+        .scenario-card { background: white; border: 2px solid #e0dbf7; border-radius: 14px; padding: 24px; margin: 14px 0; cursor: pointer; transition: all 0.3s; }
+        .scenario-card:hover { border-color: #6c5ce7; }
+        .scenario-card .round-label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        .scenario-card .task { font-size: 1.15em; font-weight: 600; margin: 10px 0; }
+        .scenario-card .details { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; }
+        .scenario-card.open .details { display: block; }
+        .recall-card { background: #f0faf8; border: 2px solid #d0ece7; border-radius: 12px; padding: 20px; margin: 14px 0; cursor: pointer; }
+        .recall-card .from { color: #44a08d; font-weight: 600; font-size: 0.85em; margin-bottom: 6px; }
+        .recall-card .question { font-weight: 600; color: #1a1a2e; }
+        .recall-card .recall-answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d0ece7; color: #444; }
+        .recall-card.open .recall-answer { display: block; }
+        .lesson-nav { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .nav-link { padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.95em; transition: all 0.2s; }
+        .nav-link.back { background: #eee; color: #333; }
+        .nav-link.next { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .nav-link:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Defining the Undefinable</h1>
+        <p class="subtitle">Relative clauses, gerunds as subjects, and the vocabulary of big ideas</p>
+    </header>
+
+    <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(1)">Warm-Up</button>
+        <button class="tab-btn" onclick="showTab(2)">The Pattern</button>
+        <button class="tab-btn" onclick="showTab(3)">Word Power</button>
+        <button class="tab-btn" onclick="showTab(4)">The Game</button>
+        <button class="tab-btn" onclick="showTab(5)">Wrap-Up</button>
+    </div>
+
+    <!-- TAB 1: WARM-UP -->
+    <div class="tab-content active" id="tab-1">
+        <div class="card">
+            <h2>Quick Chat</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                What is "happiness"? Try to explain it without using the word "happy."
+            </div>
+
+            <p style="margin-top: 16px;">Hard, isn't it? Abstract concepts — things like freedom, success, trust — don't have a simple definition. Everyone understands them differently. That's what makes them great conversation topics, but you need specific grammar tools to talk about them.</p>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                What's the difference between how a 10-year-old would define "success" and how a 50-year-old would? Why does the definition change?
+            </div>
+
+            <p style="margin-top: 12px; color: #6c5ce7; font-weight: 600;">Today: the grammar structures that let you define, describe, and discuss ideas you can't touch or see.</p>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE PATTERN -->
+    <div class="tab-content" id="tab-2">
+        <div class="card">
+            <h2>Talking About Ideas</h2>
+            <p>Abstract concepts need special grammar. Here are the three key tools:</p>
+
+            <h3>1. Relative Clauses for Defining</h3>
+            <div class="pattern-box">
+                <p class="example">"Freedom is something that means different things to different people."</p>
+                <p class="example">"Courage is the thing that makes you act when you're afraid."</p>
+                <p class="example">"It's a feeling which is hard to describe but easy to recognise."</p>
+                <p class="note">"Something that..." / "a feeling which..." / "the thing that..." — relative clauses turn vague ideas into clear explanations.</p>
+            </div>
+
+            <div class="reveal-card" onclick="this.classList.toggle('open')">
+                <div class="prompt">"That" or "which" — does it matter?</div>
+                <div class="answer">
+                    <p>In defining relative clauses (where you say WHAT something is), <strong>"that"</strong> and <strong>"which"</strong> are usually interchangeable.</p>
+                    <p>"Success is something <strong>that</strong> looks different for everyone." = "Success is something <strong>which</strong> looks different for everyone."</p>
+                    <p>In spoken English, "that" is more natural. In writing, "which" can sound more formal.</p>
+                </div>
+            </div>
+
+            <h3>2. Gerunds as Subjects</h3>
+            <div class="pattern-box">
+                <p class="example">"Being free means making your own choices."</p>
+                <p class="example">"Having courage doesn't mean not feeling afraid."</p>
+                <p class="example">"Achieving success requires knowing what matters to you."</p>
+                <p class="note">Gerund (-ing form) at the start of a sentence = the action IS the subject. This lets you describe what abstract ideas involve in practice.</p>
+            </div>
+
+            <h3>3. "It's about..." / "It involves..." / "It means..."</h3>
+            <div class="pattern-box">
+                <p class="example">"Freedom is about being able to choose." / "Trust involves believing in someone."</p>
+                <p class="example">"Success means different things at different stages of life."</p>
+                <p class="note">These phrases connect the abstract word to a concrete explanation. "About" = the core idea. "Involves" = what it includes. "Means" = how to understand it.</p>
+            </div>
+
+            <h3>4. Personal vs General</h3>
+            <div class="pattern-box">
+                <p class="example">General: "Happiness is a state of mind." / "People often define success as..."</p>
+                <p class="example">Personal: "For me, happiness is..." / "I'd describe courage as..."</p>
+                <p class="note">B1+ speakers can switch between personal and general perspectives. This shows intellectual maturity.</p>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Try it</div>
+                Define "friendship" using all 4 tools: one relative clause ("something that..."), one gerund subject ("Being a good friend means..."), one "it's about/involves", and one personal view ("For me...").
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: WORD POWER -->
+    <div class="tab-content" id="tab-3">
+        <div class="card">
+            <h2>Word Power</h2>
+            <p>Tap to reveal. These are the abstract concepts you need to be able to discuss.</p>
+
+            <h3>Abstract Nouns</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">freedom</div>
+                    <div class="meaning">the state of being free — "Freedom means different things in different cultures"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">success</div>
+                    <div class="meaning">achieving your goals — "Success isn't just about money"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">courage</div>
+                    <div class="meaning">acting despite fear — "Courage is something that grows with practice"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">integrity</div>
+                    <div class="meaning">being honest and consistent — "Integrity is doing the right thing when nobody is watching"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">ambition</div>
+                    <div class="meaning">strong desire to achieve — "Ambition can be positive or negative"</div>
+                </div>
+            </div>
+
+            <h3>Defining Phrases</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">something that</div>
+                    <div class="meaning">relative clause starter — "It's something that everyone wants but defines differently"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">a kind of</div>
+                    <div class="meaning">category/type — "It's a kind of inner strength"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">the opposite of</div>
+                    <div class="meaning">contrast — "Courage is the opposite of giving up"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">closely linked to</div>
+                    <div class="meaning">connected — "Trust is closely linked to honesty"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">goes hand in hand with</div>
+                    <div class="meaning">always together — "Freedom goes hand in hand with responsibility"</div>
+                </div>
+            </div>
+
+            <h3>Thinking & Reflecting Verbs</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">associate... with</div>
+                    <div class="meaning">connect in your mind — "I associate success with hard work"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">define... as</div>
+                    <div class="meaning">give meaning — "I'd define happiness as feeling content"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">distinguish between</div>
+                    <div class="meaning">see the difference — "It's hard to distinguish between ambition and greed"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">relate to</div>
+                    <div class="meaning">connect with personally — "I can really relate to that idea of freedom"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">comes down to</div>
+                    <div class="meaning">the core/essential thing — "In the end, happiness comes down to relationships"</div>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Challenge</div>
+                Close all cards. Pick any abstract noun and define it using: one defining phrase, one thinking verb, and one gerund sentence. All from memory.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: THE GAME -->
+    <div class="tab-content" id="tab-4">
+        <div class="card">
+            <h2>The Definition Game</h2>
+            <p>You have <strong>90 seconds</strong> to define each concept. Use relative clauses, gerunds, and personal views. The goal: make your listener truly understand what you mean.</p>
+
+            <div class="timer-section">
+                <div class="timer-display" id="timer">1:30</div>
+                <div class="timer-controls">
+                    <button class="timer-btn start" onclick="toggleTimer()">Start</button>
+                    <button class="timer-btn reset" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 1</div>
+                <div class="task">Define "trust" — What is it? How do you build it? How do you lose it?</div>
+                <div class="details">
+                    <p>Start with a general definition, then give a personal example, then explain what destroys it.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "something that..." + "it involves..." + "for me..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 2</div>
+                <div class="task">Define "personal growth" — Is it the same as success? How do you measure it?</div>
+                <div class="details">
+                    <p>Compare it with success. Explain what it involves. Give a personal example of growth.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> a gerund subject + "it's about..." + "closely linked to..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 3</div>
+                <div class="task">Define "respect" — Who deserves it? Should you earn it or give it automatically?</div>
+                <div class="details">
+                    <p>This has two sides. Define it, then discuss whether it should be earned or given freely.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "I'd define it as..." + "the opposite of..." + "comes down to..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 4 — The Big One (2 minutes)</div>
+                <div class="task">Define "a good life" — What makes a life good? Is it the same for everyone?</div>
+                <div class="details">
+                    <p>This is wide open. Define what "good" means, discuss different perspectives, and give your own view.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> at least 5 different phrases from today's lesson + connect at least 2 abstract nouns together</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 5: WRAP-UP -->
+    <div class="tab-content" id="tab-5">
+        <div class="card">
+            <h2>Recall Zone</h2>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-25: Talking About Progress</div>
+                <div class="question">How do you talk about something you've achieved using the present perfect?</div>
+                <div class="recall-answer">
+                    <p><strong>"I've learned..." / "I've improved..." / "I've become more confident at..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">When defining abstract ideas, personal experience matters: "I've learned that success isn't about money."</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-24: Checking You Understand</div>
+                <div class="question">How do you politely ask someone to explain what they mean by a word?</div>
+                <div class="recall-answer">
+                    <p><strong>"What do you mean by...?" / "Could you explain what you mean?" / "Could you elaborate on that?"</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Abstract concepts often need clarification: "What do you mean by 'freedom' in this context?"</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-23: Building an Argument</div>
+                <div class="question">What phrases show the other side of an argument?</div>
+                <div class="recall-answer">
+                    <p><strong>"However..." / "On the other hand..." / "Having said that..." / "Although..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">When defining abstract concepts, balance matters: "For me, ambition is positive. However, some people see it as selfish."</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What did you learn?</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Final challenge</div>
+                Pick any abstract concept NOT from today's lesson (e.g., justice, loyalty, creativity, wisdom). Define it for 90 seconds using at least: one relative clause, one gerund subject, and one personal view.
+            </div>
+
+            <p style="margin-top: 16px; color: #888; font-style: italic;">Which abstract concept was hardest to define today? Why do you think some ideas are harder to put into words than others?</p>
+        </div>
+    </div>
+
+    <div class="lesson-nav">
+        <a href="ct_b1_25_review_integration.html" class="nav-link back">← CT-25</a>
+        <a href="ct_b1_27_acknowledging_views.html" class="nav-link next">CT-27 →</a>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + n).classList.add('active');
+        document.querySelectorAll('.tab-btn')[n - 1].classList.add('active');
+    }
+
+    let timerInterval = null, timeLeft = 90, isRunning = false;
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+        const d = document.getElementById('timer');
+        d.textContent = m + ':' + String(s).padStart(2, '0');
+        d.classList.remove('warning', 'danger');
+        if (timeLeft <= 10) d.classList.add('danger');
+        else if (timeLeft <= 20) d.classList.add('warning');
+    }
+    function toggleTimer() {
+        const btn = document.querySelector('.timer-btn.start');
+        if (isRunning) { clearInterval(timerInterval); btn.textContent = 'Continue'; isRunning = false; }
+        else { timerInterval = setInterval(() => { if (timeLeft > 0) { timeLeft--; updateDisplay(); } else { clearInterval(timerInterval); isRunning = false; btn.textContent = 'Done!'; } }, 1000); btn.textContent = 'Pause'; isRunning = true; }
+    }
+    function resetTimer() { clearInterval(timerInterval); timeLeft = 90; isRunning = false; updateDisplay(); document.querySelector('.timer-btn.start').textContent = 'Start'; }
+</script>
+</body>
+</html>

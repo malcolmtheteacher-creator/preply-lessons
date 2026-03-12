@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talking About Progress | Conversation Toolkit</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color: #f8f9fa; color: #1a1a2e; line-height: 1.7; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 30px; padding: 30px 20px; background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); border-radius: 16px; color: white; }
+        header h1 { font-size: 2.2em; margin-bottom: 6px; }
+        header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .tab-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { background-color: #ede9fe; border: 2px solid #d4ccf7; color: #1a1a2e; padding: 12px 22px; cursor: pointer; border-radius: 8px; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; white-space: nowrap; }
+        .tab-btn:hover { background-color: #ddd6fe; border-color: #6c5ce7; }
+        .tab-btn.active { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; border-color: transparent; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .card { background: white; border-radius: 14px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .card h2 { color: #6c5ce7; font-size: 1.5em; margin-bottom: 16px; }
+        .card h3 { color: #333; font-size: 1.15em; margin: 18px 0 10px; }
+        .reveal-card { background: #f5f3ff; border: 2px solid #e0dbf7; border-radius: 12px; padding: 20px; margin: 12px 0; cursor: pointer; transition: all 0.3s ease; }
+        .reveal-card:hover { border-color: #6c5ce7; transform: translateY(-2px); }
+        .reveal-card .prompt { font-weight: 700; color: #1a1a2e; font-size: 1.05em; }
+        .reveal-card .answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; color: #444; }
+        .reveal-card.open .answer { display: block; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+        .vocab-item { background: #f5f3ff; border: 1px solid #e0dbf7; border-radius: 10px; padding: 14px; cursor: pointer; transition: all 0.3s; text-align: center; }
+        .vocab-item:hover { border-color: #6c5ce7; background: #ede9fe; }
+        .vocab-item .word { font-weight: 700; color: #6c5ce7; font-size: 1.05em; }
+        .vocab-item .meaning { display: none; margin-top: 8px; font-size: 0.9em; color: #555; }
+        .vocab-item.open .meaning { display: block; }
+        .speak-prompt { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-left: 5px solid #6c5ce7; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 16px 0; font-size: 1.05em; }
+        .speak-prompt .label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .pattern-box { background: #1a1a2e; color: white; border-radius: 14px; padding: 24px; margin: 16px 0; }
+        .pattern-box .example { color: #a29bfe; font-weight: 600; }
+        .pattern-box .note { color: rgba(255,255,255,0.7); font-size: 0.9em; margin-top: 6px; }
+        .timer-section { background: white; border-radius: 14px; padding: 30px; text-align: center; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .timer-display { font-size: 3.5em; font-weight: 700; font-family: 'Courier New', monospace; color: #6c5ce7; margin: 15px 0; }
+        .timer-display.warning { color: #f0a500; }
+        .timer-display.danger { color: #e94560; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+        .timer-controls { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .timer-btn { padding: 10px 28px; border: none; border-radius: 25px; font-size: 1em; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .timer-btn.start { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .timer-btn.reset { background: #eee; color: #333; }
+        .timer-btn:hover { transform: scale(1.05); }
+        .scenario-card { background: white; border: 2px solid #e0dbf7; border-radius: 14px; padding: 24px; margin: 14px 0; cursor: pointer; transition: all 0.3s; }
+        .scenario-card:hover { border-color: #6c5ce7; }
+        .scenario-card .round-label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        .scenario-card .task { font-size: 1.15em; font-weight: 600; margin: 10px 0; }
+        .scenario-card .details { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; }
+        .scenario-card.open .details { display: block; }
+        .recall-card { background: #f0faf8; border: 2px solid #d0ece7; border-radius: 12px; padding: 20px; margin: 14px 0; cursor: pointer; }
+        .recall-card .from { color: #44a08d; font-weight: 600; font-size: 0.85em; margin-bottom: 6px; }
+        .recall-card .question { font-weight: 600; color: #1a1a2e; }
+        .recall-card .recall-answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d0ece7; color: #444; }
+        .recall-card.open .recall-answer { display: block; }
+        .lesson-nav { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .nav-link { padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.95em; transition: all 0.2s; }
+        .nav-link.back { background: #eee; color: #333; }
+        .nav-link.next { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .nav-link:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Talking About Progress</h1>
+        <p class="subtitle">Present perfect for achievement, self-assessment language, and reflecting on learning</p>
+    </header>
+
+    <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(1)">Warm-Up</button>
+        <button class="tab-btn" onclick="showTab(2)">The Pattern</button>
+        <button class="tab-btn" onclick="showTab(3)">Word Power</button>
+        <button class="tab-btn" onclick="showTab(4)">The Game</button>
+        <button class="tab-btn" onclick="showTab(5)">Wrap-Up</button>
+    </div>
+
+    <!-- TAB 1: WARM-UP -->
+    <div class="tab-content active" id="tab-1">
+        <div class="card">
+            <h2>Quick Chat</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Think about your English since you started learning. What can you do now that you couldn't do a year ago?
+            </div>
+
+            <p style="margin-top: 16px;">When we talk about progress, we naturally use specific grammar — present perfect for achievements, comparatives for changes, and "used to" for the past. Most of this is grammar you already know — today is about using it all together.</p>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Imagine a friend says "I'm not making any progress with English." What would you say to encourage them? What advice would you give?
+            </div>
+
+            <p style="margin-top: 12px; color: #6c5ce7; font-weight: 600;">Today: the language for talking about what you've achieved, how you've changed, and what you still want to improve.</p>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE PATTERN -->
+    <div class="tab-content" id="tab-2">
+        <div class="card">
+            <h2>The Grammar of Progress</h2>
+            <p>Three tenses work together when you talk about improvement and change:</p>
+
+            <h3>1. Present Perfect for Achievements</h3>
+            <div class="pattern-box">
+                <p class="example">"I've learned to..." / "I've improved my..." / "I've become more confident at..."</p>
+                <p class="example">"I've got better at..." / "I've started to..." / "I've managed to..."</p>
+                <p class="note">Present perfect connects PAST action to NOW. "I've learned 500 words" = I did this in the past AND I still know them now.</p>
+            </div>
+
+            <h3>2. Used to + Past Simple for "Before"</h3>
+            <div class="pattern-box">
+                <p class="example">"I used to struggle with..." / "I couldn't..." / "I found it really difficult to..."</p>
+                <p class="example">"Before, I would always..." / "A year ago, I wasn't able to..."</p>
+                <p class="note">This gives your "before" picture. Combine it with present perfect for a powerful before-and-after: "I used to struggle with tenses, but I've improved a lot."</p>
+            </div>
+
+            <h3>3. Comparatives for Change</h3>
+            <div class="pattern-box">
+                <p class="example">"I'm much better at..." / "I feel more confident..." / "It's easier now..."</p>
+                <p class="example">"I'm not as nervous as I used to be..." / "I make fewer mistakes with..."</p>
+                <p class="note">"More + adjective" or "adjective + -er" for positive change. "Not as... as" for things that used to be worse.</p>
+            </div>
+
+            <div class="reveal-card" onclick="this.classList.toggle('open')">
+                <div class="prompt">What's the difference between "I learned" and "I've learned"?</div>
+                <div class="answer">
+                    <p><strong>"I learned English at school"</strong> = finished time, past simple. The experience is in the past.</p>
+                    <p><strong>"I've learned a lot this year"</strong> = present perfect. The learning is connected to now — you still have this knowledge.</p>
+                    <p>For talking about progress, present perfect is usually better because your progress is still relevant now.</p>
+                </div>
+            </div>
+
+            <h3>4. "Still" and "Yet" for Ongoing Goals</h3>
+            <div class="pattern-box">
+                <p class="example">"I still need to work on..." / "I haven't mastered... yet" / "I'm still working on..."</p>
+                <p class="note">"Still" = continuing. "Yet" = expected but not done. Both are positive — they show you're aware and growing.</p>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Try it</div>
+                Talk about your English for 1 minute. Use all 4 patterns: one present perfect achievement, one "used to" for before, one comparative for change, and one "still/yet" for a goal.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: WORD POWER -->
+    <div class="tab-content" id="tab-3">
+        <div class="card">
+            <h2>Word Power</h2>
+            <p>Tap to reveal. These are the words for talking about progress, learning, and self-assessment.</p>
+
+            <h3>Achievement Verbs</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">improve</div>
+                    <div class="meaning">get better — "I've improved my pronunciation"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">develop</div>
+                    <div class="meaning">grow/build — "I've developed my listening skills"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">master</div>
+                    <div class="meaning">become very good at — "I haven't mastered the subjunctive yet"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">overcome</div>
+                    <div class="meaning">beat a problem — "I've overcome my fear of speaking"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">pick up</div>
+                    <div class="meaning">learn informally — "I've picked up a lot of slang from TV shows"</div>
+                </div>
+            </div>
+
+            <h3>Self-Assessment Phrases</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">I'm comfortable with</div>
+                    <div class="meaning">I feel OK about — "I'm comfortable with present tenses now"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">I struggle with</div>
+                    <div class="meaning">I find difficult — "I still struggle with articles"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">my weak point is</div>
+                    <div class="meaning">my biggest problem — "My weak point is listening to fast speakers"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">my strong point is</div>
+                    <div class="meaning">what I'm best at — "My strong point is vocabulary"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">I need to work on</div>
+                    <div class="meaning">I should practise more — "I need to work on my fluency"</div>
+                </div>
+            </div>
+
+            <h3>Change & Growth Words</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">progress</div>
+                    <div class="meaning">forward movement — "I've made a lot of progress"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">confidence</div>
+                    <div class="meaning">belief in yourself — "My confidence has grown"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">breakthrough</div>
+                    <div class="meaning">sudden improvement — "I had a breakthrough with phrasal verbs"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">plateau</div>
+                    <div class="meaning">period of no progress — "I hit a plateau last summer"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">setback</div>
+                    <div class="meaning">step backwards — "Missing classes was a setback"</div>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Challenge</div>
+                Close all cards. From memory: name two achievement verbs, two self-assessment phrases, and two change/growth words. Now use them all in a short talk about your learning.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: THE GAME -->
+    <div class="tab-content" id="tab-4">
+        <div class="card">
+            <h2>The Progress Interview</h2>
+            <p>In each round, answer the question for <strong>2 minutes</strong>. Imagine you're being interviewed about your learning journey.</p>
+
+            <div class="timer-section">
+                <div class="timer-display" id="timer">2:00</div>
+                <div class="timer-controls">
+                    <button class="timer-btn start" onclick="toggleTimer()">Start</button>
+                    <button class="timer-btn reset" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 1 — The Before & After</div>
+                <div class="task">"How has your English changed in the last year?"</div>
+                <div class="details">
+                    <p>Give a clear before-and-after picture. What couldn't you do? What can you do now? What changed?</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "I used to..." + "I've..." (present perfect) + a comparative</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 2 — Strengths & Weaknesses</div>
+                <div class="task">"What are you good at in English, and what do you still find difficult?"</div>
+                <div class="details">
+                    <p>Be honest but balanced. Name specific skills, not just "everything" or "nothing".</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "My strong point is..." + "I still struggle with..." + "I need to work on..."</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 3 — A Breakthrough Moment</div>
+                <div class="task">"Tell me about a moment when you felt your English really improved. What happened?"</div>
+                <div class="details">
+                    <p>Tell a specific story. Use past tenses for the event, present perfect for the result.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> past simple for the story + "Since then, I've..." + "breakthrough" or "overcome"</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 4 — Looking Forward</div>
+                <div class="task">"Where do you want your English to be in one year? What will you do to get there?"</div>
+                <div class="details">
+                    <p>Combine progress language with future plans. Show awareness of what you've done AND what's still ahead.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "I haven't... yet" + "I'm going to..." + "I want to be able to..."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 5: WRAP-UP -->
+    <div class="tab-content" id="tab-5">
+        <div class="card">
+            <h2>Recall Zone</h2>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-24: Checking You Understand</div>
+                <div class="question">Name three polite ways to ask someone to repeat something.</div>
+                <div class="recall-answer">
+                    <p><strong>"Could you repeat that?" / "I didn't quite catch that" / "Would you mind saying that again?"</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Self-aware learners know when to ask for help. Clarification = strength.</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-23: Building an Argument</div>
+                <div class="question">What's the Open → Develop → Close structure?</div>
+                <div class="recall-answer">
+                    <p><strong>Open: state your position → Develop: give reasons + examples + other side → Close: wrap up with a concluding phrase</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">You can use this structure when talking about your own progress: Open (I've improved), Develop (specific examples), Close (my next goal).</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-22: What's Going to Happen?</div>
+                <div class="question">How do you express predictions with different levels of certainty?</div>
+                <div class="recall-answer">
+                    <p><strong>"I will definitely..." (100%) → "I'll probably..." (90%) → "I might..." (50%) → "I probably won't..." (30%)</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Use hedging when setting goals: "I'll probably be able to..." is more realistic than "I will definitely..."</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What did you learn?</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Final challenge</div>
+                Give a 2-minute "progress report" on your English. Cover: what you've achieved, what's changed, what you still find difficult, and your goals. Use at least 6 different phrases from today's lesson.
+            </div>
+
+            <p style="margin-top: 16px; color: #888; font-style: italic;">Being able to talk about your own learning is a sign of a mature speaker. How often do you reflect on your progress?</p>
+        </div>
+    </div>
+
+    <div class="lesson-nav">
+        <a href="ct_b1_24_clarification_building_blocks.html" class="nav-link back">← CT-24</a>
+        <a href="ct_b1_26_abstract_concepts.html" class="nav-link next">CT-26 →</a>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + n).classList.add('active');
+        document.querySelectorAll('.tab-btn')[n - 1].classList.add('active');
+    }
+
+    let timerInterval = null, timeLeft = 120, isRunning = false;
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+        const d = document.getElementById('timer');
+        d.textContent = m + ':' + String(s).padStart(2, '0');
+        d.classList.remove('warning', 'danger');
+        if (timeLeft <= 10) d.classList.add('danger');
+        else if (timeLeft <= 30) d.classList.add('warning');
+    }
+    function toggleTimer() {
+        const btn = document.querySelector('.timer-btn.start');
+        if (isRunning) { clearInterval(timerInterval); btn.textContent = 'Continue'; isRunning = false; }
+        else { timerInterval = setInterval(() => { if (timeLeft > 0) { timeLeft--; updateDisplay(); } else { clearInterval(timerInterval); isRunning = false; btn.textContent = 'Done!'; } }, 1000); btn.textContent = 'Pause'; isRunning = true; }
+    }
+    function resetTimer() { clearInterval(timerInterval); timeLeft = 120; isRunning = false; updateDisplay(); document.querySelector('.timer-btn.start').textContent = 'Start'; }
+</script>
+</body>
+</html>
