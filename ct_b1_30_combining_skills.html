@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Putting It All Together | Conversation Toolkit</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color: #f8f9fa; color: #1a1a2e; line-height: 1.7; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 30px; padding: 30px 20px; background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); border-radius: 16px; color: white; }
+        header h1 { font-size: 2.2em; margin-bottom: 6px; }
+        header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .tab-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { background-color: #ede9fe; border: 2px solid #d4ccf7; color: #1a1a2e; padding: 12px 22px; cursor: pointer; border-radius: 8px; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; white-space: nowrap; }
+        .tab-btn:hover { background-color: #ddd6fe; border-color: #6c5ce7; }
+        .tab-btn.active { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; border-color: transparent; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .card { background: white; border-radius: 14px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .card h2 { color: #6c5ce7; font-size: 1.5em; margin-bottom: 16px; }
+        .card h3 { color: #333; font-size: 1.15em; margin: 18px 0 10px; }
+        .reveal-card { background: #f5f3ff; border: 2px solid #e0dbf7; border-radius: 12px; padding: 20px; margin: 12px 0; cursor: pointer; transition: all 0.3s ease; }
+        .reveal-card:hover { border-color: #6c5ce7; transform: translateY(-2px); }
+        .reveal-card .prompt { font-weight: 700; color: #1a1a2e; font-size: 1.05em; }
+        .reveal-card .answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; color: #444; }
+        .reveal-card.open .answer { display: block; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+        .vocab-item { background: #f5f3ff; border: 1px solid #e0dbf7; border-radius: 10px; padding: 14px; cursor: pointer; transition: all 0.3s; text-align: center; }
+        .vocab-item:hover { border-color: #6c5ce7; background: #ede9fe; }
+        .vocab-item .word { font-weight: 700; color: #6c5ce7; font-size: 1.05em; }
+        .vocab-item .meaning { display: none; margin-top: 8px; font-size: 0.9em; color: #555; }
+        .vocab-item.open .meaning { display: block; }
+        .speak-prompt { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-left: 5px solid #6c5ce7; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 16px 0; font-size: 1.05em; }
+        .speak-prompt .label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .pattern-box { background: #1a1a2e; color: white; border-radius: 14px; padding: 24px; margin: 16px 0; }
+        .pattern-box .example { color: #a29bfe; font-weight: 600; }
+        .pattern-box .note { color: rgba(255,255,255,0.7); font-size: 0.9em; margin-top: 6px; }
+        .timer-section { background: white; border-radius: 14px; padding: 30px; text-align: center; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .timer-display { font-size: 3.5em; font-weight: 700; font-family: 'Courier New', monospace; color: #6c5ce7; margin: 15px 0; }
+        .timer-display.warning { color: #f0a500; }
+        .timer-display.danger { color: #e94560; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+        .timer-controls { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .timer-btn { padding: 10px 28px; border: none; border-radius: 25px; font-size: 1em; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .timer-btn.start { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .timer-btn.reset { background: #eee; color: #333; }
+        .timer-btn:hover { transform: scale(1.05); }
+        .scenario-card { background: white; border: 2px solid #e0dbf7; border-radius: 14px; padding: 24px; margin: 14px 0; cursor: pointer; transition: all 0.3s; }
+        .scenario-card:hover { border-color: #6c5ce7; }
+        .scenario-card .round-label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        .scenario-card .task { font-size: 1.15em; font-weight: 600; margin: 10px 0; }
+        .scenario-card .details { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; }
+        .scenario-card.open .details { display: block; }
+        .recall-card { background: #f0faf8; border: 2px solid #d0ece7; border-radius: 12px; padding: 20px; margin: 14px 0; cursor: pointer; }
+        .recall-card .from { color: #44a08d; font-weight: 600; font-size: 0.85em; margin-bottom: 6px; }
+        .recall-card .question { font-weight: 600; color: #1a1a2e; }
+        .recall-card .recall-answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d0ece7; color: #444; }
+        .recall-card.open .recall-answer { display: block; }
+        .lesson-nav { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .nav-link { padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.95em; transition: all 0.2s; }
+        .nav-link.back { background: #eee; color: #333; }
+        .nav-link.next { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .nav-link:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Putting It All Together</h1>
+        <p class="subtitle">Discourse markers for flow, transition language, and combining multiple ideas</p>
+    </header>
+
+    <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(1)">Warm-Up</button>
+        <button class="tab-btn" onclick="showTab(2)">The Pattern</button>
+        <button class="tab-btn" onclick="showTab(3)">Word Power</button>
+        <button class="tab-btn" onclick="showTab(4)">The Game</button>
+        <button class="tab-btn" onclick="showTab(5)">Wrap-Up</button>
+    </div>
+
+    <!-- TAB 1: WARM-UP -->
+    <div class="tab-content active" id="tab-1">
+        <div class="card">
+            <h2>Quick Chat</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Talk for one minute about anything you like. But here's the rule: you must change topic smoothly at least twice. How do you signal a topic change?
+            </div>
+
+            <p style="margin-top: 16px;">In a real conversation, you don't just use one skill at a time. You give an opinion, back it up with an example, acknowledge the other side, reformulate when needed, and shift topics smoothly. The grammar that holds all of this together is called "discourse markers" — the small words and phrases that tell your listener WHERE you are in your thinking.</p>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                What's the difference between a good speech and a list of facts? What makes one person's opinion sound organised and another's sound messy?
+            </div>
+
+            <p style="margin-top: 12px; color: #6c5ce7; font-weight: 600;">Today: the connective tissue of fluent speaking — discourse markers, transition phrases, and the grammar that holds a long answer together.</p>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE PATTERN -->
+    <div class="tab-content" id="tab-2">
+        <div class="card">
+            <h2>The Glue Between Ideas</h2>
+            <p>Discourse markers don't add content — they organise it. They tell your listener what's coming next.</p>
+
+            <h3>1. Signposting (Where Am I Going?)</h3>
+            <div class="pattern-box">
+                <p class="example">"First of all, ... / Secondly, ... / Finally, ..."</p>
+                <p class="example">"There are two main points here..." / "The key thing is..."</p>
+                <p class="example">"Coming back to what I was saying..." / "Going back to the original question..."</p>
+                <p class="note">These tell your listener you have a plan. Even if you're improvising, signposts make it sound organised.</p>
+            </div>
+
+            <h3>2. Topic Shifting</h3>
+            <div class="pattern-box">
+                <p class="example">"Speaking of which, ..." / "That reminds me, ..." / "On a related note, ..."</p>
+                <p class="example">"Anyway, ..." / "Moving on, ..." / "That's another topic, but..."</p>
+                <p class="note">"Speaking of which" = natural link. "Anyway" = deliberate change. "Moving on" = formal signal. Choose based on how smooth or sharp you want the transition.</p>
+            </div>
+
+            <h3>3. Adding Depth</h3>
+            <div class="pattern-box">
+                <p class="example">"Actually, ..." / "In fact, ..." / "As a matter of fact, ..."</p>
+                <p class="example">"The thing is, ..." / "What's interesting is..." / "Interestingly enough, ..."</p>
+                <p class="note">These markers add a layer — a surprise, a deeper insight, or an important detail. They tell the listener "here's something you might not expect."</p>
+            </div>
+
+            <div class="reveal-card" onclick="this.classList.toggle('open')">
+                <div class="prompt">Is "actually" rude in English?</div>
+                <div class="answer">
+                    <p>It depends on context and tone.</p>
+                    <p><strong>Adding information:</strong> "Actually, I've been there before." = fine, just adding a fact.</p>
+                    <p><strong>Correcting someone:</strong> "Actually, that's not right." = can sound blunt.</p>
+                    <p>To soften it: "Well, actually..." or "I think actually..." adds a gentle tone.</p>
+                </div>
+            </div>
+
+            <h3>4. Summarising & Wrapping Up</h3>
+            <div class="pattern-box">
+                <p class="example">"So basically, ..." / "The point I'm making is..." / "What it comes down to is..."</p>
+                <p class="example">"So to sum up, ..." / "In short, ..." / "The bottom line is..."</p>
+                <p class="note">Every extended answer needs a landing. These phrases tell the listener you're wrapping up — and remind them of your main point.</p>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Try it</div>
+                "Should schools teach financial literacy?" — Give a 90-second answer using at least: one signpost, one depth marker ("actually" / "in fact"), one topic shift ("speaking of which"), and a wrap-up phrase.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: WORD POWER -->
+    <div class="tab-content" id="tab-3">
+        <div class="card">
+            <h2>Word Power</h2>
+            <p>Tap to reveal. These are the words that connect everything.</p>
+
+            <h3>Signposting</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">first of all</div>
+                    <div class="meaning">opening point — announces structure</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">the key thing is</div>
+                    <div class="meaning">highlights main point — "The key thing is, it saves lives"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">coming back to</div>
+                    <div class="meaning">returns to earlier point — "Coming back to what I said about cost..."</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">to answer your question</div>
+                    <div class="meaning">refocuses after digression — "To answer your question directly..."</div>
+                </div>
+            </div>
+
+            <h3>Topic Shifting</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">speaking of which</div>
+                    <div class="meaning">natural link — "Speaking of which, I saw something interesting..."</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">that reminds me</div>
+                    <div class="meaning">casual connection — "That reminds me, I wanted to ask you..."</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">on a different note</div>
+                    <div class="meaning">clear topic change — "On a different note, have you heard about...?"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">anyway</div>
+                    <div class="meaning">returns to main topic — "Anyway, as I was saying..."</div>
+                </div>
+            </div>
+
+            <h3>Adding Depth</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">actually</div>
+                    <div class="meaning">adds surprise/correction — "Actually, it's more complex than that"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">in fact</div>
+                    <div class="meaning">adds evidence — "In fact, studies show the opposite"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">the thing is</div>
+                    <div class="meaning">introduces key complication — "The thing is, it's not that simple"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">what's interesting is</div>
+                    <div class="meaning">highlights a noteworthy point — "What's interesting is how quickly it changed"</div>
+                </div>
+            </div>
+
+            <h3>Wrapping Up</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">so basically</div>
+                    <div class="meaning">simplifies everything — "So basically, we need to start earlier"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">the bottom line is</div>
+                    <div class="meaning">the most important conclusion — "The bottom line is, it works"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">in short</div>
+                    <div class="meaning">brief summary — "In short, I'd recommend it"</div>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Challenge</div>
+                Close all cards. From memory: give one phrase from each category (signpost, topic shift, depth, wrap-up). Now chain them together in a 60-second talk about any topic.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: THE GAME -->
+    <div class="tab-content" id="tab-4">
+        <div class="card">
+            <h2>The Integration Challenge</h2>
+            <p>Each round tests how many different skills you can combine. You have <strong>2 minutes</strong> per round. The more tools you use, the better your answer.</p>
+
+            <div class="timer-section">
+                <div class="timer-display" id="timer">2:00</div>
+                <div class="timer-controls">
+                    <button class="timer-btn start" onclick="toggleTimer()">Start</button>
+                    <button class="timer-btn reset" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 1 — Opinion + Structure + Examples</div>
+                <div class="task">"Is it more important to be kind or to be honest?"</div>
+                <div class="details">
+                    <p>Give a structured answer (open → develop → close), hedge your certainty, and use at least one personal example.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> a signpost + "in fact" or "actually" + a wrap-up phrase</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 2 — Acknowledge + Disagree + Reformulate</div>
+                <div class="task">"People who work from home are just lazy."</div>
+                <div class="details">
+                    <p>Acknowledge the view, disagree diplomatically, give evidence, and if needed, reformulate your point.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> a concessive clause (although/while) + "what I mean is" + "the thing is"</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 3 — Evaluate + Compare + Conclude</div>
+                <div class="task">"Should we prioritise economic growth or environmental protection?"</div>
+                <div class="details">
+                    <p>Present advantages and disadvantages of both, use comparatives, shift between the two sides, and give a balanced conclusion.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "on the other hand" + a comparative + "the bottom line is"</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 4 — Everything (3 minutes)</div>
+                <div class="task">"What is the biggest change the world needs right now?"</div>
+                <div class="details">
+                    <p>This is completely open. Name the change, define it, give examples, acknowledge other views, evaluate pros/cons, and conclude. Use as many discourse markers as you can.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> at least 6 different discourse markers + skills from at least 3 previous CT lessons</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 5: WRAP-UP -->
+    <div class="tab-content" id="tab-5">
+        <div class="card">
+            <h2>Recall Zone</h2>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-29: Saying It Differently</div>
+                <div class="question">Name the four reformulation strategies.</div>
+                <div class="recall-answer">
+                    <p><strong>1. Synonym swaps 2. Structure changes 3. Concrete examples 4. Level shifting (complex → simple)</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">In a long integrated answer, you'll often need to reformulate mid-flow. These strategies keep you going.</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-28: Weighing It Up</div>
+                <div class="question">How do you reach a balanced conclusion?</div>
+                <div class="recall-answer">
+                    <p><strong>"On balance..." / "Taking everything into account..." / "The benefits outweigh the risks"</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">These are perfect wrap-up phrases for an integrated answer.</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-27: Seeing Both Sides</div>
+                <div class="question">What's the Acknowledge → Pivot → Your view pattern?</div>
+                <div class="recall-answer">
+                    <p><strong>Step 1: "I can see why..." → Step 2: "but/however" → Step 3: "I personally believe..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">This three-step pattern is the backbone of any diplomatic response in an integrated discussion.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What did you learn?</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Final challenge</div>
+                Pick any topic. Talk for 2 minutes. Use at least: one signpost, one topic shift, one depth marker, one reformulation, one concessive clause, and a clear wrap-up. No notes.
+            </div>
+
+            <p style="margin-top: 16px; color: #888; font-style: italic;">Fluency isn't about speed — it's about flow. When discourse markers become automatic, everything else gets easier.</p>
+        </div>
+    </div>
+
+    <div class="lesson-nav">
+        <a href="ct_b1_29_reformulation.html" class="nav-link back">← CT-29</a>
+        <a href="ct_b1_31_diplomatic_disagreement.html" class="nav-link next">CT-31 →</a>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + n).classList.add('active');
+        document.querySelectorAll('.tab-btn')[n - 1].classList.add('active');
+    }
+    let timerInterval = null, timeLeft = 120, isRunning = false;
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+        const d = document.getElementById('timer');
+        d.textContent = m + ':' + String(s).padStart(2, '0');
+        d.classList.remove('warning', 'danger');
+        if (timeLeft <= 10) d.classList.add('danger');
+        else if (timeLeft <= 30) d.classList.add('warning');
+    }
+    function toggleTimer() {
+        const btn = document.querySelector('.timer-btn.start');
+        if (isRunning) { clearInterval(timerInterval); btn.textContent = 'Continue'; isRunning = false; }
+        else { timerInterval = setInterval(() => { if (timeLeft > 0) { timeLeft--; updateDisplay(); } else { clearInterval(timerInterval); isRunning = false; btn.textContent = 'Done!'; } }, 1000); btn.textContent = 'Pause'; isRunning = true; }
+    }
+    function resetTimer() { clearInterval(timerInterval); timeLeft = 120; isRunning = false; updateDisplay(); document.querySelector('.timer-btn.start').textContent = 'Start'; }
+</script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saying It Differently | Conversation Toolkit</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; background-color: #f8f9fa; color: #1a1a2e; line-height: 1.7; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 30px; padding: 30px 20px; background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%); border-radius: 16px; color: white; }
+        header h1 { font-size: 2.2em; margin-bottom: 6px; }
+        header .subtitle { font-size: 1.1em; opacity: 0.9; }
+        .tab-nav { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
+        .tab-btn { background-color: #ede9fe; border: 2px solid #d4ccf7; color: #1a1a2e; padding: 12px 22px; cursor: pointer; border-radius: 8px; font-size: 0.95em; font-weight: 600; transition: all 0.3s ease; white-space: nowrap; }
+        .tab-btn:hover { background-color: #ddd6fe; border-color: #6c5ce7; }
+        .tab-btn.active { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; border-color: transparent; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .card { background: white; border-radius: 14px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .card h2 { color: #6c5ce7; font-size: 1.5em; margin-bottom: 16px; }
+        .card h3 { color: #333; font-size: 1.15em; margin: 18px 0 10px; }
+        .reveal-card { background: #f5f3ff; border: 2px solid #e0dbf7; border-radius: 12px; padding: 20px; margin: 12px 0; cursor: pointer; transition: all 0.3s ease; }
+        .reveal-card:hover { border-color: #6c5ce7; transform: translateY(-2px); }
+        .reveal-card .prompt { font-weight: 700; color: #1a1a2e; font-size: 1.05em; }
+        .reveal-card .answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; color: #444; }
+        .reveal-card.open .answer { display: block; }
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+        .vocab-item { background: #f5f3ff; border: 1px solid #e0dbf7; border-radius: 10px; padding: 14px; cursor: pointer; transition: all 0.3s; text-align: center; }
+        .vocab-item:hover { border-color: #6c5ce7; background: #ede9fe; }
+        .vocab-item .word { font-weight: 700; color: #6c5ce7; font-size: 1.05em; }
+        .vocab-item .meaning { display: none; margin-top: 8px; font-size: 0.9em; color: #555; }
+        .vocab-item.open .meaning { display: block; }
+        .speak-prompt { background: linear-gradient(135deg, #f5f3ff, #ede9fe); border-left: 5px solid #6c5ce7; border-radius: 0 12px 12px 0; padding: 20px 24px; margin: 16px 0; font-size: 1.05em; }
+        .speak-prompt .label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .pattern-box { background: #1a1a2e; color: white; border-radius: 14px; padding: 24px; margin: 16px 0; }
+        .pattern-box .example { color: #a29bfe; font-weight: 600; }
+        .pattern-box .note { color: rgba(255,255,255,0.7); font-size: 0.9em; margin-top: 6px; }
+        .timer-section { background: white; border-radius: 14px; padding: 30px; text-align: center; margin: 20px 0; box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #eee; }
+        .timer-display { font-size: 3.5em; font-weight: 700; font-family: 'Courier New', monospace; color: #6c5ce7; margin: 15px 0; }
+        .timer-display.warning { color: #f0a500; }
+        .timer-display.danger { color: #e94560; animation: pulse 1s infinite; }
+        @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+        .timer-controls { display: flex; justify-content: center; gap: 12px; margin-top: 10px; }
+        .timer-btn { padding: 10px 28px; border: none; border-radius: 25px; font-size: 1em; cursor: pointer; font-weight: 600; transition: all 0.2s; }
+        .timer-btn.start { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .timer-btn.reset { background: #eee; color: #333; }
+        .timer-btn:hover { transform: scale(1.05); }
+        .scenario-card { background: white; border: 2px solid #e0dbf7; border-radius: 14px; padding: 24px; margin: 14px 0; cursor: pointer; transition: all 0.3s; }
+        .scenario-card:hover { border-color: #6c5ce7; }
+        .scenario-card .round-label { color: #6c5ce7; font-weight: 700; font-size: 0.85em; text-transform: uppercase; letter-spacing: 1px; }
+        .scenario-card .task { font-size: 1.15em; font-weight: 600; margin: 10px 0; }
+        .scenario-card .details { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d4ccf7; }
+        .scenario-card.open .details { display: block; }
+        .recall-card { background: #f0faf8; border: 2px solid #d0ece7; border-radius: 12px; padding: 20px; margin: 14px 0; cursor: pointer; }
+        .recall-card .from { color: #44a08d; font-weight: 600; font-size: 0.85em; margin-bottom: 6px; }
+        .recall-card .question { font-weight: 600; color: #1a1a2e; }
+        .recall-card .recall-answer { display: none; margin-top: 14px; padding-top: 14px; border-top: 2px dashed #d0ece7; color: #444; }
+        .recall-card.open .recall-answer { display: block; }
+        .lesson-nav { display: flex; justify-content: space-between; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .nav-link { padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 600; font-size: 0.95em; transition: all 0.2s; }
+        .nav-link.back { background: #eee; color: #333; }
+        .nav-link.next { background: linear-gradient(135deg, #6c5ce7, #a29bfe); color: white; }
+        .nav-link:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Saying It Differently</h1>
+        <p class="subtitle">Synonyms, paraphrasing structures, and simplification strategies</p>
+    </header>
+
+    <div class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(1)">Warm-Up</button>
+        <button class="tab-btn" onclick="showTab(2)">The Pattern</button>
+        <button class="tab-btn" onclick="showTab(3)">Word Power</button>
+        <button class="tab-btn" onclick="showTab(4)">The Game</button>
+        <button class="tab-btn" onclick="showTab(5)">Wrap-Up</button>
+    </div>
+
+    <!-- TAB 1: WARM-UP -->
+    <div class="tab-content active" id="tab-1">
+        <div class="card">
+            <h2>Quick Chat</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Try to explain the word "procrastination" without using the word itself. Can you say it three different ways?
+            </div>
+
+            <p style="margin-top: 16px;">When someone doesn't understand you, most people just say the same thing again, louder. That never works. The real skill is saying the same idea in a completely different way — using different words, simpler grammar, or a concrete example.</p>
+
+            <div class="speak-prompt">
+                <div class="label">Speak</div>
+                Think of a time you couldn't find the right word in English. What did you do? Did you use your hands? Give an example? Describe it?
+            </div>
+
+            <p style="margin-top: 12px; color: #6c5ce7; font-weight: 600;">Today: the grammar and vocabulary tools for paraphrasing — so you always have a Plan B when your first explanation doesn't land.</p>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE PATTERN -->
+    <div class="tab-content" id="tab-2">
+        <div class="card">
+            <h2>How to Say the Same Thing Differently</h2>
+            <p>There are four main strategies for reformulating. Each uses different grammar:</p>
+
+            <h3>1. Synonym Swaps</h3>
+            <div class="pattern-box">
+                <p class="example">"It's very important." → "It's essential." / "It's crucial." / "It really matters."</p>
+                <p class="example">"I don't agree." → "I see it differently." / "I'm not convinced." / "I have a different view."</p>
+                <p class="note">Keep the grammar the same, change the key words. The quickest reformulation strategy.</p>
+            </div>
+
+            <h3>2. Structure Changes</h3>
+            <div class="pattern-box">
+                <p class="example">Active → Passive: "The government should ban it." → "It should be banned."</p>
+                <p class="example">Noun → Verb: "The pollution is a problem." → "Polluting the air causes problems."</p>
+                <p class="example">Positive → Negative: "It's easy." → "It's not difficult." / "It's not as hard as people think."</p>
+                <p class="note">Same meaning, different grammar shape. This is the most powerful reformulation tool because it sounds like a completely new sentence.</p>
+            </div>
+
+            <h3>3. Concrete Examples</h3>
+            <div class="pattern-box">
+                <p class="example">"It's a kind of..." / "It's like when you..." / "Imagine you're..."</p>
+                <p class="example">"Think of it this way..." / "You know how...? It's the same idea."</p>
+                <p class="note">When abstract language fails, go concrete. Compare the idea to something the listener already knows.</p>
+            </div>
+
+            <div class="reveal-card" onclick="this.classList.toggle('open')">
+                <div class="prompt">What's the difference between repeating and reformulating?</div>
+                <div class="answer">
+                    <p><strong>Repeating:</strong> "The economy is struggling." → "The economy is STRUGGLING." (same words, louder)</p>
+                    <p><strong>Reformulating:</strong> "The economy is struggling." → "Basically, people have less money to spend and businesses are closing." (different words, clearer)</p>
+                    <p>Repeating gives your listener the same problem again. Reformulating gives them a new way in.</p>
+                </div>
+            </div>
+
+            <h3>4. Level Shifting (Complex → Simple)</h3>
+            <div class="pattern-box">
+                <p class="example">"The socioeconomic disparity is widening." → "The gap between rich and poor is getting bigger."</p>
+                <p class="example">"There's a correlation between..." → "When one thing happens, the other happens too."</p>
+                <p class="note">Replace long/formal words with short/everyday ones. Replace abstract nouns with concrete descriptions. This is NOT "dumbing down" — it's being a better communicator.</p>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Try it</div>
+                Reformulate this sentence four different ways (one for each strategy): "Technology is changing the way we communicate with each other."
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: WORD POWER -->
+    <div class="tab-content" id="tab-3">
+        <div class="card">
+            <h2>Word Power</h2>
+            <p>Tap to reveal. These synonym pairs give you instant reformulation options.</p>
+
+            <h3>Common Adjective Swaps</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">important</div>
+                    <div class="meaning">essential / crucial / key / significant / vital</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">difficult</div>
+                    <div class="meaning">challenging / tough / demanding / tricky / complex</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">interesting</div>
+                    <div class="meaning">fascinating / thought-provoking / compelling / intriguing</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">good</div>
+                    <div class="meaning">effective / beneficial / valuable / worthwhile / positive</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">bad</div>
+                    <div class="meaning">harmful / damaging / problematic / concerning / negative</div>
+                </div>
+            </div>
+
+            <h3>Common Verb Swaps</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">think</div>
+                    <div class="meaning">believe / consider / feel / reckon / suspect</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">show</div>
+                    <div class="meaning">demonstrate / reveal / illustrate / prove / indicate</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">change</div>
+                    <div class="meaning">transform / shift / alter / evolve / modify</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">help</div>
+                    <div class="meaning">support / assist / contribute to / enable / benefit</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">cause</div>
+                    <div class="meaning">lead to / result in / trigger / create / bring about</div>
+                </div>
+            </div>
+
+            <h3>Reformulation Signpost Phrases</h3>
+            <div class="vocab-grid">
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">in other words</div>
+                    <div class="meaning">signals a simpler version — "In other words, it's not working"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">basically</div>
+                    <div class="meaning">strips to the core — "Basically, they ran out of money"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">what I mean is</div>
+                    <div class="meaning">clarifies intent — "What I mean is, it's not fair"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">to put it simply</div>
+                    <div class="meaning">announces simplification — "To put it simply, we need more time"</div>
+                </div>
+                <div class="vocab-item" onclick="this.classList.toggle('open')">
+                    <div class="word">think of it like this</div>
+                    <div class="meaning">introduces analogy — "Think of it like this: your brain is a muscle"</div>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <div class="label">Challenge</div>
+                Close all cards. From memory: give two synonyms for "important", two for "change", and three reformulation signpost phrases.
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 4: THE GAME -->
+    <div class="tab-content" id="tab-4">
+        <div class="card">
+            <h2>The Paraphrase Challenge</h2>
+            <p>You'll hear a complex statement. You have <strong>90 seconds</strong> to reformulate it in as many different ways as possible. Aim for at least 3 versions each round.</p>
+
+            <div class="timer-section">
+                <div class="timer-display" id="timer">1:30</div>
+                <div class="timer-controls">
+                    <button class="timer-btn start" onclick="toggleTimer()">Start</button>
+                    <button class="timer-btn reset" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 1</div>
+                <div class="task">Reformulate: "The rapid advancement of artificial intelligence is fundamentally altering employment patterns across multiple sectors."</div>
+                <div class="details">
+                    <p>Try: a synonym swap, a structure change, and a "to put it simply" version.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "basically" or "in other words" + at least one synonym swap + one concrete example</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 2</div>
+                <div class="task">Reformulate: "Maintaining a healthy work-life balance requires conscious effort and boundary-setting."</div>
+                <div class="details">
+                    <p>Try making it personal, then making it concrete, then making it shorter.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "what I mean is" + a positive→negative rewrite + a "think of it like this" example</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 3</div>
+                <div class="task">Reformulate: "The environmental consequences of our consumption habits will disproportionately affect future generations."</div>
+                <div class="details">
+                    <p>Make it something a 12-year-old would understand, then something a CEO would hear in a meeting.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> "to put it simply" + an active→passive change + "you know how...? It's the same idea"</p>
+                </div>
+            </div>
+
+            <div class="scenario-card" onclick="this.classList.toggle('open')">
+                <div class="round-label">Round 4 — Free Reformulation</div>
+                <div class="task">Choose any topic you care about. Explain your opinion, then reformulate your own words 3 different ways — as if each listener is a different person.</div>
+                <div class="details">
+                    <p>Version 1: for a child. Version 2: for a colleague. Version 3: for someone who disagrees with you.</p>
+                    <p style="margin-top: 8px; color: #6c5ce7;"><strong>Must use:</strong> all 4 reformulation strategies from today (synonym swap, structure change, concrete example, level shifting)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 5: WRAP-UP -->
+    <div class="tab-content" id="tab-5">
+        <div class="card">
+            <h2>Recall Zone</h2>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-28: Weighing It Up</div>
+                <div class="question">What's the word for when the positives are greater than the negatives?</div>
+                <div class="recall-answer">
+                    <p><strong>"Outweigh" — "The benefits outweigh the risks"</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">When reformulating an evaluation, you can swap "outweigh" for: "the good parts are bigger than the bad" or "overall, it's worth it."</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-27: Seeing Both Sides</div>
+                <div class="question">What's the difference between "although" and "despite"?</div>
+                <div class="recall-answer">
+                    <p><strong>"Although" + clause: "Although it's risky..." / "Despite" + noun/-ing: "Despite the risk..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">These are reformulations of each other! Same meaning, different grammar. That's exactly what today's lesson is about.</p>
+                </div>
+            </div>
+
+            <div class="recall-card" onclick="this.classList.toggle('open')">
+                <div class="from">From CT-26: Defining the Undefinable</div>
+                <div class="question">How do you define something using a relative clause?</div>
+                <div class="recall-answer">
+                    <p><strong>"It's something that..." / "It's a feeling which..."</strong></p>
+                    <p style="margin-top: 8px; color: #44a08d;">Relative clauses are a reformulation tool: if someone doesn't know the word "ambition", say "it's the feeling that makes you want to achieve big things."</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>What did you learn?</h2>
+
+            <div class="speak-prompt">
+                <div class="label">Final challenge</div>
+                Explain this idea in 4 different ways, using 4 different strategies: "Education should prepare students for real life, not just exams."
+            </div>
+
+            <p style="margin-top: 16px; color: #888; font-style: italic;">The best communicators don't have one way to say something — they have five. Which reformulation strategy feels most natural for you?</p>
+        </div>
+    </div>
+
+    <div class="lesson-nav">
+        <a href="ct_b1_28_advantages_disadvantages.html" class="nav-link back">← CT-28</a>
+        <a href="ct_b1_30_combining_skills.html" class="nav-link next">CT-30 →</a>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + n).classList.add('active');
+        document.querySelectorAll('.tab-btn')[n - 1].classList.add('active');
+    }
+    let timerInterval = null, timeLeft = 90, isRunning = false;
+    function updateDisplay() {
+        const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+        const d = document.getElementById('timer');
+        d.textContent = m + ':' + String(s).padStart(2, '0');
+        d.classList.remove('warning', 'danger');
+        if (timeLeft <= 10) d.classList.add('danger');
+        else if (timeLeft <= 20) d.classList.add('warning');
+    }
+    function toggleTimer() {
+        const btn = document.querySelector('.timer-btn.start');
+        if (isRunning) { clearInterval(timerInterval); btn.textContent = 'Continue'; isRunning = false; }
+        else { timerInterval = setInterval(() => { if (timeLeft > 0) { timeLeft--; updateDisplay(); } else { clearInterval(timerInterval); isRunning = false; btn.textContent = 'Done!'; } }, 1000); btn.textContent = 'Pause'; isRunning = true; }
+    }
+    function resetTimer() { clearInterval(timerInterval); timeLeft = 90; isRunning = false; updateDisplay(); document.querySelector('.timer-btn.start').textContent = 'Start'; }
+</script>
+</body>
+</html>
