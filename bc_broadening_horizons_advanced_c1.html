@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broadening Your Horizons</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+        /* === HEADER === */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 30px;
+            border-radius: 8px;
+        }
+        header h1 { font-size: 2em; margin-bottom: 10px; }
+        header p { font-size: 1.1em; opacity: 0.95; }
+
+        /* === TABS === */
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            border-bottom: 3px solid #667eea;
+        }
+        .tab-button {
+            padding: 12px 20px;
+            border: none;
+            background: white;
+            color: #667eea;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+        .tab-button:hover { background: #f8f9fa; }
+        .tab-button.active {
+            background: #f8f9fa;
+            border-bottom-color: #667eea;
+            color: #764ba2;
+        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+
+        /* === CONTENT BLOCKS === */
+        .content-block {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 5px solid #667eea;
+        }
+        .content-block h2 { color: #764ba2; margin-bottom: 15px; font-size: 1.5em; }
+        .content-block h3 { color: #667eea; margin-top: 20px; margin-bottom: 10px; }
+
+        /* === VOCAB CARDS === */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .vocab-card {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .vocab-card:hover {
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+            transform: translateY(-5px);
+        }
+        .vocab-card .word { display: block; font-weight: 700; font-size: 1.1em; color: #764ba2; }
+        .vocab-card .definition { display: none; font-size: 0.95em; color: #333; }
+        .vocab-card.flipped {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .vocab-card.flipped .word { display: none; }
+        .vocab-card.flipped .definition { display: block; color: white; }
+
+        /* === ANSWER BUTTONS === */
+        .answer-btn {
+            background: #667eea;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+            border: none;
+            font-size: 1em;
+        }
+        .answer-btn:hover { background: #764ba2; }
+        .answer-text {
+            display: none;
+            background: #f8f9fa;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 4px;
+            border-left: 4px solid #667eea;
+            color: #333;
+        }
+        .answer-text.show { display: block; }
+
+        /* === QUESTION BLOCKS === */
+        .question-block {
+            background: white;
+            padding: 20px;
+            border-left: 5px solid #764ba2;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        .question-block h4 { color: #764ba2; margin-bottom: 10px; }
+        .question-block p { margin-bottom: 10px; }
+
+        /* === DISCUSSION BOX === */
+        .discussion-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #764ba2;
+        }
+        .discussion-box p { margin-bottom: 10px; font-style: italic; color: #555; }
+
+        /* === TIMER === */
+        .timer {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .timer.warning {
+            background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+            color: #333;
+        }
+        .timer.danger {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+            animation: pulse 0.5s infinite alternate;
+        }
+        @keyframes pulse { from { opacity: 1; } to { opacity: 0.7; } }
+
+        .timer-btn {
+            padding: 8px 15px;
+            background: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        /* === TEXTAREA === */
+        .textarea-box {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #667eea;
+            border-radius: 4px;
+            font-family: "Segoe UI", sans-serif;
+            font-size: 1em;
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* === EXERCISE === */
+        .exercise-list {
+            background: white;
+            padding: 20px;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .exercise-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .exercise-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .exercise-item strong { color: #764ba2; display: block; margin-bottom: 8px; }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            header h1 { font-size: 1.8em; }
+            .tabs { flex-direction: column; border-bottom: none; }
+            .tab-button {
+                width: 100%;
+                text-align: left;
+                border-bottom: 3px solid transparent;
+                border-left: 5px solid transparent;
+            }
+            .tab-button.active {
+                border-bottom: none;
+                border-left-color: #667eea;
+                background: #f8f9fa;
+            }
+            .vocab-grid { grid-template-columns: 1fr; }
+            .timer { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Broadening Your Horizons</h1>
+            <p>C1 Level &middot; World & Education</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'vocabulary')">Vocabulary</button>
+            <button class="tab-button" onclick="openTab(event, 'discussion')">Discussion</button>
+            <button class="tab-button" onclick="openTab(event, 'practice')">Practice</button>
+            <button class="tab-button" onclick="openTab(event, 'speaking')">Speaking</button>
+        </div>
+
+        <!-- VOCABULARY TAB -->
+        <div id="vocabulary" class="tab-content active">
+            <div class="content-block">
+                <h2>Key Vocabulary</h2>
+                <p>Click each card to reveal the definition.</p>
+                <div class="vocab-grid">
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">transferrable skills</span>
+                        <span class="definition">Abilities that can be used in many different jobs or situations</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">prestigious</span>
+                        <span class="definition">Highly respected and admired; having a good reputation</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">integrate</span>
+                        <span class="definition">To blend in; to become part of a community or group</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">character-building</span>
+                        <span class="definition">An experience that helps develop someone's personality and strength</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">revision techniques</span>
+                        <span class="definition">Methods and strategies used to study and prepare for exams</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">cliché</span>
+                        <span class="definition">A phrase or idea that is overused and lacks originality</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">standardised tests</span>
+                        <span class="definition">Exams designed to measure knowledge in the same way across all test-takers</span>
+                    </div>
+                    <div class="vocab-card" onclick="flipCard(this)">
+                        <span class="word">go off on a tangent</span>
+                        <span class="definition">To move away from the main topic; to start discussing something unrelated</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3>Vocabulary Check</h3>
+                <div class="question-block">
+                    <h4>1. What are transferrable skills?</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">Abilities that you can use across many different jobs or situations, like communication, teamwork, or problem-solving.</div>
+                </div>
+
+                <div class="question-block">
+                    <h4>2. Name three prestigious universities in your country.</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">This depends on your country. Examples might include top national universities that are widely respected for their academic standards and international rankings.</div>
+                </div>
+
+                <div class="question-block">
+                    <h4>3. What challenges might you face when integrating into a different culture?</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">Language barriers, different social norms, food differences, homesickness, making new friends, or adjusting to different educational systems.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCUSSION TAB -->
+        <div id="discussion" class="tab-content">
+            <div class="content-block">
+                <h2>Lead-In Discussion</h2>
+                <p>Prepare your thoughts on these questions before discussing with a partner:</p>
+                <div class="discussion-box">
+                    <p><strong>Have you ever studied abroad?</strong> If so, where? How was your experience?</p>
+                </div>
+                <div class="discussion-box">
+                    <p><strong>Would you like to study abroad?</strong> Why or why not? What are your hopes or concerns?</p>
+                </div>
+                <div class="discussion-box">
+                    <p><strong>What advice would you give a friend</strong> from abroad who is thinking of studying in your country?</p>
+                </div>
+                <div class="discussion-box">
+                    <p><strong>Benefits and drawbacks:</strong> What do you think are the main advantages and disadvantages of studying abroad?</p>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3>Managing a Discussion</h3>
+                <p>These phrases help keep conversations focused and productive. Notice how they guide the flow of discussion:</p>
+
+                <div class="question-block">
+                    <h4>To encourage others to participate:</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">"Any other benefits?" &middot; "What about...?" &middot; "OK, anything else to add?"</div>
+                </div>
+
+                <div class="question-block">
+                    <h4>To keep the conversation focused:</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">"We're going off on a tangent a bit." &middot; "We're getting a bit side-tracked again."</div>
+                </div>
+
+                <div class="question-block">
+                    <h4>To move the discussion forward:</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">"Let's move on." &middot; "OK, let's summarise."</div>
+                </div>
+
+                <div class="question-block">
+                    <h4>To give someone a role:</h4>
+                    <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                    <div class="answer-text">"Are you happy to take notes?"</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRACTICE TAB -->
+        <div id="practice" class="tab-content">
+            <div class="content-block">
+                <h2>Discussion Management Practice</h2>
+                <p>Read these situations. What phrase would you use to manage each discussion?</p>
+
+                <div class="exercise-list">
+                    <div class="exercise-item">
+                        <strong>1. Someone is describing their own experiences eating at restaurants in Japan.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "We're going off on a tangent a bit." or "Let's move on back to our topic about..."</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>2. Your group needs to record ideas during a discussion.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "Are you happy to take notes?" (assigning a role)</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>3. One group member hasn't shared many ideas.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "What about your thoughts on this?" or "Any other benefits?" (encouraging participation)</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>4. Your group has been talking about the same point for too long.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "Let's move on." or "OK, let's summarise what we've said so far."</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>5. You want to remind everyone about the main points discussed.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "OK, let's summarise." (to recap and organize ideas)</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>6. You think it's important to discuss the cost of living in other countries.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "What about the cost of living?" (asking to explore a new angle)</div>
+                    </div>
+
+                    <div class="exercise-item">
+                        <strong>7. You're not sure if people have finished sharing their ideas.</strong>
+                        <div class="answer-btn" onclick="this.nextElementSibling.classList.toggle('show'); this.textContent = this.nextElementSibling.classList.contains('show') ? 'Hide Answer' : 'Show Answer';">Show Answer</div>
+                        <div class="answer-text">Use: "OK, anything else to add?" or "Any other points?"</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3>Grammar & Language Focus</h3>
+                <p>In discussions about education, you often need to discuss benefits and challenges. Practice these structures:</p>
+                <div class="question-block">
+                    <h4>One benefit of studying abroad is...</h4>
+                    <p>Example: One benefit of studying abroad is gaining independence and new perspectives.</p>
+                </div>
+                <div class="question-block">
+                    <h4>A challenge you might face is...</h4>
+                    <p>Example: A challenge you might face is adapting to a different educational system.</p>
+                </div>
+                <div class="question-block">
+                    <h4>While it's true that..., I also think...</h4>
+                    <p>Example: While it's true that studying abroad is expensive, I also think the experience is invaluable.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SPEAKING TAB -->
+        <div id="speaking" class="tab-content">
+            <div class="content-block">
+                <h2>Speaking Task: Group Discussion</h2>
+                <p>You'll participate in a discussion about one of these topics. Choose the one that interests you most, or let your teacher assign you a group.</p>
+            </div>
+
+            <div class="content-block">
+                <h3>Discussion Topics</h3>
+                <div class="discussion-box">
+                    <p><strong>Topic 1: Multinational University Groups</strong></p>
+                    <p>What are the pros and cons of studying in a multinational group at places like Kaplan, International House, or British Council programs? Think about: diversity, support systems, quality of teaching, cost.</p>
+                </div>
+
+                <div class="discussion-box">
+                    <p><strong>Topic 2: Studying Subjects in English</strong></p>
+                    <p>What are the benefits and drawbacks of studying subjects in English (rather than your native language)? Consider: language development, understanding of content, career opportunities, challenge level.</p>
+                </div>
+
+                <div class="discussion-box">
+                    <p><strong>Topic 3: Foreign Degree and Local Employment</strong></p>
+                    <p>What are the pros and cons of a foreign degree for getting a job in your home country? Think about: credential recognition, language skills, international experience, local job market expectations.</p>
+                </div>
+            </div>
+
+            <div class="content-block">
+                <h3>Before You Discuss</h3>
+                <p>Take 5-10 minutes to note down your ideas:</p>
+                <textarea class="textarea-box" placeholder="Write your main points here. Include 2-3 arguments for your topic."></textarea>
+            </div>
+
+            <div class="timer">
+                <span>Time remaining: <strong><span id="timer-display">10:00</span></strong></span>
+                <button class="timer-btn" onclick="startTimer()">Start Timer</button>
+            </div>
+
+            <div class="content-block">
+                <h3>Discussion Guide</h3>
+                <p>Remember to:</p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Share your prepared points clearly</li>
+                    <li>Listen to what others say and respond to their ideas</li>
+                    <li>Use discussion management phrases to keep on track</li>
+                    <li>Encourage others to contribute</li>
+                    <li>Summarize the main points at the end</li>
+                </ul>
+            </div>
+
+            <div class="content-block">
+                <h3>After the Discussion</h3>
+                <p>Be ready to answer these reflection questions:</p>
+                <div class="discussion-box">
+                    <p>What new perspective did you hear from someone else in your group?</p>
+                </div>
+                <div class="discussion-box">
+                    <p>Did the discussion change your mind about any aspect of the topic?</p>
+                </div>
+                <div class="discussion-box">
+                    <p>Which discussion management phrase was most useful?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // === TAB SWITCHING ===
+        function openTab(evt, tabName) {
+            document.querySelectorAll(".tab-content").forEach(t => t.classList.remove("active"));
+            document.querySelectorAll(".tab-button").forEach(b => b.classList.remove("active"));
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        // === VOCAB CARD FLIP ===
+        function flipCard(el) {
+            el.classList.toggle("flipped");
+        }
+
+        // === TIMER (click-to-start ONLY) ===
+        let timerInterval = null;
+        let timeRemaining = 600; // C1 = 600 seconds (10 minutes)
+
+        function startTimer() {
+            if (timerInterval) return;
+            timerInterval = setInterval(function() {
+                timeRemaining--;
+                const minutes = Math.floor(timeRemaining / 60);
+                const seconds = timeRemaining % 60;
+                document.getElementById("timer-display").textContent =
+                    minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+
+                const timerEl = document.querySelector(".timer");
+                if (timeRemaining <= 10) {
+                    timerEl.classList.add("danger");
+                    timerEl.classList.remove("warning");
+                } else if (timeRemaining <= 60) {
+                    timerEl.classList.add("warning");
+                    timerEl.classList.remove("danger");
+                } else {
+                    timerEl.classList.remove("warning", "danger");
+                }
+
+                if (timeRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    timerInterval = null;
+                    document.getElementById("timer-display").textContent = "Time's up!";
+                }
+            }, 1000);
+        }
+
+        function resetTimer() {
+            clearInterval(timerInterval);
+            timerInterval = null;
+            timeRemaining = 600;
+            document.getElementById("timer-display").textContent = "10:00";
+            document.querySelector(".timer").classList.remove("warning", "danger");
+        }
+    </script>
+</body>
+</html>
