@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="series" content="Think Inside the Box">
+<title>The Rule of the Vital Few · A2/B1</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background-color: #f7fbfa; color: #2a2a3a; line-height: 1.6; }
+.container { max-width: 920px; margin: 0 auto; padding: 20px; }
+header { background: linear-gradient(135deg, #0e7490 0%, #0f766e 100%); color: white; padding: 40px 26px; text-align: center; margin-bottom: 18px; border-radius: 12px; box-shadow: 0 8px 24px rgba(14,116,144,0.18); }
+header .tag { display: inline-block; padding: 5px 14px; background: rgba(255,255,255,0.18); border-radius: 14px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px; margin-bottom: 10px; }
+header h1 { font-size: 2.1rem; line-height: 1.25; margin-bottom: 6px; }
+header p { font-size: 1.02rem; opacity: 0.92; }
+.crosslink { text-align:center; margin: 0 0 18px; font-size:0.9rem; color:#115e59; }
+.crosslink a { color:#0f766e; font-weight:600; }
+.tab-nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 22px; }
+.tab-btn { padding: 10px 18px; border: 1px solid #d0d0e0; background: white; color: #555; border-radius: 22px; cursor: pointer; font-size: 0.92rem; font-weight: 500; transition: all 0.2s; }
+.tab-btn:hover { background: #eef7f6; color: #333; }
+.tab-btn.active { background: linear-gradient(135deg, #0e7490, #0f766e); color: white; border-color: transparent; }
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fade 0.3s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.card { background: white; border: 1px solid #e0e0ee; border-radius: 12px; padding: 26px 28px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+.card h2 { color: #115e59; margin-bottom: 14px; font-size: 1.5rem; }
+.card h3 { color: #0f766e; margin: 18px 0 10px; font-size: 1.15rem; }
+.card p { margin-bottom: 12px; color: #3a3a4a; }
+.intention { background: #e2f4f1; border-left: 4px solid #0f766e; border-radius: 0 8px 8px 0; padding: 12px 18px; margin-bottom: 16px; color: #134e4a; font-size: 0.98rem; }
+.intention strong { color: #115e59; }
+.story-chunk { background: #f1f9f8; border-left: 4px solid #0f766e; padding: 18px 22px; border-radius: 0 10px 10px 0; margin: 16px 0; font-size: 1.02rem; line-height: 1.78; }
+.story-chunk p { margin-bottom: 12px; }
+.story-chunk p:last-child { margin-bottom: 0; }
+.discuss { background: #fff8e8; border: 1px dashed #d4a843; border-radius: 10px; padding: 14px 18px; margin: 16px 0; }
+.discuss strong { color: #a07020; }
+.discuss ul { margin: 8px 0 0 22px; color: #5a3a20; }
+.guess-item { background: #f1f9f8; border: 1px solid #c5e6e1; border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+.guess-item .sent { font-size: 1.02rem; color: #3a3a4a; }
+.guess-item .sent b { color: #115e59; }
+.reveal-btn { background: #e2f4f1; border: 1px solid #99d5cc; color: #115e59; padding: 6px 14px; border-radius: 16px; cursor: pointer; font-size: 0.85rem; margin-top: 10px; }
+.reveal-btn:hover { background: #cdeae5; }
+.meaning { display: none; margin-top: 10px; padding: 10px 14px; background: #f0f8f0; border-radius: 8px; color:#2a4a2a; }
+.meaning.show { display: block; }
+.meaning b { color: #4a7c4a; }
+.check { margin: 12px 0; }
+.check .q { font-weight: 600; color: #2a2a3a; margin-bottom: 6px; }
+.check p { margin-bottom: 6px; color:#3a3a4a; }
+.gap-fill { margin: 14px 0; }
+.gap-fill p { margin-bottom: 10px; }
+.gap-fill input { border: none; border-bottom: 2px solid #7cc4bb; background: transparent; padding: 2px 6px; font: inherit; color: #115e59; font-weight: 600; width: 130px; outline: none; }
+.gap-fill input:focus { border-bottom-color: #0f766e; }
+.answers { display:none; margin-top:10px; padding:12px 16px; background:#f0f8f0; border-radius:8px; }
+.answers.show { display:block; }
+.answers p { margin-bottom:6px; }
+.answers strong { color:#4a7c4a; }
+.timer { background: linear-gradient(135deg, #0e7490 0%, #0f766e 100%); color: white; padding: 14px 22px; border-radius: 10px; margin: 18px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-weight: 700; }
+.timer.warning { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); color: #333; }
+.timer.danger { background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); color: white; animation: pulse 0.5s infinite alternate; }
+@keyframes pulse { from { opacity: 1; } to { opacity: 0.7; } }
+.timer-display { font-variant-numeric: tabular-nums; font-size: 1.2rem; }
+.timer-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.timer-btn { background: white; color: #115e59; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.9rem; }
+.timer-btn.secondary { background: rgba(255,255,255,0.2); color: white; border: 1px solid white; }
+.duration-btn { padding: 6px 12px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.4); border-radius: 6px; cursor: pointer; color: white; font-weight: 600; font-size: 0.85rem; }
+.duration-btn.active { background: white; color: #115e59; }
+.speak-prompt { background: linear-gradient(135deg, #eaf6f4 0%, #e3f2ef 100%); padding: 18px 22px; border-radius: 8px; border-left: 4px solid #0f766e; margin: 18px 0; }
+.speak-prompt .speak-label { font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: #115e59; font-weight: 700; margin-bottom: 10px; display: block; }
+.speak-prompt p { margin-bottom: 10px; color: #1f3d3a; }
+.speak-prompt p:last-child { margin-bottom: 0; }
+.final-discussion { background: white; border: 1px solid #c5e6e1; border-left: 4px solid #0f766e; border-radius: 8px; padding: 22px 26px; margin: 22px 0 0; }
+.final-discussion h3 { color: #115e59; margin-bottom: 12px; }
+.final-discussion ol { margin-left: 22px; line-height: 1.85; color: #3a3a4a; }
+.final-discussion li { margin-bottom: 10px; }
+.note { background:#f5fbfa; border:1px solid #cfe7e3; border-radius:10px; padding:14px 18px; margin:14px 0; font-size:0.94rem; color:#3a3a4a; }
+.note strong { color:#115e59; }
+footer { text-align: center; color: #888; font-size: 0.86rem; margin: 30px 0 12px; }
+
+.diagram { text-align:center; margin: 10px 0 18px; }
+.diagram svg { max-width: 100%; height: auto; }
+.steps { margin: 6px 0 14px 22px; color:#3a3a4a; }
+.steps li { margin-bottom: 8px; }
+.sort-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 14px; background:#f1f9f8; border:1px solid #c5e6e1; border-radius:10px; padding:10px 14px; margin:8px 0; }
+.sort-row .txt { flex: 1 1 320px; color:#2a3a3a; }
+.sort-row select { font: inherit; padding:5px 8px; border:1px solid #99d5cc; border-radius:8px; background:white; color:#115e59; min-width: 190px; }
+.sort-row .mark { width: 22px; font-weight:700; text-align:center; }
+.sort-row.ok { border-color:#6fbf73; background:#eef8ee; }
+.sort-row.bad { border-color:#e0a0a0; background:#fbf0f0; }
+.check-btn { background: linear-gradient(135deg, #0e7490, #0f766e); color:white; border:none; padding:8px 16px; border-radius:16px; cursor:pointer; font-size:0.88rem; font-weight:600; margin: 10px 8px 0 0; }
+.score { font-weight:700; color:#115e59; margin-left:6px; }
+.cousins { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:12px; margin: 10px 0; }
+.cousin { background:#f5fbfa; border:1px solid #cfe7e3; border-radius:10px; padding:12px 14px; font-size:0.93rem; color:#3a3a4a; }
+.cousin b { color:#115e59; display:block; margin-bottom:3px; }
+.cousin a { color:#0f766e; font-weight:600; }
+.series-strip { text-align:center; font-size:0.86rem; margin: 0 0 16px; color:#5a6a6a; }
+.series-strip a { color:#0f766e; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <span class="tag">THINK INSIDE THE BOX · TOOL 06 · A2/B1 · 50 min</span>
+        <h1>The Rule of the Vital Few</h1>
+        <p>An Italian man looked at who owned the land in his country. He found a strange pattern — and today people call it the 80/20 rule.</p>
+    </header>
+
+    <p class="series-strip"><a href="think_inside_the_box_dashboard.html">All the tools</a></p>
+
+    <p class="crosslink">Harder version: <a href="tib_pareto_b2.html">read this lesson at B2 level &rarr;</a></p>
+
+
+
+    <nav class="tab-nav">
+        <button class="tab-btn active" onclick="showTab(0)">Key Words</button>
+        <button class="tab-btn" onclick="showTab(1)">The Story</button>
+        <button class="tab-btn" onclick="showTab(2)">The Tool</button>
+        <button class="tab-btn" onclick="showTab(3)">Grammar — most, a few, a lot of</button>
+        <button class="tab-btn" onclick="showTab(4)">Speak</button>
+    </nav>
+
+    <!-- TAB 0: KEY WORDS -->
+    <div class="tab-content active">
+        <div class="card">
+            <div class="intention"><strong>Today:</strong> you'll learn where the 80/20 rule comes from, use it on a real problem, and practise <em>most, a few, a lot of</em> and other words for quantity.</div>
+            <div class="discuss">
+                <strong>Before we start — talk these through:</strong>
+                <ul>
+                    <li>Do you wear all your clothes, or only a few favourites?</li>
+                    <li>How many apps on your phone do you really use?</li>
+                    <li>Which part of your week is the most useful?</li>
+                </ul>
+            </div>
+
+            <h2>The vocabulary of this story</h2>
+            <p>Ten items. Say your answer <strong>out loud before you reveal it</strong>.</p>
+
+            <h3>A · What does the word mean? Guess from the sentence</h3>
+            <p>Read the sentence. Say what the word in bold means. Then check.</p>
+            <div class="guess-item">
+                <div class="sent">The game was not equal: one team scored nine goals and the other scored none. The result was very <b>uneven</b>.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>uneven</b> — not the same on both sides; not equal.</div>
+            </div>
+            <div class="guess-item">
+                <div class="sent">Only a <b>few</b> people came to the meeting — five or six.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>a few</b> — a small number.</div>
+            </div>
+            <div class="guess-item">
+                <div class="sent">The shop checks every phone for <b>problems</b> before it sells it.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>problem</b> — something that is wrong or not working.</div>
+            </div>
+            <div class="guess-item">
+                <div class="sent">Water and sleep are <b>necessary</b> for life.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>necessary</b> — you must have it.</div>
+            </div>
+            <h3>B · Which word is it?</h3>
+            <p>The words are: <strong>rich · complaint · owner</strong>. Read the meaning and say the word.</p>
+            <div class="guess-item">
+                <div class="sent">(noun) When a customer says that something is wrong.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>complaint</b> — “The café had ten <b>complaints</b> about slow service.”</div>
+            </div>
+            <div class="guess-item">
+                <div class="sent">(noun) The person who has something — a house, a shop, a car.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>owner</b> — “The <b>owner</b> of the restaurant is very friendly.”</div>
+            </div>
+            <div class="guess-item">
+                <div class="sent">(adjective) Having a lot of money.</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>rich</b> — “A small number of families were very <b>rich</b>.”</div>
+            </div>
+            <h3>C · One word for all three</h3>
+            <p>One word fits all three phrases. Say the word.</p>
+            <div class="guess-item">
+                <div class="sent">___ of my time &nbsp;·&nbsp; ___ people agree &nbsp;·&nbsp; ___ of the money</div>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal</button>
+                <div class="meaning"><b>most</b> — nearly all; the biggest part.</div>
+            </div>
+
+            <h3>Now use them — out loud</h3>
+            <div class="discuss">
+                <strong>Before we read:</strong>
+                <ul>
+                    <li>Which <strong>few</strong> things give you <strong>most</strong> of your free time?</li>
+                    <li>Have you ever made a <strong>complaint</strong> in a shop or a restaurant?</li>
+                    <li>Is your country's money spread evenly, or is it <strong>uneven</strong>?</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 1: THE STORY -->
+    <div class="tab-content">
+        <div class="card">
+            <h2>The story, in three parts</h2>
+            <p>Read each part. After it, answer the quick check from memory, then discuss one question.</p>
+
+            <h3>Part 1 — The man who counted</h3>
+            <div class="story-chunk">
+                <p>Vilfredo Pareto was born in Paris in 1848. His father was Italian, his mother was French. First he was an engineer: he worked with trains and with metal. He was clever, and he loved to argue about politics.</p>
+                <p>Then, when he was about forty-five, he changed his job completely. He became an economist — a person who studies money — at a university in Switzerland.</p>
+                <p>At that time, people argued a lot about money: who has it, and who should have it. Pareto did something different. He did not argue. He collected numbers about land and money in different countries.</p>
+            </div>
+            <div class="check">
+                <div class="q">Quick check — from memory, then reveal:</div>
+                <p>1. What was Pareto's first job?</p>
+                <p>2. What did he become later?</p>
+                <p>3. What did he do that was different?</p>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal answers</button>
+                <div class="answers">
+                    <p><strong>1.</strong> He was an engineer (trains and metal).</p>
+                    <p><strong>2.</strong> An economist — a person who studies money.</p>
+                    <p><strong>3.</strong> He collected real numbers instead of only arguing.</p>
+                </div>
+            </div>
+            <div class="discuss">
+                <strong>Discuss:</strong>
+                <ul><li>Is it better to argue with opinions or with numbers? Why?</li></ul>
+            </div>
+
+            <h3>Part 2 — A strange pattern</h3>
+            <div class="story-chunk">
+                <p>The numbers surprised him. In country after country, the picture was the same and very uneven: a small number of people owned most of the land and most of the money.</p>
+                <p>The famous version of the story says this: in Italy, 20% of the people owned 80% of the land.</p>
+                <p>Many books add a nice story about his garden: 20% of his pea plants gave him 80% of the peas. It is a lovely story, but there is no good evidence for it. It is probably not true.</p>
+                <p>Pareto wrote about money. He died in 1923, long before anybody said the words “the 80/20 rule”.</p>
+            </div>
+            <div class="check">
+                <div class="q">Quick check — from memory, then reveal:</div>
+                <p>1. What pattern did Pareto find?</p>
+                <p>2. What is the famous version of the story?</p>
+                <p>3. Is the garden story true?</p>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal answers</button>
+                <div class="answers">
+                    <p><strong>1.</strong> A small number of people had most of the land and money.</p>
+                    <p><strong>2.</strong> In Italy, 20% of people owned 80% of the land.</p>
+                    <p><strong>3.</strong> Probably not — there is no good evidence.</p>
+                </div>
+            </div>
+            <div class="discuss">
+                <strong>Discuss:</strong>
+                <ul><li>Why do people like the garden story so much?</li></ul>
+            </div>
+
+            <h3>Part 3 — The few that matter</h3>
+            <div class="story-chunk">
+                <p>Fifty years later, an American engineer called Joseph Juran worked in a big factory. His job was to check products for problems.</p>
+                <p>He noticed something. The problems were uneven too. A few causes made most of the problems. If the factory fixed those few causes first, most of the problems disappeared.</p>
+                <p>Juran needed a name for this idea. He remembered Pareto's numbers, and he called it the Pareto principle: <em>the vital few and the useful many</em>. Later, he said honestly that Pareto had never said this about everything — he had only written about money.</p>
+                <p>Today people use the rule everywhere: in shops, in sport, in schools. But remember: it is a helpful guide, not a law. Sometimes it is 70/30, sometimes 90/10.</p>
+            </div>
+            <div class="check">
+                <div class="q">Quick check — from memory, then reveal:</div>
+                <p>1. What did Juran notice in the factory?</p>
+                <p>2. What name did he give the idea?</p>
+                <p>3. Is it always exactly 80/20?</p>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal answers</button>
+                <div class="answers">
+                    <p><strong>1.</strong> A few causes made most of the problems.</p>
+                    <p><strong>2.</strong> The Pareto principle — “the vital few and the useful many”.</p>
+                    <p><strong>3.</strong> No. Sometimes it is 70/30 or 90/10.</p>
+                </div>
+            </div>
+            <div class="discuss">
+                <strong>Discuss:</strong>
+                <ul><li>Where do you see this pattern in your life?</li></ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 2: THE TOOL -->
+    <div class="tab-content">
+        <div class="card">
+            <h2>How the tool works</h2>
+            <p>Put your problems in order, from big to small. The bars show how many. The red line adds them up. The first few bars are usually most of the problem — the <strong>vital few</strong>.</p>
+            <div class="diagram"><svg viewBox="0 0 640 320" width="640" xmlns="http://www.w3.org/2000/svg" role="img"><rect x="56.0" y="50.0" width="81.3" height="200.0" rx="4" fill="#d4eeea" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="96.66666666666666" y="40.0">50</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="96.66666666666666" y="274.0">Slow service</tspan></text><rect x="149.3" y="130.0" width="81.3" height="120.0" rx="4" fill="#d4eeea" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="189.99999999999997" y="120.0">30</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="189.99999999999997" y="274.0">Cold food</tspan></text><rect x="242.7" y="222.0" width="81.3" height="28.0" rx="4" fill="#eef2f1" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="283.3333333333333" y="212.0">7</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="283.3333333333333" y="274.0">Noise</tspan></text><rect x="336.0" y="230.0" width="81.3" height="20.0" rx="4" fill="#eef2f1" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="376.6666666666667" y="220.0">5</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="376.6666666666667" y="274.0">Prices</tspan></text><rect x="429.3" y="234.0" width="81.3" height="16.0" rx="4" fill="#eef2f1" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="470.0" y="224.0">4</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="470.0" y="274.0">Wi-Fi</tspan></text><rect x="522.7" y="234.0" width="81.3" height="16.0" rx="4" fill="#eef2f1" stroke="#0f766e"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="563.3333333333333" y="224.0">4</tspan></text><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#1f3d3a" text-anchor="middle" dominant-baseline="middle"><tspan x="563.3333333333333" y="274.0">Parking</tspan></text><polyline points="96.7,150.0 190.0,90.0 283.3,76.0 376.7,66.0 470.0,58.0 563.3,50.0" fill="none" stroke="#c0504d" stroke-width="2.5"/><line x1="50" y1="90.0" x2="620" y2="90.0" stroke="#c0504d" stroke-dasharray="6 5"/><text font-family="Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#c0504d" text-anchor="end" dominant-baseline="middle"><tspan x="616" y="80.0">80% line</tspan></text><line x1="50" y1="250" x2="620" y2="250" stroke="#1f3d3a" stroke-width="2"/><text font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#0f766e" text-anchor="middle" dominant-baseline="middle"><tspan x="320.0" y="16.0">100 complaints at a small café</tspan></text></svg></div>
+            <h3>Using it, step by step</h3>
+            <ol class="steps">
+                <li>Count something real: problems, complaints, hours, money.</li>
+                <li>Put the causes <strong>in order</strong>: the biggest first.</li>
+                <li>Add the numbers until you have about 80 out of 100.</li>
+                <li>Fix those first. Then count again — the picture will be different.</li>
+            </ol>
+
+            <h3>Try it yourself</h3>
+            <p>A small shop had <strong>200 returns</strong> (people bringing things back) last month. Which causes are the <em>vital few</em> — the big ones — and which are the <em>small many</em>?</p>
+            <div id="sort1">
+                <div class="sort-row" data-answer="Vital few">
+                    <span class="txt">1. Wrong size — 110 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <div class="sort-row" data-answer="Small many">
+                    <span class="txt">2. The customer changed their mind — 12 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <div class="sort-row" data-answer="Small many">
+                    <span class="txt">3. Broken in the post — 16 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <div class="sort-row" data-answer="Vital few">
+                    <span class="txt">4. The colour was different on the website — 50 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <div class="sort-row" data-answer="Small many">
+                    <span class="txt">5. It arrived late — 10 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <div class="sort-row" data-answer="Small many">
+                    <span class="txt">6. Bad quality — 2 returns</span>
+                    <select><option value="">choose…</option><option value="Vital few">Vital few</option><option value="Small many">Small many</option></select>
+                    <span class="mark"></span>
+                </div>
+                <button class="check-btn" onclick="checkSort('sort1')">Check my answers</button><span class="score"></span>
+                <br><button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show the reasons</button>
+                <div class="answers">
+                    <p><strong>1. Vital few</strong> — more than half of everything.</p>
+                    <p><strong>2. Small many</strong> — only 12 of 200.</p>
+                    <p><strong>3. Small many</strong> — 16 of 200 — not in the top two.</p>
+                    <p><strong>4. Vital few</strong> — 50 + 110 = 160 of 200 = 80%.</p>
+                    <p><strong>5. Small many</strong> — 10 of 200.</p>
+                    <p><strong>6. Small many</strong> — only 2 — but if it is dangerous, fix it anyway!</p>
+                </div>
+            </div>
+
+            <h3>Where the tool breaks</h3>
+            <div class="note">
+                <p><strong>It is not a law.</strong> Don't push your numbers into 80/20.</p>
+                <p><strong>Small can be serious.</strong> One dangerous problem is more important than a hundred small ones.</p>
+                <p><strong>Be careful with people.</strong> “Most of our money comes from a few customers” can mean a shop stops caring about everybody else.</p>
+            </div>
+            <div class="discuss">
+                <strong>Talk it through:</strong>
+                <ul>
+                    <li>What are the “vital few” in your work or your studies?</li>
+                    <li>When is this rule a bad idea?</li>
+                </ul>
+            </div>
+
+            <h3>Its cousins</h3>
+            <div class="cousins">
+                <div class="cousin"><b>The Eisenhower Matrix</b>Four boxes for choosing what to do first. <a href="tib_eisenhower_a2b1.html">Open the lesson &rarr;</a></div>
+                <div class="cousin"><b>The Fishbone Diagram</b>When you know the big problem, this finds the causes. <a href="tib_fishbone_b2.html">Open the lesson &rarr;</a></div>
+                <div class="cousin"><b>The Five Whys</b>Ask “why?” five times to find the real cause.</div>
+                <div class="cousin"><b>The Bell Curve</b>A different shape: most things in the middle.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: GRAMMAR -->
+    <div class="tab-content">
+        <div class="card">
+            <h2>Grammar — most, a few, a lot of</h2>
+            <p>This rule is about <em>how many</em> and <em>how much</em>. These are the words you need.</p>
+            <div class="note">
+                <strong>Countable things</strong> (chairs, people, problems): a few, many, a lot of, most.<br>“<strong>A few</strong> customers complained.” &nbsp;“<strong>Most</strong> people agree.”
+            </div>
+            <div class="note">
+                <strong>Uncountable things</strong> (water, money, time, information): a little, much, a lot of, most.<br>“I have <strong>a little</strong> time.” &nbsp;“<strong>Most</strong> of the money went on rent.”
+            </div>
+            <div class="note">
+                <strong>a few</strong> = some (it's OK). &nbsp;<strong>few</strong> = not many (it's a problem).<br>“I have <strong>a few</strong> friends here.” 🙂 &nbsp;“I have <strong>few</strong> friends here.” 🙁
+            </div>
+            <div class="note">
+                <strong>most</strong> or <strong>most of</strong>?<br>General: “<strong>Most</strong> students have a phone.” &nbsp;This group: “<strong>Most of the</strong> students in my class have a phone.”
+            </div>
+            <div class="note">
+                <strong>Careful:</strong> use <em>much</em> mainly in questions and negatives. “I don't have <strong>much</strong> time.” &nbsp;“Do you drink <strong>much</strong> coffee?”
+            </div>
+
+            <h3>1. Choose the right word</h3>
+            <p>Write <em>a few, a little, most, many</em> or <em>much</em>.</p>
+            <div class="gap-fill">
+                <p>1. <input type="text" placeholder="..."> of the complaints were about slow service — about eighty per cent.</p>
+                <p>2. There is only <input type="text" placeholder="..."> milk left. We need to buy some.</p>
+                <p>3. I don't have <input type="text" placeholder="..."> time today. Can we meet tomorrow?</p>
+                <p>4. Only <input type="text" placeholder="..."> people came — about five.</p>
+                <p>5. How <input type="text" placeholder="..."> students are there in your class?</p>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal answers</button>
+                <div class="answers">
+                    <p>1. <strong>Most</strong></p>
+                    <p>2. <strong>a little</strong></p>
+                    <p>3. <strong>much</strong></p>
+                    <p>4. <strong>a few</strong></p>
+                    <p>5. <strong>many</strong></p>
+                </div>
+            </div>
+
+            <h3>2. Read the café chart</h3>
+            <p>Look at the café chart in <em>The Tool</em> tab. Complete the sentences.</p>
+            <div class="gap-fill">
+                <p>1. <input type="text" placeholder="..."> of the complaints (50 of 100) were about slow service.</p>
+                <p>2. Only <input type="text" placeholder="..."> complaints were about parking — four.</p>
+                <p>3. Two problems together made <input type="text" placeholder="..."> of the complaints.</p>
+                <p>4. There were not <input type="text" placeholder="..."> complaints about Wi-Fi.</p>
+                <button class="reveal-btn" onclick="this.nextElementSibling.classList.toggle('show')">Reveal answers</button>
+                <div class="answers">
+                    <p>1. <strong>Half</strong></p>
+                    <p>2. <strong>a few</strong></p>
+                    <p>3. <strong>most</strong></p>
+                    <p>4. <strong>many</strong></p>
+                </div>
+            </div>
+            <p style="margin-top:14px; color:#666; font-style:italic;">Now describe your week: what takes <em>most</em> of your time, and what takes only <em>a little</em>?</p>
+        </div>
+    </div>
+
+    <!-- TAB 4: SPEAK -->
+    <div class="tab-content">
+        <div class="card">
+            <h2>Speak</h2>
+            <p>Now use the rule in your life. Choose a task and speak. You can start the timer.</p>
+
+            <div class="note">
+                <strong>Useful language:</strong> “Most of my …” · “Only a few …” · “I spend a lot of time on …” · “I don't have much …”
+            </div>
+
+            <div class="timer">
+                <span>Time remaining: <strong><span id="timer-display">4:00</span></strong></span>
+                <div class="timer-controls">
+                    <button class="duration-btn" onclick="setDuration(this, 3)">3 min</button>
+                    <button class="duration-btn active" onclick="setDuration(this, 4)">4 min</button>
+                    <button class="duration-btn" onclick="setDuration(this, 5)">5 min</button>
+                    <button class="timer-btn" onclick="startTimer()">Start</button>
+                    <button class="timer-btn secondary" onclick="resetTimer()">Reset</button>
+                </div>
+            </div>
+
+            <div class="speak-prompt">
+                <span class="speak-label">Task 1 — Your vital few</span>
+                <p>Which few things give you most of your results at work or in study?</p>
+            </div>
+
+            <div class="speak-prompt">
+                <span class="speak-label">Task 2 — Your problems</span>
+                <p>Think of something that often goes wrong for you. What causes most of it?</p>
+            </div>
+
+            <div class="speak-prompt">
+                <span class="speak-label">Task 3 — Your things</span>
+                <p>Look around your home. Which few things do you use every day? Which do you never use?</p>
+            </div>
+
+            <div class="final-discussion">
+                <h3>To finish — the harder questions</h3>
+                <ol>
+                    <li>If a few friends give you most of your happy times, what does that tell you?</li>
+                    <li>Should a shop give more time to its best customers? Is that fair?</li>
+                    <li>Can a simple rule be useful even when it is not exactly true?</li>
+                    <li><strong>From memory:</strong> make four sentences with <em>most, a few, a lot of</em> and <em>not much</em>.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Think Inside the Box · The Rule of the Vital Few · A2/B1 · Malcolm Hyndman
+    </footer>
+</div>
+
+<script>
+function showTab(i) {
+    document.querySelectorAll('.tab-btn').forEach((b, j) => b.classList.toggle('active', i === j));
+    document.querySelectorAll('.tab-content').forEach((c, j) => c.classList.toggle('active', i === j));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+let timerInterval = null;
+let timeRemaining = 240;
+let currentDuration = 240;
+function setDuration(btn, minutes) {
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    document.querySelectorAll('.duration-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentDuration = minutes * 60;
+    timeRemaining = currentDuration;
+    updateDisplay();
+    document.querySelector('.timer').classList.remove('warning', 'danger');
+}
+function updateDisplay() {
+    const m = Math.floor(timeRemaining / 60);
+    const s = timeRemaining % 60;
+    document.getElementById('timer-display').textContent = m + ':' + (s < 10 ? '0' : '') + s;
+}
+function resetTimer() {
+    if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+    timeRemaining = currentDuration;
+    updateDisplay();
+    document.querySelector('.timer').classList.remove('warning', 'danger');
+}
+function startTimer() {
+    if (timerInterval) return;
+    timerInterval = setInterval(() => {
+        timeRemaining--;
+        updateDisplay();
+        const t = document.querySelector('.timer');
+        if (timeRemaining <= 10) { t.classList.add('danger'); t.classList.remove('warning'); }
+        else if (timeRemaining <= 30) { t.classList.add('warning'); t.classList.remove('danger'); }
+        else { t.classList.remove('warning', 'danger'); }
+        if (timeRemaining <= 0) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+            document.getElementById('timer-display').textContent = 'Time is up';
+        }
+    }, 1000);
+}
+
+function checkSort(id) {
+    const box = document.getElementById(id);
+    let right = 0, total = 0;
+    box.querySelectorAll('.sort-row').forEach(r => {
+        const sel = r.querySelector('select');
+        total++;
+        r.classList.remove('ok', 'bad');
+        const mark = r.querySelector('.mark');
+        if (!sel.value) { mark.textContent = ''; return; }
+        if (sel.value === r.dataset.answer) { right++; r.classList.add('ok'); mark.textContent = '\u2713'; }
+        else { r.classList.add('bad'); mark.textContent = '\u2717'; }
+    });
+    box.querySelector('.score').textContent = right + ' / ' + total;
+}
+</script>
+</body>
+</html>
