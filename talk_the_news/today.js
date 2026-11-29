@@ -18278,6 +18278,1050 @@ window.NEWS = {
      "Some people argue that space should be treated as a global common resource, like the oceans. How far do you agree, and what problems would this idea create in practice?"
     ]
    }
+  },
+  {
+   "id": "altria-imperial-brands-takeover",
+   "order": 92,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "Business (CEO level)",
+   "title": {
+    "low": "American tobacco company wants to buy British rival",
+    "high": "Altria pursues Imperial Brands in potential £26bn takeover"
+   },
+   "teaser": {
+    "low": "A US cigarette maker may buy a big British tobacco company.",
+    "high": "Altria's approach for Imperial Brands adds to a wave of foreign takeovers of major UK firms."
+   },
+   "why": "Whether foreign companies buying British firms is good or bad for the UK economy and workers.",
+   "exam": "To what extent should governments be able to block foreign companies from buying national businesses?",
+   "hook": {
+    "low": "Should a government stop foreign companies from buying big national businesses?",
+    "high": "When a foreign company buys a major national business, who really benefits — and who loses?"
+   },
+   "text": {
+    "a2": "Altria is a large American tobacco company. It makes Marlboro cigarettes. This week it said it might want to buy Imperial Brands, a big British tobacco company. Imperial makes cigarettes like JPS and Golden Virginia tobacco. Altria has until 24 December to make a real offer or say no.\n\nWhen the news came out, shares in Imperial Brands went up by more than 14%. The company is now worth about £26 billion. Imperial recently said it was cutting around 4,600 jobs to save money. It is not the only big UK company that a foreign buyer has been interested in this year.",
+    "b1": "Altria, the American company behind Marlboro cigarettes, has announced it is considering a takeover of Imperial Brands, one of Britain's largest tobacco companies. Imperial makes well-known brands including JPS cigarettes, Golden Virginia rolling tobacco, and the Blu vaping brand. Altria says any offer would likely be paid fully in cash, and it may also sell part of Imperial's business to a third party.\n\nUnder UK takeover rules, Altria must decide by 24 December whether to make a formal offer or walk away. Imperial's share price jumped over 14%, pushing its value to around £26 billion. This follows reports that Japan Tobacco, which already works with Altria on smoke-free products, was also looking at buying Imperial. Altria and Japan Tobacco may consider a joint bid to avoid competition law problems.",
+    "b2": "Altria, the American tobacco giant behind Marlboro, has told the London market it is considering a bid for Imperial Brands, one of the UK's largest tobacco companies. Imperial's brands include JPS, Davidoff, Golden Virginia, and the Blu vaping range. Altria indicated that any offer would be entirely in cash, and said it was talking to a third party about buying part of Imperial's business — raising the possibility that the company could be broken up.\n\nUnder UK rules, Altria has until 24 December to either make a firm offer or pull out. The news sent Imperial's shares up more than 14%, lifting its value to around £26 billion. Reports had already suggested Japan Tobacco was looking at a similar move. Since Altria and Japan Tobacco are partners in a joint venture for smoke-free products, analysts say a joint bid could sidestep competition law concerns. The potential deal is part of a broader pattern: several major UK companies have been acquired by foreign buyers this year.",
+    "c1": "Altria, the American group whose Philip Morris division produces Marlboro and Benson & Hedges, has signalled to the London market that it is weighing a cash takeover of Imperial Brands, the British tobacco company valued at roughly £26 billion following a share price surge of more than 14%. Altria also disclosed talks with an unnamed third party over acquiring part of Imperial's business, suggesting the group could be broken up rather than absorbed whole. Under UK takeover rules, Altria faces a hard deadline of 24 December to either commit to a formal offer or withdraw.\n\nImperial, which has not been approached directly according to its own statement, said its board would consider any proposal on its merits while expressing confidence in its current strategy. The timing is notable: reports had already placed Japan Tobacco as a potential suitor, and given that Altria and Japan Tobacco share a joint venture in smoke-free products, analysts at RBC Capital Markets suggested a joint bid would neatly avoid the competition law objections that either company might face alone. The story sits within a wider and contentious pattern. Several significant UK-listed companies have passed into foreign ownership this year, and Compass Group this week announced it would move its primary stock market listing to the United States. Critics question what repeated foreign acquisition means for UK jobs, tax receipts, and long-term industrial capacity — especially at a company like Imperial, which last week announced it was cutting up to 4,600 positions."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "takeover",
+      "pos": "noun",
+      "def": "when one company buys and takes control of another",
+      "ex": "The American firm announced a possible takeover of the British company.",
+      "forms": [
+       "takeover"
+      ]
+     },
+     {
+      "w": "shares",
+      "pos": "noun",
+      "def": "small parts of a company that people can buy and own",
+      "ex": "Her shares went up in value when the news broke.",
+      "forms": [
+       "shares"
+      ]
+     },
+     {
+      "w": "offer",
+      "pos": "noun",
+      "def": "a formal proposal to pay a price for something",
+      "ex": "Altria has until December to make a firm offer.",
+      "forms": [
+       "offer"
+      ]
+     },
+     {
+      "w": "brand",
+      "pos": "noun",
+      "def": "a named product made by a particular company",
+      "ex": "Marlboro is one of the best-known cigarette brands in the world.",
+      "forms": [
+       "brands"
+      ]
+     },
+     {
+      "w": "value",
+      "pos": "noun",
+      "def": "how much something is worth in money",
+      "ex": "The news pushed the company's value up to £26 billion.",
+      "forms": [
+       "value",
+       "valuation"
+      ]
+     },
+     {
+      "w": "rival",
+      "pos": "noun",
+      "def": "a person or company that competes with another",
+      "ex": "The two tobacco firms have been rivals for many years.",
+      "forms": [
+       "rival"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "acquisition",
+      "pos": "noun",
+      "def": "the act of buying or taking control of a company or asset",
+      "ex": "The company completed its acquisition of a smaller competitor last year.",
+      "forms": [
+       "acquisition",
+       "acquire"
+      ]
+     },
+     {
+      "w": "joint venture",
+      "pos": "noun",
+      "def": "a business project run together by two or more separate companies",
+      "ex": "The two firms set up a joint venture to develop new products.",
+      "forms": [
+       "joint venture"
+      ]
+     },
+     {
+      "w": "anti-trust",
+      "pos": "adjective",
+      "def": "relating to laws that stop companies from gaining too much market power",
+      "ex": "Regulators blocked the merger on anti-trust grounds.",
+      "forms": [
+       "anti-trust"
+      ]
+     },
+     {
+      "w": "suitor",
+      "pos": "noun",
+      "def": "a company that is trying to buy another company",
+      "ex": "Several suitors were reported to be interested in the struggling airline.",
+      "forms": [
+       "suitor"
+      ]
+     },
+     {
+      "w": "disclose",
+      "pos": "verb",
+      "def": "to make previously unknown information known officially",
+      "ex": "The firm was required to disclose its financial position to investors.",
+      "forms": [
+       "disclosed"
+      ]
+     },
+     {
+      "w": "sidestep",
+      "pos": "verb",
+      "def": "to avoid a problem or rule without directly breaking it",
+      "ex": "A joint bid could sidestep the most serious competition law objections.",
+      "forms": [
+       "sidestep"
+      ]
+     },
+     {
+      "w": "valuation",
+      "pos": "noun",
+      "def": "a calculation of how much a company or asset is worth",
+      "ex": "The takeover raised the firm's valuation to record levels.",
+      "forms": [
+       "valuation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened to Imperial Brands' share price when the news came out?",
+     "Is it common for foreign companies to buy businesses in your country? How do people feel about it?",
+     "Do you think it matters which country owns a big company? Why or why not?"
+    ],
+    "high": [
+     "Why might Altria and Japan Tobacco choose to make a joint bid rather than compete against each other?",
+     "Has your country ever had a debate about a foreign company buying something important? What happened?",
+     "Is it ever right for a government to block a foreign takeover, even if shareholders want to sell?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Marlboro maker Altria considering takeover bid for Imperial Brands",
+     "url": "https://www.theguardian.com/business/2026/nov/26/marlboro-maker-altria-considering-takeover-bid-for-imperial-brands",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you prefer to buy products from local companies or international brands?",
+     "Have you ever changed which brand you buy because the company was taken over or changed?",
+     "How important is it to you to know where a company comes from when you buy its products?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a decision about money that felt risky",
+     "points": [
+      "what the decision was",
+      "when you had to make it",
+      "who, if anyone, helped you decide"
+     ],
+     "explain": "and explain why it felt risky and how you felt afterwards"
+    },
+    "p3": [
+     "Do you think it matters whether a well-known national company is owned by a foreign business?",
+     "What responsibilities do you think a company has towards its workers when it is bought by another firm?",
+     "Some people say that allowing foreign companies to buy national businesses is simply good for the economy. Others disagree. What is your view?",
+     "To what extent do you think governments should have the power to block foreign companies from buying businesses in their country?"
+    ]
+   }
+  },
+  {
+   "id": "union-pacific-merger-ceo",
+   "order": 93,
+   "place": "Omaha, United States",
+   "country": "United States",
+   "region": "northam",
+   "lat": 41.2565,
+   "lon": -95.9345,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "19 Nov",
+   "follow": "Business (CEO level)",
+   "title": {
+    "low": "US train boss says he will raise prices to punish his enemies",
+    "high": "Union Pacific CEO's threat to shippers puts $85bn merger at risk"
+   },
+   "teaser": {
+    "low": "A railway chief was caught on camera threatening customers who oppose his merger plans.",
+    "high": "A leaked video of Union Pacific's CEO threatening price rises has handed opponents of his $85 billion merger a powerful weapon."
+   },
+   "why": "Whether one careless remark by a CEO should be enough to block a major business deal that affects jobs, prices, and supply chains across the country.",
+   "exam": "To what extent should the personal conduct of a company's leader influence regulators when they decide whether to approve a large corporate merger?",
+   "hook": {
+    "low": "Has someone in power ever threatened you for disagreeing with them?",
+    "high": "Should a single unguarded remark by a CEO be enough to derail a deal worth billions of dollars?"
+   },
+   "text": {
+    "a2": "Jim Vena is the boss of Union Pacific, a large US railway company. He wants to buy a rival company called Norfolk Southern for $85 billion. This would create one of the biggest railway networks in America.\n\nA video showed Vena saying he would raise prices by 3 to 4 percent for any customers who opposed the merger — to \"teach them a lesson.\" Regulators are now reviewing the deal more carefully because of this comment. Some senators want the merger stopped. Vena's words may cost him the deal he worked hard to build.",
+    "b1": "Jim Vena, the chief executive of Union Pacific, is trying to buy rival railway company Norfolk Southern in an $85 billion deal. If approved, the combined company would run trains across more than 50,000 miles of track in 43 US states.\n\nThe plan is now in trouble after a video came out showing Vena telling an audience he would charge extra to any customers who worked against the merger — \"to teach you a lesson.\" A government regulator forced Union Pacific to release the video after the company tried to keep it private. Senators from both main parties have called the comment a threat and want the merger rejected. The deal was already difficult to approve; this remark has made it much harder.",
+    "b2": "Union Pacific CEO Jim Vena wants to merge his company with rival Norfolk Southern, creating a railway giant covering 43 US states in an $85 billion deal. The Surface Transportation Board, the regulator overseeing the merger, is in the middle of a lengthy review that is not expected to finish until late 2027.\n\nThat process became significantly harder for Vena after a video surfaced of him telling an industry conference he would raise prices by 3 to 4 percent for any customers who opposed the merger — \"to teach you a lesson.\" Union Pacific called the comment \"offhand\" and denied it retaliates against shippers. But the company had tried to keep the video confidential, and a judge had to order its release. That decision handed opponents a sharp weapon at a critical moment. Senators from both parties demanded the merger be rejected, and rival railway Canadian Pacific Kansas City cited the comment in a formal request for regulators to block the deal. Even supporters of the merger now face a harder argument to make.",
+    "c1": "Union Pacific's proposed $85 billion acquisition of Norfolk Southern was already one of the most scrutinised railway mergers in US history, requiring proof that a single operator spanning 43 states would genuinely improve competition rather than simply entrench the market as it stands. That bar is deliberately high, and the process painstaking — the company unveiled the proposal in July 2025 and completion is not expected before the second half of 2027.\n\nInto that careful process, CEO Jim Vena introduced a serious complication. A video recorded at an industry conference in March showed him telling the room he would raise prices by 3 to 4 percent on any customer who opposed the merger — \"to teach you a lesson.\" The remark might have faded had Union Pacific not compounded the damage by trying to suppress the footage, forcing a Surface Transportation Board judge to order its release. The timing was damaging: the video became public just as senators from both parties demanded the merger be blocked, and rival Canadian Pacific Kansas City used it as the basis for a formal regulatory objection. The regulator stated plainly that it would not tolerate any suggestion of commercial retaliation against parties who participate in its proceedings. Even if Vena's words alone are not sufficient grounds to kill the deal, they are likely to produce tougher conditions on any approval and closer oversight afterwards — meaning the CEO's attempt at a pointed joke may end up teaching his own shareholders a costly lesson."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "merger",
+      "pos": "noun",
+      "def": "when two companies join together to become one",
+      "ex": "The government had to approve the merger before it could go ahead.",
+      "forms": [
+       "merger",
+       "mergers"
+      ]
+     },
+     {
+      "w": "rival",
+      "pos": "noun",
+      "def": "a person or company competing against another",
+      "ex": "The two rivals had been fighting for the same customers for years.",
+      "forms": [
+       "rival"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official organisation that controls an industry",
+      "ex": "The regulator wanted to check that prices would stay fair.",
+      "forms": [
+       "regulator",
+       "regulators"
+      ]
+     },
+     {
+      "w": "oppose",
+      "pos": "verb",
+      "def": "to be against something",
+      "ex": "Several senators said they would oppose the new law.",
+      "forms": [
+       "oppose",
+       "opposed",
+       "opposition"
+      ]
+     },
+     {
+      "w": "release",
+      "pos": "verb",
+      "def": "to make something available to others",
+      "ex": "The company was ordered to release the recording.",
+      "forms": [
+       "release",
+       "released"
+      ]
+     },
+     {
+      "w": "approval",
+      "pos": "noun",
+      "def": "official agreement that something is allowed",
+      "ex": "The deal needed approval from a government board.",
+      "forms": [
+       "approval"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "acquisition",
+      "pos": "noun",
+      "def": "the act of buying another company",
+      "ex": "The acquisition was valued at several billion dollars.",
+      "forms": [
+       "acquisition"
+      ]
+     },
+     {
+      "w": "scrutinise",
+      "pos": "verb",
+      "def": "to examine something very carefully and critically",
+      "ex": "Regulators will scrutinise the deal before giving any answer.",
+      "forms": [
+       "scrutinised",
+       "scrutiny"
+      ]
+     },
+     {
+      "w": "entrench",
+      "pos": "verb",
+      "def": "to make a situation more fixed and harder to change",
+      "ex": "A merger between the two firms could entrench their dominance.",
+      "forms": [
+       "entrench",
+       "entrenched"
+      ]
+     },
+     {
+      "w": "suppress",
+      "pos": "verb",
+      "def": "to stop something from being known or seen",
+      "ex": "The company tried to suppress the report before it was published.",
+      "forms": [
+       "suppress",
+       "suppressing",
+       "suppressed"
+      ]
+     },
+     {
+      "w": "retaliation",
+      "pos": "noun",
+      "def": "action taken against someone because they harmed or opposed you",
+      "ex": "The board said it would not accept any form of retaliation.",
+      "forms": [
+       "retaliation"
+      ]
+     },
+     {
+      "w": "complication",
+      "pos": "noun",
+      "def": "something that makes a situation more difficult",
+      "ex": "The leaked video added a serious complication to the negotiations.",
+      "forms": [
+       "complication",
+       "complications"
+      ]
+     },
+     {
+      "w": "oversight",
+      "pos": "noun",
+      "def": "official watching and checking of an organisation or process",
+      "ex": "The deal was likely to face stricter oversight after the remark.",
+      "forms": [
+       "oversight"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Jim Vena say he would do to customers who opposed the merger?",
+     "Is it normal in your country for large company deals to need government approval before they go ahead?",
+     "Do you think one careless comment should be enough to stop a major business deal?"
+    ],
+    "high": [
+     "Why did Union Pacific's attempt to keep the video confidential make the situation worse rather than better?",
+     "Have you ever seen a person in authority damage their own position by saying something they should not have said publicly?",
+     "Should regulators treat a CEO's private remarks as evidence of how a company will behave, or only judge the formal plans it submits?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Breakingviews",
+     "headline": "Engineer of train mega-merger steps on third rail",
+     "url": "https://www.breakingviews.com/ddb76cfb4026/columns/considered-view/engineer-train-mega-merger-steps-third-rail-2026-11-19/",
+     "date": "2026-11-19"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Have you ever had a boss or manager whose words or attitude affected how you felt about your work?",
+     "Do you think it is easy or difficult to speak carefully in public? Why?",
+     "Have you ever said something you regretted at work or school?"
+    ],
+    "p2": {
+     "task": "Describe a time when something someone said caused a serious problem",
+     "points": [
+      "what was said and in what situation",
+      "when this happened",
+      "who was affected by it"
+     ],
+     "explain": "and explain what you think should have been done differently"
+    },
+    "p3": [
+     "How important do you think it is for business leaders to choose their words carefully in public?",
+     "When two large companies join together, who do you think benefits most — the workers, the customers, or the owners?",
+     "Should a single careless remark be enough to stop a major business deal that could affect thousands of jobs? Why or why not?",
+     "To what extent do you believe that powerful companies and their leaders are held to the same standard of accountability as ordinary people?"
+    ]
+   }
+  },
+  {
+   "id": "us-tariff-proposals",
+   "order": 94,
+   "place": "Washington, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "Business (CEO level)",
+   "title": {
+    "low": "The US wants to add new taxes on goods from China and other countries",
+    "high": "Trump proposes fresh tariffs on 14 trade partners after Supreme Court defeat"
+   },
+   "teaser": {
+    "low": "America wants to charge more money when it buys goods from other countries.",
+    "high": "New tariff proposals target China, the EU and 12 other partners — but legal and political battles lie ahead."
+   },
+   "why": "Whether tariffs protect workers or just make life more expensive is a question people strongly disagree on.",
+   "exam": "To what extent should governments use trade tariffs to protect their domestic industries?",
+   "hook": {
+    "low": "Should your country charge extra tax on foreign goods?",
+    "high": "Do tariffs protect a country's workers, or do they simply raise prices for ordinary people?"
+   },
+   "text": {
+    "a2": "The United States wants to add new taxes, called tariffs, on goods it buys from 14 countries. China would pay the most — up to 40%. The EU, Japan and others would pay up to 20%. These taxes could start in January next year.\n\nThe US says other countries make goods too cheaply using unfair methods. This makes it hard for American companies to compete. But many Americans are already unhappy about high prices. Studies show tariffs have already cost a typical US family around $900 a year.",
+    "b1": "The US government has proposed new tariffs on goods from 14 countries, including China and the European Union. China faces the highest rate — around 40% — while the EU, Japan and others face up to 20%. The taxes could come into force in January, after a period of discussion.\n\nThis is not the first time President Trump has tried this. His earlier \"Liberation Day\" tariffs were struck down by the Supreme Court earlier this year because the administration had used the wrong law. The new tariffs use a different legal basis. Critics point out that tariffs have made everyday goods more expensive for Americans. Research suggests they have added around $900 a year to the costs of a typical household.",
+    "b2": "The US has announced proposals to impose new tariffs on 14 trading partners, including China and the EU. China faces the steepest rate, with the total reaching around 40%, while the EU, Japan and others face up to 20%. The measures would not take effect until January at the earliest, allowing time for negotiations.\n\nThe move follows a Supreme Court ruling earlier this year that struck down Trump's original \"Liberation Day\" tariffs on the grounds that the administration had used an emergency powers law incorrectly. The new tariffs rely on a different legal authority — a 1974 trade law that allows action against unfair foreign practices after a formal investigation. The US argues that many countries use government subsidies, low labour standards and other tools to make their goods artificially cheap, putting American manufacturers at a disadvantage. However, tariffs have become deeply unpopular. Consumer prices in the US rose at an annual rate of 3.8% in October, and research estimates the existing tariffs have already added around $900 to the annual costs of a typical household.",
+    "c1": "The Trump administration has proposed fresh tariffs on 14 trading partners — among them China, the EU, Japan, South Korea and Vietnam — using a 1974 trade law as their legal foundation. China faces a combined rate of roughly 40%; most others face between 20% and 35%. The proposals will not take effect before January at the earliest, and a formal hearing process must first be completed.\n\nThe new measures are a direct response to a Supreme Court ruling earlier this year that voided Trump's original \"Liberation Day\" tariffs, finding the administration had improperly relied on emergency powers legislation. By switching to Section 301 of the Trade Act of 1974 — which permits action against proven unfair foreign trade practices — the White House believes it has firmer legal ground. The stated rationale is that targeted countries use subsidies, suppressed wages and lax environmental standards to undercut American manufacturers, eroding the US industrial base over decades. Defenders of the policy argue Trump is acting where previous administrations only talked. Critics, however, point to the domestic cost: consumer prices rose at an annualised 3.8% in October, and existing tariffs are estimated to have added around $900 a year to a typical household's expenses. The Democrats, who won control of Congress in November's midterms largely on cost-of-living concerns, will have a say in finalising the new measures — giving opponents real, if not decisive, influence over what ultimately passes into law."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a tax charged on goods coming into a country",
+      "ex": "The government placed a tariff on imported steel.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "compete",
+      "pos": "verb",
+      "def": "to try to win against others, especially in business",
+      "ex": "Small shops find it hard to compete with large supermarkets.",
+      "forms": [
+       "compete",
+       "competing"
+      ]
+     },
+     {
+      "w": "goods",
+      "pos": "noun",
+      "def": "things that are made and sold",
+      "ex": "The ship was carrying goods from several countries.",
+      "forms": [
+       "goods"
+      ]
+     },
+     {
+      "w": "propose",
+      "pos": "verb",
+      "def": "to suggest something officially",
+      "ex": "The minister proposed a new law to cut taxes.",
+      "forms": [
+       "proposed",
+       "proposals"
+      ]
+     },
+     {
+      "w": "household",
+      "pos": "noun",
+      "def": "all the people living together in one home",
+      "ex": "The average household spends a lot on food each month.",
+      "forms": [
+       "household"
+      ]
+     },
+     {
+      "w": "legal",
+      "pos": "adjective",
+      "def": "allowed or based on the law",
+      "ex": "The company checked that its actions were legal.",
+      "forms": [
+       "legal",
+       "legally"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a tax on imported goods, usually set to protect domestic industry",
+      "ex": "The new tariff made foreign cars significantly more expensive.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "subsidies",
+      "pos": "noun",
+      "def": "money given by a government to help businesses keep their prices low",
+      "ex": "The airline survived only because of government subsidies.",
+      "forms": [
+       "subsidies"
+      ]
+     },
+     {
+      "w": "eroding",
+      "pos": "verb",
+      "def": "slowly destroying or weakening something over time",
+      "ex": "Years of cuts have been eroding the quality of public services.",
+      "forms": [
+       "eroding",
+       "erode"
+      ]
+     },
+     {
+      "w": "suppress",
+      "pos": "verb",
+      "def": "to deliberately keep something, such as wages, at an artificially low level",
+      "ex": "The company was accused of trying to suppress workers' pay.",
+      "forms": [
+       "suppressed",
+       "suppression"
+      ]
+     },
+     {
+      "w": "rationale",
+      "pos": "noun",
+      "def": "the reasons given to justify a decision or action",
+      "ex": "The government never explained the rationale behind the policy.",
+      "forms": [
+       "rationale"
+      ]
+     },
+     {
+      "w": "voided",
+      "pos": "verb",
+      "def": "officially cancelled or declared to have no legal force",
+      "ex": "The contract was voided after one side broke its terms.",
+      "forms": [
+       "voided",
+       "void"
+      ]
+     },
+     {
+      "w": "annualised",
+      "pos": "adjective",
+      "def": "calculated as if measured over a full year",
+      "ex": "The annualised inflation rate was higher than expected.",
+      "forms": [
+       "annualised"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What are the highest tariff rates the US is proposing, and which country faces them?",
+     "Do you think your country's government uses tariffs on foreign goods? Have you ever noticed the effects?",
+     "Do you think it is fair for a country to charge extra taxes on foreign goods?"
+    ],
+    "high": [
+     "Why did the US administration change the legal basis for its tariffs after the Supreme Court ruling?",
+     "Have rising prices ever changed the way you shop or what you buy? What did you do?",
+     "Is it possible for a government to protect its own industries and keep prices low for consumers at the same time?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "US announces new tariff proposals on EU, China, and other trade partners",
+     "url": "https://www.bbc.co.uk/news/live/cqglr4708r85t",
+     "date": "2026-11-25"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Trump proposing new tariffs on 14 partners including China and EU",
+     "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
+     "date": "2026-11-24"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you usually think about the price of something before you buy it?",
+     "Have prices of everyday things changed a lot in your country recently?",
+     "Do you prefer to buy locally made products or imported ones? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that something was too expensive or bad value for money.",
+     "points": [
+      "What the thing was and where you saw or bought it",
+      "When this happened and what the price was",
+      "Whether you bought it in the end or decided not to"
+     ],
+     "explain": "and explain why you felt it was not worth the money."
+    },
+    "p3": [
+     "In general, do you think governments should try to control the prices of imported goods? Why or why not?",
+     "How do rising prices on imported goods affect ordinary families in a country?",
+     "Some people say protecting local industries is more important than keeping prices low for shoppers. Do you agree?",
+     "To what extent do you think international trade agreements are more beneficial to rich countries than to poorer ones?"
+    ]
+   }
+  },
+  {
+   "id": "ibm-chief-ai-officers-investment-decisions",
+   "order": 95,
+   "place": "Armonk, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 41.1084,
+   "lon": -73.7204,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "16 Nov",
+   "follow": "Business (CEO level)",
+   "title": {
+    "low": "AI bosses know what works but cannot spend the money",
+    "high": "Chief AI Officers lack the authority to act on their own insights"
+   },
+   "teaser": {
+    "low": "Most AI leaders can see the problems but cannot fix them.",
+    "high": "A new IBM study finds the people who understand AI best are rarely the ones who control its budget."
+   },
+   "why": "Companies are racing to use AI, but the people who know most about it are not in charge of the money — so who should decide?",
+   "exam": "To what extent should technical experts, rather than senior executives, control investment decisions in emerging technologies?",
+   "hook": {
+    "low": "Should the person who knows most about a problem be the one to fix it?",
+    "high": "When technical experts and business leaders disagree on where to invest, who should have the final word?"
+   },
+   "text": {
+    "a2": "IBM asked more than 1,600 AI leaders around the world about their jobs. These people are called Chief AI Officers. They watch how AI works inside their companies. They can see when AI is helping and when it is not.\n\nThe study found that only 18% of these leaders have full control over AI spending. This means most of them can see problems but cannot spend money to solve them. Companies that gave their AI leaders more control got better results, and their AI projects finished faster.",
+    "b1": "IBM surveyed more than 1,600 senior AI leaders across 33 countries. These people, called Chief AI Officers, are responsible for watching how AI performs inside their organisations. They can usually see clearly where AI is creating value and where it is failing.\n\nHowever, only 18% of them have full control over AI spending decisions. Most of the rest must wait for other executives to approve action. The study also found that just 29% of organisations change their plans quickly when AI data shows a better option is available.\n\nIBM identified a smaller group of \"high-impact\" AI leaders. Their organisations completed more successful AI projects and scaled them company-wide in around eight months, compared with over thirteen months for the rest.",
+    "b2": "A new IBM study of more than 1,600 senior AI leaders across 33 countries reveals a sharp gap between knowledge and authority. Chief AI Officers — the executives responsible for AI strategy and performance — can clearly identify where AI is delivering results and where it is not. Yet only 18% say they have full control over AI investment decisions.\n\nThis disconnect has real consequences. Fewer than a third say AI is genuinely reshaping their business model, and only 29% say their organisation acts quickly when AI performance data points to a better course of action. Meanwhile, almost half say AI agents are already operating across company workflows, yet 75% report that governance or compliance rules slow down AI-driven action.\n\nThe study found a group of higher-performing AI leaders whose organisations delivered measurable results on 63% of AI projects, compared with 43% elsewhere, and scaled successful work in eight months rather than thirteen. IBM links these stronger outcomes to clearer decision-making authority and tighter alignment between AI strategy and business operations.",
+    "c1": "A global IBM study has laid bare a structural problem inside many large organisations: the executives who understand AI most clearly are rarely the ones who control the budget. Surveying more than 1,600 Chief AI Officers across 33 countries and 20 industries, IBM found that only 18% hold full authority over AI investment decisions. The rest must work through layers of approval from business leaders who are often further from the data.\n\nThe practical cost of this gap is visible in the numbers. Just 29% of organisations adjust resources quickly when AI performance insights point to a better path. Fewer than a third report that AI is substantively changing what they sell or how they operate. At the same time, nearly half say AI agents are already taking actions autonomously across workflows — yet 75% say governance and compliance requirements routinely delay those same systems from acting.\n\nIBM's study points to a smaller group of \"high-impact\" AI leaders as a possible model. Their organisations turn pilots into production at a meaningfully higher rate and scale successful initiatives in roughly eight months, against thirteen for everyone else. IBM attributes this to something simpler than better technology: clearer authority, faster decision-making, and AI strategy that is genuinely connected to how the business is run. The implication is uncomfortable — many companies are spending heavily on AI while keeping the people who understand it at arm's length from the decisions that matter."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "survey",
+      "pos": "noun",
+      "def": "a set of questions asked to many people to find out what they think or know",
+      "ex": "IBM ran a survey of AI leaders in 33 countries.",
+      "forms": [
+       "survey",
+       "surveyed"
+      ]
+     },
+     {
+      "w": "AI leader",
+      "pos": "noun",
+      "def": "a senior person whose job is to manage how a company uses artificial intelligence",
+      "ex": "The AI leader reported that most projects were successful.",
+      "forms": [
+       "AI leaders",
+       "AI leader"
+      ]
+     },
+     {
+      "w": "control",
+      "pos": "verb",
+      "def": "to have the power to decide what happens",
+      "ex": "She wanted to control the budget herself.",
+      "forms": [
+       "control",
+       "controls"
+      ]
+     },
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money that a company puts into something to get a good result later",
+      "ex": "The investment in new software paid off quickly.",
+      "forms": [
+       "investment",
+       "investments"
+      ]
+     },
+     {
+      "w": "scale",
+      "pos": "verb",
+      "def": "to grow something so it works across a whole organisation, not just one part",
+      "ex": "They managed to scale the pilot programme in under a year.",
+      "forms": [
+       "scale",
+       "scaling",
+       "scaled"
+      ]
+     },
+     {
+      "w": "result",
+      "pos": "noun",
+      "def": "something that happens because of an action or decision",
+      "ex": "The new system produced better results than the old one.",
+      "forms": [
+       "result",
+       "results"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authority",
+      "pos": "noun",
+      "def": "the official power to make decisions or give orders",
+      "ex": "She had full authority over the department's hiring.",
+      "forms": [
+       "authority"
+      ]
+     },
+     {
+      "w": "alignment",
+      "pos": "noun",
+      "def": "the state of different parts of an organisation working towards the same goal",
+      "ex": "Poor alignment between teams caused the project to stall.",
+      "forms": [
+       "alignment"
+      ]
+     },
+     {
+      "w": "governance",
+      "pos": "noun",
+      "def": "the rules and systems used to control how something operates",
+      "ex": "Weak governance allowed serious errors to go unnoticed.",
+      "forms": [
+       "governance"
+      ]
+     },
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "following official rules or laws",
+      "ex": "The launch was delayed because of compliance checks.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "insight",
+      "pos": "noun",
+      "def": "a clear and useful understanding of a situation",
+      "ex": "The data gave the board valuable insight into customer behaviour.",
+      "forms": [
+       "insights",
+       "insight"
+      ]
+     },
+     {
+      "w": "scalable",
+      "pos": "adjective",
+      "def": "able to be expanded to work at a larger size without losing effectiveness",
+      "ex": "The pilot was effective but not scalable across the whole company.",
+      "forms": [
+       "scale",
+       "scaled",
+       "scaling"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the way something is organised or built",
+      "ex": "The report identified a structural weakness in the decision-making process.",
+      "forms": [
+       "structural"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What share of Chief AI Officers have full control over AI spending, according to the IBM study?",
+     "In your country, do companies tend to give technical experts or business managers more decision-making power?",
+     "Do you think it is fair that the person who understands a problem best is often not the one who can decide how to fix it?"
+    ],
+    "high": [
+     "What does IBM's comparison between high-impact and other AI leaders suggest about why some companies get better results?",
+     "Have you ever been in a situation where you could see a problem clearly but lacked the authority to act on it?",
+     "Is it reasonable to expect that giving AI leaders more budget control would automatically lead to better outcomes, or are other factors more important?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ibm",
+     "headline": "IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions",
+     "url": "https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions",
+     "date": "2026-11-16"
+    },
+    {
+     "outlet": "Financial Times",
+     "headline": "New IBM study: 75% of Canadian AI leaders surveyed say their organizations risk falling behind competitors in AI transformation",
+     "url": "https://markets.ft.com/data/announce/detail?dockey=600-202611170800CANADANWCANADAPR_C1872-1",
+     "date": "2026-11-17"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any AI tools in your daily life, such as voice assistants or translation apps?",
+     "Do you think technology makes decisions better or worse in everyday situations?",
+     "How do you feel when a company uses AI to deal with your questions or problems?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a good idea but were not able to put it into action",
+     "points": [
+      "What the idea was",
+      "When and where this happened",
+      "Who was involved or who you told about it"
+     ],
+     "explain": "and explain why you were unable to act on it and how that made you feel"
+    },
+    "p3": [
+     "In general, do you think large companies are good at making decisions quickly? Why or why not?",
+     "Why do you think some organisations are slow to change the way they work, even when they can see a better approach?",
+     "Some people say that the person with the most knowledge about something should have the most say in decisions about it. Do you agree?",
+     "To what extent do you think governments should set rules about how companies use artificial intelligence, and what risks come with either too much or too little regulation?"
+    ]
+   }
+  },
+  {
+   "id": "ai-infrastructure-spending-2-4-trillion",
+   "order": 96,
+   "place": "New York, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "Business (CEO level)",
+   "title": {
+    "low": "The world will spend $4 trillion on AI in 2027",
+    "high": "Global AI spending set to hit $4 trillion as infrastructure costs surge"
+   },
+   "teaser": {
+    "low": "A new report says spending on AI is growing very fast.",
+    "high": "Analyst firm Gartner forecasts a 47.5% rise in total AI spending by 2027, with infrastructure costs leading the way."
+   },
+   "why": "Who benefits from this spending, and who pays the price — in money, energy, and jobs?",
+   "exam": "To what extent should governments regulate how much companies can spend on AI infrastructure?",
+   "hook": {
+    "low": "Does it worry you that companies are spending so much on AI?",
+    "high": "Should there be limits on how much corporations can invest in AI infrastructure, and who should set them?"
+   },
+   "text": {
+    "a2": "A new report from the research company Gartner says the world will spend $4 trillion on AI in 2027. That is nearly 50% more than in 2026. Most of the money — about $2.4 trillion — will go on AI infrastructure. Infrastructure means the servers and computer systems that run AI.\n\nThe biggest part of that spending is on special AI servers. Their cost is rising fast. Big technology companies are building more and more of these systems to meet growing demand. Spending on AI security, AI software, and AI agents is also going up quickly.",
+    "b1": "Research firm Gartner says total global spending on AI will reach $4 trillion in 2027, nearly 50% more than in 2026. The largest share — $2.4 trillion — will go on AI infrastructure, which covers the servers and computing systems that power AI tools.\n\nSpending on AI-optimised servers alone is expected to almost double, rising from around $528 billion in 2026 to $957 billion in 2027. Gartner analysts say AI tools are being used more heavily than expected, and training them requires more and more computing power. Spending on AI security, software, and AI agents is also rising sharply, with investment in AI agents expected to more than double in a single year.",
+    "b2": "According to research firm Gartner, total global spending on artificial intelligence will reach $4 trillion in 2027 — a rise of nearly 48% from 2026. Infrastructure, meaning the physical servers and computing systems that run AI, will account for 59% of that total, reaching $2.4 trillion.\n\nThe sharpest rise is in AI-optimised servers, whose spending is forecast to grow from $528 billion to $957 billion in a single year. Gartner analyst John-David Lovelock said demand grew faster than anticipated, driven by heavier use of AI tools and increasingly intensive training processes. Separately, the market for generative AI models is also expanding rapidly, with total spending projected to reach $51 billion in 2027 — an 82% increase. While specialised, industry-specific models are growing fastest, large foundation models are still expected to account for 81% of all model spending, as they remain the core technology behind most AI products.",
+    "c1": "Research firm Gartner projects that total global AI spending will reach $4 trillion in 2027, up nearly 48% from 2026. The dominant share — 59%, or $2.4 trillion — will go on infrastructure: the servers, chips, and computing systems that underpin AI at scale. Spending on AI-optimised servers alone is forecast to rise from $528 billion to $957 billion in a year, driven by what Gartner calls \"memflation\" — rising prices for the specialised memory components these machines require — alongside aggressive infrastructure build-out by large cloud and so-called neocloud providers.\n\nGartner analyst John-David Lovelock notes that user demand scaled faster than anticipated, with both inference workloads — running AI in real time — and training processes consuming ever-greater compute resources. The generative AI model market is also growing sharply, projected to reach $51 billion in 2027, an 82% rise. Despite rapid growth in domain-specific models, large foundation models are expected to retain 81% of model spending, underpinning a widening ecosystem of AI agents and enterprise applications. The figures raise a question that the data alone cannot answer: whether this scale of investment reflects genuine economic value being created, or a speculative build-out whose costs — financial, environmental, and social — will fall unevenly."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and equipment needed to run something",
+      "ex": "The country needs better transport infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "server",
+      "pos": "noun",
+      "def": "a powerful computer that stores data and runs programmes for other machines",
+      "ex": "The company bought new servers to handle more users.",
+      "forms": [
+       "servers"
+      ]
+     },
+     {
+      "w": "trillion",
+      "pos": "noun",
+      "def": "the number 1,000,000,000,000",
+      "ex": "The government spent two trillion dollars on healthcare.",
+      "forms": [
+       "trillion"
+      ]
+     },
+     {
+      "w": "demand",
+      "pos": "noun",
+      "def": "the amount people want or need something",
+      "ex": "Demand for electric cars has grown quickly.",
+      "forms": [
+       "demand"
+      ]
+     },
+     {
+      "w": "software",
+      "pos": "noun",
+      "def": "programmes that tell a computer what to do",
+      "ex": "They updated the software to fix the problem.",
+      "forms": [
+       "software"
+      ]
+     },
+     {
+      "w": "forecast",
+      "pos": "verb",
+      "def": "to say what you think will happen in the future",
+      "ex": "Experts forecast heavy rain this weekend.",
+      "forms": [
+       "forecast",
+       "forecasts"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "inference",
+      "pos": "noun",
+      "def": "using a trained AI model to produce results in real time",
+      "ex": "Running the chatbot live requires fast inference.",
+      "forms": [
+       "inference workloads"
+      ]
+     },
+     {
+      "w": "workload",
+      "pos": "noun",
+      "def": "the amount of computing tasks a system must handle",
+      "ex": "The new chips can manage much heavier workloads.",
+      "forms": [
+       "workloads"
+      ]
+     },
+     {
+      "w": "foundation model",
+      "pos": "noun phrase",
+      "def": "a large AI model trained on vast data that other systems are built on",
+      "ex": "Most AI assistants are built on a foundation model.",
+      "forms": [
+       "foundation models"
+      ]
+     },
+     {
+      "w": "agentic",
+      "pos": "adjective",
+      "def": "describing AI systems that can act independently to complete tasks",
+      "ex": "Agentic AI can book appointments without human input.",
+      "forms": [
+       "agentic AI"
+      ]
+     },
+     {
+      "w": "domain-specific",
+      "pos": "adjective",
+      "def": "designed for one particular field or industry",
+      "ex": "The hospital uses a domain-specific model trained on medical data.",
+      "forms": [
+       "domain-specific models"
+      ]
+     },
+     {
+      "w": "speculative",
+      "pos": "adjective",
+      "def": "based on hope or prediction rather than proven results",
+      "ex": "Critics say some of the investment is speculative.",
+      "forms": [
+       "speculative"
+      ]
+     },
+     {
+      "w": "neocloud",
+      "pos": "noun",
+      "def": "a newer, smaller cloud computing company that competes with the largest providers",
+      "ex": "Several neoclouds are expanding their AI server capacity rapidly.",
+      "forms": [
+       "neocloud providers"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What share of total AI spending will go on infrastructure in 2027?",
+     "Is the technology industry growing as fast in your country as these figures suggest globally?",
+     "Do you think it is good for so much money to be spent on AI, or could it be used better elsewhere?"
+    ],
+    "high": [
+     "What does the fact that foundation models will still hold 81% of spending, despite faster growth in specialised models, suggest about how the AI industry is structured?",
+     "Have you noticed AI being used more heavily in your own work or daily life over the past year?",
+     "Is this level of investment a sign of genuine progress, or does it risk creating an industry built on speculation rather than proven value?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cxotoday",
+     "headline": "AI Infrastructure Spending to Hit $2.4 Trillion in 2027: Gartner Study",
+     "url": "https://cxotoday.com/ai/gartner-forecast-ai-infrastructure-spending-to-hit-2-4-trillion-in-2027-capturing-59-of-4-trillion-global-ai-outlay/",
+     "date": "2026-11-24"
+    },
+    {
+     "outlet": "Thehindubusinessline",
+     "headline": "AI infra to represent 59% of total global AI spending in 2027: Gartner",
+     "url": "https://www.thehindubusinessline.com/info-tech/ai-infra-to-represent-59-of-total-global-ai-spending-in-2027-gartner/article71738042.ece",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use technology in your daily life?",
+     "Do you prefer using new technology or sticking with things you already know?",
+     "Has a piece of technology ever made your life noticeably easier?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned to use a new piece of technology",
+     "points": [
+      "What the technology was",
+      "When you started using it",
+      "Who helped you or whether you figured it out alone"
+     ],
+     "explain": "and explain how you felt about using it at first and whether your feelings changed over time"
+    },
+    "p3": [
+     "Do you think most ordinary people benefit from advances in technology, or mainly large companies?",
+     "Some people worry that AI will take away jobs. How serious do you think this problem is?",
+     "AI systems use enormous amounts of electricity. Who do you think should be responsible for managing that environmental cost?",
+     "When a small number of very large companies control most of the world's AI technology, what risks does that create for society?"
+    ]
+   }
   }
  ],
  "follow": [
