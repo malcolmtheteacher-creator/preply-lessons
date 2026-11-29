@@ -1,5 +1,9 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "rage": {means: "to burn or continue violently", ex: "Fires rage across port city after explosion"},
+  "drenches": {means: "covers a place with a very large amount of rain", ex: "\"El Ni\u00f1o drenches southern states ahead of holiday weekend\""},
+  "cruises": {means: "moves forward easily and without difficulty", ex: "UNKNOWN QUALIFIER CRUISES INTO WIMBLEDON FINAL"},
+  "unheralded": {means: "not previously praised or expected to succeed", ex: "UNHERALDED TEENAGER WINS NATIONAL SCIENCE PRIZE"},
   "fuming": {means: "very angry", ex: "MINISTER FUMING AFTER BUDGET LEAK"},
   "envoy": {means: "an official representative sent by a government", ex: "TRUMP ENVOY FLIES TO MOSCOW FOR TALKS"},
   "bets on": {means: "means is investing in and hoping for success from", ex: "Airline bets on hydrogen planes"},
