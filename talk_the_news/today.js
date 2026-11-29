@@ -6250,6 +6250,1429 @@ window.NEWS = {
      "date": "2026-11-28"
     }
    ]
+  },
+  {
+   "id": "spain-election",
+   "order": 32,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "politics",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "title": {
+    "low": "Spain votes in a divided election",
+    "high": "Spain heads to the polls in a climate of deep polarisation"
+   },
+   "teaser": {
+    "low": "Spain is about to vote, but the left and right really dislike each other.",
+    "high": "With corruption cases, far-right alliances, and separatist deals, Spain's election is about more than policy."
+   },
+   "why": "Whether a leader's personal scandals and political alliances should decide an election, or whether economic performance should matter more.",
+   "exam": "To what extent should a government's record on the economy outweigh concerns about corruption when voters decide who to support?",
+   "text": {
+    "a2": "Spain is having a general election on Sunday. The current prime minister, Pedro Sánchez, is from the Socialist Party. He has been in power for several years. The main opposition party, the People's Party, is leading in the polls. It may form a government with the hard-right Vox party.\n\nMany people in Spain feel very strongly about the election. Sánchez's supporters say he has helped the economy. His opponents say he has acted like an autocrat and that people around him are corrupt. His wife and his former allies face serious legal cases.",
+    "b1": "Spain is holding a general election on Sunday. The Socialist prime minister, Pedro Sánchez, is warning voters about the dangers of right-wing governments. He has pointed to leaders like Donald Trump and Javier Milei as examples of what he wants Spain to avoid. The conservative People's Party, however, leads in the polls and could form a coalition with the hard-right Vox party.\n\nSpain is very politically divided. Sánchez is seen abroad as a strong voice of the left, but at home the right despises him. Critics say he relies too heavily on separatist parties and that his inner circle is corrupt. His wife, his brother, and several former allies all face or have faced legal action. Some voters say they cannot trust him and are ready for change.",
+    "b2": "Spain's general election on Sunday is taking place in an atmosphere of intense political hostility. Prime minister Pedro Sánchez, a Socialist, has been warning supporters that a shift to the right would be dangerous, comparing it to the governments of Trump, Bolsonaro, and Milei. Despite consistent economic growth under his leadership, he faces serious challenges at home. The conservative People's Party leads the polls and looks set to form a coalition with the hard-right Vox party.\n\nMuch of the anger directed at Sánchez centres on two issues. First, he has relied on hard-left and separatist parties to stay in power, including granting an amnesty to Catalans involved in a failed 2017 independence bid. Second, a string of people close to him face corruption-related legal proceedings, including two former allies, his brother, his former attorney general, and his wife. Sánchez says several of these cases are politically motivated attacks by his enemies. His opponents disagree, and some ordinary voters say they have lost confidence in him entirely.",
+    "c1": "Spain goes to the polls on Sunday in what political scientists describe as an overwhelmingly ideological election, one driven less by policy proposals than by tribal loyalty. Prime minister Pedro Sánchez, a Socialist who has built a reputation across Europe as an uncompromising voice of the left, is trying to frame the vote as a choice between democracy and a dangerous lurch to the right, invoking Trump, Bolsonaro, and Milei as cautionary examples. Yet his standing in Spain itself is deeply contested, and the People's Party, in coalition with the hard-right Vox, is leading most polls.\n\nTwo issues have corroded Sánchez's credibility with a large section of the electorate. His dependence on separatist parties — most controversially, granting an amnesty to Catalans prosecuted for the failed 2017 independence attempt — has fed a narrative on the right that he will sacrifice legal and constitutional principles to hold onto power. Compounding this is a series of judicial investigations touching his immediate circle: a former ally has received a 24-year sentence for corruption, another faces trial, his brother was barred from office for nine years, and his wife is due to stand trial for influence peddling. Sánchez dismisses several of these cases as judicial weaponisation by his opponents. Some voters accept that framing; others, like one young office worker quoted in reports, say the sheer accumulation of cases has simply destroyed his credibility."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "The country is holding an election on Sunday.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "two or more parties that join together to form a government",
+      "ex": "The two parties formed a coalition after the vote.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "corruption",
+      "pos": "noun",
+      "def": "dishonest or illegal behaviour by people in power",
+      "ex": "Several ministers were accused of corruption.",
+      "forms": [
+       "corruption",
+       "corrupt"
+      ]
+     },
+     {
+      "w": "poll",
+      "pos": "noun",
+      "def": "a survey that asks people how they will vote, or the act of voting itself",
+      "ex": "The opposition party is leading in the polls.",
+      "forms": [
+       "polls"
+      ]
+     },
+     {
+      "w": "ally",
+      "pos": "noun",
+      "def": "a person or group that supports someone",
+      "ex": "He was once a trusted ally of the prime minister.",
+      "forms": [
+       "ally",
+       "allies"
+      ]
+     },
+     {
+      "w": "amnesty",
+      "pos": "noun",
+      "def": "an official decision to forgive people for a crime and free them from punishment",
+      "ex": "The government offered an amnesty to political prisoners.",
+      "forms": [
+       "amnesty"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "polarisation",
+      "pos": "noun",
+      "def": "a situation in which people divide into two opposing groups with no middle ground",
+      "ex": "Deep polarisation made it impossible to reach a compromise.",
+      "forms": [
+       "polarisation",
+       "polarised"
+      ]
+     },
+     {
+      "w": "autocrat",
+      "pos": "noun",
+      "def": "a ruler who holds total power and ignores others' opinions",
+      "ex": "His critics said he was governing like an autocrat.",
+      "forms": [
+       "autocrat",
+       "autocratic"
+      ]
+     },
+     {
+      "w": "separatist",
+      "pos": "noun/adjective",
+      "def": "relating to a group that wants to break away from a larger country",
+      "ex": "The government needed separatist parties to stay in power.",
+      "forms": [
+       "separatist",
+       "separatists"
+      ]
+     },
+     {
+      "w": "investiture",
+      "pos": "noun",
+      "def": "the formal process by which a politician is confirmed in office",
+      "ex": "He was accused of buying his investiture with political deals.",
+      "forms": [
+       "investiture"
+      ]
+     },
+     {
+      "w": "influence peddling",
+      "pos": "noun phrase",
+      "def": "using personal connections with powerful people to gain unfair advantages",
+      "ex": "She faces trial on charges of influence peddling.",
+      "forms": [
+       "influence peddling"
+      ]
+     },
+     {
+      "w": "strident",
+      "pos": "adjective",
+      "def": "forceful and uncompromising, in a way some people find aggressive",
+      "ex": "His strident speeches divided opinion at home and abroad.",
+      "forms": [
+       "strident"
+      ]
+     },
+     {
+      "w": "impunity",
+      "pos": "noun",
+      "def": "freedom from punishment or consequences for wrongdoing",
+      "ex": "Critics accused him of offering his allies judicial impunity.",
+      "forms": [
+       "impunity"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What party is Pedro Sánchez the leader of, and what party is leading in the polls?",
+     "In your country, do elections tend to focus more on economic policy or on the personal behaviour of leaders?",
+     "Do you think a leader's family members facing legal charges should affect how people vote for that leader?"
+    ],
+    "high": [
+     "The article says the election is \"overwhelmingly ideological\" rather than about policy. What does the political scientist mean by that, and why might it be a problem for democracy?",
+     "In your experience, do voters in your country tend to judge a government on its economic record, or do other factors — such as trust and character — carry more weight?",
+     "Is it ever justifiable for a government to grant an amnesty to politicians who broke the law, if it means keeping a stable majority in parliament?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Clashing political visions reflect a divided Spain ahead of election",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-25"
+    }
+   ],
+   "day": "2026-11-25",
+   "dayText": "Wednesday 25 November 2026",
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do people in your family talk about politics at home?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make an important choice or decision",
+     "points": [
+      "what the decision was about",
+      "when you had to make it",
+      "who, if anyone, helped you think it through"
+     ],
+     "explain": "and explain how you felt about the choice afterwards"
+    },
+    "p3": [
+     "Why do you think some people find it hard to trust their government?",
+     "How important is it for a leader to have a strong economy compared to having good personal behaviour?",
+     "Do you think political parties should have to work together even if they strongly disagree? Why or why not?",
+     "Some people say that anger and fear drive voters more than facts and results. Do you think that is fair, and what does it tell us about democracy?"
+    ]
+   },
+   "follow": "Spanish election"
+  },
+  {
+   "id": "spain-snap-election",
+   "order": 33,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Spain votes on Sunday — will the government change?",
+    "high": "Spain's election could end eight years of left-wing rule"
+   },
+   "teaser": {
+    "low": "Spain's prime minister is asking people to vote before Sunday's election.",
+    "high": "Polls point to a conservative victory that could reshape Spain's political direction."
+   },
+   "why": "Whether economic growth matters if ordinary people cannot afford rent or food.",
+   "exam": "To what extent should a government be judged on economic data rather than on people's everyday experience of their finances?",
+   "hook": {
+    "low": "Does the price of housing make you angry at your government?",
+    "high": "Should a government be held responsible when people cannot afford to rent or buy a home?"
+   },
+   "text": {
+    "a2": "Spain has a general election on Sunday. Prime Minister Pedro Sanchez is a socialist. He has led the country for eight years. He wants people to vote so Spain does not go \"backwards.\"\n\nOpinion polls say the conservative People's Party will win. Its leader is Alberto Feijoo. The far-right Vox party may also join the new government. Many Spanish people are angry because rents are very high and life is expensive, even though the economy has grown.",
+    "b1": "Spain votes on Sunday in a general election. Prime Minister Pedro Sanchez, a socialist, has led the country for eight years. At his final rally in Madrid, he urged people to vote and warned that a right-wing government would undo years of social progress.\n\nOpinion polls favour the conservative People's Party, led by Alberto Feijoo. However, Feijoo may need support from the far-right Vox party to form a government. Many voters are frustrated: Sanchez says he grew the economy and raised the minimum wage, but housing costs have risen sharply and large numbers of young adults cannot afford to move out of their parents' homes.",
+    "b2": "Spain goes to the polls on Sunday in a general election that could end eight years of socialist rule. Prime Minister Pedro Sanchez used his final rally in Madrid to urge voters to turn out in force, warning that a right-wing coalition government would reverse social progress and cut public services.\n\nOpinion polls point to a win for the conservative People's Party, led by Alberto Feijoo, though he may need support from the far-right, anti-immigration Vox party to secure a majority. There is also a chance of a hung parliament, with neither bloc able to govern alone. Sanchez campaigned on a record of economic growth, a higher minimum wage and pension increases. Yet many voters feel none of this in their daily lives: housing costs have soared, and a large number of young people cannot afford to leave their family home. The gap between official economic figures and lived experience has become the central tension of the campaign.",
+    "c1": "Spain's general election on Sunday may bring eight years of socialist government to a close. Prime Minister Pedro Sanchez made his final appeal to voters in Madrid, warning that a conservative and far-right coalition would strip back public services and roll back the social gains of his time in office. He also positioned himself as a voice for Europeans who are uneasy about Donald Trump's return to power, a contrast to People's Party leader Alberto Feijoo, who has said he wants good relations with Washington.\n\nOpinion polls favour Feijoo, though he may need the support of the far-right Vox party — which advocates mass deportations and hard border controls — to form a government. A hung parliament also remains possible. Sanchez's core problem is a credibility gap: he points to genuine economic achievements, including minimum wage rises and inflation-linked pension increases, yet public frustration is deep. Rents have risen steeply, and many young adults remain trapped in their parents' homes despite a growing economy. That disconnect — between headline economic data and everyday financial reality — is what the campaign has ultimately turned on, and it is a tension familiar to governments across Europe."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "There is a general election on Sunday.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "rally",
+      "pos": "noun",
+      "def": "a large public meeting to support a political party",
+      "ex": "Thousands came to the rally in Madrid.",
+      "forms": [
+       "rally",
+       "rallies"
+      ]
+     },
+     {
+      "w": "conservative",
+      "pos": "adjective",
+      "def": "preferring traditional ideas and less government change",
+      "ex": "The conservative party wants lower taxes.",
+      "forms": [
+       "conservative"
+      ]
+     },
+     {
+      "w": "minimum wage",
+      "pos": "noun",
+      "def": "the lowest pay a company is legally allowed to give",
+      "ex": "The government raised the minimum wage last year.",
+      "forms": [
+       "minimum wage"
+      ]
+     },
+     {
+      "w": "housing",
+      "pos": "noun",
+      "def": "places where people live, thought of as a general issue",
+      "ex": "Housing costs have gone up a lot.",
+      "forms": [
+       "housing"
+      ]
+     },
+     {
+      "w": "rent",
+      "pos": "noun",
+      "def": "money paid regularly to live in a place you do not own",
+      "ex": "She cannot afford the rent in the city.",
+      "forms": [
+       "rent",
+       "rents"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "hung parliament",
+      "pos": "noun",
+      "def": "a situation where no party wins enough seats to govern alone",
+      "ex": "The result was a hung parliament, so talks began.",
+      "forms": [
+       "hung parliament"
+      ]
+     },
+     {
+      "w": "reverse",
+      "pos": "verb",
+      "def": "to change something back to how it was before",
+      "ex": "The new government threatened to reverse the reforms.",
+      "forms": [
+       "reverse",
+       "reversed"
+      ]
+     },
+     {
+      "w": "credibility gap",
+      "pos": "noun",
+      "def": "the difference between what a leader claims and what people believe",
+      "ex": "The prime minister faced a credibility gap over the economy.",
+      "forms": [
+       "credibility gap"
+      ]
+     },
+     {
+      "w": "inflation",
+      "pos": "noun",
+      "def": "the rate at which prices in general are rising",
+      "ex": "Pensions were increased in line with inflation.",
+      "forms": [
+       "inflation"
+      ]
+     },
+     {
+      "w": "deportation",
+      "pos": "noun",
+      "def": "the act of forcing someone to leave the country",
+      "ex": "The party called for the deportation of undocumented migrants.",
+      "forms": [
+       "deportations"
+      ]
+     },
+     {
+      "w": "far-right",
+      "pos": "adjective",
+      "def": "describing very strong conservative political views, often on immigration",
+      "ex": "The far-right party won seats in the southern regions.",
+      "forms": [
+       "far-right"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does Pedro Sanchez say he did for the Spanish economy during his time in power?",
+     "Is housing expensive where you live? Do young people there find it hard to leave home?",
+     "Do you think a government should be judged on economic figures, or on how people feel day to day?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason voters may turn against Sanchez despite economic growth?",
+     "Have you ever voted, or felt strongly about a political election? What made it feel important?",
+     "Is it fair to blame a government when housing costs rise? Who else might be responsible?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "DW",
+     "headline": "Spain's Sanchez makes final appeal to voters before election",
+     "url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think young people in your country care about politics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that something in your country or community was unfair",
+     "points": [
+      "What the situation was",
+      "When you first noticed it",
+      "Who was affected by it"
+     ],
+     "explain": "and explain how it made you feel and whether anything changed"
+    },
+    "p3": [
+     "Why do you think some people feel dissatisfied even when their government says the economy is doing well?",
+     "How important is affordable housing for young people's independence and happiness?",
+     "To what extent should governments be responsible for making sure ordinary people can afford to live comfortably?",
+     "Some people argue that economic statistics can hide deep inequalities in society. Do you agree, and what might be a better way to measure how well a country is doing?"
+    ]
+   },
+   "day": "2026-11-28",
+   "dayText": "Saturday 28 November 2026",
+   "follow": "Spanish election"
+  },
+  {
+   "id": "spain-bellwether-europe",
+   "order": 34,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Spanish election",
+   "title": {
+    "low": "Spain votes – and the world is watching",
+    "high": "Spain's election: a test case for the European left"
+   },
+   "teaser": {
+    "low": "Spain's election could change the direction of politics across Europe.",
+    "high": "If the left loses Spain, the last major socialist government in the EU falls."
+   },
+   "why": "Whether left-wing governments can deliver enough for ordinary people before the far right takes over.",
+   "exam": "To what extent do election results in one country shape political choices in others?",
+   "hook": {
+    "low": "Does one country's election affect your country?",
+    "high": "How much should voters in one country care about the political direction of their neighbours?"
+   },
+   "text": {
+    "a2": "Spain held a national election in November 2026. The prime minister, Pedro Sánchez, led a left-wing government. He raised the minimum wage and made some train journeys free. Many people in Europe and around the world watched this election closely.\n\nMost polls said Sánchez would lose. The right-wing People's Party and the far-right Vox party were expected to win. If they did, it would be the first time a far-right party had been in government in Spain since the country became a democracy.",
+    "b1": "Spain's prime minister Pedro Sánchez built a reputation as one of the last left-wing leaders in Europe. His government raised the minimum wage by 75%, made some train journeys free, and invested heavily in renewable energy. He also took strong positions on Gaza and on immigration, arguing that an open country would be richer than a closed one.\n\nMost polls ahead of the election suggested Sánchez would be replaced by a coalition of the right-wing People's Party and the far-right Vox. For many observers across Europe, this was about more than Spain. Spain was described as proof that a progressive path was still possible. Losing it, they said, would push the whole of Europe further to the right.",
+    "b2": "For years, Pedro Sánchez positioned himself as a counterweight to the global rise of the far right. His government raised the minimum wage by 75%, expanded free train travel, and pushed forward renewable energy. He rejected calls to increase military spending to 5% of GDP, openly opposed the war in Iran, and was the first senior European leader to accuse Israel of genocide in Gaza. On immigration, he argued that openness meant prosperity.\n\nPolls ahead of the election pointed to a coalition of the conservative People's Party and the far-right Vox replacing him. For the European left, the stakes were high. Spain was described as the last major EU country under socialist leadership. A Vox entry into government would also be historically significant: the first far-right party in a Spanish government since the death of Franco. Critics pointed to soaring housing costs as the government's main weakness — a failure that had driven hundreds of thousands of Spaniards onto the streets.",
+    "c1": "Pedro Sánchez had spent years projecting himself as evidence that left-wing politics could still win. His government raised the minimum wage by 75%, rolled out free rail travel, and built up renewable energy capacity — all while maintaining economic growth. He rejected NATO's 5% defence spending target, broke with European consensus by accusing Israel of genocide in Gaza, and championed a regularisation programme for undocumented migrants already living in Spain. By the time of the election, he was widely seen as an outlier: the rest of Europe had shifted considerably to the right.\n\nThe polls suggested he would lose to a coalition of the People's Party and the far-right Vox — the first time a far-right party would have entered government since Spain's return to democracy after Franco. For analysts watching from outside, the concern was that this would accelerate a broader trend, removing the EU's last major socialist government and reinforcing the drift towards the centre-right at the European level. The government's most damaging failure was housing: costs had risen sharply, sending hundreds of thousands into the streets and leaving many voters unconvinced that economic growth had improved their lives. As one political scientist put it, the social-democratic model had worked to a degree, but had been held back by deep inequality. Sánchez, he said, represented a last chance for social democracy in the west — and that chance appeared to be slipping away."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "the process of choosing leaders by voting",
+      "ex": "Spain held a national election in November.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "minimum wage",
+      "pos": "noun",
+      "def": "the lowest amount a worker can legally be paid",
+      "ex": "The government raised the minimum wage.",
+      "forms": [
+       "minimum wage"
+      ]
+     },
+     {
+      "w": "government",
+      "pos": "noun",
+      "def": "the group of people who run a country",
+      "ex": "The left-wing government lost the election.",
+      "forms": [
+       "government"
+      ]
+     },
+     {
+      "w": "democracy",
+      "pos": "noun",
+      "def": "a system where people choose their leaders by voting",
+      "ex": "Spain became a democracy after Franco died.",
+      "forms": [
+       "democracy"
+      ]
+     },
+     {
+      "w": "far-right",
+      "pos": "adjective",
+      "def": "describing very conservative political views, often nationalist",
+      "ex": "A far-right party was expected to join the government.",
+      "forms": [
+       "far-right"
+      ]
+     },
+     {
+      "w": "renewable energy",
+      "pos": "noun",
+      "def": "power from sources that do not run out, such as wind or sun",
+      "ex": "Spain invested heavily in renewable energy.",
+      "forms": [
+       "renewable energy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "counterweight",
+      "pos": "noun",
+      "def": "a force that balances or opposes another",
+      "ex": "Sánchez saw himself as a counterweight to the global far right.",
+      "forms": [
+       "counterweight"
+      ]
+     },
+     {
+      "w": "outlier",
+      "pos": "noun",
+      "def": "a person or thing that is very different from others in a group",
+      "ex": "His positions on immigration made him an outlier in Europe.",
+      "forms": [
+       "outlier"
+      ]
+     },
+     {
+      "w": "regularisation",
+      "pos": "noun",
+      "def": "the process of making something officially legal or accepted",
+      "ex": "He announced a regularisation programme for undocumented migrants.",
+      "forms": [
+       "regularisation"
+      ]
+     },
+     {
+      "w": "consensus",
+      "pos": "noun",
+      "def": "a general agreement among a group",
+      "ex": "He broke with European consensus on Gaza.",
+      "forms": [
+       "consensus"
+      ]
+     },
+     {
+      "w": "accelerate",
+      "pos": "verb",
+      "def": "to make something happen faster",
+      "ex": "A Sánchez defeat would accelerate the shift to the right.",
+      "forms": [
+       "accelerate",
+       "accelerating"
+      ]
+     },
+     {
+      "w": "inequality",
+      "pos": "noun",
+      "def": "an unfair situation where some people have much more than others",
+      "ex": "Deep inequality held back the benefits of growth.",
+      "forms": [
+       "inequality"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "A coalition of the PP and Vox was expected to win.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Sánchez's government do to help workers and travellers?",
+     "Is the minimum wage rising in your country? Do you think that is a good thing?",
+     "Should one country's election affect how other countries think about their politics?"
+    ],
+    "high": [
+     "Why do the article's sources suggest that a Sánchez defeat would matter beyond Spain's borders?",
+     "Have you ever changed your opinion about a political issue because of something that happened in another country?",
+     "Is it possible for a left-wing government to satisfy both progressive voters and those worried about housing costs and immigration?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+     "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+     "date": "2026-11-28"
+    }
+   ],
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026",
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are there any social issues, such as housing or wages, that you hear people around you talking about?",
+     "Have you ever noticed prices going up for things your family buys regularly?",
+     "Do you think ordinary people have enough say in the decisions that affect their lives?"
+    ],
+    "p2": {
+     "task": "Describe a time when you benefited from a change that someone else made on your behalf",
+     "points": [
+      "what the change was",
+      "when it happened",
+      "who made the change and why"
+     ],
+     "explain": "and explain what difference it made to you or the people around you"
+    },
+    "p3": [
+     "Why do you think housing costs have become such a big problem in many countries?",
+     "Some governments try to help poorer people by raising the minimum wage. Do you think this always works? Why or why not?",
+     "Why do you think voters sometimes turn away from a government even when the economy appears to be doing well?",
+     "To what extent do you think a country's immigration policy shapes its economic future, and who should decide what that policy looks like?"
+    ]
+   }
+  },
+  {
+   "id": "spain-far-right-election",
+   "order": 35,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Spanish election",
+   "title": {
+    "low": "Spain votes in an election that could bring the far right into government",
+    "high": "Spain's snap election tests Sanchez as far right eyes power for the first time since Franco"
+   },
+   "teaser": {
+    "low": "Spain is voting today, and the far right could share power for the first time in decades.",
+    "high": "A hung parliament and a resurgent far right could end eight years of Socialist rule in Madrid."
+   },
+   "why": "People disagree about whether immigration is helping or hurting Spain, and about whether the far right entering government would be a danger to rights won since the end of dictatorship.",
+   "exam": "To what extent should governments limit immigration in response to public pressure, even when the economic evidence suggests immigration is beneficial?",
+   "hook": {
+    "low": "Would you ever vote for a far-right party? Why or why not?",
+    "high": "When economic growth clearly benefits a country, why might ordinary people still feel they are worse off?"
+   },
+   "text": {
+    "a2": "Spain held a general election on Sunday. The Socialist Prime Minister, Pedro Sanchez, wanted to win enough seats to govern alone. He has led the country since 2018, but always with a small and fragile majority.\n\nThe main right-wing party, the Popular Party, was expected to win the most seats. It may need the support of the far-right party Vox to form a government. That would be the first time the far right has shared power in Spain since the dictatorship that ended in 1975.",
+    "b1": "Spain voted on Sunday in a snap election that Prime Minister Pedro Sanchez called after parliament blocked his plans to deal with a housing crisis. Sanchez has governed since 2018 but never with a solid majority. He was hoping enough left-wing and undecided voters would turn out to keep him in power.\n\nPolls placed the right-wing Popular Party ahead, though not by enough to govern alone. Its most likely partner would be Vox, an anti-immigration far-right party that could roughly double its number of seats. A coalition of the PP and Vox would be unprecedented in modern Spain. Sanchez warned it would roll back social rights, particularly for women. His opponents accused him of running a campaign based on fear rather than on his record.",
+    "b2": "Spain went to the polls on Sunday in an election Prime Minister Pedro Sanchez called early after parliament rejected his emergency housing decrees in October. Sanchez, who has led fragile minority governments since 2018, was hoping for a late surge of progressive voters to give left-wing parties a combined majority in the 350-seat parliament.\n\nPolls consistently showed the right-wing Popular Party finishing first, led by Alberto Nunez Feijoo. Because neither side was expected to win a majority on its own, Feijoo would likely need the support of Vox, the anti-immigration far-right party, to enter government. Such a coalition would have no precedent in Spain's democratic era, which only began after General Franco's dictatorship ended in 1975. Sanchez argued a PP-Vox government would reverse gains in social rights and undo efforts to formally recognise victims of the Franco era. His opponents pointed to corruption scandals, two deadly high-speed train crashes, and a surge in migrant arrivals as evidence that his government had failed.",
+    "c1": "Spain held a snap general election on Sunday after Prime Minister Pedro Sanchez lost a parliamentary vote on housing measures he considered urgent and chose to go to the country rather than limp on. It was a high-stakes gamble: polls had consistently placed his Socialist party behind the right-wing Popular Party, and Sanchez was relying on a late mobilisation of progressive and undecided voters to prevent the left losing power for the first time in eight years.\n\nThe deeper question hanging over the vote was whether the far-right, anti-immigration party Vox would enter a coalition government with the PP — something without precedent since the transition to democracy that followed Franco's dictatorship. Sanchez framed a PP-Vox alliance as an existential threat to rights Spaniards had come to take for granted, particularly for women and for victims of the Franco era seeking official recognition. His opponents dismissed this as scaremongering, pointing instead to corruption scandals, two rail disasters that killed 115 people, and persistent public frustration over housing costs and rising prices. That frustration was a recurring theme among voters, even those who acknowledged that Spain's economy had grown faster than most of its European neighbours. The gap between headline economic figures and lived experience had become one of Sanchez's most difficult problems to explain away."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose their government",
+      "ex": "There is a general election every four years.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties formed a coalition after neither won enough seats.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number",
+      "ex": "The party needed a majority to pass the law.",
+      "forms": [
+       "majority",
+       "majorities"
+      ]
+     },
+     {
+      "w": "housing crisis",
+      "pos": "noun phrase",
+      "def": "a situation where homes are too expensive or too few for people who need them",
+      "ex": "Young people are struggling to buy homes because of the housing crisis.",
+      "forms": [
+       "housing crisis"
+      ]
+     },
+     {
+      "w": "far right",
+      "pos": "noun phrase",
+      "def": "a political position that is very conservative and often anti-immigration",
+      "ex": "The far right did well in several European elections last year.",
+      "forms": [
+       "far right",
+       "far-right"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "Parliament voted against the new tax.",
+      "forms": [
+       "parliament"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unprecedented",
+      "pos": "adjective",
+      "def": "never having happened before",
+      "ex": "The two countries signed an unprecedented peace agreement.",
+      "forms": [
+       "unprecedented"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to fail",
+      "ex": "The ceasefire remained fragile after the talks.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "mobilisation",
+      "pos": "noun",
+      "def": "the act of organising people to take action",
+      "ex": "The campaign depended on the mobilisation of young voters.",
+      "forms": [
+       "mobilisation"
+      ]
+     },
+     {
+      "w": "regression",
+      "pos": "noun",
+      "def": "a return to an earlier and usually worse condition",
+      "ex": "Critics warned the policy would mean a regression in workers' rights.",
+      "forms": [
+       "regression"
+      ]
+     },
+     {
+      "w": "polarised",
+      "pos": "adjective",
+      "def": "divided into two completely opposing groups with no middle ground",
+      "ex": "Public debate has become deeply polarised on the issue.",
+      "forms": [
+       "polarised"
+      ]
+     },
+     {
+      "w": "ammunition",
+      "pos": "noun",
+      "def": "facts or events used to attack an opponent",
+      "ex": "The scandal gave his rivals fresh ammunition ahead of the vote.",
+      "forms": [
+       "ammunition"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period of time someone holds an official position",
+      "ex": "Her tenure as prime minister lasted just over two years.",
+      "forms": [
+       "tenure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Pedro Sanchez call an early election?",
+     "Is housing expensive or hard to find where you live? How do people feel about it?",
+     "Do you think it is dangerous when a far-right party enters government? Why?"
+    ],
+    "high": [
+     "The article says Spain's economy has grown faster than most of its neighbours, yet many voters are still unhappy. What does this suggest about the relationship between economic statistics and people's real lives?",
+     "Has your country ever had a moment when politics felt extremely polarised, as the article describes in Spain? What caused it?",
+     "When a democratically elected far-right party enters government, should other parties refuse to work with them, or is that undemocratic? Explain your view."
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Aol",
+     "headline": "Polls open in election that could see Spain's far right enter government",
+     "url": "https://www.aol.co.uk/articles/spain-votes-election-could-see-061436000.html",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you talk about politics with your family or friends?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a strong opinion about something happening in your community or country.",
+     "points": [
+      "What the issue was and why it mattered to you",
+      "When you became aware of it and how you found out",
+      "Who you discussed it with"
+     ],
+     "explain": "and explain why you felt it was important for ordinary people to pay attention to it."
+    },
+    "p3": [
+     "Why do you think some people lose trust in their government over time?",
+     "How important is it for a country to have a strong opposition party in parliament?",
+     "Some people say that when a country has had a dictatorship in the past, its democracy is more fragile than others. Do you agree?",
+     "To what extent should governments be able to limit individual freedoms in order to maintain social stability?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "spain-consequential-election",
+   "order": 36,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Spanish election",
+   "title": {
+    "low": "Spain holds its most important election in many years",
+    "high": "Spain votes in its most consequential election since the return of democracy"
+   },
+   "teaser": {
+    "low": "Nearly 39 million Spaniards vote as two very different sides fight for power.",
+    "high": "A bitterly divided Spain heads to the polls with turnout not seen since the end of dictatorship."
+   },
+   "why": "Whether a far-right party should be allowed to enter government through democratic means — and what that means for a country's history.",
+   "exam": "To what extent should voters be concerned when political parties publicly question the fairness of an election before the result is known?",
+   "hook": {
+    "low": "Have you ever felt that one election could change everything?",
+    "high": "Do you think it is ever right for politicians to tell voters the electoral system cannot be trusted?"
+   },
+   "text": {
+    "a2": "Nearly 39 million people in Spain voted on Sunday. Many people watched the election debates on TV and followed the news online. Experts thought that up to 80% of voters might vote — a level not seen for over 40 years.\n\nThere were two main sides. On the left was Prime Minister Pedro Sánchez. On the right was Alberto Núñez Feijóo and his party, the PP. A far-right party called Vox also supported the right. Many people felt this election was more important than any other in their lifetime.",
+    "b1": "Nearly 39 million Spaniards voted on Sunday in an election that attracted unusually high public attention. Large audiences watched TV debates, and party leaders even visited popular YouTubers to reach younger voters. Experts believed turnout could reach 80% — a level not seen since the 1970s, when Spain returned to democracy after the dictatorship of Francisco Franco.\n\nTwo strongly opposed political blocs competed for power. On the left, Prime Minister Pedro Sánchez led the Socialists. On the right, Alberto Núñez Feijóo's Popular Party was expected to win, with support from the far-right party Vox. Many voters and politicians on both sides agreed this was no ordinary election. Around 70% of people surveyed said it was more important than any previous vote.",
+    "b2": "Nearly 39 million Spaniards voted on Sunday in an election that generated exceptional public interest. TV debates drew huge audiences, and party leaders made appearances with popular YouTubers in a fight to win voters online. Turnout was expected to reach as high as 80% — levels not seen since Spain's return to democracy following Francisco Franco's dictatorship in the 1970s.\n\nTwo deeply opposed blocs competed for power. On the left stood Prime Minister Pedro Sánchez and his Socialist party. On the right, Alberto Núñez Feijóo's Popular Party was widely forecast to win, backed by the far-right party Vox. The left argued that a Vox role in government — the first time a party associated with aspects of the Franco era could return to power — made the election unlike any other. Meanwhile, Vox and the PP both raised doubts about the fairness of the vote before results were even counted, a tactic seen in far-right movements in other countries. Nearly one in three people surveyed said they did not fully trust the electoral process.",
+    "c1": "Nearly 39 million Spaniards voted on Sunday in an election widely described as the most consequential since the country's return to democracy. Public engagement was striking: television debates drew record audiences, party leaders courted popular YouTubers, and social media was flooded with campaign content. Turnout was forecast to reach as high as 80%, a level last seen during Spain's democratic transition following the end of Francisco Franco's dictatorship in the 1970s.\n\nThe contest laid bare a country divided into two irreconcilable blocs. The right, led by Alberto Núñez Feijóo's Popular Party and backed by the far-right Vox, entered the vote with a clear polling lead after more than eight years in opposition. The left, led by Prime Minister Pedro Sánchez, argued that what made the election genuinely historic was the prospect of a party that had defended aspects of the Franco era re-entering government for the first time since the dictatorship's end. The campaign was not without darker elements. Both Vox and the PP raised questions about the integrity of the vote before a single ballot was counted, following a pattern well established among far-right movements elsewhere. Nearly one in three survey respondents said they did not fully trust the fairness of the process — a figure that pointed to something harder to repair than any single election result."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vote",
+      "pos": "verb",
+      "def": "to make an official choice in an election",
+      "ex": "Millions of people voted on Sunday.",
+      "forms": [
+       "voted",
+       "vote"
+      ]
+     },
+     {
+      "w": "turnout",
+      "pos": "noun",
+      "def": "the number of people who go to vote",
+      "ex": "Experts expected a high turnout.",
+      "forms": [
+       "turnout"
+      ]
+     },
+     {
+      "w": "debate",
+      "pos": "noun",
+      "def": "a formal discussion between people with different views",
+      "ex": "The candidates took part in a TV debate.",
+      "forms": [
+       "debate",
+       "debates"
+      ]
+     },
+     {
+      "w": "dictatorship",
+      "pos": "noun",
+      "def": "a system where one leader has total control and people have no real choice",
+      "ex": "Spain lived under a dictatorship for nearly 40 years.",
+      "forms": [
+       "dictatorship"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of people or parties that work together",
+      "ex": "Two political blocs competed for power.",
+      "forms": [
+       "blocs",
+       "bloc"
+      ]
+     },
+     {
+      "w": "survey",
+      "pos": "noun",
+      "def": "a set of questions asked to find out what people think",
+      "ex": "A survey found that 70% felt the election was important.",
+      "forms": [
+       "survey",
+       "surveyed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "consequential",
+      "pos": "adjective",
+      "def": "having important and lasting effects",
+      "ex": "The vote was described as the most consequential in decades.",
+      "forms": [
+       "consequential"
+      ]
+     },
+     {
+      "w": "irreconcilable",
+      "pos": "adjective",
+      "def": "so different that agreement is impossible",
+      "ex": "The two sides held irreconcilable views on the future of Spain.",
+      "forms": [
+       "irreconcilable"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the quality of being honest and fair, without corruption",
+      "ex": "Several parties questioned the integrity of the electoral process.",
+      "forms": [
+       "integrity"
+      ]
+     },
+     {
+      "w": "forecast",
+      "pos": "verb/noun",
+      "def": "a statement about what is expected to happen",
+      "ex": "Polling forecasts pointed to a right-wing majority.",
+      "forms": [
+       "forecast",
+       "forecasts"
+      ]
+     },
+     {
+      "w": "indispensable",
+      "pos": "adjective",
+      "def": "too important to be left out",
+      "ex": "Vox would be an indispensable partner in any right-wing coalition.",
+      "forms": [
+       "indispensable"
+      ]
+     },
+     {
+      "w": "mobilization",
+      "pos": "noun",
+      "def": "the act of organising a large number of people to take action",
+      "ex": "High voter mobilization made the result harder to predict.",
+      "forms": [
+       "mobilization"
+      ]
+     },
+     {
+      "w": "traction",
+      "pos": "noun",
+      "def": "the process of an idea being accepted or believed more widely",
+      "ex": "The claim about electoral fraud appeared to gain traction with some voters.",
+      "forms": [
+       "traction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people were called to vote in Spain?",
+     "Do elections in your country attract the same kind of public interest? Why or why not?",
+     "Do you think it matters whether people vote, or is it enough that the choice exists?"
+    ],
+    "high": [
+     "Why might a high turnout make an election result harder to predict, even when polls point clearly in one direction?",
+     "Have you ever lived through or witnessed an election that felt genuinely historic? What made it feel that way?",
+     "Is it ever acceptable for a political party to publicly question the fairness of an election before the votes are counted?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Elpais",
+     "headline": "Spain goes to the polls in its most consequential election in decades",
+     "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election or would you like to when you are old enough?",
+     "Do you think it is important for young people to be interested in politics? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly about something happening in your country or community",
+     "points": [
+      "what the issue was",
+      "when you first became aware of it",
+      "who else around you felt the same way"
+     ],
+     "explain": "and explain why it mattered to you personally"
+    },
+    "p3": [
+     "Why do you think some elections attract much higher turnout than others?",
+     "How important is it for people to get political information from a variety of sources rather than just social media?",
+     "Some people argue that extreme political parties should not be allowed to take part in government even if they win votes fairly. What is your view?",
+     "Do you think democracy works better when voters are well-informed, or is simply having the right to vote enough? Can you explain your reasoning?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "spain-housing-immigration",
+   "order": 37,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Spanish election",
+   "title": {
+    "low": "Spain holds an election over housing and immigration",
+    "high": "Spain's snap election: housing crisis and immigration drive a sharp turn right"
+   },
+   "teaser": {
+    "low": "Spanish voters choose between the left and a possible far-right government.",
+    "high": "A housing crisis and rising anger over immigration may end eight years of socialist rule."
+   },
+   "why": "Whether high immigration strains public services or whether the housing crisis has other causes entirely.",
+   "exam": "To what extent should governments limit immigration in response to pressure on public housing and services?",
+   "hook": {
+    "low": "Should the government make it harder for people to move to your country?",
+    "high": "When public services are under pressure, is it fair to link the problem to immigration?"
+   },
+   "text": {
+    "a2": "Spain held a snap election on Sunday. Prime Minister Pedro Sanchez called it eight months early after his government could not pass laws to help people with housing costs. Rents in Spain have risen sharply, and many people cannot afford to stay in their homes.\n\nTwo main choices faced voters. Sanchez wanted to stay in power. The conservative People's Party, possibly with support from the far-right Vox party, hoped to replace him. Vox wants to end Sanchez's immigration policy and send many migrants back to their home countries. Some Spanish people feel that migrants receive too many benefits and that public services cannot cope.",
+    "b1": "Spain went to the polls on Sunday in a snap election called eight months ahead of schedule. Prime Minister Pedro Sanchez triggered it after his government failed to pass bills aimed at controlling soaring rents and protecting people from eviction. The issue became impossible to ignore in September, when an 87-year-old woman was carried out of her home on a stretcher because she could no longer pay her rent. The images caused mass protests across the country.\n\nThe conservative People's Party was expected to win the most seats, but would likely need the far-right Vox party to form a majority government. Vox has made immigration its central issue, calling for an end to mass regularisation of migrants and their removal if they do not contribute economically. Supporters of this position argue that public services are overwhelmed and that the system is unfair on people who have worked and paid taxes all their lives.",
+    "b2": "Spain held a snap election on Sunday, called eight months early by Prime Minister Pedro Sanchez after his government could not pass legislation to address the country's housing crisis. Rents have risen sharply across Spain, and in September the eviction of an 87-year-old woman who could no longer afford her rent provoked mass protests and pushed the issue to the centre of the campaign.\n\nPre-election surveys suggested the conservative People's Party would win the most seats but would need the far-right Vox party to reach the 176 seats required for a parliamentary majority. Vox, once a fringe movement that entered national politics by opposing Catalan independence, has since repositioned itself around immigration. It is calling for an end to mass regularisation of migrants and what it terms the \"remigration\" of those who do not contribute economically. Sanchez's supporters credit him with strong economic growth and a broad immigration policy, while his critics point to corruption scandals within his inner circle and a widespread feeling that public services have been stretched beyond their limits.",
+    "c1": "Spain's snap election, held Sunday, crystallised a tension familiar across much of Europe: a government that built its reputation on progressive social policy now fighting for survival against a coalition that has turned public anxiety about housing and immigration into a potent electoral force. Pedro Sanchez called the election eight months early after parliament blocked his bills on rent control and eviction protection. The immediate trigger was stark: in September, an 87-year-old woman was removed from her home on a stretcher because she could no longer meet her rent, and the images galvanised a country already exhausted by a chronic housing shortage.\n\nPre-election projections suggested the conservative People's Party would fall short of an outright majority alone and would likely govern with the support of Vox, a party that entered national politics opposing Catalan independence but has since rebuilt itself around the reversal of Sanchez's immigration policy. Vox's calls for an end to mass regularisation and the removal of migrants deemed economically inactive found real traction, particularly in the south. The underlying argument is a familiar one: that an open immigration policy, however defensible in principle, imposes costs on public infrastructure that fall hardest on those who have contributed for decades and now feel they are being asked to share what little the state provides. Sanchez's allies counter that Spain's economic record under his leadership is strong, and that blaming migrants for a housing crisis rooted in decades of underinvestment is both inaccurate and dangerous."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "The country held an election to choose a new leader.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "eviction",
+      "pos": "noun",
+      "def": "being legally forced to leave the place where you live",
+      "ex": "She faced eviction because she could not pay her rent.",
+      "forms": [
+       "eviction",
+       "evictions"
+      ]
+     },
+     {
+      "w": "rent",
+      "pos": "noun",
+      "def": "money paid regularly to live in a home you do not own",
+      "ex": "Rent in the city has gone up every year.",
+      "forms": [
+       "rent",
+       "rents"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number needed to win",
+      "ex": "The party needed a majority to form a government.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "two or more parties that join together to share power",
+      "ex": "The two parties formed a coalition after neither won enough seats.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "policy",
+      "pos": "noun",
+      "def": "a plan or set of rules made by a government",
+      "ex": "The government changed its policy on housing.",
+      "forms": [
+       "policy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "snap election",
+      "pos": "noun phrase",
+      "def": "an election called earlier than expected, usually for political reasons",
+      "ex": "The prime minister called a snap election to catch the opposition off guard.",
+      "forms": [
+       "snap election"
+      ]
+     },
+     {
+      "w": "regularisation",
+      "pos": "noun",
+      "def": "the official process of giving migrants legal status",
+      "ex": "The government's regularisation programme gave thousands of people the right to stay.",
+      "forms": [
+       "regularisation",
+       "mass regularisation"
+      ]
+     },
+     {
+      "w": "eviction",
+      "pos": "noun",
+      "def": "the legal removal of someone from their home, often by force",
+      "ex": "Protesters gathered outside the court to oppose the eviction.",
+      "forms": [
+       "eviction",
+       "evictions"
+      ]
+     },
+     {
+      "w": "traction",
+      "pos": "noun",
+      "def": "the degree to which an idea or argument gains support",
+      "ex": "The party's message on housing found real traction with working-class voters.",
+      "forms": [
+       "traction"
+      ]
+     },
+     {
+      "w": "fringe",
+      "pos": "adjective",
+      "def": "on the outer edge of accepted opinion, not taken seriously by most people",
+      "ex": "The movement was once considered fringe but is now a major political force.",
+      "forms": [
+       "fringe"
+      ]
+     },
+     {
+      "w": "crystallise",
+      "pos": "verb",
+      "def": "to make a situation or feeling suddenly clear and definite",
+      "ex": "The crisis crystallised public anger that had been building for years.",
+      "forms": [
+       "crystallised"
+      ]
+     },
+     {
+      "w": "potent",
+      "pos": "adjective",
+      "def": "powerful and effective, especially in its influence",
+      "ex": "Fear of job losses is a potent force in any election.",
+      "forms": [
+       "potent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Pedro Sanchez call an election eight months early?",
+     "Is housing expensive where you live? Do people get evicted for not paying rent?",
+     "Do you think the government should make it easier or harder for people from other countries to live and work in your country?"
+    ],
+    "high": [
+     "What does the story suggest about why Vox's message on immigration found support in the south of Spain?",
+     "Has your country ever had a political debate where housing and immigration became connected? What happened?",
+     "Is it fair to blame immigration for pressure on public services, or does that distract from other causes of the problem?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Spain votes in snap election dominated by housing and immigration issues",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you own your home or do you rent?",
+     "Has the cost of renting or buying a home changed in your city in recent years?",
+     "Do you think the government should do more to help people afford housing?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to deal with a difficult housing situation",
+     "points": [
+      "what the situation was",
+      "when it happened",
+      "who was involved"
+     ],
+     "explain": "and explain how you felt about it and what you did to try to solve the problem"
+    },
+    "p3": [
+     "Why do you think housing costs have risen so sharply in many countries in recent years?",
+     "Some people argue that high immigration puts pressure on housing and public services. How far do you agree?",
+     "Do you think it is the government's responsibility to make sure everyone can afford a decent home? Why or why not?",
+     "When economic problems like a housing crisis become serious, voters sometimes turn to more extreme political parties. Why do you think that happens, and is it a worrying trend?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "spain-snap-election-system",
+   "order": 38,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Spanish election",
+   "title": {
+    "low": "Spain votes again — its seventh election since 2011",
+    "high": "Spain's cycle of snap elections: how the system keeps breaking down"
+   },
+   "teaser": {
+    "low": "Spain is holding another early election. Why does this keep happening?",
+    "high": "A constitution built for stability has produced fifteen years of political deadlock."
+   },
+   "why": "Whether proportional representation makes democracy fairer or just makes it ungovernable.",
+   "exam": "To what extent does a proportional electoral system serve the interests of voters compared with a first-past-the-post system?",
+   "hook": {
+    "low": "Has your country ever had an election nobody wanted?",
+    "high": "When governments keep collapsing, is the system broken or is democracy working as it should?"
+   },
+   "text": {
+    "a2": "Spain held a general election on 29 November 2026. It was the seventh election the country has had since 2011. Prime Minister Pedro Sanchez called the early vote after he dissolved Parliament in October.\n\nSpain is a democracy with a parliament of 350 members. When no party wins enough seats, the parties must work together to form a government. If they cannot agree, the country holds a new election. This has happened many times in recent years.",
+    "b1": "Spain voted in a snap general election on 29 November 2026 — its seventh election since 2011. Prime Minister Pedro Sanchez, leader of the centre-left Socialist party, dissolved Parliament in October, bringing forward a vote that had been due in May 2027.\n\nSpain uses a proportional system, so seats in the 350-member Congress are shared out between parties according to how many votes each one receives. This means no single party usually wins a majority on its own. Smaller regional parties, particularly from Catalonia and the Basque Country, can hold real power by supporting — or refusing to support — a government. When no coalition can be agreed within 60 days, the constitution requires a fresh election.",
+    "b2": "On 29 November 2026, Spanish voters went to the polls for the seventh time since 2011. Prime Minister Pedro Sanchez dissolved Parliament in October, cutting short a term that was not due to end until May 2027. His outgoing government was a minority coalition between his own centre-left Socialist party and the smaller Sumar alliance, kept alive by the backing of regional parties.\n\nSpain's electoral system distributes seats province by province using a formula that tends to give regional parties — particularly those from Catalonia and the Basque Country — a level of influence that far exceeds their share of the national vote. Finishing first in an election does not guarantee power. In 2023 the conservative People's Party won the most seats but could not build a majority, and Sanchez assembled a fragile coalition instead. When no candidate can win a confidence vote within 60 days, the constitution forces a new election, which explains why repeat elections have become a defining feature of Spanish political life.",
+    "c1": "On 29 November 2026, Spain held its seventh general election since 2011 — a frequency that points to a structural tension at the heart of its democracy. Prime Minister Pedro Sanchez, whose centre-left Socialist party had governed in a minority coalition with Sumar and a shifting group of regional allies, dissolved Parliament in October rather than wait for a scheduled vote in May 2027.\n\nThe root of the instability lies in how seats are allocated. Spain's proportional system distributes the 350 seats in the Congress of Deputies province by province, a design that reliably fragments the chamber and magnifies the leverage of Catalan and Basque regional parties well beyond their national vote share. Neither of the two historically dominant parties — the Socialists and the conservative People's Party — can form a majority without assembling a coalition that often requires concessions to parties with conflicting national interests. When the 2023 election produced a hung parliament, the People's Party, which had won the most seats, was unable to govern; Sanchez instead stitched together an unlikely alliance to remain in office. Under Article 99 of the constitution, if no candidate survives a confidence vote within 60 days of the initial failure, the King dissolves both houses and a fresh election is called automatically. The system was designed to prevent the return of authoritarian rule, but its insistence on broad consensus has made stable majority government almost impossible to achieve."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "snap",
+      "pos": "adjective",
+      "def": "happening suddenly and earlier than planned",
+      "ex": "The prime minister called a snap election to catch his opponents off guard.",
+      "forms": [
+       "snap"
+      ]
+     },
+     {
+      "w": "dissolve",
+      "pos": "verb",
+      "def": "officially bring a parliament to an end before its time",
+      "ex": "The president decided to dissolve parliament after losing a key vote.",
+      "forms": [
+       "dissolved"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "The two parties formed a coalition because neither had enough seats alone.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number of votes or seats",
+      "ex": "A party needs a majority to pass laws without help from others.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "constituency",
+      "pos": "noun",
+      "def": "an area of a country that elects one or more members to parliament",
+      "ex": "Each constituency sends its results to the capital to be counted.",
+      "forms": [
+       "constituencies"
+      ]
+     },
+     {
+      "w": "proportional",
+      "pos": "adjective",
+      "def": "shared out according to size or number, so bigger groups get more",
+      "ex": "The seats were divided in a proportional way, so small parties also won some.",
+      "forms": [
+       "proportional"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "investiture",
+      "pos": "noun",
+      "def": "a formal vote in a parliament to approve a new head of government",
+      "ex": "The candidate lost the investiture vote and had to give up his bid to lead.",
+      "forms": [
+       "investiture"
+      ]
+     },
+     {
+      "w": "hung parliament",
+      "pos": "noun phrase",
+      "def": "a parliament in which no single party has a majority",
+      "ex": "After the hung parliament, weeks of difficult talks began.",
+      "forms": [
+       "hung parliament"
+      ]
+     },
+     {
+      "w": "abstention",
+      "pos": "noun",
+      "def": "the act of choosing not to vote for or against something",
+      "ex": "Several members chose abstention rather than vote against their own party.",
+      "forms": [
+       "abstentions"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation because others need something from you",
+      "ex": "Small regional parties used their leverage to win major policy concessions.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "allocate",
+      "pos": "verb",
+      "def": "officially give something, such as seats or money, to a particular group",
+      "ex": "The formula is used to allocate seats fairly between parties.",
+      "forms": [
+       "allocated"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "Building a stable coalition proved impossible after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to collapse",
+      "ex": "The fragile government survived only because no party wanted another election.",
+      "forms": [
+       "fragile"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened in Spain on 29 November 2026?",
+     "Does your country ever have early elections? What causes them?",
+     "Do you think it is a problem if a country has many elections in a short time? Why?"
+    ],
+    "high": [
+     "Why does winning the most seats in a Spanish election not mean a party can form the government?",
+     "Has your country ever had a period of political instability like this? How did people react?",
+     "Is a system that forces broad agreement between parties better or worse for ordinary voters than one that gives full power to a single winner?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indianexpress",
+     "headline": "Spain’s snap election: Why the nation is holding 7th general election since 2011",
+     "url": "https://indianexpress.com/article/explained/explained-global/spain-snap-general-election-2026-parliament-pedro-sanchez-10983488/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think most people around you are interested in politics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make a difficult choice or decision",
+     "points": [
+      "What the choice or decision was about",
+      "When and where this happened",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain why the decision felt difficult and what you finally decided to do"
+    },
+    "p3": [
+     "Why do you think some people choose not to vote in elections?",
+     "Do you think it is better for a country to be governed by one strong party or by several parties working together? Why?",
+     "Some people say that when governments change very often, it is hard for a country to make real progress. Do you agree?",
+     "Should ordinary citizens have more direct say in government decisions, for example through referendums? What are the advantages and disadvantages of that?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
   }
  ],
  "bigStories": [
