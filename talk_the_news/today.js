@@ -6612,6 +6612,1256 @@ window.NEWS = {
      "As more and more critical systems — such as banking, healthcare, and government — depend on software from a small number of large companies, what risks does this create for society as a whole?"
     ]
    }
+  },
+  {
+   "id": "pakistan-saudi-houthis",
+   "order": 34,
+   "place": "Islamabad, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Pakistan sends soldiers to Saudi Arabia",
+    "high": "Pakistan deploys troops to Saudi Arabia to defend against Houthi attacks"
+   },
+   "teaser": {
+    "low": "Pakistan is sending soldiers to help protect Saudi Arabia from Houthi attacks.",
+    "high": "Pakistan has deployed forces to Saudi Arabia under a trilateral defence pact as Houthi strikes on airports and energy sites intensify."
+   },
+   "why": "Whether countries should send their own soldiers to fight in another country's conflict — and where defence ends and war begins.",
+   "exam": "To what extent should countries be obliged to honour mutual defence agreements even when doing so risks drawing them into a wider conflict?",
+   "hook": {
+    "low": "Should one country send soldiers to help protect another country?",
+    "high": "When does sending troops to defend an ally risk turning a local conflict into a wider war?"
+   },
+   "text": {
+    "a2": "Pakistan is sending soldiers to Saudi Arabia to help protect it from attacks. The Houthis are an armed group from Yemen. They have been attacking Saudi Arabia for a long time, and the attacks have got worse recently.\n\nA ceremony was held in Pakistan before the soldiers left. Pakistan's defence minister and the Saudi ambassador were both there. Pakistan says the soldiers will work inside Saudi Arabia to help defend it. Pakistan and Saudi Arabia have had a defence agreement for many years.",
+    "b1": "Pakistan has sent soldiers to Saudi Arabia to help protect the country from Houthi attacks. The Houthis are an armed group from Yemen who have been fighting Saudi Arabia for more than ten years. Recently, their attacks on Saudi airports and energy sites have become more frequent and more serious.\n\nBefore the soldiers left Pakistan, a send-off ceremony was held. Pakistan's defence minister and Saudi Arabia's ambassador to Pakistan both attended. Pakistan's military said the soldiers would carry out defensive duties inside Saudi territory. No details were given about how many soldiers were sent or how long they will stay. Pakistan, Saudi Arabia, and Turkey signed a joint defence agreement in August, which says an attack on one country is an attack on all three.",
+    "b2": "Pakistan has deployed troops to Saudi Arabia to strengthen the kingdom's defences against growing Houthi attacks. The Houthis, an Iranian-backed armed group from Yemen, have intensified strikes on Saudi airports and energy infrastructure since Yemen's civil war escalated again in July. Previous attacks temporarily disrupted operations at the state oil company Saudi Aramco and forced the cancellation of international flights to Riyadh.\n\nA formal send-off ceremony was held in Islamabad, attended by Pakistan's defence minister and the Saudi ambassador. Pakistan's military said the troops would perform defensive duties within Saudi territory under existing cooperation arrangements. The deployment follows a trilateral defence agreement signed in August by Pakistan, Saudi Arabia, and Turkey, which treats an attack on any one member as an attack on all three. Pakistan and Turkey have both stressed that their role is defensive and does not include offensive operations against the Houthis inside Yemen. Egypt has also confirmed a military presence in Saudi Arabia for similar defensive purposes.",
+    "c1": "Pakistan has sent troops to Saudi Arabia as part of a deepening multilateral effort to defend the kingdom against an intensifying Houthi campaign. Since Yemen's civil war reignited in July — widely seen as an extension of the broader US-Iran confrontation — the Houthis have struck Saudi airports, energy installations, and civilian infrastructure with increasing frequency and reach. Attacks on Saudi Aramco have temporarily disrupted oil operations, and most international flights to Riyadh were cancelled at the height of the strikes.\n\nThe deployment was announced after a trilateral meeting in Islamabad between Pakistani, Turkish, and Saudi officials, reaffirming commitments under the Makkah Joint Defence Agreement signed in August, which stipulates that an armed attack on any one signatory is an attack on all three. Pakistan and Turkey have been careful to frame their involvement as purely defensive — protecting Saudi territory and holy sites — rather than offensive action inside Yemen. Egypt has separately confirmed troops in the kingdom for similar purposes. What remains unresolved is the distinction between defence and escalation: as more foreign forces concentrate on Saudi soil and the Houthi threat grows, the line between protecting an ally and joining a wider regional war becomes harder to hold."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "soldiers",
+      "pos": "noun",
+      "def": "people who are trained to fight in an army",
+      "ex": "The soldiers left for Saudi Arabia on Saturday.",
+      "forms": [
+       "soldiers"
+      ]
+     },
+     {
+      "w": "defend",
+      "pos": "verb",
+      "def": "to protect something or someone from attack",
+      "ex": "Pakistan sent troops to defend Saudi Arabia.",
+      "forms": [
+       "defend",
+       "defences"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent act against a person, place, or country",
+      "ex": "The Houthis carried out attacks on Saudi airports.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a decision made between two or more people or countries",
+      "ex": "The two countries signed a defence agreement.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "ceremony",
+      "pos": "noun",
+      "def": "a formal public event to mark something important",
+      "ex": "A send-off ceremony was held before the soldiers left.",
+      "forms": [
+       "ceremony"
+      ]
+     },
+     {
+      "w": "armed group",
+      "pos": "noun",
+      "def": "a group of people who carry weapons and fight",
+      "ex": "The Houthis are an armed group from Yemen.",
+      "forms": [
+       "armed group"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send military forces to a place for a specific purpose",
+      "ex": "Several countries have deployed troops to protect Saudi Arabia.",
+      "forms": [
+       "deployed",
+       "deployment"
+      ]
+     },
+     {
+      "w": "intensify",
+      "pos": "verb",
+      "def": "to become stronger or more serious",
+      "ex": "Houthi strikes on Saudi infrastructure have intensified since July.",
+      "forms": [
+       "intensified",
+       "intensifying"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs, such as roads, airports, and power",
+      "ex": "Attacks on energy infrastructure disrupted oil production.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "trilateral",
+      "pos": "adjective",
+      "def": "involving three countries or groups",
+      "ex": "The trilateral agreement binds Pakistan, Saudi Arabia, and Turkey.",
+      "forms": [
+       "trilateral"
+      ]
+     },
+     {
+      "w": "stipulate",
+      "pos": "verb",
+      "def": "to state something as a required condition",
+      "ex": "The pact stipulates that an attack on one member is an attack on all.",
+      "forms": [
+       "stipulates"
+      ]
+     },
+     {
+      "w": "escalation",
+      "pos": "noun",
+      "def": "a situation becoming more serious or dangerous",
+      "ex": "Both sides want to avoid further escalation of the conflict.",
+      "forms": [
+       "escalation"
+      ]
+     },
+     {
+      "w": "reaffirm",
+      "pos": "verb",
+      "def": "to state again that something is true or that you still support it",
+      "ex": "Pakistan reaffirmed its commitment to Saudi Arabia's security.",
+      "forms": [
+       "reaffirmed",
+       "reaffirming"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which three countries signed the joint defence agreement in August?",
+     "Does your country have defence agreements with other countries? Do people in your country generally support them?",
+     "Pakistan says its soldiers are there only to defend Saudi Arabia, not to attack the Houthis in Yemen. Do you think that distinction is realistic?"
+    ],
+    "high": [
+     "What does the article suggest about why the Houthi attacks have become worse since July?",
+     "Has your country ever sent soldiers abroad to support an ally? How did people at home react?",
+     "Pakistan and Turkey say their role is purely defensive. Is it possible to draw a clear line between defending one country and taking part in a wider war?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "The National",
+     "headline": "Pakistan sends troops to Saudi Arabia amid 'emerging security concerns'",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/11/29/pakistan-sends-troops-to-saudi-arabia-amid-emerging-security-concerns/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Does your country have a strong military? How do people in your country feel about the armed forces?",
+     "Have you ever seen soldiers or military equipment in your city or town? What was the occasion?",
+     "Do you think it is important for countries to have defence agreements with each other? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you helped someone who was in trouble or needed support",
+     "points": [
+      "what the situation was and why the person needed help",
+      "when and where this happened",
+      "who was involved and what you actually did"
+     ],
+     "explain": "and explain how you felt about stepping in to help and whether you think you made the right decision"
+    },
+    "p3": [
+     "Why do you think countries sometimes choose to send soldiers to help protect another country?",
+     "Do you think military alliances between countries make the world safer or more dangerous? Why?",
+     "Some people say that when a country sends troops abroad, it is helping a friend. Others say it risks starting a bigger war. Which view do you agree with more?",
+     "To what extent should international law decide when a country is allowed to use military force outside its own borders?"
+    ]
+   }
+  },
+  {
+   "id": "peru-ecuador-flooding",
+   "order": 35,
+   "place": "Lima, Peru",
+   "country": "Peru",
+   "region": "latam",
+   "lat": -12.0464,
+   "lon": -77.0428,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Floods kill dozens as El Niño hits Peru and Ecuador",
+    "high": "\"Extraordinary\" El Niño batters Pacific coast, killing 34 and driving up prices"
+   },
+   "teaser": {
+    "low": "Heavy rain has flooded streets, destroyed roads and forced hundreds from their homes.",
+    "high": "A record-breaking El Niño is drowning coastal communities and squeezing household budgets across two countries."
+   },
+   "why": "Who is responsible when a natural disaster makes food too expensive for poor families — governments, the global economy, or neither?",
+   "exam": "To what extent should wealthier nations be held financially responsible for climate-related disasters in poorer countries?",
+   "hook": {
+    "low": "Have you ever been stuck somewhere because of bad weather?",
+    "high": "When extreme weather hits a poor region, who do you think should pay for the damage?"
+   },
+   "text": {
+    "a2": "Heavy rain has caused rivers to overflow in Peru and Ecuador. Streets have flooded, roads have closed, and hundreds of people have had to leave their homes. At least 34 people have died in Ecuador since late August. In the Peruvian city of Piura, 143mm of rain fell in just one day — a record. Emergency workers rescued around 400 people from flooded homes.\n\nA weather event called El Niño is causing the storms. It warms the Pacific Ocean and brings heavy rain to these normally dry coasts. Forecasters say the rains will continue until at least February. Food prices are rising because floods have damaged crops and fish catches. Families say they cannot afford to buy enough food.",
+    "b1": "Rivers have burst their banks across northern Peru and coastal Ecuador after weeks of heavy rain driven by a powerful El Niño. At least 34 people have died in Ecuador since late August, including two killed when a mudslide hit their homes on Friday. In the Peruvian city of Piura, a record 143mm of rain fell in 24 hours, leaving streets under waist-high water. Rescue workers pulled around 400 people from flooded homes, while about a dozen remained trapped. The flooding also damaged more than 50 road sections in Ecuador and submerged part of the Pan-American Highway in Peru.\n\nEl Niño is a natural warming of the tropical Pacific that affects weather around the world. This episode has been classified as extraordinary, and forecasters warn it will remain at that strength until February. Beyond the immediate danger, the disaster is hurting ordinary people financially. Falling crop yields and fish catches have pushed food prices up, with annual inflation in Lima reaching its highest level in three years. Peru's central bank expects the economy to grow more slowly both this year and next because of the storms.",
+    "b2": "Weeks of torrential rain driven by an exceptionally powerful El Niño have caused severe flooding along the Pacific coast from Ecuador's border with Colombia down into northern Peru. At least 34 people have died in Ecuador since late August, and more than 50 road sections across the country were damaged by Saturday morning, cutting the main highway between Quito and the coast. In the Peruvian city of Piura, a record 143mm of rain fell in a single day — more than a hundred times the normal daily average for November. Rescue teams pulled around 400 people from flooded homes, and President Keiko Fujimori, who visited the area during a lightning storm, warned the country faces a \"mega Niño.\"\n\nForecasters have extended a red alert for northern Peru until Monday and say El Niño will remain at extraordinary strength until February. The crisis has reached well beyond the flood zones. Ecuador's local elections, originally rescheduled from February precisely to avoid El Niño's expected peak, were still disrupted, with dozens of polling stations relocated or at risk. In Lima — normally an arid city — residents are experiencing unusual heat alongside persistent drizzle. More seriously, declining harvests and fish catches have pushed annual inflation above 5%, and Peru's central bank expects the disaster to shave nearly a full percentage point off economic growth this year.",
+    "c1": "An extraordinary El Niño is inflicting severe damage along the Pacific coasts of Peru and Ecuador, with floodwaters inundating residential neighbourhoods, destroying road infrastructure, and killing at least 34 people in Ecuador alone since late August. In Piura, Peru's north-western city, 143mm of rain fell within 24 hours — more than a hundred times the November daily average — leaving streets under waist-high water and trapping residents inside their homes. President Keiko Fujimori, who toured a submerged neighbourhood during a lightning storm, has warned of a \"mega Niño\" and is coordinating emergency aid from both the United States and China, with the possibility of bringing forward financial assistance originally scheduled for 2027.\n\nWhat makes this disaster particularly difficult to contain is its reach beyond the immediate flood zones. The El Niño episode, characterised by Pacific sea surface temperatures roughly 5°C above historical averages, is forecast to remain at extraordinary strength until February — giving communities little prospect of relief. In Ecuador, local elections that authorities had already brought forward from February to dodge the anticipated peak were nonetheless disrupted, exposing the limits of institutional planning against an escalating climate event. At the economic level, the consequences fall hardest on those with least. Damaged harvests and collapsing fish catches have driven Lima's annual inflation to a three-year high above 5%, and Peru's central bank forecasts growth losses of close to one percentage point this year and more next year. For the families who depend on what they can earn each day, those numbers are not abstract."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "flood",
+      "pos": "noun",
+      "def": "a large amount of water covering land that is usually dry",
+      "ex": "The flood destroyed many homes near the river.",
+      "forms": [
+       "flood",
+       "flooded",
+       "flooding"
+      ]
+     },
+     {
+      "w": "overflow",
+      "pos": "verb",
+      "def": "to flow over the edge of something because it is too full",
+      "ex": "The river overflowed after three days of heavy rain.",
+      "forms": [
+       "overflow",
+       "overflowed",
+       "overflowing"
+      ]
+     },
+     {
+      "w": "rescue",
+      "pos": "verb",
+      "def": "to save someone from a dangerous situation",
+      "ex": "Firefighters rescued the family from the burning building.",
+      "forms": [
+       "rescue",
+       "rescued"
+      ]
+     },
+     {
+      "w": "record",
+      "pos": "noun",
+      "def": "the highest or lowest level ever measured",
+      "ex": "Yesterday's temperature was a record for this city.",
+      "forms": [
+       "record"
+      ]
+     },
+     {
+      "w": "inflation",
+      "pos": "noun",
+      "def": "the rate at which prices rise over time",
+      "ex": "High inflation means your money buys less than before.",
+      "forms": [
+       "inflation"
+      ]
+     },
+     {
+      "w": "alert",
+      "pos": "noun",
+      "def": "an official warning about danger",
+      "ex": "The government issued a red alert before the storm arrived.",
+      "forms": [
+       "alert",
+       "red alert"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "torrential",
+      "pos": "adjective",
+      "def": "falling extremely fast and in large quantities, used for rain",
+      "ex": "Torrential rain made it impossible to drive on the roads.",
+      "forms": [
+       "torrential"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs, such as roads, bridges and power",
+      "ex": "The floods caused serious damage to the country's infrastructure.",
+      "forms": [
+       "infrastructure",
+       "road infrastructure"
+      ]
+     },
+     {
+      "w": "arid",
+      "pos": "adjective",
+      "def": "receiving very little rain and therefore very dry",
+      "ex": "Few plants can survive in such an arid landscape.",
+      "forms": [
+       "arid",
+       "normally arid"
+      ]
+     },
+     {
+      "w": "yield",
+      "pos": "noun",
+      "def": "the amount of a crop produced from a piece of land",
+      "ex": "A dry summer reduced the wheat yield by a third.",
+      "forms": [
+       "yield",
+       "crop yields"
+      ]
+     },
+     {
+      "w": "inundate",
+      "pos": "verb",
+      "def": "to flood a place with water, or to overwhelm something",
+      "ex": "Floodwaters inundated the lower floors of every building on the street.",
+      "forms": [
+       "inundating",
+       "inundated"
+      ]
+     },
+     {
+      "w": "extraordinary",
+      "pos": "adjective",
+      "def": "far beyond what is normal or expected",
+      "ex": "The speed of the fire's spread was extraordinary.",
+      "forms": [
+       "extraordinary"
+      ]
+     },
+     {
+      "w": "shave",
+      "pos": "verb",
+      "def": "to reduce something by a small but significant amount",
+      "ex": "Rising costs could shave a point off the company's profits.",
+      "forms": [
+       "shave",
+       "shave off"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What record did the city of Piura set during the floods?",
+     "Is flooding a serious problem in your country? What usually causes it?",
+     "Do you think governments do enough to help people after a natural disaster?"
+    ],
+    "high": [
+     "The article says Ecuador moved its elections forward to avoid El Niño's expected peak, yet they were still disrupted. What does this suggest about the limits of planning for climate events?",
+     "Has a natural disaster or extreme weather ever affected your daily life — for example, your work, travel or food costs?",
+     "Some people argue that richer countries, which produce more pollution, should pay to help poorer countries recover from climate disasters. Do you agree?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+     "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "What is the weather usually like where you live? Do you enjoy it?",
+     "Have you ever been caught in a very bad storm or heavy rain? What happened?",
+     "How do extreme weather events affect daily life in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when bad weather seriously affected your plans or your daily life",
+     "points": [
+      "what the weather was like and what problems it caused",
+      "when this happened and where you were",
+      "who you were with or how other people around you were affected"
+     ],
+     "explain": "and explain how you coped with the situation and what you learned from the experience"
+    },
+    "p3": [
+     "Why do you think natural disasters like floods tend to affect poorer communities more severely than wealthier ones?",
+     "Who do you think should be responsible for helping people whose homes and livelihoods are destroyed by flooding — local government, national government, or international organisations?",
+     "Some people argue that rising food prices after a natural disaster are simply a result of supply and demand, so governments should not interfere. Do you agree?",
+     "To what extent do you think wealthier nations have a duty to fund climate adaptation in countries that contribute very little to global carbon emissions but suffer the most from extreme weather?"
+    ]
+   }
+  },
+  {
+   "id": "measles-vaccination-success",
+   "order": 36,
+   "place": "Geneva, Switzerland",
+   "country": "Switzerland",
+   "region": "europe",
+   "lat": 46.2044,
+   "lon": 6.1432,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Measles deaths are at their lowest ever, but millions of children are still not vaccinated",
+    "high": "Record low measles deaths mask deep vaccination inequities, WHO warns"
+   },
+   "teaser": {
+    "low": "The world has made huge progress against measles, but the disease is coming back in some countries.",
+    "high": "Measles deaths have fallen 91% since 2000, yet complacency and unequal vaccine access are reversing hard-won gains."
+   },
+   "why": "Whether governments, parents, or international organisations bear the most responsibility when vaccination rates fall.",
+   "exam": "To what extent should governments be able to compel parents to vaccinate their children against dangerous diseases?",
+   "hook": {
+    "low": "Should the government be able to tell parents to vaccinate their children?",
+    "high": "When vaccination rates fall and outbreaks return, who bears the greatest responsibility — governments, parents, or health organisations?"
+   },
+   "text": {
+    "a2": "Measles is a very dangerous disease. In 2025, about 72,000 people died from it. That sounds like a lot, but in 2000 the number was much higher. Vaccines have saved more than 60 million lives since then. The World Health Organization says this is an amazing achievement.\n\nBut there is still a problem. Around 29 million children did not get their measles vaccines in 2025. In poor countries, far fewer children are vaccinated than in rich ones. In some countries, like Pakistan, thousands of children got sick and many died. The WHO says every country must keep vaccinating children, or the disease will come back.",
+    "b1": "Deaths from measles fell to their lowest ever level in 2025, with around 72,000 people dying worldwide — a 91% drop since 2000. The World Health Organization says vaccines are responsible for saving more than 60 million lives over that period. Its director-general called it proof of \"the extraordinary life-saving power of vaccines.\"\n\nHowever, serious problems remain. Nearly 10 million people were infected in 2025, and 29 million children were not fully vaccinated. Coverage is much lower in poor countries than in wealthy ones. Pakistan alone recorded nearly 10,000 cases in the first months of 2026, with dozens of child deaths. The WHO also warned that Bolivia, Mexico and the United States lost their measles-free status recently. The organisation says every child must receive two vaccine doses, and that countries cannot afford to become complacent.",
+    "b2": "Measles deaths reached their lowest ever recorded level in 2025, with an estimated 72,000 fatalities globally — a 91% reduction since 2000. The World Health Organization attributes this progress directly to vaccination, crediting it with saving more than 60 million lives since the start of the century. Despite this, nearly 10 million people were infected last year, and 29 million children remained under-vaccinated.\n\nThe WHO warned that the gains are fragile and unevenly distributed. In high-income countries, over 90% of children receive both recommended doses, but in low-income countries the rates fall to 69% and 57% for the first and second doses respectively. Africa, with 16% of the world's population, accounted for nearly 40% of measles deaths. Pakistan recorded roughly 10,000 cases and 83 child deaths in just the first months of 2026. Even wealthy nations are losing ground: Bolivia, Mexico and the United States all lost their measles-free status this year. The WHO says two doses for every child, better disease monitoring and consistent immunisation efforts are essential to protect what has been achieved.",
+    "c1": "The WHO's latest data present a striking contradiction. Measles deaths fell to a historic low in 2025 — around 72,000, down 91% from 2000 — and vaccination has saved an estimated 60 million lives since the turn of the century. Yet the organisation's tone is one of alarm rather than celebration, because the conditions for a serious reversal are already in place.\n\nThe core problem is uneven coverage and what the WHO calls \"complacency.\" Globally, only 84% of children received a first vaccine dose in 2025, and just 77% a second. In low-income countries, those figures drop significantly. Africa bears a disproportionate burden, accounting for nearly 40% of deaths despite holding 16% of the world's population, with children in conflict-affected areas worst placed of all. Pakistan illustrates the acute end of the spectrum: an estimated one million children there have never received a single routine vaccine dose, and the country recorded roughly 10,000 measles cases in the first half of 2026 alone. Contributing factors include vaccine hesitancy, inadequate healthcare access and malnutrition. The situation is not confined to poorer nations. Canada re-established endemic transmission in late 2025, and the Americas region as a whole saw cases increase eightfold since 2000. Bolivia, Mexico and the United States all lost measles-free status in 2026. The number of countries verified as measles-free fell from 95 to 92 within a year. The WHO's message is unambiguous: elimination is not a permanent achievement; it requires continuous, equitable effort."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vaccine",
+      "pos": "noun",
+      "def": "a substance injected into the body to protect against a disease",
+      "ex": "Doctors gave the children a vaccine to stop them getting measles.",
+      "forms": [
+       "vaccine",
+       "vaccines"
+      ]
+     },
+     {
+      "w": "disease",
+      "pos": "noun",
+      "def": "a serious illness that can spread between people",
+      "ex": "Measles is a disease that can kill young children.",
+      "forms": [
+       "disease"
+      ]
+     },
+     {
+      "w": "vaccinated",
+      "pos": "adjective",
+      "def": "protected against a disease by an injection",
+      "ex": "Children who are not vaccinated can get very sick.",
+      "forms": [
+       "vaccinated",
+       "unvaccinated"
+      ]
+     },
+     {
+      "w": "outbreak",
+      "pos": "noun",
+      "def": "a sudden spread of a disease in one place",
+      "ex": "There was a large outbreak of measles in several cities.",
+      "forms": [
+       "outbreak",
+       "outbreaks"
+      ]
+     },
+     {
+      "w": "dose",
+      "pos": "noun",
+      "def": "one amount of medicine or vaccine given at one time",
+      "ex": "Every child needs two doses of the measles vaccine.",
+      "forms": [
+       "dose",
+       "doses"
+      ]
+     },
+     {
+      "w": "progress",
+      "pos": "noun",
+      "def": "improvement over time",
+      "ex": "The world has made great progress in reducing measles deaths.",
+      "forms": [
+       "progress"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "complacency",
+      "pos": "noun",
+      "def": "a dangerous feeling that there is no need to worry or act",
+      "ex": "The WHO warned that complacency after early success could allow the disease to return.",
+      "forms": [
+       "complacency",
+       "complacent"
+      ]
+     },
+     {
+      "w": "elimination",
+      "pos": "noun",
+      "def": "the complete removal of a disease from a region",
+      "ex": "Several countries lost their measles elimination status this year.",
+      "forms": [
+       "elimination",
+       "eliminated"
+      ]
+     },
+     {
+      "w": "endemic",
+      "pos": "adjective",
+      "def": "regularly present and spreading within a particular place",
+      "ex": "Measles became endemic in Canada again after vaccination rates fell.",
+      "forms": [
+       "endemic"
+      ]
+     },
+     {
+      "w": "inequity",
+      "pos": "noun",
+      "def": "an unfair difference between groups",
+      "ex": "Deep inequity in vaccine access means poor countries suffer far more deaths.",
+      "forms": [
+       "inequity",
+       "inequities"
+      ]
+     },
+     {
+      "w": "surveillance",
+      "pos": "noun",
+      "def": "careful and ongoing monitoring to detect problems early",
+      "ex": "Better disease surveillance would allow health workers to catch outbreaks sooner.",
+      "forms": [
+       "surveillance"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily damaged or broken after being built up with effort",
+      "ex": "The WHO stressed that decades of progress remain fragile without continued effort.",
+      "forms": [
+       "fragile",
+       "fragility"
+      ]
+     },
+     {
+      "w": "disproportionate",
+      "pos": "adjective",
+      "def": "larger or smaller than would be fair or expected",
+      "ex": "Africa bears a disproportionate share of measles deaths relative to its population.",
+      "forms": [
+       "disproportionate",
+       "disproportionately"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people died from measles in 2025, and how is that different from the year 2000?",
+     "In your country, do most children get vaccinated when they are young? Is it a free choice or required by law?",
+     "Do you think parents should have the right to refuse vaccines for their children? Why or why not?"
+    ],
+    "high": [
+     "The article says countries that had eliminated measles are now losing that status. What does this suggest about how difficult it is to maintain public health achievements?",
+     "In your country, how much trust do people generally have in government health programmes and vaccination campaigns?",
+     "Some people argue that individual freedom must be balanced against the public good in matters like vaccination. Where do you stand, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "headline": "Measles deaths hit historic low, WHO warns of vaccine gaps",
+     "url": "http://www.africanews.com/2026/11/29/measles-deaths-hit-historic-low-who-warns-of-vaccine-gaps/",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Pakistan measles cases rise as WHO warns of vaccination gaps",
+     "url": "https://www.thehindu.com/news/international/pakistan-measles-cases-rise-as-who-warns-of-vaccination-gaps/article71756980.ece",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you remember having any vaccinations as a child? How did you feel about them?",
+     "How important do you think it is for people to have regular health check-ups?",
+     "In general, do people in your country take good care of their health? Why do you think that is?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you recovered from an illness",
+     "points": [
+      "what the illness was and how serious it seemed at the time",
+      "when this happened and what treatment or care was given",
+      "who helped during the recovery"
+     ],
+     "explain": "and explain how the experience changed the way you or your family think about health"
+    },
+    "p3": [
+     "Why do you think some parents choose not to vaccinate their children, even when vaccines are available and free?",
+     "Do you think governments have the right to make certain vaccinations compulsory? Why or why not?",
+     "Vaccination rates are much lower in poor countries than in rich ones. Who do you think bears the greatest responsibility for closing that gap?",
+     "Some argue that misinformation about vaccines on social media now poses as big a threat to public health as lack of access to vaccines. To what extent do you agree with that view?"
+    ]
+   }
+  },
+  {
+   "id": "golf-pga-championship",
+   "order": 37,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Unknown German golfer wins Australian PGA Championship",
+    "high": "Rank outsider Von Dellingshausen claims Australian PGA title"
+   },
+   "teaser": {
+    "low": "A German golfer nobody expected to win took the top prize in Sydney.",
+    "high": "At 350-1, Nicolai Von Dellingshausen was barely on anyone's radar — until Sunday."
+   },
+   "why": "Whether sporting upsets are good for the game, and what they mean for how we judge favourites and underdogs.",
+   "exam": "To what extent do major sporting tournaments benefit from unexpected winners rather than established champions?",
+   "hook": {
+    "low": "Have you ever been surprised by an underdog winning something big?",
+    "high": "When an unknown player beats the favourites, does it make sport more exciting or less meaningful?"
+   },
+   "text": {
+    "a2": "Nicolai Von Dellingshausen is a German golfer. Not many people knew him before this week. He won the Australian PGA Championship in Sydney on Sunday. He finished at 16 under par, two shots ahead of the other players.\n\nThree other golfers finished in second place together: Haydn Barron from Australia, Kiradech Aphibarnrat from Thailand, and Nicolai Hojgaard from Denmark. None of them got close enough to challenge. Adam Scott, a former world number one from Australia, finished fifth. The winner also received an invitation to next year's US PGA Championship in Texas.",
+    "b1": "Nicolai Von Dellingshausen, a German golfer few people had heard of, won the Australian PGA Championship in Sydney on Sunday. He went into the final round with a three-shot lead and kept his nerve, finishing at 16 under par to win by two shots. Before the tournament, he was listed at 350-1 to win.\n\nThree players — Australian Haydn Barron, Thailand's Kiradech Aphibarnrat, and Denmark's Nicolai Hojgaard — finished joint second but were never really in the fight. Denmark's Hojgaard closed strongly with a 65, but it was not enough. Australia's former world number one Adam Scott finished fifth. As well as a prize of $425,000, Von Dellingshausen earned a place at next year's US PGA Championship in Texas.",
+    "b2": "Few people expected Nicolai Von Dellingshausen to lift the Kirkwood Cup in Sydney on Sunday. The German was listed at 350-1 before the tournament, yet he converted a three-shot overnight lead into a two-shot victory at the Australian PGA Championship, finishing at 16 under par.\n\nHis final round was not flawless — he did not make a birdie until the 14th hole — but his lead was never seriously threatened. Nicolai Hojgaard, the Danish star, closed with a 65 to get within one shot, yet Von Dellingshausen held steady over his final three holes to secure the win. Haydn Barron from Australia will look back on a poor second-round 75 as the round that cost him. Former world number one Adam Scott finished fifth after a solid closing 68. The victory earned Von Dellingshausen $425,000 and a first invitation to the US PGA Championship in Texas.",
+    "c1": "Nicolai Von Dellingshausen arrived in Sydney as one of golf's least-heralded names, priced at 350-1 by those who set the odds. By Sunday evening, the German had his name on the Kirkwood Cup, winning the Australian PGA Championship by two shots at 16 under par — a result that few had the imagination to predict.\n\nWhat made the victory convincing was not brilliance so much as composure. Von Dellingshausen went into the final round three shots clear and, despite not recording a birdie until the 14th hole, never gave the field a genuine opening. Denmark's Nicolai Hojgaard closed with a 65 to pull within one shot, and Thailand's Kiradech Aphibarnrat threw away his best chance with a three-putt on the second-to-last hole, but the German navigated the closing stretch — birdie, bogey, par — without flinching. Australia's Adam Scott, a two-time champion and former world number one, impressed late with a 68 but finished fifth, eight shots clear of crowd favourite Cameron Smith. The prize of $425,000 came with a two-year European Tour exemption and an invitation to next year's US PGA Championship in Texas — confirmation, if any were needed, that Von Dellingshausen is no longer flying under the radar."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "championship",
+      "pos": "noun",
+      "def": "a competition to find the best player or team",
+      "ex": "She trained hard to compete in the national championship.",
+      "forms": [
+       "championship"
+      ]
+     },
+     {
+      "w": "ahead",
+      "pos": "adverb",
+      "def": "further forward or in a better position than others",
+      "ex": "He was two points ahead at the end of the game.",
+      "forms": [
+       "ahead"
+      ]
+     },
+     {
+      "w": "challenge",
+      "pos": "verb",
+      "def": "to try hard to beat someone who is winning",
+      "ex": "No one was able to challenge the leader.",
+      "forms": [
+       "challenge"
+      ]
+     },
+     {
+      "w": "finished",
+      "pos": "verb",
+      "def": "came to the end of a competition in a particular position",
+      "ex": "She finished third in the race.",
+      "forms": [
+       "finished"
+      ]
+     },
+     {
+      "w": "invite",
+      "pos": "noun",
+      "def": "a chance to take part in a special event",
+      "ex": "He received an invite to the final.",
+      "forms": [
+       "invite",
+       "invitation"
+      ]
+     },
+     {
+      "w": "prize",
+      "pos": "noun",
+      "def": "money or an award given to the winner",
+      "ex": "The prize for first place was $10,000.",
+      "forms": [
+       "prize"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "composure",
+      "pos": "noun",
+      "def": "the ability to stay calm under pressure",
+      "ex": "She showed great composure in the final set.",
+      "forms": [
+       "composure"
+      ]
+     },
+     {
+      "w": "heralded",
+      "pos": "adjective",
+      "def": "talked about or praised in advance",
+      "ex": "The film was widely heralded before its release.",
+      "forms": [
+       "heralded",
+       "unheralded"
+      ]
+     },
+     {
+      "w": "converted",
+      "pos": "verb",
+      "def": "successfully changed one thing into another, such as a lead into a win",
+      "ex": "He converted his overnight advantage into victory.",
+      "forms": [
+       "converted"
+      ]
+     },
+     {
+      "w": "exemption",
+      "pos": "noun",
+      "def": "official permission to avoid a rule that applies to others",
+      "ex": "She was granted an exemption from the qualifying rounds.",
+      "forms": [
+       "exemption"
+      ]
+     },
+     {
+      "w": "composure",
+      "pos": "noun",
+      "def": "calmness and self-control in a difficult situation",
+      "ex": "The goalkeeper kept his composure under intense pressure.",
+      "forms": [
+       "composure"
+      ]
+     },
+     {
+      "w": "flinching",
+      "pos": "verb",
+      "def": "reacting to difficulty or danger by pulling back or showing weakness",
+      "ex": "He completed the task without flinching.",
+      "forms": [
+       "flinching",
+       "flinch"
+      ]
+     },
+     {
+      "w": "navigated",
+      "pos": "verb",
+      "def": "moved through something carefully and successfully",
+      "ex": "She navigated the difficult questions with skill.",
+      "forms": [
+       "navigated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the Australian PGA Championship take place, and who won it?",
+     "Is golf popular in your country? Do people play it, or is it mainly watched on television?",
+     "Do you think it is more exciting to watch a tournament when an unknown player wins, or when a famous champion wins?"
+    ],
+    "high": [
+     "Why do you think Von Dellingshausen's lead was described as \"never genuinely threatened\" even though Hojgaard got to within one shot?",
+     "Have you ever supported an underdog in sport or in another area of life? What happened?",
+     "Some people argue that ranking systems and odds make sport feel predictable. Do you think this is a problem for major tournaments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "ABC News (Australia)",
+     "headline": "Unheralded German cruises to Australian PGA Championship",
+     "url": "https://www.abc.net.au/news/2026-11-29/von-dellingshausen-wins-australian-pga-championship/107440310",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing any sports? Which ones?",
+     "Have you ever supported a team or player that most people did not expect to win? What happened?",
+     "Do you think sport is an important part of life? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know achieved something that other people did not expect",
+     "points": [
+      "what the achievement was and why people thought it was unlikely",
+      "when and where it happened",
+      "who was there to see it"
+     ],
+     "explain": "and explain how it felt to succeed against the odds and what made the achievement possible"
+    },
+    "p3": [
+     "Why do you think people often find it exciting when an underdog beats a strong favourite in sport?",
+     "Do you think media and sponsorship companies put too much focus on a small number of star athletes and ignore less famous competitors? Why?",
+     "Some people argue that large prize money in professional sport is unfair because it means only wealthy countries can produce top-level athletes. How far do you agree?",
+     "To what extent does success in sport depend on natural talent, and to what extent does it depend on hard work, opportunity, and financial support?"
+    ]
+   }
+  },
+  {
+   "id": "sap-cyberattack-nov2026",
+   "order": 38,
+   "place": "Berlin, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 52.52,
+   "lon": 13.405,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers break into SAP but do not steal customer data",
+    "high": "SAP confirms breach of internal systems in \"Project Granite\" attack"
+   },
+   "teaser": {
+    "low": "Europe's biggest tech company was attacked by hackers this week.",
+    "high": "SAP says customer data is safe after hackers reportedly stole employee tokens and copied source code from GitHub."
+   },
+   "why": "Companies say customer data is safe after attacks, but customers cannot check this themselves — should we trust those claims?",
+   "exam": "To what extent should governments require companies to disclose the full details of a cyberattack, rather than allowing them to manage the information themselves?",
+   "hook": {
+    "low": "Do you trust big companies to tell the truth after a hack?",
+    "high": "When a company says your data is safe after a breach, how much should you believe them?"
+   },
+   "text": {
+    "a2": "SAP is Europe's biggest tech company. It is based in Germany. This week, hackers broke into its computer systems. SAP gave this attack the internal name \"Project Granite.\" The company told its employees about the attack in a private letter.\n\nSAP says that no customer data was stolen. It says it acted quickly to protect its systems. Hackers may have copied some of SAP's program code, but the company has not confirmed this. November has seen a large number of cyberattacks on big organisations around the world.",
+    "b1": "SAP, Europe's most valuable technology company, confirmed this week that hackers broke into its systems. The company referred to the incident internally as \"Project Granite\" and informed employees by letter that it was dealing with an active security problem. SAP told staff that all information about the attack must stay inside the company.\n\nAccording to reports, the hackers may have stolen authentication tokens — a kind of digital key — from SAP employees on the coding platform GitHub. This may have allowed them to copy some of SAP's source code. SAP says there is no evidence that customer data was accessed. The company says it took immediate steps to protect its services. The attack is one of many in a month that some are calling \"Nightmare November.\"",
+    "b2": "SAP, the most valuable technology company in Europe, confirmed this week that hackers had broken into its internal systems in an attack the company named \"Project Granite.\" The breach was first reported by the German publication Der Spiegel, which described an internal letter sent to SAP employees. The letter told staff that the company was fighting an active security incident and that all information about it must remain strictly internal.\n\nReports suggest the hackers targeted authentication tokens — digital credentials used to verify identity — belonging to SAP employees on the code-sharing platform GitHub. By stealing these tokens, the attackers may have been able to manipulate and copy parts of SAP's source code. SAP has denied that any customer business data was accessed and says it took immediate protective measures. The attack is part of a wider pattern. November alone has seen breaches at FIFA, a CIA intelligence platform, and several major banks. Security researchers believe AI tools are increasingly being used to carry out attacks at a speed and scale that is difficult for humans to defend against.",
+    "c1": "SAP, Europe's highest-valued technology company, confirmed this week that it had suffered a significant cyberattack, internally codenamed \"Project Granite.\" The breach came to light through the German publication Der Spiegel, which obtained an internal company letter informing employees of an active security incident and instructing them to keep all details strictly confidential. The company confirmed the attack but offered limited specifics, stating only that it had taken \"necessary measures\" and that there was \"no evidence of unauthorised access to customer business data.\"\n\nThe more troubling detail lies in what may have been compromised. Reports suggest hackers stole authentication tokens from SAP employees on GitHub — the platform where developers store and collaborate on code — and used those tokens to access, manipulate, and copy portions of SAP's source code, possibly with the help of AI agents. Source code is the foundation of a company's products; its theft can expose vulnerabilities that enable future attacks. SAP has not confirmed this. The company's careful, reassuring language points to a tension that runs through corporate responses to breaches: organisations control the information, set the terms of disclosure, and have strong commercial incentives to minimise alarm. The attack sits within a broader crisis. November has seen so many major breaches — at FIFA, a CIA intelligence platform, and large financial institutions — that the month has been described in security circles as \"Nightmare November.\" Researchers warn that AI is lowering the barrier to large-scale attacks, allowing them to be planned and executed with minimal human involvement."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "an attempt to damage or break into something",
+      "ex": "The attack on the company's systems lasted several hours.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an occasion when someone gets into a system without permission",
+      "ex": "The breach was discovered on Tuesday morning.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions that make a programme work",
+      "ex": "Programmers protect their source code carefully.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "internal",
+      "pos": "adjective",
+      "def": "inside an organisation, not for the public",
+      "ex": "She sent an internal letter to all staff.",
+      "forms": [
+       "internal"
+      ]
+     },
+     {
+      "w": "confirm",
+      "pos": "verb",
+      "def": "to say officially that something is true",
+      "ex": "The company confirmed the hack the next day.",
+      "forms": [
+       "confirmed"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key that proves who you are online",
+      "ex": "A stolen token can give hackers access to a system.",
+      "forms": [
+       "tokens"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone is who they claim to be",
+      "ex": "Two-factor authentication makes accounts harder to break into.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "information used to prove identity, such as a password or token",
+      "ex": "The hackers obtained the credentials of several employees.",
+      "forms": [
+       "credentials"
+      ]
+     },
+     {
+      "w": "manipulate",
+      "pos": "verb",
+      "def": "to change or control something in a way that is not straightforward",
+      "ex": "They manipulated the code to hide what they had done.",
+      "forms": [
+       "manipulate",
+       "manipulating"
+      ]
+     },
+     {
+      "w": "disclose",
+      "pos": "verb",
+      "def": "to make information known, especially information that was private",
+      "ex": "The company was slow to disclose the full extent of the damage.",
+      "forms": [
+       "disclosure"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "a weakness that can be exploited by an attacker",
+      "ex": "The stolen code may reveal vulnerabilities in future products.",
+      "forms": [
+       "vulnerabilities"
+      ]
+     },
+     {
+      "w": "codename",
+      "pos": "noun",
+      "def": "a name used to refer to something secretly or internally",
+      "ex": "The operation was given the codename \"Granite.\"",
+      "forms": [
+       "codenamed"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an unauthorised entry into a secure system",
+      "ex": "The breach went undetected for several days.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say had been stolen in the attack?",
+     "Have you ever had your personal data stolen or been worried about it?",
+     "Should companies always tell the public straight away when they are hacked?"
+    ],
+    "high": [
+     "What does the fact that SAP tried to keep the attack secret tell us about how companies handle cybersecurity incidents?",
+     "Have you ever changed your behaviour online — such as using stronger passwords — after hearing about a major breach?",
+     "Is it reasonable to trust a company's claim that your data is safe when the company itself has an interest in saying so?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatoday",
+     "headline": "SAP hit by cyberattack, says no sign of customer data being breached",
+     "url": "https://www.indiatoday.in/technology/news/story/sap-hit-by-cyberattack-says-no-sign-of-customer-data-being-breached-3047999-2026-11-27",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet for important personal tasks, like banking or shopping?",
+     "Have you ever worried about the safety of your personal information online?",
+     "Do you think people your age are careful enough about their passwords and online accounts?"
+    ],
+    "p2": {
+     "task": "Describe a time when you were concerned about your personal data or privacy online",
+     "points": [
+      "what happened or what made you worried",
+      "when this was and how you found out about it",
+      "who was involved or who you spoke to about it"
+     ],
+     "explain": "and explain what you did about it and how you felt afterwards"
+    },
+    "p3": [
+     "Do you think ordinary people understand the risks of storing personal information online?",
+     "Who do you think is responsible for keeping people's data safe — individuals, companies, or governments?",
+     "When a company says its customers' data is safe after a cyberattack, how much should the public trust that claim?",
+     "Some people argue that because so much of modern life depends on large technology companies, those companies should be held to much stricter legal standards when a breach occurs. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "sap-project-granite-github",
+   "order": 39,
+   "place": "Berlin, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 52.52,
+   "lon": 13.405,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers broke into SAP's code systems",
+    "high": "SAP breach exposes supply chain risk after developer credentials stolen"
+   },
+   "teaser": {
+    "low": "Attackers got into the systems SAP uses to build its software.",
+    "high": "Stolen authentication tokens gave attackers access to SAP's source code repositories, raising fears of a poisoned update reaching global clients."
+   },
+   "why": "Companies and governments worldwide rely on SAP software, so a breach at the development level could affect far more than SAP itself.",
+   "exam": "To what extent should software companies be held legally responsible when a security failure in their development systems puts their clients at risk?",
+   "hook": {
+    "low": "Would you trust a company again after it was hacked?",
+    "high": "Should companies that handle critical infrastructure software face stricter legal duties to disclose breaches immediately?"
+   },
+   "text": {
+    "a2": "SAP is a large German company that makes software used by businesses and governments around the world. In late November 2026, hackers got into the systems that SAP's programmers use to write and store their code. The attackers stole digital login details belonging to SAP employees. SAP said it found suspicious activity and acted quickly to protect its customers.\n\nSAP told reporters that, so far, no customer business data was taken. It did not name the attackers or say exactly how they got in. The investigation is continuing. Internally, the company called the incident \"Project Granite.\"",
+    "b1": "SAP, Europe's largest software company, confirmed a security incident on 27 November 2026. Attackers are believed to have stolen authentication tokens — digital keys that let someone enter a system without typing a password each time. These tokens apparently gave the hackers access to SAP's GitHub repositories, where programmers store and update the company's source code. Reports also suggest that some files were altered, though SAP has not confirmed this.\n\nSAP said early checks found no evidence that customer business data was accessed without permission. The company restricted access to its development systems, paused some automated processes, and replaced certain security keys. The internal investigation was given the name \"Project Granite.\" The identity of the attackers remains unknown.",
+    "b2": "On 26 November 2026, the German magazine Der Spiegel reported that hackers had targeted SAP's software development infrastructure. SAP, based in Walldorf and considered Europe's biggest software company, confirmed suspicious activity the following day. According to sources cited by Der Spiegel and the Handelsblatt, attackers stole authentication tokens belonging to SAP employees — digital credentials that grant access to protected systems without requiring a password. Those tokens are said to have been used to enter GitHub repositories where SAP's source code is stored, copy proprietary code, and alter certain files.\n\nSAP stated that its investigation had so far found no unauthorised access to customer business data. However, security specialists draw a clear line between a company's development environment and its customers' data: breaching one does not automatically mean the other is compromised. The greater concern is a supply-chain scenario: if altered code were included in a software update sent to clients, the damage could spread far beyond SAP's own systems. SAP has not confirmed that any modified code reached customers. The investigation, internally named \"Project Granite,\" is ongoing.",
+    "c1": "On 26 November 2026, Der Spiegel reported that SAP's software development infrastructure had been compromised in what the company was internally calling \"Project Granite.\" SAP, headquartered in Walldorf with over 110,000 employees and revenues of 36.8 billion euros in 2025, supplies enterprise resource planning systems to major corporations, financial institutions, and public-sector organisations worldwide. The breach is reported to have involved the theft of employee authentication tokens — credentials that allow access to secured environments without repeated password entry — which attackers then used to reach GitHub repositories holding SAP's proprietary source code. Sources told the Handelsblatt that certain software files were also modified.\n\nSAP confirmed suspicious activity on 27 November and said immediate steps were taken: GitHub access was restricted, some automated development pipelines were suspended, and code-signing keys were replaced. The company stated that no unauthorised access to customer business data had been detected at that point. That distinction matters, but it does not fully resolve the risk. If altered code were distributed through an official software update, clients would have no reason to suspect a problem. Der Spiegel also raised the possibility that AI agents played a role in the intrusion, though no verified evidence has been published. SAP has not disclosed the attackers' identity, the full extent of what was accessed, or a timetable for concluding the investigation. For the thousands of organisations that depend on SAP software to run their finances, supply chains, and operations, the central question — whether the breach stayed inside SAP's walls — remains open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "someone who breaks into computer systems illegally",
+      "ex": "The hacker stole login details from the company.",
+      "forms": [
+       "hackers",
+       "hacker"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key that proves who you are online",
+      "ex": "Her token let her log in without a password.",
+      "forms": [
+       "tokens",
+       "token"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions that make a program work",
+      "ex": "The attackers copied the source code for the software.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a place online where programmers store and share code",
+      "ex": "Each programmer saved their work to the repository.",
+      "forms": [
+       "repositories"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong",
+      "ex": "The company noticed suspicious activity on its servers.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process of finding out what happened",
+      "ex": "Police opened an investigation into the breach.",
+      "forms": [
+       "investigation",
+       "investigating"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving you are who you say you are",
+      "ex": "Strong authentication stops attackers from entering a system.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and tools that something depends on",
+      "ex": "The attack targeted the company's development infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "proprietary",
+      "pos": "adjective",
+      "def": "owned by a company and kept secret from others",
+      "ex": "The hackers copied proprietary code worth millions.",
+      "forms": [
+       "proprietary"
+      ]
+     },
+     {
+      "w": "supply chain",
+      "pos": "noun",
+      "def": "the connected series of steps from making a product to delivering it",
+      "ex": "A flaw in the supply chain can affect every customer.",
+      "forms": [
+       "supply chain"
+      ]
+     },
+     {
+      "w": "compromise",
+      "pos": "verb",
+      "def": "to damage or weaken the security of something",
+      "ex": "Stolen passwords compromised the entire network.",
+      "forms": [
+       "compromised",
+       "compromising"
+      ]
+     },
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "an automated sequence of steps in a software development process",
+      "ex": "The team paused the deployment pipeline after the breach.",
+      "forms": [
+       "pipelines"
+      ]
+     },
+     {
+      "w": "disclosure",
+      "pos": "noun",
+      "def": "the act of officially telling people about something important",
+      "ex": "Full disclosure of the attack took two days.",
+      "forms": [
+       "disclosure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say about its customers' data after the attack?",
+     "Have you ever heard of a company in your country being hacked? What happened?",
+     "Do you think big technology companies do enough to protect the systems they use to build their software?"
+    ],
+    "high": [
+     "Why might altered source code inside a software update be more dangerous than stolen customer data?",
+     "Has a data breach or cyberattack ever affected a company or organisation you have used or worked for?",
+     "Who bears the greater responsibility for preventing this kind of attack — the software company, its clients, or governments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Alphabetcity",
+     "headline": "SAP, attacco hacker e Project Granite: cosa è successo su GitHub, codice sorgente, dati dei clienti e rischi per chi usa il software ERP",
+     "url": "https://alphabetcity.it/2026/11/28/sap-attacco-hacker-project-granite-github-dati-clienti-software-erp/",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Financefeeds",
+     "headline": "SAP von Cyberangriff getroffen: Hacker sollen GitHub-Zugangsdaten gestohlen und Quellcode verändert haben",
+     "url": "https://financefeeds.com/de/sap-cyberangriff-hacker-github-zugangsdaten-quellcode/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or websites every day for work or study?",
+     "Have you ever forgotten a password and had trouble getting back into an account?",
+     "Do you think people are careful enough about keeping their personal information safe online?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology or felt that your personal information was not safe",
+     "points": [
+      "What the problem was and how you first noticed it",
+      "When it happened and how long it lasted",
+      "Who helped you deal with it, or whether you sorted it out yourself"
+     ],
+     "explain": "and explain how the experience changed the way you use technology now"
+    },
+    "p3": [
+     "Why do you think so many people use the same password for different websites and apps?",
+     "How do you think companies should protect the personal data they hold about their customers?",
+     "Some people say that governments should force large technology companies to meet strict security standards. Do you agree?",
+     "To what extent do you think ordinary people can really protect themselves in a world where even large corporations struggle to keep their systems secure?"
+    ]
+   }
   }
  ],
  "follow": [
