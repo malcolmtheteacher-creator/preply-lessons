@@ -13117,12 +13117,2343 @@ window.NEWS = {
      "To what extent do you think governments should invest in digital health services rather than increasing the number of medical staff?"
     ]
    }
+  },
+  {
+   "id": "spain-far-right-elections",
+   "order": 66,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes in an election that could change the country",
+    "high": "Spain's election could bring the far right into government for the first time since Franco"
+   },
+   "teaser": {
+    "low": "More than 38 million people voted in Spain's biggest election in years.",
+    "high": "A coalition of conservatives and the far right could end eight years of socialist government."
+   },
+   "why": "People disagree about whether far-right parties in government are a danger to democracy or a fair reflection of voters' wishes.",
+   "exam": "To what extent should governments limit the political influence of far-right parties in a democracy?",
+   "hook": {
+    "low": "Would you ever vote for a party with very strong views?",
+    "high": "When, if ever, is it right for mainstream parties to govern alongside far-right ones?"
+   },
+   "text": {
+    "a2": "Spain held a general election on Sunday. More than 38 million people could vote. The result could end eight years of socialist government. It could also bring a far-right party into power for the first time since Spain became a democracy in the 1970s.\n\nThe main issues were housing costs, immigration, and corruption. The far-right Vox party wants to deport undocumented migrants and give Spanish-born citizens priority in housing. The socialist Prime Minister, Pedro Sánchez, called the early election after other parties blocked his plans to deal with the housing crisis.",
+    "b1": "Spain voted on Sunday in an election that could reshape its politics. Prime Minister Pedro Sánchez called it early after opposition parties blocked his government's plans to address the housing crisis. More than 38 million people were eligible to vote.\n\nThe main topics of the campaign were housing costs, immigration, and corruption scandals linked to people close to Sánchez. The far-right Vox party wants to deport undocumented migrants and prioritise Spanish-born citizens in access to housing and public services. The conservative People's Party already governs some Spanish regions in partnership with Vox. A similar deal at national level would be the first time a far-right party has held a government post since Spain returned to democracy after Franco's death in 1975.",
+    "b2": "Spain held a general election on Sunday that could end eight years of socialist rule. Prime Minister Pedro Sánchez called it early after opposition parties blocked his housing reforms. The campaign was dominated by housing costs, immigration, and corruption scandals involving figures close to Sánchez.\n\nThe far-right Vox party, led by Santiago Abascal, wants to deport undocumented migrants and give Spanish-born citizens priority access to housing and public services. The conservative People's Party, led by Alberto Núñez Feijóo, already runs several Spanish regions alongside Vox, and a national-level version of that arrangement would mark a sharp shift in Spanish politics. No far-right party has held a cabinet position since Spain transitioned to democracy after the death of Francisco Franco in 1975. Under Spain's electoral rules, a candidate needs the backing of 176 lawmakers in the 350-seat lower house to secure an outright majority.",
+    "c1": "Spain's general election on Sunday presented voters with a choice that goes beyond the usual left-right contest. Prime Minister Pedro Sánchez called the vote early after opposition parties blocked his housing legislation, but the campaign quickly expanded to cover immigration, the rising cost of living, and a series of corruption scandals involving figures close to the government.\n\nThe central question is whether the conservative People's Party, led by Alberto Núñez Feijóo, will need to govern in coalition with the far-right Vox party of Santiago Abascal. Such an arrangement already exists in several Spanish regions, but replicating it nationally would be historically significant: no far-right party has held a cabinet post since Spain emerged from Francisco Franco's dictatorship in 1975. Sánchez has argued for the economic value of immigration; Vox wants deportations and preferential access to public services for Spanish-born citizens. The tension between those positions sits at the heart of a campaign that many see as a test of how far democratic Spain is willing to move towards the politics of exclusion."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "There is a general election on Sunday.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "vote",
+      "pos": "verb",
+      "def": "to make an official choice in an election",
+      "ex": "Millions of people voted across the country.",
+      "forms": [
+       "voted",
+       "vote"
+      ]
+     },
+     {
+      "w": "crisis",
+      "pos": "noun",
+      "def": "a serious problem that needs fast action",
+      "ex": "The government tried to fix the housing crisis.",
+      "forms": [
+       "crisis"
+      ]
+     },
+     {
+      "w": "deport",
+      "pos": "verb",
+      "def": "to send a foreign person back to their own country by law",
+      "ex": "The party wants to deport people who entered illegally.",
+      "forms": [
+       "deport"
+      ]
+     },
+     {
+      "w": "priority",
+      "pos": "noun",
+      "def": "something that is dealt with first or given more importance",
+      "ex": "The plan gives local people priority in housing.",
+      "forms": [
+       "priority"
+      ]
+     },
+     {
+      "w": "immigration",
+      "pos": "noun",
+      "def": "the process of people coming to live in a new country",
+      "ex": "Immigration was a big topic in the campaign.",
+      "forms": [
+       "immigration"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "corruption",
+      "pos": "noun",
+      "def": "dishonest behaviour by people in power, usually for personal gain",
+      "ex": "Several corruption scandals hurt the government's reputation.",
+      "forms": [
+       "corruption"
+      ]
+     },
+     {
+      "w": "undocumented",
+      "pos": "adjective",
+      "def": "living in a country without legal permission to be there",
+      "ex": "The policy targets undocumented migrants.",
+      "forms": [
+       "undocumented"
+      ]
+     },
+     {
+      "w": "transition",
+      "pos": "noun",
+      "def": "a change from one system or situation to another",
+      "ex": "The country's transition to democracy took several years.",
+      "forms": [
+       "transition",
+       "transitioned"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number of votes or seats",
+      "ex": "A party needs 176 seats to win an absolute majority.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "dictatorship",
+      "pos": "noun",
+      "def": "a system of government where one person or group holds all power",
+      "ex": "Spain lived under a dictatorship until 1975.",
+      "forms": [
+       "dictatorship"
+      ]
+     },
+     {
+      "w": "preferential",
+      "pos": "adjective",
+      "def": "giving one person or group an advantage over others",
+      "ex": "The policy offers preferential access to housing for citizens.",
+      "forms": [
+       "preferential"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Pedro Sánchez call the election early?",
+     "Is housing cost a big political issue in your country at the moment?",
+     "Do you think immigration should be one of the most important topics in an election? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest would be historically significant about a People's Party and Vox coalition at national level?",
+     "Has your country ever had a far-right or far-left party in government? What happened?",
+     "Is it ever right for a mainstream party to share power with an extremist one, or does doing so always give that party too much legitimacy?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Geo",
+     "headline": "Spain elections 2026: Could far right enter government for first time since Franco?",
+     "url": "https://www.geo.tv/latest/693055-spain-elections-2026-could-far-right-enter-government-for-first-time-since-franco",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "spain-housing-immigration",
+   "order": 67,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain holds an election over housing and immigration",
+    "high": "Spain's snap election: housing crisis and immigration drive a sharp turn right"
+   },
+   "teaser": {
+    "low": "Spanish voters choose between the left and a possible far-right government.",
+    "high": "A housing crisis and rising anger over immigration may end eight years of socialist rule."
+   },
+   "why": "Whether high immigration strains public services or whether the housing crisis has other causes entirely.",
+   "exam": "To what extent should governments limit immigration in response to pressure on public housing and services?",
+   "hook": {
+    "low": "Should the government make it harder for people to move to your country?",
+    "high": "When public services are under pressure, is it fair to link the problem to immigration?"
+   },
+   "text": {
+    "a2": "Spain held a snap election on Sunday. Prime Minister Pedro Sanchez called it eight months early after his government could not pass laws to help people with housing costs. Rents in Spain have risen sharply, and many people cannot afford to stay in their homes.\n\nTwo main choices faced voters. Sanchez wanted to stay in power. The conservative People's Party, possibly with support from the far-right Vox party, hoped to replace him. Vox wants to end Sanchez's immigration policy and send many migrants back to their home countries. Some Spanish people feel that migrants receive too many benefits and that public services cannot cope.",
+    "b1": "Spain went to the polls on Sunday in a snap election called eight months ahead of schedule. Prime Minister Pedro Sanchez triggered it after his government failed to pass bills aimed at controlling soaring rents and protecting people from eviction. The issue became impossible to ignore in September, when an 87-year-old woman was carried out of her home on a stretcher because she could no longer pay her rent. The images caused mass protests across the country.\n\nThe conservative People's Party was expected to win the most seats, but would likely need the far-right Vox party to form a majority government. Vox has made immigration its central issue, calling for an end to mass regularisation of migrants and their removal if they do not contribute economically. Supporters of this position argue that public services are overwhelmed and that the system is unfair on people who have worked and paid taxes all their lives.",
+    "b2": "Spain held a snap election on Sunday, called eight months early by Prime Minister Pedro Sanchez after his government could not pass legislation to address the country's housing crisis. Rents have risen sharply across Spain, and in September the eviction of an 87-year-old woman who could no longer afford her rent provoked mass protests and pushed the issue to the centre of the campaign.\n\nPre-election surveys suggested the conservative People's Party would win the most seats but would need the far-right Vox party to reach the 176 seats required for a parliamentary majority. Vox, once a fringe movement that entered national politics by opposing Catalan independence, has since repositioned itself around immigration. It is calling for an end to mass regularisation of migrants and what it terms the \"remigration\" of those who do not contribute economically. Sanchez's supporters credit him with strong economic growth and a broad immigration policy, while his critics point to corruption scandals within his inner circle and a widespread feeling that public services have been stretched beyond their limits.",
+    "c1": "Spain's snap election, held Sunday, crystallised a tension familiar across much of Europe: a government that built its reputation on progressive social policy now fighting for survival against a coalition that has turned public anxiety about housing and immigration into a potent electoral force. Pedro Sanchez called the election eight months early after parliament blocked his bills on rent control and eviction protection. The immediate trigger was stark: in September, an 87-year-old woman was removed from her home on a stretcher because she could no longer meet her rent, and the images galvanised a country already exhausted by a chronic housing shortage.\n\nPre-election projections suggested the conservative People's Party would fall short of an outright majority alone and would likely govern with the support of Vox, a party that entered national politics opposing Catalan independence but has since rebuilt itself around the reversal of Sanchez's immigration policy. Vox's calls for an end to mass regularisation and the removal of migrants deemed economically inactive found real traction, particularly in the south. The underlying argument is a familiar one: that an open immigration policy, however defensible in principle, imposes costs on public infrastructure that fall hardest on those who have contributed for decades and now feel they are being asked to share what little the state provides. Sanchez's allies counter that Spain's economic record under his leadership is strong, and that blaming migrants for a housing crisis rooted in decades of underinvestment is both inaccurate and dangerous."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "The country held an election to choose a new leader.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "eviction",
+      "pos": "noun",
+      "def": "being legally forced to leave the place where you live",
+      "ex": "She faced eviction because she could not pay her rent.",
+      "forms": [
+       "eviction",
+       "evictions"
+      ]
+     },
+     {
+      "w": "rent",
+      "pos": "noun",
+      "def": "money paid regularly to live in a home you do not own",
+      "ex": "Rent in the city has gone up every year.",
+      "forms": [
+       "rent",
+       "rents"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number needed to win",
+      "ex": "The party needed a majority to form a government.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "two or more parties that join together to share power",
+      "ex": "The two parties formed a coalition after neither won enough seats.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "policy",
+      "pos": "noun",
+      "def": "a plan or set of rules made by a government",
+      "ex": "The government changed its policy on housing.",
+      "forms": [
+       "policy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "snap election",
+      "pos": "noun phrase",
+      "def": "an election called earlier than expected, usually for political reasons",
+      "ex": "The prime minister called a snap election to catch the opposition off guard.",
+      "forms": [
+       "snap election"
+      ]
+     },
+     {
+      "w": "regularisation",
+      "pos": "noun",
+      "def": "the official process of giving migrants legal status",
+      "ex": "The government's regularisation programme gave thousands of people the right to stay.",
+      "forms": [
+       "regularisation",
+       "mass regularisation"
+      ]
+     },
+     {
+      "w": "eviction",
+      "pos": "noun",
+      "def": "the legal removal of someone from their home, often by force",
+      "ex": "Protesters gathered outside the court to oppose the eviction.",
+      "forms": [
+       "eviction",
+       "evictions"
+      ]
+     },
+     {
+      "w": "traction",
+      "pos": "noun",
+      "def": "the degree to which an idea or argument gains support",
+      "ex": "The party's message on housing found real traction with working-class voters.",
+      "forms": [
+       "traction"
+      ]
+     },
+     {
+      "w": "fringe",
+      "pos": "adjective",
+      "def": "on the outer edge of accepted opinion, not taken seriously by most people",
+      "ex": "The movement was once considered fringe but is now a major political force.",
+      "forms": [
+       "fringe"
+      ]
+     },
+     {
+      "w": "crystallise",
+      "pos": "verb",
+      "def": "to make a situation or feeling suddenly clear and definite",
+      "ex": "The crisis crystallised public anger that had been building for years.",
+      "forms": [
+       "crystallised"
+      ]
+     },
+     {
+      "w": "potent",
+      "pos": "adjective",
+      "def": "powerful and effective, especially in its influence",
+      "ex": "Fear of job losses is a potent force in any election.",
+      "forms": [
+       "potent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Pedro Sanchez call an election eight months early?",
+     "Is housing expensive where you live? Do people get evicted for not paying rent?",
+     "Do you think the government should make it easier or harder for people from other countries to live and work in your country?"
+    ],
+    "high": [
+     "What does the story suggest about why Vox's message on immigration found support in the south of Spain?",
+     "Has your country ever had a political debate where housing and immigration became connected? What happened?",
+     "Is it fair to blame immigration for pressure on public services, or does that distract from other causes of the problem?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Spain votes in snap election dominated by housing and immigration issues",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you own your home or do you rent?",
+     "Has the cost of renting or buying a home changed in your city in recent years?",
+     "Do you think the government should do more to help people afford housing?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to deal with a difficult housing situation",
+     "points": [
+      "what the situation was",
+      "when it happened",
+      "who was involved"
+     ],
+     "explain": "and explain how you felt about it and what you did to try to solve the problem"
+    },
+    "p3": [
+     "Why do you think housing costs have risen so sharply in many countries in recent years?",
+     "Some people argue that high immigration puts pressure on housing and public services. How far do you agree?",
+     "Do you think it is the government's responsibility to make sure everyone can afford a decent home? Why or why not?",
+     "When economic problems like a housing crisis become serious, voters sometimes turn to more extreme political parties. Why do you think that happens, and is it a worrying trend?"
+    ]
+   }
+  },
+  {
+   "id": "spain-right-victory-sanchez",
+   "order": 68,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes – will the right win power?",
+    "high": "Spain's right targets a parliamentary majority to end Sánchez era"
+   },
+   "teaser": {
+    "low": "Spain is holding an important election that could change who runs the country.",
+    "high": "A centre-right coalition may be on course to end eight years of Socialist government — if the numbers hold."
+   },
+   "why": "Whether a country is better governed by stable majority rule or by coalition-building across many smaller parties.",
+   "exam": "To what extent do coalition governments serve voters better than single-party majorities?",
+   "hook": {
+    "low": "Do you trust your government to solve big problems like housing?",
+    "high": "When governments fail on housing and borders, is it fair to blame the whole political system?"
+   },
+   "text": {
+    "a2": "Spain held a national election on Sunday. The main question was whether the right-wing People's Party (PP) and a smaller party called Vox could together win enough seats to form a new government. If they did, Prime Minister Pedro Sánchez and his Socialist party would lose power after eight years.\n\nPolls showed the PP and Vox could win around 195 seats together. They needed 176 to take control. The election was about housing costs, immigration and trust in government. Many young Spaniards cannot afford to rent or buy a home, and that made a lot of voters angry.",
+    "b1": "Spain went to the polls on Sunday in one of its most important elections in decades. The centre-right People's Party (PP), led by Alberto Núñez Feijóo, was expected to finish first. The key question was whether the PP and the nationalist party Vox could win enough seats together — 176 out of 350 — to form a majority government and end eight years under Socialist Prime Minister Pedro Sánchez.\n\nThe election was called after parliament rejected Sánchez's housing measures. High rents and the widely reported eviction of an 87-year-old woman had made housing a central issue. Immigration was also a major concern for many voters. Polls projected the PP and Vox together at around 195 seats, but Spain's history of complicated coalition deals meant that a lead in the vote did not guarantee a change of government.",
+    "b2": "Spain held a national election on Sunday with its political future in the balance. The centre-right People's Party (PP), led by Alberto Núñez Feijóo, was forecast to finish first, and polls suggested its combined total with the nationalist party Vox could reach around 195 seats — well above the 176 needed for a majority in Spain's 350-seat congress. That would end eight years in power for Socialist Prime Minister Pedro Sánchez.\n\nThe vote was triggered when parliament rejected Sánchez's housing measures, shortly after the eviction of an 87-year-old woman became a national symbol of an affordability crisis squeezing ordinary people. Immigration also shaped the campaign heavily. One analyst argued that voters do not separate the two issues: when young people cannot afford a home and news coverage shows border crossings, \"both feed the same verdict: the state is not in control.\" Sánchez, for his part, tried to shift the campaign away from his own record and towards the dangers he said Vox represented — a strategy that appeared to narrow the gap in the final weeks of polling.",
+    "c1": "Spain's general election on Sunday was widely described as the most consequential vote in a generation. The centre-right People's Party (PP), led by Alberto Núñez Feijóo, entered polling day as clear favourite, with surveys projecting a combined PP and Vox total of around 195 seats in the 350-seat congress — a comfortable distance above the 176-seat threshold for a majority. For Feijóo, who spent more than a decade governing the region of Galicia, the election represented a chance to return Spain to what he called political stability after years of controversy under Prime Minister Pedro Sánchez.\n\nThe campaign exposed deep divisions. Sánchez originally called the snap vote after parliament rejected his housing reforms, in a climate already inflamed by the widely publicised eviction of an 87-year-old woman. Yet immigration quickly emerged as an equally powerful issue, with analysts noting that voters tend to fuse the two: unaffordable housing and a perceived loss of border control both point to the same underlying anxiety about state competence. Sánchez responded by making Vox — rather than his own record — the central question of the campaign, a tactic that appeared to close the gap late in the polls. Spain's recent political history complicates any straightforward reading of the result: in 2023 the PP also finished first yet Sánchez retained power through painstaking coalition negotiations. Whether a ballot-box lead would this time translate into a change of government remained, until the final count, genuinely uncertain."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose a government",
+      "ex": "Spain held an election on Sunday.",
+      "forms": [
+       "election",
+       "elections"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number needed",
+      "ex": "They needed a majority of 176 seats.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "two or more parties that join together to govern",
+      "ex": "The PP and Vox planned to form a coalition.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "seats",
+      "pos": "noun",
+      "def": "the positions won in a parliament by a party",
+      "ex": "The PP was expected to win the most seats.",
+      "forms": [
+       "seats"
+      ]
+     },
+     {
+      "w": "housing",
+      "pos": "noun",
+      "def": "the buildings where people live, and the cost of them",
+      "ex": "High housing costs made many voters angry.",
+      "forms": [
+       "housing"
+      ]
+     },
+     {
+      "w": "eviction",
+      "pos": "noun",
+      "def": "the act of forcing someone to leave their home",
+      "ex": "The eviction of an old woman shocked the country.",
+      "forms": [
+       "eviction"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the minimum number or level needed to achieve something",
+      "ex": "The parties needed to pass the 176-seat threshold.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "projected",
+      "pos": "adjective",
+      "def": "forecast or estimated based on current information",
+      "ex": "The PP and Vox were projected to win 195 seats together.",
+      "forms": [
+       "projected"
+      ]
+     },
+     {
+      "w": "affordability",
+      "pos": "noun",
+      "def": "whether ordinary people can pay for something, especially housing",
+      "ex": "The affordability crisis left many young Spaniards unable to rent.",
+      "forms": [
+       "affordability"
+      ]
+     },
+     {
+      "w": "polarisation",
+      "pos": "noun",
+      "def": "the process by which society splits into two opposing sides",
+      "ex": "Feijóo promised to reduce political polarisation.",
+      "forms": [
+       "polarisation"
+      ]
+     },
+     {
+      "w": "nationalist",
+      "pos": "adjective",
+      "def": "putting strong importance on national identity and unity",
+      "ex": "Vox is described as a nationalist party.",
+      "forms": [
+       "nationalist"
+      ]
+     },
+     {
+      "w": "referendum",
+      "pos": "noun",
+      "def": "a public vote on one specific question or issue",
+      "ex": "Sánchez tried to turn the election into a referendum on Vox.",
+      "forms": [
+       "referendum"
+      ]
+     },
+     {
+      "w": "alibi",
+      "pos": "noun",
+      "def": "here: a convenient excuse that protects someone from blame",
+      "ex": "One analyst called Sánchez's Vox strategy \"his talent and his alibi.\"",
+      "forms": [
+       "alibi"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many seats did the PP and Vox need together to form a majority government?",
+     "Is housing affordable for young people in your country? What do people do about it?",
+     "Do you think one strong party in power is better than several parties sharing power? Why?"
+    ],
+    "high": [
+     "Why might a party that finishes first in a vote still fail to form a government in Spain's system?",
+     "Has your country ever had a moment when housing or the cost of living changed the result of an election?",
+     "Is it a fair political tactic to make voters focus on your opponent rather than on your own record? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Wzdm",
+     "headline": "Spain’s right eyes election victory to end Socialist PM Sánchez’s eight-year rule",
+     "url": "https://www.wzdm.com/2026/11/29/spains-right-eyes-election-victory-to-end-socialist-pm-sanchezs-eight-year-rule/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think ordinary people have enough say in how their country is run?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly about a decision that affected your community or your daily life.",
+     "points": [
+      "What the decision was and how it affected people around you",
+      "When this happened and how you found out about it",
+      "Who else in your life felt the same way as you"
+     ],
+     "explain": "and explain why the decision felt important or unfair to you"
+    },
+    "p3": [
+     "Do you think governments generally do a good job of solving everyday problems like housing costs or transport?",
+     "Some people say that when one party wins a big majority, they can get things done more easily. Do you agree?",
+     "Housing and immigration were both big issues in this election. Why do you think economic problems and social issues often become connected in people's minds?",
+     "To what extent do you think ordinary voters can really influence long-term policy decisions, even when they go to the polls?"
+    ]
+   }
+  },
+  {
+   "id": "spain-election-guide",
+   "order": 69,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "education",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes in a big election on Sunday",
+    "high": "Spain's snap election could end eight years of Socialist rule"
+   },
+   "teaser": {
+    "low": "Spain is about to vote, and the result could change a lot.",
+    "high": "A right-wing coalition may govern Spain for the first time since the Franco dictatorship."
+   },
+   "why": "Whether far-right parties should be allowed to share government power in a democracy.",
+   "exam": "To what extent should mainstream parties cooperate with far-right movements in order to form a government?",
+   "hook": {
+    "low": "Should parties with very different ideas ever work together in government?",
+    "high": "When a far-right party wins votes fairly, should other parties refuse to govern with it?"
+   },
+   "text": {
+    "a2": "Spain is having an election on Sunday. The Socialist party has led the country for eight years, but polls say they may lose. The centre-right People's Party, or PP, is expected to win the most votes. It may then form a government with the far-right party Vox.\n\nIf that happens, it will be the first time a far-right party has been in government in Spain since the dictator Francisco Franco died in 1975. Many people are watching closely. Experts think voter turnout could reach a record 75 per cent.",
+    "b1": "Spain is holding a snap election on Sunday. After eight years of Socialist government under Prime Minister Pedro Sánchez, polls suggest the centre-right People's Party, led by Alberto Núñez Feijóo, is set to win. However, the PP may need the support of the far-right party Vox to form a government.\n\nThis matters because a PP-Vox coalition would be the first time the far right has governed Spain since dictator Francisco Franco died in 1975. The campaign has been heated, with politicians on both sides using language from Spain's civil war of the 1930s. The questions of independence in Catalonia and the Basque Country are also back in the spotlight, adding further tension to an already divided country.",
+    "b2": "Spain is heading into a snap election on Sunday that could significantly shift the country's political direction. After eight years under Socialist Prime Minister Pedro Sánchez, polls put the centre-right People's Party, led by Alberto Núñez Feijóo, in first place. Because the PP is unlikely to win an outright majority, it may have to govern alongside the far-right Vox party, which is on course to roughly double its seats in parliament.\n\nSuch a coalition would be the first time the far right has held government power in Spain since the death of dictator Francisco Franco in 1975. The campaign has drawn heavily on the memory of the 1930s civil war, with politicians from both left and right using its slogans and symbols. Meanwhile, independence movements in Catalonia and the Basque Country are growing louder again, and many fear that a conservative government in Madrid would sharply reduce the powers those regions currently hold.",
+    "c1": "Spain's snap election on Sunday looks set to end eight years of Socialist rule and bring to power a coalition that includes, for the first time since Francisco Franco's death in 1975, a far-right party. Polls put the centre-right People's Party of Alberto Núñez Feijóo clearly ahead, but short of an outright majority. A working government would likely require a formal arrangement with Vox, the nationalist, euroskeptic party currently polling at around 18 per cent and on track to double its 2023 seat count.\n\nThe campaign has been deeply polarising. Both left and right have reached back to the rhetoric of the 1930s civil war — Sánchez leading crowds in the anti-Franco chant \"No pasarán\", while PP and Vox figures have labelled their opponents the \"Popular Front\". That historical shorthand says something important: the two sides are not simply disagreeing on policy, they are offering competing visions of what Spain is. Complicating the picture further, regional independence movements in Catalonia and the Basque Country are stirring again. Catalan separatists warn that a conservative Madrid government would strip back their self-governing powers dramatically. In the Basque Country, the left-wing separatist coalition EH Bildu is performing strongly even as the national swing moves right. The election, in short, is not just about who governs — it is about whether Spain can hold its various tensions together at all."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "the process when people vote to choose a government",
+      "ex": "There is an election every four years in this country.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties formed a coalition after neither won a majority.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "polls",
+      "pos": "noun",
+      "def": "surveys that ask people who they plan to vote for",
+      "ex": "The polls showed the PP in first place.",
+      "forms": [
+       "polls"
+      ]
+     },
+     {
+      "w": "turnout",
+      "pos": "noun",
+      "def": "the number of people who actually vote",
+      "ex": "High turnout usually means people care about the result.",
+      "forms": [
+       "turnout"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number",
+      "ex": "No single party won a majority of the seats.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "dictator",
+      "pos": "noun",
+      "def": "a ruler who has total power and allows no opposition",
+      "ex": "Franco was a dictator who ruled Spain for nearly forty years.",
+      "forms": [
+       "dictator"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "snap election",
+      "pos": "noun phrase",
+      "def": "an election called earlier than expected",
+      "ex": "The prime minister called a snap election to gain a stronger majority.",
+      "forms": [
+       "snap election"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties",
+      "ex": "Forming a coalition requires compromise on both sides.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "euroskeptic",
+      "pos": "adjective",
+      "def": "opposed to, or deeply doubtful about, the European Union",
+      "ex": "The euroskeptic party wanted to reduce Brussels' influence over national law.",
+      "forms": [
+       "euroskeptic"
+      ]
+     },
+     {
+      "w": "separatist",
+      "pos": "noun / adjective",
+      "def": "a person or group that wants a region to break away from a country",
+      "ex": "Separatist leaders in the region demanded a vote on independence.",
+      "forms": [
+       "separatist",
+       "separatist"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "language chosen for its emotional or political effect, not just its meaning",
+      "ex": "Both parties used the rhetoric of war to fire up their supporters.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "polarising",
+      "pos": "adjective",
+      "def": "causing people to split sharply into opposing sides",
+      "ex": "The debate over immigration has become deeply polarising.",
+      "forms": [
+       "polarising"
+      ]
+     },
+     {
+      "w": "dormant",
+      "pos": "adjective",
+      "def": "not active at the moment, but able to become active again",
+      "ex": "The independence issue had been dormant for years before returning to the headlines.",
+      "forms": [
+       "dormant"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which two parties might form a government together after the election?",
+     "Is there a party in your country that many people consider too extreme to govern? What do you think?",
+     "Do you think it is a problem when far-right parties join a government? Why or why not?"
+    ],
+    "high": [
+     "Why do you think politicians on both sides chose to use language from the 1930s civil war during this campaign?",
+     "Has your country ever had a moment when old historical divisions suddenly came back into politics? What happened?",
+     "Is it ever right for a democratic government to limit the self-governing powers of a region that wants independence?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Politico Europe",
+     "headline": "9 things you need to read ahead of the Spanish election",
+     "url": "https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "nhs-bloating-warning",
+   "order": 70,
+   "place": "London, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "When bloating is dangerous: the NHS warning",
+    "high": "NHS issues urgent guidance on when bloating requires emergency care"
+   },
+   "teaser": {
+    "low": "Bloating is usually harmless, but sometimes you need to call 999.",
+    "high": "The NHS sets out exactly when a swollen stomach becomes a medical emergency."
+   },
+   "why": "People often ignore stomach symptoms for too long — this raises questions about when to trust your body versus when to seek help.",
+   "exam": "To what extent should public health services invest in educating people about when symptoms require emergency care rather than self-treatment?",
+   "hook": {
+    "low": "Do you usually ignore stomach pain, or do you see a doctor?",
+    "high": "At what point do you think people should stop self-treating and seek professional medical advice?"
+   },
+   "text": {
+    "a2": "Bloating is when your stomach feels full and uncomfortable. Many people get it after eating vegetables or drinking fizzy drinks. It is very common and usually not serious. You can often help it by eating smaller meals and exercising.\n\nBut sometimes bloating is dangerous. The NHS says you must call 999 if you have a swollen stomach and you are vomiting blood or material that looks like coffee grounds. Do not drive to the hospital. Call an ambulance and bring your medicines with you.",
+    "b1": "Bloating — when your stomach feels full, tight, or larger than usual — affects millions of people. It is most often caused by gas in the gut, which can come from certain foods, fizzy drinks, or swallowing air while eating. For most people, simple changes like eating smaller meals, exercising regularly, and avoiding fizzy drinks are enough to manage it.\n\nHowever, the NHS warns that bloating can sometimes point to something more serious, including ovarian cancer. You should call 999 immediately if you have a swollen stomach and are vomiting something that looks like coffee grounds, as this can be a sign of internal bleeding. The NHS advises people not to drive themselves to hospital in this situation, but to call for an ambulance instead.",
+    "b2": "Bloating is one of the most common digestive complaints. It happens when gas builds up in the gut, often after eating vegetables, drinking fizzy drinks, or swallowing air. For most people it passes on its own or responds to simple adjustments: smaller meals, regular exercise, cutting back on alcohol and caffeine, and eating more soluble fibre.\n\nThe NHS, however, is clear that some cases of persistent or severe bloating need medical attention — and a few require emergency action. If a person has a swollen stomach and vomits material resembling coffee grounds, they must call 999 at once. That appearance can indicate blood in the digestive system, which is a serious emergency. The NHS also urges people to see a GP if bloating is frequent or does not go away, since in some cases the underlying cause can be ovarian cancer. People experiencing these symptoms are told not to drive to A&E but to call for an ambulance.",
+    "c1": "Bloating is so widespread that most people dismiss it without a second thought. The NHS acknowledges this: in the majority of cases, a swollen or uncomfortable stomach follows predictable causes — excess gas from vegetables, fizzy drinks, or swallowed air — and responds to straightforward lifestyle changes such as smaller meals, regular physical activity, reduced caffeine and alcohol, and increased soluble fibre. For this reason, most people never think of it as a reason to seek medical help.\n\nWhat makes the NHS guidance notable is its insistence on a clear hierarchy of urgency. A pharmacist can manage mild cases; a GP appointment is appropriate when bloating is persistent or recurring; calling 111 is advised when other specific symptoms develop. At the far end of that scale, the NHS is unambiguous: a swollen stomach accompanied by vomit that resembles coffee grounds is a 999 emergency and must not be treated as anything less. That dark, granular appearance is associated with digested blood, pointing to a serious internal bleed. The guidance also names ovarian cancer as a possible cause of persistent bloating — a reminder that a symptom this ordinary can, on occasion, signal something that demands urgent investigation rather than a glass of peppermint tea."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "bloating",
+      "pos": "noun",
+      "def": "when your stomach swells up and feels uncomfortably full",
+      "ex": "She had bad bloating after eating beans.",
+      "forms": [
+       "bloating"
+      ]
+     },
+     {
+      "w": "uncomfortable",
+      "pos": "adjective",
+      "def": "causing a feeling of physical unpleasantness or pain",
+      "ex": "The tight waistband felt uncomfortable after the meal.",
+      "forms": [
+       "uncomfortable"
+      ]
+     },
+     {
+      "w": "swallow",
+      "pos": "verb",
+      "def": "to make food or drink go down your throat",
+      "ex": "He swallowed his food too fast and got hiccups.",
+      "forms": [
+       "swallowing"
+      ]
+     },
+     {
+      "w": "fizzy",
+      "pos": "adjective",
+      "def": "containing bubbles of gas",
+      "ex": "She stopped drinking fizzy drinks to help her stomach.",
+      "forms": [
+       "fizzy"
+      ]
+     },
+     {
+      "w": "ambulance",
+      "pos": "noun",
+      "def": "a vehicle that takes sick or injured people to hospital",
+      "ex": "Call an ambulance — do not drive yourself.",
+      "forms": [
+       "ambulance"
+      ]
+     },
+     {
+      "w": "vomiting",
+      "pos": "verb",
+      "def": "bringing food or liquid back up from the stomach through the mouth",
+      "ex": "She was vomiting all night and felt very weak.",
+      "forms": [
+       "vomiting"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "persistent",
+      "pos": "adjective",
+      "def": "continuing for a long time and not going away",
+      "ex": "His persistent cough lasted for three weeks.",
+      "forms": [
+       "persistent"
+      ]
+     },
+     {
+      "w": "hierarchy",
+      "pos": "noun",
+      "def": "a system where things are arranged from most to least important",
+      "ex": "The hospital has a clear hierarchy of emergency priorities.",
+      "forms": [
+       "hierarchy"
+      ]
+     },
+     {
+      "w": "underlying",
+      "pos": "adjective",
+      "def": "existing as a hidden or less obvious cause",
+      "ex": "The doctor wanted to find the underlying reason for her pain.",
+      "forms": [
+       "underlying"
+      ]
+     },
+     {
+      "w": "granular",
+      "pos": "adjective",
+      "def": "having a rough texture made of tiny pieces",
+      "ex": "The coffee grounds left a granular residue in the cup.",
+      "forms": [
+       "granular"
+      ]
+     },
+     {
+      "w": "unambiguous",
+      "pos": "adjective",
+      "def": "completely clear, with only one possible meaning",
+      "ex": "The instructions were unambiguous: call 999 immediately.",
+      "forms": [
+       "unambiguous"
+      ]
+     },
+     {
+      "w": "soluble",
+      "pos": "adjective",
+      "def": "able to dissolve in liquid; here, describing a type of dietary fibre",
+      "ex": "Oats are a good source of soluble fibre.",
+      "forms": [
+       "soluble"
+      ]
+     },
+     {
+      "w": "recurring",
+      "pos": "adjective",
+      "def": "happening again and again at different times",
+      "ex": "She had recurring stomach pain every few weeks.",
+      "forms": [
+       "recurring"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What should you do if your vomit looks like coffee grounds?",
+     "Is it common in your country for people to call an ambulance, or do most people drive to hospital themselves?",
+     "Do you think people should learn more about which symptoms are emergencies? Why?"
+    ],
+    "high": [
+     "Why does the NHS give different levels of urgency — pharmacist, GP, 111, 999 — rather than simply saying \"see a doctor\"?",
+     "Have you ever had to decide whether a symptom was serious enough to get help? What did you do?",
+     "Do you think governments have a responsibility to run public campaigns about warning signs like these, or is it up to individuals to find out for themselves?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mirror",
+     "headline": "NHS urgent 'call 999' warning over 'coffee grounds' symptom in anyone with bloating",
+     "url": "https://www.mirror.co.uk/news/health/nhs-urgent-call-999-warning-37914982",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "Dailypost",
+     "headline": "NHS 'coffee grounds' warning for anyone with bloating - 'call 999'",
+     "url": "https://www.dailypost.co.uk/news/health/nhs-coffee-grounds-warning-anyone-34957610",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Do you think people in your country visit the doctor enough, or do they tend to wait too long?",
+     "Have you ever changed your eating habits to feel healthier?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to make a decision about whether to see a doctor.",
+     "points": [
+      "What the health problem or symptom was",
+      "When this happened and how long it went on before a decision was made",
+      "Who was involved — you, a family member, or a friend"
+     ],
+     "explain": "and explain how you felt about the decision and what you learned from the experience."
+    },
+    "p3": [
+     "Why do you think some people are reluctant to see a doctor even when they feel unwell?",
+     "How can governments encourage people to pay more attention to their health before problems become serious?",
+     "In your view, whose responsibility is it to look after people's health — the individual, the family, or the state?",
+     "Some people argue that too much health information online leads people to worry unnecessarily, while others say it helps them make better decisions. What do you think?"
+    ]
+   }
+  },
+  {
+   "id": "carlisle-hospital-staff",
+   "order": 71,
+   "place": "Carlisle, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 54.8951,
+   "lon": -2.9382,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Hospital cleaners and porters move from private company to NHS",
+    "high": "Carlisle hospital brings facilities staff back into public ownership"
+   },
+   "teaser": {
+    "low": "Workers at a Carlisle hospital will leave a private firm and join an NHS company.",
+    "high": "A new NHS-owned company will take over facilities management at Cumberland Infirmary, ending a contract rooted in Blair-era privatisation."
+   },
+   "why": "Whether hospitals should run their own support services or pay private companies to do it is a live debate about cost, quality, and workers' rights.",
+   "exam": "To what extent should governments use private companies to build and manage public services such as hospitals and schools?",
+   "hook": {
+    "low": "Should hospitals run their own cleaning and security, or pay private firms?",
+    "high": "When private companies manage essential public services, who really benefits — the public, the workers, or the shareholders?"
+   },
+   "text": {
+    "a2": "Workers who clean, guard, and move patients at a hospital in Carlisle will soon leave the private company Mitie and join a new NHS company. The hospital, Cumberland Infirmary, has used Mitie for these services since it opened in 2000.\n\nThe new NHS company is called North Cumbria Healthcare Facilities Management Ltd. The change will happen when the current contract with Mitie ends in early 2026. Workers will keep the same NHS pay and conditions. Union leaders support the move.",
+    "b1": "Staff who clean, guard, and porter at Cumberland Infirmary in Carlisle are moving from the private firm Mitie to a new company fully owned by the NHS. The hospital has paid Mitie for these services since it was built in 2000 under a government scheme called PFI, which used private money to build public buildings.\n\nThe NHS trust ended its PFI deal in winter 2025 and later agreed a short contract with Mitie to keep services running while the new company was set up. That contract ends in March 2026. Staff will keep NHS pay and conditions after the move, and union leaders have welcomed the change. Drop-in sessions have been held to explain the plan to workers.",
+    "b2": "Cleaning, security, and portering staff at Cumberland Infirmary in Carlisle are being transferred from the private contractor Mitie to a new NHS-owned company, North Cumbria Healthcare Facilities Management Ltd. The hospital has relied on Mitie for these services since it opened in 2000, built under a Private Finance Initiative — a scheme used widely under the Blair government in which private firms funded and managed public buildings in return for long-term contracts.\n\nThe NHS trust ended its PFI agreement in winter 2025 and arranged a temporary deal with Mitie to keep services in place during the transition. That arrangement ends in March 2026, when the new company takes full control. Workers will remain on NHS terms and conditions, something union representatives have welcomed. The decision was approved by NHS England and was discussed privately before being made public, given its commercial sensitivity. Staff briefings have already begun.",
+    "c1": "Cumberland Infirmary in Carlisle is bringing its facilities management services back under NHS control, transferring cleaning, security, and portering staff from the private contractor Mitie to a newly created NHS subsidiary, North Cumbria Healthcare Facilities Management Ltd. The hospital has been run under a Private Finance Initiative contract since 2000 — a model favoured by the Blair government in which private companies financed and managed public infrastructure in exchange for long-term revenue agreements. Critics of PFI have long argued that such deals cost the public sector far more over time than direct ownership would have.\n\nThe trust ended its PFI contract in winter 2025 and held a bridging arrangement with Mitie to avoid any gap in service. That temporary contract transfers to the new company and expires in March 2026. The move has drawn support from unions, who see it as a return to stable, publicly accountable employment for workers who will retain their NHS pay and conditions. The decision was taken in private because of its commercial sensitivity, then disclosed at a public board meeting in November. Whether this represents a broader shift away from outsourcing in the NHS remains to be seen, but the trust's director described unions and staff alike as broadly supportive of the direction."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "porter",
+      "pos": "noun",
+      "def": "a hospital worker who moves patients and equipment",
+      "ex": "The porter took the patient from the ward to the X-ray room.",
+      "forms": [
+       "porters",
+       "portering"
+      ]
+     },
+     {
+      "w": "contractor",
+      "pos": "noun",
+      "def": "a company paid to do work for another organisation",
+      "ex": "The hospital hired a contractor to manage its cleaning.",
+      "forms": [
+       "contractor"
+      ]
+     },
+     {
+      "w": "subsidiary",
+      "pos": "noun",
+      "def": "a company owned and controlled by a larger one",
+      "ex": "The NHS trust set up a subsidiary to run the building services.",
+      "forms": [
+       "subsidiary"
+      ]
+     },
+     {
+      "w": "conditions",
+      "pos": "noun (plural)",
+      "def": "the rules about pay, hours, and rights in a job",
+      "ex": "The workers kept the same conditions after moving to the new company.",
+      "forms": [
+       "conditions"
+      ]
+     },
+     {
+      "w": "contract",
+      "pos": "noun",
+      "def": "a formal written agreement between two sides",
+      "ex": "The contract with Mitie ends in March 2026.",
+      "forms": [
+       "contract",
+       "contracts"
+      ]
+     },
+     {
+      "w": "transition",
+      "pos": "noun",
+      "def": "the process of changing from one situation to another",
+      "ex": "Staff were given information sessions to help them through the transition.",
+      "forms": [
+       "transition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "subsidiary",
+      "pos": "noun",
+      "def": "a company fully owned and controlled by a larger parent",
+      "ex": "The trust created a subsidiary rather than hiring another private firm.",
+      "forms": [
+       "subsidiary"
+      ]
+     },
+     {
+      "w": "outsourcing",
+      "pos": "noun",
+      "def": "paying an outside company to do work your organisation could do itself",
+      "ex": "Outsourcing cleaning to private firms became common in British hospitals.",
+      "forms": [
+       "outsourcing"
+      ]
+     },
+     {
+      "w": "initiative",
+      "pos": "noun",
+      "def": "a plan or scheme introduced to achieve a particular goal",
+      "ex": "The Private Finance Initiative was designed to fund public buildings with private money.",
+      "forms": [
+       "initiative"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them",
+      "ex": "Moving services in-house was seen as a way to improve accountability.",
+      "forms": [
+       "accountable"
+      ]
+     },
+     {
+      "w": "commercially sensitive",
+      "pos": "adjective phrase",
+      "def": "containing information that could harm a business if made public",
+      "ex": "The board discussed the plan in private because it was commercially sensitive.",
+      "forms": [
+       "commercially sensitive"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money received regularly from a business arrangement or activity",
+      "ex": "PFI contracts guaranteed private firms a long-term revenue stream.",
+      "forms": [
+       "revenue"
+      ]
+     },
+     {
+      "w": "briefing",
+      "pos": "noun",
+      "def": "a meeting or document that gives people the information they need",
+      "ex": "Staff briefings were held before the official announcement.",
+      "forms": [
+       "briefings"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What services does Mitie currently provide at Cumberland Infirmary?",
+     "Are cleaning and security services in hospitals in your country usually run by the government or by private companies?",
+     "Do you think it matters whether hospital workers are employed by the NHS or by a private firm? Why?"
+    ],
+    "high": [
+     "Why did the board discuss the new company in private before making it public, and what does this suggest about the pressures involved?",
+     "Have you ever worked for, or dealt with, a service that was outsourced to a private company? What was your impression?",
+     "Do you think returning public services to government control is always a good idea, or does it depend on the circumstances?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Newsandstar",
+     "headline": "Carlisle hospital staff to move from Mitie to NHS firm",
+     "url": "https://www.newsandstar.co.uk/news/26765211.carlisle-hospital-staff-move-mitie-nhs-firm/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "scotland-nhs-safety",
+   "order": 72,
+   "place": "Aberdeen, Scotland",
+   "country": "UK",
+   "region": "europe",
+   "lat": 57.1497,
+   "lon": -2.0943,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Scotland's health chief says the NHS is safe after hospital deaths",
+    "high": "Scottish first minister defends NHS safety amid Grampian surgery scandal"
+   },
+   "teaser": {
+    "low": "A leaked report found 19 people died who should not have died after liver and pancreas operations.",
+    "high": "Scotland's leader insists the NHS remains fundamentally safe, even as an independent review begins into dozens of avoidable deaths at one hospital."
+   },
+   "why": "Whether politicians should reassure the public during an ongoing investigation — or whether doing so protects institutions more than patients.",
+   "exam": "To what extent should government leaders comment publicly on live healthcare investigations, and what are the risks of doing so?",
+   "hook": {
+    "low": "Do you trust your country's hospitals and doctors?",
+    "high": "When a hospital scandal breaks, should politicians reassure the public or stay silent until the facts are known?"
+   },
+   "text": {
+    "a2": "A report was leaked about a hospital in Aberdeen, Scotland. It found that 19 patients died after liver and pancreas operations. These deaths could have been avoided. The report from 2022 was not published at the time.\n\nScotland's first minister, John Swinney, spoke publicly about this. He said Scotland's NHS is safe and that people should still go to their appointments. The government has now ordered an independent review. Hospital staff have also reported being abused by members of the public since the story became news.",
+    "b1": "A leaked internal report from Aberdeen Royal Infirmary found that 19 out of 45 patients died after liver and pancreatic surgery in ways that could have been prevented. The report was written in 2022 but was never published. A surgeon at the hospital made it public himself.\n\nScotland's first minister, John Swinney, said the NHS is \"fundamentally safe\" and encouraged people to continue using it. The government has now launched an independent review of NHS Grampian. A health watchdog had already described the situation as \"the most serious review\" it had ever written. Meanwhile, hospital staff have faced verbal abuse from members of the public, with some being called killers. A union representative said this was unacceptable, as most staff work hard to deliver good care.",
+    "b2": "A leaked report from Aberdeen Royal Infirmary revealed that 19 of 45 patients died after liver and pancreatic surgery in ways that were avoidable. The internal report was written in 2022 but kept from the public until a consultant surgeon disclosed it himself. He went further, calling for NHS Grampian to face a corporate homicide investigation.\n\nScotland's first minister, John Swinney, responded by insisting the NHS was \"fundamentally safe\" and urged the public to keep attending appointments. The Scottish government announced an independent review to be carried out by experts from outside Scotland. Scotland's chief medical officer resigned during the same week, citing mental health reasons, though he had already been facing questions about his role. Separately, confidential documents belonging to 22 patients were found discarded near the hospital. A health union warned that blaming all NHS staff was both wrong and damaging to the people still trying to deliver care.",
+    "c1": "A leaked internal report revealed that 19 of 45 patients died following liver and pancreatic surgery at Aberdeen Royal Infirmary in circumstances that were considered avoidable. The report had been completed in 2022 but was not published — a decision that is now under scrutiny. A consultant surgeon at the hospital chose to disclose it himself and called for NHS Grampian to face a corporate homicide investigation. Scotland's health watchdog described its own subsequent review as the most serious it had ever produced, with findings it called unprecedented.\n\nScotland's first minister, John Swinney, responded by asserting that the NHS remains \"fundamentally safe\", pointing to thousands of procedures carried out successfully every day. Critics might argue that such reassurances, delivered before an independent review has concluded, risk prioritising public confidence over accountability. The government has commissioned an external review and promised full transparency, but questions remain about how long concerns were known and by whom. Scotland's chief medical officer resigned on mental health grounds mid-week, adding to the sense of institutional strain. In a separate but telling incident, confidential records of 22 patients were found discarded in a street near the hospital. Meanwhile, a union representative warned that public anger was spilling into abuse of frontline staff — a development that, however understandable the frustration behind it, risks deterring the workforce that patients still depend on."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "leaked",
+      "pos": "adjective",
+      "def": "made public without official permission",
+      "ex": "A leaked document showed what the company was hiding.",
+      "forms": [
+       "leaked"
+      ]
+     },
+     {
+      "w": "avoidable",
+      "pos": "adjective",
+      "def": "able to be stopped or prevented",
+      "ex": "The report said the accident was avoidable.",
+      "forms": [
+       "avoidable"
+      ]
+     },
+     {
+      "w": "review",
+      "pos": "noun",
+      "def": "an official look at something to find problems or make improvements",
+      "ex": "The government ordered a review of the hospital.",
+      "forms": [
+       "review"
+      ]
+     },
+     {
+      "w": "independent",
+      "pos": "adjective",
+      "def": "not connected to the people or organisation being examined",
+      "ex": "An independent team will investigate the claims.",
+      "forms": [
+       "independent"
+      ]
+     },
+     {
+      "w": "abuse",
+      "pos": "noun",
+      "def": "cruel or offensive words directed at someone",
+      "ex": "Staff reported verbal abuse from members of the public.",
+      "forms": [
+       "abuse",
+       "abused"
+      ]
+     },
+     {
+      "w": "fundamental",
+      "pos": "adjective",
+      "def": "basic and very important; at the core of something",
+      "ex": "The first minister said the NHS was fundamentally safe.",
+      "forms": [
+       "fundamentally"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "avoidable",
+      "pos": "adjective",
+      "def": "able to be prevented if different decisions had been made",
+      "ex": "The inquiry found the deaths were avoidable.",
+      "forms": [
+       "avoidable"
+      ]
+     },
+     {
+      "w": "scrutiny",
+      "pos": "noun",
+      "def": "very careful and critical attention",
+      "ex": "The health board has faced intense scrutiny since the report was published.",
+      "forms": [
+       "scrutiny"
+      ]
+     },
+     {
+      "w": "unprecedented",
+      "pos": "adjective",
+      "def": "never having happened or existed before",
+      "ex": "The watchdog called the findings unprecedented.",
+      "forms": [
+       "unprecedented"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them",
+      "ex": "The scandal raised serious questions about accountability in the NHS.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "disclose",
+      "pos": "verb",
+      "def": "to make something known that was previously hidden or secret",
+      "ex": "The surgeon chose to disclose the report himself.",
+      "forms": [
+       "disclosed"
+      ]
+     },
+     {
+      "w": "institutional",
+      "pos": "adjective",
+      "def": "relating to a large organisation and the way it works",
+      "ex": "There were signs of deep institutional failure.",
+      "forms": [
+       "institutional"
+      ]
+     },
+     {
+      "w": "corporate homicide",
+      "pos": "noun phrase",
+      "def": "a legal charge brought against an organisation when its failures cause someone's death",
+      "ex": "The surgeon called for a corporate homicide investigation into the health board.",
+      "forms": [
+       "corporate homicide"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When was the internal report written, and why is that important?",
+     "In your country, do you think hospitals are generally honest when things go wrong?",
+     "Do you think John Swinney was right to tell people the NHS is still safe? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that the 2022 report was never published suggest about how NHS Grampian handled the situation?",
+     "Have you ever had reason to question whether a public institution in your country was being transparent with you?",
+     "Is it possible for a government to be both reassuring and genuinely accountable at the same time, or do those two things pull in opposite directions?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How often do you usually visit a doctor or hospital?",
+     "Do you prefer to see the same doctor each time, or does it not matter to you?",
+     "Have you ever had to wait a long time to get medical treatment?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to deal with a difficult experience in a hospital or with a medical professional.",
+     "points": [
+      "What the situation was and what kind of treatment or care was needed",
+      "When this happened and how long the process took",
+      "Who was involved — for example, doctors, nurses, family members"
+     ],
+     "explain": "and explain how you felt about the care that was given and whether your trust in the medical system changed as a result"
+    },
+    "p3": [
+     "Do you think people in your country generally trust their national health service? Why or why not?",
+     "What do you think hospitals and governments should do when something goes seriously wrong with patient care?",
+     "Some people believe that medical mistakes are sometimes hidden to protect the reputation of hospitals. How big a problem do you think this is?",
+     "To what extent do you think transparency and accountability in healthcare systems should be prioritised over protecting the confidence of the public in those systems?"
+    ]
+   }
+  },
+  {
+   "id": "york-nhs-finances",
+   "order": 73,
+   "place": "York, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 53.9591,
+   "lon": -1.0815,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "York hospital is running out of money this winter",
+    "high": "York NHS trust faces deficit crisis as winter demand rises"
+   },
+   "teaser": {
+    "low": "York's hospital needs millions of pounds just to stay open this winter.",
+    "high": "A cash-strapped NHS trust is seeking an emergency £8 million package as it struggles to meet rising winter demand."
+   },
+   "why": "When a public health service runs out of money, who should decide what gets cut and who gets less care?",
+   "exam": "To what extent should governments prioritise healthcare funding over other areas of public spending during periods of financial difficulty?",
+   "hook": {
+    "low": "Have you ever had to wait a long time to see a doctor?",
+    "high": "When a hospital is short of money, who should decide which services are reduced or closed?"
+   },
+   "text": {
+    "a2": "York's main hospital is struggling with money. The trust that runs it needs £8 million from NHS England to help pay its bills this winter. It is already trying to find tens of millions of pounds in savings.\n\nA local health leader said the whole health system is under pressure. She asked people to get their flu and Covid jabs and to use pharmacies and their GP before going to hospital. She said hospital staff are working hard and that people should still go to hospital if they really need help.",
+    "b1": "York's main hospital is in serious financial trouble. The trust that runs it has a growing deficit and is asking NHS England for an £8 million support package. It is also trying to make tens of millions of pounds in savings. One option — cutting the opening hours of urgent treatment centres to save £200,000 — was considered but then ruled out.\n\nA local health chief warned that the whole health and care system is dealing with more demand and less money to meet it. She asked people to get flu and Covid vaccinations, use pharmacies and GPs where possible, and only go to hospital when necessary. The local MP said the pressure on staff is made worse by old buildings, low funding for community health services, and a large shortfall in public health money since 2015.",
+    "b2": "The NHS trust that runs York's main hospital is in serious financial difficulty, carrying a growing deficit and seeking an emergency £8 million support package from NHS England. It is also trying to deliver tens of millions of pounds in planned savings ahead of winter. Trust leaders considered cutting the opening hours of urgent treatment centres — a move that could have saved £200,000 — but decided against it.\n\nA senior health official acknowledged that talking about austerity had become unfashionable, yet said the reality is that health organisations across the country are facing greater demand with fewer resources. She urged the public to get flu and Covid vaccinations, use pharmacies and GPs before turning to hospitals, and to continue seeking hospital care when genuinely needed. York's MP added that the situation is worsened by the poor condition of the hospital building, weak funding for primary care, and a 35 per cent cut in public health funding since 2015. She called for serious talks between the government and the local integrated care board about why funding is failing to meet need.",
+    "c1": "York's NHS trust is confronting a deepening financial crisis, carrying a growing deficit while seeking an £8 million emergency support package from NHS England and attempting to deliver tens of millions of pounds in planned savings before winter sets in. Trust leaders examined cutting the opening hours of urgent treatment centres — a step that would have saved £200,000 — but ultimately ruled it out, a decision that illustrates just how constrained their choices are: the savings available are modest relative to the scale of the problem.\n\nA senior local health official was notably candid, saying that while the language of austerity has largely disappeared from public discourse, its effects have not. Health organisations are managing rising demand against shrinking real-terms resources, and winter will only sharpen that contradiction. She asked the public to use vaccination, pharmacies, and primary care proactively to reduce pressure on hospitals, while also reassuring people that the hospital remains staffed by dedicated workers and that those who need care should seek it. The local MP went further, arguing that structural underfunding — a 35 per cent shortfall in public health money since 2015, inadequate investment in primary care, and a deteriorating hospital building — has created the conditions for the current crisis. She demanded direct talks between government and the integrated care board to explain why funding is so far short of need. The gap between political language and financial reality is, she implied, no longer sustainable."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "deficit",
+      "pos": "noun",
+      "def": "when you owe more money than you have",
+      "ex": "The hospital has a large deficit and needs help to pay its bills.",
+      "forms": [
+       "deficit"
+      ]
+     },
+     {
+      "w": "savings",
+      "pos": "noun",
+      "def": "money you stop spending in order to have enough",
+      "ex": "The trust is looking for savings of tens of millions of pounds.",
+      "forms": [
+       "savings"
+      ]
+     },
+     {
+      "w": "demand",
+      "pos": "noun",
+      "def": "the number of people who need a service",
+      "ex": "Demand on the hospital goes up every winter.",
+      "forms": [
+       "demand"
+      ]
+     },
+     {
+      "w": "trust",
+      "pos": "noun",
+      "def": "an organisation that runs public services, such as hospitals",
+      "ex": "The trust that runs York hospital is short of money.",
+      "forms": [
+       "trust"
+      ]
+     },
+     {
+      "w": "vaccination",
+      "pos": "noun",
+      "def": "a medicine given by injection to stop you getting ill",
+      "ex": "She asked people to get their flu vaccination before winter.",
+      "forms": [
+       "vaccinations"
+      ]
+     },
+     {
+      "w": "shortfall",
+      "pos": "noun",
+      "def": "the amount by which something falls below what is needed",
+      "ex": "There is a big shortfall in the money given to public health.",
+      "forms": [
+       "shortfall"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "deficit",
+      "pos": "noun",
+      "def": "the gap between what is owed and what is available",
+      "ex": "The trust's growing deficit prompted an emergency request for NHS support.",
+      "forms": [
+       "deficit",
+       "deficits"
+      ]
+     },
+     {
+      "w": "austerity",
+      "pos": "noun",
+      "def": "a period of government spending cuts and tight financial control",
+      "ex": "The official said austerity's language had faded but its effects had not.",
+      "forms": [
+       "austerity"
+      ]
+     },
+     {
+      "w": "integrated care board",
+      "pos": "noun phrase",
+      "def": "a local body that plans and funds NHS services in an area",
+      "ex": "The MP called for talks with the integrated care board about funding.",
+      "forms": [
+       "integrated care board"
+      ]
+     },
+     {
+      "w": "primary care",
+      "pos": "noun phrase",
+      "def": "everyday health services such as GPs and pharmacies, before hospital level",
+      "ex": "Weak investment in primary care means more patients end up in hospital.",
+      "forms": [
+       "primary care"
+      ]
+     },
+     {
+      "w": "real-terms",
+      "pos": "adjective",
+      "def": "accounting for the effect of inflation on the actual value of money",
+      "ex": "A cash increase can still be a real-terms cut if prices rise faster.",
+      "forms": [
+       "real-terms"
+      ]
+     },
+     {
+      "w": "proactively",
+      "pos": "adverb",
+      "def": "taking action before a problem gets worse rather than waiting",
+      "ex": "She urged the public to use pharmacies proactively to ease pressure on hospitals.",
+      "forms": [
+       "proactively"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "built into the basic way a system is organised, not just a temporary problem",
+      "ex": "The MP argued the funding crisis was structural, not accidental.",
+      "forms": [
+       "structural"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the name of the organisation asking for £8 million from NHS England?",
+     "Is your local hospital also short of money? What do you know about it?",
+     "Do you think people should use pharmacies more and go to hospital less? Why or why not?"
+    ],
+    "high": [
+     "What does the official mean when she says the language of austerity has gone but the reality has not?",
+     "Have you ever chosen not to go to a doctor or hospital because of cost, waiting times, or another reason?",
+     "Is it fair to ask the public to change their behaviour — using pharmacies and GPs first — to solve a problem caused by government underfunding?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Gazetteherald",
+     "headline": "York health boss in warning over NHS financial challenges",
+     "url": "https://www.gazetteherald.co.uk/news/26767353.york-health-boss-warning-nhs-financial-challenges/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Do you prefer to see a doctor quickly or wait and see if you get better on your own?",
+     "Have you ever had to wait a long time to get medical help?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed medical care",
+     "points": [
+      "what the health problem was",
+      "when this happened and where you went for help",
+      "who helped you or the person during that time"
+     ],
+     "explain": "and explain how you felt about the care that was given"
+    },
+    "p3": [
+     "Do you think people in your country have easy access to good healthcare?",
+     "What can ordinary people do to put less pressure on hospitals?",
+     "Who do you think should be responsible for deciding how a government spends money on health — politicians, doctors, or the public?",
+     "Some people argue that if a health service has limited money, it should focus only on the most serious cases and reduce other services. How far do you agree with this idea?"
+    ]
+   }
+  },
+  {
+   "id": "egypt-trella-funding",
+   "order": 74,
+   "place": "Cairo, Egypt",
+   "country": "Egypt",
+   "region": "africa",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "egypt",
+   "title": {
+    "low": "Egyptian company raises $22 million to move goods faster",
+    "high": "Trella secures $22 million to scale its regional freight network"
+   },
+   "teaser": {
+    "low": "A Cairo company helps trucks carry goods across the Middle East — and just got a lot more money to grow.",
+    "high": "Egyptian logistics platform Trella has closed a $22 million funding round as it pushes deeper into Saudi Arabia and the UAE."
+   },
+   "why": "Whether technology-driven logistics platforms genuinely benefit small independent truck drivers, or mainly serve large investors and corporations.",
+   "exam": "To what extent can private technology companies solve infrastructure problems that governments have traditionally managed?",
+   "hook": {
+    "low": "Have you ever had to wait a long time for something to be delivered?",
+    "high": "How much should private companies be trusted to run the systems that keep an economy moving?"
+   },
+   "text": {
+    "a2": "Trella is a company in Cairo, Egypt. It connects businesses that need to move goods with truck drivers. The company started in 2019 and now works in Egypt, Saudi Arabia and the UAE.\n\nTrella has just raised $22 million from investors. This money will help the company grow its network of trucks and improve its technology. In Egypt, the number of loads Trella moved grew by more than 40% last year. The company now works across more than 80 cities.",
+    "b1": "Trella is an Egyptian company that connects businesses with truck owners. When a business needs to move goods, Trella's platform finds an available truck and matches the two. The company started in 2019 and has since grown into Saudi Arabia and the UAE.\n\nTrella has raised $22 million in a new funding round led by two investment firms. The money will help it expand its network and improve its software. One important goal is to reduce empty return trips, where trucks drive back without any cargo — this wastes time and money. Trella now has around 90,000 carriers in its network and has moved roughly 900,000 loads in total. The company recently became profitable.",
+    "b2": "Trella is a Cairo-based logistics company that uses technology to connect businesses needing to move freight with independent truck drivers and fleet operators. Founded in 2019, it has grown from a domestic Egyptian operation into a cross-border freight network covering more than 80 cities and 10 countries across the Middle East and North Africa.\n\nThe company has raised $22 million in a pre-Series C round led by Beltone Venture Capital and Verod-Kepple Africa Ventures, with further backing from RAED Ventures and the global shipping company Maersk. The funds will support network expansion and the development of Bosla, Trella's enterprise software product, which helps shippers and fleet operators manage transport planning, vehicle tracking and documentation in one place. A central part of Trella's model is cutting waste: by concentrating more freight demand and transport capacity on one platform, the company can reduce the empty return journeys that drive up costs. Trella has now moved around 900,000 loads and recently reached profitability.",
+    "c1": "Trella, the Egyptian freight technology company, has raised $22 million in a pre-Series C round, bringing its total funding since 2019 to approximately $67 million. The round was led by Beltone Venture Capital and pan-African firm Verod-Kepple Africa Ventures, with participation from RAED Ventures and Maersk — a combination of regional and global capital that reflects confidence in both Trella's model and the broader trajectory of Middle Eastern trade infrastructure.\n\nThe company operates at a structural inefficiency in freight markets: trucks frequently complete a delivery and return empty, burning fuel and driver time for no revenue. By aggregating demand and capacity across a single platform — now spanning 90,000 carriers, 1,400 shippers and over 500 routes — Trella can match loads to available return journeys and reduce this waste at scale. Its software arm, Bosla, extends this logic into the enterprise layer, giving shippers visibility over their own operations. Trella is also working with Egyptian government authorities to bring overland freight onto the national Nafeza customs platform, and is piloting GPS and axle-weight monitoring for trucks. The company has reached profitability, and its Egypt volumes grew more than 40% year on year in 2026. Its next priorities are deepening that domestic position, growing cross-border lanes in Saudi Arabia — where disruption to sea routes is pushing more regional trade onto roads — and expanding financial products for carriers."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "raise",
+      "pos": "verb",
+      "def": "to get money from investors for a business",
+      "ex": "Trella raised $22 million to grow its network.",
+      "forms": [
+       "raised"
+      ]
+     },
+     {
+      "w": "network",
+      "pos": "noun",
+      "def": "a large group of people or vehicles working together",
+      "ex": "The company has a network of 90,000 truck drivers.",
+      "forms": [
+       "network"
+      ]
+     },
+     {
+      "w": "carrier",
+      "pos": "noun",
+      "def": "a person or company that transports goods",
+      "ex": "Each carrier in the network owns at least one truck.",
+      "forms": [
+       "carriers"
+      ]
+     },
+     {
+      "w": "load",
+      "pos": "noun",
+      "def": "the goods carried by a vehicle in one journey",
+      "ex": "The company has moved 900,000 loads since it started.",
+      "forms": [
+       "loads",
+       "load"
+      ]
+     },
+     {
+      "w": "expand",
+      "pos": "verb",
+      "def": "to become larger or cover more places",
+      "ex": "The company wants to expand into new cities.",
+      "forms": [
+       "expand",
+       "expanding"
+      ]
+     },
+     {
+      "w": "profit",
+      "pos": "noun",
+      "def": "money left over after all costs are paid",
+      "ex": "The company recently made a profit for the first time.",
+      "forms": [
+       "profitability",
+       "profitable"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "aggregate",
+      "pos": "verb",
+      "def": "to bring many separate things together into one group",
+      "ex": "The platform aggregates freight demand from hundreds of shippers.",
+      "forms": [
+       "aggregating"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the total amount that a system can handle at one time",
+      "ex": "Adding more trucks increases the network's capacity.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "inefficiency",
+      "pos": "noun",
+      "def": "a situation where time or money is wasted",
+      "ex": "Empty return journeys are a major inefficiency in road freight.",
+      "forms": [
+       "inefficiency",
+       "inefficiencies"
+      ]
+     },
+     {
+      "w": "enterprise",
+      "pos": "adjective",
+      "def": "relating to large businesses rather than individual users",
+      "ex": "Bosla is an enterprise software product for fleet operators.",
+      "forms": [
+       "enterprise"
+      ]
+     },
+     {
+      "w": "visibility",
+      "pos": "noun",
+      "def": "the ability to see clearly what is happening in a system",
+      "ex": "The software gives managers full visibility over their deliveries.",
+      "forms": [
+       "visibility"
+      ]
+     },
+     {
+      "w": "lane",
+      "pos": "noun",
+      "def": "a fixed route regularly used for transporting goods",
+      "ex": "The Saudi Arabia cross-border lanes are growing fast.",
+      "forms": [
+       "lanes"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and structures a country or industry needs to function",
+      "ex": "Good roads and ports are part of a country's logistics infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where does Trella operate, and what does it do?",
+     "Does your country have companies that use technology to help truck drivers find work?",
+     "Is it a good idea for a private company to manage important systems like freight and transport?"
+    ],
+    "high": [
+     "What does the article suggest about why reducing empty return journeys matters so much to Trella's business model?",
+     "Have you ever used a platform that connects independent workers — such as drivers or freelancers — with customers? What was your experience?",
+     "Should governments or private companies take the lead in building and running freight and logistics systems? Why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Wamda",
+     "headline": "Egypt’s Trella raises $22 million pre-Series C led by Beltone VC and VKAV",
+     "url": "https://www.wamda.com/2026/11/egypt-trella-raises-22-million-pre-series-c-led-beltone-vc-vkav",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you prefer working independently or as part of a team?",
+     "Have you ever used an app or website to help you with your work or studies?",
+     "Do you think technology has made everyday work easier or more complicated?"
+    ],
+    "p2": {
+     "task": "Describe a time when technology helped you do a job or task more easily",
+     "points": [
+      "What the job or task was",
+      "When this happened and where you were",
+      "What technology you used"
+     ],
+     "explain": "and explain how the technology made a difference to you"
+    },
+    "p3": [
+     "Do you think apps and online platforms generally make life better for ordinary workers, such as drivers or delivery people?",
+     "Some people say that technology creates new jobs while others say it destroys them. Which view do you agree with more?",
+     "In your country, do small business owners and self-employed workers get enough support from the government or from private companies?",
+     "To what extent do you think large investors and corporations benefit more from technology-driven businesses than the individual workers those businesses rely on?"
+    ]
+   }
+  },
+  {
+   "id": "egypt-cairo-fuel-tanker-fire",
+   "order": 75,
+   "place": "Cairo, Egypt",
+   "country": "Egypt",
+   "region": "africa",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "egypt",
+   "title": {
+    "low": "Fuel tanker crash kills 31 people on Cairo highway",
+    "high": "Cairo ring road inferno kills 31 after tanker overturns"
+   },
+   "teaser": {
+    "low": "A truck carrying fuel fell over and started a huge fire on a busy road.",
+    "high": "A fuel tanker overturned on Cairo's ring road, trapping drivers in a rapidly spreading blaze."
+   },
+   "why": "Whether Egypt's government does enough to prevent deadly road accidents, and who is responsible when poor infrastructure kills people.",
+   "exam": "To what extent should governments be held responsible for deaths caused by poor road safety enforcement?",
+   "hook": {
+    "low": "Have you ever seen something frightening happen on a road?",
+    "high": "How much should a government be blamed when poor road conditions or weak law enforcement lead to deaths?"
+   },
+   "text": {
+    "a2": "A fuel tanker crashed and fell over on a busy road around Cairo on Wednesday. The tanker caught fire and the fire spread to cars and motorcycles nearby. At least 31 people died and 21 more were hurt.\n\nThe fire happened in Waraq, a crowded area in Giza, near Cairo. Rescue workers pulled people from burning cars. The road was closed for a time but later reopened. Egypt has many deadly road accidents every year because of speeding and poor road safety rules.",
+    "b1": "A fuel tanker overturned on Cairo's ring road on Wednesday and started a large fire that killed at least 31 people and injured 21 more. The fire spread quickly to other vehicles, burning more than two dozen cars and motorcycles. Rescue workers pulled people from burning cars while firefighters worked to control the blaze.\n\nThe accident happened in Waraq, a densely populated neighbourhood in Giza. Egypt's president offered his condolences and DNA testing was started to help identify the victims. The health minister warned that the death toll could rise. Egypt has a poor road safety record, with speeding, bad roads, and weak enforcement of traffic laws blamed for most crashes.",
+    "b2": "A fuel tanker overturned on Cairo's ring road on Wednesday, starting a fire that killed at least 31 people and injured 21 others. The blaze spread rapidly through more than two dozen vehicles. Rescue workers pulled victims from burning cars while firefighters fought to control the fire. Hundreds of people gathered near the scene.\n\nOne witness, caught in the resulting traffic, said cars became trapped together as the fire spread and described the scene as deeply shocking. Egypt's health minister said the death toll was preliminary and could rise, and DNA investigations were begun to identify victims. The road was later cleared and reopened. Egypt has a consistently poor road safety record — speeding, badly maintained roads, and weak enforcement of traffic laws contribute to thousands of deaths every year.",
+    "c1": "A fuel tanker overturned on Cairo's ring road on Wednesday, triggering a fire that killed at least 31 people and injured 21 more. The blaze consumed over two dozen vehicles before firefighters brought it under control. The accident occurred in Waraq, a densely populated district in Giza, where the ring road serves as one of the Egyptian capital's most heavily used arteries. Rescue workers pulled victims from burning cars as hundreds of onlookers gathered at the scene.\n\nThe health minister cautioned that the death toll remained preliminary, and DNA testing was initiated to identify victims whose bodies could not otherwise be recognised. Egypt's president offered formal condolences. The incident throws into sharp relief Egypt's entrenched road safety crisis: thousands of people die on Egyptian roads each year, with speeding, poor infrastructure, and lax enforcement of traffic laws consistently identified as the principal causes. A similar crash in 2016 killed 21 people near Beni Suef. Critics argue that the pattern of disasters, repeated over years without systemic change, points to a failure of political will rather than a lack of awareness of the problem."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tanker",
+      "pos": "noun",
+      "def": "a large vehicle that carries liquid or gas",
+      "ex": "The fuel tanker overturned on the highway.",
+      "forms": [
+       "tanker"
+      ]
+     },
+     {
+      "w": "crash",
+      "pos": "noun",
+      "def": "an accident in which a vehicle hits something hard",
+      "ex": "The crash caused a huge fire.",
+      "forms": [
+       "crash",
+       "crashed"
+      ]
+     },
+     {
+      "w": "blaze",
+      "pos": "noun",
+      "def": "a large, dangerous fire",
+      "ex": "The blaze spread to nearby cars.",
+      "forms": [
+       "blaze"
+      ]
+     },
+     {
+      "w": "injure",
+      "pos": "verb",
+      "def": "to hurt someone, usually in an accident",
+      "ex": "At least 21 people were injured in the fire.",
+      "forms": [
+       "injured"
+      ]
+     },
+     {
+      "w": "rescue",
+      "pos": "verb",
+      "def": "to save someone from danger",
+      "ex": "Rescue workers pulled people from burning cars.",
+      "forms": [
+       "rescue",
+       "rescue workers"
+      ]
+     },
+     {
+      "w": "toll",
+      "pos": "noun",
+      "def": "the total number of people killed or hurt",
+      "ex": "The death toll could rise further.",
+      "forms": [
+       "death toll"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "artery",
+      "pos": "noun",
+      "def": "a main road or route that carries a lot of traffic",
+      "ex": "The ring road is a key artery around the city.",
+      "forms": [
+       "artery"
+      ]
+     },
+     {
+      "w": "preliminary",
+      "pos": "adjective",
+      "def": "not final; likely to change as more information comes in",
+      "ex": "The minister said the figures were still preliminary.",
+      "forms": [
+       "preliminary"
+      ]
+     },
+     {
+      "w": "entrenched",
+      "pos": "adjective",
+      "def": "deeply fixed and very hard to change",
+      "ex": "The country has an entrenched road safety problem.",
+      "forms": [
+       "entrenched"
+      ]
+     },
+     {
+      "w": "lax",
+      "pos": "adjective",
+      "def": "not strict enough; allowing rules to be broken",
+      "ex": "Lax enforcement of speed limits leads to accidents.",
+      "forms": [
+       "lax"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic physical systems a country needs, such as roads and bridges",
+      "ex": "Poor infrastructure makes roads more dangerous.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "initiate",
+      "pos": "verb",
+      "def": "to start a process or action formally",
+      "ex": "Authorities initiated an investigation after the crash.",
+      "forms": [
+       "initiated"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "affecting the whole of a system, not just one part",
+      "ex": "Critics called for systemic change, not just quick fixes.",
+      "forms": [
+       "systemic"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What caused the fire on Cairo's ring road?",
+     "Are road accidents common where you live? What do people say causes them?",
+     "Who do you think is most responsible for road safety — drivers, the government, or both?"
+    ],
+    "high": [
+     "What does the article suggest about why Egypt's road safety record has not improved over the years?",
+     "Have you ever felt unsafe on a road in your country? What was the situation?",
+     "Is it fair to blame a government for road deaths, or is individual behaviour the more important factor?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+     "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "egypt-sisi-investment-forum",
+   "order": 76,
+   "place": "Cairo, Egypt",
+   "country": "Egypt",
+   "region": "africa",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "17 Nov",
+   "follow": "egypt",
+   "title": {
+    "low": "Egypt tells world investors: private investment is growing",
+    "high": "Egypt courts global capital as private investment share hits 66 percent"
+   },
+   "teaser": {
+    "low": "Egypt's president says more private money is coming into the country.",
+    "high": "At a World Economic Forum meeting in Cairo, El-Sisi made the case for Egypt as a stable destination for global investment."
+   },
+   "why": "Whether a government's economic figures reflect the real lives of ordinary people, and who benefits when foreign investment grows.",
+   "exam": "To what extent should governments prioritise attracting foreign investment over developing domestic industry?",
+   "hook": {
+    "low": "Would you invest your money in another country? Why or why not?",
+    "high": "When a government says the economy is growing, how do you decide whether to believe it?"
+   },
+   "text": {
+    "a2": "Egypt's President El-Sisi spoke at a big meeting in Cairo with business leaders from around the world. He said that private investment in Egypt grew by about 26 percent at the start of this year. He told the audience that Egypt is a good place to do business.\n\nEl-Sisi also said Egypt has built more roads, bigger ports, and more power stations in recent years. The Suez Canal lost a lot of money recently, but ship traffic is starting to come back. He said Egypt wants more companies to invest in the country.",
+    "b1": "Egypt's President El-Sisi addressed business and finance leaders from around 80 global companies at a World Economic Forum meeting in Cairo. He said private investment grew by nearly 26 percent in the first quarter of this financial year, making up 66 percent of all investment in the country. He described Egypt as a stable and attractive place to do business.\n\nThe president pointed to major infrastructure work over the past twelve years, including an expanded road network and larger seaports. Despite losing around $20 billion in Suez Canal income in recent years because of regional conflict, he said vessel traffic is recovering. Egypt also plans to export natural gas to Europe via Cyprus by 2028.",
+    "b2": "At a World Economic Forum meeting held in Cairo, President El-Sisi told representatives from roughly 80 international companies and financial institutions that private investment in Egypt rose by nearly 26 percent in the first quarter of the current financial year. Private enterprise now accounts for 66 percent of total investment, he said, presenting Egypt as a politically stable and strategically placed economy.\n\nEl-Sisi outlined large-scale infrastructure spending, including an expanded road network of over 30,000 km and upgraded seaports able to handle bigger vessels. He acknowledged that regional conflict had cost Egypt around $20 billion in Suez Canal revenues, though he said traffic is beginning to recover. Plans were also announced to pipe Cypriot natural gas to Egyptian plants for re-export to Europe from 2028. An economist from Ain Shams University welcomed the forum but argued that future growth requires a stronger industrial base, particularly in sectors such as textiles and electronics where Egypt already has advantages.",
+    "c1": "President El-Sisi used a World Economic Forum gathering in Cairo to make a direct pitch to representatives of around 80 global corporations and financial institutions. Private investment, he said, had grown by nearly 26 percent in a single quarter and now represents 66 percent of all investment in the country — a figure he offered as evidence of international confidence in Egypt's direction of travel. He pointed to extensive infrastructure development, including a road network exceeding 30,000 km and expanded seaports, funded by roughly one trillion Egyptian pounds a year.\n\nEl-Sisi acknowledged real difficulties. Egypt lost around $20 billion in Suez Canal revenues as regional conflict diverted shipping, and outstanding payments to foreign oil and gas partners had accumulated before being cleared by mid-2026. The World Economic Forum's decision to hold its Country Strategy Meeting in Cairo was itself treated as a vote of confidence. Yet an economist present offered a more demanding reading: positive growth figures are not enough. Egypt needs higher industrial output and must compete in areas where it holds genuine advantages — textiles, electronics, renewable energy manufacturing — while drawing in foreign expertise to modernise production. The gap between headline investment numbers and broad-based economic development, she implied, remains the real test."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money put into a business or country to make a profit",
+      "ex": "The government wants to increase investment in clean energy.",
+      "forms": [
+       "investment",
+       "investments"
+      ]
+     },
+     {
+      "w": "private",
+      "pos": "adjective",
+      "def": "owned or run by individuals or companies, not the government",
+      "ex": "She works for a private hospital, not a public one.",
+      "forms": [
+       "private"
+      ]
+     },
+     {
+      "w": "port",
+      "pos": "noun",
+      "def": "a place where ships load and unload goods",
+      "ex": "The new port can handle much larger ships than before.",
+      "forms": [
+       "port",
+       "ports"
+      ]
+     },
+     {
+      "w": "network",
+      "pos": "noun",
+      "def": "a connected system of roads, railways, or other links",
+      "ex": "The road network now connects every major city.",
+      "forms": [
+       "network"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money that a government or organisation receives",
+      "ex": "The canal earns revenue every time a ship passes through.",
+      "forms": [
+       "revenue"
+      ]
+     },
+     {
+      "w": "recover",
+      "pos": "verb",
+      "def": "to return to a normal or better state after a problem",
+      "ex": "The economy began to recover after two difficult years.",
+      "forms": [
+       "recover",
+       "recovering"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs to work, such as roads, ports and power",
+      "ex": "Poor infrastructure makes it harder for businesses to grow.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "repatriation",
+      "pos": "noun",
+      "def": "the act of sending money or people back to their home country",
+      "ex": "New rules made the repatriation of profits easier for foreign firms.",
+      "forms": [
+       "repatriation"
+      ]
+     },
+     {
+      "w": "logistics",
+      "pos": "noun",
+      "def": "the planning and management of moving goods from one place to another",
+      "ex": "Regional tensions disrupted logistics routes across the Middle East.",
+      "forms": [
+       "logistics",
+       "logistics zones"
+      ]
+     },
+     {
+      "w": "liquefaction",
+      "pos": "noun",
+      "def": "the process of turning a gas into liquid so it can be stored or transported",
+      "ex": "The gas will be sent to liquefaction plants before being shipped to Europe.",
+      "forms": [
+       "liquefaction"
+      ]
+     },
+     {
+      "w": "diversify",
+      "pos": "verb",
+      "def": "to develop a wider range of products, industries, or income sources",
+      "ex": "A country that depends on one export should diversify its economy.",
+      "forms": [
+       "diversifying"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to the way geography and politics affect each other, especially between countries",
+      "ex": "Geopolitical tensions in the region made investors cautious.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "comparative advantage",
+      "pos": "noun phrase",
+      "def": "a natural strength that makes one country or industry better placed than others to produce something",
+      "ex": "Egypt's comparative advantage in textiles comes from long experience and low costs.",
+      "forms": [
+       "comparative and competitive advantages"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What share of Egypt's total investment now comes from the private sector?",
+     "Does your country try to attract foreign companies to invest? Have you noticed any effects of this where you live?",
+     "Do you think a country's roads and ports make a real difference to ordinary people's lives? Why or why not?"
+    ],
+    "high": [
+     "El-Sisi mentioned losing $20 billion in Suez Canal revenue but said traffic is recovering. What does this suggest about the risks Egypt faces that are outside its own control?",
+     "Has your country ever hosted a major international business or political summit? What impression did it give, and to whom?",
+     "An economist argued that growth figures alone are not enough — industrial development matters more. Do you agree, or is attracting investment sufficient on its own?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Arabnews",
+     "headline": "Egypt’s private sector investment up 26%, El-Sisi tells World Economic Forum",
+     "url": "https://www.arabnews.com/middle-east/egypts-private-sector-investment-up-26-el-sisi-tells-world-economic-forum-3012533",
+     "date": "2026-11-17"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think the area where you live has changed much in the last few years?",
+     "Have you ever noticed a new building, road or facility being built near your home?",
+     "Do you usually follow news about your country's economy, or do you find it difficult to understand?"
+    ],
+    "p2": {
+     "task": "Describe a time when you noticed that your local area or country had changed because of money being spent on it",
+     "points": [
+      "What the change was and what it looked like",
+      "When you first noticed it",
+      "Whether the people around you felt the change was a good thing or not"
+     ],
+     "explain": "and explain how that change affected your everyday life or the lives of people you know"
+    },
+    "p3": [
+     "In general, do you think ordinary people benefit when large companies invest money in a country?",
+     "Some people say that big economic projects, like new roads or ports, help everyone. Others say only wealthy people gain. What do you think?",
+     "Should governments focus more on attracting foreign investment or on improving public services like hospitals and schools? Why?",
+     "How far do you think a country's political situation affects whether businesses from other countries want to invest there?"
+    ]
+   }
+  },
+  {
+   "id": "egypt-eu-funds-welfare-claims",
+   "order": 77,
+   "place": "Cairo, Egypt",
+   "country": "Egypt",
+   "region": "africa",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "17 Nov",
+   "follow": "egypt",
+   "title": {
+    "low": "Did the EU hide bad news to send money to Egypt?",
+    "high": "EU accused of doctoring welfare data to unlock Egypt loans"
+   },
+   "teaser": {
+    "low": "The EU may have changed figures to give Egypt billions of euros.",
+    "high": "Leaked documents suggest Brussels overlooked falling welfare numbers to release €2.5bn to Cairo."
+   },
+   "why": "Whether rich democracies should give money to authoritarian governments — and what conditions, if any, really matter.",
+   "exam": "To what extent should international institutions attach human rights conditions to financial assistance, and how should those conditions be enforced?",
+   "hook": {
+    "low": "Should a country have to follow rules to get foreign money?",
+    "high": "When a government bends its own rules to give aid, who is really responsible for the consequences?"
+   },
+   "text": {
+    "a2": "The European Union gave Egypt billions of euros in loans. Before releasing the money, the EU said Egypt had to help more poor people. But data shows that Egypt actually removed tens of thousands of poor families from its welfare programmes, not added them.\n\nLeaked documents suggest that EU officials knew this but still said Egypt had met the targets. A Dutch politician in the European Parliament said she was very worried. She said the EU was using the money mainly to stop migrants coming to Europe, and was treating the welfare rules as unimportant.",
+    "b1": "The EU agreed to give Egypt up to €7.4 billion in loans as part of a deal signed in 2024. Part of that money depended on Egypt expanding its welfare programmes for poor families. Two programmes — Takaful and Karama — give cash payments to people who are poor, disabled, elderly or widowed.\n\nLeaked documents show the EU told its own lawmakers that Egypt had met the welfare targets. However, data from an Egyptian government website — since deleted — shows that the number of families receiving support actually fell by over 85,000 during the period in question. Despite this, the EU released €2.5 billion. Critics say the EU cared more about keeping Egypt as a partner to reduce migration than about enforcing its own rules.",
+    "b2": "In 2024, EU Commission president Ursula von der Leyen signed a €7.4 billion deal with Egypt's government. The agreement was meant to stabilise Egypt's economy, reduce irregular migration to Europe, and support stability in a region shaken by the war in Gaza. Part of the money — €5 billion in low-interest loans — was conditional on Egypt respecting human rights and carrying out economic reforms, including expanding welfare coverage for its poorest citizens.\n\nLeaked reports to EU lawmakers show the Commission described Egypt's welfare targets as \"broadly fulfilled\" and later \"fulfilled.\" The two programmes involved — Takaful and Karama — provide cash to poor families, disabled people, the elderly and widows. But data from Egypt's own social solidarity ministry, now deleted from its website, shows a net fall of over 85,000 beneficiary households across the period. The EU released €2.5 billion regardless. A Dutch MEP said the Commission had treated its own reporting rules as \"an inconvenient formality\" and had used the loans primarily as a tool to secure Egypt's cooperation on migration.",
+    "c1": "The EU's 2024 partnership deal with Egypt was always a compromise between competing priorities. Ursula von der Leyen's €7.4 billion package was designed to stabilise a fragile economy, limit irregular migration across the Mediterranean, and maintain geopolitical influence in a region destabilised by the war in Gaza. The human rights and democracy conditions attached to the €5 billion in low-interest macro-financial assistance were, by the EU's own admission, vague — but the welfare targets tied to individual loan tranches were meant to be specific and measurable.\n\nLeaked documents reveal that the Commission told the EU Council and Parliament that Egypt had \"broadly fulfilled\" and then \"fulfilled\" consecutive targets to expand its Takaful and Karama cash-transfer programmes. The raw data tells a different story: a net reduction of over 85,000 beneficiary households across the same period, with the Egyptian government removing families deemed ineligible at a faster rate than it was enrolling new ones. The Commission reportedly counted gross additions to the rolls while ignoring removals — a method of reporting that Dutch MEP Tineke Strik described as \"sugarcoating.\" Her charge is blunt: the loans were primarily a migration-control instrument, and formal conditions were observed on paper rather than in substance. The case sits uneasily alongside separate concerns about press freedom in Egypt, where six journalists from one newsroom were jailed and a prominent editor convicted for publishing what authorities called false news. Together, the two strands raise a question the EU has not yet answered: what do its conditions actually mean when political convenience points the other way?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "loan",
+      "pos": "noun",
+      "def": "money borrowed that must be paid back",
+      "ex": "The bank gave her a loan to buy a flat.",
+      "forms": [
+       "loan",
+       "loans"
+      ]
+     },
+     {
+      "w": "welfare",
+      "pos": "noun",
+      "def": "government support, usually money, given to people who need help",
+      "ex": "Millions of families depend on welfare to pay for food.",
+      "forms": [
+       "welfare"
+      ]
+     },
+     {
+      "w": "target",
+      "pos": "noun",
+      "def": "a number or goal that someone must reach",
+      "ex": "The school set a target of 90% attendance.",
+      "forms": [
+       "target",
+       "targets"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "facts and numbers collected to give information",
+      "ex": "The data showed that prices had gone up.",
+      "forms": [
+       "data"
+      ]
+     },
+     {
+      "w": "release",
+      "pos": "verb",
+      "def": "to allow something to go out or become available",
+      "ex": "The government decided to release the funds early.",
+      "forms": [
+       "release",
+       "released"
+      ]
+     },
+     {
+      "w": "condition",
+      "pos": "noun",
+      "def": "a rule that must be followed before something is allowed",
+      "ex": "One condition of the deal was that Egypt had to help poor families.",
+      "forms": [
+       "condition",
+       "conditions"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "macro-financial assistance",
+      "pos": "noun phrase",
+      "def": "low-interest loans from one government or body to another, usually with reform conditions attached",
+      "ex": "The country received macro-financial assistance after its currency collapsed.",
+      "forms": [
+       "macro-financial assistance"
+      ]
+     },
+     {
+      "w": "instalment",
+      "pos": "noun",
+      "def": "one of several separate payments that together make up a larger sum",
+      "ex": "The final instalment of the loan will be paid in 2027.",
+      "forms": [
+       "instalment",
+       "instalments"
+      ]
+     },
+     {
+      "w": "beneficiary",
+      "pos": "noun",
+      "def": "a person who receives money or support from a programme",
+      "ex": "The number of beneficiaries fell sharply after the review.",
+      "forms": [
+       "beneficiary",
+       "beneficiaries"
+      ]
+     },
+     {
+      "w": "tranche",
+      "pos": "noun",
+      "def": "one portion of a larger sum of money released at a specific time",
+      "ex": "The second tranche was conditional on meeting the reform targets.",
+      "forms": [
+       "tranche"
+      ]
+     },
+     {
+      "w": "recertification",
+      "pos": "noun",
+      "def": "a process of checking again whether someone still qualifies for a benefit",
+      "ex": "The government blamed the drop in numbers on a recertification process.",
+      "forms": [
+       "recertification"
+      ]
+     },
+     {
+      "w": "inconvenient formality",
+      "pos": "noun phrase",
+      "def": "a rule that someone follows on paper but does not take seriously",
+      "ex": "Critics said the conditions had become an inconvenient formality.",
+      "forms": [
+       "inconvenient formality"
+      ]
+     },
+     {
+      "w": "sugarcoating",
+      "pos": "noun/gerund",
+      "def": "presenting bad or mixed results in a way that makes them look better than they are",
+      "ex": "The MEP accused the Commission of sugarcoating Egypt's performance.",
+      "forms": [
+       "sugarcoating"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Egypt have to do before the EU would release each part of the money?",
+     "In your country, does the government give cash payments to poor or elderly people? How does it work?",
+     "Do you think countries should be allowed to receive foreign money even if they do not follow the rules? Why or why not?"
+    ],
+    "high": [
+     "What does the difference between gross additions and net change in beneficiary numbers suggest about how the Commission chose to present its findings?",
+     "Have you ever seen an institution — a company, a government, a school — apply rules strictly for some people and loosely for others? What was the effect?",
+     "Is it ever justified for a donor to overlook a broken condition if the broader political relationship is considered important enough? Where would you draw the line?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "European Commission accused of sugarcoating figures to release funds to Egypt",
+     "url": "https://www.theguardian.com/world/2026/nov/18/european-commission-accused-sugarcoating-figures-egypt-loans",
+     "date": "2026-11-17"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think governments in your country do enough to help people who are struggling financially?",
+     "Have you ever received any kind of help or support from the government, for example a discount, a grant, or free services?",
+     "Do you usually follow news about politics and government decisions, or do you find it boring?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that someone in a position of authority was not being completely honest or transparent with you.",
+     "points": [
+      "What the situation was and who was involved",
+      "When this happened and how you found out the truth",
+      "How you felt when you realised what had happened"
+     ],
+     "explain": "and explain what you think should have been done differently."
+    },
+    "p3": [
+     "In general, do you think governments are open and honest enough with ordinary citizens about how they spend public money?",
+     "Should wealthier countries attach strict conditions to the financial help they give to poorer countries? Why or why not?",
+     "Some people argue that economic stability is more important than human rights when deciding whether to support a foreign government. What do you think?",
+     "To what extent do you believe international institutions like the EU can truly hold powerful governments accountable when large sums of money are involved?"
+    ]
+   }
   }
  ],
  "follow": [
   "SAP hack",
   "spanish elections",
-  "UK medical"
+  "UK medical",
+  "egypt"
  ],
  "bigStories": [
   {
