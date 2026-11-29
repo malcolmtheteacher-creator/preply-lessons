@@ -9228,7 +9228,30 @@ window.NEWS = {
      "url": "https://www.doctors.net.uk/news/consultant-doctors-in-northern-ireland-stage-24-hour-strike",
      "date": "2026-11-23"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you have a regular doctor or clinic you visit when you are ill?",
+     "How do you usually feel when you have to wait a long time to see a doctor?",
+     "Have you ever had to change your plans because of a strike or service closure?"
+    ],
+    "p2": {
+     "task": "Describe a time when you could not get a service you needed because of a problem outside your control",
+     "points": [
+      "What service you needed and why",
+      "When this happened and how long it lasted",
+      "Who was affected besides yourself"
+     ],
+     "explain": "and explain how you felt about the situation and what you did instead"
+    },
+    "p3": [
+     "Do you think workers in important public jobs, like nurses or bus drivers, should be allowed to go on strike? Why or why not?",
+     "Who do you think is usually responsible when doctors or nurses are unhappy with their pay — the government, hospital managers, or someone else?",
+     "Some people say that if a worker is well-paid already, they should not be allowed to strike. Do you agree?",
+     "In the long run, what do you think happens to a health system if it keeps losing experienced doctors because of low pay?"
+    ]
+   }
   },
   {
    "id": "nhs-cancer-treatment-target-miss",
@@ -9413,7 +9436,30 @@ window.NEWS = {
      "url": "https://www.johnogroat-journal.co.uk/news/nhs-highland-cancer-treatment-target-continues-to-be-missed-450868/",
      "date": "2026-11-23"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How often do you go for a routine health check-up?",
+     "Have you or anyone close to you ever had to wait a long time for medical treatment?",
+     "Do you think people in your country generally trust their national health service?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to wait longer than expected for something important",
+     "points": [
+      "What you were waiting for and why it mattered",
+      "When this happened and roughly how long the wait was",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain how the wait affected you and whether you think it could have been avoided"
+    },
+    "p3": [
+     "Why do you think some regions of a country get better healthcare than others?",
+     "Should governments set time targets for treating serious illnesses like cancer? What are the advantages and disadvantages of doing this?",
+     "Some people blame politicians when health targets are missed, while others blame hospital managers. Where do you think the responsibility really lies?",
+     "If a government cannot afford to meet all health targets at once, how should it decide which patients to prioritise?"
+    ]
+   }
   },
   {
    "id": "ai-breast-screening-trial",
@@ -9601,7 +9647,30 @@ window.NEWS = {
      "url": "https://www.madeformums.com/news/health-news/nearly-700000-women-to-take-part-in-major-nhs-breast-cancer-screening-trial-using-ai-heres-how-it-works/",
      "date": "2026-11-23"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any technology to help you stay healthy, for example a fitness app or a smartwatch?",
+     "How do you feel about sharing personal information, such as health data, with a computer system?",
+     "Have you ever used a machine or app to get advice instead of asking a person directly?"
+    ],
+    "p2": {
+     "task": "Describe a time when you used technology to solve a problem or make a decision",
+     "points": [
+      "What the technology was and what problem you used it for",
+      "When this happened and how easy or difficult it was to use",
+      "Whether another person was also involved in helping you"
+     ],
+     "explain": "and explain whether you trusted the technology completely or whether you had any doubts"
+    },
+    "p3": [
+     "In what kinds of jobs do you think artificial intelligence could be most useful?",
+     "Some people worry that AI will make mistakes that a human expert would not make. How serious do you think this risk is in medicine?",
+     "Do you think patients should always be told when AI, rather than a human, has checked their test results? Why?",
+     "If AI takes over some parts of a doctor's job, what effect might this have on the number of people who train to become doctors in the future?"
+    ]
+   }
   },
   {
    "id": "cancer-blood-tests-nhs-patients",
@@ -9782,212 +9851,34 @@ window.NEWS = {
      "url": "https://www.thesun.co.uk/health/41036922/nhs-cancer-blood-tests-vague-symptoms/",
      "date": "2026-11-16"
     }
-   ]
-  },
-  {
-   "id": "stiff-person-syndrome-breakthrough",
-   "order": 50,
-   "place": "Rochester, United States",
-   "country": "United Kingdom",
-   "region": "europe",
-   "lat": 44.0121,
-   "lon": -92.4802,
-   "topic": "health",
-   "mood": "serious",
-   "dateText": "9 Nov",
-   "follow": "UK medical",
-   "title": {
-    "low": "New treatment helps people with rare muscle disease",
-    "high": "CAR-T therapy shows striking results in stiff person syndrome trial"
-   },
-   "teaser": {
-    "low": "Some patients with a painful muscle condition have got much better after a new treatment.",
-    "high": "A cancer therapy repurposed for a rare autoimmune disease has produced results doctors call extraordinary."
-   },
-   "why": "Whether an expensive cancer treatment should be fast-tracked for rare diseases that affect very few people.",
-   "exam": "To what extent should health systems prioritise funding for treatments that benefit only a small number of patients?",
-   "hook": {
-    "low": "Have you ever had to stop doing something you love because of your health?",
-    "high": "When a treatment works for only a handful of patients, how should health systems decide whether to fund it?"
-   },
-   "text": {
-    "a2": "Stiff person syndrome is a rare disease. It attacks the nervous system and causes the body to become very stiff. It can also cause very painful muscle spasms. The singer Céline Dion has this condition. There is no cure, and many patients cannot walk or look after themselves without help.\n\nDoctors at the Mayo Clinic in the United States tried a new treatment called CAR-T cell therapy. This treatment is already used for cancer. It changes a patient's own immune cells so they attack the disease. Some patients in the trial got much better. One man returned to work. One woman was able to walk on a treadmill again. Doctors say the results are very encouraging.",
-    "b1": "Stiff person syndrome is a rare autoimmune condition. The body attacks its own nervous system, causing severe muscle stiffness and painful spasms. Many patients lose the ability to walk or carry out basic daily tasks. The singer Céline Dion has the condition and said in 2022 that it had affected every part of her daily life. There is currently no cure.\n\nA team of neurologists at the Mayo Clinic in the United States has now trialled a treatment called CAR-T cell therapy. The therapy is already used to treat certain cancers. It takes a patient's own immune cells, engineers them in a laboratory, and sends them back into the body to destroy the cells that cause the disease. Several patients in the trial saw dramatic improvements. One returned to work; another was able to walk on a treadmill for the first time in a long time. Doctors say they rarely see patients reach their previous level of function with existing treatments, and they describe these early results as very encouraging.",
-    "b2": "Stiff person syndrome is a rare autoimmune disease that attacks the central nervous system. It causes severe muscle rigidity and painful spasms, and in serious cases patients cannot walk or manage basic daily tasks without assistance. Despite decades of research, no cure exists. The condition became more widely known in 2022 when the singer Céline Dion announced her diagnosis, saying it had affected every aspect of her life.\n\nNeurologists at the Mayo Clinic in the United States have now reported striking results from a trial of CAR-T cell therapy, a treatment already established in cancer care. The process involves extracting a patient's own T cells, engineering them to identify and destroy the disease-causing cells, and returning them to the body. Patients who had needed family support for the most basic activities regained significant independence. One man returned to full-time work and resumed hunting and fishing. A woman who had suffered severe leg cramps and repeated falls was able to walk on a treadmill again. The lead neurologist noted that existing treatments may ease symptoms, but returning patients to their previous level of function is rare. Doctors caution that the central question now is whether improvements will last over time.",
-    "c1": "Stiff person syndrome is a rare autoimmune disease in which the body's immune system attacks the central nervous system, producing severe muscle rigidity, painful spasms, and in advanced cases a near-complete loss of physical independence. It has resisted a cure despite decades of research. The condition attracted wider public attention in 2022 when Céline Dion disclosed her diagnosis, describing its effect on every dimension of her daily life, including damage to her voice.\n\nNeurologists at the Mayo Clinic in Rochester have now published results in JAMA Neurology from a trial of CAR-T cell therapy that they describe as both striking and, by the cautious standards of medical publishing, genuinely exciting. The therapy, long used in oncology, involves extracting a patient's own T cells, reprogramming them to seek out and eliminate the cells driving the autoimmune attack, and reinfusing them. What sets these results apart from those of existing treatments is not simply symptom relief but apparent restoration of function: patients who had depended on family members to walk returned to work, to sport, and to activities they believed were permanently lost to them. The researchers are careful to frame these as early findings. The critical outstanding question, as the lead neurologist acknowledged, is durability — whether the improvements hold over months and years. Nevertheless, the trial carries implications beyond stiff person syndrome. Clinicians suggest that if the approach proves robust, it could open a new avenue for a range of immune-mediated neurological conditions where effective options remain scarce."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "cure",
-      "pos": "noun",
-      "def": "something that makes an illness go away completely",
-      "ex": "Scientists are still searching for a cure for the disease.",
-      "forms": [
-       "cure"
-      ]
-     },
-     {
-      "w": "spasm",
-      "pos": "noun",
-      "def": "a sudden, painful tightening of a muscle",
-      "ex": "He woke up in the night with a spasm in his leg.",
-      "forms": [
-       "spasms"
-      ]
-     },
-     {
-      "w": "rare",
-      "pos": "adjective",
-      "def": "not common; happening or found very little",
-      "ex": "Snow leopards are rare animals.",
-      "forms": [
-       "rare"
-      ]
-     },
-     {
-      "w": "immune",
-      "pos": "adjective",
-      "def": "relating to the body's system for fighting illness",
-      "ex": "The vaccine trains your immune system to recognise the virus.",
-      "forms": [
-       "immune"
-      ]
-     },
-     {
-      "w": "trial",
-      "pos": "noun",
-      "def": "a test of something new to see if it works",
-      "ex": "The new drug is currently in a medical trial.",
-      "forms": [
-       "trial"
-      ]
-     },
-     {
-      "w": "treatment",
-      "pos": "noun",
-      "def": "something done to help cure or control an illness",
-      "ex": "The doctor suggested a new treatment for her back pain.",
-      "forms": [
-       "treatment"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "autoimmune",
-      "pos": "adjective",
-      "def": "describing a condition where the body attacks its own healthy cells",
-      "ex": "Lupus is an autoimmune disease that affects many organs.",
-      "forms": [
-       "autoimmune"
-      ]
-     },
-     {
-      "w": "rigidity",
-      "pos": "noun",
-      "def": "a state of being completely stiff and unable to move",
-      "ex": "The illness caused such rigidity in his legs that he could not stand.",
-      "forms": [
-       "rigidity"
-      ]
-     },
-     {
-      "w": "neurologist",
-      "pos": "noun",
-      "def": "a doctor who specialises in diseases of the nervous system",
-      "ex": "She was referred to a neurologist after her second seizure.",
-      "forms": [
-       "neurologists",
-       "neurologist"
-      ]
-     },
-     {
-      "w": "engineer",
-      "pos": "verb",
-      "def": "to alter something at a biological or technical level for a specific purpose",
-      "ex": "Scientists engineered the cells to target the tumour.",
-      "forms": [
-       "engineered",
-       "engineering"
-      ]
-     },
-     {
-      "w": "durability",
-      "pos": "noun",
-      "def": "the ability of something to last or remain effective over time",
-      "ex": "The durability of the results will only be clear after several years.",
-      "forms": [
-       "durability"
-      ]
-     },
-     {
-      "w": "reinfuse",
-      "pos": "verb",
-      "def": "to put something, especially blood or cells, back into the body after treatment",
-      "ex": "The modified cells were reinfused into the patient the following day.",
-      "forms": [
-       "reinfused"
-      ]
-     },
-     {
-      "w": "immune-mediated",
-      "pos": "adjective",
-      "def": "caused or driven by the body's own immune system",
-      "ex": "Several immune-mediated conditions have no reliable treatment at present.",
-      "forms": [
-       "immune-mediated"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What were patients able to do after receiving the CAR-T treatment?",
-     "Is it common in your country for people to hear about new medical treatments quickly, or does it take a long time?",
-     "Do you think it is important to spend a lot of money finding treatments for diseases that affect very few people?"
-    ],
-    "high": [
-     "Why do the doctors say the results are encouraging but still speak carefully and with caution?",
-     "Have you or anyone you know ever taken part in a medical trial, or would you consider doing so?",
-     "When a treatment has only been tested on a small number of patients, how much weight should the public give to the reported results?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "Medical breakthrough offers hope to people with same stiff person syndrome as Céline Dion",
-     "url": "https://www.theguardian.com/science/2026/nov/09/medical-breakthrough-offers-hope-to-people-with-same-stiff-person-syndrome-as-celine-dion",
-     "date": "2026-11-09"
-    }
    ],
    "ielts": {
     "topic": "Health",
     "p1": [
-     "How do you usually take care of your health?",
-     "Do you prefer to see a doctor quickly when you feel unwell, or do you usually wait and see?",
-     "Have you ever had to help look after someone who was ill or injured?"
+     "Do you usually go to the doctor quickly when you notice something is wrong, or do you tend to wait and see?",
+     "Have you ever had a blood test or medical screening? How did you feel about it?",
+     "Do you think people in your country are generally good at looking after their health before they become seriously ill?"
     ],
     "p2": {
-     "task": "Describe a time when you or someone you know recovered from an illness or health problem.",
+     "task": "Describe a time when you or someone you know caught a problem early because they acted quickly",
      "points": [
-      "what the illness or health problem was",
-      "when this happened and how long the recovery took",
-      "who helped during that time"
+      "What the problem was and how it was noticed",
+      "When this happened and what steps were taken",
+      "Who helped you or the other person deal with it"
      ],
-     "explain": "and explain how the recovery affected that person's daily life."
+     "explain": "and explain what might have happened if the problem had been discovered later"
     },
     "p3": [
-     "Do you think governments should pay for expensive medical treatments that only help a small number of people? Why or why not?",
-     "How important is it for doctors and scientists to keep researching diseases that most people have never heard of?",
-     "Some people say that money spent on rare diseases should instead go towards common illnesses that affect millions. What do you think about that view?",
-     "To what extent do you think a country's wealth should determine which medical treatments its citizens can access?"
+     "Do you think governments should spend money on screening healthy people for illness, or focus resources on treating people who are already sick?",
+     "Why do you think some people ignore symptoms like stomach pain or tiredness for a long time before seeing a doctor?",
+     "Some people argue that offering more tests leads to unnecessary worry and unnecessary treatment. Do you think this is a valid concern?",
+     "How might finding cancers earlier change the way society thinks about serious illness over the next twenty years?"
     ]
    }
   },
   {
    "id": "womens-health-research-programme",
-   "order": 51,
+   "order": 50,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -10189,7 +10080,7 @@ window.NEWS = {
   },
   {
    "id": "academic-clinical-fellowships",
-   "order": 52,
+   "order": 51,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -10397,7 +10288,7 @@ window.NEWS = {
   },
   {
    "id": "nhs-winter-crisis-uk",
-   "order": 53,
+   "order": 52,
    "place": "London, England",
    "country": "United Kingdom",
    "region": "europe",
@@ -10596,7 +10487,7 @@ window.NEWS = {
   },
   {
    "id": "weight-loss-jabs-funding-withdrawn",
-   "order": 54,
+   "order": 53,
    "place": "London, England",
    "country": "United Kingdom",
    "region": "europe",
@@ -10799,7 +10690,7 @@ window.NEWS = {
   },
   {
    "id": "ayrshire-gp-practices-training-closure",
-   "order": 55,
+   "order": 54,
    "place": "Ayrshire, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -10973,11 +10864,34 @@ window.NEWS = {
      "url": "https://www.ardrossanherald.com/news/26735509.almost-20-ayrshire-gp-practices-close-training/",
      "date": "2026-11-17"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How easy is it for you to get an appointment with a doctor in your area?",
+     "Have you ever arrived somewhere — a shop, office or clinic — and found it unexpectedly closed?",
+     "Do you think it is important for people in medical jobs to keep learning new skills throughout their career?"
+    ],
+    "p2": {
+     "task": "Describe a time when a service you relied on was temporarily unavailable",
+     "points": [
+      "What the service was and why you needed it",
+      "When this happened and how you found out about it",
+      "What you did to manage without it"
+     ],
+     "explain": "and explain whether you thought the closure or disruption was reasonable or not"
+    },
+    "p3": [
+     "Do you think it is fair for GP surgeries to close during the day for staff training? What alternatives might there be?",
+     "How important is it for doctors and nurses to receive regular training after they have already qualified?",
+     "Some people say that patients' needs should always come before staff training schedules. Others say well-trained staff ultimately serve patients better. Which view do you agree with more?",
+     "In your opinion, who should decide when and how often medical staff receive training — the doctors themselves, hospital managers, or the government?"
+    ]
+   }
   },
   {
    "id": "two-herts-mental-health-services-rated-outstanding",
-   "order": 56,
+   "order": 55,
    "place": "Hertford, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -11182,7 +11096,7 @@ window.NEWS = {
   },
   {
    "id": "two-in-five-uk-adults-feel-under-attack",
-   "order": 57,
+   "order": 56,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -11355,11 +11269,34 @@ window.NEWS = {
      "url": "https://www.thesun.co.uk/health/41147189/uk-adults-mental-health-feel-under-attack/",
      "date": "2026-11-25"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you think people in your country talk openly about their feelings and mental health, or is it something people prefer to keep private?",
+     "Have you ever felt that other people did not really understand what you were going through?",
+     "Do you do anything regularly to look after your mental wellbeing, such as exercise, hobbies or talking to friends?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt misunderstood or not taken seriously by other people",
+     "points": [
+      "What the situation was and what you were trying to explain or express",
+      "When this happened and who the other people were",
+      "How you reacted at the time"
+     ],
+     "explain": "and explain what you think could have been done differently to make you feel heard"
+    },
+    "p3": [
+     "Why do you think many people find it harder to ask for help with their mental health than with a physical illness?",
+     "Do you think media coverage and political debate can genuinely change the way ordinary people treat those with mental health conditions?",
+     "Some people argue that too many everyday problems are now described as mental health conditions. Do you think this is a fair criticism?",
+     "What responsibilities do governments, employers and individuals each have when it comes to supporting people with mental health difficulties?"
+    ]
+   }
   },
   {
    "id": "nhs-reform-scotland-fragmented-mental-health",
-   "order": 58,
+   "order": 57,
    "place": "Edinburgh, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -11535,11 +11472,34 @@ window.NEWS = {
      "url": "https://www.heraldscotland.com/politics/holyrood/26733356.nhs-reform-must-fix-scotlands-fragmented-mental-health-system/?ref=rss",
      "date": "2026-11-16"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your mental health?",
+     "Do you think it is easy for people in your country to get help when they are feeling stressed or anxious?",
+     "Have you ever had to wait a long time for a medical appointment?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed help but found it difficult to get",
+     "points": [
+      "what kind of help was needed",
+      "when this happened and how long you had to wait",
+      "who you had to contact or deal with"
+     ],
+     "explain": "and explain how the experience made you feel and what you think should have been done differently"
+    },
+    "p3": [
+     "Why do you think some people find it hard to ask for help with their mental health?",
+     "What can governments do to make sure mental health services reach people before a crisis happens?",
+     "Some people say that spending more money on a health system does not automatically make it better. Do you agree?",
+     "When a health system is reorganised, who should decide the priorities — politicians, doctors, or the patients themselves?"
+    ]
+   }
   },
   {
    "id": "pharmacist-2027-rules",
-   "order": 59,
+   "order": 58,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -11742,7 +11702,7 @@ window.NEWS = {
   },
   {
    "id": "ad-flood-poll",
-   "order": 60,
+   "order": 59,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -11946,7 +11906,7 @@ window.NEWS = {
   },
   {
    "id": "alzheimers-jab-halves-decline",
-   "order": 61,
+   "order": 60,
    "place": "London, UK",
    "country": "UK",
    "region": "europe",
@@ -12147,7 +12107,7 @@ window.NEWS = {
   },
   {
    "id": "chloe-parr-andy-burnham-appeal",
-   "order": 62,
+   "order": 61,
    "place": "Liverpool, United Kingdom",
    "country": "UK",
    "region": "europe",
@@ -12348,7 +12308,7 @@ window.NEWS = {
   },
   {
    "id": "dementia-care-at-diagnosis",
-   "order": 63,
+   "order": 62,
    "place": "London, United Kingdom",
    "country": "UK",
    "region": "europe",
@@ -12545,6 +12505,616 @@ window.NEWS = {
      "What kinds of practical support do you think governments should provide to families who are caring for someone with a serious illness?",
      "Some people argue that professional healthcare services should take the lead in managing long-term conditions rather than leaving this responsibility to families. How far do you agree?",
      "As populations age in many countries, how do you think societies need to change the way they think about care and who is responsible for providing it?"
+    ]
+   }
+  },
+  {
+   "id": "nhs-hospitals-critical-incidents",
+   "order": 63,
+   "place": "Nottingham, England",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 52.9548,
+   "lon": -1.1581,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Many NHS hospitals in England are struggling this winter",
+    "high": "NHS declares critical incidents as record A&E numbers overwhelm hospitals"
+   },
+   "teaser": {
+    "low": "Several hospitals say they cannot cope and ask people to stay away unless it is an emergency.",
+    "high": "A wave of flu, Covid and record A&E attendances has pushed multiple NHS trusts to declare critical incidents across England."
+   },
+   "why": "Whether the NHS is chronically underfunded or simply facing a temporary seasonal crisis is a question people strongly disagree on.",
+   "exam": "To what extent should governments be held responsible when a public health system cannot meet demand?",
+   "hook": {
+    "low": "Have you ever waited a very long time in a hospital?",
+    "high": "When a hospital is overwhelmed, who should decide which patients are seen first?"
+   },
+   "text": {
+    "a2": "Several hospitals in England have declared a \"critical incident\" this week. This means they are under very serious pressure and cannot give every patient fast care. People are being told to only go to A&E if their situation is life-threatening.\n\nFlu and Covid are rising, the weather is cold, and more people than ever are visiting emergency departments. One hospital in Derby has average A&E waits of nine hours. Hospitals are asking families to help patients go home as soon as they are ready, so that beds become free for people who need them more.",
+    "b1": "Several NHS hospitals in England have declared a \"critical incident\" this week, meaning they are under extreme pressure and cannot guarantee fast treatment. Hospitals in Nottingham, Derby, Kettering and Northampton are among those affected. Patients are being warned to expect long waits, and are being urged to use NHS 111, a local pharmacy or an urgent care centre rather than going straight to A&E.\n\nHospital bosses say this winter is expected to be the worst the NHS has ever seen. A record 2.5 million people visited A&E in October alone, and six of the ten busiest A&E months ever recorded have all happened in 2026. Rising flu and Covid cases, combined with cold weather, are adding to the pressure. Hospitals are asking families to collect patients as soon as they are well enough to leave, in order to free up beds.",
+    "b2": "Multiple NHS hospital trusts across England have declared critical incidents this week, a formal step that allows them to call on extra support from the wider health system. Hospitals in Nottingham, Derby, Northampton and Kettering are among those facing overwhelming demand. Patients are facing waits of up to nine hours in some emergency departments, and in Nottingham, some people have been waiting in ambulances for up to four hours before being seen.\n\nHospital leaders say this is shaping up to be the worst winter the NHS has ever experienced. A record 2.5 million people attended A&E in October, and six of the ten busiest A&E months on record have all fallen in 2026. The main drivers are rising flu and Covid infections, falling temperatures and a shortage of available beds. Trusts are urging the public to use NHS 111, pharmacies or urgent treatment centres rather than going to A&E, and are asking families to help discharge patients who are well enough to go home, so that beds can be freed for the most seriously ill.",
+    "c1": "Several NHS hospital trusts in England have declared critical incidents within days of each other, a formal mechanism that unlocks additional resources from across the health system. The affected hospitals — in Nottingham, Derby, Northampton, Kettering and others — are reporting A&E waits of up to nine hours, patients queuing in ambulances for up to four hours before being brought inside, and more than 3,500 patients a day being treated in corridors or makeshift areas, according to October NHS figures. A record 2.5 million people attended A&E that month, and six of the ten busiest A&E months ever recorded have all occurred in 2026.\n\nHospital directors describe this as the worst winter the NHS has ever faced. The immediate causes are a surge in flu and Covid cases, cold weather driving up admissions, and a persistent lack of available beds — a problem partly driven by delayed discharges, which is why trusts are appealing to families to collect patients as soon as they are medically ready to leave. Critics will note, however, that this language places responsibility on families rather than on structural capacity. The repeated use of critical incidents, year after year, raises a harder question: whether these \"worst ever\" winters are genuinely exceptional events or the predictable consequence of a system that has been running beyond its sustainable capacity for years."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "critical incident",
+      "pos": "noun phrase",
+      "def": "a formal announcement that a service is in serious danger of breaking down",
+      "ex": "The hospital declared a critical incident after too many patients arrived at once.",
+      "forms": [
+       "critical incident"
+      ]
+     },
+     {
+      "w": "emergency department",
+      "pos": "noun phrase",
+      "def": "the part of a hospital that treats people with sudden, serious illness or injury",
+      "ex": "She was taken straight to the emergency department after the accident.",
+      "forms": [
+       "emergency departments",
+       "A&E"
+      ]
+     },
+     {
+      "w": "pressure",
+      "pos": "noun",
+      "def": "a situation where there is too much to deal with and not enough time or people",
+      "ex": "The team was under enormous pressure to finish before the deadline.",
+      "forms": [
+       "pressure",
+       "pressures"
+      ]
+     },
+     {
+      "w": "urgent",
+      "pos": "adjective",
+      "def": "needing attention very soon",
+      "ex": "He sent an urgent message asking for help.",
+      "forms": [
+       "urgent",
+       "non-urgent"
+      ]
+     },
+     {
+      "w": "discharge",
+      "pos": "verb",
+      "def": "to officially allow a patient to leave hospital",
+      "ex": "The doctor said she was well enough to be discharged the next morning.",
+      "forms": [
+       "leave hospital"
+      ]
+     },
+     {
+      "w": "surge",
+      "pos": "noun",
+      "def": "a sudden large increase",
+      "ex": "There was a surge in demand for tickets after the band announced their tour.",
+      "forms": [
+       "surge",
+       "surging"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "overwhelming",
+      "pos": "adjective",
+      "def": "so large or intense that it is very difficult to deal with",
+      "ex": "The response to the appeal was overwhelming — thousands of people donated.",
+      "forms": [
+       "overwhelming",
+       "overwhelm"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the maximum amount a system or place can handle",
+      "ex": "The stadium was filled to capacity on the night of the final.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing at the same level for a long period without stopping",
+      "ex": "The team put in a sustained effort over several months to meet the deadline.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "discharge",
+      "pos": "verb/noun",
+      "def": "to officially send a hospital patient home; also the act of doing so",
+      "ex": "Early discharge of patients who no longer need a bed can free up space for others.",
+      "forms": [
+       "discharge",
+       "delayed discharges"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the way something is organised or built, rather than a temporary problem",
+      "ex": "The company's difficulties were structural, not just caused by one bad year.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "mechanism",
+      "pos": "noun",
+      "def": "a system or process designed to produce a particular result",
+      "ex": "The complaints mechanism allowed customers to report problems quickly.",
+      "forms": [
+       "mechanism"
+      ]
+     },
+     {
+      "w": "escalate",
+      "pos": "verb",
+      "def": "to become more serious, or to refer a problem to a higher level",
+      "ex": "If the issue is not resolved, it will escalate to senior management.",
+      "forms": [
+       "escalate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Have you ever had to wait a long time in a hospital or clinic? What happened?",
+     "Is the health system in your country ever this busy in winter?",
+     "Do you think people should be fined for going to the emergency department with something that is not an emergency?"
+    ],
+    "high": [
+     "The article says families are being asked to collect patients sooner. What does this suggest about where the NHS believes part of the problem lies?",
+     "Have you or someone you know ever had to make a difficult decision about whether a situation was serious enough to go to hospital?",
+     "Is it fair to call something the \"worst ever\" crisis every year, or does that language eventually lose its meaning?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thesun",
+     "headline": "Five more NHS hospitals declare critical incidents – Brits told ‘expect delays’ as hospitals battle ‘worst ever winter’",
+     "url": "https://www.thesun.co.uk/health/41156540/nhs-hospitals-critical-incident-winter-delays/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Have you ever had to visit a hospital or emergency department?",
+     "Do you think people in your country generally look after their health well?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed urgent medical help",
+     "points": [
+      "What the situation was and what happened",
+      "When and where this took place",
+      "Who was involved and what they did"
+     ],
+     "explain": "and explain how you felt about the experience and what you learned from it"
+    },
+    "p3": [
+     "Why do you think so many people choose to go to hospital emergency departments rather than seeing a local doctor or pharmacist?",
+     "What can governments do to reduce pressure on hospitals during busy periods like winter?",
+     "Some people argue that individuals should take more personal responsibility for their health to ease the burden on public health services. Do you agree?",
+     "To what extent do you think a country's healthcare system reflects its values as a society?"
+    ]
+   }
+  },
+  {
+   "id": "scots-year-long-waits",
+   "order": 64,
+   "place": "Edinburgh, Scotland",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 55.9533,
+   "lon": -3.1883,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "27,000 people in Scotland are still waiting a year for NHS treatment",
+    "high": "Scotland misses NHS waiting-time target as 27,000 patients wait over a year"
+   },
+   "teaser": {
+    "low": "The Scottish leader promised to fix long waits, but many people are still waiting.",
+    "high": "A broken government pledge leaves tens of thousands of patients waiting more than a year for care."
+   },
+   "why": "Whether politicians should be held responsible when they miss health targets they set themselves.",
+   "exam": "To what extent should governments be judged on the health pledges they make before an election?",
+   "hook": {
+    "low": "Have you ever waited a long time to see a doctor?",
+    "high": "How much trust do you place in politicians who make specific promises about public services?"
+   },
+   "text": {
+    "a2": "In Scotland, about 27,000 people have been waiting more than a year for NHS treatment. The Scottish leader, John Swinney, promised to end these long waits by March 2026. He did not meet that target.\n\nThe government says the number of people waiting is falling. Health Secretary Angela Constance said there has been clear progress. But opposition politicians say the government has failed and that hundreds of thousands of people are still waiting for important treatment.",
+    "b1": "Scotland's leader, John Swinney, promised that no patient would wait more than a year for NHS treatment by March 2026. That deadline passed without the promise being kept. At the end of September, nearly 28,000 people were still waiting over a year — roughly 13,000 for outpatient appointments and 15,000 for inpatient or day-case treatment.\n\nThe government says progress is being made. The total waiting list has fallen by more than 54,000 compared with the same time last year. However, opposition politicians say the government has mismanaged the NHS for years and still has no real plan to fix it. Some are calling for a ten-year plan to deal with staff shortages.",
+    "b2": "Scotland's First Minister, John Swinney, had committed to ending all waits of more than a year for NHS treatment by March 2026. When that deadline passed without success, he said the problem would be resolved within \"a small number of months.\" By the end of September, however, nearly 28,000 patients were still waiting over a year.\n\nThe Scottish government points to genuine improvements. New outpatient waits of over a year have fallen by more than 77% in twelve months, and the total waiting list is down by more than 54,000 since the previous year. Opposition parties are not satisfied. The Scottish Conservatives called it a \"damning indictment\" of government failure, while the Liberal Democrats argued that staff shortages and problems in social care remain unaddressed. They are pushing for a rolling ten-year workforce plan to identify and close staffing gaps before they become crises.",
+    "c1": "When Scotland's First Minister John Swinney pledged to eliminate all NHS waits of over a year by March 2026, he set a clear and measurable target. By the end of September, nearly 28,000 patients — around 13,000 awaiting outpatient appointments and 15,000 awaiting inpatient or day-case treatment — showed that the promise had not been kept. After missing the March deadline, Swinney said the problem would disappear within \"a small number of months,\" a formulation his critics found vague and unconvincing.\n\nThe government's defence rests on direction of travel rather than destination. New outpatient waits exceeding a year have dropped by more than 77% over twelve months, and the total waiting list has fallen by over 54,000 since the same point in 2025. Health Secretary Angela Constance spoke of removing \"duplication, unwarranted variation and bureaucratic barriers\" across the service. Opposition parties, however, argue that progress on paper does not help patients still in pain. The Conservatives framed the situation as the product of two decades of SNP mismanagement, while the Liberal Democrats focused on structural causes — staff shortages and a social care system under pressure — and proposed a ten-year NHS workforce plan. The core disagreement is not simply about numbers; it is about whether a government that sets and then misses its own targets retains the authority to define what \"good progress\" means."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "target",
+      "pos": "noun",
+      "def": "a goal you aim to reach by a fixed time",
+      "ex": "The government set a target to cut waiting times.",
+      "forms": [
+       "target",
+       "targets"
+      ]
+     },
+     {
+      "w": "outpatient",
+      "pos": "noun",
+      "def": "a person who visits a hospital for treatment but does not stay overnight",
+      "ex": "She went to the hospital as an outpatient for a check-up.",
+      "forms": [
+       "outpatient"
+      ]
+     },
+     {
+      "w": "inpatient",
+      "pos": "noun",
+      "def": "a person who stays in hospital for treatment",
+      "ex": "He was an inpatient for three days after his operation.",
+      "forms": [
+       "inpatient"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "medical care given to a patient",
+      "ex": "The doctor started her treatment straight away.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "opposition",
+      "pos": "noun",
+      "def": "the political parties that are not in government and criticise it",
+      "ex": "The opposition said the plan had failed.",
+      "forms": [
+       "opposition"
+      ]
+     },
+     {
+      "w": "progress",
+      "pos": "noun",
+      "def": "improvement or movement towards a goal",
+      "ex": "The report showed slow but steady progress.",
+      "forms": [
+       "progress"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "indictment",
+      "pos": "noun",
+      "def": "a strong sign that something has failed badly",
+      "ex": "The results were an indictment of the company's safety record.",
+      "forms": [
+       "indictment"
+      ]
+     },
+     {
+      "w": "pledge",
+      "pos": "noun",
+      "def": "a serious public promise",
+      "ex": "The minister made a pledge to cut hospital waiting times.",
+      "forms": [
+       "pledge",
+       "pledged"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people employed in a particular place or industry",
+      "ex": "The NHS needs to grow its workforce to meet demand.",
+      "forms": [
+       "workforce"
+      ]
+     },
+     {
+      "w": "variation",
+      "pos": "noun",
+      "def": "a difference or lack of consistency between cases",
+      "ex": "There was wide variation in treatment times across the country.",
+      "forms": [
+       "variation"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is organised or built",
+      "ex": "The problems were structural, not just a matter of funding.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the ability or space to do or hold something",
+      "ex": "The hospital was using every inch of its capacity.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "eliminate",
+      "pos": "verb",
+      "def": "to completely remove or end something",
+      "ex": "The aim was to eliminate all waits of over a year.",
+      "forms": [
+       "eliminate",
+       "eliminated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people in Scotland were still waiting more than a year for NHS treatment at the end of September?",
+     "Do people in your country wait a long time to see a specialist doctor? Is it getting better or worse?",
+     "Do you think a politician should apologise when they miss a target they set themselves?"
+    ],
+    "high": [
+     "What does it suggest about the government's position that it shifted from a fixed deadline to the phrase \"a small number of months\"?",
+     "Have you or someone you know been affected by long waits for medical treatment? How did it change your view of the health system?",
+     "Is a falling waiting list enough evidence that a government is managing healthcare well, or do specific promises matter more?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heraldscotland",
+     "headline": "27,000 Scots still waiting a year for NHS treatment",
+     "url": "https://www.heraldscotland.com/news/26757632.27-000-scots-still-waiting-year-nhs-treatment/",
+     "date": "2026-11-24"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever had to wait a long time for something important, such as a document, an appointment, or a service?",
+     "Do you think the government in your country generally keeps the promises it makes to ordinary people?",
+     "How do people around you usually react when officials admit they have missed a target or deadline?"
+    ],
+    "p2": {
+     "task": "Describe a time when a promise or commitment made to you was not kept",
+     "points": [
+      "what the promise was and who made it",
+      "when you realised the promise would not be kept",
+      "who was affected by this"
+     ],
+     "explain": "and explain how you felt about it and whether your trust in that person or organisation changed"
+    },
+    "p3": [
+     "Why is it important for governments to set clear targets for public services such as healthcare?",
+     "How should politicians be held responsible when they miss targets they have publicly promised to meet?",
+     "Some people argue that long-term planning, such as a ten-year workforce plan, is more useful than short-term targets. What do you think?",
+     "To what extent do you think ordinary citizens can influence the way their government manages public services?"
+    ]
+   }
+  },
+  {
+   "id": "nhs-24-111-waits",
+   "order": 65,
+   "place": "Scotland, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 56.4907,
+   "lon": -4.2026,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Scotland's 111 phone line is very busy",
+    "high": "NHS 24 warns of long waits as demand for 111 rises"
+   },
+   "teaser": {
+    "low": "Too many people are calling, so you may wait a long time.",
+    "high": "Scotland's urgent medical helpline is struggling to keep up with winter demand."
+   },
+   "why": "Whether people should call a helpline or use online tools instead — and whether online tools are good enough for everyone.",
+   "exam": "To what extent should health services encourage people to use digital tools rather than speaking to a person?",
+   "hook": {
+    "low": "Do you call a doctor or search online when you feel ill?",
+    "high": "When you are unwell, how do you decide whether to call a doctor or find advice online?"
+   },
+   "text": {
+    "a2": "Scotland's NHS 24 phone service, which people call on 111 for urgent medical advice, is very busy right now. People who call may have to wait a long time before anyone answers.\n\nNHS 24 is asking people with cold or flu symptoms not to call. Instead, they can go to the NHS inform website and use an online symptom checker. The 111 line is still open for people who need urgent advice about something that is not an emergency.",
+    "b1": "Scotland's NHS 24 has warned that its 111 phone service is under pressure because many more people than usual are calling. People who ring the number may have to wait longer than normal to speak to someone.\n\nThe service has asked people with cold or flu symptoms to use the NHS inform website first. The site has a symptom checker that can help people decide what kind of help they need. NHS 24 has not said exactly how long the wait times are. The 111 line is still available for anyone who needs urgent medical advice, as long as their situation is not life-threatening.",
+    "b2": "Scotland's NHS 24 has warned the public of longer waiting times on its 111 helpline after a sharp rise in demand. The service posted on social media asking callers to be patient and explaining that it would take longer than usual to reach them.\n\nRather than leaving people without guidance, NHS 24 directed those with cold and flu symptoms to its NHS inform website, which offers advice and an online symptom checker. The checker is designed to help people work out what kind of care they actually need, rather than assuming a phone call is always necessary. The 111 service itself remains open for urgent medical questions that fall short of a life-threatening emergency, but the message is clear: if you can help yourself online, please do.",
+    "c1": "Scotland's NHS 24 has gone to social media to flag significant delays on its 111 helpline, citing a sharp rise in demand. While the service has not published specific waiting times, the public warning is itself a signal that the pressure on the line is serious enough to require crowd management.\n\nThe response — directing people with cold and flu symptoms toward the NHS inform website and its online symptom checkers — reflects a broader shift in how health services want the public to behave. The logic is straightforward: not every concern requires a human at the end of a phone line, and digital triage tools can free up call handlers for more complex cases. What the approach does not address is whether everyone can or will use those tools effectively. Older callers, people with limited digital access, and those whose first language is not English may still reach for the phone regardless. The 111 service remains in place for urgent but non-life-threatening situations, but the burden on it suggests that winter demand, particularly around respiratory illness, is already testing the system's capacity."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "busy",
+      "pos": "adjective",
+      "def": "having a lot of activity or many people to deal with",
+      "ex": "The phone line is very busy today.",
+      "forms": [
+       "busy"
+      ]
+     },
+     {
+      "w": "symptom",
+      "pos": "noun",
+      "def": "a sign that something is wrong with your body",
+      "ex": "A sore throat is a common symptom of a cold.",
+      "forms": [
+       "symptoms"
+      ]
+     },
+     {
+      "w": "urgent",
+      "pos": "adjective",
+      "def": "needing attention very soon",
+      "ex": "She made an urgent call to the doctor.",
+      "forms": [
+       "urgent"
+      ]
+     },
+     {
+      "w": "advice",
+      "pos": "noun",
+      "def": "a suggestion about what someone should do",
+      "ex": "He asked the nurse for advice about his headache.",
+      "forms": [
+       "advice"
+      ]
+     },
+     {
+      "w": "checker",
+      "pos": "noun",
+      "def": "a tool that tests or checks something for you",
+      "ex": "The website has a symptom checker you can use.",
+      "forms": [
+       "checkers",
+       "symptom checkers"
+      ]
+     },
+     {
+      "w": "demand",
+      "pos": "noun",
+      "def": "the number of people asking for something at one time",
+      "ex": "Demand for the service goes up every winter.",
+      "forms": [
+       "demand"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "triage",
+      "pos": "noun",
+      "def": "the process of deciding who needs help most urgently",
+      "ex": "Digital triage tools can sort minor cases from serious ones.",
+      "forms": [
+       "triage",
+       "digital triage"
+      ]
+     },
+     {
+      "w": "flag",
+      "pos": "verb",
+      "def": "to draw attention to something, often as a warning",
+      "ex": "The report flags several problems with the current system.",
+      "forms": [
+       "flag",
+       "flagging"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the maximum amount a system can handle",
+      "ex": "The hospital is working at full capacity this winter.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "redirect",
+      "pos": "verb",
+      "def": "to send someone to a different place or resource",
+      "ex": "Staff redirected callers to the online service.",
+      "forms": [
+       "directed",
+       "redirecting"
+      ]
+     },
+     {
+      "w": "respiratory",
+      "pos": "adjective",
+      "def": "relating to breathing or the lungs",
+      "ex": "Respiratory illnesses are more common in cold weather.",
+      "forms": [
+       "respiratory"
+      ]
+     },
+     {
+      "w": "nuance",
+      "pos": "noun",
+      "def": "a small but important difference in meaning or situation",
+      "ex": "The nuance here is that not everyone can use digital tools easily.",
+      "forms": [
+       "nuance"
+      ]
+     },
+     {
+      "w": "triage",
+      "pos": "noun",
+      "def": "already listed — replace with: cite",
+      "ex": "verb",
+      "forms": [
+       "to mention something as a reason or example"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is NHS 24 asking people with cold or flu symptoms to do instead of calling 111?",
+     "In your country, is there a phone number people can call for medical advice? Do you use it?",
+     "Do you think an online symptom checker is a good replacement for speaking to a real person? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that NHS 24 posted on social media — rather than issuing a formal statement — suggest about how health services now communicate with the public?",
+     "How do you personally decide when a health concern is serious enough to contact a doctor or health service?",
+     "Is it reasonable for a health service to ask the public to manage their own symptoms online, or does this place too much responsibility on individuals?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Glasgowtimes",
+     "headline": "NHS 24 warns of longer waits as 111 service demand rises",
+     "url": "https://www.glasgowtimes.co.uk/news/26771720.nhs-24-warns-longer-waits-111-service-demand-rises/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "What do you usually do first when you feel unwell — do you rest at home, search online, or see a doctor?",
+     "Have you ever had to wait a long time to speak to a doctor or nurse? How did you feel?",
+     "Do you prefer to find health information online or from a real person? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed medical help or advice",
+     "points": [
+      "what the problem or situation was",
+      "when and where this happened",
+      "who you turned to for help or advice"
+     ],
+     "explain": "and explain how you felt about the help you received and whether it was enough"
+    },
+    "p3": [
+     "Do you think most people know how to find reliable health information online? Why or why not?",
+     "What are the advantages of using an online symptom checker instead of calling a helpline?",
+     "Some people, such as the elderly, may find it very difficult to use online health tools. How should health services support them?",
+     "To what extent do you think governments should invest in digital health services rather than increasing the number of medical staff?"
     ]
    }
   }
