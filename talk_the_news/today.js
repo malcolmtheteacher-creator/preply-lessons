@@ -17256,6 +17256,1005 @@ window.NEWS = {
      "To what extent do you think international solidarity among countries depends on trust, and what happens to alliances when that trust is broken?"
     ]
    }
+  },
+  {
+   "id": "samsung-micro-led-stake",
+   "order": 87,
+   "place": "Munich, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 48.1351,
+   "lon": 11.582,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "Lighting in Europe",
+   "title": {
+    "low": "Samsung pays €210 million for a share in a European LED company",
+    "high": "Samsung Display takes stake in ams OSRAM to push micro-LED technology forward"
+   },
+   "teaser": {
+    "low": "Samsung is spending big money to help build the screens of the future.",
+    "high": "A €210 million bet on micro-LED could reshape the next generation of display technology."
+   },
+   "why": "Whether large technology companies should buy into smaller rivals to control future technology, or whether this limits competition.",
+   "exam": "To what extent should governments regulate large technology companies acquiring stakes in smaller innovative firms?",
+   "hook": {
+    "low": "Would you pay more for a phone screen that lasts twice as long?",
+    "high": "Should consumers expect revolutionary display technology to remain affordable, or is premium pricing inevitable?"
+   },
+   "text": {
+    "a2": "Samsung Display has agreed to invest 210 million euros in ams OSRAM, an Austrian company that makes very small LEDs. These tiny LEDs are less than 100 micrometers wide. The two companies will work together to build new screens using this technology.\n\nThe new screens are called micro-LED displays. They are very bright, they last a long time, and they can be used in many different sizes. Samsung Display hopes to use this technology in its products in the future.",
+    "b1": "Samsung Display has agreed to invest 210 million euros in ams OSRAM, an Austrian company specialising in very small light-emitting diodes. As part of the deal, Samsung will receive a 9.1% stake in the company, making it ams OSRAM's largest shareholder. The two companies will also work together to develop micro-LED technology for future displays.\n\nMicro-LEDs are tiny devices, less than 100 micrometers across, that produce their own light. Unlike the OLED screens found in many phones today, they use no organic materials. They are brighter, last longer, and can work across a wide range of screen sizes. Samsung hopes this partnership will help it lead the next wave of display technology.",
+    "b2": "Samsung Display has agreed to invest 210 million euros in ams OSRAM, an Austrian company with deep expertise in ultra-small light-emitting diodes. The investment gives Samsung a 9.1% stake, making it the firm's largest single shareholder. Beyond the equity deal, the two companies have formed a strategic partnership to jointly develop micro-LED technology, with ams OSRAM providing reserved production capacity at its facility in Malaysia.\n\nMicro-LED is considered a next-generation display technology. Each pixel is a tiny inorganic LED, less than 100 micrometers wide, that generates its own light without organic materials. This gives micro-LED screens higher brightness and a longer lifespan than OLEDs, and the technology can scale from miniature wearable devices to very large screens. Samsung's stated goal is to combine its OLED manufacturing knowledge with ams OSRAM's precision LED production to bring these displays to market more quickly and at competitive cost.",
+    "c1": "Samsung Display has committed 210 million euros to acquire a 9.1% stake in ams OSRAM, the Austrian optical semiconductor company, making it the firm's largest shareholder. The equity purchase is accompanied by a separate multi-year funding agreement for joint development, with ams OSRAM allocating dedicated production capacity at its Kulim 2 plant in Malaysia. For ams OSRAM, the deal offers immediate financial relief: the company expects the transaction to cut its net debt by roughly 210 million euros and improve its leverage ratio by approximately 0.7 turns — a meaningful improvement for a firm whose shares had been under pressure before the announcement sent them up nearly 16% in a single session.\n\nThe strategic logic centres on micro-LED, a display technology that replaces the organic compounds in OLED panels with inorganic LEDs smaller than 100 micrometers. These devices emit light directly, delivering superior brightness and longevity, and are not constrained by screen size in the way organic panels can be. Samsung has built its display dominance on OLED; this investment signals a calculated hedge — securing both the manufacturing know-how and the supply chain it would need if micro-LED eventually displaces the technology it currently leads. Whether the partnership can deliver commercially viable products at scale remains uncertain, but the financial commitment suggests Samsung is unwilling to let that transition happen without it."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "invest",
+      "pos": "verb",
+      "def": "to put money into something to try to make a profit later",
+      "ex": "The company decided to invest in new technology.",
+      "forms": [
+       "invest",
+       "invested"
+      ]
+     },
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "a share of ownership in a company",
+      "ex": "She bought a small stake in the business.",
+      "forms": [
+       "stake"
+      ]
+     },
+     {
+      "w": "shareholder",
+      "pos": "noun",
+      "def": "a person or company that owns part of a business",
+      "ex": "The largest shareholder voted against the plan.",
+      "forms": [
+       "shareholder",
+       "shareholders"
+      ]
+     },
+     {
+      "w": "display",
+      "pos": "noun",
+      "def": "a screen that shows images or information",
+      "ex": "The new display is much brighter than the old one.",
+      "forms": [
+       "display",
+       "displays"
+      ]
+     },
+     {
+      "w": "tiny",
+      "pos": "adjective",
+      "def": "extremely small",
+      "ex": "The LED is tiny — smaller than a grain of sand.",
+      "forms": [
+       "tiny"
+      ]
+     },
+     {
+      "w": "brightness",
+      "pos": "noun",
+      "def": "how much light something produces",
+      "ex": "The brightness of the new screen is impressive.",
+      "forms": [
+       "brightness"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "equity",
+      "pos": "noun",
+      "def": "ownership in a company in the form of shares",
+      "ex": "The startup raised funds by selling equity to investors.",
+      "forms": [
+       "equity"
+      ]
+     },
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "a share of ownership, often used in business contexts",
+      "ex": "Samsung's 9.1% stake makes it the largest single shareholder.",
+      "forms": [
+       "stake"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the ratio of a company's debt to its value or earnings",
+      "ex": "High leverage makes a company more vulnerable in a downturn.",
+      "forms": [
+       "leverage",
+       "leverage ratio"
+      ]
+     },
+     {
+      "w": "inorganic",
+      "pos": "adjective",
+      "def": "not containing organic or living material",
+      "ex": "Inorganic LEDs do not degrade the way organic materials can.",
+      "forms": [
+       "inorganic"
+      ]
+     },
+     {
+      "w": "commercialise",
+      "pos": "verb",
+      "def": "to develop something so it can be sold profitably at scale",
+      "ex": "It took years to commercialise the new battery technology.",
+      "forms": [
+       "commercialise",
+       "commercialisation"
+      ]
+     },
+     {
+      "w": "lifespan",
+      "pos": "noun",
+      "def": "how long something continues to work or exist",
+      "ex": "The longer lifespan of the new screens appeals to consumers.",
+      "forms": [
+       "lifespan"
+      ]
+     },
+     {
+      "w": "hedge",
+      "pos": "noun",
+      "def": "an action taken to reduce risk, especially in business or finance",
+      "ex": "The investment acts as a hedge against falling OLED demand.",
+      "forms": [
+       "hedge"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Samsung is paying 210 million euros for what percentage of ams OSRAM?",
+     "Are companies in your country often bought or part-owned by large foreign firms? How do people feel about that?",
+     "Do you think it is a good idea for one big company to invest in a smaller competitor? Why or why not?"
+    ],
+    "high": [
+     "What does Samsung's decision to invest in ams OSRAM suggest about its confidence in OLED technology long-term?",
+     "Has your country ever blocked a foreign company from buying a stake in a local firm? Do you think that was the right decision?",
+     "Is it in the public interest for a single company to control both the design and the production of a new technology?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Rttnews",
+     "headline": "Ams OSRAM Forms MicroLED Partnership With Samsung Display, Secures EUR 210 Mln Investment; Shares Up",
+     "url": "https://www.rttnews.com/3717880/ams-osram-forms-microled-partnership-with-samsung-display-secures-eur-210-mln-investment-shares-up.aspx",
+     "date": "2026-11-25"
+    },
+    {
+     "outlet": "Chosun",
+     "headline": "Samsung Display to invest in ams Osram and jointly develop micro LEDs",
+     "url": "https://biz.chosun.com/en/en-it/2026/11/25/RYX7FVWTNRFMZISQIB6DS2CDOY/",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use a phone or tablet in your daily life?",
+     "Do you prefer a bigger screen or a smaller screen when you watch something? Why?",
+     "Have you ever bought a new device because the screen was better than your old one?"
+    ],
+    "p2": {
+     "task": "Describe a time when you bought or used a piece of technology that really impressed you",
+     "points": [
+      "what the technology was",
+      "when and where you first used it",
+      "who told you about it or encouraged you to try it"
+     ],
+     "explain": "and explain why it impressed you so much"
+    },
+    "p3": [
+     "Do you think it is important for companies to keep improving screen and display technology? Why or why not?",
+     "What are the advantages for consumers when large companies invest heavily in developing new technology?",
+     "Some people argue that when a big company buys a share in a smaller company, it can slow down competition in that industry. Do you agree?",
+     "To what extent should governments be involved in deciding whether large technology companies are allowed to take control of smaller ones?"
+    ]
+   }
+  },
+  {
+   "id": "baader-buy-rating",
+   "order": 88,
+   "place": "Munich, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 48.1351,
+   "lon": 11.582,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Lighting in Europe",
+   "title": {
+    "low": "Analysts say buy ams-OSRAM shares despite current losses",
+    "high": "Baader Bank backs ams-OSRAM turnaround on Samsung deal and 2027 earnings recovery"
+   },
+   "teaser": {
+    "low": "A German bank says the company will make money again by 2027.",
+    "high": "Analysts see a loss today and a profit tomorrow — but the deal still needs regulatory sign-off."
+   },
+   "why": "Whether an analyst's \"buy\" rating based on future profits is reliable when the deal is not yet complete and mass production does not exist.",
+   "exam": "To what extent should investors trust profit forecasts that depend on technology that has not yet been proven at commercial scale?",
+   "hook": {
+    "low": "Would you invest money in a company that is losing money right now?",
+    "high": "How much weight should investors give to profit forecasts built on technology that does not yet exist at scale?"
+   },
+   "text": {
+    "a2": "Baader Bank, a German financial company, has told investors to buy shares in ams-OSRAM. ams-OSRAM is an Austrian company that makes sensors and lights. The bank says the company is losing money now but will make a profit by 2027. It has set a price target of 19.30 Swiss francs for the shares.\n\nA large South Korean company, Samsung Display, has agreed to buy about 210 million euros of new ams-OSRAM shares. The two companies will also work together to develop very small lights called MicroLEDs. The deal still needs approval from regulators before it is complete.",
+    "b1": "Baader Bank, a Munich-based financial analyst firm, has given ams-OSRAM a \"buy\" rating and set a six-month share price target of 19.30 Swiss francs. The Austrian sensor and lighting company is expected to lose money in 2026, but Baader Bank believes it will return to profit in 2027. No dividend is expected before 2028.\n\nSamsung Display has announced a plan to invest around 210 million euros by buying new ams-OSRAM shares. The two companies have also agreed to work together on MicroLED technology — extremely small lights that could be used in future screens. Samsung will pay part of the development and factory costs at ams-OSRAM's plant in Malaysia. However, the investment still requires approval from regulators and the company's supervisory board, so the money has not yet arrived.",
+    "b2": "Baader Bank has issued a buy recommendation on ams-OSRAM, an Austrian sensor and lighting company, with a six-month share price target of 19.30 Swiss francs. The Munich analysts forecast a loss of 0.51 euros per share in 2026 followed by a recovery to profit in 2027. Another research firm, AlphaValue, has reached the same 2027 earnings estimate after revising its own figures upward, partly in response to Samsung Display's announced investment.\n\nThat investment — around 210 million euros in new shares — is the most concrete element of the story. It would reduce the company's debt, which has been a major concern for investors for several years. Running alongside it is a multi-year partnership in which Samsung will fund a significant share of development work on ultra-small MicroLED technology and contribute to fixed costs at ams-OSRAM's Kulim 2 factory in Malaysia. In return, Samsung receives reserved production capacity. The company projects annual revenue in the high tens of millions of euros from this arrangement, with the potential for much larger sales if the technology is successfully developed and adopted. However, the deal has not yet received all required regulatory approvals, and mass production remains a future goal, not a current reality.",
+    "c1": "Baader Bank has rated ams-OSRAM a buy with a six-month target of 19.30 Swiss francs, projecting a swing from a loss of 0.51 euros per share in 2026 to a profit of 0.49 euros in 2027, rising further to 1.11 euros in 2028. The recommendation rests entirely on this earnings recovery rather than near-term shareholder payouts; no dividend is expected through 2028. AlphaValue has independently arrived at the same 2027 earnings figure after revising its estimate upward, lending the forecast a degree of convergence that the market may find reassuring.\n\nThe strategic backdrop is essential context. In early 2024, ams-OSRAM halted a MicroLED programme when its then-lead customer withdrew, affecting more than 500 employees and leaving the Kulim 2 plant in Malaysia without a clear purpose. Samsung Display's announced entry as both development partner and part-owner changes that picture materially. Samsung will fund a substantial portion of development costs and contribute to Kulim 2's fixed costs in exchange for reserved production capacity, with ams-OSRAM targeting annual revenues in the high double-digit millions of euros from the arrangement. The more ambitious forecast of triple-digit million annual MicroLED sales remains contingent on technical success and commercial adoption — neither of which is guaranteed. Crucially, the capital increase of roughly 210 million euros, which would provide the most immediate balance-sheet relief, still required supervisory board and regulatory approval at the time of announcement. Analysts are pricing in a future that is plausible but not yet secured."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "analyst",
+      "pos": "noun",
+      "def": "a person whose job is to study financial data and give advice",
+      "ex": "The analyst said the company would make a profit next year.",
+      "forms": [
+       "analyst",
+       "analysts"
+      ]
+     },
+     {
+      "w": "profit",
+      "pos": "noun",
+      "def": "money a company earns after paying all its costs",
+      "ex": "The business made a large profit last year.",
+      "forms": [
+       "profit"
+      ]
+     },
+     {
+      "w": "loss",
+      "pos": "noun",
+      "def": "money a company loses when costs are higher than earnings",
+      "ex": "The company reported a loss of two million euros.",
+      "forms": [
+       "loss",
+       "losses"
+      ]
+     },
+     {
+      "w": "target",
+      "pos": "noun",
+      "def": "a number or goal someone is trying to reach",
+      "ex": "The bank set a share price target of 19 francs.",
+      "forms": [
+       "target"
+      ]
+     },
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money put into something in the hope of making more money back",
+      "ex": "Her investment in the company paid off after two years.",
+      "forms": [
+       "investment"
+      ]
+     },
+     {
+      "w": "approval",
+      "pos": "noun",
+      "def": "official permission for something to go ahead",
+      "ex": "The deal is waiting for government approval.",
+      "forms": [
+       "approval"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "turnaround",
+      "pos": "noun",
+      "def": "a change from bad results to good ones",
+      "ex": "The new manager led a remarkable turnaround in profits.",
+      "forms": [
+       "turnaround"
+      ]
+     },
+     {
+      "w": "forecast",
+      "pos": "noun",
+      "def": "a prediction about what will happen, based on data",
+      "ex": "The bank revised its earnings forecast after the deal was announced.",
+      "forms": [
+       "forecast",
+       "forecasts"
+      ]
+     },
+     {
+      "w": "convergence",
+      "pos": "noun",
+      "def": "a situation where two figures or views come to the same point",
+      "ex": "The convergence of two independent estimates gave investors more confidence.",
+      "forms": [
+       "convergence"
+      ]
+     },
+     {
+      "w": "contingent",
+      "pos": "adjective",
+      "def": "depending on something else happening first",
+      "ex": "The large sales figure is contingent on the technology being successfully developed.",
+      "forms": [
+       "contingent"
+      ]
+     },
+     {
+      "w": "deleveraging",
+      "pos": "noun",
+      "def": "the process of reducing a company's debt",
+      "ex": "Deleveraging has been the company's main financial priority for years.",
+      "forms": [
+       "deleveraging"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the amount a factory or system is able to produce",
+      "ex": "Samsung received reserved production capacity at the Malaysian plant.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "regulatory",
+      "pos": "adjective",
+      "def": "relating to official rules and the bodies that enforce them",
+      "ex": "The transaction requires regulatory clearance before it can close.",
+      "forms": [
+       "regulatory"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What year does Baader Bank expect ams-OSRAM to return to profit?",
+     "Do banks in your country give advice to ordinary people about buying shares? Is this common?",
+     "Do you think it is a good idea to invest in a company that is currently losing money if analysts say it will recover?"
+    ],
+    "high": [
+     "What does the fact that two independent research firms reached the same 2027 earnings estimate suggest about the reliability of that forecast?",
+     "Have you ever made a financial decision based on expert advice that turned out to be wrong? What did you learn from it?",
+     "Is it responsible for analysts to issue buy recommendations when the key deal supporting the forecast has not yet received regulatory approval?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ad-hoc-news",
+     "headline": "ams-OSRAM Draws a Buy Rating as Analysts Look Past Near-Term Losses to a 2027 Profit Turnaround",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/ams-osram-draws-a-buy-rating-as-analysts-look-past-near-term-losses-to-a-2027-profit-turnaround/70562086",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you prefer to save your money or spend it straight away?",
+     "Have you ever bought something and later regretted it?",
+     "Do you ever compare prices before you buy something?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a financial decision that felt risky",
+     "points": [
+      "what the decision was",
+      "when you had to make it",
+      "who, if anyone, helped you decide"
+     ],
+     "explain": "and explain how you felt about the outcome afterwards"
+    },
+    "p3": [
+     "Why do you think some people find it difficult to trust financial advice from experts?",
+     "How important is it for ordinary people to understand how the stock market works?",
+     "Do you think companies have a responsibility to be honest with the public about their financial problems?",
+     "Some people say that big investors care only about profit and not about workers or society. To what extent do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "philips-hue-play-screen-sync",
+   "order": 89,
+   "place": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "region": "europe",
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "23 Nov",
+   "follow": "Lighting in Europe",
+   "title": {
+    "low": "A small camera makes your TV lights match what is on screen",
+    "high": "Philips Hue's camera-based screen sync brings TV backlighting to any set"
+   },
+   "teaser": {
+    "low": "A new Philips Hue device uses a camera to match your wall lights to your TV picture.",
+    "high": "Philips Hue's latest sync device ditches the HDMI box in favour of a camera that watches your screen directly."
+   },
+   "why": "Whether expensive smart home gadgets are worth the money — and whether simpler, cheaper solutions are just as good.",
+   "exam": "To what extent do consumers prioritise convenience over cost when choosing smart home technology?",
+   "hook": {
+    "low": "Have you ever spent money on something and been surprised it was so good?",
+    "high": "When does paying a premium for a brand name stop being justified by the results it delivers?"
+   },
+   "text": {
+    "a2": "Philips Hue makes smart lights for the home. Many people think it is the best brand. One popular feature is backlighting — lights behind a TV that change colour to match the picture on screen.\n\nIn the past, you needed several expensive devices to do this. Now there is a new option called the Play screen sync. It is a small camera that watches your TV and tells the lights what colour to show. The reviewer tested it with an 85-inch TV and said it worked very well.",
+    "b1": "Philips Hue is widely considered the best brand of smart home lighting. One of its most popular features is TV backlighting — lights mounted behind a television that change colour to match whatever is on screen.\n\nUntil now, this required an HDMI sync box, which the video signal passed through on its way to the TV. This worked well but could not be used with built-in TV apps or live television. The new Play screen sync solves this by using a small camera that watches the screen directly. It is cheaper than the old method and simpler to set up. A reviewer tested it with a large TV and found it worked excellently.",
+    "b2": "Philips Hue has long been regarded as the leading brand in smart home lighting, known for reliability that many cheaper rivals struggle to match. Much of that reliability comes from its Bridge — a central hub that all Hue devices connect to, reducing strain on a home's Wi-Fi network.\n\nThe brand's TV backlighting system has traditionally required an HDMI sync box, through which the video signal travels before reaching the television. This method is accurate but expensive, and it cannot work with content streamed directly from a TV's built-in apps. The new Play screen sync takes a different approach: a wide-angle camera mounts near the TV, watches the screen, and sends colour information to paired lights in real time. The reviewer found setup straightforward using the main Hue app, which now handles entertainment syncing without needing a separate application. Tested on an 85-inch television, the system performed impressively.",
+    "c1": "Philips Hue has long held a dominant position in the smart home lighting market, and its reputation for reliability is closely tied to its Bridge hub architecture. Rather than each device competing for direct access to a home router, all Hue hardware connects through the Bridge — an approach that significantly reduces connectivity failures that plague cheaper smart devices.\n\nThe brand's established method of TV backlighting relied on routing the HDMI signal through a dedicated sync box, ensuring perfect colour accuracy because the same digital data drove both screen and lights. The limitation was clear: users streaming from a television's native apps or watching live broadcasts were simply excluded. The Play screen sync addresses this by using a wide-angle camera to observe the screen directly and translate what it sees into lighting instructions for paired devices. This is not an entirely new concept — Nanoleaf introduced a comparable system in 2023, and the two companies have since announced a cross-platform partnership, the timing of which raises some questions. What matters in practice, however, is that the system works. The reviewer found it performed to the same high standard as every other Hue product tested, at a lower cost and with broader compatibility than the HDMI-based method it effectively replaces."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "backlighting",
+      "pos": "noun",
+      "def": "light placed behind a screen or object to create a glow",
+      "ex": "The backlighting behind the TV changed colour during the film.",
+      "forms": [
+       "backlighting"
+      ]
+     },
+     {
+      "w": "mount",
+      "pos": "verb",
+      "def": "to fix something firmly onto a surface",
+      "ex": "She mounted the camera above the television.",
+      "forms": [
+       "mounted"
+      ]
+     },
+     {
+      "w": "match",
+      "pos": "verb",
+      "def": "to be the same colour or pattern as something else",
+      "ex": "The lights match the colours on screen.",
+      "forms": [
+       "match",
+       "matches"
+      ]
+     },
+     {
+      "w": "feature",
+      "pos": "noun",
+      "def": "an interesting or useful part of something",
+      "ex": "The best feature of this phone is its camera.",
+      "forms": [
+       "feature"
+      ]
+     },
+     {
+      "w": "signal",
+      "pos": "noun",
+      "def": "a stream of data or electricity sent between devices",
+      "ex": "The device picks up the signal from the television.",
+      "forms": [
+       "signal"
+      ]
+     },
+     {
+      "w": "device",
+      "pos": "noun",
+      "def": "a piece of electronic equipment made for a purpose",
+      "ex": "He bought a new device to control the lights.",
+      "forms": [
+       "device",
+       "devices"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "architecture",
+      "pos": "noun",
+      "def": "the way a system is designed and organised",
+      "ex": "The network architecture keeps all devices connected reliably.",
+      "forms": [
+       "architecture"
+      ]
+     },
+     {
+      "w": "replicate",
+      "pos": "verb",
+      "def": "to copy or reproduce something exactly",
+      "ex": "The lights replicate the colours shown on screen.",
+      "forms": [
+       "replicate"
+      ]
+     },
+     {
+      "w": "compatibility",
+      "pos": "noun",
+      "def": "the ability of two systems to work together",
+      "ex": "Compatibility between the camera and older TVs was not guaranteed.",
+      "forms": [
+       "compatibility"
+      ]
+     },
+     {
+      "w": "exclusive",
+      "pos": "adjective",
+      "def": "limited to one particular thing or group",
+      "ex": "Access was exclusive to users with the latest model.",
+      "forms": [
+       "exclusively"
+      ]
+     },
+     {
+      "w": "integrate",
+      "pos": "verb",
+      "def": "to combine separate parts into one system",
+      "ex": "The developers integrated the sync controls into the main app.",
+      "forms": [
+       "integrated"
+      ]
+     },
+     {
+      "w": "rival",
+      "pos": "noun",
+      "def": "a person or company competing against another",
+      "ex": "The new product outsold its closest rival within a month.",
+      "forms": [
+       "rival"
+      ]
+     },
+     {
+      "w": "immersive",
+      "pos": "adjective",
+      "def": "making you feel completely surrounded or involved",
+      "ex": "The immersive lighting made the room feel part of the film.",
+      "forms": [
+       "immersive"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the Play screen sync camera do?",
+     "Do you have any smart devices at home — lights, speakers or anything similar?",
+     "Do you think expensive brands are usually better than cheap ones?"
+    ],
+    "high": [
+     "Why was the old HDMI sync box method unable to work with built-in TV apps?",
+     "Have you ever chosen a cheaper alternative to a well-known brand? Did it disappoint you or surprise you?",
+     "Should technology companies be more transparent when they launch products that closely resemble a rival's existing idea?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Newstalkzb",
+     "headline": "Philips Hue Play screen sync - A Cheaper Option That's Way Better Than I Expected",
+     "url": "https://www.newstalkzb.co.nz/lifestyle/technology/philips-hue-play-screen-sync-a-cheaper-option-thats-way-better-than-i-expected/",
+     "date": "2026-11-23"
+    },
+    {
+     "outlet": "T3",
+     "headline": "7 Philips Hue smart light starter kits with big discounts ahead of Black Friday",
+     "url": "https://www.t3.com/home-living/smart-home/7-philips-hue-smart-light-starter-kits-with-big-discounts-ahead-of-black-friday",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "dark-sky-exmoor-light-pollution",
+   "order": 90,
+   "place": "Exmoor, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.145,
+   "lon": -3.6278,
+   "topic": "environment",
+   "mood": "light",
+   "dateText": "7 Nov",
+   "follow": "Lighting in Europe",
+   "title": {
+    "low": "A dark sky festival helps people see the stars",
+    "high": "Exmoor's dark skies festival puts light pollution in the spotlight"
+   },
+   "teaser": {
+    "low": "In one part of England, the night sky is still very dark — and people are coming to see it.",
+    "high": "Europe's first international dark skies reserve is teaching visitors what artificial light costs them."
+   },
+   "why": "People need light at night for safety and work, but too much light is damaging wildlife and hiding the sky from millions.",
+   "exam": "To what extent should governments and local authorities regulate the use of outdoor artificial lighting?",
+   "hook": {
+    "low": "When did you last see a really dark sky full of stars?",
+    "high": "Has light pollution changed the night sky where you grew up, and does it matter to you?"
+   },
+   "text": {
+    "a2": "Exmoor is a national park in the south-west of England. Every October, it holds a dark skies festival. People come to look at the stars through telescopes and learn about space. The park is Europe's first official dark sky reserve, which means its night sky is protected from too much artificial light.\n\nLight pollution is a serious problem in the UK. Research shows the night sky gets 10% brighter every year. Too much light also hurts wildlife. Bats need darkness to hunt and find their way. Salmon get confused by artificial light when they try to swim upstream to lay their eggs.",
+    "b1": "Every October, Exmoor National Park in south-west England holds a dark skies festival. The park is Europe's first internationally recognised dark sky reserve, and visitors come to look through telescopes, listen to astronomers, and walk through woods lit only by bioluminescence. For many people, it is their first real look at the night sky.\n\nLight pollution is growing fast — research shows the sky gets 10% brighter each year. The UK is already the 14th most light-polluted country in Europe. The problem is not just for stargazers. Bats on Exmoor depend on darkness for hunting and navigation. Salmon are also affected: artificial light confuses them as they migrate upstream, reducing their chances of survival. Organisers say the festival is not about turning all lights off, but about using them more carefully.",
+    "b2": "Each October, Exmoor National Park in south-west England hosts a dark skies festival that draws visitors from across the region. The park holds the title of Europe's first internationally designated dark sky reserve, and during the event families join guided walks, fireside talks, and telescope sessions run by astronomers and ecologists. For many, it is a rare chance to see the sky as it looked before widespread electrification.\n\nThe need to protect that darkness goes beyond personal wonder. Research shows the night sky grows 10% brighter every year due to increasing light pollution, and the UK already ranks 14th most light-polluted in Europe. On Exmoor, the ecological cost is visible: rare bats rely on darkness to hunt and navigate, while salmon — for which the park is a key spawning ground — are disrupted in their upstream migration by artificial light. Festival organisers are careful not to call for all lights to be switched off. Instead, they argue for smarter, more considered use of lighting — a message they hope visitors carry home long after the clouds roll back in.",
+    "c1": "Each October, Exmoor National Park becomes a destination for people who have largely forgotten what the night sky looks like. As Europe's first internationally designated dark sky reserve, the park offers something increasingly rare in Britain: genuine darkness. During the two-week festival, visitors take part in telescope sessions, bioluminescence walks, and fireside discussions with astronomers and ecologists — all aimed at making the abstract problem of light pollution feel immediate and personal.\n\nThe case for acting on that problem is both cultural and ecological. Research puts the annual growth in sky brightness at 10%, and the UK already sits 14th on Europe's light-pollution index. On Exmoor, the consequences are specific and measurable. Rare bat species — including the bechstein's and barbastelle — depend on unlit corridors for hunting, navigation, and migration. Salmon, for which the park is a significant spawning ground, are disoriented by artificial light and suffer lower survival rates as a result. Festival organisers are deliberate in their framing: the argument is not for switching off all lights, but for using them with more intention. The festival's deeper ambition is to shift the way people think about light itself — to make them see it not as neutral or benign, but as something that, in excess, quietly diminishes the world."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "festival",
+      "pos": "noun",
+      "def": "a public event where people celebrate or learn about something",
+      "ex": "The town holds a music festival every summer.",
+      "forms": [
+       "festival"
+      ]
+     },
+     {
+      "w": "telescope",
+      "pos": "noun",
+      "def": "a tube-shaped instrument that makes distant objects look closer",
+      "ex": "She looked at the moon through a telescope.",
+      "forms": [
+       "telescope"
+      ]
+     },
+     {
+      "w": "pollution",
+      "pos": "noun",
+      "def": "damage to the environment caused by harmful substances or waste",
+      "ex": "Air pollution is a big problem in many cities.",
+      "forms": [
+       "pollution"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm",
+      "ex": "The law was made to protect wild animals.",
+      "forms": [
+       "protect",
+       "protecting"
+      ]
+     },
+     {
+      "w": "migrate",
+      "pos": "verb",
+      "def": "to travel to another place at a certain time of year",
+      "ex": "Salmon migrate upstream to lay their eggs.",
+      "forms": [
+       "migrate"
+      ]
+     },
+     {
+      "w": "darkness",
+      "pos": "noun",
+      "def": "the state of having no light",
+      "ex": "The bats only come out in complete darkness.",
+      "forms": [
+       "darkness"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "designated",
+      "pos": "adjective",
+      "def": "officially chosen or named for a particular purpose",
+      "ex": "The area has been designated a nature reserve.",
+      "forms": [
+       "designated",
+       "internationally designated"
+      ]
+     },
+     {
+      "w": "bioluminescence",
+      "pos": "noun",
+      "def": "natural light produced by living things such as plants or animals",
+      "ex": "The bioluminescence in the water made it glow at night.",
+      "forms": [
+       "bioluminescence"
+      ]
+     },
+     {
+      "w": "spawning",
+      "pos": "verb/adjective",
+      "def": "laying eggs in water to reproduce",
+      "ex": "The river is an important spawning ground for fish.",
+      "forms": [
+       "spawning ground"
+      ]
+     },
+     {
+      "w": "disoriented",
+      "pos": "adjective",
+      "def": "confused and unable to find the right direction",
+      "ex": "The bright light left the fish disoriented.",
+      "forms": [
+       "disoriented"
+      ]
+     },
+     {
+      "w": "ecological",
+      "pos": "adjective",
+      "def": "relating to the relationship between living things and their environment",
+      "ex": "The oil spill had a serious ecological impact.",
+      "forms": [
+       "ecological"
+      ]
+     },
+     {
+      "w": "corridor",
+      "pos": "noun",
+      "def": "a narrow passage or strip connecting two areas",
+      "ex": "Animals use the forest corridor to move safely.",
+      "forms": [
+       "unlit corridors"
+      ]
+     },
+     {
+      "w": "intention",
+      "pos": "noun",
+      "def": "a plan or aim behind an action",
+      "ex": "She used the light with more intention after the talk.",
+      "forms": [
+       "intention",
+       "more intention"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is special about the night sky in Exmoor National Park?",
+     "Is the night sky dark where you live, or is there a lot of artificial light?",
+     "Do you think people should change the way they use outdoor lights to protect nature?"
+    ],
+    "high": [
+     "What does the fact that the sky grows 10% brighter every year suggest about how seriously light pollution is being taken?",
+     "Have you ever been somewhere with very little light pollution — and how did it affect you?",
+     "Should protecting the night sky be treated as seriously as other forms of environmental protection, such as reducing air or water pollution?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘Mind-blowing’: dark-sky fans gather on Exmoor to see what light pollution hides",
+     "url": "https://www.theguardian.com/environment/2026/nov/07/dark-skies-festival-exmoor-light-pollution",
+     "date": "2026-11-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you prefer to spend time outdoors during the day or at night? Why?",
+     "Have you ever looked at the stars? Where were you?",
+     "Is there a lot of artificial light near your home at night?"
+    ],
+    "p2": {
+     "task": "Describe a time you spent time in nature and found it memorable",
+     "points": [
+      "What the place was like",
+      "When you went there and who you were with",
+      "What you saw or experienced there"
+     ],
+     "explain": "and explain why the experience stayed with you"
+    },
+    "p3": [
+     "Why do you think many people today rarely notice the natural environment around them?",
+     "How important is it for governments to protect natural areas from development and pollution?",
+     "Some people say economic growth and environmental protection cannot happen at the same time. Do you agree?",
+     "To what extent should individuals change their own behaviour to protect the environment, rather than leaving it to governments and businesses?"
+    ]
+   }
+  },
+  {
+   "id": "satellites-outnumber-stars-uk",
+   "order": 91,
+   "place": "London, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "22 Nov",
+   "follow": "Lighting in Europe",
+   "title": {
+    "low": "There are now more satellites than visible stars over the UK",
+    "high": "Satellite numbers eclipse visible stars across most of Britain"
+   },
+   "teaser": {
+    "low": "On a typical night, you can see more satellites than stars from most UK towns.",
+    "high": "The UK night sky has changed more in seven years than in the previous six decades."
+   },
+   "why": "Private companies are filling the sky with satellites for profit; astronomers say this damages science and everyone's view of the night sky.",
+   "exam": "To what extent should governments regulate private companies that launch large numbers of satellites into low-Earth orbit?",
+   "hook": {
+    "low": "When did you last look up at the night sky?",
+    "high": "Should companies be free to fill the sky with satellites, even if it harms astronomy?"
+   },
+   "text": {
+    "a2": "There are now more than 700 active satellites crossing the UK sky at any one moment during the night. In areas where light pollution is normal, that is more than the number of stars a person can see without a telescope. Over a whole night, about 13,000 different satellites pass over a typical town.\n\nThe number of satellites in orbit has grown from around 1,000 ten years ago to more than 20,000 today. Most of them belong to SpaceX's Starlink internet service. Astronomers are worried because the satellites reflect sunlight and leave bright lines across photos of the sky. Some fear it will soon be hard to see the Milky Way from the ground.",
+    "b1": "Research by engineering company Accu Components tracked more than 15,000 active satellites over seven nights in October. The study found that more than 700 satellites cross the UK sky at any given moment after dark — more than the stars visible to the naked eye from a light-polluted town. Over a full night, roughly 13,000 different satellites pass overhead.\n\nThe number of satellites in orbit has jumped from just over 1,000 a decade ago to more than 20,000, with a record 4,510 objects launched last year alone. SpaceX's Starlink network accounts for more than two-thirds of those in low orbit. Astronomers warn that reflected sunlight from these satellites leaves bright streaks across telescope images, hiding stars and galaxies. The researchers found the UK night sky had changed more in seven years than in the previous sixty.",
+    "b2": "A study by engineering company Accu Components tracked satellite movement over seven nights in October, following more than 15,000 active objects in low-Earth orbit. It found that at any moment during the night, more than 700 active satellites cross the UK sky — a number that exceeds the stars visible to the naked eye in a typical light-polluted British town. Over a full night, around 13,000 unique satellites pass over an average location.\n\nThe figures mark a dramatic shift: the number of active satellites has grown from just over 1,000 a decade ago to more than 20,000 now, with a record 4,510 launched in a single year. SpaceX's Starlink network holds more than two-thirds of those in low orbit, and Elon Musk has applied to launch up to one million satellites to serve as space-based data centres. Astronomers say reflected sunlight from these objects leaves streaks across telescope images, blocking views of stars, galaxies, and the Milky Way. The European Southern Observatory has argued that satellite numbers should be capped at around 100,000 to protect astronomical research.",
+    "c1": "Research by Accu Components, tracking more than 15,000 active satellites over seven October nights, found that the UK night sky now hosts more than 700 active satellites at any given moment — surpassing the number of stars visible to the naked eye from a light-polluted town. Across a full night, some 13,000 unique satellites pass over a typical location. The researchers concluded that the sky has changed more in the past seven years than in the preceding six decades, a transformation driven almost entirely by the growth of commercial low-Earth orbit networks.\n\nThe scale of that growth is striking: active satellites in orbit have risen from just over 1,000 ten years ago to more than 20,000, with SpaceX's Starlink alone accounting for more than two-thirds of objects in low orbit. The pace shows no sign of slowing — 4,510 objects were launched last year, and Elon Musk has applied to place up to one million satellites in orbit to function as space-based artificial intelligence data centres. Astronomers argue this is not merely an inconvenience for hobbyists: the bright trails reflected satellites leave across telescope images obscure galaxies and other celestial objects, undermining professional research. The European Southern Observatory has called for a hard cap of around 100,000 satellites to limit the damage. The core tension is between the commercial freedom of private companies to exploit low orbit and the shared interest of humanity in an unobstructed sky."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "satellite",
+      "pos": "noun",
+      "def": "a machine sent into orbit around the Earth",
+      "ex": "Thousands of satellites now circle the Earth every day.",
+      "forms": [
+       "satellites",
+       "satellite"
+      ]
+     },
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the curved path an object follows around a planet or star",
+      "ex": "The spacecraft entered orbit after launch.",
+      "forms": [
+       "orbit"
+      ]
+     },
+     {
+      "w": "naked eye",
+      "pos": "noun phrase",
+      "def": "the eye without any telescope or instrument to help",
+      "ex": "You can see four planets with the naked eye.",
+      "forms": [
+       "naked eye"
+      ]
+     },
+     {
+      "w": "light pollution",
+      "pos": "noun phrase",
+      "def": "artificial light from towns and cities that makes the night sky harder to see",
+      "ex": "Light pollution means city dwellers rarely see the stars.",
+      "forms": [
+       "light pollution"
+      ]
+     },
+     {
+      "w": "telescope",
+      "pos": "noun",
+      "def": "a device that makes distant objects appear larger and closer",
+      "ex": "The astronomer pointed her telescope at the moon.",
+      "forms": [
+       "telescope"
+      ]
+     },
+     {
+      "w": "streak",
+      "pos": "noun",
+      "def": "a long, thin mark or line",
+      "ex": "The satellite left a bright streak across the photograph.",
+      "forms": [
+       "streaks"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "low-Earth orbit",
+      "pos": "noun phrase",
+      "def": "the region of space within about 2,000 km of the Earth's surface",
+      "ex": "Most commercial satellites operate in low-Earth orbit.",
+      "forms": [
+       "low-Earth orbit"
+      ]
+     },
+     {
+      "w": "trajectory",
+      "pos": "noun",
+      "def": "the path that a moving object follows through space",
+      "ex": "Scientists calculated the satellite's trajectory before launch.",
+      "forms": [
+       "trajectories"
+      ]
+     },
+     {
+      "w": "astronomical",
+      "pos": "adjective",
+      "def": "relating to the study of stars, planets, and space",
+      "ex": "The bright trails are causing serious astronomical problems.",
+      "forms": [
+       "astronomical"
+      ]
+     },
+     {
+      "w": "celestial",
+      "pos": "adjective",
+      "def": "belonging to or found in the sky or outer space",
+      "ex": "Galaxies are among the most distant celestial objects.",
+      "forms": [
+       "celestial"
+      ]
+     },
+     {
+      "w": "constellation",
+      "pos": "noun",
+      "def": "a named group of stars that form a recognisable pattern",
+      "ex": "Orion is one of the most famous constellations.",
+      "forms": [
+       "constellations"
+      ]
+     },
+     {
+      "w": "deployment",
+      "pos": "noun",
+      "def": "the act of sending something into position and making it ready to use",
+      "ex": "The planned deployment of new satellites worries astronomers.",
+      "forms": [
+       "deployments"
+      ]
+     },
+     {
+      "w": "cap",
+      "pos": "verb / noun",
+      "def": "to set a fixed upper limit on something",
+      "ex": "The observatory called for a cap on satellite numbers.",
+      "forms": [
+       "capped",
+       "cap"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many satellites cross the UK sky in a single night, according to the study?",
+     "Can you easily see stars at night where you live, or is there too much light from the city?",
+     "Do you think companies should be allowed to put as many satellites into space as they want?"
+    ],
+    "high": [
+     "What does the article suggest about the relationship between commercial ambition and the public interest in preserving the night sky?",
+     "Have you ever been somewhere dark enough to see the Milky Way? How did it feel?",
+     "Is access to a natural, unspoilt night sky a right that should be protected, or is satellite expansion simply the price of technological progress?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Tbsnews",
+     "headline": "Active satellites outnumber visible stars in much of UK",
+     "url": "https://www.tbsnews.net/worldbiz/europe/active-satellites-outnumber-visible-stars-much-uk-1610301",
+     "date": "2026-11-22"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Do you ever look at the night sky? What do you usually see?",
+     "Did you learn anything about space at school? Did you enjoy it?",
+     "Would you say the sky where you live is dark at night, or is there a lot of artificial light?"
+    ],
+    "p2": {
+     "task": "Describe a time when you noticed something surprising or beautiful in the natural world.",
+     "points": [
+      "What you saw or experienced",
+      "When and where this happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain why it left a strong impression on you."
+    },
+    "p3": [
+     "Do you think ordinary people care about being able to see a clear night sky? Why or why not?",
+     "Should governments be allowed to limit how many satellites private companies can launch? Why?",
+     "How should society balance the benefits of new technology — such as global internet access — against damage to the natural environment?",
+     "Some people argue that space should be treated as a global common resource, like the oceans. How far do you agree, and what problems would this idea create in practice?"
+    ]
+   }
   }
  ],
  "follow": [
