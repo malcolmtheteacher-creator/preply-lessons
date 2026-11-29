@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "mis-adventures": {means: "unusual plural of \"misadventure,\" meaning unlucky or foolish events", ex: "MINISTER'S MIS-ADVENTURES IN BRUSSELS EMBARRASS GOVERNMENT"},
+  "crackdown": {means: "strong official action to stop something", ex: "Government orders crackdown on hate crimes"},
+  "posthumous": {means: "given after the person has died", ex: "Three posthumous honours for Bondi victims"},
+  "thrash": {means: "to win by a large number of goals", ex: "Canada thrash Panama 4-0 in CONCACAF quarterfinal"},
+  "seize": {means: "to officially take something away by force or by law", ex: "Police Seize 200 Fake Passports at Border"},
+  "capsized": {means: "turned over in water", ex: "Capsized ferry found off coast after three days missing"},
   "rage": {means: "to burn or continue violently", ex: "Fires rage across port city after explosion"},
   "drenches": {means: "covers a place with a very large amount of rain", ex: "\"El Ni\u00f1o drenches southern states ahead of holiday weekend\""},
   "cruises": {means: "moves forward easily and without difficulty", ex: "UNKNOWN QUALIFIER CRUISES INTO WIMBLEDON FINAL"},

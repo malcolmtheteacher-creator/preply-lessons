@@ -15447,14 +15447,1412 @@ window.NEWS = {
      "To what extent do you believe international institutions like the EU can truly hold powerful governments accountable when large sums of money are involved?"
     ]
    }
+  },
+  {
+   "id": "ukraine-drones",
+   "order": 78,
+   "place": "Kyiv, Ukraine",
+   "country": "Ukraine",
+   "region": "europe",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "topic": "war",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Ukraine sends over 1,000 drones into Russia in one night",
+    "high": "Ukraine's mass drone assault targets Russia's war industry"
+   },
+   "teaser": {
+    "low": "Fires broke out at Russian factories after a huge drone attack overnight.",
+    "high": "A record drone offensive hit Russian industrial sites, raising questions about how far this war can still escalate."
+   },
+   "why": "Whether striking factories and infrastructure far from the front line shortens a war or simply deepens suffering on both sides.",
+   "exam": "To what extent is targeting a country's industrial and energy infrastructure a legitimate military strategy?",
+   "hook": {
+    "low": "Would you ever leave your home city because of a threat you could not see?",
+    "high": "At what point does attacking a country's factories and energy supply cross a line in modern warfare?"
+   },
+   "text": {
+    "a2": "Ukraine sent more than 1,000 drones into Russia in one night. Russia said its air defenses shot most of them down, including over 100 near Moscow. Fires started at several factories in Russian cities.\n\nThe war between Russia and Ukraine is now in its fifth year. Ukraine has been attacking Russian industrial sites. Russia has also been attacking Ukrainian cities and energy facilities. Many people have left the Ukrainian capital because they fear a difficult winter without enough power.",
+    "b1": "Ukraine launched a massive drone attack on Russia overnight on 29 November. Russia claimed its forces shot down 1,017 drones across twenty regions, including the area around Moscow. Fires were reported at factories in several Russian cities, including a plant that makes chemicals used in rocket fuel.\n\nUkraine has been striking Russian industrial and military sites regularly in recent weeks. It has also destroyed part of the Crimean Bridge and attacked Russian warships far from the front line. At the same time, Russia has been hitting Ukrainian cities and power infrastructure. Many people have left Kyiv, fearing a severe energy crisis this winter. Peace talks have so far produced no agreement.",
+    "b2": "Ukraine carried out one of its largest drone attacks on record on the night of 29 November, with Russia claiming to have shot down 1,017 drones across twenty regions. Despite that, fires broke out at industrial facilities in several cities, including a chemical plant in Tolyatti that reportedly supplies raw materials for Russian missile fuel, and sites in Nizhnekamsk and at the Kapustin Yar rocket test facility in Astrakhan.\n\nThe attacks are part of a deliberate Ukrainian strategy to weaken Russia's ability to keep fighting by destroying the factories and supply chains behind its military. In recent weeks Ukraine has also struck the Crimean Bridge and Russian warships in the Baltic and Mediterranean. Russia, meanwhile, has intensified strikes on Ukrainian civilian infrastructure, and a large part of Kyiv's population has left the city ahead of what many expect to be a punishing winter without reliable electricity. US-led efforts to broker a ceasefire have so far failed.",
+    "c1": "Ukraine's overnight drone offensive on 29 November was, by its own wartime standards, extraordinary. Russia claimed to have intercepted 1,017 drones across twenty oblasts, yet fires still broke out at targets that matter: a Tolyatti chemical plant linked to missile-fuel production, industrial sites in Nizhnekamsk, and the Kapustin Yar rocket test site. The sheer volume of the attack suggests Ukraine is deliberately overwhelming Russian air defenses through numbers rather than stealth — a strategy made possible by rapidly expanding domestic drone production.\n\nThe broader logic is one of systemic attrition. By hitting factories, fuel depots, and military-industrial infrastructure deep inside Russia — including the Crimean Bridge and warships operating in the Baltic and Mediterranean — Kyiv is trying to demonstrate that no part of Russia's war economy is beyond reach. Moscow has responded in kind, targeting Ukrainian energy transmission networks so heavily that many Kyiv residents have already left the capital fearing a severe winter without power. Neither side shows any sign of slowing down, and US-led mediation efforts have produced nothing beyond prisoner exchanges, leaving the war in its fifth year with no clear path toward a settlement."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "drone",
+      "pos": "noun",
+      "def": "a small aircraft with no pilot that flies by remote control",
+      "ex": "Ukraine sent hundreds of drones into Russia overnight.",
+      "forms": [
+       "drones",
+       "drone"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent act against a place or people",
+      "ex": "The attack caused fires at several factories.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "factory",
+      "pos": "noun",
+      "def": "a building where goods are made by machines or workers",
+      "ex": "The drone hit a factory that made chemicals.",
+      "forms": [
+       "factory",
+       "factories"
+      ]
+     },
+     {
+      "w": "capital",
+      "pos": "noun",
+      "def": "the main city of a country, where the government is",
+      "ex": "Many people left the capital because they feared the winter.",
+      "forms": [
+       "capital"
+      ]
+     },
+     {
+      "w": "energy",
+      "pos": "noun",
+      "def": "power used for heating, light, and electricity",
+      "ex": "Russia attacked Ukraine's energy facilities.",
+      "forms": [
+       "energy"
+      ]
+     },
+     {
+      "w": "defend",
+      "pos": "verb",
+      "def": "to protect something from being harmed or taken",
+      "ex": "Russia used missiles and guns to defend the city.",
+      "forms": [
+       "defenses"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "attrition",
+      "pos": "noun",
+      "def": "a strategy of slowly wearing down an opponent's strength",
+      "ex": "Ukraine is fighting a war of attrition against Russian industry.",
+      "forms": [
+       "attrition"
+      ]
+     },
+     {
+      "w": "intercept",
+      "pos": "verb",
+      "def": "to stop or catch something before it reaches its target",
+      "ex": "Air defense forces intercepted most of the drones.",
+      "forms": [
+       "intercept",
+       "intercepted"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs to function, such as roads, power, and bridges",
+      "ex": "Russia has been targeting Ukrainian energy infrastructure all winter.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "escalate",
+      "pos": "verb",
+      "def": "to become more serious or intense",
+      "ex": "Both sides continue to escalate attacks beyond the front line.",
+      "forms": [
+       "escalate",
+       "escalating",
+       "escalation"
+      ]
+     },
+     {
+      "w": "broker",
+      "pos": "verb",
+      "def": "to arrange an agreement between two opposing sides",
+      "ex": "The US tried to broker a ceasefire but failed.",
+      "forms": [
+       "broker",
+       "brokered"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "affecting the whole of something, not just one part",
+      "ex": "The campaign aims at systemic damage to Russia's war economy.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "oblasts",
+      "pos": "noun",
+      "def": "administrative regions of Russia or Ukraine",
+      "ex": "The drones were reported across twenty oblasts.",
+      "forms": [
+       "oblasts",
+       "oblast"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What caught fire in Russian cities during the overnight attack?",
+     "Have you ever had to leave your home because of danger nearby?",
+     "Do you think attacking factories is a fair way to fight a war?"
+    ],
+    "high": [
+     "What does Ukraine's choice of targets suggest about its overall military strategy?",
+     "Has your country ever experienced attacks on its energy or industrial infrastructure, and how did people respond?",
+     "Is there a point at which striking civilian-linked infrastructure becomes impossible to justify, even in wartime?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Arab News",
+     "headline": "Russia says downed more than 1,000 Ukrainian drones",
+     "url": "https://www.arabnews.com/world/russia-says-downed-more-than-1000-ukrainian-drones-3014455",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "Kyiv Independent",
+     "headline": "Russia claims over 1,000 Ukrainian drones downed in one night as fires rage across industrial towns",
+     "url": "https://kyivindependent.com/russia-claims-over-1-000-ukrainian-drones-downed-in-one-night-as-fires-rage-across-industrial-towns/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news, or do you prefer to avoid it?",
+     "Have you ever lived somewhere that felt unsafe? What was that like?",
+     "Do you think it is important for young people to understand what is happening in other countries?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt worried about something that was happening in the world around you",
+     "points": [
+      "What the situation was and how you first heard about it",
+      "When this happened and how long the feeling lasted",
+      "Who you talked to about it, if anyone"
+     ],
+     "explain": "and explain how you eventually dealt with that feeling of worry"
+    },
+    "p3": [
+     "Do you think governments have a responsibility to keep ordinary people informed during a conflict?",
+     "Some people say that attacking an enemy's factories and supply chains is more effective than fighting on a battlefield. Do you agree?",
+     "How do you think prolonged conflict affects the daily lives of people who are not soldiers?",
+     "Is it ever possible, in your view, for one side in a war to be completely right and the other completely wrong, or is the reality always more complicated?"
+    ]
+   }
+  },
+  {
+   "id": "film-swap-culture",
+   "order": 79,
+   "place": "Los Angeles, USA",
+   "country": "USA",
+   "region": "europe",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "A new film about Cliff Booth is out on Netflix",
+    "high": "Fincher's gritty sequel struggles to match Tarantino's original charm"
+   },
+   "teaser": {
+    "low": "Brad Pitt plays a cool stuntman in a dark 1970s story.",
+    "high": "David Fincher takes over Tarantino's world — and loses something in the translation."
+   },
+   "why": "Whether a sequel can ever truly work when a different director takes over a beloved story and character.",
+   "exam": "To what extent does a film's visual style and atmosphere compensate for weaknesses in character development and plot?",
+   "hook": {
+    "low": "Have you ever loved a film but been disappointed by its sequel?",
+    "high": "When a sequel is made by a different director, does it risk betraying what made the original great?"
+   },
+   "text": {
+    "a2": "A new film called \"The Further Mis-Adventures of Cliff Booth\" is now on Netflix. It is directed by David Fincher and stars Brad Pitt. The story happens in Los Angeles in 1977. Cliff Booth is a stuntman who works many different jobs and gets into trouble.\n\nThe film has a dark look and feel. It is a sequel to Quentin Tarantino's \"Once Upon a Time in Hollywood.\" Some people will enjoy the atmosphere and the 1970s details. But the other characters are not very interesting, and the story does not say much in the end.",
+    "b1": "\"The Further Mis-Adventures of Cliff Booth\" is a Netflix film set in Los Angeles in the summer of 1977. Directed by David Fincher, it follows Cliff Booth, played by Brad Pitt — a former stuntman now working several jobs, including fixing problems for celebrities being blackmailed. The story gets moving when a TV actor asks Cliff to help him with some dangerous gangsters.\n\nThe film is a sequel to Tarantino's \"Once Upon a Time in Hollywood,\" and it captures the feel of the late 1970s very well. The streets, the music, and the visual atmosphere are all convincing. However, the supporting characters are weak and uninteresting, and the film has very little to say beyond looking stylish. Brad Pitt's performance is strong, but he is not given enough interesting people to work against.",
+    "b2": "\"The Further Mis-Adventures of Cliff Booth\" is a Netflix sequel to Quentin Tarantino's \"Once Upon a Time in Hollywood,\" set in Los Angeles in the summer of 1977. Director David Fincher picks up the character of Cliff Booth — a laid-back former stuntman, played by Brad Pitt — who now works as a projectionist, a bartender, and a fixer for celebrities in trouble with criminals. The main plot involves a TV actor whose wife is being threatened by Filipino gangsters.\n\nWhere the film succeeds is in atmosphere. Fincher fills the screen with neon signs, analogue sounds, and the gritty texture of late-1970s Los Angeles, creating a world that feels both authentic and seductive. Brad Pitt carries the film with an easy, unhurried confidence. The problem is that where Tarantino's original surrounded Cliff with equally vivid characters, Fincher's version gives him almost nobody worth playing against. The villains are flat, the supporting cast is wasted, and the story offers little beyond its own cool surface. The result is a stylish but hollow film.",
+    "c1": "David Fincher's \"The Further Mis-Adventures of Cliff Booth\" arrives as a sequel to Tarantino's \"Once Upon a Time in Hollywood,\" inheriting its setting — Los Angeles, summer 1977 — and its central character, the effortlessly cool former stuntman Cliff Booth, played again by Brad Pitt. Now scraping by on three jobs and the occasional film industry favour, Cliff gets pulled into a dangerous situation involving a nervous TV actor and Filipino gangsters threatening his wife. The backdrop is 1977 itself: the summer \"Star Wars\" arrived and, according to screenwriter Paul Schrader, \"ate the heart and soul of Hollywood,\" replacing its counter-cultural energy with big-budget spectacle.\n\nFincher is well suited to the material's darker registers. He drains the colour from Tarantino's vibrant 35mm palette, replacing it with a desaturated digital gloom that suits the film's mood of apathy and inevitable decline. Cliff himself remains compelling — a man who coasts on his own legend, asks no deep questions, and frankly does not care whether anything means anything. That nihilism works as a character note but becomes a problem for the film as a whole. What made Cliff so memorable in the original was the warmth of his friendship with Rick Dalton and the richness of the world around him. Here, the supporting characters are either underdeveloped or largely wasted, leaving Pitt's considerable charisma with nothing of substance to push against. The atmosphere is genuine and the period detail is rich, but a film cannot survive on atmosphere alone."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "stuntman",
+      "pos": "noun",
+      "def": "a person paid to do dangerous actions in a film instead of the actor",
+      "ex": "The stuntman jumped from the burning building so the actor did not have to.",
+      "forms": [
+       "stuntman"
+      ]
+     },
+     {
+      "w": "sequel",
+      "pos": "noun",
+      "def": "a film or book that continues an earlier story",
+      "ex": "The sequel was set ten years after the first film ended.",
+      "forms": [
+       "sequel"
+      ]
+     },
+     {
+      "w": "atmosphere",
+      "pos": "noun",
+      "def": "the general feeling or mood of a place or story",
+      "ex": "The film had a dark atmosphere that made the audience feel uncomfortable.",
+      "forms": [
+       "atmosphere"
+      ]
+     },
+     {
+      "w": "blackmail",
+      "pos": "verb",
+      "def": "to demand money from someone by threatening to reveal a secret",
+      "ex": "The criminals tried to blackmail the famous actor by threatening to tell the press.",
+      "forms": [
+       "blackmailed",
+       "blackmailing"
+      ]
+     },
+     {
+      "w": "vibrant",
+      "pos": "adjective",
+      "def": "full of energy, colour, or life",
+      "ex": "The street market was vibrant, with music and colour everywhere.",
+      "forms": [
+       "vibrant"
+      ]
+     },
+     {
+      "w": "gritty",
+      "pos": "adjective",
+      "def": "showing life in a tough and realistic way, without hiding the unpleasant parts",
+      "ex": "The documentary gave a gritty picture of life in the city's poorest areas.",
+      "forms": [
+       "gritty"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "nihilism",
+      "pos": "noun",
+      "def": "the belief that life has no meaning or purpose",
+      "ex": "The character's nihilism made it hard to feel sympathy for him — he simply did not care.",
+      "forms": [
+       "nihilism",
+       "nihilist"
+      ]
+     },
+     {
+      "w": "desaturated",
+      "pos": "adjective",
+      "def": "with the colour deliberately reduced so that the image looks grey or dull",
+      "ex": "The director chose a desaturated look to make the film feel cold and bleak.",
+      "forms": [
+       "desaturated"
+      ]
+     },
+     {
+      "w": "counter-cultural",
+      "pos": "adjective",
+      "def": "going against the values and style of mainstream society",
+      "ex": "The band's counter-cultural image appealed to young people who rejected the status quo.",
+      "forms": [
+       "counter-cultural"
+      ]
+     },
+     {
+      "w": "apathy",
+      "pos": "noun",
+      "def": "a complete lack of interest or feeling about something",
+      "ex": "Voter apathy was high: millions of people did not even bother to register.",
+      "forms": [
+       "apathy"
+      ]
+     },
+     {
+      "w": "charisma",
+      "pos": "noun",
+      "def": "a natural ability to attract and impress people",
+      "ex": "Her charisma meant that people listened the moment she walked into the room.",
+      "forms": [
+       "charisma",
+       "charismatic"
+      ]
+     },
+     {
+      "w": "palette",
+      "pos": "noun",
+      "def": "the range of colours used by an artist or in a film",
+      "ex": "The director's palette shifted from warm gold tones to cold blue as the story darkened.",
+      "forms": [
+       "palette"
+      ]
+     },
+     {
+      "w": "underdeveloped",
+      "pos": "adjective",
+      "def": "not given enough depth or detail to be fully convincing",
+      "ex": "The villain was underdeveloped — we never understood why he acted the way he did.",
+      "forms": [
+       "underdeveloped"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What jobs does Cliff Booth do in the film?",
+     "Is it common in your country to watch sequels of popular films, or do people prefer original stories?",
+     "Do you think a sequel can ever be as good as the original film?"
+    ],
+    "high": [
+     "The review says Cliff Booth's nihilism \"works as a character note but becomes a problem for the film as a whole.\" What does this distinction mean?",
+     "Have you ever felt that a film or book relied too much on style and atmosphere instead of a strong story?",
+     "Is it fair to judge a sequel more harshly because of how good the original was?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "headline": "Euronews Culture's Film of the Week: 'The Further Mis-Adventures of Cliff Booth' - Fincher with fries?",
+     "url": "https://www.euronews.com/2026/11/27/euronews-cultures-film-of-the-week-the-further-mis-adventures-of-cliff-booth-fincher-with-",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "How often do you watch films, and where do you usually watch them?",
+     "Do you have a favourite film genre? Why do you enjoy it?",
+     "Have you ever watched a sequel that you thought was better than the original?"
+    ],
+    "p2": {
+     "task": "Describe a film or TV series that you remember enjoying very much",
+     "points": [
+      "What the film or series was about",
+      "When and where you watched it",
+      "Who recommended it to you, or how you found out about it"
+     ],
+     "explain": "and explain why it made such a strong impression on you"
+    },
+    "p3": [
+     "Why do you think so many film studios choose to make sequels rather than completely new stories?",
+     "How important is the director in deciding whether a film succeeds? Can you give a reason for your view?",
+     "Some people say that films set in the past can teach us something about the present. How far do you agree?",
+     "Do you think streaming platforms like Netflix are changing the kind of stories that get told in films, and if so, is that a good or a bad thing?"
+    ]
+   }
+  },
+  {
+   "id": "bondi-beach-hero",
+   "order": 80,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8915,
+   "lon": 151.2767,
+   "topic": "society",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Man who stopped gunman at Bondi Beach wins Australia's top bravery award",
+    "high": "Bondi Beach attack hero receives Australia's highest civilian honour"
+   },
+   "teaser": {
+    "low": "Ahmed al-Ahmed grabbed a gunman's rifle and was shot several times. Now he has the country's greatest bravery award.",
+    "high": "The Muslim father who disarmed a gunman during a terror attack on a Jewish celebration has received the Cross of Valour — only the sixth ever awarded."
+   },
+   "why": "What it means when a Muslim man risks his life to protect a Jewish celebration — and how societies respond to that kind of courage.",
+   "exam": "To what extent should governments use public honours to shape a society's values, rather than simply to recognise individual acts?",
+   "hook": {
+    "low": "Have you ever seen someone do something very brave in real life?",
+    "high": "What does it take for someone to run towards danger when everyone else is running away?"
+   },
+   "text": {
+    "a2": "In December 2025, two men opened fire on people celebrating a Jewish festival at Bondi Beach in Sydney, Australia. They killed 15 people and hurt many more.\n\nAhmed al-Ahmed was at the beach that day. He hid behind parked cars, then ran at one of the gunmen from behind. He grabbed the man's rifle and knocked him to the ground. Al-Ahmed was shot several times, but he saved lives. On 29 November 2026, Australia gave him the Cross of Valour — the country's highest award for bravery by an ordinary person. Only six people have ever received it.",
+    "b1": "In December 2025, two men attacked a Jewish festival at Bondi Beach in Sydney, killing 15 people and wounding many others. Australian police said the attack was inspired by the Islamic State group.\n\nAhmed al-Ahmed, a Syrian-born Muslim father of two, was there that day. He hid behind parked cars, then charged at one of the gunmen from behind, seized his rifle, and knocked him down. He was shot several times in the process. On 29 November 2026, Australia's Governor-General awarded him the Cross of Valour — the country's highest civilian bravery award. It has only been given six times in total. Three people who died in the attack also received honours. The attack led to new gun laws and tougher measures against hate crimes across Australia.",
+    "b2": "In December 2025, a father and son opened fire on a crowd celebrating a Jewish festival at Bondi Beach in Sydney, killing 15 people. Australian police described it as a terror attack inspired by the Islamic State group.\n\nAhmed al-Ahmed, a Syrian-born Muslim father of two, was among those at the scene. He took cover behind parked cars before charging at one of the gunmen from behind, seizing the rifle and bringing the attacker down. He suffered multiple gunshot wounds in the process, but authorities said his actions saved several lives. On 29 November 2026, Governor-General Sam Mostyn awarded him the Cross of Valour — only the sixth time the honour has been given for civilian bravery. Three people who died in the attack received posthumous honours. The attack prompted Australia to introduce a national gun buyback scheme, stricter background checks for gun licences, and a crackdown on hate crimes.",
+    "c1": "In December 2025, a father and son carried out a terror attack on a Jewish festival at Bondi Beach in Sydney, killing 15 people and wounding dozens. Australian police attributed the attack to Islamic State inspiration, and the country classified it as an act of terrorism — a designation that brought significant political and legal consequences.\n\nAmong those present was Ahmed al-Ahmed, a Syrian-born Muslim father of two. He took cover behind parked cars before rushing one of the gunmen from behind, seizing his rifle, and pinning him to the ground. He sustained multiple gunshot wounds but survived. On 29 November 2026, Governor-General Sam Mostyn awarded him the Cross of Valour — Australia's highest civilian bravery award, bestowed only six times in its history — citing his \"most conspicuous courage in circumstances of extreme peril.\" Three people killed in the attack received posthumous honours. Beyond the individual recognition, the attack reshaped Australian law: a national gun buyback, tighter licensing requirements, and stronger hate-crime legislation all followed. Al-Ahmed's story — a Muslim man who risked his life protecting a Jewish celebration — drew attention well beyond Australia, and prompted wider questions about courage, identity, and the gap between political narratives and what people actually do under pressure."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "when someone uses violence against people or a place",
+      "ex": "The attack happened on a busy beach.",
+      "forms": [
+       "attack",
+       "attacked"
+      ]
+     },
+     {
+      "w": "award",
+      "pos": "noun",
+      "def": "something given to someone to show they did something well",
+      "ex": "She received an award for her bravery.",
+      "forms": [
+       "award",
+       "awarded"
+      ]
+     },
+     {
+      "w": "bravery",
+      "pos": "noun",
+      "def": "the quality of doing something dangerous without being stopped by fear",
+      "ex": "His bravery saved many lives.",
+      "forms": [
+       "bravery"
+      ]
+     },
+     {
+      "w": "grab",
+      "pos": "verb",
+      "def": "to take something quickly with your hand",
+      "ex": "He grabbed the gun before the man could fire again.",
+      "forms": [
+       "grabbed"
+      ]
+     },
+     {
+      "w": "wound",
+      "pos": "noun",
+      "def": "an injury where something cuts or enters the body",
+      "ex": "He had several wounds but survived.",
+      "forms": [
+       "wound",
+       "wounded",
+       "wounds"
+      ]
+     },
+     {
+      "w": "rifle",
+      "pos": "noun",
+      "def": "a long gun held against the shoulder when fired",
+      "ex": "The attacker dropped his rifle when he fell.",
+      "forms": [
+       "rifle"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "valour",
+      "pos": "noun",
+      "def": "great personal courage, especially in a dangerous situation",
+      "ex": "The medal is awarded for acts of valour in the field.",
+      "forms": [
+       "valour"
+      ]
+     },
+     {
+      "w": "posthumous",
+      "pos": "adjective",
+      "def": "happening after the person has died",
+      "ex": "Three posthumous honours were given to those killed in the attack.",
+      "forms": [
+       "posthumous"
+      ]
+     },
+     {
+      "w": "citation",
+      "pos": "noun",
+      "def": "an official written statement explaining why an award is given",
+      "ex": "The citation praised his courage under fire.",
+      "forms": [
+       "citation",
+       "award citation"
+      ]
+     },
+     {
+      "w": "peril",
+      "pos": "noun",
+      "def": "serious and immediate danger",
+      "ex": "They acted without regard for their own peril.",
+      "forms": [
+       "peril",
+       "extreme peril"
+      ]
+     },
+     {
+      "w": "designation",
+      "pos": "noun",
+      "def": "an official label or category given to something",
+      "ex": "The terror designation triggered new legal powers.",
+      "forms": [
+       "designation"
+      ]
+     },
+     {
+      "w": "crackdown",
+      "pos": "noun",
+      "def": "strong action taken by authorities to stop something",
+      "ex": "A crackdown on hate crimes followed the attack.",
+      "forms": [
+       "crackdown"
+      ]
+     },
+     {
+      "w": "buyback",
+      "pos": "noun",
+      "def": "a government scheme to buy back something, usually weapons, from the public",
+      "ex": "The gun buyback aimed to reduce the number of firearms in circulation.",
+      "forms": [
+       "buyback",
+       "gun buyback"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Ahmed al-Ahmed do during the attack at Bondi Beach?",
+     "In your country, does the government give awards to ordinary people who do something brave?",
+     "Do you think a person who does something brave should always get an official award, or is that not important?"
+    ],
+    "high": [
+     "The article says the attack \"led to\" new gun laws. What does that suggest about why the laws were passed, and what might some people say about that reasoning?",
+     "Has an event in your country ever changed an important law or policy? Do you think that change was the right one?",
+     "Al-Ahmed is a Muslim man who protected people at a Jewish celebration. Does the background of a hero affect how people react to their actions — and should it?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Bondi Beach attack hero receives Australia’s highest bravery award",
+     "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Bondi beach attack hero receives Australia's civilian bravery award",
+     "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever done something that you felt took real courage, even in an everyday situation?",
+     "Is there someone in your life whom you consider a brave person? What makes you think of them that way?",
+     "Do you think children are taught enough about courage and helping others at school?"
+    ],
+    "p2": {
+     "task": "Describe a person you know of, or have heard about, who did something very brave",
+     "points": [
+      "What the person did and what the situation was",
+      "When you first heard or read about this act of bravery",
+      "Who else was affected by what this person did"
+     ],
+     "explain": "and explain what you think motivated this person to act the way they did"
+    },
+    "p3": [
+     "Why do you think societies give awards and honours to people who show great courage?",
+     "Do you think acts of bravery by ordinary people get enough attention in the media compared with the actions of politicians or celebrities?",
+     "Some people argue that individual heroism should not be necessary — that better security systems should protect people instead. How do you feel about that view?",
+     "Can an act of courage by one person change the way a whole society thinks about a particular group of people? In what ways might that happen?"
+    ]
+   }
+  },
+  {
+   "id": "mexico-canada-football",
+   "order": 81,
+   "place": "Mexico City, Mexico",
+   "country": "Mexico",
+   "region": "northam",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Mexico and Canada reach Women's World Cup",
+    "high": "Mexico end eleven-year World Cup absence with CONCACAF qualification"
+   },
+   "teaser": {
+    "low": "Both teams won their matches and will now meet each other in the last four.",
+    "high": "Mexico's first World Cup berth since 2015 sets up a heavyweight semifinal against Canada."
+   },
+   "why": "Whether women's football in North America and the Caribbean is finally catching up with the rest of the world.",
+   "exam": "To what extent does qualifying for major tournaments affect the long-term development of women's football in a country?",
+   "hook": {
+    "low": "Does your country care enough about women's sport?",
+    "high": "Do you think women's sport gets the attention and investment it deserves in your country?"
+   },
+   "text": {
+    "a2": "Mexico beat Haiti 4-2 and Canada beat Panama 4-0 on Saturday. Both teams are now in the 2027 Women's World Cup. Mexico will also play at the 2028 Olympics in Los Angeles. It is Mexico's first World Cup since 2015.\n\nLizbeth Ovalle scored twice for Mexico. Canada's Evelyne Viens also scored twice. The two teams will play each other in the semifinals on Tuesday. Haiti and Panama still have a chance to qualify through the playoffs.",
+    "b1": "Mexico and Canada both won their quarterfinal matches on Saturday and qualified for the 2027 Women's World Cup in Brazil. Mexico beat Haiti 4-2, with Lizbeth Ovalle scoring two goals. It is Mexico's first World Cup appearance since 2015, after missing the 2019 and 2023 tournaments. The win also secured Mexico a place at the 2028 Los Angeles Olympics for the first time since 2004.\n\nCanada beat Panama 4-0, with Evelyne Viens scoring twice. The two teams will meet in the semifinals on Tuesday. The USA and Jamaica also qualified earlier in the week. Haiti and Panama will enter the playoffs, where they can still earn a spot at the World Cup. The top three finishers in the tournament will qualify for the Olympics.",
+    "b2": "Mexico and Canada qualified for the 2027 Women's World Cup on Saturday after winning their CONCACAF quarterfinal matches. Mexico defeated Haiti 4-2 in a match that was closer than the score suggests. Haiti equalised twice and pressed hard for a third goal, but Lizbeth Ovalle's second of the night, scored from a set piece in the 73rd minute, settled the contest. The victory ended an eleven-year absence from the World Cup for Mexico and secured the country's first Olympic appearance since Athens in 2004.\n\nCanada were more comfortable, beating Panama 4-0 with two goals from Evelyne Viens. Despite the win, Canada defender Janine Sonis admitted relief rather than celebration, noting the team had spent two years waiting for a competitive match with something at stake. Canada were knocked out in the group stage at the 2023 World Cup, so this tournament carries added pressure. The two sides now face each other in the semifinals on Tuesday, with the top three finishers in the competition also earning places at the Los Angeles Olympics.",
+    "c1": "Mexico's 4-2 victory over Haiti on Saturday was harder fought than the scoreline implies. Haiti twice pulled level and had a penalty saved in the first half, while Mexico lost a player to injury and missed at least one clear chance. It took Lizbeth Ovalle's second goal — her fourth involvement in the score across the night — to end any realistic prospect of a Haitian comeback. The result carries real weight for Mexico: it ends an eleven-year absence from the Women's World Cup and secures the country's first Olympic qualification since Athens in 2004, a gap that reflects years of underinvestment and inconsistency in the women's game.\n\nCanada's 4-0 win over Panama was more straightforward, though the mood in their camp was described as relief rather than satisfaction. Having been eliminated in the group stage of the 2023 World Cup, Canada arrive at this tournament with something to prove. Defender Janine Sonis noted that two years of friendly matches had felt hollow, and that competitive stakes change everything. The two nations now meet in the semifinals on Tuesday. All four quarterfinal winners have already secured World Cup places, but the Olympic spots go only to the top three finishers — meaning Tuesday's match has consequences beyond regional pride. Haiti and Panama enter the intercontinental playoff route, where their World Cup hopes remain alive but difficult."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "qualify",
+      "pos": "verb",
+      "def": "to earn the right to compete in a tournament",
+      "ex": "Mexico needed one more win to qualify for the World Cup",
+      "forms": [
+       "qualified",
+       "qualify"
+      ]
+     },
+     {
+      "w": "victory",
+      "pos": "noun",
+      "def": "a win in a match or competition",
+      "ex": "The 4-2 victory meant Mexico were through to the next round",
+      "forms": [
+       "victory"
+      ]
+     },
+     {
+      "w": "score",
+      "pos": "verb",
+      "def": "to put the ball in the net and get a goal",
+      "ex": "Ovalle managed to score twice in the same match",
+      "forms": [
+       "scored",
+       "scoring"
+      ]
+     },
+     {
+      "w": "semifinal",
+      "pos": "noun",
+      "def": "a match played to decide who goes to the final",
+      "ex": "The two teams will meet in the semifinal on Tuesday",
+      "forms": [
+       "semifinal",
+       "semifinals"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a free kick from close range, given for a foul",
+      "ex": "Haiti had a penalty saved by the Mexican goalkeeper",
+      "forms": [
+       "penalty"
+      ]
+     },
+     {
+      "w": "appearance",
+      "pos": "noun",
+      "def": "a time when a team takes part in a major competition",
+      "ex": "It will be Mexico's first Olympic appearance since 2004",
+      "forms": [
+       "appearance",
+       "appearances"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "absence",
+      "pos": "noun",
+      "def": "a period of time when someone or something is not present",
+      "ex": "Mexico ended an eleven-year absence from the World Cup",
+      "forms": [
+       "absence"
+      ]
+     },
+     {
+      "w": "berth",
+      "pos": "noun",
+      "def": "a place or position earned in a competition",
+      "ex": "The USA secured a berth with a 7-0 win",
+      "forms": [
+       "berth",
+       "berths"
+      ]
+     },
+     {
+      "w": "qualifier",
+      "pos": "noun",
+      "def": "a match played to decide who earns the right to compete",
+      "ex": "Saturday's games were CONCACAF quarterfinal qualifiers",
+      "forms": [
+       "qualifier",
+       "qualifiers"
+      ]
+     },
+     {
+      "w": "consecutive",
+      "pos": "adjective",
+      "def": "happening one after another without a break",
+      "ex": "Missing two consecutive World Cups hurt the programme's development",
+      "forms": [
+       "consecutive"
+      ]
+     },
+     {
+      "w": "intercontinental",
+      "pos": "adjective",
+      "def": "involving teams from different continents",
+      "ex": "Losing teams will enter the intercontinental playoffs",
+      "forms": [
+       "intercontinental"
+      ]
+     },
+     {
+      "w": "press",
+      "pos": "verb",
+      "def": "to attack repeatedly in search of a goal",
+      "ex": "Haiti continued to press for an equaliser in the second half",
+      "forms": [
+       "pressed",
+       "pressing"
+      ]
+     },
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "something important that can be won or lost",
+      "ex": "Playing a match with something at stake felt different",
+      "forms": [
+       "stake",
+       "stakes"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many goals did Mexico score against Haiti?",
+     "Is qualifying for a major tournament a big event in your country?",
+     "Do you think eleven years is too long for a national team to miss a World Cup?"
+    ],
+    "high": [
+     "What does Janine Sonis's comment about \"two years of friendlies\" suggest about how players experience preparation tournaments?",
+     "Has your country ever returned to a major competition after a long absence, and did it feel significant?",
+     "Should Olympic places in a sport be decided by a regional qualification tournament, or by a separate global ranking system?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+     "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing football? How did you first get into it?",
+     "Have you ever watched a live sports match? What was the atmosphere like?",
+     "Do you think sport is as important for women as it is for men in your country?"
+    ],
+    "p2": {
+     "task": "Describe a sporting event or competition that you found exciting to watch or take part in",
+     "points": [
+      "What the sport or event was",
+      "When this happened and where you were when you watched or took part",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain what made the event feel special or memorable to you"
+    },
+    "p3": [
+     "Why do you think qualifying for a major international tournament matters so much to players and fans?",
+     "How much do you think investment and funding affects the success of a national sports team?",
+     "Some people say that women's sport still does not receive the same media coverage or prize money as men's sport. Do you think that is fair?",
+     "In what ways can the success of a national team in sport affect the mood or identity of an entire country?"
+    ]
+   }
+  },
+  {
+   "id": "endangered-turtles",
+   "order": 82,
+   "place": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "region": "europe",
+   "lat": 52.3105,
+   "lon": 4.7683,
+   "topic": "environment",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "Man caught with 26 rare turtles hidden in his bag",
+    "high": "Smuggler arrested at Schiphol after 26 critically endangered turtles found in luggage"
+   },
+   "teaser": {
+    "low": "Almost one tenth of a whole species was found taped up in a suitcase.",
+    "high": "Twenty-six Vallarta mud turtles — nearly ten percent of all those left on earth — were seized at Amsterdam's Schiphol Airport."
+   },
+   "why": "Whether penalties for wildlife smuggling are tough enough, and who really drives the illegal trade in rare animals.",
+   "exam": "To what extent should individual countries be responsible for enforcing international wildlife protection agreements such as CITES?",
+   "hook": {
+    "low": "Have you ever seen a wild animal being sold illegally?",
+    "high": "Should people who smuggle endangered animals face the same penalties as drug traffickers?"
+   },
+   "text": {
+    "a2": "Customs officers at Schiphol Airport in Amsterdam found 26 very rare turtles hidden in a passenger's luggage on 21 November. The man was flying to Hong Kong. The turtles were taped up so they could not move. All of them survived.\n\nThe turtles are called Vallarta mud turtles. They come from one small area in Mexico. Only about 300 of them live in the wild. Scientists only discovered this species in 2018. The man was arrested. The turtles are now safe at a rescue centre.",
+    "b1": "Dutch customs officers found 26 Vallarta mud turtles hidden in a passenger's suitcase at Amsterdam's Schiphol Airport on 21 November. The man was travelling to Hong Kong. Some of the turtles were packed in a box next to a toy car. Others were inside a sealed sock. All had been wrapped in duct tape so they could not move. All 26 survived.\n\nThe Vallarta mud turtle was only discovered and officially recorded in 2018. Only around 300 are believed to live in the wild, all in one part of western Mexico. Authorities said that removing 26 animals may have cut the entire wild population by nearly ten percent. The man was arrested and was still in custody when the story was reported. The turtles were taken to a specialist rescue facility.",
+    "b2": "On 21 November, Dutch customs officers at Amsterdam's Schiphol Airport found 26 live turtles hidden in the luggage of a man on his way to Hong Kong. Some were packed in a box alongside a toy car; others were inside a sealed sock. All had been wrapped in duct tape to stop them from moving. The Netherlands Food and Consumer Product Safety Authority, the NVWA, took over the case and had the man arrested. He remained in custody while prosecutors continued their investigation.\n\nThe animals are Vallarta mud turtles, a species first formally identified only in 2018 and native to a small region of western Mexico. Roughly 300 are thought to survive in the wild, meaning the 26 seized at Schiphol may represent close to ten percent of the entire living population. Conservation groups say that more than 99 percent of the species' natural habitat has been lost to urban development, and that their small size and distinctive appearance make them attractive to illegal collectors. The turtles are listed as Critically Endangered by the IUCN and receive the highest level of protection under the international CITES agreement.",
+    "c1": "On 21 November, customs officers at Schiphol Airport stopped a man travelling to Hong Kong and found 26 live turtles concealed in his luggage — some packed in a box with a toy car, others sealed inside a sock, all bound in duct tape to prevent movement. The Netherlands Food and Consumer Product Safety Authority, the NVWA, took charge and secured the man's arrest. He was still in custody when the case was reported publicly, with federal prosecutors pursuing their investigation.\n\nWhat makes the seizure particularly alarming is the status of the species involved. The Vallarta mud turtle was only formally described and catalogued in 2018. It is endemic to a narrow area of western Mexico and thought to number around 300 individuals in the wild. By that estimate, the 26 animals found in a single suitcase at Schiphol amounted to nearly ten percent of the entire surviving population — a figure that illustrates starkly how the illegal wildlife trade can push an already fragile species toward extinction with a single transaction. Conservation organisations note that over 99 percent of the species' habitat has already been lost to urbanisation, and that the turtles' striking appearance makes them persistent targets for collectors. The IUCN lists the species as Critically Endangered and it carries the highest level of protection under CITES. The NVWA used the case to urge the public to report suspected illegal wildlife trade wherever they encounter it."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "customs",
+      "pos": "noun",
+      "def": "officials at a border or airport who check bags and collect taxes",
+      "ex": "Customs officers searched every bag at the airport.",
+      "forms": [
+       "customs"
+      ]
+     },
+     {
+      "w": "species",
+      "pos": "noun",
+      "def": "a group of animals or plants that are all the same type",
+      "ex": "This species of turtle is very rare.",
+      "forms": [
+       "species"
+      ]
+     },
+     {
+      "w": "arrested",
+      "pos": "verb",
+      "def": "taken by police because of suspected crime",
+      "ex": "The man was arrested at the airport.",
+      "forms": [
+       "arrested"
+      ]
+     },
+     {
+      "w": "survived",
+      "pos": "verb",
+      "def": "stayed alive through a dangerous situation",
+      "ex": "All the turtles survived the journey.",
+      "forms": [
+       "survived"
+      ]
+     },
+     {
+      "w": "endangered",
+      "pos": "adjective",
+      "def": "at serious risk of dying out completely",
+      "ex": "The turtle is an endangered animal.",
+      "forms": [
+       "endangered"
+      ]
+     },
+     {
+      "w": "rescue",
+      "pos": "noun",
+      "def": "the act of saving someone or something from danger",
+      "ex": "The turtles were taken to a rescue centre.",
+      "forms": [
+       "rescue"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "seized",
+      "pos": "verb",
+      "def": "officially taken away by authorities",
+      "ex": "Police seized the smuggled goods at the border.",
+      "forms": [
+       "seized"
+      ]
+     },
+     {
+      "w": "custody",
+      "pos": "noun",
+      "def": "the state of being held by police while under investigation",
+      "ex": "The suspect remained in custody overnight.",
+      "forms": [
+       "custody"
+      ]
+     },
+     {
+      "w": "endemic",
+      "pos": "adjective",
+      "def": "naturally found only in one particular place and nowhere else",
+      "ex": "This bird is endemic to one small island.",
+      "forms": [
+       "endemic"
+      ]
+     },
+     {
+      "w": "taxonomical",
+      "pos": "adjective",
+      "def": "relating to the scientific classification of living things",
+      "ex": "The species only entered the taxonomical record recently.",
+      "forms": [
+       "taxonomical"
+      ]
+     },
+     {
+      "w": "urbanisation",
+      "pos": "noun",
+      "def": "the spread of towns and cities into natural areas",
+      "ex": "Urbanisation has destroyed most of the turtle's habitat.",
+      "forms": [
+       "urbanisation"
+      ]
+     },
+     {
+      "w": "conservation",
+      "pos": "noun",
+      "def": "the protection of animals, plants, and natural environments",
+      "ex": "Conservation groups are trying to save the species.",
+      "forms": [
+       "conservation"
+      ]
+     },
+     {
+      "w": "prosecutors",
+      "pos": "noun",
+      "def": "lawyers who bring criminal cases to court on behalf of the state",
+      "ex": "Federal prosecutors continued their investigation into the smuggling.",
+      "forms": [
+       "prosecutors"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where exactly were the turtles found, and how were they being carried?",
+     "Do you think people in your country are aware of the illegal wildlife trade?",
+     "Should someone who smuggles live animals go to prison? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that the turtles were hidden among ordinary objects like a toy car suggest about how wildlife smuggling is carried out?",
+     "Have you ever come across the buying or selling of wild animals, legally or illegally, in your country?",
+     "Is it fair to say that the people who buy rare animals are just as responsible as the people who catch and sell them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "DW",
+     "headline": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
+     "url": "https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you have any pets, or did you have pets when you were growing up?",
+     "Have you ever visited a zoo, wildlife park, or nature reserve? What did you think of it?",
+     "Are people in your country generally interested in protecting wildlife, in your experience?"
+    ],
+    "p2": {
+     "task": "Describe a time when you saw or learned about an animal that you found fascinating",
+     "points": [
+      "What the animal was and where you encountered it or found out about it",
+      "When this happened",
+      "Who you were with, or who told you about it"
+     ],
+     "explain": "and explain what it was about the animal that captured your interest"
+    },
+    "p3": [
+     "Why do you think some people are willing to pay large amounts of money for rare or exotic animals?",
+     "Do you think airport customs checks are effective enough at stopping the illegal trade in animals and plants?",
+     "Some people argue that protecting a species with only a few hundred individuals left in the wild is simply not worth the cost. How do you respond to that argument?",
+     "Who do you think bears the greatest responsibility for the decline of endangered species — individual buyers, criminal networks, governments, or large businesses? Explain your view."
+    ]
+   }
+  },
+  {
+   "id": "adhd-reassessment",
+   "order": 83,
+   "place": "Stockholm, Sweden",
+   "country": "Sweden",
+   "region": "europe",
+   "lat": 59.3293,
+   "lon": 18.0686,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "A Swedish clinic lets people question their ADHD diagnosis",
+    "high": "Sweden's reassessment clinic challenges the idea that ADHD is lifelong"
+   },
+   "teaser": {
+    "low": "A clinic in Sweden offers to check if an old ADHD or autism diagnosis is still right.",
+    "high": "A controversial Swedish clinic is reassessing neurodevelopmental diagnoses, raising hard questions about what those labels mean for a person's life."
+   },
+   "why": "Whether a diagnosis given in childhood should follow someone into adulthood — and whether removing it helps or harms people.",
+   "exam": "To what extent should medical institutions allow individuals to challenge diagnoses that may affect their career or life opportunities?",
+   "hook": {
+    "low": "Should a school diagnosis decide your whole future?",
+    "high": "Should a diagnosis made in childhood be allowed to close doors for someone as an adult?"
+   },
+   "text": {
+    "a2": "In Sweden, a new clinic lets people ask doctors to check their old ADHD or autism diagnosis again. Some people got their diagnosis as children. Now, as adults, they feel it is no longer correct. One young woman, called Freya, got an ADHD diagnosis at age 12. She does not feel she has ADHD anymore.\n\nFreya wants to become a police officer. In Sweden, an ADHD diagnosis can make this harder. If the clinic's doctors decide she does not have ADHD, her records will be changed. The clinic says it is the first in the world to do only this kind of work. Hundreds of people have already asked about it.",
+    "b1": "A clinic in Stockholm is offering something unusual: a second assessment for people who already have an ADHD or autism diagnosis. The doctors there believe that for some people, the original diagnosis may no longer be correct. Freya, who got her ADHD diagnosis at 12, says she never really felt it matched her experience. She now wants to join the police, and in Sweden, that diagnosis can be a barrier.\n\nThe clinic's lead psychologist says the reassessment looks at how a person is functioning today, not just at their history. If the result changes, a note is added to the person's medical records. Not everyone agrees with this approach. Some experts and advocacy groups say ADHD and autism are lifelong conditions and that removing a diagnosis could cause real harm.",
+    "b2": "A clinic in Stockholm is reassessing ADHD and autism diagnoses for adults who believe their original diagnosis no longer fits. The clinic, funded by the Swedish government, says it is the first in the world dedicated solely to this purpose. Its lead psychologist, Sebastian Lundström, is careful to describe the process not as removing a diagnosis but as a fresh assessment of how a person is functioning now.\n\nSeveral young adults have come forward because the diagnosis has blocked career paths. Historically, people in Sweden with ADHD or autism were barred from roles such as police officer, pilot, and train driver. The rules have eased somewhat in recent years, but barriers remain. Critics, including neurodiversity advocates, argue that a service like this risks deepening the stigma around ADHD and autism by implying these diagnoses are something to escape. Medical bodies including the World Health Organization describe both conditions as lifelong, though symptoms can change over time.",
+    "c1": "A government-funded clinic in Stockholm has begun offering reassessments of ADHD and autism diagnoses, drawing hundreds of enquiries and opening a sharp debate in the medical community. The clinic's lead psychologist, Sebastian Lundström, frames the process as a present-focused assessment of functioning rather than a reversal of the original diagnosis. Where the outcome differs, a note is added to the patient's record rather than the earlier diagnosis being erased.\n\nThe clinic has emerged against a complicated backdrop. Diagnosis rates for both conditions have risen sharply in recent decades, and opinion is divided between those who see this as welcome recognition of previously overlooked groups — particularly women — and those who believe overdiagnosis has played a part. For the adults approaching the clinic, the motivation is often practical: in Sweden, ADHD and autism have historically disqualified people from careers in the police, military, and aviation. Some restrictions have been loosened, but meaningful hurdles remain. Critics warn that a dedicated reassessment service implicitly frames these diagnoses as burdens to be shed, reinforcing stigma and potentially leaving people without support they may still need. Medical consensus, as stated by both UK clinical bodies and the World Health Organization, holds that autism and ADHD are lifelong neurodevelopmental conditions, even where symptoms fluctuate. Lundström acknowledges that most cases he sees involve misdiagnosis rather than conditions that have resolved, but he argues that a small minority of people do stop experiencing symptoms as they age — a position that remains deeply contested."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "diagnosis",
+      "pos": "noun",
+      "def": "an official decision by a doctor about what condition someone has",
+      "ex": "Her diagnosis came when she was twelve years old.",
+      "forms": [
+       "diagnosis",
+       "diagnoses"
+      ]
+     },
+     {
+      "w": "barrier",
+      "pos": "noun",
+      "def": "something that stops you from doing what you want",
+      "ex": "The old rule was a barrier to joining the police.",
+      "forms": [
+       "barrier"
+      ]
+     },
+     {
+      "w": "reassess",
+      "pos": "verb",
+      "def": "to look at something again and decide if the first decision was right",
+      "ex": "The clinic will reassess her condition.",
+      "forms": [
+       "reassess",
+       "reassessment"
+      ]
+     },
+     {
+      "w": "anxiety",
+      "pos": "noun",
+      "def": "a strong feeling of worry that is hard to control",
+      "ex": "She went to get help because of her anxiety at school.",
+      "forms": [
+       "anxiety"
+      ]
+     },
+     {
+      "w": "criteria",
+      "pos": "noun",
+      "def": "the standards used to make a decision",
+      "ex": "She no longer met the criteria for the diagnosis.",
+      "forms": [
+       "criteria"
+      ]
+     },
+     {
+      "w": "symptoms",
+      "pos": "noun",
+      "def": "signs that show a person has a particular condition",
+      "ex": "He said he no longer had any symptoms.",
+      "forms": [
+       "symptoms"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "neurodevelopmental",
+      "pos": "adjective",
+      "def": "relating to how the brain grows and develops, affecting thinking and behaviour",
+      "ex": "ADHD is a neurodevelopmental condition that begins in childhood.",
+      "forms": [
+       "neurodevelopmental"
+      ]
+     },
+     {
+      "w": "stigma",
+      "pos": "noun",
+      "def": "a strong feeling in society that something is shameful or undesirable",
+      "ex": "The clinic's critics fear it will deepen the stigma around autism.",
+      "forms": [
+       "stigma"
+      ]
+     },
+     {
+      "w": "contested",
+      "pos": "adjective",
+      "def": "disagreed about by experts or the public",
+      "ex": "Whether these conditions can resolve in adulthood is a contested question.",
+      "forms": [
+       "contested"
+      ]
+     },
+     {
+      "w": "advocate",
+      "pos": "noun",
+      "def": "a person who publicly supports a particular group or cause",
+      "ex": "Neurodiversity advocates argued against the clinic's approach.",
+      "forms": [
+       "advocates"
+      ]
+     },
+     {
+      "w": "fluctuate",
+      "pos": "verb",
+      "def": "to change, going up and down over time",
+      "ex": "Symptoms can fluctuate, but the condition itself remains.",
+      "forms": [
+       "fluctuate"
+      ]
+     },
+     {
+      "w": "overdiagnosis",
+      "pos": "noun",
+      "def": "the practice of diagnosing a condition in people who do not truly have it",
+      "ex": "Some doctors believe overdiagnosis explains the rise in ADHD cases.",
+      "forms": [
+       "overdiagnosis"
+      ]
+     },
+     {
+      "w": "consensus",
+      "pos": "noun",
+      "def": "a view that most experts in a field agree on",
+      "ex": "The medical consensus is that both conditions are lifelong.",
+      "forms": [
+       "consensus"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does Freya want to do as a career, and why does her diagnosis cause a problem?",
+     "Is it possible in your country to lose a job opportunity because of a medical diagnosis?",
+     "Do you think a diagnosis a doctor gives a child should still apply when they are an adult?"
+    ],
+    "high": [
+     "What does the clinic's decision to add a note rather than erase the original diagnosis tell us about how the doctors view the original assessment?",
+     "Have you ever had an official label — from a doctor, a school, or a workplace — that you felt did not reflect who you really are?",
+     "Who should have the final say over whether a diagnosis still applies to someone — the patient, their doctor, or the state?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+     "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your mental health and wellbeing on a daily basis?",
+     "Do you think people today talk more openly about mental health than they did in the past?",
+     "Have you ever had to deal with a long period of stress or difficulty concentrating? How did you manage it?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to deal with a health challenge that affected everyday life",
+     "points": [
+      "What the challenge was and how it first became noticeable",
+      "When this happened and how long it went on for",
+      "Who helped you or the person you are thinking of"
+     ],
+     "explain": "and explain what you learned from going through that experience"
+    },
+    "p3": [
+     "Do you think a medical diagnosis given to a child should automatically apply for the rest of that person's life? Why, or why not?",
+     "How important is it for employers and schools to make adjustments for people with conditions like ADHD or autism?",
+     "Some people argue that conditions such as ADHD are over-diagnosed, while others say they are still not taken seriously enough. Which view do you find more convincing, and why?",
+     "To what extent do you think the way a society is organised — its schools, its workplaces, its pace of life — creates or worsens mental health difficulties in its people?"
+    ]
+   }
+  },
+  {
+   "id": "tanker-spill-ibiza",
+   "order": 84,
+   "place": "Ibiza, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 38.9067,
+   "lon": 1.4206,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "Oil tanker tips over near Ibiza",
+    "high": "Capsized diesel tanker raises spill fears off Ibiza coast"
+   },
+   "teaser": {
+    "low": "A ship carrying diesel fell on its side near a famous Spanish island.",
+    "high": "A stricken tanker and 7,000 tonnes of diesel are testing Spain's emergency response."
+   },
+   "why": "Who is responsible when a ship capsizes near a protected natural area — the shipping company, the flag state, or the country whose waters are at risk?",
+   "exam": "To what extent should governments have the power to ban certain types of cargo ships from sailing near protected marine areas?",
+   "hook": {
+    "low": "Have you ever seen the sea polluted near where you live?",
+    "high": "Should tankers carrying dangerous cargo be banned from sailing close to UNESCO protected coastlines?"
+   },
+   "text": {
+    "a2": "A large ship carrying diesel fuel fell on its side near the Spanish island of Ibiza last Thursday. The ship was called the Med Emre. It had 17 people on board. All of them were rescued, but one man — the chief engineer — later died in hospital.\n\nOfficials in Spain checked the ship and said the fuel tanks were not broken, so the diesel did not spill into the sea. The ship will now be pulled to the port of Cartagena for repairs. The sea near Ibiza is a protected area because of its rare seagrass, so people were very worried about the environment.",
+    "b1": "A diesel tanker called the Med Emre capsized about 46 kilometres off the coast of Ibiza last Thursday. The ship was travelling from near Gibraltar to Barcelona when it began to lean dangerously and sent a distress call. All 17 crew members were rescued, but the chief engineer died in hospital later that day.\n\nSpanish authorities inspected the hull and said the fuel tanks were still intact, meaning no major spill had occurred. The ship is now being towed to Cartagena, the only port with the facilities to remove the cargo and carry out repairs. The sea around Ibiza is listed as a UNESCO World Heritage site because of its rare Posidonia seagrass, which supports a wide range of marine life. Officials said a small slick near the ship had already disappeared, and the situation was stable.",
+    "b2": "A tanker carrying up to 7,000 tonnes of diesel capsized about 46 kilometres off Ibiza last Thursday, triggering fears of a serious environmental disaster in the western Mediterranean. The vessel, the Med Emre, was travelling from Algeciras near Gibraltar to Barcelona when the crew reported a leak and said the ship was leaning at a 90-degree angle. All 17 crew members were rescued, but the chief engineer died in hospital after the rescue.\n\nInspections by air and by a dedicated pollution control vessel found the fuel tanks intact, and a small oil slick that had appeared around the hull later disappeared. The Spanish government confirmed the tanker would be towed to Cartagena — the only port equipped to extract the cargo and carry out the necessary repairs. The concern is understandable given the location: the waters around Ibiza are a UNESCO World Heritage site, home to dense meadows of Posidonia seagrass found nowhere outside the Mediterranean. Spain has not forgotten the 2002 Prestige disaster, when more than 60,000 tonnes of heavy fuel oil spilled off the Galician coast.",
+    "c1": "When the diesel tanker Med Emre capsized 46 kilometres off Ibiza last Thursday, the immediate fear was of an ecological catastrophe. The ship was carrying up to 7,000 tonnes of diesel through some of the most biologically sensitive waters in the Mediterranean — a UNESCO World Heritage site known for its Posidonia seagrass, a species unique to this sea and essential to the health of the broader marine ecosystem. All 17 crew members were pulled to safety, though the chief engineer subsequently died in hospital from his injuries.\n\nThe Spanish response was swift: a pollution control vessel, the Clara Campoamor, was deployed alongside aerial surveillance, and officials confirmed the fuel tanks had remained intact despite the capsize. A small surface slick dispersed without intervention. The tanker is now being towed to Cartagena — the only port deemed capable of handling the cargo extraction and structural repairs involved. Yet the relief is qualified. The investigation into how a modern tanker came to list at 90 degrees and capsize in open water has barely begun, and Spain's collective memory of the 2002 Prestige disaster — which released more than 60,000 tonnes of heavy fuel oil off Galicia — means that \"the tanks are intact for now\" is not quite the same as \"the danger has passed.\" The operation remains, in the words of officials, a challenging one."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "capsize",
+      "pos": "verb",
+      "def": "to turn upside down in water",
+      "ex": "The boat capsized in the storm and all the passengers fell into the sea.",
+      "forms": [
+       "capsized"
+      ]
+     },
+     {
+      "w": "hull",
+      "pos": "noun",
+      "def": "the main outer body of a ship",
+      "ex": "Workers inspected the hull to check for cracks.",
+      "forms": [
+       "hull"
+      ]
+     },
+     {
+      "w": "intact",
+      "pos": "adjective",
+      "def": "not broken or damaged",
+      "ex": "The fuel tanks were intact, so no oil leaked out.",
+      "forms": [
+       "intact"
+      ]
+     },
+     {
+      "w": "distress call",
+      "pos": "noun phrase",
+      "def": "an emergency signal sent when a ship or crew is in danger",
+      "ex": "The crew sent a distress call when the ship began to lean.",
+      "forms": [
+       "distress call"
+      ]
+     },
+     {
+      "w": "slick",
+      "pos": "noun",
+      "def": "a thin layer of oil floating on water",
+      "ex": "A small slick appeared around the ship but later disappeared.",
+      "forms": [
+       "slick"
+      ]
+     },
+     {
+      "w": "tow",
+      "pos": "verb",
+      "def": "to pull a vehicle or vessel using a rope or cable",
+      "ex": "The damaged ship was towed slowly to the nearest port.",
+      "forms": [
+       "towed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "capsize",
+      "pos": "verb",
+      "def": "to overturn in water",
+      "ex": "The tanker capsized in the early hours of Thursday morning.",
+      "forms": [
+       "capsized"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send out and use for a particular purpose",
+      "ex": "The government deployed a pollution control vessel to monitor the sea.",
+      "forms": [
+       "deployed"
+      ]
+     },
+     {
+      "w": "intact",
+      "pos": "adjective",
+      "def": "undamaged and complete",
+      "ex": "Inspectors confirmed the fuel tanks had remained intact.",
+      "forms": [
+       "intact"
+      ]
+     },
+     {
+      "w": "surveillance",
+      "pos": "noun",
+      "def": "close and continuous observation of an area or situation",
+      "ex": "Aerial surveillance showed no sign of a major oil leak.",
+      "forms": [
+       "surveillance"
+      ]
+     },
+     {
+      "w": "ecological",
+      "pos": "adjective",
+      "def": "relating to the relationship between living things and their environment",
+      "ex": "Officials warned of a possible ecological catastrophe.",
+      "forms": [
+       "ecological"
+      ]
+     },
+     {
+      "w": "disperse",
+      "pos": "verb",
+      "def": "to spread and gradually disappear",
+      "ex": "The surface slick dispersed without any intervention.",
+      "forms": [
+       "dispersed"
+      ]
+     },
+     {
+      "w": "extraction",
+      "pos": "noun",
+      "def": "the process of removing something, especially with difficulty",
+      "ex": "Cartagena is the only port capable of handling cargo extraction.",
+      "forms": [
+       "extraction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where was the Med Emre going when it capsized?",
+     "Do you think the sea near your country is well protected from pollution?",
+     "Should ships carrying dangerous fuel be allowed to travel close to protected natural areas?"
+    ],
+    "high": [
+     "What does the reference to the 2002 Prestige disaster tell us about how Spain views this incident?",
+     "Have you ever changed your behaviour — for example, avoided a place or product — because of environmental damage?",
+     "Is the fact that a small slick \"dispersed without intervention\" genuinely reassuring, or does it simply mean the problem became harder to monitor?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
+     "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-27"
+    }
+   ]
   }
  ],
- "follow": [
-  "SAP hack",
-  "spanish elections",
-  "UK medical",
-  "egypt"
- ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
