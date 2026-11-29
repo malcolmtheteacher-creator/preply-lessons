@@ -7862,10 +7862,1195 @@ window.NEWS = {
      "To what extent do you think ordinary people can really protect themselves in a world where even large corporations struggle to keep their systems secure?"
     ]
    }
+  },
+  {
+   "id": "sap-breach-denial",
+   "order": 40,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "SAP says no customer data was stolen after security scare",
+    "high": "SAP denies breach but faces questions over jobs and AI overhaul"
+   },
+   "teaser": {
+    "low": "The German software giant found suspicious activity but says no customer data was taken.",
+    "high": "SAP reassures customers after an internal security probe, even as reports of mass AI-driven job cuts grow louder."
+   },
+   "why": "Whether AI creates jobs, destroys them, or simply changes who does what — and who gets to decide.",
+   "exam": "To what extent should technology companies be held responsible for the jobs lost when they adopt artificial intelligence?",
+   "hook": {
+    "low": "Would you trust a company that found a security problem but said nothing was stolen?",
+    "high": "When a company investigates itself for a security breach, how far should customers trust the result?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Last week it found unusual activity inside its own computer systems. It investigated and said it found no sign that customer data was stolen. Its share price went up slightly after the news.\n\nAt the same time, news reports said SAP may cut thousands of jobs because of artificial intelligence. SAP's chief executive said the company is winning new business thanks to AI. But the company's worker representatives said AI should not be used to remove people's jobs. SAP itself said no final decision about job cuts has been made.",
+    "b1": "SAP, one of the world's largest business software companies, confirmed last week that it had found suspicious activity inside its IT systems. After an internal investigation, it said there was no evidence that any customer data had been accessed without permission. Investors were reassured, and SAP's share price rose slightly.\n\nThe bigger story, however, may be what is happening inside the company. Reports from Reuters and Bloomberg suggest SAP is considering cutting at least ten thousand jobs, partly to save money and partly because AI tools may do work that people currently do. SAP's chief executive said the company is growing because of AI, and that the workforce will look \"very, very different\" in the future. Worker representatives strongly disagreed, arguing that AI cannot simply replace people. SAP said no programme has been approved yet.",
+    "b2": "SAP, the German business software giant, moved to calm customers last week after confirming suspicious activity inside its IT environment. An internal investigation found no evidence of unauthorised access to customer data, the company said, and its share price rose 1.2% on the news.\n\nThat reassurance, however, was quickly overshadowed by reports about the company's future workforce. Reuters and Bloomberg both cited informed sources suggesting SAP is preparing to cut at least ten thousand roles — roughly nine percent of its global headcount — as part of an AI-driven reorganisation. SAP's chief executive pointed to strong new orders won on the strength of AI and suggested the workforce would look \"very, very different,\" though not necessarily smaller. The company's works council rejected the idea that AI could replace jobs and opposed further restructuring. SAP itself stressed that no programme has been formally approved, calling the current process an internal review. Any announcement, according to one German business publication, may come when annual results are released at the end of January 2027.",
+    "c1": "SAP moved last week to reassure customers after disclosing suspicious activity inside its own IT systems. Its investigation found no evidence that customer business data had been accessed without authorisation, it said, and investors appeared satisfied — the stock closed up 1.2%. The incident was quickly absorbed into a broader and more consequential set of questions about the company's direction.\n\nReports from Reuters and Bloomberg, each citing people familiar with internal discussions, suggested SAP is considering eliminating at least ten thousand positions — equivalent to around nine percent of its global workforce — as part of an AI-driven overhaul. The two sides within the company are, in a real sense, arguing past each other. The executive board points to new orders won because of AI capabilities; the works council, aligned with the IG Metall trade union, insists that commercial success does not justify cutting the workforce that delivers it. SAP's chief executive described an expectation of a \"very, very different\" workforce while stopping short of saying a smaller one. The company maintains that no programme has been approved and that an internal review is not a decision. One analyst estimated that a restructuring on the reported scale could raise operating profit by as much as EUR 750 million by around 2028, though that figure rests on assumptions about staff costs and how much of any saving is reinvested rather than retained. Until concrete decisions are announced, the gap between efficiency arguments and actual outcomes remains wide open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "when someone gets into a system or place without permission",
+      "ex": "The company checked its systems after a possible breach.",
+      "forms": [
+       "breach"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something may be wrong or dishonest",
+      "ex": "Police noticed suspicious activity near the building.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "a careful process of finding out what happened",
+      "ex": "The investigation took two weeks and found nothing wrong.",
+      "forms": [
+       "investigation",
+       "internal investigation"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people who work for a company or in a country",
+      "ex": "The company wants to reduce its workforce by ten percent.",
+      "forms": [
+       "workforce"
+      ]
+     },
+     {
+      "w": "representative",
+      "pos": "noun",
+      "def": "a person who speaks or acts officially on behalf of others",
+      "ex": "The workers chose a representative to talk to management.",
+      "forms": [
+       "representatives"
+      ]
+     },
+     {
+      "w": "restructuring",
+      "pos": "noun",
+      "def": "a major reorganisation of a company, often involving job losses",
+      "ex": "The restructuring meant many people had to change their roles.",
+      "forms": [
+       "restructuring"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unauthorised",
+      "pos": "adjective",
+      "def": "done without permission from the people in charge",
+      "ex": "No unauthorised access to the files was detected.",
+      "forms": [
+       "unauthorised"
+      ]
+     },
+     {
+      "w": "overhaul",
+      "pos": "noun",
+      "def": "a thorough and large-scale reorganisation or rebuild",
+      "ex": "The government announced a complete overhaul of the tax system.",
+      "forms": [
+       "overhaul",
+       "AI-driven overhaul"
+      ]
+     },
+     {
+      "w": "headcount",
+      "pos": "noun",
+      "def": "the total number of people employed by an organisation",
+      "ex": "Management was asked to reduce the headcount in every department.",
+      "forms": [
+       "headcount",
+       "global headcount"
+      ]
+     },
+     {
+      "w": "contingent",
+      "pos": "adjective",
+      "def": "depending on something else happening first",
+      "ex": "The pay rise is contingent on the company meeting its targets.",
+      "forms": [
+       "—"
+      ]
+     },
+     {
+      "w": "reassure",
+      "pos": "verb",
+      "def": "to say or do something that stops someone from worrying",
+      "ex": "The doctor reassured her that the results were normal.",
+      "forms": [
+       "reassured"
+      ]
+     },
+     {
+      "w": "efficiency",
+      "pos": "noun",
+      "def": "the ability to do something well without wasting time or money",
+      "ex": "New software improved the team's efficiency significantly.",
+      "forms": [
+       "efficiency",
+       "efficiency gains"
+      ]
+     },
+     {
+      "w": "execution",
+      "pos": "noun",
+      "def": "the process of actually carrying out a plan",
+      "ex": "A good idea fails without careful execution.",
+      "forms": [
+       "execution"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "SAP said its investigation found no evidence that customer data was what?",
+     "Have you ever worried that a company was not protecting your personal data properly?",
+     "Do you think companies should always tell the public immediately when they find a security problem?"
+    ],
+    "high": [
+     "What does it suggest about SAP's internal culture that its executive board and its works council appear to be answering different questions about AI?",
+     "Have you ever worked somewhere that changed significantly because of new technology — and how was that change managed?",
+     "Is it possible for a company to be genuinely honest about a security incident when it is investigating itself?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ad-hoc-news",
+     "headline": "SAP Denies Breach After Internal Probe as Boardroom Exit and Buyback Unfold",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-denies-breach-after-internal-probe-as-boardroom-exit-and-buyback-unfold/70563839",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use a computer or phone for work or study?",
+     "How important is the internet in your daily life?",
+     "Have you ever had a problem with technology, such as losing data or forgetting a password?"
+    ],
+    "p2": {
+     "task": "Describe a time when technology helped you or someone you know do a job more easily",
+     "points": [
+      "What the job or task was",
+      "When this happened and what technology was used",
+      "Who benefited from using the technology"
+     ],
+     "explain": "and explain how you felt about the change it made"
+    },
+    "p3": [
+     "Do you think artificial intelligence makes working life better or worse for ordinary employees?",
+     "When a company introduces new technology, who do you think should be responsible for helping workers whose jobs change — the company, the government, or the workers themselves?",
+     "Some people argue that if technology creates new jobs it also destroys old ones, so the overall effect is neutral. How far do you agree?",
+     "To what extent should workers have a say in how their employer uses artificial intelligence in the workplace?"
+    ]
+   }
+  },
+  {
+   "id": "sap-github-incident",
+   "order": 41,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "SAP finds suspicious activity on its developer systems",
+    "high": "SAP confirms security incident on GitHub development platform"
+   },
+   "teaser": {
+    "low": "The German software giant says it found unusual activity and acted fast to protect customers.",
+    "high": "SAP has acknowledged a security incident linked to its GitHub systems, with reports suggesting attackers may have used AI."
+   },
+   "why": "Companies often say little after a cyberattack — people can debate how much firms owe the public in terms of transparency.",
+   "exam": "To what extent should large technology companies be legally required to disclose the full details of a cyberattack to the public and to customers?",
+   "hook": {
+    "low": "Would you trust a company more if it admitted a problem quickly?",
+    "high": "Does a company's duty to be open about a cyberattack outweigh its interest in protecting its own reputation?"
+   },
+   "text": {
+    "a2": "SAP, a large German software company, has told the press that it found suspicious activity on its systems. The activity was connected to GitHub, a platform that developers use to write and share software. SAP says it acted quickly to protect its customers. It also asked employees to check their accounts and change their passwords.\n\nIt is not yet clear exactly what happened or which parts of the company were hit. SAP says there is no sign that customer business data was accessed. Reports say the internal name for the incident is \"Project Granite.\" In recent months, many large organisations around the world have been hit by similar attacks.",
+    "b1": "SAP, one of Germany's biggest software companies, has confirmed that it found suspicious activity on systems connected to GitHub, a widely used platform for software development. SAP told the German press agency that it immediately took steps to protect its customers. It also wrote to employees, asking them to check whether they needed to take security measures, such as changing their login details.\n\nAccording to reports, SAP restricted access to GitHub, stopped some automated development processes, and changed its security keys. The company has not said exactly when the incident was discovered or which projects were affected. SAP says there is currently no evidence that customer business data was reached. Sources inside the company have reportedly given the incident the codename \"Project Granite.\" A number of other high-profile organisations have faced similar attacks in recent months.",
+    "b2": "SAP, one of the world's largest enterprise software companies, has confirmed a security incident affecting systems linked to GitHub, a platform widely used by developers. The company told media outlets that it detected suspicious activity and immediately took steps to secure its services and protect customers. Employees reportedly received an internal letter asking them to review their security settings and change login credentials where necessary.\n\nReports citing internal sources say SAP restricted access to GitHub, halted automated software development processes, and replaced cryptographic signing keys. The company has not publicly stated when the incident was first detected, which repositories were affected, or the precise nature of the intrusion. SAP says it has found no evidence of unauthorised access to customer business data. Sources within the company told one German newspaper that the attackers may have used agentic AI — software that acts with a degree of independence — though this has not been confirmed officially. The incident, reportedly codenamed \"Project Granite\" internally, comes during a period in which cyberattacks on large organisations have become markedly more frequent.",
+    "c1": "SAP, the Walldorf-based software group whose products underpin the operations of thousands of businesses worldwide, has confirmed a security incident affecting its GitHub-based development infrastructure. The company told the German press agency that it detected suspicious activity and responded immediately, taking what it described as the necessary steps to protect customers and secure its services. An internal letter to employees asked them to assess whether they needed to take protective action, including changing login credentials.\n\nSources inside the company told the business newspaper Handelsblatt that SAP had restricted GitHub access, halted automated development pipelines, and replaced signing keys — the cryptographic credentials used to verify that software has not been tampered with. The company has declined to specify when the incident was detected, which repositories were involved, or what form the intrusion took, citing an ongoing investigation. It has stated that there is currently no evidence of unauthorised access to customer business data, though such assurances from companies under investigation carry limited weight until an audit is complete. What makes this incident particularly notable is a claim, attributed to internal sources, that the attackers may have used agentic AI to conduct the attack — a development that, if confirmed, would mark a significant escalation in the capabilities available to cybercriminals. The company is reportedly using the codename \"Project Granite\" for the incident internally. SAP's situation reflects a broader pattern: GitHub has become a frequent target, and several other large organisations — including FIFA and agencies of the US government — have faced comparable incidents in recent months."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong or dishonest",
+      "ex": "The manager noticed suspicious activity on the company's server.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an unexpected event, often a serious or harmful one",
+      "ex": "The school reported the incident to the police.",
+      "forms": [
+       "incident"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "a username and password used to log in to a system",
+      "ex": "She was told to update her login credentials immediately.",
+      "forms": [
+       "credentials",
+       "login credentials"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a system or website that people use to do a particular kind of work",
+      "ex": "GitHub is a platform used by software developers.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "access",
+      "pos": "noun",
+      "def": "the ability to enter or use something",
+      "ex": "The company restricted access to its internal files.",
+      "forms": [
+       "access"
+      ]
+     },
+     {
+      "w": "evidence",
+      "pos": "noun",
+      "def": "information that shows whether something is true",
+      "ex": "Police found no evidence that the building had been entered.",
+      "forms": [
+       "evidence"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and structures that something depends on to work",
+      "ex": "The attack targeted the company's digital infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "intrusion",
+      "pos": "noun",
+      "def": "the act of entering a system or place without permission",
+      "ex": "The security team detected an intrusion late on Friday night.",
+      "forms": [
+       "intrusion"
+      ]
+     },
+     {
+      "w": "cryptographic",
+      "pos": "adjective",
+      "def": "relating to the use of codes to protect digital information",
+      "ex": "The firm replaced its cryptographic keys after the breach.",
+      "forms": [
+       "cryptographic"
+      ]
+     },
+     {
+      "w": "agentic",
+      "pos": "adjective",
+      "def": "describing software or a system that acts with a degree of independence",
+      "ex": "Researchers are studying the risks of agentic AI in cyberattacks.",
+      "forms": [
+       "agentic"
+      ]
+     },
+     {
+      "w": "escalation",
+      "pos": "noun",
+      "def": "a situation becoming more serious or more dangerous",
+      "ex": "The use of AI in attacks represents an escalation in the threat.",
+      "forms": [
+       "escalation"
+      ]
+     },
+     {
+      "w": "assurance",
+      "pos": "noun",
+      "def": "a statement meant to remove doubt or worry",
+      "ex": "The company issued assurances that no data had been stolen.",
+      "forms": [
+       "assurances"
+      ]
+     },
+     {
+      "w": "audit",
+      "pos": "noun",
+      "def": "a careful, official check of records or systems",
+      "ex": "An independent audit of the servers will take several weeks.",
+      "forms": [
+       "audit"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP ask its employees to do after finding the suspicious activity?",
+     "Have you ever been asked to change a password because of a security problem? What happened?",
+     "Do you think companies always tell the full truth when something goes wrong with their systems?"
+    ],
+    "high": [
+     "Why might SAP's assurance that no customer data was accessed be difficult to trust at this stage?",
+     "Have you or your organisation ever had to respond to a data security incident? How was it handled?",
+     "Should companies be legally required to publish full details of a cyberattack once their investigation is complete?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heise",
+     "headline": "SAP IT incident affects development systems",
+     "url": "https://www.heise.de/en/news/SAP-IT-incident-affects-development-systems-11540040.html",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet for work or study?",
+     "How careful are you about keeping your passwords safe online?",
+     "Have you ever had a problem with your phone or computer, such as forgetting a password or losing data?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology",
+     "points": [
+      "what the problem was",
+      "when and where it happened",
+      "who helped you deal with it"
+     ],
+     "explain": "and explain how you felt about it and what you did to fix it"
+    },
+    "p3": [
+     "Why do you think it is important for companies to tell the public when their computer systems have been attacked?",
+     "Do you think most people understand the risks of storing their personal information online? Why or why not?",
+     "Some people say that large technology companies are not doing enough to protect their users. Do you agree?",
+     "Should governments be able to force companies to share details of a cyberattack, even if the company does not want to? What are the arguments on both sides?"
+    ]
+   }
+  },
+  {
+   "id": "spain-far-right-election",
+   "order": 42,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes in an election that could bring the far right into government",
+    "high": "Spain's snap election tests Sanchez as far right eyes power for the first time since Franco"
+   },
+   "teaser": {
+    "low": "Spain is voting today, and the far right could share power for the first time in decades.",
+    "high": "A hung parliament and a resurgent far right could end eight years of Socialist rule in Madrid."
+   },
+   "why": "People disagree about whether immigration is helping or hurting Spain, and about whether the far right entering government would be a danger to rights won since the end of dictatorship.",
+   "exam": "To what extent should governments limit immigration in response to public pressure, even when the economic evidence suggests immigration is beneficial?",
+   "hook": {
+    "low": "Would you ever vote for a far-right party? Why or why not?",
+    "high": "When economic growth clearly benefits a country, why might ordinary people still feel they are worse off?"
+   },
+   "text": {
+    "a2": "Spain held a general election on Sunday. The Socialist Prime Minister, Pedro Sanchez, wanted to win enough seats to govern alone. He has led the country since 2018, but always with a small and fragile majority.\n\nThe main right-wing party, the Popular Party, was expected to win the most seats. It may need the support of the far-right party Vox to form a government. That would be the first time the far right has shared power in Spain since the dictatorship that ended in 1975.",
+    "b1": "Spain voted on Sunday in a snap election that Prime Minister Pedro Sanchez called after parliament blocked his plans to deal with a housing crisis. Sanchez has governed since 2018 but never with a solid majority. He was hoping enough left-wing and undecided voters would turn out to keep him in power.\n\nPolls placed the right-wing Popular Party ahead, though not by enough to govern alone. Its most likely partner would be Vox, an anti-immigration far-right party that could roughly double its number of seats. A coalition of the PP and Vox would be unprecedented in modern Spain. Sanchez warned it would roll back social rights, particularly for women. His opponents accused him of running a campaign based on fear rather than on his record.",
+    "b2": "Spain went to the polls on Sunday in an election Prime Minister Pedro Sanchez called early after parliament rejected his emergency housing decrees in October. Sanchez, who has led fragile minority governments since 2018, was hoping for a late surge of progressive voters to give left-wing parties a combined majority in the 350-seat parliament.\n\nPolls consistently showed the right-wing Popular Party finishing first, led by Alberto Nunez Feijoo. Because neither side was expected to win a majority on its own, Feijoo would likely need the support of Vox, the anti-immigration far-right party, to enter government. Such a coalition would have no precedent in Spain's democratic era, which only began after General Franco's dictatorship ended in 1975. Sanchez argued a PP-Vox government would reverse gains in social rights and undo efforts to formally recognise victims of the Franco era. His opponents pointed to corruption scandals, two deadly high-speed train crashes, and a surge in migrant arrivals as evidence that his government had failed.",
+    "c1": "Spain held a snap general election on Sunday after Prime Minister Pedro Sanchez lost a parliamentary vote on housing measures he considered urgent and chose to go to the country rather than limp on. It was a high-stakes gamble: polls had consistently placed his Socialist party behind the right-wing Popular Party, and Sanchez was relying on a late mobilisation of progressive and undecided voters to prevent the left losing power for the first time in eight years.\n\nThe deeper question hanging over the vote was whether the far-right, anti-immigration party Vox would enter a coalition government with the PP — something without precedent since the transition to democracy that followed Franco's dictatorship. Sanchez framed a PP-Vox alliance as an existential threat to rights Spaniards had come to take for granted, particularly for women and for victims of the Franco era seeking official recognition. His opponents dismissed this as scaremongering, pointing instead to corruption scandals, two rail disasters that killed 115 people, and persistent public frustration over housing costs and rising prices. That frustration was a recurring theme among voters, even those who acknowledged that Spain's economy had grown faster than most of its European neighbours. The gap between headline economic figures and lived experience had become one of Sanchez's most difficult problems to explain away."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a time when people vote to choose their government",
+      "ex": "There is a general election every four years.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties formed a coalition after neither won enough seats.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number",
+      "ex": "The party needed a majority to pass the law.",
+      "forms": [
+       "majority",
+       "majorities"
+      ]
+     },
+     {
+      "w": "housing crisis",
+      "pos": "noun phrase",
+      "def": "a situation where homes are too expensive or too few for people who need them",
+      "ex": "Young people are struggling to buy homes because of the housing crisis.",
+      "forms": [
+       "housing crisis"
+      ]
+     },
+     {
+      "w": "far right",
+      "pos": "noun phrase",
+      "def": "a political position that is very conservative and often anti-immigration",
+      "ex": "The far right did well in several European elections last year.",
+      "forms": [
+       "far right",
+       "far-right"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "Parliament voted against the new tax.",
+      "forms": [
+       "parliament"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unprecedented",
+      "pos": "adjective",
+      "def": "never having happened before",
+      "ex": "The two countries signed an unprecedented peace agreement.",
+      "forms": [
+       "unprecedented"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to fail",
+      "ex": "The ceasefire remained fragile after the talks.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "mobilisation",
+      "pos": "noun",
+      "def": "the act of organising people to take action",
+      "ex": "The campaign depended on the mobilisation of young voters.",
+      "forms": [
+       "mobilisation"
+      ]
+     },
+     {
+      "w": "regression",
+      "pos": "noun",
+      "def": "a return to an earlier and usually worse condition",
+      "ex": "Critics warned the policy would mean a regression in workers' rights.",
+      "forms": [
+       "regression"
+      ]
+     },
+     {
+      "w": "polarised",
+      "pos": "adjective",
+      "def": "divided into two completely opposing groups with no middle ground",
+      "ex": "Public debate has become deeply polarised on the issue.",
+      "forms": [
+       "polarised"
+      ]
+     },
+     {
+      "w": "ammunition",
+      "pos": "noun",
+      "def": "facts or events used to attack an opponent",
+      "ex": "The scandal gave his rivals fresh ammunition ahead of the vote.",
+      "forms": [
+       "ammunition"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period of time someone holds an official position",
+      "ex": "Her tenure as prime minister lasted just over two years.",
+      "forms": [
+       "tenure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Pedro Sanchez call an early election?",
+     "Is housing expensive or hard to find where you live? How do people feel about it?",
+     "Do you think it is dangerous when a far-right party enters government? Why?"
+    ],
+    "high": [
+     "The article says Spain's economy has grown faster than most of its neighbours, yet many voters are still unhappy. What does this suggest about the relationship between economic statistics and people's real lives?",
+     "Has your country ever had a moment when politics felt extremely polarised, as the article describes in Spain? What caused it?",
+     "When a democratically elected far-right party enters government, should other parties refuse to work with them, or is that undemocratic? Explain your view."
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Aol",
+     "headline": "Polls open in election that could see Spain's far right enter government",
+     "url": "https://www.aol.co.uk/articles/spain-votes-election-could-see-061436000.html",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you talk about politics with your family or friends?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a strong opinion about something happening in your community or country.",
+     "points": [
+      "What the issue was and why it mattered to you",
+      "When you became aware of it and how you found out",
+      "Who you discussed it with"
+     ],
+     "explain": "and explain why you felt it was important for ordinary people to pay attention to it."
+    },
+    "p3": [
+     "Why do you think some people lose trust in their government over time?",
+     "How important is it for a country to have a strong opposition party in parliament?",
+     "Some people say that when a country has had a dictatorship in the past, its democracy is more fragile than others. Do you agree?",
+     "To what extent should governments be able to limit individual freedoms in order to maintain social stability?"
+    ]
+   }
+  },
+  {
+   "id": "spain-snap-election-system",
+   "order": 43,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes again — its seventh election since 2011",
+    "high": "Spain's cycle of snap elections: how the system keeps breaking down"
+   },
+   "teaser": {
+    "low": "Spain is holding another early election. Why does this keep happening?",
+    "high": "A constitution built for stability has produced fifteen years of political deadlock."
+   },
+   "why": "Whether proportional representation makes democracy fairer or just makes it ungovernable.",
+   "exam": "To what extent does a proportional electoral system serve the interests of voters compared with a first-past-the-post system?",
+   "hook": {
+    "low": "Has your country ever had an election nobody wanted?",
+    "high": "When governments keep collapsing, is the system broken or is democracy working as it should?"
+   },
+   "text": {
+    "a2": "Spain held a general election on 29 November 2026. It was the seventh election the country has had since 2011. Prime Minister Pedro Sanchez called the early vote after he dissolved Parliament in October.\n\nSpain is a democracy with a parliament of 350 members. When no party wins enough seats, the parties must work together to form a government. If they cannot agree, the country holds a new election. This has happened many times in recent years.",
+    "b1": "Spain voted in a snap general election on 29 November 2026 — its seventh election since 2011. Prime Minister Pedro Sanchez, leader of the centre-left Socialist party, dissolved Parliament in October, bringing forward a vote that had been due in May 2027.\n\nSpain uses a proportional system, so seats in the 350-member Congress are shared out between parties according to how many votes each one receives. This means no single party usually wins a majority on its own. Smaller regional parties, particularly from Catalonia and the Basque Country, can hold real power by supporting — or refusing to support — a government. When no coalition can be agreed within 60 days, the constitution requires a fresh election.",
+    "b2": "On 29 November 2026, Spanish voters went to the polls for the seventh time since 2011. Prime Minister Pedro Sanchez dissolved Parliament in October, cutting short a term that was not due to end until May 2027. His outgoing government was a minority coalition between his own centre-left Socialist party and the smaller Sumar alliance, kept alive by the backing of regional parties.\n\nSpain's electoral system distributes seats province by province using a formula that tends to give regional parties — particularly those from Catalonia and the Basque Country — a level of influence that far exceeds their share of the national vote. Finishing first in an election does not guarantee power. In 2023 the conservative People's Party won the most seats but could not build a majority, and Sanchez assembled a fragile coalition instead. When no candidate can win a confidence vote within 60 days, the constitution forces a new election, which explains why repeat elections have become a defining feature of Spanish political life.",
+    "c1": "On 29 November 2026, Spain held its seventh general election since 2011 — a frequency that points to a structural tension at the heart of its democracy. Prime Minister Pedro Sanchez, whose centre-left Socialist party had governed in a minority coalition with Sumar and a shifting group of regional allies, dissolved Parliament in October rather than wait for a scheduled vote in May 2027.\n\nThe root of the instability lies in how seats are allocated. Spain's proportional system distributes the 350 seats in the Congress of Deputies province by province, a design that reliably fragments the chamber and magnifies the leverage of Catalan and Basque regional parties well beyond their national vote share. Neither of the two historically dominant parties — the Socialists and the conservative People's Party — can form a majority without assembling a coalition that often requires concessions to parties with conflicting national interests. When the 2023 election produced a hung parliament, the People's Party, which had won the most seats, was unable to govern; Sanchez instead stitched together an unlikely alliance to remain in office. Under Article 99 of the constitution, if no candidate survives a confidence vote within 60 days of the initial failure, the King dissolves both houses and a fresh election is called automatically. The system was designed to prevent the return of authoritarian rule, but its insistence on broad consensus has made stable majority government almost impossible to achieve."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "snap",
+      "pos": "adjective",
+      "def": "happening suddenly and earlier than planned",
+      "ex": "The prime minister called a snap election to catch his opponents off guard.",
+      "forms": [
+       "snap"
+      ]
+     },
+     {
+      "w": "dissolve",
+      "pos": "verb",
+      "def": "officially bring a parliament to an end before its time",
+      "ex": "The president decided to dissolve parliament after losing a key vote.",
+      "forms": [
+       "dissolved"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "The two parties formed a coalition because neither had enough seats alone.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number of votes or seats",
+      "ex": "A party needs a majority to pass laws without help from others.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "constituency",
+      "pos": "noun",
+      "def": "an area of a country that elects one or more members to parliament",
+      "ex": "Each constituency sends its results to the capital to be counted.",
+      "forms": [
+       "constituencies"
+      ]
+     },
+     {
+      "w": "proportional",
+      "pos": "adjective",
+      "def": "shared out according to size or number, so bigger groups get more",
+      "ex": "The seats were divided in a proportional way, so small parties also won some.",
+      "forms": [
+       "proportional"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "investiture",
+      "pos": "noun",
+      "def": "a formal vote in a parliament to approve a new head of government",
+      "ex": "The candidate lost the investiture vote and had to give up his bid to lead.",
+      "forms": [
+       "investiture"
+      ]
+     },
+     {
+      "w": "hung parliament",
+      "pos": "noun phrase",
+      "def": "a parliament in which no single party has a majority",
+      "ex": "After the hung parliament, weeks of difficult talks began.",
+      "forms": [
+       "hung parliament"
+      ]
+     },
+     {
+      "w": "abstention",
+      "pos": "noun",
+      "def": "the act of choosing not to vote for or against something",
+      "ex": "Several members chose abstention rather than vote against their own party.",
+      "forms": [
+       "abstentions"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation because others need something from you",
+      "ex": "Small regional parties used their leverage to win major policy concessions.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "allocate",
+      "pos": "verb",
+      "def": "officially give something, such as seats or money, to a particular group",
+      "ex": "The formula is used to allocate seats fairly between parties.",
+      "forms": [
+       "allocated"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "Building a stable coalition proved impossible after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to collapse",
+      "ex": "The fragile government survived only because no party wanted another election.",
+      "forms": [
+       "fragile"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened in Spain on 29 November 2026?",
+     "Does your country ever have early elections? What causes them?",
+     "Do you think it is a problem if a country has many elections in a short time? Why?"
+    ],
+    "high": [
+     "Why does winning the most seats in a Spanish election not mean a party can form the government?",
+     "Has your country ever had a period of political instability like this? How did people react?",
+     "Is a system that forces broad agreement between parties better or worse for ordinary voters than one that gives full power to a single winner?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indianexpress",
+     "headline": "Spain’s snap election: Why the nation is holding 7th general election since 2011",
+     "url": "https://indianexpress.com/article/explained/explained-global/spain-snap-general-election-2026-parliament-pedro-sanchez-10983488/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think most people around you are interested in politics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make a difficult choice or decision",
+     "points": [
+      "What the choice or decision was about",
+      "When and where this happened",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain why the decision felt difficult and what you finally decided to do"
+    },
+    "p3": [
+     "Why do you think some people choose not to vote in elections?",
+     "Do you think it is better for a country to be governed by one strong party or by several parties working together? Why?",
+     "Some people say that when governments change very often, it is hard for a country to make real progress. Do you agree?",
+     "Should ordinary citizens have more direct say in government decisions, for example through referendums? What are the advantages and disadvantages of that?"
+    ]
+   }
+  },
+  {
+   "id": "spain-bellwether-europe",
+   "order": 44,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain votes – and the world is watching",
+    "high": "Spain's election: a test case for the European left"
+   },
+   "teaser": {
+    "low": "Spain's election could change the direction of politics across Europe.",
+    "high": "If the left loses Spain, the last major socialist government in the EU falls."
+   },
+   "why": "Whether left-wing governments can deliver enough for ordinary people before the far right takes over.",
+   "exam": "To what extent do election results in one country shape political choices in others?",
+   "hook": {
+    "low": "Does one country's election affect your country?",
+    "high": "How much should voters in one country care about the political direction of their neighbours?"
+   },
+   "text": {
+    "a2": "Spain held a national election in November 2026. The prime minister, Pedro Sánchez, led a left-wing government. He raised the minimum wage and made some train journeys free. Many people in Europe and around the world watched this election closely.\n\nMost polls said Sánchez would lose. The right-wing People's Party and the far-right Vox party were expected to win. If they did, it would be the first time a far-right party had been in government in Spain since the country became a democracy.",
+    "b1": "Spain's prime minister Pedro Sánchez built a reputation as one of the last left-wing leaders in Europe. His government raised the minimum wage by 75%, made some train journeys free, and invested heavily in renewable energy. He also took strong positions on Gaza and on immigration, arguing that an open country would be richer than a closed one.\n\nMost polls ahead of the election suggested Sánchez would be replaced by a coalition of the right-wing People's Party and the far-right Vox. For many observers across Europe, this was about more than Spain. Spain was described as proof that a progressive path was still possible. Losing it, they said, would push the whole of Europe further to the right.",
+    "b2": "For years, Pedro Sánchez positioned himself as a counterweight to the global rise of the far right. His government raised the minimum wage by 75%, expanded free train travel, and pushed forward renewable energy. He rejected calls to increase military spending to 5% of GDP, openly opposed the war in Iran, and was the first senior European leader to accuse Israel of genocide in Gaza. On immigration, he argued that openness meant prosperity.\n\nPolls ahead of the election pointed to a coalition of the conservative People's Party and the far-right Vox replacing him. For the European left, the stakes were high. Spain was described as the last major EU country under socialist leadership. A Vox entry into government would also be historically significant: the first far-right party in a Spanish government since the death of Franco. Critics pointed to soaring housing costs as the government's main weakness — a failure that had driven hundreds of thousands of Spaniards onto the streets.",
+    "c1": "Pedro Sánchez had spent years projecting himself as evidence that left-wing politics could still win. His government raised the minimum wage by 75%, rolled out free rail travel, and built up renewable energy capacity — all while maintaining economic growth. He rejected NATO's 5% defence spending target, broke with European consensus by accusing Israel of genocide in Gaza, and championed a regularisation programme for undocumented migrants already living in Spain. By the time of the election, he was widely seen as an outlier: the rest of Europe had shifted considerably to the right.\n\nThe polls suggested he would lose to a coalition of the People's Party and the far-right Vox — the first time a far-right party would have entered government since Spain's return to democracy after Franco. For analysts watching from outside, the concern was that this would accelerate a broader trend, removing the EU's last major socialist government and reinforcing the drift towards the centre-right at the European level. The government's most damaging failure was housing: costs had risen sharply, sending hundreds of thousands into the streets and leaving many voters unconvinced that economic growth had improved their lives. As one political scientist put it, the social-democratic model had worked to a degree, but had been held back by deep inequality. Sánchez, he said, represented a last chance for social democracy in the west — and that chance appeared to be slipping away."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "the process of choosing leaders by voting",
+      "ex": "Spain held a national election in November.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "minimum wage",
+      "pos": "noun",
+      "def": "the lowest amount a worker can legally be paid",
+      "ex": "The government raised the minimum wage.",
+      "forms": [
+       "minimum wage"
+      ]
+     },
+     {
+      "w": "government",
+      "pos": "noun",
+      "def": "the group of people who run a country",
+      "ex": "The left-wing government lost the election.",
+      "forms": [
+       "government"
+      ]
+     },
+     {
+      "w": "democracy",
+      "pos": "noun",
+      "def": "a system where people choose their leaders by voting",
+      "ex": "Spain became a democracy after Franco died.",
+      "forms": [
+       "democracy"
+      ]
+     },
+     {
+      "w": "far-right",
+      "pos": "adjective",
+      "def": "describing very conservative political views, often nationalist",
+      "ex": "A far-right party was expected to join the government.",
+      "forms": [
+       "far-right"
+      ]
+     },
+     {
+      "w": "renewable energy",
+      "pos": "noun",
+      "def": "power from sources that do not run out, such as wind or sun",
+      "ex": "Spain invested heavily in renewable energy.",
+      "forms": [
+       "renewable energy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "counterweight",
+      "pos": "noun",
+      "def": "a force that balances or opposes another",
+      "ex": "Sánchez saw himself as a counterweight to the global far right.",
+      "forms": [
+       "counterweight"
+      ]
+     },
+     {
+      "w": "outlier",
+      "pos": "noun",
+      "def": "a person or thing that is very different from others in a group",
+      "ex": "His positions on immigration made him an outlier in Europe.",
+      "forms": [
+       "outlier"
+      ]
+     },
+     {
+      "w": "regularisation",
+      "pos": "noun",
+      "def": "the process of making something officially legal or accepted",
+      "ex": "He announced a regularisation programme for undocumented migrants.",
+      "forms": [
+       "regularisation"
+      ]
+     },
+     {
+      "w": "consensus",
+      "pos": "noun",
+      "def": "a general agreement among a group",
+      "ex": "He broke with European consensus on Gaza.",
+      "forms": [
+       "consensus"
+      ]
+     },
+     {
+      "w": "accelerate",
+      "pos": "verb",
+      "def": "to make something happen faster",
+      "ex": "A Sánchez defeat would accelerate the shift to the right.",
+      "forms": [
+       "accelerate",
+       "accelerating"
+      ]
+     },
+     {
+      "w": "inequality",
+      "pos": "noun",
+      "def": "an unfair situation where some people have much more than others",
+      "ex": "Deep inequality held back the benefits of growth.",
+      "forms": [
+       "inequality"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "A coalition of the PP and Vox was expected to win.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Sánchez's government do to help workers and travellers?",
+     "Is the minimum wage rising in your country? Do you think that is a good thing?",
+     "Should one country's election affect how other countries think about their politics?"
+    ],
+    "high": [
+     "Why do the article's sources suggest that a Sánchez defeat would matter beyond Spain's borders?",
+     "Have you ever changed your opinion about a political issue because of something that happened in another country?",
+     "Is it possible for a left-wing government to satisfy both progressive voters and those worried about housing costs and immigration?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+     "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "spain-consequential-election",
+   "order": 45,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "spanish elections",
+   "title": {
+    "low": "Spain holds its most important election in many years",
+    "high": "Spain votes in its most consequential election since the return of democracy"
+   },
+   "teaser": {
+    "low": "Nearly 39 million Spaniards vote as two very different sides fight for power.",
+    "high": "A bitterly divided Spain heads to the polls with turnout not seen since the end of dictatorship."
+   },
+   "why": "Whether a far-right party should be allowed to enter government through democratic means — and what that means for a country's history.",
+   "exam": "To what extent should voters be concerned when political parties publicly question the fairness of an election before the result is known?",
+   "hook": {
+    "low": "Have you ever felt that one election could change everything?",
+    "high": "Do you think it is ever right for politicians to tell voters the electoral system cannot be trusted?"
+   },
+   "text": {
+    "a2": "Nearly 39 million people in Spain voted on Sunday. Many people watched the election debates on TV and followed the news online. Experts thought that up to 80% of voters might vote — a level not seen for over 40 years.\n\nThere were two main sides. On the left was Prime Minister Pedro Sánchez. On the right was Alberto Núñez Feijóo and his party, the PP. A far-right party called Vox also supported the right. Many people felt this election was more important than any other in their lifetime.",
+    "b1": "Nearly 39 million Spaniards voted on Sunday in an election that attracted unusually high public attention. Large audiences watched TV debates, and party leaders even visited popular YouTubers to reach younger voters. Experts believed turnout could reach 80% — a level not seen since the 1970s, when Spain returned to democracy after the dictatorship of Francisco Franco.\n\nTwo strongly opposed political blocs competed for power. On the left, Prime Minister Pedro Sánchez led the Socialists. On the right, Alberto Núñez Feijóo's Popular Party was expected to win, with support from the far-right party Vox. Many voters and politicians on both sides agreed this was no ordinary election. Around 70% of people surveyed said it was more important than any previous vote.",
+    "b2": "Nearly 39 million Spaniards voted on Sunday in an election that generated exceptional public interest. TV debates drew huge audiences, and party leaders made appearances with popular YouTubers in a fight to win voters online. Turnout was expected to reach as high as 80% — levels not seen since Spain's return to democracy following Francisco Franco's dictatorship in the 1970s.\n\nTwo deeply opposed blocs competed for power. On the left stood Prime Minister Pedro Sánchez and his Socialist party. On the right, Alberto Núñez Feijóo's Popular Party was widely forecast to win, backed by the far-right party Vox. The left argued that a Vox role in government — the first time a party associated with aspects of the Franco era could return to power — made the election unlike any other. Meanwhile, Vox and the PP both raised doubts about the fairness of the vote before results were even counted, a tactic seen in far-right movements in other countries. Nearly one in three people surveyed said they did not fully trust the electoral process.",
+    "c1": "Nearly 39 million Spaniards voted on Sunday in an election widely described as the most consequential since the country's return to democracy. Public engagement was striking: television debates drew record audiences, party leaders courted popular YouTubers, and social media was flooded with campaign content. Turnout was forecast to reach as high as 80%, a level last seen during Spain's democratic transition following the end of Francisco Franco's dictatorship in the 1970s.\n\nThe contest laid bare a country divided into two irreconcilable blocs. The right, led by Alberto Núñez Feijóo's Popular Party and backed by the far-right Vox, entered the vote with a clear polling lead after more than eight years in opposition. The left, led by Prime Minister Pedro Sánchez, argued that what made the election genuinely historic was the prospect of a party that had defended aspects of the Franco era re-entering government for the first time since the dictatorship's end. The campaign was not without darker elements. Both Vox and the PP raised questions about the integrity of the vote before a single ballot was counted, following a pattern well established among far-right movements elsewhere. Nearly one in three survey respondents said they did not fully trust the fairness of the process — a figure that pointed to something harder to repair than any single election result."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vote",
+      "pos": "verb",
+      "def": "to make an official choice in an election",
+      "ex": "Millions of people voted on Sunday.",
+      "forms": [
+       "voted",
+       "vote"
+      ]
+     },
+     {
+      "w": "turnout",
+      "pos": "noun",
+      "def": "the number of people who go to vote",
+      "ex": "Experts expected a high turnout.",
+      "forms": [
+       "turnout"
+      ]
+     },
+     {
+      "w": "debate",
+      "pos": "noun",
+      "def": "a formal discussion between people with different views",
+      "ex": "The candidates took part in a TV debate.",
+      "forms": [
+       "debate",
+       "debates"
+      ]
+     },
+     {
+      "w": "dictatorship",
+      "pos": "noun",
+      "def": "a system where one leader has total control and people have no real choice",
+      "ex": "Spain lived under a dictatorship for nearly 40 years.",
+      "forms": [
+       "dictatorship"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of people or parties that work together",
+      "ex": "Two political blocs competed for power.",
+      "forms": [
+       "blocs",
+       "bloc"
+      ]
+     },
+     {
+      "w": "survey",
+      "pos": "noun",
+      "def": "a set of questions asked to find out what people think",
+      "ex": "A survey found that 70% felt the election was important.",
+      "forms": [
+       "survey",
+       "surveyed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "consequential",
+      "pos": "adjective",
+      "def": "having important and lasting effects",
+      "ex": "The vote was described as the most consequential in decades.",
+      "forms": [
+       "consequential"
+      ]
+     },
+     {
+      "w": "irreconcilable",
+      "pos": "adjective",
+      "def": "so different that agreement is impossible",
+      "ex": "The two sides held irreconcilable views on the future of Spain.",
+      "forms": [
+       "irreconcilable"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the quality of being honest and fair, without corruption",
+      "ex": "Several parties questioned the integrity of the electoral process.",
+      "forms": [
+       "integrity"
+      ]
+     },
+     {
+      "w": "forecast",
+      "pos": "verb/noun",
+      "def": "a statement about what is expected to happen",
+      "ex": "Polling forecasts pointed to a right-wing majority.",
+      "forms": [
+       "forecast",
+       "forecasts"
+      ]
+     },
+     {
+      "w": "indispensable",
+      "pos": "adjective",
+      "def": "too important to be left out",
+      "ex": "Vox would be an indispensable partner in any right-wing coalition.",
+      "forms": [
+       "indispensable"
+      ]
+     },
+     {
+      "w": "mobilization",
+      "pos": "noun",
+      "def": "the act of organising a large number of people to take action",
+      "ex": "High voter mobilization made the result harder to predict.",
+      "forms": [
+       "mobilization"
+      ]
+     },
+     {
+      "w": "traction",
+      "pos": "noun",
+      "def": "the process of an idea being accepted or believed more widely",
+      "ex": "The claim about electoral fraud appeared to gain traction with some voters.",
+      "forms": [
+       "traction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people were called to vote in Spain?",
+     "Do elections in your country attract the same kind of public interest? Why or why not?",
+     "Do you think it matters whether people vote, or is it enough that the choice exists?"
+    ],
+    "high": [
+     "Why might a high turnout make an election result harder to predict, even when polls point clearly in one direction?",
+     "Have you ever lived through or witnessed an election that felt genuinely historic? What made it feel that way?",
+     "Is it ever acceptable for a political party to publicly question the fairness of an election before the votes are counted?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Elpais",
+     "headline": "Spain goes to the polls in its most consequential election in decades",
+     "url": "https://english.elpais.com/spain/2026-11-29/spain-goes-to-the-polls-in-its-most-consequential-election-in-decades.html",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election or would you like to when you are old enough?",
+     "Do you think it is important for young people to be interested in politics? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly about something happening in your country or community",
+     "points": [
+      "what the issue was",
+      "when you first became aware of it",
+      "who else around you felt the same way"
+     ],
+     "explain": "and explain why it mattered to you personally"
+    },
+    "p3": [
+     "Why do you think some elections attract much higher turnout than others?",
+     "How important is it for people to get political information from a variety of sources rather than just social media?",
+     "Some people argue that extreme political parties should not be allowed to take part in government even if they win votes fairly. What is your view?",
+     "Do you think democracy works better when voters are well-informed, or is simply having the right to vote enough? Can you explain your reasoning?"
+    ]
+   }
   }
  ],
  "follow": [
-  "SAP hack"
+  "SAP hack",
+  "spanish elections"
  ],
  "bigStories": [
   {
