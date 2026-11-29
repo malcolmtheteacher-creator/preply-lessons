@@ -9046,11 +9046,3513 @@ window.NEWS = {
      "Do you think democracy works better when voters are well-informed, or is simply having the right to vote enough? Can you explain your reasoning?"
     ]
    }
+  },
+  {
+   "id": "ni-resident-doctors-strike",
+   "order": 46,
+   "place": "Belfast, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 54.5973,
+   "lon": -5.9301,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "20 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Doctors in Northern Ireland go on strike over pay",
+    "high": "Northern Ireland doctors strike again as pay dispute deepens"
+   },
+   "teaser": {
+    "low": "Doctors stopped work for a day because they say their pay has gone down over the years.",
+    "high": "Northern Ireland's consultants and specialists walk out for the second time in a year, demanding full pay restoration."
+   },
+   "why": "Whether striking is the right thing to do when patients depend on doctors — and who is responsible for fixing the problem.",
+   "exam": "To what extent should essential workers such as doctors have the right to strike, and how should governments respond to such disputes?",
+   "hook": {
+    "low": "Have you ever been affected by a strike at work or in daily life?",
+    "high": "When public workers strike over pay, who do you think should bear the cost — the government, the profession, or the public?"
+   },
+   "text": {
+    "a2": "Doctors in Northern Ireland stopped work for one day because of a disagreement about pay. They say their pay has fallen over many years and they want the government to fix this. The British Medical Association (BMA) is speaking for the doctors.\n\nThis was the second time in a year that specialist and consultant doctors in the region went on strike. Doctors in England, Scotland, and Wales already received a pay rise this year, but doctors in Northern Ireland are still waiting for theirs.",
+    "b1": "Specialist and consultant doctors in Northern Ireland went on a 24-hour strike over a long-running disagreement about pay. The British Medical Association (BMA) says that doctors' pay has fallen in real terms over many years and is asking the Department of Health to commit to restoring it fully. Doctors in England, Scotland, and Wales have already received the pay rise recommended this year, but Northern Ireland doctors have not.\n\nThis was the second walkout by these doctors in 2026, after an earlier strike in June. The chairman of the BMA's consultants committee said doctors do not take strike action lightly, so a second strike in one year shows how serious the situation has become for them.",
+    "b2": "Specialist and consultant doctors in Northern Ireland staged a 24-hour strike over a dispute about pay, following a similar walkout by resident doctors the day before. The British Medical Association (BMA) in Northern Ireland says doctors' pay has been slowly eroded over the long term and is calling on the Department of Health to commit to restoring it in full.\n\nA key frustration is that doctors in England, Scotland, and Wales have already received the pay rise recommended this year by the independent Review Body on Doctors' and Dentists' Remuneration, while Northern Ireland doctors are still waiting. The consultants' committee chairman at BMA NI said doctors do not take this kind of action lightly, and the fact that they are striking for the second time in a year shows the depth of feeling among the profession.",
+    "c1": "Specialist and consultant doctors in Northern Ireland held a 24-hour strike over pay, the second such walkout within a year, coming a day after resident doctors took the same action. At the heart of the dispute is what the British Medical Association (BMA) in Northern Ireland describes as a prolonged erosion of doctors' real-terms pay, and the union is pressing the Department of Health for a formal commitment to work towards full restoration.\n\nAdding weight to their grievance is a disparity in how this year's pay award has been handled across the United Kingdom. The rise recommended by the independent Review Body on Doctors' and Dentists' Remuneration has already been implemented in England, Scotland, and Wales, yet Northern Ireland doctors remain without it. The chairman of BMA NI's consultants committee was careful to note that the profession does not take industrial action without serious deliberation, and that a second strike within twelve months reflects not impulsiveness but the degree to which doctors feel their concerns have been ignored. The situation raises broader questions about the devolved health system's ability — or willingness — to keep pace with pay decisions made elsewhere in the UK."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "strike",
+      "pos": "noun",
+      "def": "when workers refuse to work to show they are unhappy",
+      "ex": "The nurses went on strike to ask for better pay.",
+      "forms": [
+       "strike",
+       "on strike"
+      ]
+     },
+     {
+      "w": "pay",
+      "pos": "noun",
+      "def": "the money someone receives for their work",
+      "ex": "She felt her pay was not fair for the hours she worked.",
+      "forms": [
+       "pay"
+      ]
+     },
+     {
+      "w": "dispute",
+      "pos": "noun",
+      "def": "a serious disagreement, often between workers and employers",
+      "ex": "The dispute between the drivers and the company lasted for weeks.",
+      "forms": [
+       "dispute"
+      ]
+     },
+     {
+      "w": "restore",
+      "pos": "verb",
+      "def": "to bring something back to what it was before",
+      "ex": "The government promised to restore the funding that had been cut.",
+      "forms": [
+       "restoring"
+      ]
+     },
+     {
+      "w": "region",
+      "pos": "noun",
+      "def": "a part of a country",
+      "ex": "The storm affected the northern region of the country.",
+      "forms": [
+       "region"
+      ]
+     },
+     {
+      "w": "recommend",
+      "pos": "verb",
+      "def": "to officially say that something should happen or be done",
+      "ex": "The committee recommended a pay rise for all staff.",
+      "forms": [
+       "recommended"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "erosion",
+      "pos": "noun",
+      "def": "a slow reduction or wearing away of something over time",
+      "ex": "Years of budget cuts led to the erosion of public services.",
+      "forms": [
+       "erosion"
+      ]
+     },
+     {
+      "w": "restoration",
+      "pos": "noun",
+      "def": "the act of returning something to its original level or condition",
+      "ex": "The union demanded the full restoration of wages lost over the past decade.",
+      "forms": [
+       "restoration"
+      ]
+     },
+     {
+      "w": "disparity",
+      "pos": "noun",
+      "def": "a noticeable difference between two things, especially an unfair one",
+      "ex": "There is a growing disparity in pay between the two groups.",
+      "forms": [
+       "disparity"
+      ]
+     },
+     {
+      "w": "devolved",
+      "pos": "adjective",
+      "def": "describes power or responsibility that has been transferred from a central government to a regional one",
+      "ex": "Health policy in Northern Ireland is a devolved matter.",
+      "forms": [
+       "devolved"
+      ]
+     },
+     {
+      "w": "industrial action",
+      "pos": "noun phrase",
+      "def": "collective action by workers, such as a strike, to put pressure on an employer",
+      "ex": "The workers voted in favour of industrial action after talks failed.",
+      "forms": [
+       "industrial action"
+      ]
+     },
+     {
+      "w": "deliberation",
+      "pos": "noun",
+      "def": "careful thought and discussion before making a decision",
+      "ex": "After long deliberation, the committee chose not to act.",
+      "forms": [
+       "deliberation"
+      ]
+     },
+     {
+      "w": "grievance",
+      "pos": "noun",
+      "def": "a feeling that something is unfair, or a formal complaint about it",
+      "ex": "The union submitted a formal grievance on behalf of its members.",
+      "forms": [
+       "grievance"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why are doctors in Northern Ireland angry about pay?",
+     "Do workers in your country ever go on strike? What usually happens?",
+     "Do you think going on strike is a good way to solve a problem at work?"
+    ],
+    "high": [
+     "What does the fact that this is a second strike in one year suggest about how the doctors feel their earlier action was received?",
+     "Have you ever worked in a situation where you felt your pay was unfair compared to colleagues doing the same job elsewhere?",
+     "Is it ever right for doctors or other essential workers to strike, even if patients are affected?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Lovebelfast",
+     "headline": "Resident doctors’ 24-hour strike across Northern Ireland: what patients need to know",
+     "url": "https://lovebelfast.co.uk/resident-doctors-strike-northern-ireland-november-2026/",
+     "date": "2026-11-20"
+    },
+    {
+     "outlet": "Doctors",
+     "headline": "Consultant doctors in Northern Ireland stage 24-hour strike",
+     "url": "https://www.doctors.net.uk/news/consultant-doctors-in-northern-ireland-stage-24-hour-strike",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "nhs-cancer-treatment-target-miss",
+   "order": 47,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "14 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "NHS cancer patients in England and Scotland are waiting too long for treatment",
+    "high": "NHS cancer treatment targets on course to fail by thousands of patients"
+   },
+   "teaser": {
+    "low": "Many cancer patients in England and Scotland are not getting treatment fast enough.",
+    "high": "With over 9,000 patients behind target, experts blame a failure of leadership and chronic staff shortages."
+   },
+   "why": "Who is responsible when a health system repeatedly misses its own targets — politicians, managers, or the system itself?",
+   "exam": "To what extent should governments be held directly accountable when national health targets are not met?",
+   "hook": {
+    "low": "Have you ever had to wait a long time for medical treatment?",
+    "high": "When a health service consistently fails its own targets, who do you think should be held responsible?"
+   },
+   "text": {
+    "a2": "In England, the NHS has a target to start treating cancer patients within 62 days of their doctor sending an urgent referral. The government wants 80% of patients to get treatment on time by March 2027. But in September, only 70.7% of patients started treatment within that time. Experts say the NHS needs to treat around 2,850 more patients every month to reach the target. They warn it will not happen.\n\nDoctors say there are not enough staff or equipment to treat everyone quickly. The problem is worse for some cancer types. Patients with lung, bowel, and head and neck cancers wait longer than those with breast cancer. In Scotland, only 67% of cancer patients in one region started treatment on time — far below the national target of 95%.",
+    "b1": "The NHS in England has set a target to treat 80% of cancer patients within 62 days of an urgent referral by March 2027. But with just over 100 days to go, only 70.7% of patients started treatment on time in September — and the number is falling. Analysis of official figures shows that around 2,850 more patients per month would need to be treated on time to hit the target. Experts say this will not happen.\n\nDoctors and health researchers blame a lack of staff, equipment, and clear leadership. Some cancer types are worse than others: barely half of head and neck cancer patients were treated within the 62-day window. The situation varies by region too, with the Midlands performing worst. In Scotland, NHS Highland is also missing its own target — currently treating only 67% of patients on time, against a national standard of 95%. Prostate and bowel cancer patients there face the longest waits.",
+    "b2": "The NHS in England is on course to miss its target of treating 80% of cancer patients within 62 days of an urgent referral by March 2027. In September, only 70.7% of patients started treatment on time — a fall from 71.9% the previous month. Analysis of official data shows that around 2,850 additional patients per month would need to be treated on time to close the gap, leaving a cumulative shortfall of roughly 9,500 patients.\n\nSpecialists point to chronic staff shortages, hiring freezes, and a lack of clear accountability as the core problems. Outcomes differ sharply by cancer type: over two-thirds of breast and prostate cancer patients were treated within the window, while fewer than 57% of head and neck cancer patients were. Regional gaps are also wide — London reached 77.3% while the Midlands managed only 66.6%. In Scotland, NHS Highland is treating just 67% of urgent cancer referrals within 62 days, well below Scotland's 95% standard. Prostate and bowel cancer patients there face the greatest delays, though the board reports some improvement in breast cancer treatment times.",
+    "c1": "The NHS in England is on course to miss its own interim target of treating 80% of cancer patients within 62 days of an urgent referral by March 2027. With just over 100 days remaining, September figures show only 70.7% of patients starting treatment on time — a deterioration from August's 71.9%. Analysis of official data, carried out by the charity Radiotherapy UK, found that roughly 2,850 additional patients per month would need to be treated on time to meet the target, leaving a cumulative shortfall approaching 9,500 patients. Experts attribute the failure to chronic shortages of clinical radiologists and oncologists, NHS hiring freezes that have reportedly doubled in the past year, and a broader absence of leadership and accountability at system level.\n\nThe picture is not uniform. Breast and prostate cancer patients fare better than those with lung, gynaecological, or head and neck cancers, of whom only around 57% start treatment within the window. Regional disparities are equally stark: London reaches 77.3% while the Midlands sits at 66.6%. In Scotland, NHS Highland is treating just 67% of urgent referrals within 62 days — far short of Scotland's 95% standard — with prostate and bowel cancer patients most affected, though breast cancer services show signs of recovery. Clinicians argue that earlier diagnosis alone will not improve survival if treatment capacity cannot keep pace; diagnosing patients faster, as one specialist put it, risks simply moving the bottleneck further down the pathway. The government points to incremental progress and promises a national cancer plan, but researchers warn that without structural change, the targets will continue to be missed for years."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "referral",
+      "pos": "noun",
+      "def": "when a doctor sends a patient to a specialist or for urgent care",
+      "ex": "Her GP sent her an urgent referral to the hospital cancer team.",
+      "forms": [
+       "referral",
+       "referrals"
+      ]
+     },
+     {
+      "w": "target",
+      "pos": "noun",
+      "def": "a number or result that someone is trying to reach",
+      "ex": "The government set a target of 80% of patients treated within 62 days.",
+      "forms": [
+       "target",
+       "targets"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "medical care given to someone who is ill",
+      "ex": "He started cancer treatment two months after his diagnosis.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "shortfall",
+      "pos": "noun",
+      "def": "the amount by which something falls below what is needed",
+      "ex": "There is a monthly shortfall of nearly 3,000 patients.",
+      "forms": [
+       "shortfall"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the ability to do or produce a certain amount",
+      "ex": "The hospital does not have enough capacity to treat everyone quickly.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "urgent",
+      "pos": "adjective",
+      "def": "needing to be dealt with very soon",
+      "ex": "Doctors send an urgent referral when they think a patient may have cancer.",
+      "forms": [
+       "urgent"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "cumulative",
+      "pos": "adjective",
+      "def": "growing larger each time something is added",
+      "ex": "The cumulative shortfall now stands at nearly 9,500 patients.",
+      "forms": [
+       "cumulative"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them",
+      "ex": "Experts say a lack of accountability is allowing the problem to continue.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "trajectory",
+      "pos": "noun",
+      "def": "the direction in which something is developing over time",
+      "ex": "The improvement trajectory has been rated as delayed.",
+      "forms": [
+       "trajectory"
+      ]
+     },
+     {
+      "w": "disparity",
+      "pos": "noun",
+      "def": "a noticeable and often unfair difference between two things",
+      "ex": "There are sharp disparities between cancer types in treatment waiting times.",
+      "forms": [
+       "disparities"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "relating to a whole system rather than one part of it",
+      "ex": "The failures are systemic, not limited to any single hospital.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "bottleneck",
+      "pos": "noun",
+      "def": "a point in a process where progress slows because of limited capacity",
+      "ex": "Faster diagnosis without more treatment beds simply shifts the bottleneck.",
+      "forms": [
+       "bottleneck"
+      ]
+     },
+     {
+      "w": "oncologist",
+      "pos": "noun",
+      "def": "a doctor who specialises in diagnosing and treating cancer",
+      "ex": "A consultant oncologist warned that hiring freezes were putting patients at risk.",
+      "forms": [
+       "oncologist",
+       "oncologists"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What percentage of cancer patients in England started treatment on time in September?",
+     "In your country, do patients usually wait a long time to see a specialist doctor?",
+     "Do you think governments should be fined or punished when health services miss their own targets?"
+    ],
+    "high": [
+     "What does the article suggest happens when diagnostic capacity improves but treatment capacity does not?",
+     "Have you or someone you know ever been affected by long waiting times in a health system?",
+     "Is it fair to blame political leadership for failures in a health service, or are these problems too complex for any government to solve quickly?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "NHS England on track to miss key cancer treatment target by 10,000 patients",
+     "url": "https://www.theguardian.com/society/2026/nov/14/nhs-england-62-day-cancer-treatment-target-by-10000-patients",
+     "date": "2026-11-14"
+    },
+    {
+     "outlet": "Johnogroat-journal",
+     "headline": "Scottish target of 62 day cancer treatment target ‘continues to be missed’ by NHS Highland",
+     "url": "https://www.johnogroat-journal.co.uk/news/nhs-highland-cancer-treatment-target-continues-to-be-missed-450868/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "ai-breast-screening-trial",
+   "order": 48,
+   "place": "Cambridge, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 52.2053,
+   "lon": 0.1218,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "22 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "NHS uses AI to look for breast cancer earlier",
+    "high": "NHS launches world's largest AI mammogram trial"
+   },
+   "teaser": {
+    "low": "Nearly 700,000 women will join a trial to see if AI can find breast cancer sooner.",
+    "high": "A £10m trial will test whether AI can safely replace one of two specialists reading every mammogram."
+   },
+   "why": "Whether AI should take over part of a doctor's job in life-or-death diagnoses is a question with no easy answer.",
+   "exam": "To what extent should medical decisions be left to artificial intelligence rather than trained human specialists?",
+   "hook": {
+    "low": "Would you trust a computer to check your health results?",
+    "high": "Would you be comfortable with AI playing a direct role in your own cancer screening?"
+   },
+   "text": {
+    "a2": "Every three years, women in the UK aged 50 to 71 are invited to have a breast X-ray called a mammogram. At the moment, two NHS specialists look at each one. A new trial will replace one of those specialists with AI software.\n\nThe trial involves nearly 700,000 women. Researchers want to know if AI can find cancer earlier and save time for doctors. The trial costs £10 million and will last about three years. Women can choose not to take part.",
+    "b1": "Every three years, women in the UK between 50 and 71 are invited for a routine breast X-ray called a mammogram. Currently, two NHS specialists check each image. A major new trial, called EDITH, will test whether AI software can safely do the job of one of those specialists.\n\nNearly 700,000 women will be invited to join the trial, which started at Cambridge University Hospitals and will expand to 30 sites across the UK. Researchers want to find out whether AI can detect cancer earlier without sending too many women for unnecessary extra tests. There is already a serious shortage of radiologists in the UK, and the number of scans is growing by 8% a year.",
+    "b2": "Every three years, women in the UK aged 50 to 71 are invited for a routine breast X-ray, known as a mammogram. At present, two NHS specialists independently review each image. A new £10 million trial, called EDITH, will test whether AI software can safely replace one of those two readers without putting patients at risk.\n\nThe trial will recruit nearly 700,000 women across 30 NHS sites over three years. Researchers need to confirm that AI does not lead to overdiagnosis — that is, recalling women for further tests when no real problem exists. They also want to ensure the technology works fairly across different ages, ethnicities and body types. If the results are positive, freeing up one specialist per scan could allow radiologists to spend more time treating patients who actually have cancer, at a time when the NHS faces a serious shortage of imaging staff.",
+    "c1": "Each year, around 2.1 million women in the UK attend routine breast screening. Every mammogram is currently reviewed by two trained NHS specialists working independently — a safeguard designed to reduce missed diagnoses. A new £10 million trial, EDITH, will test whether AI software can safely take the place of one of those two readers. The study, led by the Universities of Warwick and Cambridge, will involve nearly 700,000 women across 30 NHS sites over approximately three years.\n\nThe case for the trial rests on two pressures: a growing shortfall in radiologists and evidence from smaller studies that AI can match or exceed human detection rates. But researchers are careful to frame this as an open question rather than a foregone conclusion. The core risk they are testing for is overdiagnosis — AI flagging ambiguous tissue and triggering unnecessary recalls, which cause real anxiety and carry their own medical risks. The trial will also examine whether the technology performs equally well across different ethnic groups, ages and breast densities, a question that has undermined AI medical tools elsewhere. All clinical decisions throughout the trial remain with NHS staff, and women may opt out. The findings will ultimately shape national policy on whether AI earns a permanent role in cancer screening."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "mammogram",
+      "pos": "noun",
+      "def": "an X-ray picture taken of a woman's breast to check for cancer",
+      "ex": "She went to hospital for her routine mammogram.",
+      "forms": [
+       "mammogram",
+       "mammograms"
+      ]
+     },
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a careful test done to find out if something works or is safe",
+      "ex": "Doctors ran a trial of the new medicine.",
+      "forms": [
+       "trial"
+      ]
+     },
+     {
+      "w": "detect",
+      "pos": "verb",
+      "def": "to find or notice something that is not easy to see",
+      "ex": "The scan helped doctors detect a small tumour.",
+      "forms": [
+       "detect",
+       "detected",
+       "detection"
+      ]
+     },
+     {
+      "w": "routine",
+      "pos": "adjective",
+      "def": "done regularly as a normal part of a process, not because of a special problem",
+      "ex": "She had a routine check-up at the clinic.",
+      "forms": [
+       "routine"
+      ]
+     },
+     {
+      "w": "specialist",
+      "pos": "noun",
+      "def": "a doctor who is an expert in one particular area of medicine",
+      "ex": "A specialist looked at her X-ray results.",
+      "forms": [
+       "specialist",
+       "specialists"
+      ]
+     },
+     {
+      "w": "shortage",
+      "pos": "noun",
+      "def": "a situation where there is not enough of something that is needed",
+      "ex": "There is a serious shortage of nurses in the hospital.",
+      "forms": [
+       "shortage"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "overdiagnosis",
+      "pos": "noun",
+      "def": "identifying a condition that would never have caused harm or symptoms",
+      "ex": "The main risk of mass screening is overdiagnosis of harmless tissue changes.",
+      "forms": [
+       "overdiagnosis"
+      ]
+     },
+     {
+      "w": "radiologist",
+      "pos": "noun",
+      "def": "a doctor who reads and interprets medical images such as X-rays and scans",
+      "ex": "Each radiologist reviews hundreds of mammograms every week.",
+      "forms": [
+       "radiologist",
+       "radiologists"
+      ]
+     },
+     {
+      "w": "recall",
+      "pos": "noun/verb",
+      "def": "calling a patient back for further tests after an initial screening",
+      "ex": "A high recall rate can cause unnecessary anxiety for patients.",
+      "forms": [
+       "recalled",
+       "recall"
+      ]
+     },
+     {
+      "w": "safeguard",
+      "pos": "noun",
+      "def": "a rule or measure put in place to protect against harm",
+      "ex": "Having two readers check each scan is an important safeguard.",
+      "forms": [
+       "safeguards"
+      ]
+     },
+     {
+      "w": "shortfall",
+      "pos": "noun",
+      "def": "a gap between what is needed and what is actually available",
+      "ex": "The NHS faces a growing shortfall in imaging staff.",
+      "forms": [
+       "shortfall"
+      ]
+     },
+     {
+      "w": "ambiguous",
+      "pos": "adjective",
+      "def": "not clear or certain; open to more than one interpretation",
+      "ex": "AI may flag ambiguous tissue that a human reader would dismiss.",
+      "forms": [
+       "ambiguous"
+      ]
+     },
+     {
+      "w": "undermine",
+      "pos": "verb",
+      "def": "to gradually weaken or damage something",
+      "ex": "Bias in training data can undermine the reliability of AI tools.",
+      "forms": [
+       "undermined"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many women will be invited to join the EDITH trial?",
+     "Is breast cancer screening offered free of charge where you live? Do women have to pay for it?",
+     "Do you think it is a good idea to use AI to help doctors find cancer earlier? Why or why not?"
+    ],
+    "high": [
+     "What does the trial suggest about the current state of radiologist staffing in the NHS?",
+     "Have you or anyone you know ever had a serious health condition found during a routine check-up? How did that feel?",
+     "Should patients have the right to insist on a human specialist rather than AI reviewing their results, even if AI is proven to be equally accurate?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Can AI spot breast cancer earlier? NHS launches world's largest trial to find out",
+     "url": "https://www.bbc.co.uk/news/articles/cmpdwnw3nvzjo?source=newscura",
+     "date": "2026-11-22"
+    },
+    {
+     "outlet": "Madeformums",
+     "headline": "Nearly 700,000 women to take part in major NHS breast cancer screening trial using AI – here's how it works",
+     "url": "https://www.madeformums.com/news/health-news/nearly-700000-women-to-take-part-in-major-nhs-breast-cancer-screening-trial-using-ai-heres-how-it-works/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "cancer-blood-tests-nhs-patients",
+   "order": 49,
+   "place": "London, England",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "16 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "NHS to test thousands of patients for cancer with a blood test",
+    "high": "NHS trial to use blood tests to catch hidden abdominal cancers earlier"
+   },
+   "teaser": {
+    "low": "People over 45 with stomach problems could get a new cancer blood test on the NHS.",
+    "high": "A large NHS trial will test whether blood tests can spot abdominal cancers before symptoms become serious."
+   },
+   "why": "Whether limited NHS resources should fund wide screening trials rather than direct treatment is a real debate.",
+   "exam": "To what extent should governments invest in early cancer detection programmes rather than treatment of diagnosed patients?",
+   "hook": {
+    "low": "Would you take a blood test even if you felt mostly fine?",
+    "high": "Should the NHS offer cancer screening to anyone who asks, or only those with clear symptoms?"
+   },
+   "text": {
+    "a2": "The NHS in England is starting a large trial to test people for cancer using a blood test. More than 20,000 patients aged 45 and over will take part. They must have visited their doctor with stomach problems, such as bloating or discomfort. The test is not a diagnosis, but it can show if a person needs more checks.\n\nThe trial is called STRIDE-RCT. It will use three different blood tests to look for signs of cancers including bowel, ovarian, lung and liver cancer. Around 71,000 people in England are diagnosed with these cancers every year, and nearly 35,000 die from them. Finding cancer earlier gives patients a much better chance of survival.",
+    "b1": "The NHS in England is launching a major trial that will offer blood tests to more than 20,000 patients aged 45 and over. To join the trial, patients must have visited their GP with vague stomach symptoms such as persistent bloating or discomfort. These symptoms are often dismissed as minor problems, which means many cancers in the abdomen are found too late.\n\nThe trial, called STRIDE-RCT, uses three types of blood test to search for signs of cancers including bowel, ovarian, pancreatic and liver cancer. The tests use AI, tumour DNA detection and protein measurements to analyse a single blood sample. Results come back to the GP as a red, amber or green rating. A red result means the patient should be referred urgently for further investigation, though a positive result alone does not confirm cancer.",
+    "b2": "The NHS in England has launched a trial offering blood tests to more than 20,000 patients aged 45 and over who visit their GP with vague abdominal symptoms such as persistent bloating or stomach discomfort. These symptoms are frequently dismissed as minor complaints, and as a result, many abdominal cancers are not found until they are at an advanced stage. Around 71,000 people in England are diagnosed with bowel, stomach, liver, pancreatic or ovarian cancer each year, and nearly 35,000 die from these cancers annually.\n\nThe trial, known as STRIDE-RCT, tests blood samples using three methods: artificial intelligence, tumour DNA detection and blood protein measurement. Results are returned to the GP using a red, amber and green system. A red result prompts an urgent referral, while green suggests low risk. The goal is both to catch cancers earlier and to reduce unnecessary hospital referrals for invasive tests. Researchers say the evidence gathered will help determine whether the tests should eventually be offered across the whole NHS.",
+    "c1": "The NHS in England has begun a trial offering multi-cancer blood tests to more than 20,000 patients aged 45 and over who present at their GP with vague abdominal symptoms. The trial, STRIDE-RCT, is backed by the National Institute for Health and Care Research and runs across 200 GP surgeries. Its stated aims are twofold: to detect cancers of the bowel, ovary, pancreas, liver, lung and bile duct at an earlier, more treatable stage, and simultaneously to reduce the volume of unnecessary invasive hospital referrals that currently follow ambiguous symptoms.\n\nThe trial's significance lies in the problem it is trying to solve. Abdominal cancers are notoriously hard to identify early because their symptoms — persistent bloating, vague stomach discomfort — are easily attributed to benign conditions. Approximately 71,000 people are diagnosed with these cancers in England each year, and nearly 35,000 die from them. The three blood tests used combine artificial intelligence, tumour DNA detection and protein analysis in a single sample, returning results as a red, amber or green rating to guide GP decision-making. Crucially, a positive result is not a diagnosis; it is a signal that further investigation is warranted. Cancer Research UK welcomed the trial, though it was careful to frame its value as building an evidence base, rather than as a proven solution. Whether the tests will ultimately be rolled out nationwide depends entirely on what this evidence shows."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a scientific test to see if something works",
+      "ex": "The hospital ran a trial of a new painkiller.",
+      "forms": [
+       "trial"
+      ]
+     },
+     {
+      "w": "symptom",
+      "pos": "noun",
+      "def": "a sign that something is wrong with your body",
+      "ex": "Tiredness can be a symptom of many illnesses.",
+      "forms": [
+       "symptoms"
+      ]
+     },
+     {
+      "w": "diagnose",
+      "pos": "verb",
+      "def": "to find out officially what illness someone has",
+      "ex": "The doctor diagnosed her with diabetes.",
+      "forms": [
+       "diagnosed",
+       "diagnosis"
+      ]
+     },
+     {
+      "w": "refer",
+      "pos": "verb",
+      "def": "to send someone to a specialist for more help",
+      "ex": "My GP referred me to a hospital consultant.",
+      "forms": [
+       "referral",
+       "referrals"
+      ]
+     },
+     {
+      "w": "detect",
+      "pos": "verb",
+      "def": "to find or notice something that is hidden",
+      "ex": "The scanner can detect problems inside the body.",
+      "forms": [
+       "detect",
+       "detection"
+      ]
+     },
+     {
+      "w": "cancer",
+      "pos": "noun",
+      "def": "a serious illness where cells in the body grow in a harmful way",
+      "ex": "He was treated for lung cancer last year.",
+      "forms": [
+       "cancer",
+       "cancers"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "abdominal",
+      "pos": "adjective",
+      "def": "relating to the stomach area of the body",
+      "ex": "She felt abdominal pain after eating.",
+      "forms": [
+       "abdominal"
+      ]
+     },
+     {
+      "w": "invasive",
+      "pos": "adjective",
+      "def": "involving entering the body, often by cutting or inserting instruments",
+      "ex": "An invasive test carries a small risk of infection.",
+      "forms": [
+       "invasive"
+      ]
+     },
+     {
+      "w": "tumour",
+      "pos": "noun",
+      "def": "an abnormal growth of cells in the body",
+      "ex": "The scan revealed a small tumour in his liver.",
+      "forms": [
+       "tumour",
+       "tumour DNA"
+      ]
+     },
+     {
+      "w": "protocol",
+      "pos": "noun",
+      "def": "an agreed set of rules for how to act in a situation",
+      "ex": "Doctors followed a strict protocol after the positive result.",
+      "forms": [
+       "—"
+      ]
+     },
+     {
+      "w": "ambiguous",
+      "pos": "adjective",
+      "def": "not clear or easy to understand, with more than one possible meaning",
+      "ex": "The test result was ambiguous and needed further checks.",
+      "forms": [
+       "ambiguous"
+      ]
+     },
+     {
+      "w": "benign",
+      "pos": "adjective",
+      "def": "not harmful or dangerous, used of a medical condition",
+      "ex": "The growth turned out to be benign, not cancer.",
+      "forms": [
+       "benign"
+      ]
+     },
+     {
+      "w": "evidence base",
+      "pos": "noun phrase",
+      "def": "the body of research and facts that support a decision",
+      "ex": "There is a strong evidence base for this treatment.",
+      "forms": [
+       "evidence base"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who can take part in the STRIDE-RCT trial?",
+     "Do doctors in your country use blood tests to check for cancer?",
+     "Do you think it is a good idea to test people even before they feel seriously ill?"
+    ],
+    "high": [
+     "What does the red, amber and green system tell us about how certain the blood test result is?",
+     "Has cancer screening ever affected someone in your life, directly or through a family member?",
+     "Some people argue that widescale screening creates unnecessary anxiety. Do you agree?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thesun",
+     "headline": "Cancer blood tests will be given to thousands of NHS patients over 45 with ‘vague symptoms’",
+     "url": "https://www.thesun.co.uk/health/41036922/nhs-cancer-blood-tests-vague-symptoms/",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "id": "stiff-person-syndrome-breakthrough",
+   "order": 50,
+   "place": "Rochester, United States",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 44.0121,
+   "lon": -92.4802,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "9 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "New treatment helps people with rare muscle disease",
+    "high": "CAR-T therapy shows striking results in stiff person syndrome trial"
+   },
+   "teaser": {
+    "low": "Some patients with a painful muscle condition have got much better after a new treatment.",
+    "high": "A cancer therapy repurposed for a rare autoimmune disease has produced results doctors call extraordinary."
+   },
+   "why": "Whether an expensive cancer treatment should be fast-tracked for rare diseases that affect very few people.",
+   "exam": "To what extent should health systems prioritise funding for treatments that benefit only a small number of patients?",
+   "hook": {
+    "low": "Have you ever had to stop doing something you love because of your health?",
+    "high": "When a treatment works for only a handful of patients, how should health systems decide whether to fund it?"
+   },
+   "text": {
+    "a2": "Stiff person syndrome is a rare disease. It attacks the nervous system and causes the body to become very stiff. It can also cause very painful muscle spasms. The singer Céline Dion has this condition. There is no cure, and many patients cannot walk or look after themselves without help.\n\nDoctors at the Mayo Clinic in the United States tried a new treatment called CAR-T cell therapy. This treatment is already used for cancer. It changes a patient's own immune cells so they attack the disease. Some patients in the trial got much better. One man returned to work. One woman was able to walk on a treadmill again. Doctors say the results are very encouraging.",
+    "b1": "Stiff person syndrome is a rare autoimmune condition. The body attacks its own nervous system, causing severe muscle stiffness and painful spasms. Many patients lose the ability to walk or carry out basic daily tasks. The singer Céline Dion has the condition and said in 2022 that it had affected every part of her daily life. There is currently no cure.\n\nA team of neurologists at the Mayo Clinic in the United States has now trialled a treatment called CAR-T cell therapy. The therapy is already used to treat certain cancers. It takes a patient's own immune cells, engineers them in a laboratory, and sends them back into the body to destroy the cells that cause the disease. Several patients in the trial saw dramatic improvements. One returned to work; another was able to walk on a treadmill for the first time in a long time. Doctors say they rarely see patients reach their previous level of function with existing treatments, and they describe these early results as very encouraging.",
+    "b2": "Stiff person syndrome is a rare autoimmune disease that attacks the central nervous system. It causes severe muscle rigidity and painful spasms, and in serious cases patients cannot walk or manage basic daily tasks without assistance. Despite decades of research, no cure exists. The condition became more widely known in 2022 when the singer Céline Dion announced her diagnosis, saying it had affected every aspect of her life.\n\nNeurologists at the Mayo Clinic in the United States have now reported striking results from a trial of CAR-T cell therapy, a treatment already established in cancer care. The process involves extracting a patient's own T cells, engineering them to identify and destroy the disease-causing cells, and returning them to the body. Patients who had needed family support for the most basic activities regained significant independence. One man returned to full-time work and resumed hunting and fishing. A woman who had suffered severe leg cramps and repeated falls was able to walk on a treadmill again. The lead neurologist noted that existing treatments may ease symptoms, but returning patients to their previous level of function is rare. Doctors caution that the central question now is whether improvements will last over time.",
+    "c1": "Stiff person syndrome is a rare autoimmune disease in which the body's immune system attacks the central nervous system, producing severe muscle rigidity, painful spasms, and in advanced cases a near-complete loss of physical independence. It has resisted a cure despite decades of research. The condition attracted wider public attention in 2022 when Céline Dion disclosed her diagnosis, describing its effect on every dimension of her daily life, including damage to her voice.\n\nNeurologists at the Mayo Clinic in Rochester have now published results in JAMA Neurology from a trial of CAR-T cell therapy that they describe as both striking and, by the cautious standards of medical publishing, genuinely exciting. The therapy, long used in oncology, involves extracting a patient's own T cells, reprogramming them to seek out and eliminate the cells driving the autoimmune attack, and reinfusing them. What sets these results apart from those of existing treatments is not simply symptom relief but apparent restoration of function: patients who had depended on family members to walk returned to work, to sport, and to activities they believed were permanently lost to them. The researchers are careful to frame these as early findings. The critical outstanding question, as the lead neurologist acknowledged, is durability — whether the improvements hold over months and years. Nevertheless, the trial carries implications beyond stiff person syndrome. Clinicians suggest that if the approach proves robust, it could open a new avenue for a range of immune-mediated neurological conditions where effective options remain scarce."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cure",
+      "pos": "noun",
+      "def": "something that makes an illness go away completely",
+      "ex": "Scientists are still searching for a cure for the disease.",
+      "forms": [
+       "cure"
+      ]
+     },
+     {
+      "w": "spasm",
+      "pos": "noun",
+      "def": "a sudden, painful tightening of a muscle",
+      "ex": "He woke up in the night with a spasm in his leg.",
+      "forms": [
+       "spasms"
+      ]
+     },
+     {
+      "w": "rare",
+      "pos": "adjective",
+      "def": "not common; happening or found very little",
+      "ex": "Snow leopards are rare animals.",
+      "forms": [
+       "rare"
+      ]
+     },
+     {
+      "w": "immune",
+      "pos": "adjective",
+      "def": "relating to the body's system for fighting illness",
+      "ex": "The vaccine trains your immune system to recognise the virus.",
+      "forms": [
+       "immune"
+      ]
+     },
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a test of something new to see if it works",
+      "ex": "The new drug is currently in a medical trial.",
+      "forms": [
+       "trial"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "something done to help cure or control an illness",
+      "ex": "The doctor suggested a new treatment for her back pain.",
+      "forms": [
+       "treatment"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "autoimmune",
+      "pos": "adjective",
+      "def": "describing a condition where the body attacks its own healthy cells",
+      "ex": "Lupus is an autoimmune disease that affects many organs.",
+      "forms": [
+       "autoimmune"
+      ]
+     },
+     {
+      "w": "rigidity",
+      "pos": "noun",
+      "def": "a state of being completely stiff and unable to move",
+      "ex": "The illness caused such rigidity in his legs that he could not stand.",
+      "forms": [
+       "rigidity"
+      ]
+     },
+     {
+      "w": "neurologist",
+      "pos": "noun",
+      "def": "a doctor who specialises in diseases of the nervous system",
+      "ex": "She was referred to a neurologist after her second seizure.",
+      "forms": [
+       "neurologists",
+       "neurologist"
+      ]
+     },
+     {
+      "w": "engineer",
+      "pos": "verb",
+      "def": "to alter something at a biological or technical level for a specific purpose",
+      "ex": "Scientists engineered the cells to target the tumour.",
+      "forms": [
+       "engineered",
+       "engineering"
+      ]
+     },
+     {
+      "w": "durability",
+      "pos": "noun",
+      "def": "the ability of something to last or remain effective over time",
+      "ex": "The durability of the results will only be clear after several years.",
+      "forms": [
+       "durability"
+      ]
+     },
+     {
+      "w": "reinfuse",
+      "pos": "verb",
+      "def": "to put something, especially blood or cells, back into the body after treatment",
+      "ex": "The modified cells were reinfused into the patient the following day.",
+      "forms": [
+       "reinfused"
+      ]
+     },
+     {
+      "w": "immune-mediated",
+      "pos": "adjective",
+      "def": "caused or driven by the body's own immune system",
+      "ex": "Several immune-mediated conditions have no reliable treatment at present.",
+      "forms": [
+       "immune-mediated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What were patients able to do after receiving the CAR-T treatment?",
+     "Is it common in your country for people to hear about new medical treatments quickly, or does it take a long time?",
+     "Do you think it is important to spend a lot of money finding treatments for diseases that affect very few people?"
+    ],
+    "high": [
+     "Why do the doctors say the results are encouraging but still speak carefully and with caution?",
+     "Have you or anyone you know ever taken part in a medical trial, or would you consider doing so?",
+     "When a treatment has only been tested on a small number of patients, how much weight should the public give to the reported results?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Medical breakthrough offers hope to people with same stiff person syndrome as Céline Dion",
+     "url": "https://www.theguardian.com/science/2026/nov/09/medical-breakthrough-offers-hope-to-people-with-same-stiff-person-syndrome-as-celine-dion",
+     "date": "2026-11-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health?",
+     "Do you prefer to see a doctor quickly when you feel unwell, or do you usually wait and see?",
+     "Have you ever had to help look after someone who was ill or injured?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know recovered from an illness or health problem.",
+     "points": [
+      "what the illness or health problem was",
+      "when this happened and how long the recovery took",
+      "who helped during that time"
+     ],
+     "explain": "and explain how the recovery affected that person's daily life."
+    },
+    "p3": [
+     "Do you think governments should pay for expensive medical treatments that only help a small number of people? Why or why not?",
+     "How important is it for doctors and scientists to keep researching diseases that most people have never heard of?",
+     "Some people say that money spent on rare diseases should instead go towards common illnesses that affect millions. What do you think about that view?",
+     "To what extent do you think a country's wealth should determine which medical treatments its citizens can access?"
+    ]
+   }
+  },
+  {
+   "id": "womens-health-research-programme",
+   "order": 51,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "15 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "UK health body starts new plan to help women in medical research",
+    "high": "UK regulator launches programme to close the gender gap in clinical trials"
+   },
+   "teaser": {
+    "low": "Women are missing from most medical studies, and the UK wants to change that.",
+    "high": "A new MHRA programme targets the decades-long exclusion of women from clinical research."
+   },
+   "why": "Should drug companies be legally required to include women — including pregnant women — in clinical trials?",
+   "exam": "To what extent do you think medical research has failed women, and what responsibilities do regulators and pharmaceutical companies share in addressing this?",
+   "hook": {
+    "low": "Have you ever felt that doctors did not really listen to you?",
+    "high": "Do you think the medical system treats men and women equally when it comes to research and treatment?"
+   },
+   "text": {
+    "a2": "In the UK, most medical studies do not include women. A health organisation called the MHRA looked at over 4,000 medical trials. Only about 1% included pregnant women, and even fewer included women who were breastfeeding. This means doctors do not always know if a medicine is safe for women.\n\nThe MHRA has started a new programme to fix this. It will bring together doctors, researchers, and patients to get better information about how medicines work for women. The plan is part of a bigger government effort to improve women's health across the UK.",
+    "b1": "For many years, women have been left out of medical research in the UK. The MHRA — the organisation that checks whether medicines are safe — studied more than 4,600 medical trials. It found that pregnant women appeared in just over 1% of them, and breastfeeding women in less than 1%. Because of this gap, doctors often do not know how medicines affect women differently from men.\n\nThe MHRA has now launched a Women's Health Programme to bring researchers, doctors, patients and companies together to build better evidence. Officials believe that stronger data will lead to safer prescriptions and better treatments. The programme also supports a growing UK industry called FemTech, which is already worth close to £300 million a year.",
+    "b2": "Women make up over half of the UK population, yet they have long been underrepresented in clinical trials. An MHRA review of more than 4,600 trial applications from 2019 to 2023 found that pregnant women were included in just 1.1% of studies, and breastfeeding women in only 0.6%. This lack of data means that for years, prescribing decisions have been made without a clear understanding of how medicines affect women — particularly during pregnancy, menopause, and other stages of reproductive health.\n\nTo address this, the MHRA has launched a Women's Health Programme, drawing in patients, researchers, clinicians and industry partners. The programme is designed to generate more reliable, sex-specific evidence and to bring new treatments to patients more quickly. It also connects to a fast-growing sector: the UK's FemTech industry, covering fertility, menopause care and chronic disease management, is now valued at nearly £300 million annually. Officials say better research will support both safer healthcare and economic growth.",
+    "c1": "Women represent more than half of the UK population, yet an MHRA analysis of 4,616 clinical trial applications submitted between 2019 and 2023 reveals the scale of their exclusion from medical research. Pregnant women appeared in just 1.1% of trials; breastfeeding women in a mere 0.6%. The consequences are not abstract — when sex-specific data is absent, prescribing decisions rest on incomplete evidence, and women bear the clinical risk of that gap.\n\nThe newly launched Women's Health Programme aims to change the structural conditions that produced these figures. By engaging patients, researchers, healthcare professionals and industry earlier in the development process, the MHRA hopes to build a stronger evidence base while maintaining safety standards. Critics might question whether a voluntary, collaborative programme can move quickly enough, or whether binding requirements on trial inclusion are overdue. The initiative also sits alongside an economic argument: the UK's FemTech sector is valued at nearly £300 million annually, and the MHRA is openly positioning better regulation as a driver of innovation. Whether the programme represents genuine reform or rebranded ambition will depend on the data it produces and the speed at which those findings reach clinical practice."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a scientific test of a medicine on people",
+      "ex": "Doctors ran a trial to see if the new medicine was safe.",
+      "forms": [
+       "trial",
+       "trials"
+      ]
+     },
+     {
+      "w": "research",
+      "pos": "noun",
+      "def": "careful study done to find new information",
+      "ex": "The research showed that the drug worked well.",
+      "forms": [
+       "research"
+      ]
+     },
+     {
+      "w": "include",
+      "pos": "verb",
+      "def": "to make someone or something part of a group",
+      "ex": "The study did not include pregnant women.",
+      "forms": [
+       "included"
+      ]
+     },
+     {
+      "w": "evidence",
+      "pos": "noun",
+      "def": "facts or information that show something is true",
+      "ex": "There is strong evidence that the medicine helps.",
+      "forms": [
+       "evidence"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "medical care given to someone who is ill",
+      "ex": "She received treatment at the local hospital.",
+      "forms": [
+       "treatment",
+       "treatments"
+      ]
+     },
+     {
+      "w": "safety",
+      "pos": "noun",
+      "def": "the state of not being in danger or causing harm",
+      "ex": "Doctors must check the safety of every new drug.",
+      "forms": [
+       "safety"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "underrepresented",
+      "pos": "adjective",
+      "def": "not included in numbers that reflect real life",
+      "ex": "Women are underrepresented in most engineering jobs.",
+      "forms": [
+       "underrepresented"
+      ]
+     },
+     {
+      "w": "clinical",
+      "pos": "adjective",
+      "def": "relating to the direct medical care or testing of patients",
+      "ex": "The clinical results showed the drug reduced pain.",
+      "forms": [
+       "clinical"
+      ]
+     },
+     {
+      "w": "prescribing",
+      "pos": "verb (gerund)",
+      "def": "deciding which medicines to give a patient",
+      "ex": "Better data leads to safer prescribing decisions.",
+      "forms": [
+       "prescribing"
+      ]
+     },
+     {
+      "w": "sex-specific",
+      "pos": "adjective",
+      "def": "applying differently depending on whether a person is male or female",
+      "ex": "Sex-specific side effects are often missed in mixed trials.",
+      "forms": [
+       "sex-specific"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official body that sets and enforces rules for an industry",
+      "ex": "The regulator refused to approve the untested drug.",
+      "forms": [
+       "regulator",
+       "regulators"
+      ]
+     },
+     {
+      "w": "exclusion",
+      "pos": "noun",
+      "def": "the act of leaving someone or a group out",
+      "ex": "The exclusion of older patients from the trial was criticised.",
+      "forms": [
+       "exclusion"
+      ]
+     },
+     {
+      "w": "innovation",
+      "pos": "noun",
+      "def": "the introduction of new ideas, methods or products",
+      "ex": "Investment in innovation has transformed cancer treatment.",
+      "forms": [
+       "innovation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the MHRA say that existing medical research was a problem for women?",
+     "In your country, do you think women's health issues receive enough attention from doctors and researchers?",
+     "Do you think it is fair that so few medical studies include pregnant women? Why or why not?"
+    ],
+    "high": [
+     "What does the low percentage of pregnant women in trials suggest about the assumptions researchers have made in the past?",
+     "Have you or someone you know ever felt that a medical professional dismissed or underestimated a health concern? What happened?",
+     "Do you think financial arguments — such as the value of the FemTech industry — strengthen or weaken the case for improving women's healthcare?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Nationalhealthexecutive",
+     "headline": "MHRA launches Women’s Health Programme to close research gap",
+     "url": "https://www.nationalhealthexecutive.com/articles/mhra-launches-womens-health-programme-close-research-gap",
+     "date": "2026-11-15"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you usually go to the doctor when you feel unwell, or do you prefer to wait and see if you get better on your own?",
+     "Have you ever had to take medicine that a doctor prescribed for you? How did you feel about taking it?",
+     "Do you think people in your country generally take good care of their health? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to deal with a health problem or medical situation",
+     "points": [
+      "what the health problem was",
+      "when this happened and how long it lasted",
+      "who helped you or the person deal with it"
+     ],
+     "explain": "and explain how the experience made you feel about healthcare and medical treatment"
+    },
+    "p3": [
+     "Do you think men and women experience healthcare differently in your country? In what ways?",
+     "Some people say that medical research has traditionally focused more on men than women. Why do you think this might have happened?",
+     "How important is it for governments to make sure that medical research covers all groups in society equally, including women, the elderly, and people from different backgrounds?",
+     "If a drug company knew that including certain groups in a clinical trial would make the research slower and more expensive, do you think they should still be legally required to do it? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "academic-clinical-fellowships",
+   "order": 52,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "18 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "UK creates 30 new doctor research jobs",
+    "high": "NHS expands clinical academic fellowships to build research workforce"
+   },
+   "teaser": {
+    "low": "Thirty doctors will get time to do research while they still work with patients.",
+    "high": "A new round of funded fellowships aims to close the gap between medical research and everyday clinical care."
+   },
+   "why": "Whether public money is better spent on frontline NHS staff or on research roles that may only benefit patients years later.",
+   "exam": "To what extent should healthcare systems invest in research careers for practising doctors, rather than directing all resources toward immediate patient care?",
+   "hook": {
+    "low": "Should doctors spend time doing research, or just treat patients?",
+    "high": "Is it right to fund research roles for doctors when NHS waiting lists remain so long?"
+   },
+   "text": {
+    "a2": "The UK is creating 30 new jobs for doctors who want to do research. The jobs will start in August 2027 and last three years. During this time, the doctors can study and do research, but they also keep working with patients.\n\nThe programme has been running for 20 years and has helped more than 5,000 doctors so far. The idea is that doctors who work with patients every day can see problems that researchers in a lab might miss. Their work can help find better treatments more quickly.",
+    "b1": "The National Institute for Health and Care Research and NHS England are creating 30 new fellowship posts for doctors who want to combine patient care with research. The three-year posts will begin in August 2027 and form part of a larger agreement that added 4,500 new doctor training places earlier in 2026.\n\nThe programme gives doctors protected time to develop research skills while they continue treating patients. The thinking behind it is straightforward: doctors who see patients every day are well placed to spot gaps in care and test new treatments in real conditions. Over 20 years, more than 5,000 doctors have come through the programme, and this expansion is meant to keep building that pipeline of clinician-researchers for the future.",
+    "b2": "NHS England and the National Institute for Health and Care Research are funding 30 new Academic Clinical Fellowship posts, to begin in August 2027. The posts came out of a pay agreement reached in June 2026, which also secured thousands of additional training places for resident doctors.\n\nThe fellowship programme, which has been running for two decades, allows doctors to set aside protected time for research while maintaining their clinical work. The argument for this model is that doctors working directly with patients are uniquely positioned to identify unmet needs, design relevant studies, and move findings into everyday care faster than researchers who have no clinical role. Officials say the expansion supports the government's ten-year health plan and is intended to keep the UK competitive in life sciences. Critics might ask, however, whether a programme that produces results over many years is the right priority at a time when the NHS is under immediate pressure.",
+    "c1": "Thirty new Academic Clinical Fellowship posts are to be created in England, funded jointly by NHS England and the National Institute for Health and Care Research. The posts are a direct product of the June 2026 pay agreement with resident doctors, which unlocked 4,500 additional training places. Fellows will begin their three-year programmes in August 2027, spending protected time on research while continuing clinical work.\n\nThe case for the programme rests on a specific claim: that doctors who treat patients are better placed than pure academics to identify where care falls short, to design studies that reflect real clinical conditions, and to accelerate the adoption of new treatments. Over twenty years, the scheme has supported more than 5,000 doctors and dentists. Proponents argue this is precisely the kind of long-term investment that a health system under pressure is tempted to cut, but should not. The harder question is one of timing and priority. When NHS waiting lists remain long and staffing is stretched, funding posts whose benefits may take a decade to reach patients requires a strong argument — and one that is not simply about national prestige in the life sciences sector. Whether the expansion represents sound strategic investment or a commitment deferred to a more convenient moment is a reasonable thing for the public, and for doctors themselves, to debate."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "fellowship",
+      "pos": "noun",
+      "def": "a funded post that lets someone develop skills in a particular field",
+      "ex": "She applied for a research fellowship at the hospital.",
+      "forms": [
+       "fellowship",
+       "fellowships"
+      ]
+     },
+     {
+      "w": "research",
+      "pos": "noun",
+      "def": "careful study done to find new facts or test ideas",
+      "ex": "The doctor spent a year doing research on new treatments.",
+      "forms": [
+       "research"
+      ]
+     },
+     {
+      "w": "resident doctor",
+      "pos": "noun phrase",
+      "def": "a doctor who has finished medical school and is in specialist training",
+      "ex": "The resident doctor worked long shifts at the hospital.",
+      "forms": [
+       "resident doctor",
+       "resident doctors"
+      ]
+     },
+     {
+      "w": "protected time",
+      "pos": "noun phrase",
+      "def": "hours in a working week that are kept free for a specific purpose",
+      "ex": "The school gave teachers protected time to plan lessons.",
+      "forms": [
+       "protected time"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "the medical care given to a patient for an illness or injury",
+      "ex": "The new treatment helped patients recover more quickly.",
+      "forms": [
+       "treatment",
+       "treatments"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people who work in a particular organisation or sector",
+      "ex": "The hospital was trying to grow its research workforce.",
+      "forms": [
+       "workforce"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "clinical academic",
+      "pos": "noun phrase",
+      "def": "a doctor or scientist who both treats patients and conducts research",
+      "ex": "She worked as a clinical academic, dividing her time between the ward and the lab.",
+      "forms": [
+       "clinical academic",
+       "clinical academics"
+      ]
+     },
+     {
+      "w": "fellowship",
+      "pos": "noun",
+      "def": "a funded research post, usually for a fixed period",
+      "ex": "He was awarded a fellowship to study cancer diagnostics.",
+      "forms": [
+       "fellowship",
+       "fellowships"
+      ]
+     },
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "a system that develops people or products steadily over time",
+      "ex": "The programme was designed to create a pipeline of future research leaders.",
+      "forms": [
+       "pipeline"
+      ]
+     },
+     {
+      "w": "diagnostics",
+      "pos": "noun",
+      "def": "the methods and tools used to identify diseases",
+      "ex": "Advances in diagnostics have made it easier to detect cancer early.",
+      "forms": [
+       "diagnostics"
+      ]
+     },
+     {
+      "w": "translating",
+      "pos": "verb",
+      "def": "turning research findings into practical results in the real world",
+      "ex": "Translating laboratory discoveries into patient care takes many years.",
+      "forms": [
+       "translating",
+       "translated"
+      ]
+     },
+     {
+      "w": "unmet need",
+      "pos": "noun phrase",
+      "def": "a problem that patients have but that medicine has not yet solved",
+      "ex": "The doctor identified an unmet need for better pain management after surgery.",
+      "forms": [
+       "unmet need",
+       "unmet needs"
+      ]
+     },
+     {
+      "w": "embed",
+      "pos": "verb",
+      "def": "to make something a permanent and central part of a system",
+      "ex": "The plan aimed to embed research into everyday clinical practice.",
+      "forms": [
+       "embed",
+       "embedding",
+       "embedded"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When will the new fellowship posts begin, and how long do they last?",
+     "Does your country have any programmes that give workers time for research or study alongside their main job?",
+     "Do you think it is a good use of money to fund doctors to do research rather than treat patients full time?"
+    ],
+    "high": [
+     "What does the article suggest is the main advantage of having practising doctors carry out research, compared with researchers who have no clinical role?",
+     "Have you ever worked in a job where research or new ideas were part of your daily role? How did that affect your work?",
+     "Is it reasonable to invest heavily in long-term research capacity when a health service is already under immediate pressure from patient demand?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Nationalhealthexecutive",
+     "headline": "NIHR and NHS England fund new academic clinical fellowships to strengthen research workforce",
+     "url": "https://www.nationalhealthexecutive.com/articles/nihr-and-nhs-england-fund-new-academic-clinical-fellowships-strengthen-research-workforce",
+     "date": "2026-11-18"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you usually go to the doctor when you feel ill, or do you prefer to wait and see if you get better on your own?",
+     "Have you ever stayed in hospital or had any kind of medical treatment?",
+     "Do you think it is important for young people to learn basic first aid or health skills at school?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know received very good medical care.",
+     "points": [
+      "What the medical situation was",
+      "When and where this happened",
+      "Who was involved in the care"
+     ],
+     "explain": "and explain why the care made such a strong impression on you."
+    },
+    "p3": [
+     "Do you think governments should spend more money on treating sick people today, or on researching cures for the future?",
+     "How important is it for doctors who treat patients every day to also be involved in medical research?",
+     "Some people say that medical breakthroughs mostly benefit wealthy countries. How far do you agree?",
+     "In your view, what is the best way for a country to make sure that advances in medical research actually reach ordinary patients?"
+    ]
+   }
+  },
+  {
+   "id": "nhs-winter-crisis-uk",
+   "order": 53,
+   "place": "London, England",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "NHS leaders warn this will be the busiest winter ever",
+    "high": "NHS chiefs warn of record winter pressure as reform plans arrive too late"
+   },
+   "teaser": {
+    "low": "Health bosses say hospitals are already stretched and things will get worse this winter.",
+    "high": "NHS leaders say underfunding and delayed reform are pushing the health service toward collapse."
+   },
+   "why": "Whether governments should fund more community care or simply give hospitals more money is a real political argument with no easy answer.",
+   "exam": "To what extent can a publicly funded health service realistically meet growing demand without either raising taxes or reducing the services it offers?",
+   "hook": {
+    "low": "Have you ever had to wait a long time to see a doctor?",
+    "high": "Should governments be allowed to make people wait months for medical treatment they have already paid for through taxes?"
+   },
+   "text": {
+    "a2": "Health leaders in England say the NHS is under more pressure than ever before. They believe this winter will be the busiest the health service has ever seen. Hospitals are already full, staff are tired, and there is not enough money to meet growing demand.\n\nThe government has a plan to move more care away from hospitals and into local communities. But NHS bosses say this plan has come too late. They are worried that emergency departments will become completely overwhelmed before any new services are ready to help.",
+    "b1": "Health leaders across England are warning that the NHS is heading into its busiest winter ever. A survey of 184 NHS bosses found that more than half are worried demand will be greater than the service can handle. One leader said simply: last winter was the busiest on record, and this winter will be busier still.\n\nThe government's plan is to move care out of hospitals and into local communities. But senior health figures say this shift has come too late and that there is no clear investment plan to make it happen. They are also concerned about losing trained staff to private services that offer better pay. Without more funding and realistic planning, they say, the NHS risks going backwards rather than forwards.",
+    "b2": "A new survey of 184 NHS leaders in England has found deep concern about the coming winter. More than half believe demand will exceed what the health service can cope with. Trust leaders describe hospitals as already stretched to the limit, with emergency departments at risk of becoming overwhelmed. One senior figure put it plainly: last winter was the busiest on record, so this winter will be busier still.\n\nThe government has promised three big changes for the NHS — moving from paper to digital systems, from treating illness to preventing it, and from hospital care to community care. But nearly four in five health leaders say the NHS cannot deliver these changes with the money currently available. They warn that investment in community and primary care services has arrived dangerously late. At the same time, rising energy bills, higher medicine costs, and pay settlements are creating costs that were never budgeted for. Without sustained funding and a realistic workforce plan, leaders fear that recent hard-won progress could be lost.",
+    "c1": "A survey of 184 NHS trust leaders in England has painted a stark picture ahead of what many believe will be the most demanding winter in the health service's history. More than half of respondents fear that patient demand will outstrip capacity, while nearly 80% believe the NHS cannot simultaneously recover waiting time targets and deliver the government's promised shift toward community-based care on its current budget. The frustration among senior figures is striking: they describe a service proud of what it achieves yet increasingly overwhelmed by forces beyond its control.\n\nAt the heart of the problem lies a tension the government has yet to resolve. Labour's reform programme promises to move care out of hospitals and into the community — a logical response to an ageing population that, as one leader noted, does not generally benefit from hospital admission. But leaders argue that investment in community and primary care infrastructure has arrived far too late to prevent this winter's crisis. Meanwhile, structural pressures compound the difficulty: trained staff are drawn away by better-paid private roles, unbudgeted cost increases are widening the gap between expectation and resource, and constitutional waiting time standards that have stood for 22 years may no longer reflect the reality of modern demand. The NHS Alliance's chief executive warned bluntly that hard-fought gains are now in peril. Without a credible funding commitment and a workforce strategy, the risk is not simply a difficult winter — it is a sustained reversal of progress."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "demand",
+      "pos": "noun",
+      "def": "the total amount of need for something",
+      "ex": "Demand for hospital beds rises every winter.",
+      "forms": [
+       "demand"
+      ]
+     },
+     {
+      "w": "stretched",
+      "pos": "adjective",
+      "def": "pushed as far as possible, with nothing left",
+      "ex": "The team was stretched and could not take on more work.",
+      "forms": [
+       "stretched"
+      ]
+     },
+     {
+      "w": "overwhelmed",
+      "pos": "adjective",
+      "def": "receiving more than can be dealt with",
+      "ex": "The phone lines were overwhelmed with calls.",
+      "forms": [
+       "overwhelmed"
+      ]
+     },
+     {
+      "w": "community care",
+      "pos": "noun phrase",
+      "def": "medical help given near where people live, not in hospital",
+      "ex": "Community care keeps older patients closer to their families.",
+      "forms": [
+       "community care"
+      ]
+     },
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money put in now to make something better later",
+      "ex": "The school needed more investment in new computers.",
+      "forms": [
+       "investment"
+      ]
+     },
+     {
+      "w": "staff",
+      "pos": "noun",
+      "def": "the people who work somewhere",
+      "ex": "The hospital did not have enough staff to cover all the shifts.",
+      "forms": [
+       "staff"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "outstrip",
+      "pos": "verb",
+      "def": "to grow faster than something else until it is left behind",
+      "ex": "In some cities, house prices have outstripped wage growth for a decade.",
+      "forms": [
+       "outstrip"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and buildings that a service needs to work",
+      "ex": "Good transport infrastructure makes a city far easier to run.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "verb",
+      "def": "to make a problem worse by adding more difficulties to it",
+      "ex": "A second storm compounded the damage caused by the first.",
+      "forms": [
+       "compounded"
+      ]
+     },
+     {
+      "w": "constitutional standards",
+      "pos": "noun phrase",
+      "def": "official promises written into the rules of a public service about what people can expect",
+      "ex": "The constitutional standards set a maximum waiting time for planned operations.",
+      "forms": [
+       "constitutional standards"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going at the same level over a long period",
+      "ex": "It is hard to sustain high performance without proper funding.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people available to work in a particular area or sector",
+      "ex": "A shrinking workforce makes it harder to fill nursing posts.",
+      "forms": [
+       "workforce"
+      ]
+     },
+     {
+      "w": "reversal",
+      "pos": "noun",
+      "def": "a change back to a worse situation after a period of improvement",
+      "ex": "The cut in funding led to a reversal of earlier gains.",
+      "forms": [
+       "reversal"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "The survey found that more than half of NHS leaders were worried about what this winter?",
+     "Is the health service in your country under similar pressure, or does it cope better?",
+     "Do you think governments should spend more money on preventing illness rather than treating it?"
+    ],
+    "high": [
+     "Why do the NHS leaders in the article say moving care into the community is not enough on its own?",
+     "Has the healthcare system in your country ever made you feel that your needs were not a priority?",
+     "Is it fair to judge a government's health policy on waiting times alone, or are there better measures of success?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Lbc",
+     "headline": "NHS warned of 'busiest winter on record' as health chiefs say plans to help service have come ‘dangerously late’",
+     "url": "https://www.lbc.co.uk/article/nhs-waiting-times-busiest-winter-record-5HjdnZH_2/",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health?",
+     "Do you prefer to see a doctor quickly or try to get better on your own first?",
+     "Have you ever had to wait a long time to see a doctor or get treatment?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed medical help",
+     "points": [
+      "what the health problem was",
+      "when this happened and where you went for help",
+      "who helped you or the person during that time"
+     ],
+     "explain": "and explain how you felt about the care that was given"
+    },
+    "p3": [
+     "Do you think people in your country find it easy to get medical help when they need it?",
+     "What can ordinary people do to put less pressure on hospitals and doctors?",
+     "Some people think governments should spend more money on preventing illness rather than treating it. What do you think?",
+     "Is it fair that the quality of healthcare a person receives often depends on where they live or how much money they have? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "weight-loss-jabs-funding-withdrawn",
+   "order": 54,
+   "place": "London, England",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "22 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Many people in England cannot get NHS weight-loss injections",
+    "high": "NHS weight-loss drug rollout stalls as GP funding collapses"
+   },
+   "teaser": {
+    "low": "Where you live decides whether you can get the injection.",
+    "high": "A postcode lottery is blocking eligible patients from weight-loss drugs their doctors cannot afford to prescribe."
+   },
+   "why": "Who should pay for GPs to prescribe and monitor expensive new drugs — local health bodies or national government?",
+   "exam": "To what extent should healthcare systems fund treatments for obesity, and how should access be managed fairly across different regions?",
+   "hook": {
+    "low": "Should the NHS pay for injections that help people lose weight?",
+    "high": "Is it fair that where you live determines what medical treatment you can receive?"
+   },
+   "text": {
+    "a2": "In England, the NHS can give people special injections to help them lose weight. The injection is called Mounjaro. Doctors at GP surgeries can prescribe it. But many people who need it cannot get it.\n\nA study found that most local health organisations stopped paying GPs to prescribe and monitor this drug. GPs say the money they receive does not cover the cost of the work. Because of this, some patients can get the injection and some cannot. It depends on where they live.",
+    "b1": "In England, the NHS offers a weight-loss injection called Mounjaro to patients who qualify for it. GPs are responsible for prescribing and checking on patients who take it. However, an investigation found that most local health bodies in England have stopped paying GPs for this work.\n\nGPs say the payments they now receive are not enough to cover the extra work involved. As a result, access to the drug varies greatly from place to place. Patient groups say this is unfair. Some areas cannot even confirm whether the drug is available. NHS England says it has moved to a national funding system, but doctors say this new system still does not pay enough.",
+    "b2": "An investigation by the GP magazine Pulse found that 21 of 36 local health bodies in England have withdrawn payments to GP surgeries for prescribing and monitoring Mounjaro, a weight-loss injection. A further nine areas never had a local payment arrangement at all. This means that patients who are eligible for the drug may be unable to get it, depending entirely on where they live.\n\nNHS England says it has replaced local funding arrangements with a national system built into the GP contract. However, the British Medical Association and other medical groups argue that the new payments do not cover the real cost of assessing patients, prescribing safely, and providing ongoing monitoring. Patient groups describe the situation as a postcode lottery. Some areas have already told patients that access to the drug cannot be guaranteed, even if they meet the eligibility criteria. Medical leaders warn the problem will grow as the NHS widens access to more patients in the coming years.",
+    "c1": "A Pulse magazine investigation has revealed a significant breakdown in the rollout of Mounjaro, the NHS weight-loss injection, across England. Of 36 integrated care boards, 21 have withdrawn payments to GP practices for prescribing and monitoring the drug, and nine others never established a local funding arrangement. Only four retain a functioning local enhanced service. The result is that eligibility on paper does not translate into access in practice, with patients facing sharply different routes to treatment depending on their postcode.\n\nNHS England argues that the shift to national funding through the GP contract provides a clearer and more consistent framework. Medical bodies are unconvinced. The British Medical Association says the new payments fall short of covering the clinical work involved, and the Royal College of GPs has warned that practices may not be adequately supported to deliver safe, high-quality care. The National Association of Primary Care has gone further, arguing that paying for individual clinical activities is poorly suited to managing a complex condition like obesity, which demands a coordinated, population-level approach. With NHS eligibility for tirzepatide set to widen in the coming years, the gap between national policy and local capacity risks becoming harder, not easier, to close."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "prescribe",
+      "pos": "verb",
+      "def": "to officially say a patient should take a medicine",
+      "ex": "The doctor agreed to prescribe her a new treatment.",
+      "forms": [
+       "prescribe",
+       "prescribing",
+       "prescribes"
+      ]
+     },
+     {
+      "w": "eligible",
+      "pos": "adjective",
+      "def": "having the right to receive something because you meet the rules",
+      "ex": "He was eligible for free meals at school.",
+      "forms": [
+       "eligible"
+      ]
+     },
+     {
+      "w": "monitoring",
+      "pos": "noun",
+      "def": "regularly checking that something is working correctly",
+      "ex": "The nurse was responsible for monitoring his blood pressure.",
+      "forms": [
+       "monitoring"
+      ]
+     },
+     {
+      "w": "injection",
+      "pos": "noun",
+      "def": "medicine put into the body through a needle",
+      "ex": "The injection only takes a few seconds.",
+      "forms": [
+       "injection",
+       "injections"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "a careful search to find out the truth about something",
+      "ex": "The investigation found serious problems.",
+      "forms": [
+       "investigation"
+      ]
+     },
+     {
+      "w": "access",
+      "pos": "noun",
+      "def": "the ability or right to get or use something",
+      "ex": "Access to good healthcare should be equal for everyone.",
+      "forms": [
+       "access"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "rollout",
+      "pos": "noun",
+      "def": "the process of making something available gradually across a wider area",
+      "ex": "The vaccine rollout was slower than expected.",
+      "forms": [
+       "rollout"
+      ]
+     },
+     {
+      "w": "postcode lottery",
+      "pos": "noun phrase",
+      "def": "a situation where the services you receive depend on where you live",
+      "ex": "Patients described the situation as a postcode lottery.",
+      "forms": [
+       "postcode lottery"
+      ]
+     },
+     {
+      "w": "eligibility",
+      "pos": "noun",
+      "def": "the condition of meeting the rules required to receive something",
+      "ex": "Meeting the eligibility criteria did not guarantee treatment.",
+      "forms": [
+       "eligibility"
+      ]
+     },
+     {
+      "w": "commissioning",
+      "pos": "noun",
+      "def": "the process by which health authorities plan and pay for services",
+      "ex": "Local commissioning arrangements had not yet been decided.",
+      "forms": [
+       "commissioning"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "kept going at the same level over a long period",
+      "ex": "They questioned whether the new system could be sustained.",
+      "forms": [
+       "sustained",
+       "unsustainable"
+      ]
+     },
+     {
+      "w": "framework",
+      "pos": "noun",
+      "def": "a basic system of rules or structures within which something operates",
+      "ex": "The new contract provides a consistent framework for GPs.",
+      "forms": [
+       "framework"
+      ]
+     },
+     {
+      "w": "coordinated",
+      "pos": "adjective",
+      "def": "organised so that different parts work well together",
+      "ex": "A coordinated approach is needed for complex health problems.",
+      "forms": [
+       "coordinated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why can some patients in England get the weight-loss injection and others cannot?",
+     "Is access to healthcare equal across different regions in your country, or does it depend on where you live?",
+     "Do you think governments should fund treatments that help people lose weight? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that nine health bodies never had a local payment arrangement suggest about how the original rollout was planned?",
+     "Have you ever experienced a situation where the services available to you depended on where you happened to live?",
+     "Some argue that obesity is a medical condition that the state has a duty to treat; others say personal lifestyle choices should not be funded by taxpayers. Where do you stand?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Patients may miss out on NHS weight-loss jabs in England after GP funding withdrawn",
+     "url": "https://www.theguardian.com/science/2026/nov/23/patients-miss-out-nhs-weight-loss-mounjaro-gp-funding-withdrawn",
+     "date": "2026-11-22"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you try to eat healthily in your daily life?",
+     "Do you do any exercise to stay fit?",
+     "Have you ever visited a doctor for a routine check-up?"
+    ],
+    "p2": {
+     "task": "Describe a time when you tried to improve your health or fitness",
+     "points": [
+      "what you decided to do",
+      "when you started and how long it lasted",
+      "who encouraged or helped you"
+     ],
+     "explain": "and explain how you felt about the experience"
+    },
+    "p3": [
+     "Do you think governments have a responsibility to help people stay healthy?",
+     "Why do you think some people find it hard to maintain a healthy lifestyle?",
+     "Should expensive medical treatments be available to everyone equally, or is it acceptable that access varies from place to place?",
+     "To what extent should individuals be responsible for their own health, rather than relying on the healthcare system?"
+    ]
+   }
+  },
+  {
+   "id": "ayrshire-gp-practices-training-closure",
+   "order": 55,
+   "place": "Ayrshire, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 55.6179,
+   "lon": -4.496,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "17 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Nearly 20 GP surgeries in Ayrshire to close for an afternoon",
+    "high": "Ayrshire GP practices to shut for protected learning time"
+   },
+   "teaser": {
+    "low": "Doctors' surgeries across Ayrshire will close one afternoon for staff training.",
+    "high": "Around 20 practices across North, South and East Ayrshire will suspend services for compulsory training."
+   },
+   "why": "Should GP surgeries be allowed to close during the day for training, or should training happen outside patient hours?",
+   "exam": "To what extent should healthcare providers be required to maintain full services while also meeting staff training obligations?",
+   "hook": {
+    "low": "Have you ever needed a doctor and found the surgery closed?",
+    "high": "Should staff training ever be a reason to close a medical service to the public?"
+   },
+   "text": {
+    "a2": "Almost 20 doctors' surgeries in Ayrshire will close one afternoon for staff training. The closures will affect practices in North, South and East Ayrshire. Surgeries will stop seeing patients from 1pm to 5.30pm.\n\nPeople who need urgent help during this time can call the Ayrshire Urgent Care Service. Pharmacies can also use the same number to contact a practice if needed.",
+    "b1": "Almost 20 GP practices across North, South and East Ayrshire will close one afternoon so staff can take part in training. The closures will run from 1pm to 5.30pm. This kind of event is known as protected learning time, when practices stop normal services so the whole team can train together.\n\nAnyone who needs urgent medical help during the closure can call the Ayrshire Urgent Care Service on 01563 826930. Community pharmacies that need to contact one of the closed practices should use the same number.",
+    "b2": "Almost 20 GP practices across North, South and East Ayrshire are set to close one afternoon for what is called protected learning time. During this period, running from 1pm to 5.30pm, staff across the participating surgeries will take part in training rather than seeing patients.\n\nFor people who need urgent help during those hours, the Ayrshire Urgent Care Service is available on 01563 826930. Community pharmacies needing to reach a closed practice are directed to the same number. The closures are planned across all three Ayrshire council areas, suggesting the training is coordinated at a regional level.",
+    "c1": "Almost 20 GP practices across North, South and East Ayrshire are to close for an afternoon to allow staff to take part in protected learning time, a form of coordinated, compulsory training during which normal services are suspended. The closures will run from 1pm to 5.30pm and cover all three Ayrshire council areas, pointing to a region-wide programme rather than individual practice decisions.\n\nThe arrangement places a clear burden on patients, particularly those without easy access to alternative services. Anyone requiring urgent care during the closure is directed to the Ayrshire Urgent Care Service on 01563 826930, and community pharmacies needing to contact a participating practice are told to use the same line. The existence of that number goes some way to addressing the gap, but it also raises a broader question about how health systems balance the professional development needs of their staff against their duty to remain accessible to the public throughout the working day."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "surgery",
+      "pos": "noun",
+      "def": "a place where a doctor sees patients",
+      "ex": "The surgery opens at 8am on weekdays.",
+      "forms": [
+       "surgeries"
+      ]
+     },
+     {
+      "w": "urgent",
+      "pos": "adjective",
+      "def": "needing attention very soon",
+      "ex": "She made an urgent call to her doctor.",
+      "forms": [
+       "urgent"
+      ]
+     },
+     {
+      "w": "closure",
+      "pos": "noun",
+      "def": "when a place shuts, usually for a short time",
+      "ex": "The closure lasted one afternoon.",
+      "forms": [
+       "closures"
+      ]
+     },
+     {
+      "w": "training",
+      "pos": "noun",
+      "def": "learning new skills for a job",
+      "ex": "All staff took part in the training.",
+      "forms": [
+       "training"
+      ]
+     },
+     {
+      "w": "affect",
+      "pos": "verb",
+      "def": "to have an impact on something",
+      "ex": "The changes will affect patients across the region.",
+      "forms": [
+       "affect",
+       "affecting"
+      ]
+     },
+     {
+      "w": "pharmacy",
+      "pos": "noun",
+      "def": "a shop where you can get medicines",
+      "ex": "The pharmacy can order your prescription.",
+      "forms": [
+       "pharmacies"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "protected learning time",
+      "pos": "noun phrase",
+      "def": "a planned period when staff stop normal work to train together",
+      "ex": "Protected learning time is used in many health services.",
+      "forms": [
+       "protected learning time"
+      ]
+     },
+     {
+      "w": "coordinated",
+      "pos": "adjective",
+      "def": "organised so that different parts work together at the same time",
+      "ex": "The closures were coordinated across all three areas.",
+      "forms": [
+       "coordinated"
+      ]
+     },
+     {
+      "w": "suspend",
+      "pos": "verb",
+      "def": "to stop something for a period of time",
+      "ex": "The practice will suspend services for the afternoon.",
+      "forms": [
+       "suspend",
+       "suspended"
+      ]
+     },
+     {
+      "w": "compulsory",
+      "pos": "adjective",
+      "def": "required; not a matter of choice",
+      "ex": "Attendance at the training session was compulsory.",
+      "forms": [
+       "compulsory"
+      ]
+     },
+     {
+      "w": "accessible",
+      "pos": "adjective",
+      "def": "easy to reach or use",
+      "ex": "The service must remain accessible to all patients.",
+      "forms": [
+       "accessible"
+      ]
+     },
+     {
+      "w": "participating",
+      "pos": "adjective",
+      "def": "taking part in an organised activity",
+      "ex": "Patients of a participating practice should call the helpline.",
+      "forms": [
+       "participating"
+      ]
+     },
+     {
+      "w": "burden",
+      "pos": "noun",
+      "def": "something difficult that a person or group has to deal with",
+      "ex": "The closure places a burden on patients without a car.",
+      "forms": [
+       "burden"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What time will the GP surgeries close, and when will they reopen?",
+     "Do doctors' surgeries ever close for training where you live?",
+     "Do you think it is fair to close a surgery for an afternoon so staff can train?"
+    ],
+    "high": [
+     "What does the fact that all three Ayrshire areas are affected at the same time suggest about how the training is organised?",
+     "Have you ever had difficulty getting medical help because a service was unavailable? What did you do?",
+     "Is it reasonable to ask patients to call an urgent care line so that medical staff can attend training, or should that training always happen outside working hours?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ardrossanherald",
+     "headline": "Almost 20 Ayrshire GP practices to close for training",
+     "url": "https://www.ardrossanherald.com/news/26735509.almost-20-ayrshire-gp-practices-close-training/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "two-herts-mental-health-services-rated-outstanding",
+   "order": 56,
+   "place": "Hertford, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.7957,
+   "lon": -0.0734,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Two mental health services in Hertfordshire get the top rating",
+    "high": "Hertfordshire mental health units earn outstanding CQC ratings"
+   },
+   "teaser": {
+    "low": "Inspectors gave the highest possible score to two services in Hertfordshire.",
+    "high": "Regulators praised the care, leadership and culture at two Hertfordshire mental health services."
+   },
+   "why": "What makes a mental health service truly excellent, and how much should patients' and families' own words count in official ratings?",
+   "exam": "To what extent should patient and family feedback influence the official rating of a healthcare service?",
+   "hook": {
+    "low": "Have you ever felt really listened to by a doctor or nurse?",
+    "high": "How much should patients' personal experiences shape the way health services are judged officially?"
+   },
+   "text": {
+    "a2": "Two mental health services in Hertfordshire, England, have been given the highest possible rating by health inspectors. The services help adults who have serious mental health problems. Patients said they felt safe and supported, and families said they would tell other people to use the service.\n\nInspectors visited hospital wards in June and July 2026. They said staff treated people with kindness and respect. Patients could also try art, gardening, and sport as part of their care. The head of the organisation said the result was well deserved and something all staff could be proud of.",
+    "b1": "Two mental health services run by Hertfordshire Partnership University NHS Foundation Trust have received the highest possible rating from the Care Quality Commission, the body that inspects health services in England. The rated services were acute mental health inpatient wards and forensic secure services, which support people with complex needs in a secure hospital setting.\n\nInspectors visited several wards across Hertfordshire and one clinic in Norfolk during the summer of 2026. They found that patients felt safe and listened to, and that families would recommend the services to others. Staff were praised for treating people with dignity. Care included not only medical treatment but also psychology, art, gardening, and opportunities linked to work and education. The chief executive thanked staff for the difference they make to people's lives every day.",
+    "b2": "Hertfordshire Partnership University NHS Foundation Trust has received outstanding ratings from the Care Quality Commission for two of its mental health services: acute inpatient wards and forensic secure services. The CQC is the independent body that regulates health and social care in England, and an outstanding rating is its highest possible judgement.\n\nInspectors visited six acute wards across three locations in June 2026 and assessed the forensic services in July. They noted a strong safety culture, personalised care, and a wide range of therapeutic activities, including psychology, occupational therapy, art, gardening, and links to education and employment. In the forensic units, staff were recognised for helping patients gain greater independence and control over their own lives. Inspectors also highlighted strong leadership and a culture of research and innovation. The chief executive pointed to the positive feedback from patients and families as the detail that stood out most, saying that people reported feeling safe, respected, and genuinely supported.",
+    "c1": "Hertfordshire Partnership University NHS Foundation Trust has been awarded outstanding ratings by the Care Quality Commission for both its acute mental health inpatient wards and its forensic inpatient and secure services — the regulator's highest possible judgement. The inspections took place in June and July 2026 across sites in Hertfordshire and one facility in Norfolk.\n\nWhat the reports reveal is not simply a tick-box exercise in compliance. Inspectors found a safety culture that was embedded rather than imposed, care that was tailored to individuals rather than standardised, and a therapeutic offer that extended well beyond medication — covering psychology, occupational therapy, art, horticulture, physical activity, and pathways into education and employment. In the forensic services, which care for people with complex mental health or learning disability needs in a secure setting, staff were specifically praised for supporting patients to build independence and self-determination. Inspectors also commended the quality of leadership and an institutional commitment to learning and innovation. Perhaps most significantly, the chief executive chose to highlight patient and family testimony above all else: people reported feeling safe, heard, and respected, and said they would recommend the services. That alignment between clinical standards and lived experience is what distinguishes a genuinely outstanding service from one that merely performs well on paper."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "rating",
+      "pos": "noun",
+      "def": "a score that shows how good something is",
+      "ex": "The hospital got a very high rating from inspectors.",
+      "forms": [
+       "rating",
+       "ratings"
+      ]
+     },
+     {
+      "w": "inspector",
+      "pos": "noun",
+      "def": "a person whose job is to officially check that rules are being followed",
+      "ex": "An inspector visited the ward in June.",
+      "forms": [
+       "inspector",
+       "inspectors"
+      ]
+     },
+     {
+      "w": "ward",
+      "pos": "noun",
+      "def": "a room or area in a hospital for patients",
+      "ex": "Patients on the ward said they felt safe.",
+      "forms": [
+       "ward",
+       "wards"
+      ]
+     },
+     {
+      "w": "dignity",
+      "pos": "noun",
+      "def": "the quality of being treated with respect",
+      "ex": "Staff treated every patient with dignity.",
+      "forms": [
+       "dignity"
+      ]
+     },
+     {
+      "w": "therapy",
+      "pos": "noun",
+      "def": "treatment that helps the mind or body get better",
+      "ex": "Art therapy was available to all patients.",
+      "forms": [
+       "therapy",
+       "therapeutic"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "help given to someone who needs it",
+      "ex": "Families said they felt a lot of support from staff.",
+      "forms": [
+       "support",
+       "supported"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "following official rules and requirements",
+      "ex": "Good care should go beyond simple compliance with regulations.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "embedded",
+      "pos": "adjective",
+      "def": "deeply fixed inside something, not just added on top",
+      "ex": "A strong safety culture was embedded in the team's daily work.",
+      "forms": [
+       "embedded"
+      ]
+     },
+     {
+      "w": "standardised",
+      "pos": "adjective",
+      "def": "made the same for everyone, without individual differences",
+      "ex": "The care was personalised rather than standardised.",
+      "forms": [
+       "standardised"
+      ]
+     },
+     {
+      "w": "horticulture",
+      "pos": "noun",
+      "def": "the activity of growing plants and working in gardens",
+      "ex": "Patients took part in horticulture as part of their treatment.",
+      "forms": [
+       "horticulture",
+       "horticultural"
+      ]
+     },
+     {
+      "w": "self-determination",
+      "pos": "noun",
+      "def": "the ability to make your own choices and control your own life",
+      "ex": "Staff worked to increase patients' self-determination.",
+      "forms": [
+       "self-determination"
+      ]
+     },
+     {
+      "w": "testimony",
+      "pos": "noun",
+      "def": "a spoken or written statement about personal experience",
+      "ex": "Patient testimony was central to the inspectors' findings.",
+      "forms": [
+       "testimony"
+      ]
+     },
+     {
+      "w": "judgement",
+      "pos": "noun",
+      "def": "an official decision or conclusion",
+      "ex": "An outstanding judgement is the highest a service can receive.",
+      "forms": [
+       "judgement"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two services received the highest rating from inspectors?",
+     "Are mental health services in your country checked by an independent body like this? What do people think of them?",
+     "Do you think patients' own words about their care should influence an official rating? Why or why not?"
+    ],
+    "high": [
+     "The chief executive said feedback from patients and families was the detail that stood out most. What does that suggest about what she values most in her organisation's work?",
+     "Have you or someone you know ever been in a situation where the official quality of a service did not match the real experience? What happened?",
+     "Is it possible for a secure or locked facility to also be a place where people gain independence? How might that work in practice?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hertsad",
+     "headline": "Two Herts mental health services rated outstanding by CQC",
+     "url": "https://www.hertsad.co.uk/news/26767150.two-herts-mental-health-services-rated-outstanding-cqc/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your mental health?",
+     "Do you think people in your country talk openly about mental health?",
+     "Have you ever visited someone in hospital, or been a patient yourself?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know received very good care or support from a professional.",
+     "points": [
+      "What the situation was and what kind of help was needed",
+      "When this happened and where it took place",
+      "Who provided the care or support and what they did"
+     ],
+     "explain": "and explain why you felt the care or support was especially good."
+    },
+    "p3": [
+     "Why do you think it is important to have independent organisations that check the quality of hospitals and health services?",
+     "In what ways can activities like art, gardening, or sport help people who are dealing with mental health problems?",
+     "Do you think governments spend enough money on mental health services compared with physical health services? Why or why not?",
+     "Some people argue that the best way to judge a health service is to ask the patients themselves, not outside inspectors. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "two-in-five-uk-adults-feel-under-attack",
+   "order": 57,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Many people with mental health conditions feel attacked by the news",
+    "high": "Mental health debate leaves millions feeling judged and disbelieved"
+   },
+   "teaser": {
+    "low": "A new study says news stories and politics are hurting people with mental health conditions.",
+    "high": "Research reveals a sharp gap between public sympathy and the lived experience of those with mental health or neurodevelopmental conditions."
+   },
+   "why": "Whether political debate about mental health benefits helps or harms vulnerable people is something reasonable people disagree about.",
+   "exam": "To what extent does media coverage of mental health shape public attitudes, and whose responsibility is it to ensure that coverage is fair?",
+   "hook": {
+    "low": "Does the news make you feel understood or judged?",
+    "high": "When does public debate about mental health help people, and when does it cause harm?"
+   },
+   "text": {
+    "a2": "A new study asked over 2,000 adults in the UK about mental health in the news. Two in five people with mental health or brain-development conditions said they feel \"under attack\" because of recent news stories and political debates. Many said they felt misunderstood, judged, or not believed.\n\nAt the same time, most British people — 73% — think everyone should get support, whether their condition is physical or mental. A doctor who worked on the study said stigma is still a serious problem, and that people with these conditions often hide how bad they feel, even when asking for help.",
+    "b1": "A study of over 2,000 UK adults found that two in five people with mental health or neurodevelopmental conditions feel \"under attack\" because of how these topics are covered in politics and the media. Around two-thirds said they feel misunderstood, 64% feel judged, and 60% feel not believed.\n\nDespite this, 73% of the British public believe everyone should receive support regardless of whether their condition is physical or mental. Only 15% think mental or behavioural conditions deserve less support than physical ones. A consultant psychiatrist said patients are far more likely to hide their difficulties than exaggerate them, making it especially serious that they feel disbelieved. One autistic woman with ADHD said the constant public debate over her needs is exhausting.",
+    "b2": "New research has found that two in five UK adults with mental health or neurodevelopmental conditions feel \"under attack\" as a result of recent political debate and media coverage. In a survey of over 2,000 people, around two-thirds of those with direct experience said they feel misunderstood; 64% feel judged, and 60% feel they are not believed. Many also reported feeling powerless and hopeless.\n\nThe findings are complicated by the fact that public attitudes appear broadly sympathetic. Nearly three-quarters of British adults think everyone deserves support regardless of their condition, and only 15% believe mental or behavioural conditions warrant less help than physical ones. Yet a gap in action remains: people are noticeably less willing to seek help for mental health conditions than for physical ones. A psychiatrist involved in the research warned that patients typically downplay their symptoms rather than exaggerate them, making the widespread feeling of being disbelieved particularly damaging.",
+    "c1": "Research commissioned by Clinical Partners and conducted among over 2,000 UK adults has exposed a troubling contradiction at the heart of the current mental health debate. Two in five people with mental health or neurodevelopmental conditions say recent political coverage has left them feeling \"under attack,\" while two-thirds feel misunderstood and 60% feel not believed. These are not simply feelings of discomfort; psychiatrists note that such patients are already prone to downplaying their difficulties even when actively seeking professional help, so a public atmosphere of suspicion compounds an existing vulnerability.\n\nWhat makes the findings harder to dismiss is that general public opinion does not appear hostile. Nearly three-quarters of respondents believed support should be provided according to need regardless of condition type, and only 15% thought mental or behavioural conditions deserved less help than physical ones. The problem, the data suggest, lies not in widespread prejudice but in the specific language of political and media debate — debates over benefit claims and diagnoses that, however legitimate as policy questions, land very differently on the people they describe. Andy Bell of the Centre for Mental Health called this a \"long-running inequity\" in how mental and physical health are treated by the system, one that continues despite measurable progress in public awareness."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "condition",
+      "pos": "noun",
+      "def": "a health problem that affects someone over time",
+      "ex": "She was diagnosed with a condition that affects her memory.",
+      "forms": [
+       "condition",
+       "conditions"
+      ]
+     },
+     {
+      "w": "stigma",
+      "pos": "noun",
+      "def": "a feeling of shame or unfair judgment attached to something",
+      "ex": "There is still stigma around asking for help with mental health.",
+      "forms": [
+       "stigma"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "help given to someone who needs it",
+      "ex": "The government offers financial support to people who cannot work.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "judged",
+      "pos": "verb (past participle)",
+      "def": "made to feel that people have a bad opinion of you",
+      "ex": "He felt judged when he told people about his anxiety.",
+      "forms": [
+       "judged"
+      ]
+     },
+     {
+      "w": "debate",
+      "pos": "noun",
+      "def": "a public discussion where people share different opinions",
+      "ex": "There is a lot of debate about how to pay for mental health services.",
+      "forms": [
+       "debate"
+      ]
+     },
+     {
+      "w": "diagnosis",
+      "pos": "noun",
+      "def": "a doctor's decision about what condition a person has",
+      "ex": "Getting a diagnosis helped her understand why she struggled at school.",
+      "forms": [
+       "diagnosis"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "neurodevelopmental",
+      "pos": "adjective",
+      "def": "relating to how the brain grows and develops, affecting behaviour or learning",
+      "ex": "ADHD and autism are described as neurodevelopmental conditions.",
+      "forms": [
+       "neurodevelopmental"
+      ]
+     },
+     {
+      "w": "inequity",
+      "pos": "noun",
+      "def": "a situation where people are treated unfairly and not given equal opportunities",
+      "ex": "There is a long-running inequity in how mental and physical health are funded.",
+      "forms": [
+       "inequity"
+      ]
+     },
+     {
+      "w": "stigma",
+      "pos": "noun",
+      "def": "a mark of shame or social disapproval attached to something",
+      "ex": "Stigma stops many people from admitting they need mental health support.",
+      "forms": [
+       "stigma"
+      ]
+     },
+     {
+      "w": "downplay",
+      "pos": "verb",
+      "def": "to make something seem less serious or important than it really is",
+      "ex": "Patients often downplay their symptoms even when speaking to a doctor.",
+      "forms": [
+       "downplay"
+      ]
+     },
+     {
+      "w": "empathy",
+      "pos": "noun",
+      "def": "the ability to understand and share what another person feels",
+      "ex": "The survey found high levels of empathy among the general public.",
+      "forms": [
+       "empathy"
+      ]
+     },
+     {
+      "w": "disbelieved",
+      "pos": "verb (past participle)",
+      "def": "not accepted as telling the truth",
+      "ex": "Many respondents said they felt disbelieved when describing their condition.",
+      "forms": [
+       "disbelieved"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "verb",
+      "def": "to make a problem worse by adding something to it",
+      "ex": "A hostile media environment compounds the difficulties already faced by vulnerable people.",
+      "forms": [
+       "compounds"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How did two in five people with mental health conditions feel about recent news stories and political debates?",
+     "Is mental health discussed in a kind or unkind way in the news in your country?",
+     "Do you think people with mental health conditions are treated fairly by society? Why or why not?"
+    ],
+    "high": [
+     "The public says it is sympathetic, yet people with mental health conditions still feel judged — what does the research suggest explains this gap?",
+     "Have you ever changed your opinion about a health or social issue because of the way it was reported in the media?",
+     "Is it possible to have an honest political debate about mental health benefits without causing harm to the people affected?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thesun",
+     "headline": "Two in five UK adults with mental health or neurodevelopmental conditions feel ‘under attack’",
+     "url": "https://www.thesun.co.uk/health/41147189/uk-adults-mental-health-feel-under-attack/",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "nhs-reform-scotland-fragmented-mental-health",
+   "order": 58,
+   "place": "Edinburgh, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 55.9533,
+   "lon": -3.1883,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "16 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Scotland's mental health system needs big changes",
+    "high": "Scotland's fractured mental health system faces a once-in-a-generation overhaul"
+   },
+   "teaser": {
+    "low": "Too many people in Scotland wait years for mental health help.",
+    "high": "A psychiatrist argues that NHS reform will mean nothing unless mental health is put at its centre."
+   },
+   "why": "Should governments restructure health systems from the top down, or fix funding and staffing first?",
+   "exam": "To what extent should clinical professionals, rather than administrators, have control over how health services are designed and funded?",
+   "hook": {
+    "low": "Have you ever had to wait a long time to see a doctor?",
+    "high": "When a health system is failing, should doctors or politicians decide how to fix it?"
+   },
+   "text": {
+    "a2": "In Scotland, many people wait years to get help for mental health problems. Some only receive care when things become very serious. Doctors say the system is too complicated, with too many different organisations in charge.\n\nThe Scottish government now wants to reduce the number of health boards from 14 to two. A psychiatrist writing about this says mental health must be central to any reform. She says more money alone is not enough — the system must be clearer and fairer for everyone.",
+    "b1": "In Scotland, people seeking mental health treatment often wait years. Some families say help only arrives when a loved one reaches crisis point. The system is managed by 14 health boards and dozens of other bodies, each with different rules and priorities, which makes joined-up care very difficult.\n\nA recent report by the Royal College of Psychiatrists describes a system that is poorly coordinated and unclear about who is responsible when things go wrong. The Scottish government is now considering cutting the number of health boards from 14 to two. A psychiatrist argues this is a rare opportunity — but only if mental health is treated as a priority from the start, not added as an afterthought later.",
+    "b2": "Scotland's mental health services are spread across 14 health boards and dozens of partnership bodies, each with its own priorities. The result is a fragmented system where it is often unclear who is responsible when care falls short. People waiting for help with conditions such as ADHD can face waits of several years, and many families report that support only becomes available once a crisis has already occurred.\n\nThe Royal College of Psychiatrists recently described the system as poorly coordinated and lacking strong clinical leadership. Scotland's government is now considering cutting the number of health boards from 14 to two — the most significant structural change in a generation. A psychiatrist leading this debate argues that the reform could succeed, but only if mental health is placed at the centre of it. She also points out that record spending on mental health has not clearly improved outcomes, partly because it is impossible to trace how funding flows through the current system to frontline services.",
+    "c1": "Scotland's mental health system is organised across 14 territorial health boards, 30 integration joint boards and 31 health and social care partnerships — a structure so complex that responsibility for patient safety and service delivery is effectively dispersed to the point where no single body can be held clearly accountable. The Royal College of Psychiatrists' report, Mental Health at the Fault Line, describes a system that was designed to bring services together but has in practice become more fragmented over time. People with conditions such as ADHD routinely wait several years for assessment, and many families report that meaningful support is withheld until a full crisis occurs.\n\nThe Scottish government's proposal to reduce health boards from 14 to two represents the most significant structural change to NHS Scotland in a generation. A leading psychiatrist welcomes this as a rare opportunity, but argues it will amount to nothing if mental health is treated as secondary to physical health — a pattern she says the current system entrenches. She notes that Scotland already spends record amounts on mental health in theory, yet clinicians report rising access thresholds and worsening workforce shortages. The core problem, she argues, is that funding cannot be traced from national allocation to frontline care, that psychiatrists are held accountable for outcomes they have no real power to shape, and that structural reform without genuine clinical leadership and transparent funding will simply reproduce the same failures at a different scale."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "crisis",
+      "pos": "noun",
+      "def": "a moment when a situation becomes very serious and dangerous",
+      "ex": "She only got help after reaching crisis point.",
+      "forms": [
+       "crisis",
+       "crisis point"
+      ]
+     },
+     {
+      "w": "fragmented",
+      "pos": "adjective",
+      "def": "broken into many separate parts that do not work well together",
+      "ex": "The fragmented system made it hard to get care.",
+      "forms": [
+       "fragmented"
+      ]
+     },
+     {
+      "w": "reform",
+      "pos": "noun",
+      "def": "a change made to improve a system",
+      "ex": "The government announced a major reform of the NHS.",
+      "forms": [
+       "reform"
+      ]
+     },
+     {
+      "w": "accountable",
+      "pos": "adjective",
+      "def": "responsible for decisions and expected to explain them",
+      "ex": "No single body was clearly accountable for the delays.",
+      "forms": [
+       "accountable",
+       "accountability"
+      ]
+     },
+     {
+      "w": "priority",
+      "pos": "noun",
+      "def": "something treated as more important than other things",
+      "ex": "Mental health must be a priority in any new plan.",
+      "forms": [
+       "priority"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people who work in a particular area or organisation",
+      "ex": "Workforce shortages made the problem worse.",
+      "forms": [
+       "workforce",
+       "workforce shortages"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "fragmented",
+      "pos": "adjective",
+      "def": "split into disconnected parts that do not function as a whole",
+      "ex": "Responsibility was so fragmented that no one could be held to account.",
+      "forms": [
+       "fragmented"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the condition of being clearly responsible and answerable for outcomes",
+      "ex": "The report identified a serious lack of accountability across the system.",
+      "forms": [
+       "accountability",
+       "accountable"
+      ]
+     },
+     {
+      "w": "clinical leadership",
+      "pos": "noun phrase",
+      "def": "guidance and decision-making by practising doctors rather than managers",
+      "ex": "Reform without clinical leadership risks repeating old mistakes.",
+      "forms": [
+       "clinical leadership"
+      ]
+     },
+     {
+      "w": "entrenched",
+      "pos": "adjective",
+      "def": "so firmly established that it is very difficult to change",
+      "ex": "The inequality of access was deeply entrenched in the structure itself.",
+      "forms": [
+       "entrenches"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the level at which something begins or is allowed to happen",
+      "ex": "Rising access thresholds meant only the most severe cases were seen.",
+      "forms": [
+       "thresholds"
+      ]
+     },
+     {
+      "w": "dispersed",
+      "pos": "adjective",
+      "def": "spread across many different bodies rather than held in one place",
+      "ex": "Authority was dispersed across dozens of organisations.",
+      "forms": [
+       "dispersed"
+      ]
+     },
+     {
+      "w": "allocation",
+      "pos": "noun",
+      "def": "the amount of money or resource officially assigned to a purpose",
+      "ex": "It was impossible to trace the funding from national allocation to frontline care.",
+      "forms": [
+       "allocation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How long do some people in Scotland wait for mental health help?",
+     "Is it easy to get mental health treatment quickly in your country?",
+     "Do you think governments spend enough money on mental health? Why or why not?"
+    ],
+    "high": [
+     "What does the writer suggest is the main reason that record spending has not improved outcomes?",
+     "Have you or anyone you know ever experienced long waits for healthcare? How did it affect you?",
+     "Is structural reform — changing the number of organisations in charge — ever enough on its own to fix a failing public service?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heraldscotland",
+     "headline": "Why NHS reform must fix Scotland’s fragmented mental health system",
+     "url": "https://www.heraldscotland.com/politics/holyrood/26733356.nhs-reform-must-fix-scotlands-fragmented-mental-health-system/?ref=rss",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "id": "pharmacist-2027-rules",
+   "order": 59,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "New rules for weight loss medicines in the UK",
+    "high": "UK tightens regulation of weight loss drugs ahead of 2027"
+   },
+   "teaser": {
+    "low": "A pharmacist explains what is changing and what the rules already are.",
+    "high": "Stricter checks and unlicensed drugs on sale online: a pharmacist sets the record straight."
+   },
+   "why": "Whether weight loss drugs should be easy to get online, or tightly controlled, is something people strongly disagree about.",
+   "exam": "To what extent should governments control access to prescription weight loss medication sold through online pharmacies?",
+   "hook": {
+    "low": "Would you buy medicine online without seeing a doctor first?",
+    "high": "Should online pharmacies be allowed to prescribe medication based on a questionnaire alone?"
+   },
+   "text": {
+    "a2": "In the UK, people can now buy some weight loss medicines online. A pharmacist named Umar Razzaq says the rules are getting stricter. Patients must have a proper consultation with a registered prescriber. They also need a BMI of 30 or above, or a BMI between 27 and 30 with a weight-related health condition.\n\nThe UK was the first country in Europe to approve a new daily weight loss pill called orforglipron. It is not yet available on the NHS. Some other medicines are still in clinical trials and are not legal to sell yet. Anything sold online as retatrutide is currently unlicensed and illegal.",
+    "b1": "A pharmacist in the UK has explained recent and upcoming changes to weight loss medication. Umar Razzaq, from PharmacyOnline, says the UK has led the way in Europe. It was the first country to approve orforglipron, a once-daily pill that helps with weight and type 2 diabetes. It is currently available on private prescription but is not yet on the NHS.\n\nRegulations are also getting tighter. Since February 2025, prescribers have been required to verify a patient's BMI independently — a photo with a set of scales or a video call, for example. Some drugs still in trials, such as retatrutide, are not licensed in the UK. Mr Razzaq warned that anything sold online under that name is unregulated and illegal.",
+    "b2": "A UK pharmacist has spoken about changes to weight loss medication rules, both now and in the years ahead. Umar Razzaq of PharmacyOnline says the UK has been a pioneer in Europe, becoming the first country to approve orforglipron — a once-daily pill that targets weight and type 2 diabetes. It was approved by the medicines regulator in August 2026 and is available on private prescription, while health body NICE is assessing whether it should be offered on the NHS.\n\nRegulation is tightening in other ways too. Online prescribers must independently verify a patient's BMI, not simply rely on a questionnaire. Patients must meet specific criteria: a BMI of 30 or above, or between 27 and 30 alongside a weight-related health condition. Meanwhile, some treatments — including retatrutide, which targets three hormones linked to appetite and blood sugar — are still in late-stage trials and are not expected to be licensed before 2027. Mr Razzaq warned that any product sold online under that name right now is unlicensed and illegal.",
+    "c1": "A pharmacist has outlined the current state of weight loss medication in the UK, stressing both the country's regulatory progress and the dangers of an unregulated online market. Umar Razzaq of PharmacyOnline notes that the UK was the first European country to authorise orforglipron, a once-daily pill that acts on the same hormonal pathway as injectable drugs such as Wegovy and Mounjaro. Approved by the MHRA in August 2026, it is available via private prescription while NICE evaluates whether it meets the threshold for NHS funding — a process that often takes years and hinges on cost-effectiveness as much as clinical benefit.\n\nThe tightening of rules is a direct response to a market that expanded rapidly and, in parts, recklessly. Since February 2025, prescribers have been required to verify BMI independently rather than accepting a patient's self-reported figure on a form. Patients must also meet licensed criteria — a BMI of 30 or above, or 27 to 30 with at least one related health condition. The more experimental drug retatrutide, which targets receptors for three separate hormones, is still in phase 3 trials and will not be licensed in the UK before 2027 at the earliest. Mr Razzaq was direct: anything currently marketed online as retatrutide is unregulated, unlicensed, and illegal, exposing buyers to unknown risk."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "medicine",
+      "pos": "noun",
+      "def": "a substance you take to treat or prevent illness",
+      "ex": "The doctor gave her a medicine to help control her blood sugar.",
+      "forms": [
+       "medicine",
+       "medicines"
+      ]
+     },
+     {
+      "w": "prescription",
+      "pos": "noun",
+      "def": "an official written permission from a doctor to get a specific medicine",
+      "ex": "You need a prescription to buy this drug from a pharmacy.",
+      "forms": [
+       "prescription"
+      ]
+     },
+     {
+      "w": "approved",
+      "pos": "verb (past participle)",
+      "def": "officially accepted as safe and allowed to be used",
+      "ex": "The pill was approved by the regulator last year.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "BMI",
+      "pos": "noun",
+      "def": "a number calculated from a person's height and weight",
+      "ex": "The doctor checked her BMI before recommending the treatment.",
+      "forms": [
+       "BMI"
+      ]
+     },
+     {
+      "w": "clinical trial",
+      "pos": "noun",
+      "def": "a scientific study on people to test whether a medicine is safe and works",
+      "ex": "The drug is still in a clinical trial and cannot be sold yet.",
+      "forms": [
+       "clinical trials"
+      ]
+     },
+     {
+      "w": "illegal",
+      "pos": "adjective",
+      "def": "against the law",
+      "ex": "Selling that medicine online is illegal.",
+      "forms": [
+       "illegal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authorise",
+      "pos": "verb",
+      "def": "to give official permission for something",
+      "ex": "The regulator authorised the new drug after reviewing the trial data.",
+      "forms": [
+       "authorise",
+       "authorised"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official body that controls a particular industry or activity",
+      "ex": "The medicines regulator can ban a drug if it proves unsafe.",
+      "forms": [
+       "regulator"
+      ]
+     },
+     {
+      "w": "unlicensed",
+      "pos": "adjective",
+      "def": "not given official permission to be sold or used",
+      "ex": "Unlicensed medicines have not been checked for safety.",
+      "forms": [
+       "unlicensed"
+      ]
+     },
+     {
+      "w": "scrutiny",
+      "pos": "noun",
+      "def": "very careful and critical examination",
+      "ex": "The company's marketing came under scrutiny after complaints.",
+      "forms": [
+       "scrutiny"
+      ]
+     },
+     {
+      "w": "pathway",
+      "pos": "noun",
+      "def": "a series of steps or processes in the body that produce a particular result",
+      "ex": "The drug works by blocking a hormonal pathway linked to appetite.",
+      "forms": [
+       "pathway",
+       "pathways"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the level at which something starts to apply or take effect",
+      "ex": "The drug did not meet the cost-effectiveness threshold for NHS funding.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "verified",
+      "pos": "verb (past participle)",
+      "def": "confirmed as true or accurate through independent checking",
+      "ex": "The patient's weight must be independently verified, not simply self-reported.",
+      "forms": [
+       "verified",
+       "verify"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What must a patient have checked before they can get a weight loss prescription online?",
+     "Are medicines for weight loss easy to get where you live, or is it very difficult?",
+     "Do you think it is a good idea to make the rules for online pharmacies stricter?"
+    ],
+    "high": [
+     "What does the article suggest about why the UK introduced stricter BMI verification rules?",
+     "Have you or someone you know ever bought medication or health products online? What was the experience like?",
+     "Is it fair that a drug available on private prescription may take years before it is available on the NHS?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mirror",
+     "headline": "Pharmacist shares update on 2027 changes to weight loss medication rules",
+     "url": "https://www.mirror.co.uk/news/health/pharmacist-shares-update-2027-changes-37919235",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually try to stay healthy in your daily life?",
+     "Do you think people in your country pay enough attention to their health?",
+     "Have you ever changed your diet or exercise habits for health reasons?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know made a change to improve their health",
+     "points": [
+      "what change was made",
+      "when this happened",
+      "who was involved or influenced the decision"
+     ],
+     "explain": "and explain whether the change made a real difference"
+    },
+    "p3": [
+     "Do you think governments should make it easy or difficult for people to get medicines without seeing a doctor in person?",
+     "Some people say that new medicines for weight loss take pressure off individuals to change their lifestyle. Do you agree?",
+     "How much responsibility should a person have for their own health, compared with the responsibility of the state?",
+     "To what extent do you think the drive to develop and approve new drugs quickly can create risks for patients and society?"
+    ]
+   }
+  },
+  {
+   "id": "ad-flood-poll",
+   "order": 60,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Too many adverts for weight-loss jabs in the UK",
+    "high": "Poll reveals Britain is saturated with weight-loss injection advertising"
+   },
+   "teaser": {
+    "low": "A survey found that many people in the UK see adverts for weight-loss jabs every day — and some are buying them illegally.",
+    "high": "A new poll shows most British adults have seen weight-loss injection ads recently, and a black market is putting lives at risk."
+   },
+   "why": "Whether governments should restrict advertising for prescription drugs — and who is responsible when people are harmed by unregulated medicines.",
+   "exam": "To what extent should pharmaceutical companies be held responsible for the black market that grows around their products?",
+   "hook": {
+    "low": "Have you ever bought something for your health without seeing a doctor first?",
+    "high": "When people buy prescription medicines without medical advice, who bears the greater responsibility — the individual or the state?"
+   },
+   "text": {
+    "a2": "A new survey in the UK found that more than a third of people see adverts for weight-loss injections every day. The drugs are only legal with a doctor's prescription, but nearly one in five people said they had bought them without one.\n\nFake versions of these injections are being sold illegally. Last year, police found 12,000 fake injection pens worth £2 million in a warehouse. Some of these fake jabs contain insulin, which is very dangerous. One woman went into a coma after using one she bought online. Another went to hospital with severe stomach pain after buying one from a beauty salon.",
+    "b1": "A poll of 500 UK adults found that 36 per cent see adverts for weight-loss injections at least once a day, and 78 per cent had seen them advertised in the past six months. The drugs — including brands called Wegovy and Mounjaro — are only legal when prescribed by a doctor, but around 1.6 million people in the UK use them each year.\n\nThe heavy advertising has helped create a large illegal market. Regulators recently seized 12,000 fake injection pens worth £2 million from a warehouse. Some fakes contain insulin, which can cause a dangerous drop in blood sugar. One woman went into a coma after injecting a pen bought online for £150. Even the legal drugs carry risks: more than 200 deaths and 158,000 bad reactions have been reported, though a direct link has not been proved.",
+    "b2": "A survey of 500 UK adults found that more than a third see adverts for weight-loss injections every single day, and 78 per cent had seen them promoted in the past six months. Drugs such as Wegovy and Mounjaro are legally available only with a prescription, yet nearly one in five people surveyed said they had bought them without one, and more than a quarter had seen unregulated versions sold online.\n\nThe scale of advertising has fuelled a dangerous black market. Last month, regulators seized 12,000 counterfeit injection pens worth £2 million from a single warehouse. Some fake pens contain insulin rather than the intended drug, which can cause blood sugar to fall to a life-threatening level. One woman in Oxfordshire fell into a diabetic coma after using a pen she bought online for £150. Even licensed versions carry real risks: over 200 deaths and more than 158,000 adverse reactions have been reported to regulators, including rare cases of fatal pancreatitis, though the drugs have not been proved to be directly responsible.",
+    "c1": "A poll of 500 UK adults, commissioned by Saga Health Insurance, found that 36 per cent encounter adverts for weight-loss injections at least once a day, and 78 per cent had seen them promoted within the past six months. Drugs such as Wegovy and Mounjaro are prescription-only medicines, yet nearly one in five respondents admitted to obtaining them without a prescription, and more than a quarter had seen unregulated versions marketed online. Around 1.6 million UK adults use these drugs annually, and the relentless advertising has clearly outpaced the regulatory framework designed to contain them.\n\nThe consequences are serious. Last month the MHRA seized 12,000 counterfeit injection pens worth £2 million from a warehouse in Birmingham. Some of these contained insulin rather than semaglutide, the intended active ingredient, causing blood sugar to collapse without warning. One woman in Oxfordshire fell into a diabetic coma; another was hospitalised with severe abdominal pain after buying a jab from a beauty salon before a holiday. The risks are not confined to the black market: more than 200 deaths and 158,000 adverse reactions — including rare fatal cases of pancreatitis — have been reported in connection with the licensed drugs, though a direct causal link has not been established. Medical professionals warn that without a proper assessment, conditions such as thyroid disease, eating disorders or existing pancreatitis may go undetected, turning a treatment meant to help into one that harms."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "prescription",
+      "pos": "noun",
+      "def": "an official note from a doctor allowing you to get medicine",
+      "ex": "You need a prescription to buy this medicine at the pharmacy.",
+      "forms": [
+       "prescription",
+       "prescription"
+      ]
+     },
+     {
+      "w": "survey",
+      "pos": "noun",
+      "def": "a set of questions asked to a group of people to find out their opinions",
+      "ex": "A survey found that most students walk to school.",
+      "forms": [
+       "survey",
+       "poll"
+      ]
+     },
+     {
+      "w": "illegal",
+      "pos": "adjective",
+      "def": "not allowed by law",
+      "ex": "It is illegal to sell medicine without a licence.",
+      "forms": [
+       "illegal",
+       "unregulated"
+      ]
+     },
+     {
+      "w": "injection",
+      "pos": "noun",
+      "def": "medicine that is put into the body using a needle",
+      "ex": "The nurse gave him an injection in his arm.",
+      "forms": [
+       "injection",
+       "jab"
+      ]
+     },
+     {
+      "w": "insulin",
+      "pos": "noun",
+      "def": "a substance in the body that controls the amount of sugar in the blood",
+      "ex": "Diabetics often need extra insulin to stay healthy.",
+      "forms": [
+       "insulin"
+      ]
+     },
+     {
+      "w": "seizure",
+      "pos": "noun",
+      "def": "the act of officially taking something away because it is against the law",
+      "ex": "Police carried out a seizure of fake goods at the port.",
+      "forms": [
+       "seized"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "counterfeit",
+      "pos": "adjective",
+      "def": "made to look like something real in order to deceive people",
+      "ex": "Counterfeit medicines can be extremely dangerous.",
+      "forms": [
+       "counterfeit",
+       "fake"
+      ]
+     },
+     {
+      "w": "adverse reaction",
+      "pos": "noun phrase",
+      "def": "a harmful or unexpected effect of a medicine",
+      "ex": "Patients must report any adverse reaction to their doctor immediately.",
+      "forms": [
+       "adverse reactions"
+      ]
+     },
+     {
+      "w": "pancreatitis",
+      "pos": "noun",
+      "def": "a painful and sometimes life-threatening inflammation of the pancreas",
+      "ex": "A small number of patients developed fatal pancreatitis after taking the drug.",
+      "forms": [
+       "pancreatitis"
+      ]
+     },
+     {
+      "w": "semaglutide",
+      "pos": "noun",
+      "def": "the active medical compound in certain weight-loss and diabetes drugs",
+      "ex": "The pen was labelled as containing semaglutide, but it did not.",
+      "forms": [
+       "semaglutide"
+      ]
+     },
+     {
+      "w": "regulatory framework",
+      "pos": "noun phrase",
+      "def": "the set of laws and rules that control an industry or activity",
+      "ex": "The regulatory framework for online pharmacies has not kept up with demand.",
+      "forms": [
+       "regulatory framework"
+      ]
+     },
+     {
+      "w": "booming",
+      "pos": "adjective",
+      "def": "growing very fast and making a lot of money",
+      "ex": "A booming black market developed around the shortage of licensed drugs.",
+      "forms": [
+       "booming"
+      ]
+     },
+     {
+      "w": "unregulated",
+      "pos": "adjective",
+      "def": "not controlled by official rules or checks",
+      "ex": "Unregulated products sold online carry unknown risks.",
+      "forms": [
+       "unregulated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did regulators find in a warehouse in Birmingham?",
+     "Do you ever see adverts for medicines or health products in your country? Where?",
+     "Do you think companies should be allowed to advertise prescription medicines directly to the public?"
+    ],
+    "high": [
+     "What does the gap between the number of people using these drugs and the number buying them illegally suggest about the prescription system?",
+     "Have you ever felt pressure — from adverts or social media — to try a health product? What did you do?",
+     "Should individuals who buy unregulated medicines be treated as victims, or do they bear responsibility for the risks they take?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Dailymail",
+     "headline": "Britain is being flooded by adverts pushing weight-loss jabs, poll finds",
+     "url": "https://www.dailymail.com/health/article-16329239/Britain-flooded-adverts-weight-loss-jabs.html",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you think there are too many advertisements for health products where you live?",
+     "Have you ever bought something because you saw an advert for it online?",
+     "Do you usually check whether a medicine or health product is safe before you use it?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a decision about your health or the health of someone you know",
+     "points": [
+      "what the health issue or decision was",
+      "when this happened and how you found out about your options",
+      "who helped you make the decision or who you spoke to about it"
+     ],
+     "explain": "and explain how you felt about the decision afterwards and whether you would do the same thing again"
+    },
+    "p3": [
+     "Do you think governments should control the way medicines and health products are advertised to ordinary people? Why or why not?",
+     "Some people buy medicines online without seeing a doctor first. Why do you think they do this?",
+     "Who do you think is more responsible when someone is harmed by an unsafe product they bought online — the seller, the government, or the buyer themselves?",
+     "To what extent do you think stricter advertising rules alone are enough to protect the public from dangerous health products, or do wider changes in society need to happen as well?"
+    ]
+   }
+  },
+  {
+   "id": "alzheimers-jab-halves-decline",
+   "order": 61,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "18 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Alzheimer's injection slows memory loss by half, trial shows",
+    "high": "Alzheimer's drug cuts cognitive decline by 54% in phase two trial"
+   },
+   "teaser": {
+    "low": "A new injection given twice a year slowed Alzheimer's disease in a clinical trial.",
+    "high": "A gene-silencing drug reduced the tau protein linked to Alzheimer's by more than half in early-stage patients."
+   },
+   "why": "The NHS has not yet approved even the first drugs shown to slow Alzheimer's, so this raises questions about how quickly new treatments reach patients.",
+   "exam": "To what extent should governments prioritise funding for experimental treatments before large-scale trials have confirmed their results?",
+   "hook": {
+    "low": "Would you take part in a medical trial if it might help you?",
+    "high": "If a treatment showed strong early results but needed further testing, should patients be allowed to access it immediately?"
+   },
+   "text": {
+    "a2": "A new injection for Alzheimer's disease was tested on 416 people with early signs of the illness. Patients who received it twice a year had 54% less memory and thinking decline than patients who did not get it. Researchers said the results were very promising.\n\nThe injection works by reducing a protein called tau. Tau builds up inside brain cells and damages them. Doctors said they still need a larger trial to be sure the treatment works. Some patients already want to join the next trial.",
+    "b1": "A new Alzheimer's treatment given twice a year slowed memory and thinking decline by 54% in a clinical trial, researchers announced at a conference in Boston. The trial included 416 people with early Alzheimer's disease. The best results came from a group of 60 patients who received the lowest dose, once every six months.\n\nThe drug works by reducing a protein called tau, which forms harmful tangles inside brain cells. Researchers said this was the first trial to show that lowering tau could slow the disease. However, the results still need to be confirmed in a larger study. The NHS has not yet made even the first approved Alzheimer's drugs available to most patients in the UK.",
+    "b2": "A new Alzheimer's treatment given just twice a year slowed the decline of memory and thinking by 54% in a clinical trial, researchers reported at a conference in Boston. The international phase two trial, called CELIA, followed 416 people with early Alzheimer's over 96 weeks. The strongest results came from 60 patients given the lowest dose — 60mg injected into the spinal fluid every 24 weeks.\n\nThe drug, diranersen, uses gene-silencing technology to reduce tau, a protein that builds up in tangles inside brain cells and is associated with cell death. Researchers said this was the first trial to demonstrate that lowering tau could slow the progression of the disease. Brain scans suggested the drug was not simply slowing the build-up of tau but actually reducing protein that had already accumulated. Longer follow-up is needed to establish whether the benefits last, and a larger trial is required before firm conclusions can be drawn. Meanwhile, the NHS has still not made even the first generation of approved Alzheimer's drugs widely available to UK patients.",
+    "c1": "A clinical trial of diranersen, an Alzheimer's drug given by injection into the spinal fluid twice a year, slowed cognitive decline by 54% over 96 weeks, researchers announced at the Clinical Trials on Alzheimer's Disease conference in Boston. The international phase two trial, known as CELIA, recruited 416 people with early Alzheimer's, including those with mild cognitive impairment and mild dementia. The most striking results came from a group of just 60 patients receiving the lowest dose, a finding the researchers acknowledged was unexpected, since the trial had originally set out to show that higher doses produced greater benefit.\n\nThe drug works through gene-silencing technology, blocking the cellular instructions that produce tau — the protein that accumulates in tangles inside brain cells and is linked to neurodegeneration. Brain scan data suggested the drug was not merely slowing new accumulation but reducing tau that had already built up, a distinction researchers described as significant. Earlier drugs licensed in the UK target amyloid, a different protein; those treatments slowed decline by between 27% and 35%, though direct comparison with diranersen is not possible given the different methods and patient populations involved. What sharpens the debate is that even those earlier treatments remain largely unavailable on the NHS, raising the question of whether regulatory and funding systems are equipped to respond to a period of rapid therapeutic progress. Researchers expect British patients to be recruited into the next, larger trial from spring 2027."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a scientific test of a new drug or treatment on people",
+      "ex": "The drug was tested in a clinical trial with over 400 patients.",
+      "forms": [
+       "trial",
+       "trials"
+      ]
+     },
+     {
+      "w": "decline",
+      "pos": "noun",
+      "def": "the process of getting worse over time",
+      "ex": "Doctors measured the decline in the patients' memory over two years.",
+      "forms": [
+       "decline"
+      ]
+     },
+     {
+      "w": "injection",
+      "pos": "noun",
+      "def": "medicine put into the body through a needle",
+      "ex": "The treatment was given as an injection twice a year.",
+      "forms": [
+       "injection"
+      ]
+     },
+     {
+      "w": "protein",
+      "pos": "noun",
+      "def": "a substance made by the body that has a specific job",
+      "ex": "Tau is a protein that can damage brain cells.",
+      "forms": [
+       "protein"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "something done to help a person who is ill",
+      "ex": "The new treatment slowed the disease in early tests.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "approved",
+      "pos": "adjective",
+      "def": "officially accepted for use",
+      "ex": "The drug has not yet been approved by health authorities.",
+      "forms": [
+       "approved"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "gene-silencing",
+      "pos": "adjective",
+      "def": "describing a technique that blocks a gene from producing a substance",
+      "ex": "The drug uses gene-silencing technology to stop tau from building up.",
+      "forms": [
+       "gene-silencing"
+      ]
+     },
+     {
+      "w": "accumulation",
+      "pos": "noun",
+      "def": "the gradual build-up of something over time",
+      "ex": "Scans showed a reduction in the accumulation of harmful proteins.",
+      "forms": [
+       "accumulation",
+       "accumulated"
+      ]
+     },
+     {
+      "w": "cognitive",
+      "pos": "adjective",
+      "def": "relating to thinking, memory and mental processes",
+      "ex": "The trial measured cognitive decline using a standard test.",
+      "forms": [
+       "cognitive"
+      ]
+     },
+     {
+      "w": "pathology",
+      "pos": "noun",
+      "def": "the physical damage or disease processes found in an illness",
+      "ex": "Researchers said they had reversed the Alzheimer's pathology in patients.",
+      "forms": [
+       "pathology"
+      ]
+     },
+     {
+      "w": "endpoint",
+      "pos": "noun",
+      "def": "the specific goal a trial is designed to measure",
+      "ex": "The study missed its original primary endpoint on higher doses.",
+      "forms": [
+       "endpoint"
+      ]
+     },
+     {
+      "w": "neurodegeneration",
+      "pos": "noun",
+      "def": "the progressive loss and death of nerve cells in the brain",
+      "ex": "Tau tangles are closely linked to neurodegeneration in Alzheimer's patients.",
+      "forms": [
+       "neurodegeneration"
+      ]
+     },
+     {
+      "w": "therapeutic",
+      "pos": "adjective",
+      "def": "relating to the treatment of disease",
+      "ex": "Faster regulatory systems are needed to match the pace of therapeutic progress.",
+      "forms": [
+       "therapeutic"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the injection do to memory and thinking decline in the trial?",
+     "Are new medical treatments usually available quickly in your country?",
+     "Should patients be allowed to try a new drug before all the testing is finished?"
+    ],
+    "high": [
+     "Why did researchers find it significant that brain scans showed a reduction in tau that had already accumulated, rather than just a slowing of new build-up?",
+     "Have you or someone close to you ever had to wait a long time for a medical treatment to become available? How did that feel?",
+     "Who should decide when a drug is tested enough to be used widely — scientists, governments, or patients themselves?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Lbc",
+     "headline": "Alzheimer's jab halves decline with one injection every six months, study finds",
+     "url": "https://www.lbc.co.uk/article/alzheimers-jab-halves-decline-one-jab-5HjdnFy_2/",
+     "date": "2026-11-18"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Do you think people in your country pay enough attention to their health as they get older?",
+     "Have you ever changed a habit in your life to stay healthier?"
+    ],
+    "p2": {
+     "task": "Describe a time when someone close to you had a health problem",
+     "points": [
+      "who the person was and what the problem was",
+      "when this happened and how long it lasted",
+      "how you or other people helped them"
+     ],
+     "explain": "and explain how the experience affected the way you think about health"
+    },
+    "p3": [
+     "Do you think governments should spend more money on research into diseases that affect older people? Why?",
+     "Some new medical treatments are very expensive. How should a health service decide which treatments to offer patients?",
+     "In many countries, it takes years for a new drug to be approved and reach patients. What do you think are the reasons for this delay?",
+     "Some people argue that individuals have a responsibility to look after their own health so that less pressure is put on public health systems. To what extent do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "chloe-parr-andy-burnham-appeal",
+   "order": 62,
+   "place": "Liverpool, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 53.4084,
+   "lon": -2.9916,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "A woman sleeps on her father's floor because there is no care for him",
+    "high": "Family exposes social care failure as daughter gives up work to nurse dementia father"
+   },
+   "teaser": {
+    "low": "Chloe's mother died suddenly and left her father alone with no help.",
+    "high": "One family's crisis lays bare decades of broken promises on social care funding."
+   },
+   "why": "Whether social care should be publicly funded like the NHS, and who should pay for it.",
+   "exam": "To what extent should governments be responsible for funding care for elderly people with serious illnesses?",
+   "hook": {
+    "low": "Should the government pay for care when someone is too ill to look after themselves?",
+    "high": "When a family member can no longer cope as a carer, who should step in — the state or the family?"
+   },
+   "text": {
+    "a2": "Chloe Parr's mother died suddenly. Her mother was the only person looking after her father, Norman, who has dementia. Norman is 80 years old. After her mother died, Chloe had to stop working and move into her parents' house to keep her father safe. She sleeps on the floor next to his bed so he does not fall.\n\nChloe has asked Andy Burnham, the Prime Minister, to fix the social care system. She says the current system does not give families enough support. Norman has now been offered a place in a care home, but it took time to find the right one.",
+    "b1": "When Chloe Parr's mother died suddenly, it left her father Norman completely without care. Norman, 80, has advanced dementia and cannot safely be left alone. Chloe stopped working and moved in to look after him, sleeping on his bedroom floor to stop him from falling out of bed. She has not been able to leave the house or buy fresh food all week.\n\nChloe is now calling on Prime Minister Andy Burnham to make emergency care available to dementia patients when their sole carer dies. The government has promised to create a National Care Service, but Chloe says families need help right now. Norman has since been offered a place in a care home in Wales, though finding it was difficult because the first home offered to him had a poor quality rating.",
+    "b2": "Chloe Parr's mother, Lyndsay, died without warning last week at 78. She had been the only full-time carer for her husband Norman, 80, who has end-stage vascular dementia. After her death, their daughter Chloe stopped working and moved into the family home in Liverpool, sleeping on the floor next to Norman's bed each night to prevent him from falling. She has been unable to leave the house at all, and has struggled to get basic food.\n\nChloe, a healthcare consultant, has spoken out to call on Andy Burnham to include emergency care provision in his plans for a National Care Service. She says her parents were failed for years — confined to a single room because no suitable care package existed for two people with very different needs. The first care home offered to Norman was rated as one of the worst in Liverpool. Under the current system, families who own property must spend down almost all their savings before the state contributes. Chloe says her parents worked hard their whole lives, yet the system has left them with nothing but a bill.",
+    "c1": "When Lyndsay Aston died suddenly at 78, she took with her the only care arrangement her husband Norman had. Norman, 80, has end-stage vascular dementia and cannot be left unsupervised. His daughter Chloe, a senior healthcare consultant, was forced to abandon her work, move into the family home, and sleep on the floor beside his bed each night. She has been unable to leave the house for a week. The situation, she says, is not exceptional — it is what happens when a sole carer dies and the state has no emergency response.\n\nChloe's case cuts through political rhetoric with unusual force. Her parents had rejoined the Labour Party partly because Andy Burnham, now Prime Minister, had promised to reform social care. Yet Burnham's proposal for a National Care Service, while significant in scope, is not planned until after the next election. In the meantime, families like hers must navigate a system that miscategorises patients, directs them to failing homes, and requires them to sell their property before receiving public support. Around one in five dementia families report receiving no care support after diagnosis. Chloe is not asking for sympathy — she is asking for a specific, practical reform: that emergency residential care be guaranteed when a sole carer dies. Without that, she argues, the promise of a National Care Service is a long-term vision that offers nothing to the people who need help today."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "dementia",
+      "pos": "noun",
+      "def": "a brain illness that slowly destroys memory and the ability to care for oneself",
+      "ex": "Her father has dementia and cannot remember where he is.",
+      "forms": [
+       "dementia"
+      ]
+     },
+     {
+      "w": "carer",
+      "pos": "noun",
+      "def": "a person who looks after someone who is ill or cannot manage alone",
+      "ex": "She became her mother's carer when she retired.",
+      "forms": [
+       "carer",
+       "carer's"
+      ]
+     },
+     {
+      "w": "sole",
+      "pos": "adjective",
+      "def": "only; with no other person sharing the role",
+      "ex": "He was the sole witness to the accident.",
+      "forms": [
+       "sole"
+      ]
+     },
+     {
+      "w": "confined",
+      "pos": "adjective",
+      "def": "restricted to one place and unable to leave it",
+      "ex": "The patient was confined to bed for two weeks.",
+      "forms": [
+       "confined"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "help given to someone, especially in a difficult situation",
+      "ex": "The charity offers support to families dealing with illness.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "provision",
+      "pos": "noun",
+      "def": "the act of supplying or making something available",
+      "ex": "There is very little provision for people with serious care needs.",
+      "forms": [
+       "provision"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "end-stage",
+      "pos": "adjective",
+      "def": "describing the most advanced and serious phase of an illness",
+      "ex": "She was admitted to hospital in end-stage kidney failure.",
+      "forms": [
+       "end-stage"
+      ]
+     },
+     {
+      "w": "navigate",
+      "pos": "verb",
+      "def": "to find a way through something complicated or difficult",
+      "ex": "It can take months to navigate the benefits system.",
+      "forms": [
+       "navigate",
+       "navigating"
+      ]
+     },
+     {
+      "w": "miscategorised",
+      "pos": "verb (past participle)",
+      "def": "placed in the wrong group or given the wrong label, leading to wrong treatment",
+      "ex": "He was miscategorised as low-risk and denied specialist care.",
+      "forms": [
+       "miscategorised"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "impressive-sounding language used in politics that may not lead to real action",
+      "ex": "The minister's rhetoric about reform never became policy.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "scope",
+      "pos": "noun",
+      "def": "the range or scale of something",
+      "ex": "The plan was ambitious in scope but short on detail.",
+      "forms": [
+       "scope"
+      ]
+     },
+     {
+      "w": "diagnosis",
+      "pos": "noun",
+      "def": "the moment a doctor identifies what illness a person has",
+      "ex": "Many patients feel abandoned in the weeks after diagnosis.",
+      "forms": [
+       "diagnosis"
+      ]
+     },
+     {
+      "w": "provision",
+      "pos": "noun",
+      "def": "a specific arrangement or guarantee built into a plan or law",
+      "ex": "The bill includes no provision for emergency care.",
+      "forms": [
+       "provision"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why can Chloe not leave her father's house?",
+     "Is it common in your country for family members to look after elderly relatives at home?",
+     "Do you think the government should pay for the care of elderly people, or should families be responsible?"
+    ],
+    "high": [
+     "What does Chloe's case suggest about the gap between political promises and the reality of social care?",
+     "In your country, how is the cost of care for elderly or seriously ill people managed — by the state, by families, or privately?",
+     "Some argue that requiring people to sell their home to pay for care is deeply unfair. Others say the state cannot afford to cover all care costs. Where do you stand?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mirror",
+     "headline": "Andy Burnham told ‘social care crisis means I’m sleeping on my dad’s bedroom floor - we need help now’",
+     "url": "https://www.mirror.co.uk/news/health/burnham-andy-social-care-fix-37918626",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Family and relationships",
+    "p1": [
+     "Do you spend a lot of time with older members of your family?",
+     "Have you ever helped to look after someone who was ill or needed extra support?",
+     "How important is it to you to live close to your family?"
+    ],
+    "p2": {
+     "task": "Describe a time when you helped or supported a family member who was going through a difficult situation",
+     "points": [
+      "who the person was and what they were going through",
+      "when this happened and how long it lasted",
+      "what you did to help them"
+     ],
+     "explain": "and explain how the experience made you feel about family responsibility"
+    },
+    "p3": [
+     "In your country, do families generally feel it is their duty to care for elderly relatives at home?",
+     "Do you think governments should pay for elderly care in the same way they pay for hospitals and doctors? Why or why not?",
+     "Some people say that professional care workers can look after elderly people better than family members can. How far do you agree?",
+     "How do you think societies should balance the needs of elderly people who require full-time care with the needs of the younger family members who often provide that care?"
+    ]
+   }
+  },
+  {
+   "id": "dementia-care-at-diagnosis",
+   "order": 63,
+   "place": "London, United Kingdom",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "UK medical",
+   "title": {
+    "low": "Dementia patients need help from day one, not when things go wrong",
+    "high": "Dementia care must begin at diagnosis, not at crisis point"
+   },
+   "teaser": {
+    "low": "Many people with dementia get no real support until there is an emergency.",
+    "high": "A new report finds that families are left to manage alone until the system finally breaks down."
+   },
+   "why": "Who should be responsible for organising care — the family, the NHS, or local services working together?",
+   "exam": "To what extent should governments be required to provide continuous, coordinated support for people with degenerative conditions from the moment of diagnosis?",
+   "hook": {
+    "low": "Have you ever had to organise care for someone in your family?",
+    "high": "When a family member has a serious long-term illness, how much of the responsibility should fall on the family itself?"
+   },
+   "text": {
+    "a2": "When someone is told they have dementia, they often get a little support at first. But then that support stops. Many months or even years later, the person needs much more help — and no one is there. A UK charity says this is a serious problem.\n\nA new report found that half of people with dementia had trouble getting support after their diagnosis. Almost two thirds of families said they had to organise all the professional help themselves. Many family carers became so tired they could not continue. The charity says every person with dementia should have a named professional to help them from the start.",
+    "b1": "When a person is diagnosed with dementia in the UK, they may receive some support straight away. But this often does not last. A nurse working with dementia patients described how people can completely lose contact with services, then reappear 12 to 24 months later, confused about where to go for help and with needs that have changed significantly.\n\nA new report called \"Crisis before care\" found that 50% of people affected by dementia struggled to access support after diagnosis. Around 65% said their family was mostly or entirely responsible for organising professional care, and 49% reported carer exhaustion. The charity Dementia UK is calling on the government to set a national standard that guarantees a named professional, regular reviews, and proper support for unpaid carers — before families reach breaking point.",
+    "b2": "In the UK, people diagnosed with dementia often receive a brief period of support and are then left without meaningful contact with services. A nurse working in the field described how patients frequently reappear 12 to 24 months after diagnosis, by which point they have lost track of who to contact and their needs have changed considerably. Meanwhile, families are quietly absorbing an increasing level of care at home, often without training or guidance.\n\nA report by Dementia UK, \"Crisis before care\", puts numbers to this reality: 50% of respondents struggled to access post-diagnosis support, 65% said families were mostly or entirely responsible for coordinating professional help, and 49% reported carer exhaustion. The charity argues that families are now regularly performing tasks that would once have been carried out by trained professionals. It is calling on the government to use an upcoming policy framework to establish a national standard — including a named care coordinator for every patient, regular reviews as needs evolve, and structured support for unpaid carers — before the situation becomes an emergency.",
+    "c1": "The picture drawn by Dementia UK's report \"Crisis before care\" is a system that functions by neglect. After diagnosis, people with dementia may receive a short burst of professional attention, but contact is then routinely lost. When nurses encounter these patients again — sometimes two years later — the person's condition has advanced, the family is exhausted, and nobody has been keeping track. The burden of coordination has fallen, by default, on unpaid family carers who were never trained for it and never asked to take it on.\n\nThe numbers confirm what nurses have long observed: half of those surveyed struggled to access post-diagnosis support; 65% said families bore the main responsibility for organising care; nearly half reported carer exhaustion or breakdown. Dementia UK is pressing the government to use its forthcoming Modern Service Framework to impose a national standard with real accountability — a named professional for every patient, timely follow-up, continuing reviews as needs change, and meaningful respite for carers. The proposal for neighbourhood health teams is acknowledged as a potential step forward, but the charity raises a pointed question: these teams will initially focus on people already at risk of hospital admission, so what happens to everyone else before they reach that threshold? The underlying argument is that \"crisis-first\" systems are not only cruel but inefficient — waiting for emergencies costs more, in every sense, than preventing them."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "diagnosis",
+      "pos": "noun",
+      "def": "the moment a doctor identifies what illness someone has",
+      "ex": "She felt frightened at her diagnosis.",
+      "forms": [
+       "diagnosis"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "help given to someone who needs it",
+      "ex": "The family needed more support at home.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "carer",
+      "pos": "noun",
+      "def": "a person who looks after someone who is ill or cannot manage alone",
+      "ex": "Her daughter became her full-time carer.",
+      "forms": [
+       "carer",
+       "carers"
+      ]
+     },
+     {
+      "w": "exhaustion",
+      "pos": "noun",
+      "def": "a state of being completely worn out and unable to continue",
+      "ex": "Years of caring had led to exhaustion.",
+      "forms": [
+       "exhaustion"
+      ]
+     },
+     {
+      "w": "organise",
+      "pos": "verb",
+      "def": "to plan and arrange something so it works properly",
+      "ex": "She had to organise all the appointments herself.",
+      "forms": [
+       "organise",
+       "organising"
+      ]
+     },
+     {
+      "w": "standard",
+      "pos": "noun",
+      "def": "a level of quality or care that everyone should receive",
+      "ex": "There is no national standard for this kind of support.",
+      "forms": [
+       "standard"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coordinating",
+      "pos": "verb (present participle)",
+      "def": "bringing different people or services together so they work as one",
+      "ex": "No single professional was responsible for coordinating her care.",
+      "forms": [
+       "coordinating"
+      ]
+     },
+     {
+      "w": "routinely",
+      "pos": "adverb",
+      "def": "happening as a normal, regular pattern rather than by accident",
+      "ex": "Services routinely failed to follow up after diagnosis.",
+      "forms": [
+       "routinely"
+      ]
+     },
+     {
+      "w": "evolve",
+      "pos": "verb",
+      "def": "to change and develop gradually over time",
+      "ex": "A patient's needs can evolve quickly in the later stages of dementia.",
+      "forms": [
+       "evolve",
+       "evolving"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the point at which something begins or changes",
+      "ex": "They only received help after crossing the threshold into crisis.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact that a person or organisation must answer for what they do",
+      "ex": "The report called for clear accountability at every stage of care.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "respite",
+      "pos": "noun",
+      "def": "a short rest from something difficult or exhausting",
+      "ex": "Carers rarely received any respite from their duties.",
+      "forms": [
+       "respite"
+      ]
+     },
+     {
+      "w": "neglect",
+      "pos": "noun",
+      "def": "a failure to give proper care or attention to something",
+      "ex": "The report described a system that worked by neglect.",
+      "forms": [
+       "neglect"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What percentage of people with dementia said they found it hard to get support after their diagnosis?",
+     "In your country, who usually organises care for older relatives — the family or the state?",
+     "Do you think every patient with a serious illness should have one named professional responsible for their care?"
+    ],
+    "high": [
+     "The report says families are performing tasks \"that would traditionally be carried out by trained healthcare professionals.\" What does this suggest about how the system has changed over time?",
+     "Have you or someone you know ever had to take on a caring role without training or support? How did that feel?",
+     "Is it reasonable for a government to wait until a patient is at risk of hospitalisation before providing coordinated care?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Nursinginpractice",
+     "headline": "‘Dementia care should start at diagnosis, long before a crisis’",
+     "url": "https://www.nursinginpractice.com/clinical/elderly-care/dementia-care-should-start-at-diagnosis-long-before-a-crisis/",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you have any elderly relatives living near you?",
+     "How often do you spend time with older people in your family or community?",
+     "Do you think people in your country generally look after elderly family members at home or prefer professional care?"
+    ],
+    "p2": {
+     "task": "Describe a time when you helped to look after someone who was unwell or needed support",
+     "points": [
+      "who the person was and what kind of help they needed",
+      "when this happened and how long it went on for",
+      "what you actually did to help and whether you felt prepared"
+     ],
+     "explain": "and explain how the experience affected you personally"
+    },
+    "p3": [
+     "In your country, do families generally feel it is their duty to care for elderly or sick relatives at home?",
+     "What kinds of practical support do you think governments should provide to families who are caring for someone with a serious illness?",
+     "Some people argue that professional healthcare services should take the lead in managing long-term conditions rather than leaving this responsibility to families. How far do you agree?",
+     "As populations age in many countries, how do you think societies need to change the way they think about care and who is responsible for providing it?"
+    ]
+   }
   }
  ],
  "follow": [
   "SAP hack",
-  "spanish elections"
+  "spanish elections",
+  "UK medical"
  ],
  "bigStories": [
   {
