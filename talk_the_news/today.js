@@ -5273,6 +5273,983 @@ window.NEWS = {
      "To what extent does national pride play a healthy or unhealthy role in international sport?"
     ]
    }
+  },
+  {
+   "id": "italy-ukraine-warship-libya",
+   "order": 27,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Ukraine attacked a Russian ship in Libya without telling Italy",
+    "high": "Ukraine's unilateral Libya strike strains ties with Rome"
+   },
+   "teaser": {
+    "low": "Ukraine hit a Russian warship in Libya, but did not warn its European partners first.",
+    "high": "A drone strike on a Russian vessel in Benghazi has exposed a serious rift between Kyiv and one of its key European backers."
+   },
+   "why": "Whether a country at war has the right to strike enemy targets anywhere in the world, even without telling its allies.",
+   "exam": "To what extent should a country in a defensive war be free to act without consulting its allies?",
+   "hook": {
+    "low": "Should friends always tell each other their plans before acting?",
+    "high": "Is it ever acceptable for an ally to take major military action without warning its partners?"
+   },
+   "text": {
+    "a2": "Ukraine used drones to attack a Russian warship called Merkury at a port in Benghazi, Libya, on 22 November. Ukraine also hit a Russian cargo ship near the Libyan coast. Ukraine said the cargo ship was carrying weapons for Russia.\n\nItaly was not happy. Italian Prime Minister Giorgia Meloni said the attack broke Libya's sovereignty and could bring the war closer to the Mediterranean. Ukraine's President Zelenskyy called Meloni and admitted that Ukraine did not tell its European partners before the attack.",
+    "b1": "On 22 November, Ukraine attacked a Russian warship, the Merkury, at a naval base in Benghazi, Libya. It also struck a Russian cargo vessel off the Libyan coast, saying the ship had been used to carry weapons. After the attack, a convoy of Russian ships with military vehicles turned around in the Mediterranean Sea.\n\nThe strike caused tension with Italy, one of Ukraine's strongest supporters in Europe. Italian Prime Minister Giorgia Meloni said the operation broke Libya's sovereignty and risked pulling the Mediterranean into the war. President Zelenskyy admitted in a phone call with Meloni that Ukraine had not told its European partners before acting. He promised that the two countries would share information more regularly in the future.",
+    "b2": "Ukraine attacked a Russian warship, the Merkury, at a Libyan naval base in Benghazi on 22 November. It also struck a Russian cargo vessel off the coast, which Kyiv said had been transporting weapons. Following the attack, at least one Russian convoy carrying military vehicles reversed course in the Mediterranean.\n\nThe strike put serious strain on Italy's relationship with Ukraine. Italy has been one of Ukraine's firmest backers in Europe, but Italian Prime Minister Giorgia Meloni made clear that Rome \"couldn't accept actions that put Italian or regional security at risk.\" Her office said the operation violated Libya's sovereignty and risked drawing the Mediterranean into the conflict.\n\nPresident Zelenskyy admitted in a call with Meloni that Ukraine had not co-ordinated the attack with European partners beforehand. This contradicted his own earlier claim to the BBC that Ukrainian forces never act without consulting allies. Meloni is approaching an election year in a country where parts of both her coalition and the opposition have taken positions seen as sympathetic to Russia, making any Mediterranean escalation a significant political risk for her.",
+    "c1": "On 22 November, Ukraine struck the Russian warship Merkury at a naval base in Benghazi, Libya, using naval drones, and also hit a Russian cargo vessel off the Libyan coast that Kyiv claimed was being used to move weapons. The attack prompted at least one Russia-bound convoy carrying military vehicles to reverse course in the Mediterranean, suggesting the strike had an immediate operational effect.\n\nThe diplomatic fallout was swift. Italy, among the most committed of Ukraine's European supporters, reacted with open displeasure. Prime Minister Meloni's office stated that the operation had violated Libyan sovereignty and risked spreading the conflict into the Mediterranean, adding that Rome \"couldn't accept actions that put Italian or regional security at risk.\" In a subsequent phone call, President Zelenskyy acknowledged that the attack had been carried out without prior consultation with European partners — a concession that directly contradicted his earlier assertion to the BBC that Ukraine never conducts such operations without consulting allies.\n\nThe episode illuminates a deeper tension in the alliance: Ukraine's military imperatives do not always align with the political constraints of its backers. For Meloni, the stakes are sharpened by domestic politics. As she heads into an election year, parts of her coalition and the opposition have adopted stances widely read as pro-Russian, meaning any hint of Mediterranean escalation carries real electoral risk. Zelenskyy's promise of closer communication going forward may ease the immediate tension, but the underlying question — how much freedom a country at war can claim over its own operations — remains unresolved."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "warship",
+      "pos": "noun",
+      "def": "a military ship built for fighting at sea",
+      "ex": "The navy sent a warship to patrol the coast.",
+      "forms": [
+       "warship"
+      ]
+     },
+     {
+      "w": "cargo",
+      "pos": "noun",
+      "def": "goods carried by a ship, plane or vehicle",
+      "ex": "The cargo ship was full of vehicles.",
+      "forms": [
+       "cargo"
+      ]
+     },
+     {
+      "w": "drone",
+      "pos": "noun",
+      "def": "an aircraft with no pilot that is controlled from far away",
+      "ex": "The army used a drone to watch the border.",
+      "forms": [
+       "drones"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "a country's right to govern itself and its own territory",
+      "ex": "The attack broke the sovereignty of Libya.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "convoy",
+      "pos": "noun",
+      "def": "a group of vehicles or ships travelling together",
+      "ex": "A convoy of Russian ships was seen in the sea.",
+      "forms": [
+       "convoy"
+      ]
+     },
+     {
+      "w": "partner",
+      "pos": "noun",
+      "def": "a person or country that works with another on something",
+      "ex": "Italy is an important partner for Ukraine.",
+      "forms": [
+       "partners"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unilateral",
+      "pos": "adjective",
+      "def": "done by one side only, without agreement from others",
+      "ex": "The unilateral decision upset all the other countries involved.",
+      "forms": [
+       "unilateral"
+      ]
+     },
+     {
+      "w": "consultation",
+      "pos": "noun",
+      "def": "the process of asking others for their opinion or approval before acting",
+      "ex": "The strike went ahead without consultation with allies.",
+      "forms": [
+       "consultation",
+       "consulted"
+      ]
+     },
+     {
+      "w": "escalation",
+      "pos": "noun",
+      "def": "a situation becoming more serious or spreading further",
+      "ex": "Both sides feared an escalation of the conflict into the sea.",
+      "forms": [
+       "escalation"
+      ]
+     },
+     {
+      "w": "backers",
+      "pos": "noun",
+      "def": "countries or people who give support to another",
+      "ex": "Ukraine's European backers were not warned in advance.",
+      "forms": [
+       "backers"
+      ]
+     },
+     {
+      "w": "concession",
+      "pos": "noun",
+      "def": "an admission that something is true, often something uncomfortable",
+      "ex": "His concession that allies were not told caused immediate tension.",
+      "forms": [
+       "concession"
+      ]
+     },
+     {
+      "w": "proximity",
+      "pos": "noun",
+      "def": "how close something is to something else",
+      "ex": "Italy's proximity to Libya makes the conflict feel closer to home.",
+      "forms": [
+       "proximity"
+      ]
+     },
+     {
+      "w": "assertion",
+      "pos": "noun",
+      "def": "a confident claim that something is true",
+      "ex": "His earlier assertion turned out to contradict his own actions.",
+      "forms": [
+       "assertion",
+       "asserted"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Ukraine attack in Benghazi on 22 November?",
+     "Does your country ever carry out military operations in other countries? How do people there feel about that?",
+     "Do you think Ukraine should have warned Italy before the attack? Why or why not?"
+    ],
+    "high": [
+     "What does Zelenskyy's admission tell us about the real level of trust between Ukraine and its European allies?",
+     "Has your country ever been caught between loyalty to an ally and protecting its own interests? What happened?",
+     "Is it fair to expect a country that is fighting for survival to ask permission before every military operation?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Italy-Ukraine relations grow tense over attack on Russian warship in Libya",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/28/italy-ukraine-relations-grow-tense-over-attack-on-russian-warship-in-libya/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news regularly, or do you prefer not to think about world events?",
+     "Have you ever disagreed with a decision made by someone in authority, like a boss, a teacher, or a government?",
+     "Do you think it is important for countries to work together, or is it fine for each country to do what is best for itself?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know did something without telling the other people involved first.",
+     "points": [
+      "what the situation was",
+      "when it happened",
+      "who was affected by the decision"
+     ],
+     "explain": "and explain how the other people reacted and whether you think the decision was right or wrong."
+    },
+    "p3": [
+     "Why do you think it is sometimes difficult for countries to agree on the right thing to do in a crisis?",
+     "When a country is in a very dangerous situation, do you think it has the right to act alone without asking its allies first?",
+     "Some people say that keeping a military operation secret is sometimes necessary. How far do you agree with this, and what problems can it cause?",
+     "Do you think powerful countries have too much influence over smaller countries when it comes to international decisions? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "italy-education-law-burqas",
+   "order": 28,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy bans face coverings in schools",
+    "high": "Italy passes law banning face veils in schools and capping foreign students"
+   },
+   "teaser": {
+    "low": "Students in Italy can no longer cover their faces at school.",
+    "high": "A new Italian education law bans face veils in schools and limits non-Italian-speaking students in first-year classes."
+   },
+   "why": "The law touches on religious freedom, immigration policy, and what \"integration\" really means in a diverse society.",
+   "exam": "To what extent should governments be able to restrict religious dress in public institutions such as schools?",
+   "hook": {
+    "low": "Should schools be allowed to tell students what to wear?",
+    "high": "Where should the line be drawn between school rules and a student's religious or cultural identity?"
+   },
+   "text": {
+    "a2": "Italy has passed a new law that stops students from covering their faces at school. This includes garments such as the burqa and the niqab. The law applies to all school activities. Students who break the rule can be fined up to €1,000. If the student is a child, the fine goes to the parents.\n\nThe law also says that first-year classes cannot have more than 30% of students who do not speak enough Italian. The government says the law helps students to learn together better. Critics say the law is unfair to Muslim and migrant students.",
+    "b1": "Italy has passed a law that bans students from wearing face-covering garments, such as the burqa or niqab, during school activities. The law was approved by parliament in late November. Students who break the rule can face fines of between €200 and €1,000. Where the student is under 18, the fine falls on the parents. There are limited exceptions for medical reasons.\n\nThe same law also sets a limit of 30% on students with low Italian-language ability in first-year classes. The government says both measures help students to integrate. Opposition politicians strongly disagree. During the vote, some held up signs reading \"At school nobody is a foreigner.\" Critics argue the law unfairly targets Muslim and migrant communities.",
+    "b2": "Italy's parliament approved an education reform law in late November that bans students from wearing face-covering garments during school activities. The law specifically names the burqa and the niqab. Those who break the rule face fines of between €200 and €1,000, with parents held responsible when the student is a minor. The ban applies only within schools and their activities, not in public spaces generally. Limited exceptions exist for certified medical reasons.\n\nThe law also introduces a 30% cap on students who lack sufficient Italian-language proficiency in first-year classes. The government of Prime Minister Giorgia Meloni argues that both measures promote integration and create a shared educational environment. Opposition parties pushed back hard, holding protest signs in parliament and arguing that the reforms single out migrant and Muslim students. The vote passed 142 to 112, with four abstentions. The debate is likely to widen discussion across Europe about religious dress and integration in schools.",
+    "c1": "In late November, Italy's parliament gave final approval to an education reform that bans face-covering garments in schools. The law, which passed 142 votes to 112, prohibits students from attending curricular or extracurricular activities with their faces covered in a way that prevents identification. The burqa and niqab are specifically named. Fines range from €200 to €1,000, falling on parents when the student is a minor, with narrow exceptions for medical reasons. The ban is confined to educational settings and does not extend to public spaces.\n\nThe same legislation introduces a 30% ceiling on first-year students who lack sufficient Italian-language ability, alongside language-learning requirements for certain parents. The Meloni government frames both provisions as tools for better integration and a coherent school environment. Critics, however, argue that singling out face coverings and capping non-Italian speakers in classrooms effectively targets Muslim and migrant communities under the cover of neutral policy language. Opposition lawmakers made their position visible in parliament by displaying signs reading \"At school nobody is a foreigner.\" The law raises genuine questions that extend well beyond Italy: whether integration is best served by removing visible difference, or whether enforced conformity undermines the very inclusion it claims to promote."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say something is not allowed",
+      "ex": "The school banned hats in classrooms.",
+      "forms": [
+       "bans",
+       "banned"
+      ]
+     },
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment",
+      "ex": "He received a fine for parking illegally.",
+      "forms": [
+       "fine",
+       "fined",
+       "fines"
+      ]
+     },
+     {
+      "w": "cover",
+      "pos": "verb",
+      "def": "to put something over so it cannot be seen",
+      "ex": "She covered her face with a scarf.",
+      "forms": [
+       "covering",
+       "covers",
+       "covered"
+      ]
+     },
+     {
+      "w": "garment",
+      "pos": "noun",
+      "def": "a piece of clothing",
+      "ex": "A niqab is a garment worn over the face.",
+      "forms": [
+       "garments"
+      ]
+     },
+     {
+      "w": "exception",
+      "pos": "noun",
+      "def": "a case where a rule does not apply",
+      "ex": "There is an exception for people with a doctor's note.",
+      "forms": [
+       "exceptions"
+      ]
+     },
+     {
+      "w": "integration",
+      "pos": "noun",
+      "def": "the process of becoming part of a wider society",
+      "ex": "The school worked hard on the integration of new students.",
+      "forms": [
+       "integration"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "prohibition",
+      "pos": "noun",
+      "def": "an official rule that stops something completely",
+      "ex": "A prohibition on phones was introduced across all classrooms.",
+      "forms": [
+       "prohibition"
+      ]
+     },
+     {
+      "w": "proficiency",
+      "pos": "noun",
+      "def": "a good, practical level of skill in something",
+      "ex": "She passed the test to prove her proficiency in French.",
+      "forms": [
+       "proficiency",
+       "proficient"
+      ]
+     },
+     {
+      "w": "provision",
+      "pos": "noun",
+      "def": "a specific rule or condition within a law",
+      "ex": "One provision of the law covers medical exceptions.",
+      "forms": [
+       "provisions"
+      ]
+     },
+     {
+      "w": "abstain",
+      "pos": "verb",
+      "def": "to choose not to vote for or against something",
+      "ex": "Four lawmakers chose to abstain rather than vote either way.",
+      "forms": [
+       "abstaining",
+       "abstentions"
+      ]
+     },
+     {
+      "w": "integration",
+      "pos": "noun",
+      "def": "the process of different groups becoming part of one shared society",
+      "ex": "The policy was designed to support the integration of new arrivals.",
+      "forms": [
+       "integration"
+      ]
+     },
+     {
+      "w": "conformity",
+      "pos": "noun",
+      "def": "the act of behaving or looking the same as others around you",
+      "ex": "Critics argued the law enforced conformity rather than genuine inclusion.",
+      "forms": [
+       "conformity"
+      ]
+     },
+     {
+      "w": "ceiling",
+      "pos": "noun",
+      "def": "an upper limit set on a number or amount",
+      "ex": "The government placed a ceiling on class sizes.",
+      "forms": [
+       "ceiling"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What fine can a student's parents receive if their child breaks the new rule?",
+     "In your country, are students allowed to wear religious clothing at school?",
+     "Do you think schools should be able to ban certain types of clothing? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that four lawmakers abstained, rather than voting against, suggest about opinion within parliament?",
+     "Have you ever experienced or witnessed a rule that you felt treated one group of people unfairly? What happened?",
+     "Is it possible for a law to promote integration while also being discriminatory, or are those two things always mutually exclusive?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Republicworld",
+     "headline": "Italy Bans Burqas, Niqabs in Schools, With Fines Up to €1,000 for Violations; Imposes 30% Cap on Foreign Students",
+     "url": "https://www.republicworld.com/world-news/italy-bans-burqas-niqabs-in-schools-parents-face-up-to-1000-fine-if-minors-violate-rule-2026-11-28-142044",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "italians-killed-kuwait-drone",
+   "order": 29,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Two Italians die in Kuwait attack",
+    "high": "Italian deaths in Kuwait deepen Iran war tensions"
+   },
+   "teaser": {
+    "low": "Two Italian people died when a missile hit Kuwait.",
+    "high": "A missile strike in Kuwait has killed two Italians and sharpened the question of who starts the next war with Iran."
+   },
+   "why": "Iran denies responsibility, Israel says it is ready to strike, and Trump claims victory is already within reach — none of these positions can all be true at once.",
+   "exam": "To what extent should governments act on military intelligence alone when deciding whether to carry out strikes on another country?",
+   "hook": {
+    "low": "Should a country attack back if it is not 100% sure who fired first?",
+    "high": "When a government denies involvement in an attack, how much proof should the other side need before responding with force?"
+   },
+   "text": {
+    "a2": "Two Italian people died in Kuwait after a missile fell from the sky. Kuwait's army said the missile came from Iran. Two other people were hurt. Iran said it did not fire anything and that someone else was responsible.\n\nIran's foreign minister spoke to Italy's foreign minister. He said he was sorry about the deaths but repeated that Iran had no part in what happened. He called the incident suspicious. Israel said it was ready to attack Iran at any time. US President Donald Trump said the US was close to winning the conflict with Iran.",
+    "b1": "Two Italian nationals were killed in Kuwait after they were struck by falling missile debris. Kuwait's military said the attack came from Iran. Two other people were also hurt. Iran's military denied carrying out any operations in the area and suggested the accusations were being used to increase instability in the region.\n\nIran's foreign minister contacted his Italian counterpart and expressed regret over the deaths, but insisted Tehran played no part. He described the incident as suspicious and suggested it could be part of a plan to push the region toward war. Meanwhile, Israel said it was prepared to strike Iran at any moment, with or without US support. President Trump said the US had victory within reach, but was still offering Iran the chance to reach a deal.",
+    "b2": "Two Italian nationals died in Kuwait after being struck by falling missile debris. Kuwait's military blamed Iran for the attack, in which two others were also injured. Iran's military flatly denied any involvement, with a spokesperson describing the accusations as a cover for what it called continued hostility by American and Israeli forces.\n\nIran's foreign minister spoke directly with his Italian counterpart, expressing regret while maintaining that Tehran had no role in the incident. He called it suspicious and suggested it had the look of a deliberate provocation designed to push the region into wider conflict. Iran said it was willing to cooperate with both Kuwait and Italy in any investigation.\n\nElsewhere, Israel announced it was ready to strike Iran at any moment, even without US participation. This followed reported pressure from Israeli intelligence to persuade Washington to back joint military action. President Trump, speaking on Thanksgiving, said the US had victory against Iran within reach and that it was still giving Tehran a chance to negotiate a deal — though he expressed doubt about whether Iran would take it.",
+    "c1": "Two Italian nationals were killed in Kuwait after being struck by falling missile debris in what Kuwait's military attributed to an Iranian attack. Two others were injured. The deaths sharpened an already volatile standoff, with each side offering a sharply different account of what had happened and who bore responsibility.\n\nIran denied any involvement. Its military described the accusations as a pretext — a cover, it said, for American and Israeli efforts to stoke instability in the region. Iran's foreign minister, Abbas Araghchi, contacted his Italian counterpart and expressed regret, but was careful to separate that regret from any admission of fault. He called the incident suspicious and said it looked like a \"precooked recipe for war\" — language that framed the event not as an Iranian act but as a staged provocation by others. Iran offered to take part in a joint investigation with Kuwait and Italy.\n\nThe broader picture was no less combustible. Israel declared it was prepared to strike Iran at any moment and without US forces alongside it, even as a US envoy had recently suggested Israel needed to step back from a \"wartime mindset.\" President Trump, speaking during a Thanksgiving call with US troops, claimed the conflict was essentially won and that Washington was giving Iran every opportunity to reach a deal — but added, with conspicuous ambiguity, that he was unsure whether Tehran would take it."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "debris",
+      "pos": "noun",
+      "def": "broken pieces left after something is destroyed",
+      "ex": "Falling debris from the missile injured two people.",
+      "forms": [
+       "debris"
+      ]
+     },
+     {
+      "w": "missile",
+      "pos": "noun",
+      "def": "a weapon that flies through the air and explodes",
+      "ex": "The missile came down over a crowded area.",
+      "forms": [
+       "missile"
+      ]
+     },
+     {
+      "w": "injured",
+      "pos": "adjective",
+      "def": "hurt, but not killed",
+      "ex": "Two people were injured in the attack.",
+      "forms": [
+       "injured"
+      ]
+     },
+     {
+      "w": "deny",
+      "pos": "verb",
+      "def": "to say that something is not true",
+      "ex": "Iran denied firing anything at Kuwait.",
+      "forms": [
+       "denied"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you feel something is wrong or dishonest",
+      "ex": "He said the whole situation seemed suspicious.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "deal",
+      "pos": "noun",
+      "def": "an agreement between two or more sides",
+      "ex": "Washington was offering Iran a chance to make a deal.",
+      "forms": [
+       "deal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "debris",
+      "pos": "noun",
+      "def": "fragments left after a strike or explosion",
+      "ex": "The investigators collected missile debris from the scene.",
+      "forms": [
+       "debris",
+       "falling debris"
+      ]
+     },
+     {
+      "w": "volatility",
+      "pos": "noun",
+      "def": "a state in which the situation can change dangerously fast",
+      "ex": "The region's volatility made diplomacy very difficult.",
+      "forms": [
+       "volatile"
+      ]
+     },
+     {
+      "w": "pretext",
+      "pos": "noun",
+      "def": "a false reason given to hide a real one",
+      "ex": "The minister accused his rivals of using the deaths as a pretext.",
+      "forms": [
+       "pretext"
+      ]
+     },
+     {
+      "w": "provocation",
+      "pos": "noun",
+      "def": "an action intended to make another side react with force",
+      "ex": "Israel's announcement was seen as deliberate provocation.",
+      "forms": [
+       "provocation"
+      ]
+     },
+     {
+      "w": "instability",
+      "pos": "noun",
+      "def": "a condition in which governments or regions are unsafe and unpredictable",
+      "ex": "Years of conflict had deepened the region's instability.",
+      "forms": [
+       "instability",
+       "stoke instability"
+      ]
+     },
+     {
+      "w": "flatly",
+      "pos": "adverb",
+      "def": "in a way that is completely firm, leaving no room for doubt",
+      "ex": "Iran flatly denied launching any strike.",
+      "forms": [
+       "flatly denied"
+      ]
+     },
+     {
+      "w": "ambiguity",
+      "pos": "noun",
+      "def": "a statement or situation that can be understood in more than one way",
+      "ex": "His comment about victory was full of ambiguity.",
+      "forms": [
+       "conspicuous ambiguity"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the two Italians die, and what killed them?",
+     "Have you ever seen a news story where two countries gave completely opposite explanations for the same event? What did you think?",
+     "Do you think Iran was telling the truth when it said it was not responsible?"
+    ],
+    "high": [
+     "What does Araghchi's phrase \"precooked recipe for war\" suggest about how Iran reads the intentions of the US and Israel?",
+     "Can you think of a situation, from history or the news, where a country was blamed for an attack it may not have carried out? What were the consequences?",
+     "When a powerful country says it has \"victory at hand\" in a conflict that is still ongoing, what effect do you think that kind of language has on the other side?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "headline": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
+     "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news regularly, or do you prefer to avoid it?",
+     "How do you usually find out about events happening in other countries?",
+     "Do you think it is important for young people to know about world affairs? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you heard about a news event that worried or upset you.",
+     "points": [
+      "what the news story was about",
+      "when you heard about it and how",
+      "who you were with or who you spoke to about it"
+     ],
+     "explain": "and explain why it had such a strong effect on you."
+    },
+    "p3": [
+     "How much do you think ordinary people can trust the news they read about international conflicts?",
+     "Why do you think different governments sometimes give completely opposite versions of the same event?",
+     "Some people say that media coverage of international tensions can make conflicts worse rather than better. Do you agree?",
+     "To what extent do you think international organisations, such as the United Nations, are able to prevent countries from going to war in the modern world?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-school-district-investigation",
+   "order": 30,
+   "place": "Albemarle County, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia schools close after hundreds of staff miss safety checks",
+    "high": "Virginia district faces federal investigation after systemic child-safety failures"
+   },
+   "teaser": {
+    "low": "A school district closed all its schools because over 500 staff had not been checked for child abuse.",
+    "high": "A routine administrative failure exposed years of non-compliance and a clutch of serious criminal charges against school employees."
+   },
+   "why": "Whether the closures and federal intervention were a proportionate response, or whether the screening system itself was dangerously broken for years without anyone noticing.",
+   "exam": "To what extent should individual institutions be held responsible when systemic failures in child protection are traced back to administrative oversight rather than deliberate neglect?",
+   "hook": {
+    "low": "Should a school close if even one member of staff has not been checked?",
+    "high": "When an institution fails to protect children, how far should the consequences reach — and who should bear them?"
+   },
+   "text": {
+    "a2": "A school district in Virginia, USA, closed all 29 of its schools last week. The reason was serious: more than 500 members of staff had not been checked against a list of people with records of child abuse. The district said this was a mistake, not a deliberate choice.\n\nThe US Department of Education then announced an investigation. It said some staff in the district were already facing criminal charges for sexual misconduct involving students. Schools were expected to reopen on 30 November after the checks were completed.",
+    "b1": "Albemarle County Public Schools in Virginia closed all 29 of its schools after discovering that over 500 staff hired in the past three years had never been checked against the Child Protective Services Central Registry — a state register of people with founded complaints of child abuse or neglect. Staff had received standard criminal background checks, but this second check had been missed entirely.\n\nThe US Department of Education launched an investigation and placed the Virginia Department of Education on \"high-risk\" status, which put state federal funding in jeopardy. Officials confirmed that several district employees were already facing criminal charges, including sexual assault and possession of child pornography. By Tuesday, 519 of 524 outstanding checks had been processed, and all those completed were cleared. Schools were expected to reopen on 30 November.",
+    "b2": "Albemarle County Public Schools in Virginia closed all 29 of its schools after officials discovered that over 500 staff hired across the previous three years had never been checked against the Child Protective Services Central Registry — a state database recording founded complaints of child abuse or neglect. While those staff had received standard fingerprint-based criminal background checks, the separate social services check had been skipped entirely, apparently without anyone noticing.\n\nThe failure came to light at the worst possible moment: federal officials were already investigating several district employees on charges including sexual assault, possession of child pornography, and failing to report known abuse. One employee faced 20 charges relating to seven alleged victims. The US Department of Education responded by placing the entire Virginia Department of Education on \"high-risk\" status, threatening to withhold federal funding, and opening a civil rights investigation. The state governor's office also announced an audit of the district's processes. By Tuesday, 519 of 524 outstanding registry checks had been processed and cleared. Schools were due to reopen on 30 November.",
+    "c1": "Albemarle County Public Schools in Virginia closed all 29 of its schools after officials admitted that more than 500 staff hired over three years had never been run through the Child Protective Services Central Registry — a mandatory state check for founded complaints of child abuse or neglect. Employees had passed standard fingerprint-based criminal checks, but this entirely separate layer of screening had been overlooked, apparently without detection, for years. The acting superintendent closed the schools on the grounds that, until the checks were complete, no level of risk to students could be accepted.\n\nThe timing made the admission far more damaging. Federal officials were already investigating multiple district employees on charges ranging from sexual assault and possession of child pornography to failing to report known abuse of students. One employee faced 20 charges across seven alleged victims. The US Department of Education moved swiftly: it placed the Virginia Department of Education on \"high-risk\" status — putting state federal grants in jeopardy — launched a civil rights investigation into the district, and proposed the permanent debarment of at least five former employees. The governor's office announced a statewide audit of compliance. The district maintained that none of the employees already under investigation were among those whose registry checks had been missed, but that reassurance did little to settle the broader question: how a legal requirement had gone unenforced across an entire school system for three years without triggering any alarm."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "background check",
+      "pos": "noun phrase",
+      "def": "an official search to find out if someone has a criminal record",
+      "ex": "New teachers must pass a background check before starting work.",
+      "forms": [
+       "background check",
+       "background checks"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area that is officially organised for a particular purpose, such as schools",
+      "ex": "The school district covers twelve towns.",
+      "forms": [
+       "district",
+       "district's"
+      ]
+     },
+     {
+      "w": "mandatory",
+      "pos": "adjective",
+      "def": "required by law or rules",
+      "ex": "Wearing a seatbelt is mandatory in most countries.",
+      "forms": [
+       "mandatory"
+      ]
+     },
+     {
+      "w": "misconduct",
+      "pos": "noun",
+      "def": "behaviour by someone in a position of responsibility that breaks rules or the law",
+      "ex": "The officer was dismissed for misconduct.",
+      "forms": [
+       "misconduct",
+       "sexual misconduct"
+      ]
+     },
+     {
+      "w": "screening",
+      "pos": "noun",
+      "def": "a process of checking people to find out if they are suitable or safe",
+      "ex": "All staff must pass a safety screening before working with children.",
+      "forms": [
+       "screening"
+      ]
+     },
+     {
+      "w": "reopen",
+      "pos": "verb",
+      "def": "to open again after being closed",
+      "ex": "The school will reopen on Monday.",
+      "forms": [
+       "reopen",
+       "reopened",
+       "reopen"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "debarment",
+      "pos": "noun",
+      "def": "an official ban preventing someone from working in a profession or receiving public funds",
+      "ex": "The panel recommended permanent debarment for the disgraced contractor.",
+      "forms": [
+       "debarment",
+       "permanent debarment"
+      ]
+     },
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "the state of acting according to laws or official rules",
+      "ex": "The audit found the hospital was not in full compliance with safety regulations.",
+      "forms": [
+       "compliance",
+       "non-compliance"
+      ]
+     },
+     {
+      "w": "indictment",
+      "pos": "noun",
+      "def": "a formal charge stating that someone must face a criminal trial",
+      "ex": "A grand jury returned an indictment against three executives.",
+      "forms": [
+       "indictment",
+       "indictments"
+      ]
+     },
+     {
+      "w": "civil rights investigation",
+      "pos": "noun phrase",
+      "def": "an official inquiry into whether someone's legal rights under anti-discrimination law have been violated",
+      "ex": "The federal government opened a civil rights investigation into the police force.",
+      "forms": [
+       "civil rights investigation"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "relating to a whole system rather than one individual part",
+      "ex": "The report described systemic failures in how the hospital reported errors.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "registry",
+      "pos": "noun",
+      "def": "an official list or database held by a government body",
+      "ex": "Her name appeared on the national sex offenders registry.",
+      "forms": [
+       "registry",
+       "Central Registry"
+      ]
+     },
+     {
+      "w": "withhold",
+      "pos": "verb",
+      "def": "to refuse to give something that is expected or owed",
+      "ex": "The government threatened to withhold funding until the rules were followed.",
+      "forms": [
+       "withhold",
+       "withhold federal funding"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the school district in Virginia close all its schools?",
+     "Do schools in your country carry out background checks on teachers? Do you know how thorough they are?",
+     "Do you think it was the right decision to close all 29 schools, or was it an overreaction?"
+    ],
+    "high": [
+     "The district said none of the employees already under investigation were among those whose checks had been missed. Does that change how serious the original failure was?",
+     "Have you ever worked in or attended an institution where you felt safety rules were treated as a formality rather than taken seriously?",
+     "Should individual administrators face personal consequences when a systemic failure like this continues undetected for years, or is the institution itself the more appropriate target?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Fox7austin",
+     "headline": "US Department of Education investigating Virginia school district over sexual misconduct claims",
+     "url": "https://www.fox7austin.com/news/us-department-education-investigating-virginia-school-district-over-sexual-misconduct-claims",
+     "date": "2026-11-24"
+    },
+    {
+     "outlet": "Abc13",
+     "headline": "Dozens of Virginia schools close for staff screening lapse",
+     "url": "https://abc13.com/story/dozens-virginia-schools-close-staff-screening-lapse-several-employees-face-sexual-misconduct-allegations-doe-says/20082659/",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Do you enjoy learning new things at school or work?",
+     "Did you feel safe at your school when you were growing up?",
+     "Who was the most trusted adult in your school life — a teacher, a parent, or someone else?"
+    ],
+    "p2": {
+     "task": "Describe a time when you discovered that a system or process had not been working properly",
+     "points": [
+      "what the system or process was",
+      "when you realised something had gone wrong",
+      "who was involved or affected"
+     ],
+     "explain": "and explain how you felt when you found out and what you think should have been done differently"
+    },
+    "p3": [
+     "How important is it for schools to check the backgrounds of people who work with children?",
+     "Do you think large organisations find it harder to spot mistakes than small ones? Why?",
+     "When an institution fails to protect people, who do you think should be held responsible — the individuals involved, the managers, or the system as a whole?",
+     "Some people say that too much bureaucracy slows schools down, while others say that strict rules and checks are essential. How do you think the right balance can be found?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-beats-tech-football",
+   "order": 31,
+   "place": "Blacksburg, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.2296,
+   "lon": -80.4139,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia wins big football game for first time in 27 years",
+    "high": "Virginia ends 27-year drought with record home defeat of Virginia Tech"
+   },
+   "teaser": {
+    "low": "Virginia beat their old rivals 37-13 in a game that shocked everyone.",
+    "high": "A 24-point loss at home is the worst Virginia Tech have ever suffered in this 134-year rivalry."
+   },
+   "why": "Whether a long-winning streak in a rivalry means anything, or whether one bad season can erase years of success.",
+   "exam": "To what extent should a university invest in sports programmes when academic results may suffer as a result?",
+   "hook": {
+    "low": "Have you ever seen your team lose a game that really hurt?",
+    "high": "When a sports team falls apart after years of success, who or what is really to blame?"
+   },
+   "text": {
+    "a2": "Virginia beat Virginia Tech 37-13 in a football game on Saturday. It was the first time Virginia won at their rivals' home stadium since 1998. The score was a shock to many people. Virginia Tech's coach said his team could not run the ball and could not stop the other team either.\n\nVirginia Tech lost four games in a row at the end of the season. It is the first time in the history of this rivalry that they lost every game in November two years running. Virginia Tech's wide receiver said nobody in the state expected this result.",
+    "b1": "Virginia beat Virginia Tech 37-13 on Saturday in Blacksburg. It was Virginia's first win at that stadium since 1998, and the largest home defeat Virginia Tech have ever suffered in 134 years of playing this rival. Virginia Tech's coach, James Franklin, said his team could not control the game on either side of the ball. They struggled to run the ball and gave away easy points.\n\nVirginia Tech finished the season losing four games in a row. They are now 1-11 in their last three Novembers. Two of their points came from a late first-half drive, but Virginia scored twice from turnovers in the second half and ran out comfortable winners. Wide receiver Ayden Greene said the most frustrating thing was that it was not even a close game.",
+    "b2": "Virginia beat Virginia Tech 37-13 on Saturday in Blacksburg, winning at their rivals' stadium for the first time since 1998. It was the heaviest home defeat Virginia Tech have ever suffered in this rivalry, which has now been played 107 times over 134 years. Coach James Franklin admitted his team could not run the ball, could not sustain drives, and could not stop Virginia from moving the ball at will.\n\nThe game turned ugly in the third quarter when Virginia scored twice without their offence touching the ball. First, a sack caused a fumble that was returned for a touchdown. Then a poor pass was intercepted and returned for another score, putting Virginia 23-7 ahead. Virginia Tech ended the regular season on a four-game losing run. It was the first time in the programme's history that they had won no games in November in back-to-back seasons. Wide receiver Ayden Greene said the result did not reflect what his team were capable of, but that rivalries always give both sides another chance.",
+    "c1": "Virginia beat Virginia Tech 37-13 in Blacksburg on Saturday, ending a 27-year wait for a win at their rivals' home ground. The margin was the largest Virginia Tech have ever conceded at home in 134 years of this fixture, and it came at the end of a season that exposed deep structural problems in the Hokies' programme. Coach James Franklin acknowledged that his team lost the line of scrimmage in both directions: unable to run the ball on offence, they became predictable; unable to stop Virginia's ground game on defence, they were worn down as the game progressed.\n\nTwo defensive touchdowns in the third quarter effectively ended the contest. A strip-sack returned for a score and an intercepted pass returned for another put Virginia 23-7 ahead before their offence had contributed a single touchdown. Virginia Tech finished the regular season losing four consecutive games and are now 1-11 across their last three Novembers — a record that, by any measure, points to a programme in crisis rather than a temporary slump. What makes this harder to explain is that Virginia Tech stood at 6-2 as recently as late October. The collapse since then has been rapid and, for their supporters, deeply damaging. Franklin and his players spoke of frustration, but the numbers suggest that frustration alone will not fix what went wrong."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "rival",
+      "pos": "noun",
+      "def": "a team or person you regularly compete against",
+      "ex": "They have played their rival every year for over a century.",
+      "forms": [
+       "rival",
+       "rivals"
+      ]
+     },
+     {
+      "w": "stadium",
+      "pos": "noun",
+      "def": "a large sports ground with seats all around it",
+      "ex": "The home stadium was full for the big game.",
+      "forms": [
+       "stadium"
+      ]
+     },
+     {
+      "w": "fumble",
+      "pos": "noun",
+      "def": "when a player drops the ball and loses it",
+      "ex": "A fumble in the third quarter gave the other team the ball.",
+      "forms": [
+       "fumble"
+      ]
+     },
+     {
+      "w": "drive",
+      "pos": "noun",
+      "def": "a series of plays where a team moves the ball forward",
+      "ex": "Their best drive of the night covered 80 yards.",
+      "forms": [
+       "drive"
+      ]
+     },
+     {
+      "w": "turnover",
+      "pos": "noun",
+      "def": "when a team loses the ball to the other side",
+      "ex": "Two turnovers in one quarter ended their chances.",
+      "forms": [
+       "turnovers"
+      ]
+     },
+     {
+      "w": "rivalry",
+      "pos": "noun",
+      "def": "a long and intense competition between two teams",
+      "ex": "The rivalry between these two teams goes back over 100 years.",
+      "forms": [
+       "rivalry"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "strip-sack",
+      "pos": "noun",
+      "def": "when a defender tackles the quarterback and knocks the ball loose at the same time",
+      "ex": "The strip-sack gave Virginia the ball in a dangerous position.",
+      "forms": [
+       "strip-sack"
+      ]
+     },
+     {
+      "w": "intercept",
+      "pos": "verb",
+      "def": "to catch a pass that was meant for the other team",
+      "ex": "A defender was able to intercept the pass and run it back for a score.",
+      "forms": [
+       "intercepted"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going over a period of time",
+      "ex": "Their offence could not sustain a drive long enough to score.",
+      "forms": [
+       "sustain"
+      ]
+     },
+     {
+      "w": "concede",
+      "pos": "verb",
+      "def": "to allow the other side to score or gain an advantage",
+      "ex": "They conceded 30 points in the second half.",
+      "forms": [
+       "conceded"
+      ]
+     },
+     {
+      "w": "consecutive",
+      "pos": "adjective",
+      "def": "happening one after another without a break",
+      "ex": "They lost four consecutive games to end the season.",
+      "forms": [
+       "consecutive"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is built or organised",
+      "ex": "The results point to structural problems in the team.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "margin",
+      "pos": "noun",
+      "def": "the difference in score between the two sides at the end",
+      "ex": "The margin of defeat was the largest in the history of the fixture.",
+      "forms": [
+       "margin"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When did Virginia last win at Virginia Tech's stadium before this game?",
+     "Is there a big local sports rivalry where you live? How do people feel about it?",
+     "Do you think one bad season is enough to judge whether a coach is doing a good job?"
+    ],
+    "high": [
+     "What does the fact that Virginia Tech were 6-2 in late October tell us about how quickly a team can fall apart?",
+     "Have you ever watched or followed a team through a painful losing run? How did it feel?",
+     "Is it fair to hold a head coach responsible for results when so many other factors are involved?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Techsideline",
+     "headline": "Virginia Beats Virginia Tech In Blacksburg For First Time Since 1998",
+     "url": "https://techsideline.com/article/2026/11/28/virginia-beats-virginia-tech-blacksburg-1998",
+     "date": "2026-11-28"
+    }
+   ]
   }
  ],
  "bigStories": [
@@ -5386,6 +6363,7 @@ window.NEWS = {
   }
  ],
  "follow": [
-  "Italy"
+  "Italy",
+  "Virginia"
  ]
 };
