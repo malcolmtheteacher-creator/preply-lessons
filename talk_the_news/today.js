@@ -16850,9 +16850,417 @@ window.NEWS = {
      "date": "2026-11-27"
     }
    ]
+  },
+  {
+   "id": "italy-education-law",
+   "order": 85,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy bans face coverings in schools and limits foreign students",
+    "high": "Italy's new school law bans face veils and caps foreign enrolment"
+   },
+   "teaser": {
+    "low": "Italy has passed a law stopping students from covering their faces in school and limiting how many foreign pupils can be in one class.",
+    "high": "Italy's parliament has passed a law banning face-covering garments in schools and capping foreign student enrolment at 30 percent, drawing sharp criticism from opposition parties."
+   },
+   "why": "The law raises questions about whether rules designed for safety or integration cross the line into discrimination against minority groups.",
+   "exam": "To what extent should governments be able to regulate religious dress and the makeup of school classrooms in the name of national cohesion?",
+   "hook": {
+    "low": "Should schools be allowed to tell students what they can wear?",
+    "high": "How far should a government go in setting rules about religion and dress in state schools?"
+   },
+   "text": {
+    "a2": "Italy has passed a new education law. It stops students from wearing anything that covers their face in school. It also says that no more than 30 percent of students in a class can be from other countries. The parliament voted 142 in favour and 112 against.\n\nThe face covering rule will mainly affect Muslim girls who wear a burqa or niqab. The government says teachers need to be able to identify students. If someone breaks the rule, their family can be fined between €200 and €1,000. Some politicians said the law is unfair and called it discrimination.",
+    "b1": "Italy has passed a new school law that bans face-covering clothing, such as burqas and niqabs, and limits the number of foreign students in any class to 30 percent. The parliament gave its final approval with 142 votes for and 112 against. Students who already speak Italian well are exempt from the 30 percent rule.\n\nThe government says teachers must be able to identify pupils for routine checks, which is why face coverings are banned. Families of students who break the rule face fines of up to €1,000. Opposition politicians strongly criticised the law, arguing that the real problems in Italian education are a lack of teachers and resources. One MP said limiting foreign students in classrooms is simply discrimination. Currently, students without Italian citizenship make up around 12 percent of all school enrolments.",
+    "b2": "Italy's parliament has passed an education law that bans face-covering garments in schools and sets a 30 percent limit on foreign students per class. The final vote in the Chamber of Deputies was 142 in favour and 112 against. Students who already demonstrate a sufficient level of Italian are excluded from the foreign student cap. Families whose children break the face-covering rule face administrative fines of between €200 and €1,000.\n\nThe government argues that face coverings prevent staff from identifying students during routine checks, and Prime Minister Giorgia Meloni had made the legislation a stated priority. Opposition parties pushed back firmly, with one Five Star Movement MP arguing that the genuine challenge in Italian education is a shortage of teachers and proper resources, not the nationality of pupils. Critics called the law discriminatory. Despite the heated debate, foreign students without Italian citizenship currently represent only around 12 percent of total school enrolments, well below the new 30 percent ceiling.",
+    "c1": "Italy's parliament has passed the Decreto Scuola, an education reform that bans face-covering garments in schools and introduces a 30 percent cap on foreign students per class. The Chamber of Deputies approved the bill 142 to 112, following an earlier Senate vote. Students who can already demonstrate adequate knowledge of Italian are exempt from the enrolment cap, and families of minors who violate the face-covering ban bear responsibility for fines ranging from €200 to €1,000.\n\nSupporters of the law argue that uncovering faces is a practical necessity for student identification, while Prime Minister Meloni has framed the broader legislation as a defence of Italian children, whom she described as being made to feel like a minority in their own classrooms. Critics, however, point out that this framing sits awkwardly with the data: students without Italian citizenship currently account for roughly 12 percent of enrolments, far below the threshold the law sets. Opposition MPs argued that the law distracts from the real failures of the education system, namely insufficient teachers and inadequate resources, while singling out minority communities. Several lawmakers displayed placards reading \"At school, nobody is a foreigner.\" The debate cuts to a wider tension across Europe between national identity, integration policy, and the rights of religious minorities."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say something is not allowed",
+      "ex": "The school introduced a ban on mobile phones.",
+      "forms": [
+       "ban",
+       "banning",
+       "banned"
+      ]
+     },
+     {
+      "w": "covering",
+      "pos": "noun",
+      "def": "something placed over a part of the body or an object",
+      "ex": "She wore a covering over her face.",
+      "forms": [
+       "covering",
+       "coverings"
+      ]
+     },
+     {
+      "w": "limit",
+      "pos": "noun",
+      "def": "the largest number or amount that is allowed",
+      "ex": "There is a limit of 20 students per class.",
+      "forms": [
+       "limit",
+       "limited"
+      ]
+     },
+     {
+      "w": "foreign",
+      "pos": "adjective",
+      "def": "from a different country",
+      "ex": "There are several foreign students in my class.",
+      "forms": [
+       "foreign"
+      ]
+     },
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment for breaking a rule",
+      "ex": "He had to pay a fine for parking illegally.",
+      "forms": [
+       "fine",
+       "fines"
+      ]
+     },
+     {
+      "w": "identify",
+      "pos": "verb",
+      "def": "to recognise or confirm who someone is",
+      "ex": "The teacher needed to identify each student.",
+      "forms": [
+       "identify",
+       "identifying"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enrolment",
+      "pos": "noun",
+      "def": "the act of officially registering to join a school or course",
+      "ex": "Enrolment figures for the university rose this year.",
+      "forms": [
+       "enrolment",
+       "enrolments"
+      ]
+     },
+     {
+      "w": "exempt",
+      "pos": "adjective",
+      "def": "not required to follow a rule that applies to others",
+      "ex": "Students with high test scores were exempt from the requirement.",
+      "forms": [
+       "exempt"
+      ]
+     },
+     {
+      "w": "administrative",
+      "pos": "adjective",
+      "def": "relating to the official running of an organisation or the law",
+      "ex": "The fine was administrative rather than criminal.",
+      "forms": [
+       "administrative"
+      ]
+     },
+     {
+      "w": "ceiling",
+      "pos": "noun",
+      "def": "an upper limit set on something",
+      "ex": "The government placed a ceiling on class sizes.",
+      "forms": [
+       "ceiling"
+      ]
+     },
+     {
+      "w": "cohesion",
+      "pos": "noun",
+      "def": "the quality of forming a united whole",
+      "ex": "Social cohesion is difficult to achieve in divided communities.",
+      "forms": [
+       "cohesion"
+      ]
+     },
+     {
+      "w": "framing",
+      "pos": "noun",
+      "def": "the way an argument or idea is presented to influence how people understand it",
+      "ex": "Her framing of the issue made it seem straightforward.",
+      "forms": [
+       "framing"
+      ]
+     },
+     {
+      "w": "singling out",
+      "pos": "verb phrase",
+      "def": "treating one person or group differently from all others",
+      "ex": "Critics accused the law of singling out Muslim families.",
+      "forms": [
+       "singling out"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two things does Italy's new school law change?",
+     "Does your country have rules about what students can wear in school?",
+     "Do you think schools should be allowed to ban religious clothing?"
+    ],
+    "high": [
+     "Why might the opposition argue that the 30 percent cap is misleading given the actual enrolment figures?",
+     "Have you ever felt that a law in your country was introduced more for political reasons than practical ones?",
+     "Is it possible for a government to protect national identity in schools without being discriminatory?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Bdnews24",
+     "headline": "Italy approves ban on face veil in school, 30% cap on foreign students",
+     "url": "https://bdnews24.com/world/gob1u8h6ev",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy school when you were a child? Why or why not?",
+     "What subjects were you best at in school?",
+     "Do you think school rules are generally fair? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt a rule was unfair",
+     "points": [
+      "what the rule was",
+      "when and where this happened",
+      "who made the rule or enforced it"
+     ],
+     "explain": "and explain why you felt the rule was unfair and how you dealt with the situation"
+    },
+    "p3": [
+     "Do you think schools should have strict rules about what students can wear? Why or why not?",
+     "How important is it for students from different backgrounds to study together in the same classroom?",
+     "Some people say that schools should focus on results and resources rather than rules about appearance or nationality. Do you agree?",
+     "To what extent do you think governments should be able to decide how schools manage cultural or religious differences among students?"
+    ]
+   }
+  },
+  {
+   "id": "italy-ukraine-libya",
+   "order": 86,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Ukraine attacked a Russian ship in Libya without telling Italy first",
+    "high": "Ukraine's unilateral Libya strike strains ties with Rome"
+   },
+   "teaser": {
+    "low": "Ukraine hit a Russian warship in Libya and did not warn its European partners first.",
+    "high": "A drone attack on a Russian ship in Libya exposed a serious rift between Kyiv and one of its key European backers."
+   },
+   "why": "Whether Ukraine had the right to strike a Russian target in a third country without telling its allies first — and what that means for European solidarity.",
+   "exam": "To what extent should a country at war be required to consult its allies before carrying out military operations beyond its own borders?",
+   "hook": {
+    "low": "Should Ukraine tell its allies before every attack it makes?",
+    "high": "When a country is fighting for survival, should it still need its allies' permission before acting?"
+   },
+   "text": {
+    "a2": "Ukraine attacked a Russian warship called the Merkury at a naval base in Benghazi, Libya on 22 November. Ukraine also hit a Russian cargo ship near the Libyan coast. Ukraine said the cargo ship had been used to carry weapons for Russia.\n\nItaly was not happy. Italy is one of Ukraine's strongest supporters in Europe, but it said it could not accept actions that put Italian or regional security at risk. Ukraine's president, Volodymyr Zelenskyy, later admitted that the attack was carried out without telling European partners first.",
+    "b1": "On 22 November, Ukraine used naval drones to attack a Russian warship, the Merkury, at a Libyan naval base in Benghazi. It also struck a Russian cargo vessel that Ukraine said had been carrying weapons. Neither attack was co-ordinated with Ukraine's European allies beforehand.\n\nItaly reacted strongly. Even though it has been one of Ukraine's firmest supporters since Russia's invasion in February 2022, Rome said the operation violated Libya's sovereignty and risked spreading the conflict into the Mediterranean. President Zelenskyy later admitted to Italian Prime Minister Giorgia Meloni by phone that no prior consultation had taken place, and promised that Ukrainian and Italian authorities would communicate more directly in future.",
+    "b2": "On 22 November, Ukraine's naval drones sank the Russian warship Merkury and struck a cargo vessel at a naval base in Benghazi, Libya. Kyiv said the cargo ship had been used to transport weapons for Russia. The operation was carried out without informing Ukraine's European partners in advance.\n\nThe attack put Italy and Ukraine at odds. Italy has been among Europe's most committed supporters of Ukraine, but Rome's statement after a tense phone call between Zelenskyy and Prime Minister Giorgia Meloni was blunt: the operation had violated Libya's sovereignty and risked drawing the Mediterranean into the conflict. Italy said it could not accept actions that endangered Italian or regional security. The situation also matters politically for Meloni, who faces an election and leads a coalition in which several figures hold positions widely seen as sympathetic to Russia.",
+    "c1": "Ukraine's drone strike on the Russian warship Merkury at the Libyan naval base in Benghazi on 22 November, and a simultaneous attack on a nearby Russian cargo vessel, produced an immediate diplomatic rupture with Rome. Italy — one of Ukraine's most steadfast European supporters since Russia's full-scale invasion in February 2022 — issued a pointed statement after a phone call between Zelenskyy and Prime Minister Giorgia Meloni: the operation had violated Libya's sovereignty and risked extending the war into the Mediterranean, a body of water on Italy's doorstep.\n\nThe episode exposed a tension that sits at the heart of alliance politics. Zelenskyy had previously told the BBC that Ukrainian forces never conduct such operations without consulting partners, a claim that his own admission to Meloni directly contradicted. For Meloni, the political stakes are compounded by the fact that she leads a coalition in which pro-Russian sentiment is not marginal, and an election is approaching. The question of how much operational freedom Ukraine can exercise in third countries without prior allied consent — and what it costs in trust when that consent is bypassed — now sits unresolved between Kyiv and Rome."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent action against someone or something",
+      "ex": "Ukraine carried out an attack on the Russian ship.",
+      "forms": [
+       "attack",
+       "attacked"
+      ]
+     },
+     {
+      "w": "warship",
+      "pos": "noun",
+      "def": "a military ship used in war",
+      "ex": "The warship was sunk by a drone.",
+      "forms": [
+       "warship"
+      ]
+     },
+     {
+      "w": "naval",
+      "pos": "adjective",
+      "def": "connected to a country's navy and sea forces",
+      "ex": "The ship was at a naval base.",
+      "forms": [
+       "naval"
+      ]
+     },
+     {
+      "w": "cargo",
+      "pos": "noun",
+      "def": "goods carried by a ship, plane or truck",
+      "ex": "The cargo ship was carrying weapons.",
+      "forms": [
+       "cargo"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "a country's right to govern itself without outside interference",
+      "ex": "Italy said the attack violated Libya's sovereignty.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "co-ordination",
+      "pos": "noun",
+      "def": "working together and sharing plans in advance",
+      "ex": "The attack happened without co-ordination with allies.",
+      "forms": [
+       "co-ordination"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unilateral",
+      "pos": "adjective",
+      "def": "done by one side alone, without agreement from others",
+      "ex": "Ukraine's unilateral action surprised its European partners.",
+      "forms": [
+       "unilateral"
+      ]
+     },
+     {
+      "w": "rupture",
+      "pos": "noun",
+      "def": "a sudden and serious break in a relationship",
+      "ex": "The strike caused a diplomatic rupture between Italy and Ukraine.",
+      "forms": [
+       "rupture"
+      ]
+     },
+     {
+      "w": "steadfast",
+      "pos": "adjective",
+      "def": "firm and not changing, even under pressure",
+      "ex": "Italy had been a steadfast supporter of Ukraine.",
+      "forms": [
+       "steadfast"
+      ]
+     },
+     {
+      "w": "marginal",
+      "pos": "adjective",
+      "def": "small in size or importance, not central",
+      "ex": "Pro-Russian opinion in the coalition was not marginal.",
+      "forms": [
+       "marginal"
+      ]
+     },
+     {
+      "w": "bypassed",
+      "pos": "verb",
+      "def": "went around something or ignored it",
+      "ex": "Ukraine bypassed the usual process of consulting allies.",
+      "forms": [
+       "bypassed"
+      ]
+     },
+     {
+      "w": "compounded",
+      "pos": "verb",
+      "def": "made a problem or difficulty worse",
+      "ex": "Her political difficulties were compounded by the election.",
+      "forms": [
+       "compounded"
+      ]
+     },
+     {
+      "w": "consent",
+      "pos": "noun",
+      "def": "agreement or permission given freely",
+      "ex": "The operation was carried out without allied consent.",
+      "forms": [
+       "consent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Ukraine attack in Libya, and why did it say the attack was justified?",
+     "In your country, do people generally support Ukraine or do opinions differ?",
+     "Do you think Ukraine was wrong to act without telling Italy first?"
+    ],
+    "high": [
+     "What does Zelenskyy's admission to Meloni suggest about his earlier statement to the BBC?",
+     "Has your country ever faced a situation where a close ally acted in a way that put it at risk? How was it handled?",
+     "Is there a point at which an ally's actions in a war become unacceptable, even if you support their cause?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Italy-Ukraine relations grow tense over attack on Russian warship in Libya",
+     "url": "https://www.thenationalnews.com/news/mena/2026/11/28/italy-ukraine-relations-grow-tense-over-attack-on-russian-warship-in-libya/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow news about international politics, or do you prefer other kinds of news?",
+     "Have you ever had a disagreement with a friend or family member about something that happened in the news?",
+     "Do you think it is important for ordinary people to know what their government is doing? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you did something without telling someone else first, and it caused a problem",
+     "points": [
+      "What you did and why you decided not to tell the other person beforehand",
+      "When this happened and what the other person's reaction was",
+      "Who was affected by what you did"
+     ],
+     "explain": "and explain whether you think you made the right decision or not"
+    },
+    "p3": [
+     "Do you think countries that are allies should always share information with each other before taking important actions? Why?",
+     "How difficult do you think it is for governments to balance their own national interests with the expectations of their allies?",
+     "Some people say that in a time of war, a country cannot always wait for permission from others before acting. How far do you agree with this view?",
+     "To what extent do you think international solidarity among countries depends on trust, and what happens to alliances when that trust is broken?"
+    ]
+   }
   }
  ],
- "follow": [],
+ "follow": [
+  "Italy"
+ ],
  "bigStories": [
   {
    "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
