@@ -7675,211 +7675,6 @@ window.NEWS = {
    "dayText": "Sunday 29 November 2026"
   },
   {
-   "id": "italy-veil-ban",
-   "order": 39,
-   "place": "Rome, Italy",
-   "country": "Italy",
-   "region": "europe",
-   "lat": 41.9028,
-   "lon": 12.4964,
-   "topic": "education",
-   "mood": "serious",
-   "dateText": "28 Nov",
-   "follow": "Italy",
-   "title": {
-    "low": "Italy bans face coverings in schools and limits foreign students to 30%",
-    "high": "Italy's new school law bans face veils and caps foreign enrolment"
-   },
-   "teaser": {
-    "low": "A new Italian law stops students from covering their faces in school and limits how many foreign children can be in a class.",
-    "high": "Italy has passed a law banning face veils in schools and capping foreign student numbers, drawing sharp criticism from opposition parties."
-   },
-   "why": "Whether a democratic government has the right to restrict religious dress and limit foreign students in public schools — and where the line sits between security, integration, and discrimination.",
-   "exam": "To what extent should governments be able to regulate religious dress in public institutions such as schools?",
-   "hook": {
-    "low": "Should schools be allowed to tell students what to wear?",
-    "high": "Where should the limit be between a school's rules and a student's right to express their identity?"
-   },
-   "text": {
-    "a2": "Italy has a new school law. It stops students from wearing anything that covers their face, such as a burqa or niqab. Schools can also have no more than 30 foreign students in every 100. Parliament voted 142 to 112 to pass the law.\n\nThe government says covered faces make it hard for teachers to check who students are. Critics disagree. One MP said the real problem is not how many foreign children are in a class, but whether there are enough teachers and tools to help everyone learn.",
-    "b1": "Italy has passed a new education law called Decreto Scuola. It bans face-covering clothing, such as burqas and niqabs, in schools, and limits foreign students to 30 percent of any class. Parliament gave final approval with 142 votes in favour and 112 against. The Senate had already approved it ten days earlier.\n\nThe government argues that covered faces stop staff from identifying students during routine checks. Breaking the rule carries a fine of between €200 and €1,000, paid by the student's parent or guardian if the student is a minor. Critics say the law misses the real issues. One MP from the Five Star Movement argued that the number of foreign children in a class is not the problem — the lack of teachers and proper resources is. Several opposition MPs held up signs saying \"At school, nobody is a foreigner.\"",
-    "b2": "Italy's Parliament has passed Decreto Scuola, a law that bans face-covering garments in schools and limits foreign students to 30 percent of any class. The Chamber of Deputies approved it 142 votes to 112, with four abstentions, after the Senate had passed it earlier in the month. The face-covering ban targets clothing such as burqas and niqabs. Fines for breaking the rule range from €200 to €1,000 and fall on parents or guardians when the student involved is a minor.\n\nThe government's stated reason for the ban is practical: covered faces prevent staff from identifying students during routine checks. The 30 percent cap does not apply to students who already speak adequate Italian, a detail the government presents as a reasonable adjustment rather than discrimination. Critics reject this framing. Research shows foreign nationals make up only about 11.6 percent of school enrolments, well below the new cap, which opposition parties say makes the limit a political statement rather than a practical measure. One Five Star Movement MP called the law \"discrimination and racism,\" arguing the real need is for more teachers and better resources to support every child.",
-    "c1": "Italy's Parliament has passed Decreto Scuola, banning face-covering garments in schools and capping foreign student numbers at 30 percent per class. The Chamber of Deputies approved the bill 142 to 112 after the Senate had passed it on 20 November. Fines for breaking the face-covering ban run from €200 to €1,000, landing on parents or guardians when minors are involved. The 30 percent cap is waived for students who already demonstrate adequate Italian, which the government frames as a pragmatic integration measure rather than a discriminatory one.\n\nThe law raises questions that go well beyond school administration. Face-covering garments are worn almost exclusively by Muslim girls, so the ban disproportionately affects one religious community. Authorities argue that identification during routine checks justifies the restriction, but critics note that the same goal could be achieved through less sweeping means. The cap on foreign students is even harder to defend on practical grounds: research by Fondazione ISMU puts foreign nationals at roughly 11.6 percent of enrolments nationally, far below the 30 percent threshold. Opposition parties argue this makes the cap a symbolic gesture aimed at cultural reassurance rather than a response to any real pressure on classrooms. Prime Minister Meloni has been explicit about her reasoning, stating that Italian children should not become a minority in their own classrooms — a framing her critics describe as discriminatory and her supporters as a legitimate expression of national identity."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "ban",
-      "pos": "noun",
-      "def": "an official rule that stops something",
-      "ex": "The government introduced a ban on phones in class.",
-      "forms": [
-       "ban",
-       "banning"
-      ]
-     },
-     {
-      "w": "covering",
-      "pos": "noun",
-      "def": "something put over something else to hide it",
-      "ex": "She wore a covering over her face.",
-      "forms": [
-       "covering",
-       "face-covering"
-      ]
-     },
-     {
-      "w": "foreign",
-      "pos": "adjective",
-      "def": "from another country",
-      "ex": "Several foreign students joined the school last year.",
-      "forms": [
-       "foreign"
-      ]
-     },
-     {
-      "w": "fine",
-      "pos": "noun",
-      "def": "money you must pay as a punishment",
-      "ex": "He received a fine for parking in the wrong place.",
-      "forms": [
-       "fine",
-       "fines"
-      ]
-     },
-     {
-      "w": "approve",
-      "pos": "verb",
-      "def": "to officially agree to something",
-      "ex": "Parliament voted to approve the new law.",
-      "forms": [
-       "approved",
-       "approval"
-      ]
-     },
-     {
-      "w": "guardian",
-      "pos": "noun",
-      "def": "a person who is legally responsible for a child",
-      "ex": "Her guardian signed the school forms.",
-      "forms": [
-       "guardian",
-       "guardians"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "enrolment",
-      "pos": "noun",
-      "def": "the act of officially joining a school or course",
-      "ex": "Enrolment figures rose sharply this year.",
-      "forms": [
-       "enrolment",
-       "enrolments"
-      ]
-     },
-     {
-      "w": "abstention",
-      "pos": "noun",
-      "def": "a choice not to vote for or against something",
-      "ex": "There were four abstentions in the final vote.",
-      "forms": [
-       "abstentions"
-      ]
-     },
-     {
-      "w": "waived",
-      "pos": "verb",
-      "def": "officially cancelled or not applied in a particular case",
-      "ex": "The fee was waived for low-income families.",
-      "forms": [
-       "waived"
-      ]
-     },
-     {
-      "w": "disproportionately",
-      "pos": "adverb",
-      "def": "affecting one group much more than others",
-      "ex": "The cuts fell disproportionately on younger workers.",
-      "forms": [
-       "disproportionately"
-      ]
-     },
-     {
-      "w": "framing",
-      "pos": "noun",
-      "def": "the way an idea or situation is presented to shape how people think about it",
-      "ex": "The minister's framing of the issue avoided the word \"ban.\"",
-      "forms": [
-       "framing"
-      ]
-     },
-     {
-      "w": "threshold",
-      "pos": "noun",
-      "def": "the level at which something starts to apply",
-      "ex": "Sales must pass a certain threshold before tax is charged.",
-      "forms": [
-       "threshold"
-      ]
-     },
-     {
-      "w": "symbolic",
-      "pos": "adjective",
-      "def": "done to send a message rather than to solve a practical problem",
-      "ex": "Critics said the new rule was largely symbolic.",
-      "forms": [
-       "symbolic"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What happens if a student breaks the face-covering rule — who pays the fine?",
-     "Is there a law in your country about what students can or cannot wear in school?",
-     "Do you think schools should be allowed to ban certain clothing? Why or why not?"
-    ],
-    "high": [
-     "The article says foreign students make up about 11.6 percent of enrolments, well below the 30 percent cap. What does that suggest about the law's real purpose?",
-     "Have you ever felt that a rule at school or work was more about sending a message than solving a real problem?",
-     "Is it ever fair for a government to limit religious dress in public institutions, or does that always cross a line?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Bdnews24",
-     "headline": "Italy approves ban on face veil in school, 30% cap on foreign students",
-     "url": "https://bdnews24.com/world/gob1u8h6ev",
-     "date": "2026-11-28"
-    }
-   ],
-   "ielts": {
-    "topic": "Education",
-    "p1": [
-     "Did you enjoy your school days? Why or why not?",
-     "What rules did your school have that you found strange or unfair?",
-     "Do you think schools today have too many rules, or not enough?"
-    ],
-    "p2": {
-     "task": "Describe a time when you had to follow a rule you disagreed with",
-     "points": [
-      "What the rule was and where it applied",
-      "When this happened and how long it affected you",
-      "Who made the rule and how other people around you reacted"
-     ],
-     "explain": "and explain why you disagreed with it and how you dealt with the situation"
-    },
-    "p3": [
-     "Do you think schools have the right to tell students what they can and cannot wear? Why?",
-     "Some people say that having students from many different backgrounds makes a school better. Do you agree?",
-     "Where do you think the line should be drawn between a school's need for order and a student's personal or cultural identity?",
-     "To what extent do you think governments should be able to use education policy to shape the culture of a country?"
-    ]
-   }
-  },
-  {
    "id": "italy-fiji-rugby",
    "order": 40,
    "place": "London, United Kingdom",
@@ -9246,6 +9041,2263 @@ window.NEWS = {
      "date": "2026-11-15"
     }
    ]
+  },
+  {
+   "id": "sap-cyberattack-nov2026",
+   "order": 46,
+   "place": "Berlin, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 52.52,
+   "lon": 13.405,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers break into SAP but do not steal customer data",
+    "high": "SAP confirms breach of internal systems in \"Project Granite\" attack"
+   },
+   "teaser": {
+    "low": "Europe's biggest tech company was attacked by hackers this week.",
+    "high": "SAP says customer data is safe after hackers reportedly stole employee tokens and copied source code from GitHub."
+   },
+   "why": "Companies say customer data is safe after attacks, but customers cannot check this themselves — should we trust those claims?",
+   "exam": "To what extent should governments require companies to disclose the full details of a cyberattack, rather than allowing them to manage the information themselves?",
+   "hook": {
+    "low": "Do you trust big companies to tell the truth after a hack?",
+    "high": "When a company says your data is safe after a breach, how much should you believe them?"
+   },
+   "text": {
+    "a2": "SAP is Europe's biggest tech company. It is based in Germany. This week, hackers broke into its computer systems. SAP gave this attack the internal name \"Project Granite.\" The company told its employees about the attack in a private letter.\n\nSAP says that no customer data was stolen. It says it acted quickly to protect its systems. Hackers may have copied some of SAP's program code, but the company has not confirmed this. November has seen a large number of cyberattacks on big organisations around the world.",
+    "b1": "SAP, Europe's most valuable technology company, confirmed this week that hackers broke into its systems. The company referred to the incident internally as \"Project Granite\" and informed employees by letter that it was dealing with an active security problem. SAP told staff that all information about the attack must stay inside the company.\n\nAccording to reports, the hackers may have stolen authentication tokens — a kind of digital key — from SAP employees on the coding platform GitHub. This may have allowed them to copy some of SAP's source code. SAP says there is no evidence that customer data was accessed. The company says it took immediate steps to protect its services. The attack is one of many in a month that some are calling \"Nightmare November.\"",
+    "b2": "SAP, the most valuable technology company in Europe, confirmed this week that hackers had broken into its internal systems in an attack the company named \"Project Granite.\" The breach was first reported by the German publication Der Spiegel, which described an internal letter sent to SAP employees. The letter told staff that the company was fighting an active security incident and that all information about it must remain strictly internal.\n\nReports suggest the hackers targeted authentication tokens — digital credentials used to verify identity — belonging to SAP employees on the code-sharing platform GitHub. By stealing these tokens, the attackers may have been able to manipulate and copy parts of SAP's source code. SAP has denied that any customer business data was accessed and says it took immediate protective measures. The attack is part of a wider pattern. November alone has seen breaches at FIFA, a CIA intelligence platform, and several major banks. Security researchers believe AI tools are increasingly being used to carry out attacks at a speed and scale that is difficult for humans to defend against.",
+    "c1": "SAP, Europe's highest-valued technology company, confirmed this week that it had suffered a significant cyberattack, internally codenamed \"Project Granite.\" The breach came to light through the German publication Der Spiegel, which obtained an internal company letter informing employees of an active security incident and instructing them to keep all details strictly confidential. The company confirmed the attack but offered limited specifics, stating only that it had taken \"necessary measures\" and that there was \"no evidence of unauthorised access to customer business data.\"\n\nThe more troubling detail lies in what may have been compromised. Reports suggest hackers stole authentication tokens from SAP employees on GitHub — the platform where developers store and collaborate on code — and used those tokens to access, manipulate, and copy portions of SAP's source code, possibly with the help of AI agents. Source code is the foundation of a company's products; its theft can expose vulnerabilities that enable future attacks. SAP has not confirmed this. The company's careful, reassuring language points to a tension that runs through corporate responses to breaches: organisations control the information, set the terms of disclosure, and have strong commercial incentives to minimise alarm. The attack sits within a broader crisis. November has seen so many major breaches — at FIFA, a CIA intelligence platform, and large financial institutions — that the month has been described in security circles as \"Nightmare November.\" Researchers warn that AI is lowering the barrier to large-scale attacks, allowing them to be planned and executed with minimal human involvement."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "an attempt to damage or break into something",
+      "ex": "The attack on the company's systems lasted several hours.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an occasion when someone gets into a system without permission",
+      "ex": "The breach was discovered on Tuesday morning.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions that make a programme work",
+      "ex": "Programmers protect their source code carefully.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "internal",
+      "pos": "adjective",
+      "def": "inside an organisation, not for the public",
+      "ex": "She sent an internal letter to all staff.",
+      "forms": [
+       "internal"
+      ]
+     },
+     {
+      "w": "confirm",
+      "pos": "verb",
+      "def": "to say officially that something is true",
+      "ex": "The company confirmed the hack the next day.",
+      "forms": [
+       "confirmed"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key that proves who you are online",
+      "ex": "A stolen token can give hackers access to a system.",
+      "forms": [
+       "tokens"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone is who they claim to be",
+      "ex": "Two-factor authentication makes accounts harder to break into.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "information used to prove identity, such as a password or token",
+      "ex": "The hackers obtained the credentials of several employees.",
+      "forms": [
+       "credentials"
+      ]
+     },
+     {
+      "w": "manipulate",
+      "pos": "verb",
+      "def": "to change or control something in a way that is not straightforward",
+      "ex": "They manipulated the code to hide what they had done.",
+      "forms": [
+       "manipulate",
+       "manipulating"
+      ]
+     },
+     {
+      "w": "disclose",
+      "pos": "verb",
+      "def": "to make information known, especially information that was private",
+      "ex": "The company was slow to disclose the full extent of the damage.",
+      "forms": [
+       "disclosure"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "a weakness that can be exploited by an attacker",
+      "ex": "The stolen code may reveal vulnerabilities in future products.",
+      "forms": [
+       "vulnerabilities"
+      ]
+     },
+     {
+      "w": "codename",
+      "pos": "noun",
+      "def": "a name used to refer to something secretly or internally",
+      "ex": "The operation was given the codename \"Granite.\"",
+      "forms": [
+       "codenamed"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an unauthorised entry into a secure system",
+      "ex": "The breach went undetected for several days.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say had been stolen in the attack?",
+     "Have you ever had your personal data stolen or been worried about it?",
+     "Should companies always tell the public straight away when they are hacked?"
+    ],
+    "high": [
+     "What does the fact that SAP tried to keep the attack secret tell us about how companies handle cybersecurity incidents?",
+     "Have you ever changed your behaviour online — such as using stronger passwords — after hearing about a major breach?",
+     "Is it reasonable to trust a company's claim that your data is safe when the company itself has an interest in saying so?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatoday",
+     "headline": "SAP hit by cyberattack, says no sign of customer data being breached",
+     "url": "https://www.indiatoday.in/technology/news/story/sap-hit-by-cyberattack-says-no-sign-of-customer-data-being-breached-3047999-2026-11-27",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet for important personal tasks, like banking or shopping?",
+     "Have you ever worried about the safety of your personal information online?",
+     "Do you think people your age are careful enough about their passwords and online accounts?"
+    ],
+    "p2": {
+     "task": "Describe a time when you were concerned about your personal data or privacy online",
+     "points": [
+      "what happened or what made you worried",
+      "when this was and how you found out about it",
+      "who was involved or who you spoke to about it"
+     ],
+     "explain": "and explain what you did about it and how you felt afterwards"
+    },
+    "p3": [
+     "Do you think ordinary people understand the risks of storing personal information online?",
+     "Who do you think is responsible for keeping people's data safe — individuals, companies, or governments?",
+     "When a company says its customers' data is safe after a cyberattack, how much should the public trust that claim?",
+     "Some people argue that because so much of modern life depends on large technology companies, those companies should be held to much stricter legal standards when a breach occurs. How far do you agree?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "sap-ai-agents-cyberattack",
+   "order": 47,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers attack SAP and steal secret codes",
+    "high": "Cyberattack on SAP may have used AI agents to steal source code"
+   },
+   "teaser": {
+    "low": "Someone broke into the systems of a big German software company.",
+    "high": "Hackers reportedly used AI tools to steal authentication tokens and copy SAP's source code from GitHub."
+   },
+   "why": "This story raises questions about whether AI is making cyberattacks faster and harder to stop, and what companies owe their customers when a breach happens.",
+   "exam": "To what extent should technology companies be held legally responsible when a cyberattack exposes customer data?",
+   "hook": {
+    "low": "Have you ever had a password or account stolen?",
+    "high": "Should companies that suffer a cyberattack be forced to tell their customers immediately, even before they know the full damage?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Someone recently attacked its systems. The hackers got into SAP's account on GitHub, a website where companies store their code. They stole special digital keys called authentication tokens. These belong to SAP employees.\n\nThe hackers used those keys to read and copy SAP's source code. Source code is the set of instructions that makes software work. SAP said it noticed something wrong and started working to protect its systems and its customers.",
+    "b1": "SAP is one of the biggest software companies in Germany. It was recently hit by a cyberattack. The hackers targeted SAP's account on GitHub, a platform that companies use to store and share their code. According to a report by the German magazine Der Spiegel, the attackers stole authentication tokens — digital keys that belong to SAP employees — and used them to get inside.\n\nWith those tokens, the hackers were able to read and copy SAP's source code. Source code is the set of instructions that tells software how to work. SAP confirmed it had detected suspicious activity and said it was taking steps to protect its systems and customers.",
+    "b2": "SAP, the German software giant, is dealing with a serious cyberattack after hackers reportedly broke into its account on GitHub, a platform used to store and share code. According to Der Spiegel, the attackers first stole authentication tokens belonging to SAP employees. These tokens act as digital keys that allow access to secure systems without a password.\n\nWhat makes this attack particularly notable is the suggestion that the hackers may have used AI agents — software tools that can carry out tasks automatically — to find and extract the source code more efficiently. Source code contains the core instructions that make a product work, so stealing it could give attackers deep knowledge of how SAP's software operates. SAP confirmed it had spotted suspicious activity and said it was acting quickly to protect its environments and customers.",
+    "c1": "SAP, one of Germany's most prominent software companies, is responding to a cyberattack that reportedly targeted its GitHub presence — the platform where it publishes source code for its products and open-source projects. Der Spiegel, citing an internal company letter, reported that attackers obtained authentication tokens belonging to SAP employees and used them to access and copy the source code without triggering standard password-based defences.\n\nThe more troubling detail is the alleged involvement of AI agents. If confirmed, it would suggest the attackers used automated tools capable of moving through systems, identifying valuable files, and extracting them at a speed and scale that would be difficult for humans alone. This matters beyond SAP itself: source code theft can expose the internal logic of software that thousands of businesses depend on, potentially enabling future attacks on those customers. SAP acknowledged detecting suspicious activity and stated it was taking immediate steps to protect its environments, but the incident sharpens a wider question about whether corporate security practices have kept pace with the growing sophistication of AI-assisted threats."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "an attempt to damage or break into something",
+      "ex": "The attack on the company's systems lasted several hours.",
+      "forms": [
+       "attack",
+       "attacked"
+      ]
+     },
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "a person who breaks into computer systems without permission",
+      "ex": "The hacker stole files from the company's server.",
+      "forms": [
+       "hackers",
+       "hacker"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key used to prove who you are online",
+      "ex": "Her token let her log in without a password.",
+      "forms": [
+       "tokens"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun phrase",
+      "def": "the written instructions that tell a program how to work",
+      "ex": "The source code is kept secret to protect the software.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "steal",
+      "pos": "verb",
+      "def": "to take something that belongs to someone else",
+      "ex": "Someone tried to steal the employee's login details.",
+      "forms": [
+       "stole",
+       "steal"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm",
+      "ex": "The company worked quickly to protect its customers.",
+      "forms": [
+       "protect",
+       "protecting"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone really is who they say they are",
+      "ex": "The system uses two-step authentication before allowing access.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "AI agent",
+      "pos": "noun phrase",
+      "def": "a software tool that can carry out tasks on its own, without a human directing each step",
+      "ex": "The AI agent scanned thousands of files in minutes.",
+      "forms": [
+       "AI agents"
+      ]
+     },
+     {
+      "w": "extract",
+      "pos": "verb",
+      "def": "to take something out, especially carefully or by force",
+      "ex": "The attackers were able to extract large amounts of data.",
+      "forms": [
+       "extract",
+       "extracting",
+       "extracted"
+      ]
+     },
+     {
+      "w": "sophisticated",
+      "pos": "adjective",
+      "def": "advanced and complex, using clever or technical methods",
+      "ex": "The attack was more sophisticated than anything seen before.",
+      "forms": [
+       "sophisticated",
+       "sophistication"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "a break in security that allows unauthorised access",
+      "ex": "The breach was not discovered for several days.",
+      "forms": [
+       "breach"
+      ]
+     },
+     {
+      "w": "internal",
+      "pos": "adjective",
+      "def": "existing or happening inside an organisation, not shared with the public",
+      "ex": "The letter was internal and was never meant to be published.",
+      "forms": [
+       "internal"
+      ]
+     },
+     {
+      "w": "expose",
+      "pos": "verb",
+      "def": "to make something hidden or secret visible to others",
+      "ex": "Stealing the code could expose weaknesses in the software.",
+      "forms": [
+       "expose",
+       "exposed",
+       "exposing"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the hackers steal from SAP's employees?",
+     "Have you ever used a website or app made by a big software company? Do you know who makes it?",
+     "Should SAP tell its customers what happened straight away, even if it is embarrassing?"
+    ],
+    "high": [
+     "Why might stealing source code be more damaging than stealing customer data?",
+     "Has a company you use ever had a security breach? How did they handle it?",
+     "If AI tools are making cyberattacks faster and harder to stop, who is responsible for dealing with that — companies, governments, or the people who build AI?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatimes",
+     "headline": "SAP hit by cyberattack, hackers may have used AI agents: Report",
+     "url": "https://economictimes.indiatimes.com/tech/technology/sap-hit-by-cyberattack-hackers-may-have-used-ai-agents-report/articleshow/136223287.cms",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet more for work or for personal things?",
+     "Have you ever worried that one of your online accounts was not safe?",
+     "Do you use the same password for different websites, or do you try to use different ones?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology or felt that your personal information was at risk online.",
+     "points": [
+      "What happened and what kind of information was involved",
+      "When this happened and how you found out about it",
+      "Who helped you deal with the problem, or whether you handled it alone"
+     ],
+     "explain": "and explain how the experience changed the way you use technology or protect your information."
+    },
+    "p3": [
+     "Do you think most people take online security seriously enough in their daily lives?",
+     "Should companies be required by law to tell their customers quickly when a data breach happens? Why or why not?",
+     "Some people say that as technology becomes more powerful, the risks to ordinary people grow as well. How far do you agree?",
+     "If artificial intelligence can be used to carry out attacks more quickly and on a larger scale, what responsibilities do governments and big technology companies have to protect society?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "sap-project-granite-github",
+   "order": 48,
+   "place": "Berlin, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 52.52,
+   "lon": 13.405,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers broke into SAP's code systems",
+    "high": "SAP breach exposes supply chain risk after developer credentials stolen"
+   },
+   "teaser": {
+    "low": "Attackers got into the systems SAP uses to build its software.",
+    "high": "Stolen authentication tokens gave attackers access to SAP's source code repositories, raising fears of a poisoned update reaching global clients."
+   },
+   "why": "Companies and governments worldwide rely on SAP software, so a breach at the development level could affect far more than SAP itself.",
+   "exam": "To what extent should software companies be held legally responsible when a security failure in their development systems puts their clients at risk?",
+   "hook": {
+    "low": "Would you trust a company again after it was hacked?",
+    "high": "Should companies that handle critical infrastructure software face stricter legal duties to disclose breaches immediately?"
+   },
+   "text": {
+    "a2": "SAP is a large German company that makes software used by businesses and governments around the world. In late November 2026, hackers got into the systems that SAP's programmers use to write and store their code. The attackers stole digital login details belonging to SAP employees. SAP said it found suspicious activity and acted quickly to protect its customers.\n\nSAP told reporters that, so far, no customer business data was taken. It did not name the attackers or say exactly how they got in. The investigation is continuing. Internally, the company called the incident \"Project Granite.\"",
+    "b1": "SAP, Europe's largest software company, confirmed a security incident on 27 November 2026. Attackers are believed to have stolen authentication tokens — digital keys that let someone enter a system without typing a password each time. These tokens apparently gave the hackers access to SAP's GitHub repositories, where programmers store and update the company's source code. Reports also suggest that some files were altered, though SAP has not confirmed this.\n\nSAP said early checks found no evidence that customer business data was accessed without permission. The company restricted access to its development systems, paused some automated processes, and replaced certain security keys. The internal investigation was given the name \"Project Granite.\" The identity of the attackers remains unknown.",
+    "b2": "On 26 November 2026, the German magazine Der Spiegel reported that hackers had targeted SAP's software development infrastructure. SAP, based in Walldorf and considered Europe's biggest software company, confirmed suspicious activity the following day. According to sources cited by Der Spiegel and the Handelsblatt, attackers stole authentication tokens belonging to SAP employees — digital credentials that grant access to protected systems without requiring a password. Those tokens are said to have been used to enter GitHub repositories where SAP's source code is stored, copy proprietary code, and alter certain files.\n\nSAP stated that its investigation had so far found no unauthorised access to customer business data. However, security specialists draw a clear line between a company's development environment and its customers' data: breaching one does not automatically mean the other is compromised. The greater concern is a supply-chain scenario: if altered code were included in a software update sent to clients, the damage could spread far beyond SAP's own systems. SAP has not confirmed that any modified code reached customers. The investigation, internally named \"Project Granite,\" is ongoing.",
+    "c1": "On 26 November 2026, Der Spiegel reported that SAP's software development infrastructure had been compromised in what the company was internally calling \"Project Granite.\" SAP, headquartered in Walldorf with over 110,000 employees and revenues of 36.8 billion euros in 2025, supplies enterprise resource planning systems to major corporations, financial institutions, and public-sector organisations worldwide. The breach is reported to have involved the theft of employee authentication tokens — credentials that allow access to secured environments without repeated password entry — which attackers then used to reach GitHub repositories holding SAP's proprietary source code. Sources told the Handelsblatt that certain software files were also modified.\n\nSAP confirmed suspicious activity on 27 November and said immediate steps were taken: GitHub access was restricted, some automated development pipelines were suspended, and code-signing keys were replaced. The company stated that no unauthorised access to customer business data had been detected at that point. That distinction matters, but it does not fully resolve the risk. If altered code were distributed through an official software update, clients would have no reason to suspect a problem. Der Spiegel also raised the possibility that AI agents played a role in the intrusion, though no verified evidence has been published. SAP has not disclosed the attackers' identity, the full extent of what was accessed, or a timetable for concluding the investigation. For the thousands of organisations that depend on SAP software to run their finances, supply chains, and operations, the central question — whether the breach stayed inside SAP's walls — remains open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "someone who breaks into computer systems illegally",
+      "ex": "The hacker stole login details from the company.",
+      "forms": [
+       "hackers",
+       "hacker"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key that proves who you are online",
+      "ex": "Her token let her log in without a password.",
+      "forms": [
+       "tokens",
+       "token"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions that make a program work",
+      "ex": "The attackers copied the source code for the software.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a place online where programmers store and share code",
+      "ex": "Each programmer saved their work to the repository.",
+      "forms": [
+       "repositories"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong",
+      "ex": "The company noticed suspicious activity on its servers.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process of finding out what happened",
+      "ex": "Police opened an investigation into the breach.",
+      "forms": [
+       "investigation",
+       "investigating"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving you are who you say you are",
+      "ex": "Strong authentication stops attackers from entering a system.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and tools that something depends on",
+      "ex": "The attack targeted the company's development infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "proprietary",
+      "pos": "adjective",
+      "def": "owned by a company and kept secret from others",
+      "ex": "The hackers copied proprietary code worth millions.",
+      "forms": [
+       "proprietary"
+      ]
+     },
+     {
+      "w": "supply chain",
+      "pos": "noun",
+      "def": "the connected series of steps from making a product to delivering it",
+      "ex": "A flaw in the supply chain can affect every customer.",
+      "forms": [
+       "supply chain"
+      ]
+     },
+     {
+      "w": "compromise",
+      "pos": "verb",
+      "def": "to damage or weaken the security of something",
+      "ex": "Stolen passwords compromised the entire network.",
+      "forms": [
+       "compromised",
+       "compromising"
+      ]
+     },
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "an automated sequence of steps in a software development process",
+      "ex": "The team paused the deployment pipeline after the breach.",
+      "forms": [
+       "pipelines"
+      ]
+     },
+     {
+      "w": "disclosure",
+      "pos": "noun",
+      "def": "the act of officially telling people about something important",
+      "ex": "Full disclosure of the attack took two days.",
+      "forms": [
+       "disclosure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say about its customers' data after the attack?",
+     "Have you ever heard of a company in your country being hacked? What happened?",
+     "Do you think big technology companies do enough to protect the systems they use to build their software?"
+    ],
+    "high": [
+     "Why might altered source code inside a software update be more dangerous than stolen customer data?",
+     "Has a data breach or cyberattack ever affected a company or organisation you have used or worked for?",
+     "Who bears the greater responsibility for preventing this kind of attack — the software company, its clients, or governments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Alphabetcity",
+     "headline": "SAP, attacco hacker e Project Granite: cosa è successo su GitHub, codice sorgente, dati dei clienti e rischi per chi usa il software ERP",
+     "url": "https://alphabetcity.it/2026/11/28/sap-attacco-hacker-project-granite-github-dati-clienti-software-erp/",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Financefeeds",
+     "headline": "SAP von Cyberangriff getroffen: Hacker sollen GitHub-Zugangsdaten gestohlen und Quellcode verändert haben",
+     "url": "https://financefeeds.com/de/sap-cyberangriff-hacker-github-zugangsdaten-quellcode/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or websites every day for work or study?",
+     "Have you ever forgotten a password and had trouble getting back into an account?",
+     "Do you think people are careful enough about keeping their personal information safe online?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology or felt that your personal information was not safe",
+     "points": [
+      "What the problem was and how you first noticed it",
+      "When it happened and how long it lasted",
+      "Who helped you deal with it, or whether you sorted it out yourself"
+     ],
+     "explain": "and explain how the experience changed the way you use technology now"
+    },
+    "p3": [
+     "Why do you think so many people use the same password for different websites and apps?",
+     "How do you think companies should protect the personal data they hold about their customers?",
+     "Some people say that governments should force large technology companies to meet strict security standards. Do you agree?",
+     "To what extent do you think ordinary people can really protect themselves in a world where even large corporations struggle to keep their systems secure?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "sap-breach-denial",
+   "order": 49,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "SAP says no customer data was stolen after security scare",
+    "high": "SAP denies breach but faces questions over jobs and AI overhaul"
+   },
+   "teaser": {
+    "low": "The German software giant found suspicious activity but says no customer data was taken.",
+    "high": "SAP reassures customers after an internal security probe, even as reports of mass AI-driven job cuts grow louder."
+   },
+   "why": "Whether AI creates jobs, destroys them, or simply changes who does what — and who gets to decide.",
+   "exam": "To what extent should technology companies be held responsible for the jobs lost when they adopt artificial intelligence?",
+   "hook": {
+    "low": "Would you trust a company that found a security problem but said nothing was stolen?",
+    "high": "When a company investigates itself for a security breach, how far should customers trust the result?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Last week it found unusual activity inside its own computer systems. It investigated and said it found no sign that customer data was stolen. Its share price went up slightly after the news.\n\nAt the same time, news reports said SAP may cut thousands of jobs because of artificial intelligence. SAP's chief executive said the company is winning new business thanks to AI. But the company's worker representatives said AI should not be used to remove people's jobs. SAP itself said no final decision about job cuts has been made.",
+    "b1": "SAP, one of the world's largest business software companies, confirmed last week that it had found suspicious activity inside its IT systems. After an internal investigation, it said there was no evidence that any customer data had been accessed without permission. Investors were reassured, and SAP's share price rose slightly.\n\nThe bigger story, however, may be what is happening inside the company. Reports from Reuters and Bloomberg suggest SAP is considering cutting at least ten thousand jobs, partly to save money and partly because AI tools may do work that people currently do. SAP's chief executive said the company is growing because of AI, and that the workforce will look \"very, very different\" in the future. Worker representatives strongly disagreed, arguing that AI cannot simply replace people. SAP said no programme has been approved yet.",
+    "b2": "SAP, the German business software giant, moved to calm customers last week after confirming suspicious activity inside its IT environment. An internal investigation found no evidence of unauthorised access to customer data, the company said, and its share price rose 1.2% on the news.\n\nThat reassurance, however, was quickly overshadowed by reports about the company's future workforce. Reuters and Bloomberg both cited informed sources suggesting SAP is preparing to cut at least ten thousand roles — roughly nine percent of its global headcount — as part of an AI-driven reorganisation. SAP's chief executive pointed to strong new orders won on the strength of AI and suggested the workforce would look \"very, very different,\" though not necessarily smaller. The company's works council rejected the idea that AI could replace jobs and opposed further restructuring. SAP itself stressed that no programme has been formally approved, calling the current process an internal review. Any announcement, according to one German business publication, may come when annual results are released at the end of January 2027.",
+    "c1": "SAP moved last week to reassure customers after disclosing suspicious activity inside its own IT systems. Its investigation found no evidence that customer business data had been accessed without authorisation, it said, and investors appeared satisfied — the stock closed up 1.2%. The incident was quickly absorbed into a broader and more consequential set of questions about the company's direction.\n\nReports from Reuters and Bloomberg, each citing people familiar with internal discussions, suggested SAP is considering eliminating at least ten thousand positions — equivalent to around nine percent of its global workforce — as part of an AI-driven overhaul. The two sides within the company are, in a real sense, arguing past each other. The executive board points to new orders won because of AI capabilities; the works council, aligned with the IG Metall trade union, insists that commercial success does not justify cutting the workforce that delivers it. SAP's chief executive described an expectation of a \"very, very different\" workforce while stopping short of saying a smaller one. The company maintains that no programme has been approved and that an internal review is not a decision. One analyst estimated that a restructuring on the reported scale could raise operating profit by as much as EUR 750 million by around 2028, though that figure rests on assumptions about staff costs and how much of any saving is reinvested rather than retained. Until concrete decisions are announced, the gap between efficiency arguments and actual outcomes remains wide open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "when someone gets into a system or place without permission",
+      "ex": "The company checked its systems after a possible breach.",
+      "forms": [
+       "breach"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something may be wrong or dishonest",
+      "ex": "Police noticed suspicious activity near the building.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "a careful process of finding out what happened",
+      "ex": "The investigation took two weeks and found nothing wrong.",
+      "forms": [
+       "investigation",
+       "internal investigation"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people who work for a company or in a country",
+      "ex": "The company wants to reduce its workforce by ten percent.",
+      "forms": [
+       "workforce"
+      ]
+     },
+     {
+      "w": "representative",
+      "pos": "noun",
+      "def": "a person who speaks or acts officially on behalf of others",
+      "ex": "The workers chose a representative to talk to management.",
+      "forms": [
+       "representatives"
+      ]
+     },
+     {
+      "w": "restructuring",
+      "pos": "noun",
+      "def": "a major reorganisation of a company, often involving job losses",
+      "ex": "The restructuring meant many people had to change their roles.",
+      "forms": [
+       "restructuring"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unauthorised",
+      "pos": "adjective",
+      "def": "done without permission from the people in charge",
+      "ex": "No unauthorised access to the files was detected.",
+      "forms": [
+       "unauthorised"
+      ]
+     },
+     {
+      "w": "overhaul",
+      "pos": "noun",
+      "def": "a thorough and large-scale reorganisation or rebuild",
+      "ex": "The government announced a complete overhaul of the tax system.",
+      "forms": [
+       "overhaul",
+       "AI-driven overhaul"
+      ]
+     },
+     {
+      "w": "headcount",
+      "pos": "noun",
+      "def": "the total number of people employed by an organisation",
+      "ex": "Management was asked to reduce the headcount in every department.",
+      "forms": [
+       "headcount",
+       "global headcount"
+      ]
+     },
+     {
+      "w": "contingent",
+      "pos": "adjective",
+      "def": "depending on something else happening first",
+      "ex": "The pay rise is contingent on the company meeting its targets.",
+      "forms": [
+       "—"
+      ]
+     },
+     {
+      "w": "reassure",
+      "pos": "verb",
+      "def": "to say or do something that stops someone from worrying",
+      "ex": "The doctor reassured her that the results were normal.",
+      "forms": [
+       "reassured"
+      ]
+     },
+     {
+      "w": "efficiency",
+      "pos": "noun",
+      "def": "the ability to do something well without wasting time or money",
+      "ex": "New software improved the team's efficiency significantly.",
+      "forms": [
+       "efficiency",
+       "efficiency gains"
+      ]
+     },
+     {
+      "w": "execution",
+      "pos": "noun",
+      "def": "the process of actually carrying out a plan",
+      "ex": "A good idea fails without careful execution.",
+      "forms": [
+       "execution"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "SAP said its investigation found no evidence that customer data was what?",
+     "Have you ever worried that a company was not protecting your personal data properly?",
+     "Do you think companies should always tell the public immediately when they find a security problem?"
+    ],
+    "high": [
+     "What does it suggest about SAP's internal culture that its executive board and its works council appear to be answering different questions about AI?",
+     "Have you ever worked somewhere that changed significantly because of new technology — and how was that change managed?",
+     "Is it possible for a company to be genuinely honest about a security incident when it is investigating itself?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ad-hoc-news",
+     "headline": "SAP Denies Breach After Internal Probe as Boardroom Exit and Buyback Unfold",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/sap-denies-breach-after-internal-probe-as-boardroom-exit-and-buyback-unfold/70563839",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use a computer or phone for work or study?",
+     "How important is the internet in your daily life?",
+     "Have you ever had a problem with technology, such as losing data or forgetting a password?"
+    ],
+    "p2": {
+     "task": "Describe a time when technology helped you or someone you know do a job more easily",
+     "points": [
+      "What the job or task was",
+      "When this happened and what technology was used",
+      "Who benefited from using the technology"
+     ],
+     "explain": "and explain how you felt about the change it made"
+    },
+    "p3": [
+     "Do you think artificial intelligence makes working life better or worse for ordinary employees?",
+     "When a company introduces new technology, who do you think should be responsible for helping workers whose jobs change — the company, the government, or the workers themselves?",
+     "Some people argue that if technology creates new jobs it also destroys old ones, so the overall effect is neutral. How far do you agree?",
+     "To what extent should workers have a say in how their employer uses artificial intelligence in the workplace?"
+    ]
+   },
+   "day": "2026-11-29",
+   "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "italy-vannacci-meloni-coalition",
+   "order": 50,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "15 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "The far-right general who wants to change Italy's government",
+    "high": "The general who could force Meloni's hand after Italy's next election"
+   },
+   "teaser": {
+    "low": "A former soldier with a far-right party says Meloni must meet his demands to form a government.",
+    "high": "Roberto Vannacci is betting that Meloni will need his votes badly enough to pay his price."
+   },
+   "why": "Whether a small far-right party should be able to set conditions on ending military aid to another country, and what that says about coalition politics.",
+   "exam": "To what extent should smaller coalition partners be able to dictate foreign policy to a majority party?",
+   "hook": {
+    "low": "Should a small party be able to block a bigger one from power?",
+    "high": "When a minor party holds the balance of power, how far should its leader be allowed to push his demands?"
+   },
+   "text": {
+    "a2": "Roberto Vannacci is an Italian politician. He was a general in the army before he entered politics. He leads a small far-right party called National Future. He wants Italy to stop sending help to Ukraine, to deport millions of migrants, and to leave the EU's green policies.\n\nItaly has an election next year. Vannacci thinks Meloni will need his party's votes to stay in power. He says he will only support her if she agrees to his three conditions. Meloni says she will not let him control her, but some political experts think she may have little choice.",
+    "b1": "Roberto Vannacci is a former Italian general who now leads a small far-right party called National Future. He wants three things before he will support Giorgia Meloni in Italy's next election: an end to all aid for Ukraine, the deportation of millions of migrants, and the scrapping of EU green policies. His party is polling at around 7%, which puts it on a similar level to Meloni's existing coalition partners.\n\nPolitical experts say this gives Vannacci real power. Meloni has responded by toughening her own language on migration and telling voters that supporting Vannacci is effectively a vote for the left. Some opposition politicians warn that if Vannacci joins her coalition, Ukraine will pay the price. Vannacci himself says he does not want a government post — he prefers to remain an outside pressure on whoever is in power.",
+    "b2": "Roberto Vannacci, a former Italian special forces general, now leads a small but disruptive far-right party called National Future. Ahead of Italy's next election, he has set three conditions for supporting Giorgia Meloni's bid for a second term: cutting all aid to Ukraine, deporting what he estimates to be around 2.4 million migrants, and abandoning EU green policies. His party polls at roughly 7%, placing it alongside Meloni's existing partners, the League and Forza Italia.\n\nPolitical analyst Giovanni Orsina argues that Vannacci's presence complicates Meloni's path to a majority. Her response so far has been to harden her rhetoric on migration and frame a vote for Vannacci as one that weakens the right overall. Opposition lawmaker Lia Quartapelle has warned that any deal with Vannacci will come \"at Ukraine's cost.\" Vannacci, who served two years as Italy's military attaché in Moscow, dismisses suggestions that his position on Ukraine serves Russian interests. He says he has no interest in a cabinet seat and prefers the role of what he calls a casinista — a rabble-rouser working from outside government.",
+    "c1": "Roberto Vannacci, a former Italian special forces general, has built a disruptive political presence through fiery speeches, provocative rhetoric and a self-published book that opponents have described as racist, homophobic and antisemitic. His party, National Future, polls at around 7% — enough, he calculates, to make him an indispensable partner if Giorgia Meloni is to secure a second term after Italy's next election.\n\nHis three stated conditions are unambiguous: end all military and financial support for Ukraine, deport millions of migrants he describes as \"unassimilated,\" and abandon the EU's green agenda. The Ukraine demand is particularly pointed. Vannacci served two years as Italy's military attaché in Moscow and is unapologetic about his view that European involvement in the war is strategically mistaken. Critics argue his position aligns neatly with Kremlin interests; he shrugs the accusation off. Meloni's counter-strategy has been to absorb some of his appeal by hardening her own migration stance, while arguing that votes for Vannacci split the right and hand power to the left. Whether that is enough to marginalise him remains the central question. Vannacci says he wants no cabinet position — he prefers the leverage that comes from being a troublemaker outside the tent, a role he says has defined him since his days in special forces."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "deport",
+      "pos": "verb",
+      "def": "to officially send someone out of a country",
+      "ex": "The government decided to deport people who had entered the country without permission.",
+      "forms": [
+       "deport",
+       "deport"
+      ]
+     },
+     {
+      "w": "conditions",
+      "pos": "noun",
+      "def": "things that must happen before you agree to something",
+      "ex": "He set three conditions before he would agree to sign.",
+      "forms": [
+       "conditions"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made by two or more parties working together",
+      "ex": "The two parties formed a coalition after neither won enough seats alone.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun/verb",
+      "def": "help given to someone, or to give that help",
+      "ex": "Several countries continued their support for the city under attack.",
+      "forms": [
+       "support",
+       "supporting"
+      ]
+     },
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a vote to choose a government or leader",
+      "ex": "Italy will hold an election next year.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "polling",
+      "pos": "verb",
+      "def": "showing a particular level of support in surveys",
+      "ex": "The party was polling at around seven percent.",
+      "forms": [
+       "polling"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "indispensable",
+      "pos": "adjective",
+      "def": "too important to be left out or replaced",
+      "ex": "A partner with ten percent of the vote can become indispensable to any coalition.",
+      "forms": [
+       "indispensable"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "language chosen to have a strong effect, often in politics",
+      "ex": "Her tougher rhetoric on migration was aimed at winning back voters from the far right.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "marginalise",
+      "pos": "verb",
+      "def": "to push someone to the edge of power or influence, so they matter less",
+      "ex": "The strategy was to marginalise the smaller parties before the vote.",
+      "forms": [
+       "marginalise"
+      ]
+     },
+     {
+      "w": "unambiguous",
+      "pos": "adjective",
+      "def": "completely clear, with only one possible meaning",
+      "ex": "His demands were unambiguous: no deal without a change in Ukraine policy.",
+      "forms": [
+       "unambiguous"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power to influence someone because they need something from you",
+      "ex": "A small party can gain significant leverage when no one has an outright majority.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "attaché",
+      "pos": "noun",
+      "def": "an official with a specialist role at an embassy",
+      "ex": "He spent two years as a military attaché in the Russian capital.",
+      "forms": [
+       "attaché"
+      ]
+     },
+     {
+      "w": "provocative",
+      "pos": "adjective",
+      "def": "deliberately designed to make people angry or cause argument",
+      "ex": "The book was widely condemned for its provocative views on race and sexuality.",
+      "forms": [
+       "provocative"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What three things does Vannacci want before he will support Meloni?",
+     "In your country, do small parties ever have a lot of power in government?",
+     "Do you think it is fair for a small party to set conditions on a bigger one?"
+    ],
+    "high": [
+     "What does Vannacci's choice to stay outside government, rather than take a cabinet post, tell us about how he intends to use his power?",
+     "Has a smaller party ever shaped your country's politics in a way that surprised people — for better or worse?",
+     "Is it legitimate for a politician with views that many find offensive to hold real influence over a country's foreign policy?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Politico Europe",
+     "headline": "Italy’s self-described ‘hellraiser’ wants a say in Meloni’s second term",
+     "url": "https://www.politico.eu/article/roberto-vannacci-giorgia-meloni-italy-election-2027-coalition-demands/",
+     "date": "2026-11-15"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in politics in your country?",
+     "Do you ever talk about politics with your friends or family?",
+     "Have you ever voted in an election, or would you like to when you can?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make a compromise or a deal with someone to get something you wanted.",
+     "points": [
+      "What the situation was and what you wanted",
+      "When this happened and who was involved",
+      "What you agreed to give up or change to reach the compromise"
+     ],
+     "explain": "and explain how you felt about the final result."
+    },
+    "p3": [
+     "Why do you think small political parties can sometimes have a big influence on a government?",
+     "Do you think it is a good idea for different parties to work together in a coalition government? Why or why not?",
+     "Some people say that in coalition politics, smaller parties can force bigger ones to adopt extreme policies. How far do you agree?",
+     "To what extent should a country's foreign policy, such as decisions about military aid, be shaped by the demands of a minor coalition partner rather than the national interest as a whole?"
+    ]
+   }
+  },
+  {
+   "id": "italy-startup-push",
+   "order": 51,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy wants more new businesses",
+    "high": "Italy courts entrepreneurs with visas, cash and tax breaks"
+   },
+   "teaser": {
+    "low": "The Italian government is spending money to help people start new companies.",
+    "high": "Rome is betting that tech startups can modernise an economy built on fashion, food and cars."
+   },
+   "why": "Governments spend public money on private businesses — not everyone agrees this is fair or effective.",
+   "exam": "To what extent should governments use public funds to support private startups rather than established industries?",
+   "hook": {
+    "low": "Would you start a business if the government helped pay for it?",
+    "high": "Does government money genuinely help entrepreneurs, or does it mainly benefit those who least need it?"
+   },
+   "text": {
+    "a2": "Italy is famous for food, fashion and beautiful cities. But now the government also wants Italy to be a good place to start a new business. It is offering money, lower taxes and other help to people who want to build technology companies.\n\nThe government also wants people from other countries to come and start businesses in Italy. There is a special visa for this. Officials hope that more new companies will create jobs and make the economy stronger.",
+    "b1": "Italy's government is trying to build a stronger technology sector alongside its well-known industries such as fashion and food. It is offering financial support, tax benefits and reduced red tape to people who want to start innovative companies. One programme, Smart&Start Italia, gives subsidised loans to qualifying new businesses.\n\nItaly is also trying to attract entrepreneurs from outside Europe. The Italia Startup Visa gives eligible non-EU founders a route to live and work in Italy. Officials believe that bringing in people with new skills and ideas will help Italian businesses grow, find investment and eventually compete in international markets.",
+    "b2": "Italy is working to build a startup culture alongside the traditional industries — fashion, cars and food production — that have long defined its economy. The government has introduced a range of measures: subsidised financing through Smart&Start Italia, tax incentives for investors and a formal framework called the Innovative Startup programme, which gives qualifying companies access to administrative support and funding opportunities.\n\nTo attract talent from abroad, Italy offers the Italia Startup Visa, an immigration route for non-EU entrepreneurs with credible, innovative business plans. Officials argue that international founders bring skills, investment and global connections that benefit the wider economy. For young Italians, a growing startup sector could mean more jobs in technology, engineering and digital services — areas where the country has historically lagged behind northern European rivals.",
+    "c1": "Italy's push to cultivate a startup ecosystem reflects a broader anxiety about economic competitiveness. While the country retains global strength in luxury goods, automotive manufacturing and food, its technology sector has struggled to produce the kind of high-growth companies that have emerged elsewhere in Europe. The government's response has been a layered set of incentives: the Innovative Startup framework grants registered companies administrative advantages and preferential access to finance; Smart&Start Italia provides subsidised loans for projects with a credible technological component; and CDP Venture Capital channels public investment into businesses at various stages of development.\n\nThe strategy also has an international dimension. The Italia Startup Visa attempts to position the country as a destination for non-EU founders, on the assumption that imported talent and capital will accelerate domestic growth. Critics of such programmes might argue that public money flowing to private ventures raises questions of fairness and efficiency — particularly when eligibility criteria are complex and benefits tend to reach those already well-connected enough to navigate bureaucratic frameworks. Supporters counter that without deliberate state intervention, market forces alone will not shift an economy as structurally conservative as Italy's toward higher-value, innovation-driven sectors."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "startup",
+      "pos": "noun",
+      "def": "a new company, usually in technology",
+      "ex": "She left her job to build a startup.",
+      "forms": [
+       "startup",
+       "startups"
+      ]
+     },
+     {
+      "w": "incentive",
+      "pos": "noun",
+      "def": "something that encourages you to do something",
+      "ex": "The tax incentive made investing more attractive.",
+      "forms": [
+       "incentives"
+      ]
+     },
+     {
+      "w": "ecosystem",
+      "pos": "noun",
+      "def": "all the businesses and people in one area that work together",
+      "ex": "The city has a growing tech ecosystem.",
+      "forms": [
+       "ecosystem"
+      ]
+     },
+     {
+      "w": "innovative",
+      "pos": "adjective",
+      "def": "using new and original ideas",
+      "ex": "They made an innovative product that no one had tried before.",
+      "forms": [
+       "innovative"
+      ]
+     },
+     {
+      "w": "subsidised",
+      "pos": "adjective",
+      "def": "partly paid for by the government",
+      "ex": "He got a subsidised loan with low interest.",
+      "forms": [
+       "subsidised"
+      ]
+     },
+     {
+      "w": "visa",
+      "pos": "noun",
+      "def": "official permission to enter and stay in a country",
+      "ex": "She applied for a visa to work in Italy.",
+      "forms": [
+       "visa"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "cultivate",
+      "pos": "verb",
+      "def": "to slowly develop or build something over time",
+      "ex": "The city has cultivated a reputation for design.",
+      "forms": [
+       "cultivate",
+       "cultivating"
+      ]
+     },
+     {
+      "w": "credible",
+      "pos": "adjective",
+      "def": "able to be believed or trusted",
+      "ex": "The business plan has to be credible to get funding.",
+      "forms": [
+       "credible"
+      ]
+     },
+     {
+      "w": "intervention",
+      "pos": "noun",
+      "def": "action taken to change a situation",
+      "ex": "Without government intervention, the market alone won't fix the problem.",
+      "forms": [
+       "intervention"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is organised",
+      "ex": "The country faces structural problems in its economy.",
+      "forms": [
+       "structural",
+       "structurally"
+      ]
+     },
+     {
+      "w": "bureaucratic",
+      "pos": "adjective",
+      "def": "involving complicated official rules and processes",
+      "ex": "The application process was slow and bureaucratic.",
+      "forms": [
+       "bureaucratic"
+      ]
+     },
+     {
+      "w": "eligibility",
+      "pos": "noun",
+      "def": "the state of meeting the conditions needed to get something",
+      "ex": "You must check your eligibility before applying.",
+      "forms": [
+       "eligibility",
+       "eligible"
+      ]
+     },
+     {
+      "w": "accelerate",
+      "pos": "verb",
+      "def": "to make something happen faster",
+      "ex": "New investment could accelerate growth in the region.",
+      "forms": [
+       "accelerate",
+       "accelerates"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the Italia Startup Visa allow people to do?",
+     "Does your government offer any help to people who want to start a business?",
+     "Do you think governments should give money to new businesses? Why or why not?"
+    ],
+    "high": [
+     "Why might Italy's government believe that attracting foreign entrepreneurs will help the domestic economy?",
+     "Have you ever considered starting a business? What stopped you, or what would stop you?",
+     "Is it fair for a government to give financial advantages to some businesses but not others?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Techround",
+     "headline": "Italy’s Startup Push: What’s Behind It?",
+     "url": "https://techround.co.uk/startups/italys-startup-push-whats-behind-it/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you work at the moment, or are you a student?",
+     "What kind of job would you most like to have in the future?",
+     "Have you ever had a part-time job or done any work experience?"
+    ],
+    "p2": {
+     "task": "Describe a time when you tried something new or took a risk in your work or studies.",
+     "points": [
+      "What the new thing was that you tried",
+      "When this happened and how you prepared for it",
+      "Who supported you or gave you advice at the time"
+     ],
+     "explain": "and explain how you felt about taking that risk and whether it paid off."
+    },
+    "p3": [
+     "Why do you think some people prefer to work for an established company rather than start their own business?",
+     "What qualities do you think someone needs to run a successful small business?",
+     "Some people say governments should not spend public money helping private businesses. What is your view?",
+     "To what extent do you think encouraging foreign entrepreneurs to move to a country is a fair way to grow its economy, compared with investing in local talent?"
+    ]
+   }
+  },
+  {
+   "id": "revolut-money-laundering-scandal",
+   "order": 52,
+   "place": "Milan, Italy",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 45.4654,
+   "lon": 9.1859,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "17 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italian court takes control of Revolut over money laundering",
+    "high": "Milan court places Revolut under supervision after organised crime probe"
+   },
+   "teaser": {
+    "low": "A court in Italy says the online bank Revolut did not do enough to stop criminals using its accounts.",
+    "high": "Italian prosecutors say Revolut failed to report a single suspicious transaction while other banks flagged hundreds involving the same customers."
+   },
+   "why": "Whether fintech companies should face the same strict rules as traditional banks, and who is responsible when criminals exploit weak checks.",
+   "exam": "To what extent should financial regulators hold digital banks to the same standard as traditional institutions when it comes to preventing organised crime?",
+   "hook": {
+    "low": "Do you trust online banks as much as traditional ones?",
+    "high": "Should digital banks face stricter oversight than traditional banks, or does regulation simply slow down innovation?"
+   },
+   "text": {
+    "a2": "A court in Milan, Italy, has put the online bank Revolut under supervision. The court says Revolut did not do enough to stop criminals from moving money through its accounts. Investigators found suspicious transactions worth over 76 million euros.\n\nOther banks reported hundreds of suspicious customers to the authorities. Revolut did not report any of them. A lawyer and an auditor will now watch over Revolut's work in Italy for one year and report back to the court.",
+    "b1": "A court in Milan has placed Revolut under official supervision after prosecutors found that criminals used the bank's accounts to move large sums of illegal money. The investigations involve crimes including drug trafficking, fraud and money laundering, much of it connected to organised criminal groups. So far, investigators have traced suspicious transactions totalling over 76 million euros.\n\nProsecutors say that while other banks filed hundreds of reports about suspicious customers, Revolut did not file a single one. The court order, based on an Italian anti-mafia law, is not a punishment but a measure to help the bank improve. A lawyer and an auditor will supervise Revolut's operations in Italy for one year and report regularly to the court.",
+    "b2": "A court in Milan has placed the online bank Revolut under judicial supervision after prosecutors found that organised criminals had used its accounts to move millions of euros. Investigators traced suspicious or confirmed criminal transactions totalling over 76 million euros, involving crimes such as drug trafficking, tax fraud, extortion and money laundering. Some customers have already been convicted of mafia-related offences.\n\nWhat made the case particularly damaging for Revolut was its inaction compared with other banks. While traditional banks filed hundreds of suspicious activity reports about the same individuals, Revolut reportedly filed none. The court's order, based on a 2017 anti-mafia law, is not a criminal penalty but a supervisory measure. A lawyer and an auditor will work alongside Revolut's management in Italy for one year, monitoring its anti-money laundering procedures, customer checks and fraud prevention. They must alert the court immediately if the bank fails to cooperate.",
+    "c1": "A Milan court has placed Revolut under judicial supervision following an investigation that revealed the digital bank had done almost nothing to flag criminal activity passing through its accounts in Italy. Prosecutors linked the accounts to a range of serious crimes — including drug trafficking, extortion, tax fraud and organised crime — with suspicious or confirmed criminal transactions totalling over 76 million euros. In several cases, the customers involved had already been convicted of mafia-related offences.\n\nThe most striking finding was not simply that crime occurred, but that Revolut appeared to take no action. Traditional banks had collectively filed hundreds of suspicious activity reports about the very same individuals; Revolut, according to prosecutors, filed none until authorities formally requested documents. The court order, drawn from a 2017 anti-mafia statute, stops short of being a criminal penalty and is explicitly intended to help management put things right. A court-appointed lawyer and auditor will oversee Revolut's Italian operations for a year, with authority to inspect money flows, compliance structures and fraud detection systems, and to report any obstruction directly to the court. The case raises a question that goes beyond Revolut: fast-growing fintech companies have long argued that agility and light regulation drive innovation, but this episode suggests that the same features can make them attractive to those who prefer their money to move quickly and quietly."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "supervision",
+      "pos": "noun",
+      "def": "official control by an outside authority",
+      "ex": "The court put the bank under supervision for one year.",
+      "forms": [
+       "supervision"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong or illegal",
+      "ex": "Police found suspicious transfers in many accounts.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "transaction",
+      "pos": "noun",
+      "def": "a movement of money from one place to another",
+      "ex": "Each transaction was checked by the court.",
+      "forms": [
+       "transactions",
+       "transaction"
+      ]
+     },
+     {
+      "w": "prosecutor",
+      "pos": "noun",
+      "def": "a lawyer who tries to prove someone did something wrong",
+      "ex": "The prosecutor told the court about the missing reports.",
+      "forms": [
+       "prosecutors"
+      ]
+     },
+     {
+      "w": "laundering",
+      "pos": "noun",
+      "def": "hiding where illegal money comes from by moving it through banks",
+      "ex": "The bank was accused of laundering criminal funds.",
+      "forms": [
+       "laundering",
+       "money laundering"
+      ]
+     },
+     {
+      "w": "auditor",
+      "pos": "noun",
+      "def": "a person whose job is to check a company's accounts and records",
+      "ex": "An auditor will watch over the bank's work in Italy.",
+      "forms": [
+       "auditor"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "judicial",
+      "pos": "adjective",
+      "def": "relating to a court of law or the legal system",
+      "ex": "The bank was placed under judicial supervision by the Milan court.",
+      "forms": [
+       "judicial"
+      ]
+     },
+     {
+      "w": "statute",
+      "pos": "noun",
+      "def": "a law passed by a government or parliament",
+      "ex": "The order was based on a 2017 anti-mafia statute.",
+      "forms": [
+       "statute"
+      ]
+     },
+     {
+      "w": "extortion",
+      "pos": "noun",
+      "def": "getting money from someone by threatening them",
+      "ex": "Several accounts were linked to fraud and extortion.",
+      "forms": [
+       "extortion"
+      ]
+     },
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "following the rules and laws that apply to a business",
+      "ex": "The auditor will inspect the bank's compliance structures.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "obstruction",
+      "pos": "noun",
+      "def": "deliberately blocking or preventing an official process",
+      "ex": "The supervisors must report any obstruction to the court.",
+      "forms": [
+       "obstruction"
+      ]
+     },
+     {
+      "w": "fintech",
+      "pos": "noun",
+      "def": "companies that use technology to provide financial services quickly",
+      "ex": "Fast-growing fintech companies have argued that light regulation drives innovation.",
+      "forms": [
+       "fintech"
+      ]
+     },
+     {
+      "w": "flag",
+      "pos": "verb",
+      "def": "to mark or report something as a problem that needs attention",
+      "ex": "Traditional banks flagged hundreds of suspicious customers; Revolut did not.",
+      "forms": [
+       "flag",
+       "flagged"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did investigators find when they looked at Revolut's accounts in Italy?",
+     "Do banks in your country have to report suspicious customers to the government?",
+     "Do you think online banks are less careful than traditional banks? Why?"
+    ],
+    "high": [
+     "What does it suggest about Revolut's internal processes that it filed no suspicious activity reports while other banks filed hundreds about the same people?",
+     "Have you ever chosen a bank or financial service partly because of how it handles security or regulation?",
+     "Is it fair to use a law designed to fight the mafia against a bank that has not itself been convicted of a crime?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heise",
+     "headline": "Mafia law puts Revolut under court supervision in Italy",
+     "url": "https://www.heise.de/en/news/Mafia-law-puts-Revolut-under-court-supervision-in-Italy-11527110.html",
+     "date": "2026-11-17"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you prefer to pay for things with cash or by phone or card?",
+     "Have you ever used an online-only bank or a banking app?",
+     "Do you check your bank account often, or do you prefer not to think about money too much?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with money or a payment",
+     "points": [
+      "what the problem was",
+      "when and where it happened",
+      "who was involved or who you spoke to about it"
+     ],
+     "explain": "and explain how you felt about it and what you did to sort it out"
+    },
+    "p3": [
+     "Do you think people today trust online banks as much as traditional banks? Why or why not?",
+     "What responsibilities do you think banks have when it comes to stopping crime?",
+     "Some people say that financial technology companies grow so fast that the rules cannot keep up with them. Do you agree?",
+     "Should governments treat all companies that handle people's money in exactly the same way, regardless of their size or how new they are? What are the arguments on both sides?"
+    ]
+   }
+  },
+  {
+   "id": "former-police-chief-death",
+   "order": 53,
+   "place": "Montiano, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 42.6197,
+   "lon": 11.3094,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "23 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy's former police chief dies while under investigation",
+    "high": "Death of ex-police chief deepens Italy's decades-old mafia inquiry"
+   },
+   "teaser": {
+    "low": "A powerful man who denied wrongdoing was found dead at his home.",
+    "high": "The apparent suicide of a former police chief reopens questions about institutional corruption in Italy's most notorious mafia case."
+   },
+   "why": "Whether intense public investigations and media pressure on suspects can contribute to their deaths, and who bears responsibility when they do.",
+   "exam": "To what extent should judicial systems protect the reputation of people who are under investigation but have not been convicted of any crime?",
+   "hook": {
+    "low": "Should the news report the names of people accused of crimes before a court decides?",
+    "high": "How far should media and prosecutors go in publicly naming suspects before any verdict has been reached?"
+   },
+   "text": {
+    "a2": "Gianni De Gennaro was once one of Italy's most powerful police officers. He led the country's National Police from 2000 to 2007 and worked against the Sicilian mafia for many years. Recently, prosecutors accused him of helping to cover up a murder investigation from 1992. He denied everything.\n\nOn November 21, 2026, his family could not reach him by phone. They went to his home in Tuscany and found him dead. Police believe he killed himself. Prosecutors have opened an investigation into the circumstances of his death. His lawyer said the accusations had affected him deeply.",
+    "b1": "Gianni De Gennaro served as Italy's National Police chief from 2000 to 2007 and spent decades fighting the Sicilian mafia. In recent years, prosecutors accused him of obstructing the original investigation into the 1992 car bomb assassination of anti-mafia judge Paolo Borsellino, who was killed alongside five police officers in Palermo. De Gennaro denied all wrongdoing. A judge had already refused prosecutors' request to place him under house arrest.\n\nOn November 21, 2026, relatives became worried when they could not contact him and went to his home in Tuscany, where they found him dead. Authorities believe he took his own life. Prosecutors opened a separate inquiry into whether anything contributed to his death. His lawyer said the investigation had weighed heavily on him. Because he was never convicted of anything, his death cannot be taken as proof of guilt.",
+    "b2": "Gianni De Gennaro was one of Italy's most prominent law enforcement figures. He led the National Police from 2000 to 2007, later overseeing the country's intelligence services, and had a long career targeting the Sicilian mafia. Prosecutors in Caltanissetta accused him of helping to obstruct the investigation into the 1992 assassination of Paolo Borsellino, one of Italy's most celebrated anti-mafia judges. Borsellino died when a car bomb exploded in Palermo, killing him and five members of his escort. De Gennaro denied the accusations, and a judge refused to place him under house arrest.\n\nOn November 21, 2026, relatives went to his country home in Tuscany after failing to reach him and found him dead. His death is being treated as an apparent suicide. A separate inquiry has been opened into whether outside pressures contributed to his decision. Investigators recovered documents and correspondence at the residence, including a letter reportedly addressed to the chief prosecutor overseeing the case. His lawyer said the allegations had affected him deeply. Because no verdict was ever reached, his death cannot serve as evidence of wrongdoing.",
+    "c1": "Gianni De Gennaro spent decades at the centre of Italian law enforcement, leading the National Police from 2000 to 2007 and later coordinating the country's intelligence services. He had played a prominent role in operations against the Sicilian mafia during the 1980s and 1990s, making him one of the most recognisable figures in Italy's long fight against organised crime. It was therefore a significant shock when prosecutors in Caltanissetta accused him of involvement in obstructing the investigation into the 1992 assassination of Paolo Borsellino. Borsellino, one of Italy's most admired anti-mafia judges, was killed by a car bomb in Palermo along with five police officers. Subsequent decades of legal proceedings revealed serious irregularities in the original inquiry: false witness testimony, possible pressure on witnesses, and the unexplained disappearance of Borsellino's private diary. In September 2026, Italy's highest court confirmed that investigators had deliberately misdirected the case, though the relevant offences had expired under the statute of limitations.\n\nDe Gennaro denied all accusations and a judge had already rejected the application to place him under house arrest. On November 21, 2026, he was found dead at his Tuscany home. Prosecutors opened a separate inquiry into possible incitement to suicide, a step that does not in itself imply another person's guilt but serves to examine all relevant circumstances. Investigators recovered documents, electronic files and correspondence, including a letter reportedly addressed to the lead prosecutor. His lawyer stated that the accusations had taken a severe toll on him. The case has renewed a wider debate about the pressure that prolonged public investigations and media exposure place on suspects who have not been convicted of any crime, and what obligations the legal system holds toward the presumption of innocence."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "the process of trying to find out the truth about something",
+      "ex": "Police opened an investigation into how the judge died.",
+      "forms": [
+       "investigation",
+       "investigation"
+      ]
+     },
+     {
+      "w": "accusation",
+      "pos": "noun",
+      "def": "a statement saying someone has done something wrong",
+      "ex": "She denied every accusation made against her.",
+      "forms": [
+       "accusations",
+       "accusation"
+      ]
+     },
+     {
+      "w": "escort",
+      "pos": "noun",
+      "def": "people who travel with someone to protect them",
+      "ex": "The minister was travelling with a police escort.",
+      "forms": [
+       "escort"
+      ]
+     },
+     {
+      "w": "obstruct",
+      "pos": "verb",
+      "def": "to deliberately stop something from happening or progressing",
+      "ex": "He was accused of trying to obstruct the inquiry.",
+      "forms": [
+       "obstructing",
+       "obstruct"
+      ]
+     },
+     {
+      "w": "resign",
+      "pos": "verb",
+      "def": "to officially leave a job",
+      "ex": "The minister refused to resign despite the pressure.",
+      "forms": [
+       "—"
+      ]
+     },
+     {
+      "w": "prosecutor",
+      "pos": "noun",
+      "def": "a lawyer who tries to prove in court that someone is guilty",
+      "ex": "The prosecutor asked for a prison sentence.",
+      "forms": [
+       "prosecutors",
+       "prosecutor"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "assassination",
+      "pos": "noun",
+      "def": "the murder of a prominent or political figure",
+      "ex": "The assassination shocked the entire country.",
+      "forms": [
+       "assassination"
+      ]
+     },
+     {
+      "w": "irregularity",
+      "pos": "noun",
+      "def": "something that does not follow the expected rules or procedures",
+      "ex": "Investigators found serious irregularities in the original trial.",
+      "forms": [
+       "irregularities"
+      ]
+     },
+     {
+      "w": "statute of limitations",
+      "pos": "noun phrase",
+      "def": "a law that sets a time limit on when someone can be charged",
+      "ex": "The case was dropped because the statute of limitations had expired.",
+      "forms": [
+       "statute of limitations"
+      ]
+     },
+     {
+      "w": "misdirect",
+      "pos": "verb",
+      "def": "to deliberately send something or someone the wrong way",
+      "ex": "Prosecutors argued that the original inquiry had been misdirected.",
+      "forms": [
+       "misdirected"
+      ]
+     },
+     {
+      "w": "presumption of innocence",
+      "pos": "noun phrase",
+      "def": "the principle that a person is considered innocent until proven guilty",
+      "ex": "Journalists were criticised for ignoring the presumption of innocence.",
+      "forms": [
+       "presumption of innocence"
+      ]
+     },
+     {
+      "w": "incitement",
+      "pos": "noun",
+      "def": "the act of encouraging or pushing someone toward a harmful action",
+      "ex": "Police investigated whether online posts amounted to incitement.",
+      "forms": [
+       "incitement"
+      ]
+     },
+     {
+      "w": "correspondence",
+      "pos": "noun",
+      "def": "letters and other written messages",
+      "ex": "Investigators examined all correspondence found at the property.",
+      "forms": [
+       "correspondence"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who was Paolo Borsellino, and how did he die?",
+     "In your country, do people trust the police and prosecutors to act honestly? Has that trust changed over time?",
+     "If someone dies while under investigation but before any verdict, should that be reported as possible proof of guilt? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that a judge refused to place De Gennaro under house arrest suggest about the strength of the prosecution's case at that point?",
+     "Have you ever followed a court case or public investigation in the news? How did the media coverage affect your opinion of the people involved?",
+     "Should there be limits on how much detail the media can report about an ongoing criminal investigation involving a named suspect? Who should decide those limits?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "News",
+     "headline": "What is behind the death of Italy's former police chief amid a major mafia investigation?",
+     "url": "https://news.az/news/what-is-behind-the-death-of-italy-s-former-police-chief-amid-a-major-mafia-investigation",
+     "date": "2026-11-23"
+    },
+    {
+     "outlet": "Ecofinagency",
+     "headline": "Kenya, Italy Sign Security Pact With Focus on Organized Crime",
+     "url": "https://www.ecofinagency.com/news-services/1811-60923-kenya-italy-sign-security-pact-with-focus-on-organized-crime",
+     "date": "2026-11-18"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you think it is important for ordinary people to follow the news about crime in their country?",
+     "Have you ever watched a documentary or TV series about police work or crime? Did you enjoy it?",
+     "Do you think the police in your country do a good job? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that someone was treated unfairly",
+     "points": [
+      "who the person was and what happened to them",
+      "when this occurred and how you found out about it",
+      "who you think was responsible for the unfair treatment"
+     ],
+     "explain": "and explain how the situation made you feel and whether you think justice was eventually done"
+    },
+    "p3": [
+     "Why do you think some people lose trust in the police or legal system?",
+     "How much pressure do you think public figures should face when they are under investigation — is media coverage always fair?",
+     "Some people argue that the justice system protects powerful individuals more than ordinary citizens. To what extent do you agree?",
+     "When a long-running investigation involves events from decades ago, how difficult is it to reach a fair conclusion, and does society still benefit from trying?"
+    ]
+   }
+  },
+  {
+   "id": "sardinia-arrivals-surge",
+   "order": 54,
+   "place": "Cagliari, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 39.2238,
+   "lon": 9.1217,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Arrivals in Sardinia rise sharply as other routes fall",
+    "high": "Sardinia becomes a new hub as the Algerian migration route reopens"
+   },
+   "teaser": {
+    "low": "Fewer migrants are crossing the Mediterranean overall, but many more are reaching Sardinia.",
+    "high": "While crossings elsewhere decline, a near-invisible route from Algeria to Sardinia is growing fast."
+   },
+   "why": "Who is responsible for people who arrive with no legal right to stay but nowhere safe to go back to?",
+   "exam": "To what extent should a country's migration policy take into account the conditions that push people to leave their home countries in the first place?",
+   "hook": {
+    "low": "Would you risk your life to reach a better country?",
+    "high": "At what point, if any, does desperation make an illegal border crossing morally justified?"
+   },
+   "text": {
+    "a2": "Most people crossing the Mediterranean Sea to reach Europe come through Lampedusa. Numbers there have fallen by more than half. But in Sardinia, another Italian island, arrivals have gone up by around 150 per cent. Most people come from Algeria, which is in North Africa. They cross about 150 miles of sea in small wooden or fibreglass boats.\n\nThe people making this crossing are mostly young men and teenagers. Many want to escape unemployment and repression at home. Sardinia is not their final destination. Almost all of them want to reach France. When they arrive, most are not given asylum and are simply told to leave.",
+    "b1": "Arrivals in Lampedusa have dropped by more than half, but in Sardinia numbers have risen by around 150 per cent. This comes from a recent report by Frontex, the European border agency. The report shows that the route from Algeria to Sardinia and the Balearic Islands has become much more active. At least 3,400 people arrived in Sardinia in the first nine months of the year.\n\nMost of those making the crossing are young Algerian men and teenagers escaping unemployment and political repression at home. They travel in small, often overloaded boats and are rarely detected. Sardinia is only a stopping point: almost all want to reach France. When they are caught, most are not granted asylum because Algeria is classified as a safe country, and they are sent away with little more than a formal order to leave.",
+    "b2": "While overall Mediterranean crossings have fallen, Sardinia has seen arrivals rise by around 150 per cent, according to a recent Frontex report. The route from Algeria to Sardinia and Spain's Balearic Islands has quietly reopened. At least 3,400 people are thought to have reached Sardinia in the first nine months of the year, though Algerian sources suggest the real figure is higher.\n\nThe vast majority of those crossing — perhaps 85 to 90 per cent — are Algerians, mostly young men and teenagers escaping unemployment and tightening political repression. They travel in small wooden or fibreglass boats carrying between ten and twenty people, and many crossings go completely undetected. Sardinia is only a transit point: France is the main destination. Those who are picked up and taken to the reception centre at Monastir are rarely granted asylum, since Algeria is officially classified as a safe country. Most receive a deportation order and no practical support, leaving them to find their own way to the mainland and continue their journey regardless.",
+    "c1": "A recent Frontex report reveals a sharp and largely overlooked shift in Mediterranean migration patterns. While total crossings have declined and arrivals in Lampedusa are down by more than half, Sardinia has recorded a rise of around 150 per cent. The explanation lies in a familiar dynamic: as one route is closed off, another opens. With Tunisia moving deeper into authoritarian repression and sea controls tightening, Algeria has become a new departure point, and the route to Sardinia — roughly 150 miles across open water — has quietly filled the gap.\n\nThose taking this route are overwhelmingly young Algerian men and teenagers, described in the Maghreb as harraga, a term that captures the idea of burning every bridge to reach something better. They travel in small, often undetected boats, self-organised or increasingly managed by smuggling networks that have established safe houses and contacts on the island. The destination is almost never Sardinia itself, but France. Yet the Italian response offers little in the way of resolution: Algeria is classified as a safe country, so almost no one is granted asylum. Most leave the reception centre at Monastir with nothing but a deportation order and no assistance, and continue their journey anyway. The many who are never detected at all, including those lost at sea, exist only in family message groups searching for people who never arrived."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "arrivals",
+      "pos": "noun",
+      "def": "the number of people who reach a place",
+      "ex": "Arrivals at the border fell sharply last year.",
+      "forms": [
+       "arrivals"
+      ]
+     },
+     {
+      "w": "route",
+      "pos": "noun",
+      "def": "a path or way used to travel from one place to another",
+      "ex": "They took a dangerous sea route to reach Italy.",
+      "forms": [
+       "route",
+       "routes"
+      ]
+     },
+     {
+      "w": "asylum",
+      "pos": "noun",
+      "def": "official protection given by a country to someone who has fled danger",
+      "ex": "She applied for asylum after leaving her home country.",
+      "forms": [
+       "asylum"
+      ]
+     },
+     {
+      "w": "crossing",
+      "pos": "noun",
+      "def": "a journey across a sea or border",
+      "ex": "The crossing took two days in a small boat.",
+      "forms": [
+       "crossing",
+       "crossings"
+      ]
+     },
+     {
+      "w": "detention",
+      "pos": "noun",
+      "def": "being held in a place, usually by officials, and not allowed to leave freely",
+      "ex": "He spent three weeks in detention after arriving.",
+      "forms": [
+       "—"
+      ]
+     },
+     {
+      "w": "repression",
+      "pos": "noun",
+      "def": "the use of force or strict control to stop people from acting freely",
+      "ex": "Many young people left because of political repression.",
+      "forms": [
+       "repression"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "transit",
+      "pos": "noun",
+      "def": "moving through a place on the way to somewhere else",
+      "ex": "The island was used as a transit point, not a final destination.",
+      "forms": [
+       "transit"
+      ]
+     },
+     {
+      "w": "classified",
+      "pos": "verb (past participle)",
+      "def": "officially placed into a particular group or category",
+      "ex": "Algeria is classified as a safe country under Italian law.",
+      "forms": [
+       "classified"
+      ]
+     },
+     {
+      "w": "deportation order",
+      "pos": "noun phrase",
+      "def": "an official document telling someone they must leave the country",
+      "ex": "He was handed a deportation order and left with nothing.",
+      "forms": [
+       "deportation order"
+      ]
+     },
+     {
+      "w": "smuggling network",
+      "pos": "noun phrase",
+      "def": "an organised group that moves people or goods illegally across borders",
+      "ex": "The smuggling network had contacts on both sides of the border.",
+      "forms": [
+       "smuggling networks"
+      ]
+     },
+     {
+      "w": "undetected",
+      "pos": "adjective",
+      "def": "not noticed or found by anyone",
+      "ex": "Many small boats arrive undetected along the coastline.",
+      "forms": [
+       "undetected"
+      ]
+     },
+     {
+      "w": "authoritarian",
+      "pos": "adjective",
+      "def": "describing a system in which leaders hold strict control and allow little freedom",
+      "ex": "The country had become increasingly authoritarian over the past decade.",
+      "forms": [
+       "authoritarian"
+      ]
+     },
+     {
+      "w": "curtailment",
+      "pos": "noun",
+      "def": "a reduction or limiting of something, especially a right or freedom",
+      "ex": "The curtailment of civil liberties drove many people to leave.",
+      "forms": [
+       "curtailment"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which country are most of the people coming from, and where do most of them want to go?",
+     "In your country, do people talk about migration as a big issue, or is it something most people ignore?",
+     "Is it fair that someone who crosses a border without papers is simply told to leave, with no help at all?"
+    ],
+    "high": [
+     "What does the fact that most deportation orders are ignored in practice tell us about the current system?",
+     "Have you ever lived somewhere where people talked openly about wanting to leave — and if so, what drove that feeling?",
+     "Should a country be allowed to classify another country as \"safe\" and refuse asylum claims, even when there is evidence of political repression there?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Repubblica",
+     "headline": "Migrants: arrivals down across the Mediterranean, but up by 150 per cent in Sardinia",
+     "url": "https://www.repubblica.it/en/news/2026/11/25/news/migrants_arrivals_down_across_the_mediterranean_but_up_by_150_per_cent_in_sardinia-425748263/",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever moved to a new city or area to find better opportunities?",
+     "Do you think young people in your country find it easy to get a good job?",
+     "Have you ever felt that life in another country might be better than life at home?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to start over in a new and unfamiliar place",
+     "points": [
+      "What the situation was and why the move was necessary",
+      "When this happened and how long the settling-in period lasted",
+      "Who helped the person adjust to their new surroundings"
+     ],
+     "explain": "and explain how the experience changed the way you think about home and belonging"
+    },
+    "p3": [
+     "Why do you think young people sometimes feel they have no choice but to leave their home country?",
+     "What responsibilities do governments have towards people who arrive in their country without official permission?",
+     "Some people say richer countries should share the burden of migration more equally. Do you agree?",
+     "To what extent can a country's immigration policy ever be truly fair to both its own citizens and to the people arriving?"
+    ]
+   }
+  },
+  {
+   "id": "como-juventus-six-pointer",
+   "order": 55,
+   "place": "Como, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 45.8081,
+   "lon": 9.0852,
+   "topic": "sport",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Como and Juventus fight for a Champions League place",
+    "high": "Como host Juventus in a crucial Serie A top-four battle"
+   },
+   "teaser": {
+    "low": "Both clubs need a win to stay in the Champions League race.",
+    "high": "A single defeat could leave either side with a mountain to climb."
+   },
+   "why": "Whether mid-table clubs like Juventus can still reach Europe's top competition late in the season.",
+   "exam": "How important is financial reward from the Champions League for clubs outside the traditional elite?",
+   "hook": {
+    "low": "Does money matter too much in football today?",
+    "high": "Has the gap between the richest and the rest made domestic league titles almost predictable?"
+   },
+   "text": {
+    "a2": "Como and Juventus play each other in Serie A on Sunday. Both teams want to finish in the top four so they can play in the Champions League next season.\n\nComo are in fifth place. They are playing well and won their last two games. Juventus are in seventh place. If they lose on Sunday, they could fall nine points behind the top four. That would make it very hard to catch up.",
+    "b1": "Como and Juventus meet on Sunday in a game that could decide both clubs' chances of reaching the Champions League next season. Como sit fifth, in good form after back-to-back wins, while Juventus are seventh and running out of time to close the gap on the top four.\n\nFor Juventus, the danger is real. A bad result on Sunday could leave them nine points off a Champions League place. Their manager is planning to field his strongest available attack, though several key players are still injured and will not be fit in time for this game.",
+    "b2": "Sunday's Serie A match between Como and Juventus is being described as an early six-pointer — a game where the winner gains ground and the loser falls further behind in the race for a top-four finish and a place in next season's Champions League.\n\nComo arrive in decent shape. They sit fifth, have won their last two matches, and are currently third in the Champions League group stage. Their manager appears ready to pick an attacking line-up. Juventus, by contrast, are seventh and under real pressure. Defeat could leave them nine points off the top four, with several injured players unavailable. Their manager intends to put out his strongest available side, hoping three forwards working together can unlock a Como defence that has been in solid form.",
+    "c1": "Sunday's match between Como and Juventus carries the kind of weight that makes mid-season fixtures feel decisive. Both clubs are chasing a top-four finish in Serie A, which would secure a place in the Champions League — and the enormous revenue that comes with it. For Como, the game is an opportunity to extend a promising run. They sit fifth with 26 points, have won their last two matches across both domestic and European competition, and are performing strongly enough in the Champions League group stage to be taken seriously at that level.\n\nJuventus face a sterner test of nerve. Seventh in the table, they cannot afford to lose ground. A defeat on Sunday, combined with favourable results elsewhere, could leave them nine points behind the top four — a gap that would be difficult to close in the second half of the season. Their manager is planning to field his strongest available attack, but injuries to several key players have reduced his options. The pressure on Juventus reflects a wider truth in modern football: a club of their size and expectations cannot afford to be absent from Europe's top competition for long."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "place",
+      "pos": "noun",
+      "def": "a position in a list or table",
+      "ex": "Como are in fifth place in the league.",
+      "forms": [
+       "place"
+      ]
+     },
+     {
+      "w": "race",
+      "pos": "noun",
+      "def": "a competition to get somewhere first",
+      "ex": "Both clubs are in the race for the top four.",
+      "forms": [
+       "race"
+      ]
+     },
+     {
+      "w": "win",
+      "pos": "verb",
+      "def": "to finish first in a game or competition",
+      "ex": "They need to win on Sunday.",
+      "forms": [
+       "win",
+       "won"
+      ]
+     },
+     {
+      "w": "available",
+      "pos": "adjective",
+      "def": "free and ready to be used or chosen",
+      "ex": "The manager will pick his best available players.",
+      "forms": [
+       "available"
+      ]
+     },
+     {
+      "w": "gap",
+      "pos": "noun",
+      "def": "a space or difference between two things",
+      "ex": "The gap between seventh and fourth is growing.",
+      "forms": [
+       "gap"
+      ]
+     },
+     {
+      "w": "form",
+      "pos": "noun",
+      "def": "how well a team or player has been performing recently",
+      "ex": "Como are in good form after two wins.",
+      "forms": [
+       "form"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "six-pointer",
+      "pos": "noun",
+      "def": "a match where both teams are close in the standings, so the result shifts the gap by six points",
+      "ex": "Sunday's game is a classic six-pointer.",
+      "forms": [
+       "six-pointer"
+      ]
+     },
+     {
+      "w": "decisive",
+      "pos": "adjective",
+      "def": "having a strong and clear effect on a final result",
+      "ex": "The second half could be decisive.",
+      "forms": [
+       "decisive"
+      ]
+     },
+     {
+      "w": "secure",
+      "pos": "verb",
+      "def": "to make something certain or guaranteed",
+      "ex": "A win would secure their place in the top four.",
+      "forms": [
+       "secure"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money a club or organisation receives, especially regularly",
+      "ex": "Champions League revenue funds transfer budgets.",
+      "forms": [
+       "revenue"
+      ]
+     },
+     {
+      "w": "options",
+      "pos": "noun",
+      "def": "choices that are open to someone",
+      "ex": "Injuries have reduced the manager's options.",
+      "forms": [
+       "options"
+      ]
+     },
+     {
+      "w": "close the gap",
+      "pos": "phrase",
+      "def": "to reduce the difference in points between two teams",
+      "ex": "Juventus need a win to close the gap.",
+      "forms": [
+       "close the gap"
+      ]
+     },
+     {
+      "w": "expectation",
+      "pos": "noun",
+      "def": "a strong belief that something should happen",
+      "ex": "A club the size of Juventus carries heavy expectations.",
+      "forms": [
+       "expectations"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which place are Como in before the game?",
+     "Is football as popular in your country as it is in Italy?",
+     "Do you think money has made football less fair? Why?"
+    ],
+    "high": [
+     "What does the article suggest would happen to Juventus's season if they lost this match heavily?",
+     "Have you ever followed a team through a difficult run of results? How did it feel?",
+     "Should clubs that spend the most money always be expected to finish in the top four?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Football-italia",
+     "headline": "Serie A: Como vs. Juventus – Probable line-ups and where to watch on TV",
+     "url": "https://football-italia.net/serie-a-como-vs-juventus-probable-line-ups-3/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching football or any other sport?",
+     "Did you play sport at school? What did you think of it?",
+     "Is sport popular where you grew up?"
+    ],
+    "p2": {
+     "task": "Describe a sports match or game that you watched and found really exciting",
+     "points": [
+      "what sport it was and who was playing",
+      "when and where you watched it",
+      "who you watched it with"
+     ],
+     "explain": "and explain why the match felt so important or exciting to you"
+    },
+    "p3": [
+     "Why do you think so many people around the world follow football so closely?",
+     "Some people say that professional sport has become too much about money. Do you agree?",
+     "How far do competitions and league tables encourage players and teams to perform better?",
+     "Do you think the pressure on professional sports teams to win can ever have a negative effect on the sport itself?"
+    ]
+   }
+  },
+  {
+   "id": "ca-pesaro-venice",
+   "order": 56,
+   "place": "Venice, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 45.4408,
+   "lon": 12.3155,
+   "topic": "culture",
+   "mood": "serious",
+   "dateText": "19 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Venice Museum Opens Two New Art Rooms",
+    "high": "Ca' Pesaro Rethinks Its 20th-Century Italian Collection"
+   },
+   "teaser": {
+    "low": "A Venice museum has opened two new rooms showing Italian art and the work of one forgotten artist.",
+    "high": "New donations and a double reopening push Ca' Pesaro to reframe a century of Italian art on its own terms."
+   },
+   "why": "Who decides which artists a city remembers, and what role do private families play when they donate works to public museums?",
+   "exam": "To what extent should public museums depend on private donations to build and renew their collections?",
+   "hook": {
+    "low": "Have you ever visited an art museum? Did you enjoy it?",
+    "high": "Should cities rely on wealthy families to decide which art ends up in public museums?"
+   },
+   "text": {
+    "a2": "A museum in Venice called Ca' Pesaro has opened two new rooms. Room 7 shows Italian paintings and prints from the early 20th century. Many of these works came to the museum as a gift from a man named Riccardo Del Fabro, who gave his father's collection to the city.\n\nRoom 6 shows work by Guido Sartorelli, a Venice artist who died ten years ago. He used many different methods, including oil paint, photographs and video. His wife and granddaughters gave his works to the museum. Both rooms are open until February 2027.",
+    "b1": "Ca' Pesaro, Venice's museum of modern art, has opened two renovated rooms with new displays. Room 7 shows Italian art from the 1920s to the 1950s, including paintings by well-known artists such as Giorgio Morandi and Giorgio de Chirico. The works came largely from the collection of Enrico Del Fabro, donated to the museum by his son Riccardo. They hang alongside older pieces already in the museum, so visitors can compare different styles from the same period.\n\nRoom 6 is a tribute to Guido Sartorelli, a Venetian artist who died ten years ago. He worked across a wide range of media — from oil paint to laser copies and video — and is considered a pioneer of video art in Italy. The twelve works on show were donated by his wife and his granddaughters. Both rooms remain open until February 2027.",
+    "b2": "Ca' Pesaro, Venice's museum of modern art, has reopened two rooms with fresh displays focused on 20th-century Italian art. Room 7 brings together paintings and prints from the 1920s to the 1950s, drawing heavily on the Enrico Del Fabro Collection, which entered the museum through a bequest from his son Riccardo. Among the highlights are a still life by Giorgio Morandi, two early Venetian scenes by Virgilio Guidi, and a 1924 portrait by Giorgio de Chirico. The donated works are shown alongside pieces already held by Ca' Pesaro, allowing visitors to place them within a wider story of Italian art from that era.\n\nRoom 6 honours Guido Sartorelli, a Venetian artist linked to conceptual art who died in 2016. The twelve works on display trace his career from the late 1960s to the early 2000s and show how freely he moved between media — oil paint, industrial tempera, photography and video — at a time when such choices were unusual. His wife and granddaughters donated all twelve pieces to the city. Taken together, the two rooms show how private family gifts are quietly reshaping what a public museum holds and shows.",
+    "c1": "Ca' Pesaro has used the reopening of two rooms to do something more considered than a standard rehang. Room 7 places the recently bequeathed Enrico Del Fabro Collection in direct conversation with Ca' Pesaro's own historical holdings, setting Morandi's meditative still lifes and de Chirico's unsettling 1924 portrait against works such as Carlo Carrà's \"Return from the Fields\" and Lorenzo Viani's \"Georgica.\" The curatorial intention is clear: the new acquisition is not presented as a standalone gift but as a lens through which a century of Italian art can be reread. A dedicated section on intaglio printmaking strengthens the argument that Italian modernism was shaped as much by graphic traditions as by painting.\n\nRoom 6 makes a quieter but equally pointed case for Guido Sartorelli, whose reputation has never matched his influence. His movement across oil, industrial tempera, laser reproduction and video in the 1970s and 1980s anticipated concerns that only became central to contemporary art much later. The room exists because his wife and granddaughters chose to donate; without that family decision, the works might have remained unknown to the public. That dependency raises a question the museum does not address directly: when private generosity shapes the public record, who is left out? Both rooms are rewarding, but they also quietly expose how much of what a city calls its cultural heritage rests on the goodwill of individual families."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "bequest",
+      "pos": "noun",
+      "def": "money or objects left to someone after a person dies",
+      "ex": "The museum received the paintings through a bequest from his son.",
+      "forms": [
+       "bequest"
+      ]
+     },
+     {
+      "w": "collection",
+      "pos": "noun",
+      "def": "a group of objects gathered together, often over time",
+      "ex": "The Del Fabro collection included paintings and prints.",
+      "forms": [
+       "collection"
+      ]
+     },
+     {
+      "w": "donation",
+      "pos": "noun",
+      "def": "something given to an organisation without payment",
+      "ex": "Two donations from the artist's family came to the museum.",
+      "forms": [
+       "donations",
+       "donation"
+      ]
+     },
+     {
+      "w": "engraving",
+      "pos": "noun",
+      "def": "a picture made by cutting lines into metal or wood and printing from it",
+      "ex": "The room included engravings by several Italian artists.",
+      "forms": [
+       "engravings",
+       "etchings"
+      ]
+     },
+     {
+      "w": "tribute",
+      "pos": "noun",
+      "def": "something done or made to show respect for a person",
+      "ex": "Room 6 was a tribute to Guido Sartorelli.",
+      "forms": [
+       "tribute"
+      ]
+     },
+     {
+      "w": "pioneer",
+      "pos": "noun",
+      "def": "the first person to do or use something new",
+      "ex": "Sartorelli was a pioneer of video art in Italy.",
+      "forms": [
+       "pioneer"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "bequest",
+      "pos": "noun",
+      "def": "property or a collection passed to someone through a will",
+      "ex": "The collection entered the museum through a bequest from Riccardo Del Fabro.",
+      "forms": [
+       "bequest"
+      ]
+     },
+     {
+      "w": "curatorial",
+      "pos": "adjective",
+      "def": "relating to the choices a museum makes about what to show and how",
+      "ex": "The curatorial intention was to place old and new works in dialogue.",
+      "forms": [
+       "curatorial"
+      ]
+     },
+     {
+      "w": "intaglio",
+      "pos": "noun",
+      "def": "a printmaking method in which the image is cut into a surface",
+      "ex": "The room devoted a section to intaglio printmaking techniques.",
+      "forms": [
+       "intaglio"
+      ]
+     },
+     {
+      "w": "conceptual art",
+      "pos": "noun phrase",
+      "def": "art in which the idea behind the work matters more than its appearance",
+      "ex": "Sartorelli was associated with conceptual art and video.",
+      "forms": [
+       "conceptual art"
+      ]
+     },
+     {
+      "w": "acquisition",
+      "pos": "noun",
+      "def": "something newly added to a collection",
+      "ex": "The acquisition was shown alongside older museum holdings.",
+      "forms": [
+       "acquisition",
+       "acquisitions"
+      ]
+     },
+     {
+      "w": "anticipate",
+      "pos": "verb",
+      "def": "to come before something and suggest what will follow",
+      "ex": "His use of video anticipated themes now central to contemporary art.",
+      "forms": [
+       "anticipates",
+       "anticipated"
+      ]
+     },
+     {
+      "w": "dependency",
+      "pos": "noun",
+      "def": "a situation in which one thing relies heavily on another",
+      "ex": "The museum's growth reveals a dependency on private family gifts.",
+      "forms": [
+       "dependency"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Riccardo Del Fabro give to the museum?",
+     "Do museums in your country depend on gifts from private families? Have you heard of any examples?",
+     "Do you think it is a good thing for families to donate art to public museums? Why or why not?"
+    ],
+    "high": [
+     "What does the arrangement of Room 7 suggest about how the museum wants visitors to understand Italian art from that period?",
+     "Is there a museum or gallery in your country that has been shaped by a major private donation? How do people feel about that?",
+     "When a museum's collection depends heavily on what wealthy families choose to give, whose version of history ends up on the walls?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Finestresullarte",
+     "headline": "Venice: Ca' Pesaro Revamps Its Exhibition on 20th-Century Italian Art",
+     "url": "https://www.finestresullarte.info/en/museums/venice-ca-pesaro-revamps-its-exhibition-on-20th-century-italian-art",
+     "date": "2026-11-19"
+    },
+    {
+     "outlet": "Bastillepost",
+     "headline": "Chinese, Italian artists jointly exhibit works in Rome",
+     "url": "https://www.bastillepost.com/global/article/6386328-chinese-italian-artists-jointly-exhibit-works-in-rome",
+     "date": "2026-11-22"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy visiting museums or art galleries?",
+     "Did you learn about art at school, and did you enjoy it?",
+     "Is there a painting, sculpture or other work of art that you particularly like?"
+    ],
+    "p2": {
+     "task": "Describe a museum, gallery or cultural place that you have visited and found interesting.",
+     "points": [
+      "What the place was and where it was located",
+      "When you went there and who you went with",
+      "What you saw or did while you were there"
+     ],
+     "explain": "and explain why the visit stayed in your memory."
+    },
+    "p3": [
+     "Why do you think some people find art galleries interesting while others find them boring?",
+     "How important is it for cities to maintain museums and collections of older artwork?",
+     "When a private family donates artworks to a public museum, who do you think should decide how those works are displayed — the museum or the family?",
+     "To what extent do you think the artists a museum chooses to display reflect the values and priorities of the society it belongs to?"
+    ]
+   }
   }
  ],
  "bigStories": [
@@ -9361,6 +11413,7 @@ window.NEWS = {
  "follow": [
   "Italy",
   "Virginia",
-  "Cyprus"
+  "Cyprus",
+  "SAP hack"
  ]
 };
