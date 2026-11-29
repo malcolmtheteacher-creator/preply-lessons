@@ -17851,7 +17851,30 @@ window.NEWS = {
      "url": "https://www.t3.com/home-living/smart-home/7-philips-hue-smart-light-starter-kits-with-big-discounts-ahead-of-black-friday",
      "date": "2026-11-17"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you have any smart devices in your home, such as smart lights or a smart speaker?",
+     "How important is it to you that your home feels comfortable and relaxing in the evening?",
+     "Do you enjoy watching films or TV series at home? How often do you do this?"
+    ],
+    "p2": {
+     "task": "Describe a time when you bought or used a piece of technology that you found useful",
+     "points": [
+      "what the technology was",
+      "when you first used it",
+      "who recommended it to you or how you found out about it"
+     ],
+     "explain": "and explain why you found it useful or whether it was worth the money"
+    },
+    "p3": [
+     "Do you think people today rely too much on technology to make their homes comfortable?",
+     "Some people say that expensive technology is always better than cheaper alternatives. Do you agree?",
+     "How do you think smart home technology will change the way people live over the next twenty years?",
+     "To what extent do you think companies have a responsibility to make new technology affordable for everyone, not just wealthy consumers?"
+    ]
+   }
   },
   {
    "id": "dark-sky-exmoor-light-pollution",
