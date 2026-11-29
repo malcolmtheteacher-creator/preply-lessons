@@ -7673,6 +7673,1579 @@ window.NEWS = {
    },
    "day": "2026-11-29",
    "dayText": "Sunday 29 November 2026"
+  },
+  {
+   "id": "italy-veil-ban",
+   "order": 39,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy bans face coverings in schools and limits foreign students to 30%",
+    "high": "Italy's new school law bans face veils and caps foreign enrolment"
+   },
+   "teaser": {
+    "low": "A new Italian law stops students from covering their faces in school and limits how many foreign children can be in a class.",
+    "high": "Italy has passed a law banning face veils in schools and capping foreign student numbers, drawing sharp criticism from opposition parties."
+   },
+   "why": "Whether a democratic government has the right to restrict religious dress and limit foreign students in public schools — and where the line sits between security, integration, and discrimination.",
+   "exam": "To what extent should governments be able to regulate religious dress in public institutions such as schools?",
+   "hook": {
+    "low": "Should schools be allowed to tell students what to wear?",
+    "high": "Where should the limit be between a school's rules and a student's right to express their identity?"
+   },
+   "text": {
+    "a2": "Italy has a new school law. It stops students from wearing anything that covers their face, such as a burqa or niqab. Schools can also have no more than 30 foreign students in every 100. Parliament voted 142 to 112 to pass the law.\n\nThe government says covered faces make it hard for teachers to check who students are. Critics disagree. One MP said the real problem is not how many foreign children are in a class, but whether there are enough teachers and tools to help everyone learn.",
+    "b1": "Italy has passed a new education law called Decreto Scuola. It bans face-covering clothing, such as burqas and niqabs, in schools, and limits foreign students to 30 percent of any class. Parliament gave final approval with 142 votes in favour and 112 against. The Senate had already approved it ten days earlier.\n\nThe government argues that covered faces stop staff from identifying students during routine checks. Breaking the rule carries a fine of between €200 and €1,000, paid by the student's parent or guardian if the student is a minor. Critics say the law misses the real issues. One MP from the Five Star Movement argued that the number of foreign children in a class is not the problem — the lack of teachers and proper resources is. Several opposition MPs held up signs saying \"At school, nobody is a foreigner.\"",
+    "b2": "Italy's Parliament has passed Decreto Scuola, a law that bans face-covering garments in schools and limits foreign students to 30 percent of any class. The Chamber of Deputies approved it 142 votes to 112, with four abstentions, after the Senate had passed it earlier in the month. The face-covering ban targets clothing such as burqas and niqabs. Fines for breaking the rule range from €200 to €1,000 and fall on parents or guardians when the student involved is a minor.\n\nThe government's stated reason for the ban is practical: covered faces prevent staff from identifying students during routine checks. The 30 percent cap does not apply to students who already speak adequate Italian, a detail the government presents as a reasonable adjustment rather than discrimination. Critics reject this framing. Research shows foreign nationals make up only about 11.6 percent of school enrolments, well below the new cap, which opposition parties say makes the limit a political statement rather than a practical measure. One Five Star Movement MP called the law \"discrimination and racism,\" arguing the real need is for more teachers and better resources to support every child.",
+    "c1": "Italy's Parliament has passed Decreto Scuola, banning face-covering garments in schools and capping foreign student numbers at 30 percent per class. The Chamber of Deputies approved the bill 142 to 112 after the Senate had passed it on 20 November. Fines for breaking the face-covering ban run from €200 to €1,000, landing on parents or guardians when minors are involved. The 30 percent cap is waived for students who already demonstrate adequate Italian, which the government frames as a pragmatic integration measure rather than a discriminatory one.\n\nThe law raises questions that go well beyond school administration. Face-covering garments are worn almost exclusively by Muslim girls, so the ban disproportionately affects one religious community. Authorities argue that identification during routine checks justifies the restriction, but critics note that the same goal could be achieved through less sweeping means. The cap on foreign students is even harder to defend on practical grounds: research by Fondazione ISMU puts foreign nationals at roughly 11.6 percent of enrolments nationally, far below the 30 percent threshold. Opposition parties argue this makes the cap a symbolic gesture aimed at cultural reassurance rather than a response to any real pressure on classrooms. Prime Minister Meloni has been explicit about her reasoning, stating that Italian children should not become a minority in their own classrooms — a framing her critics describe as discriminatory and her supporters as a legitimate expression of national identity."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "noun",
+      "def": "an official rule that stops something",
+      "ex": "The government introduced a ban on phones in class.",
+      "forms": [
+       "ban",
+       "banning"
+      ]
+     },
+     {
+      "w": "covering",
+      "pos": "noun",
+      "def": "something put over something else to hide it",
+      "ex": "She wore a covering over her face.",
+      "forms": [
+       "covering",
+       "face-covering"
+      ]
+     },
+     {
+      "w": "foreign",
+      "pos": "adjective",
+      "def": "from another country",
+      "ex": "Several foreign students joined the school last year.",
+      "forms": [
+       "foreign"
+      ]
+     },
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment",
+      "ex": "He received a fine for parking in the wrong place.",
+      "forms": [
+       "fine",
+       "fines"
+      ]
+     },
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially agree to something",
+      "ex": "Parliament voted to approve the new law.",
+      "forms": [
+       "approved",
+       "approval"
+      ]
+     },
+     {
+      "w": "guardian",
+      "pos": "noun",
+      "def": "a person who is legally responsible for a child",
+      "ex": "Her guardian signed the school forms.",
+      "forms": [
+       "guardian",
+       "guardians"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enrolment",
+      "pos": "noun",
+      "def": "the act of officially joining a school or course",
+      "ex": "Enrolment figures rose sharply this year.",
+      "forms": [
+       "enrolment",
+       "enrolments"
+      ]
+     },
+     {
+      "w": "abstention",
+      "pos": "noun",
+      "def": "a choice not to vote for or against something",
+      "ex": "There were four abstentions in the final vote.",
+      "forms": [
+       "abstentions"
+      ]
+     },
+     {
+      "w": "waived",
+      "pos": "verb",
+      "def": "officially cancelled or not applied in a particular case",
+      "ex": "The fee was waived for low-income families.",
+      "forms": [
+       "waived"
+      ]
+     },
+     {
+      "w": "disproportionately",
+      "pos": "adverb",
+      "def": "affecting one group much more than others",
+      "ex": "The cuts fell disproportionately on younger workers.",
+      "forms": [
+       "disproportionately"
+      ]
+     },
+     {
+      "w": "framing",
+      "pos": "noun",
+      "def": "the way an idea or situation is presented to shape how people think about it",
+      "ex": "The minister's framing of the issue avoided the word \"ban.\"",
+      "forms": [
+       "framing"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the level at which something starts to apply",
+      "ex": "Sales must pass a certain threshold before tax is charged.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "symbolic",
+      "pos": "adjective",
+      "def": "done to send a message rather than to solve a practical problem",
+      "ex": "Critics said the new rule was largely symbolic.",
+      "forms": [
+       "symbolic"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happens if a student breaks the face-covering rule — who pays the fine?",
+     "Is there a law in your country about what students can or cannot wear in school?",
+     "Do you think schools should be allowed to ban certain clothing? Why or why not?"
+    ],
+    "high": [
+     "The article says foreign students make up about 11.6 percent of enrolments, well below the 30 percent cap. What does that suggest about the law's real purpose?",
+     "Have you ever felt that a rule at school or work was more about sending a message than solving a real problem?",
+     "Is it ever fair for a government to limit religious dress in public institutions, or does that always cross a line?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Bdnews24",
+     "headline": "Italy approves ban on face veil in school, 30% cap on foreign students",
+     "url": "https://bdnews24.com/world/gob1u8h6ev",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy your school days? Why or why not?",
+     "What rules did your school have that you found strange or unfair?",
+     "Do you think schools today have too many rules, or not enough?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to follow a rule you disagreed with",
+     "points": [
+      "What the rule was and where it applied",
+      "When this happened and how long it affected you",
+      "Who made the rule and how other people around you reacted"
+     ],
+     "explain": "and explain why you disagreed with it and how you dealt with the situation"
+    },
+    "p3": [
+     "Do you think schools have the right to tell students what they can and cannot wear? Why?",
+     "Some people say that having students from many different backgrounds makes a school better. Do you agree?",
+     "Where do you think the line should be drawn between a school's need for order and a student's personal or cultural identity?",
+     "To what extent do you think governments should be able to use education policy to shape the culture of a country?"
+    ]
+   }
+  },
+  {
+   "id": "italy-fiji-rugby",
+   "order": 40,
+   "place": "London, United Kingdom",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 51.4559,
+   "lon": -0.3415,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Fiji and Italy play to avoid last place",
+    "high": "Fiji and Italy meet again in battle to escape the wooden spoon"
+   },
+   "teaser": {
+    "low": "Both teams lost almost every game. Now they play one more time.",
+    "high": "A second meeting in six days decides which side finishes bottom of the entire Nations Championship."
+   },
+   "why": "Whether finishing last in a tournament matters, and what it means for smaller rugby nations.",
+   "exam": "To what extent does finishing last in a major tournament damage a national team's development and reputation?",
+   "hook": {
+    "low": "Does finishing last in a competition matter to you?",
+    "high": "How much does finishing at the bottom of a competition affect a team's confidence and future?"
+   },
+   "text": {
+    "a2": "Fiji and Italy played rugby at Twickenham in London on 27 November 2026. Both teams had a very bad tournament. They both lost almost all their games in the Nations Championship.\n\nThe two teams already played six days before this match. Fiji won that game 21–16 in Italy. In London, both teams wanted to win again. The loser would finish last in the whole tournament.",
+    "b1": "Fiji and Italy met at Twickenham in London on 27 November 2026 in an 11th-place play-off — a match to decide who finishes second to last in the Nations Championship. Both teams had poor tournaments. Italy lost all six of their group games and finished bottom of the northern hemisphere table.\n\nFiji also lost every game except one — their win over Italy the previous week in Udine, which was their first victory of the whole campaign. That result came from behind, with Fiji winning 21–16. Both coaches wanted their team to avoid finishing last in the overall standings.",
+    "b2": "The Nations Championship 2026 ended for both Fiji and Italy with an 11th-place play-off at Twickenham, London, on 27 November. Neither side had anything to celebrate from the group stage. Italy lost all six of their matches and finished at the bottom of the northern hemisphere table, taking just two points. Fiji did slightly better in one sense — they beat Italy 21–16 in Udine the previous week, coming from behind for their only win of the tournament — but they lost every other game in the southern hemisphere group.\n\nThe match was the second between the two sides in just six days. Italy's head coach Gonzalo Quesada was under pressure to get a result, as a loss would leave his team in last place overall. For Fiji's Jake White, the situation was similar — a second defeat to Italy would mean finishing bottom of the entire competition.",
+    "c1": "The final act of the Nations Championship 2026 for both Fiji and Italy was an 11th-place play-off — a match that existed purely to decide which team avoided finishing last. It was a grim situation for two sides that arrived at Twickenham on 27 November having won, between them, a single game in the entire tournament. Italy had lost all six of their group-stage matches, collecting just two points and sitting at the foot of the northern hemisphere table. Fiji fared little better, losing every game in the southern hemisphere group apart from a 21–16 comeback win over Italy in Udine the week before — the only moment of relief in an otherwise difficult campaign for Jake White's side.\n\nWhat made the occasion notable was the speed of the rematch: the same opponents, six days apart, with the stakes arguably higher the second time. For Italy's Gonzalo Quesada, another defeat would confirm a historically poor tournament. The play-off format itself raises a broader question — whether forcing two struggling teams to meet again serves the sport, or simply prolongs the humiliation of nations that may already be stretched by the demands of competing at this level."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "play-off",
+      "pos": "noun",
+      "def": "a match to decide a final position or winner",
+      "ex": "The two teams met in a play-off to avoid last place.",
+      "forms": [
+       "play-off"
+      ]
+     },
+     {
+      "w": "avoid",
+      "pos": "verb",
+      "def": "to stay away from something you do not want",
+      "ex": "She tried to avoid making the same mistake again.",
+      "forms": [
+       "avoid"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "a series of matches or events with one goal",
+      "ex": "It was a difficult campaign for the team.",
+      "forms": [
+       "campaign"
+      ]
+     },
+     {
+      "w": "victory",
+      "pos": "noun",
+      "def": "a win in a competition or fight",
+      "ex": "Their only victory came in the final week.",
+      "forms": [
+       "victory"
+      ]
+     },
+     {
+      "w": "tournament",
+      "pos": "noun",
+      "def": "a competition with several teams or players",
+      "ex": "Both sides had a poor tournament.",
+      "forms": [
+       "tournament"
+      ]
+     },
+     {
+      "w": "bottom",
+      "pos": "adjective / noun",
+      "def": "the lowest position in a table or group",
+      "ex": "Italy finished at the bottom of their group.",
+      "forms": [
+       "bottom"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "play-off",
+      "pos": "noun",
+      "def": "a deciding match after the main competition",
+      "ex": "The play-off format was criticised for punishing weak teams twice.",
+      "forms": [
+       "play-off"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "a connected series of matches treated as one effort",
+      "ex": "Fiji's campaign produced only one win.",
+      "forms": [
+       "campaign"
+      ]
+     },
+     {
+      "w": "comeback",
+      "pos": "noun",
+      "def": "a recovery after being behind or in a weak position",
+      "ex": "Their comeback win gave the squad some belief.",
+      "forms": [
+       "comeback"
+      ]
+     },
+     {
+      "w": "standings",
+      "pos": "noun",
+      "def": "the ranked list showing each team's position",
+      "ex": "Italy sat at the foot of the overall standings.",
+      "forms": [
+       "standings"
+      ]
+     },
+     {
+      "w": "humiliation",
+      "pos": "noun",
+      "def": "a situation that causes deep embarrassment or loss of dignity",
+      "ex": "The play-off format seemed to prolong their humiliation.",
+      "forms": [
+       "humiliation"
+      ]
+     },
+     {
+      "w": "prolongs",
+      "pos": "verb",
+      "def": "makes something last longer than it needs to",
+      "ex": "A second match simply prolongs the problem.",
+      "forms": [
+       "prolongs"
+      ]
+     },
+     {
+      "w": "arguably",
+      "pos": "adverb",
+      "def": "used when a point can be defended but others may disagree",
+      "ex": "The stakes were arguably higher the second time.",
+      "forms": [
+       "arguably"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which team won the first match between Fiji and Italy?",
+     "In your country, do people follow international rugby, or is it a rare sport?",
+     "Is it fair to make two teams play again just to decide who finishes last?"
+    ],
+    "high": [
+     "What does the fact that Italy took only two points from six group games suggest about how competitive the tournament was?",
+     "Have you ever followed a team through a poor run of results? How did it feel?",
+     "Does a play-off for last place serve any real purpose, or does it only make things worse for weaker nations?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Radiotimes",
+     "headline": "What channel is Fiji v Italy rugby Nations Championship 2026 match on? Kick-off time, TV details and live stream",
+     "url": "https://www.radiotimes.com/tv/sport/rugby-union/fiji-italy-rugby-nations-championship-2026-11-place-play-off-preview/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching sport on television?",
+     "Did you play any team sports when you were at school?",
+     "Is sport an important part of life in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or a team you support lost an important match or competition",
+     "points": [
+      "what the match or competition was",
+      "when it happened",
+      "who you were with when you found out the result"
+     ],
+     "explain": "and explain how you felt about the loss afterwards"
+    },
+    "p3": [
+     "Why do you think some people care so much about whether their team wins or loses?",
+     "Do you think it is fair that smaller or less wealthy nations find it harder to compete at the top level in sport?",
+     "Some people say that finishing last in a competition is just as valuable an experience as winning. How far do you agree?",
+     "Should governments spend public money on developing professional sport, or is that money better used elsewhere? Why?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-civil-liberties",
+   "order": 41,
+   "place": "Richmond, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia voters protect abortion, gay marriage and voting rights",
+    "high": "Virginia enshrines civil liberties its own history once denied"
+   },
+   "teaser": {
+    "low": "Voters in Virginia added three big rights to the state's constitution.",
+    "high": "A state once synonymous with slavery and segregation has voted to protect abortion, same-sex marriage, and the vote for former prisoners."
+   },
+   "why": "Whether constitutional amendments are enough to guarantee rights in practice, or whether access, money, and political will matter just as much.",
+   "exam": "To what extent do legal protections alone guarantee equality in a society?",
+   "hook": {
+    "low": "Should people who have been to prison be allowed to vote?",
+    "high": "Once someone has served a prison sentence, should all their civil rights be automatically restored?"
+   },
+   "text": {
+    "a2": "Voters in Virginia, USA, recently added three new rights to the state's constitution. The changes protect abortion, same-sex marriage, and the right to vote for people who have been to prison in the past. About 62% of voters said yes to the abortion amendment.\n\nThe voting-rights change is especially important for Black Virginians. One in ten Black people in Virginia lost their right to vote after a conviction. A 19th-century law took that right away and never gave it back. Now it is restored.",
+    "b1": "Voters in Virginia approved three amendments to the state's constitution, protecting abortion rights, same-sex marriage, and the voting rights of people with past criminal convictions. The abortion amendment, which passed with 62% of the vote, also covers contraception, IVF and miscarriage care.\n\nThe voting-rights change reversed a ban that had been in place since the 1800s. It had taken away the vote permanently from anyone with a felony conviction, and hit Black Virginians hardest. Around a quarter of a million people in the state can now register to vote for the first time. Organisers say their next task is simply making sure those people know their rights have been restored.",
+    "b2": "On election day, Virginia voters approved three constitutional amendments protecting abortion rights, same-sex marriage, and voting rights for people with past felony convictions. The abortion amendment passed with 62% of the vote and covers not only abortion itself but also contraception, IVF, and miscarriage care. Around 850 volunteers knocked on 45,000 doors to build support, and organisers brought together 30 groups to reach different communities, including Spanish-speaking voters and young people.\n\nThe voting-rights amendment reversed a ban dating from the mid-1800s that had permanently stripped the vote from anyone convicted of a felony. Because Black Virginians are convicted at higher rates, one in ten had lost their voting rights. Campaigners point out that roughly a quarter of a million people in Virginia can now register to vote, but many do not yet know it. Organisers plan a public education campaign and want the state prison service to include voter registration details in the packs given to people leaving prison.",
+    "c1": "On election day, Virginia voters passed three amendments to the state constitution, protecting abortion rights, same-sex marriage, and the right to vote for people with past felony convictions. The abortion amendment, carried with 62% of the vote, extends to contraception, IVF, miscarriage management, and fertility care. Campaigners are quick to note, however, that a constitutional right is not the same as practical access. Abortion, contraceptives, and IVF remain expensive, and anti-abortion groups have already said they will mount legal challenges to block implementation. Organisers say sustained lobbying and public education are as important as the vote itself.\n\nThe voting-rights amendment dismantles a law from the 1850s that permanently barred anyone with a felony conviction from voting, a law that fell disproportionately on Black Virginians. One in ten Black people in the state had been disenfranchised as a result. The win is complicated by the scale of what comes next: a quarter of a million formerly incarcerated Virginians must be told their rights have been restored, and campaigners want the state prison service to begin including voter registration information in re-entry documents. The same-sex marriage amendment comes twenty years after Virginia banned such unions, and by the same margin, 57%, that the ban originally passed. Advocates say it is a necessary protection given the current uncertainty around federal rulings."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "constitution",
+      "pos": "noun",
+      "def": "the set of basic laws that govern a country or state",
+      "ex": "Virginia added new rights to its state constitution.",
+      "forms": [
+       "constitution",
+       "constitutional"
+      ]
+     },
+     {
+      "w": "amendment",
+      "pos": "noun",
+      "def": "a change or addition made to a law or official document",
+      "ex": "Voters approved an amendment to protect abortion rights.",
+      "forms": [
+       "amendment",
+       "amendments"
+      ]
+     },
+     {
+      "w": "conviction",
+      "pos": "noun",
+      "def": "an official decision in court that someone is guilty of a crime",
+      "ex": "A felony conviction once meant losing the right to vote.",
+      "forms": [
+       "conviction",
+       "convictions"
+      ]
+     },
+     {
+      "w": "restore",
+      "pos": "verb",
+      "def": "to give back something that was taken away",
+      "ex": "The new law will restore voting rights to former prisoners.",
+      "forms": [
+       "restore",
+       "restored"
+      ]
+     },
+     {
+      "w": "abortion",
+      "pos": "noun",
+      "def": "a medical procedure that ends a pregnancy",
+      "ex": "The amendment protects the right to have an abortion.",
+      "forms": [
+       "abortion"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "an organised effort to achieve a goal, often political",
+      "ex": "Hundreds of volunteers joined the campaign to win the vote.",
+      "forms": [
+       "campaign",
+       "campaigners"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enshrine",
+      "pos": "verb",
+      "def": "to protect a right by putting it firmly into law",
+      "ex": "The amendment enshrines the right to abortion in the state constitution.",
+      "forms": [
+       "enshrine",
+       "enshrines",
+       "enshrined"
+      ]
+     },
+     {
+      "w": "disenfranchise",
+      "pos": "verb",
+      "def": "to take away someone's right to vote",
+      "ex": "The old law disenfranchised millions of Black Americans.",
+      "forms": [
+       "disenfranchised",
+       "disenfranchisement"
+      ]
+     },
+     {
+      "w": "vestige",
+      "pos": "noun",
+      "def": "a small remaining trace of something that once existed",
+      "ex": "Campaigners called the voting ban the last vestige of the Jim Crow era.",
+      "forms": [
+       "vestige"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "the force or energy that builds up behind a movement or process",
+      "ex": "Organisers want to use the election results to build momentum for further change.",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "tenuous",
+      "pos": "adjective",
+      "def": "weak and easily broken; not firmly secured",
+      "ex": "Rights that are not written into the constitution can feel tenuous.",
+      "forms": [
+       "tenuous"
+      ]
+     },
+     {
+      "w": "implementation",
+      "pos": "noun",
+      "def": "the process of actually putting a plan or law into action",
+      "ex": "Passing the amendment is only the first step; implementation will take years.",
+      "forms": [
+       "implementation"
+      ]
+     },
+     {
+      "w": "constituency",
+      "pos": "noun",
+      "def": "a group of people that an organisation or politician represents or serves",
+      "ex": "The coalition worked with groups serving different constituencies across the state.",
+      "forms": [
+       "constituencies",
+       "constituency"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What three rights did Virginia voters add to the state constitution?",
+     "Are there any laws in your country that treat different groups of people unequally? How do people feel about them?",
+     "Do you think people who have served a prison sentence should get all their rights back? Why or why not?"
+    ],
+    "high": [
+     "Why do organisers say that winning the constitutional amendment is not enough on its own?",
+     "Have you ever seen a law change because ordinary people organised and campaigned for it? What happened?",
+     "Is it more important to change the law or to change people's attitudes? Can one happen without the other?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Once ‘capital of the Confederacy’, Virginia enshrines rights to voting, abortion and gay marriage",
+     "url": "https://www.theguardian.com/us-news/2026/nov/24/virginia-voting-rights-abortion-gay-marriage",
+     "date": "2026-11-24"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is important for ordinary people to vote in elections? Why or why not?",
+     "Have you ever signed a petition or joined a campaign about something you believed in?",
+     "Do you feel that the laws in your country treat everyone fairly?"
+    ],
+    "p2": {
+     "task": "Describe a time when you stood up for something you believed was right",
+     "points": [
+      "What the situation was and what you believed in",
+      "When this happened and where you were",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain why it felt important to you to speak up or take action"
+    },
+    "p3": [
+     "Why do you think some people choose not to vote, even when they have the right to?",
+     "How can governments make sure that new laws actually reach the people who benefit from them?",
+     "Some people say that changing a constitution is not enough on its own to protect people's rights. Do you agree?",
+     "To what extent do you think a country's history of inequality shapes the way its legal system works today?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-housing-plan",
+   "order": 42,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "23 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia's Governor Decorates With Home-Grown Christmas Trees",
+    "high": "Virginia Puts Its Christmas Tree Industry in the Spotlight"
+   },
+   "teaser": {
+    "low": "The state's top trees went to the Governor's home this year.",
+    "high": "A tree delivery to the Governor's mansion shines light on a $22 million industry."
+   },
+   "why": "Whether governments should use public platforms to promote local industries — and whether that is good policy or just good publicity.",
+   "exam": "To what extent should political leaders use their public role to promote local businesses and regional economies?",
+   "hook": {
+    "low": "Do you put up a real tree or an artificial one at Christmas?",
+    "high": "Does buying local products at festivals and holidays actually make a difference to your country's economy?"
+   },
+   "text": {
+    "a2": "Virginia's Governor, Abigail Spanberger, received real Christmas trees and wreaths at her official home in Richmond. The trees came from two Virginia farms and were delivered by the Virginia Christmas Tree Growers Association. They will be used to decorate the mansion during the holiday season.\n\nVirginia sells around $22 million worth of cut Christmas trees every year. The trees grow on more than 9,000 acres of farmland across the state. Officials say buying a real, local tree is a good way to support farmers and the rural economy.",
+    "b1": "Virginia's Governor, Abigail Spanberger, welcomed two local farms to her official home in Richmond this week. They delivered Christmas trees and wreaths that will decorate the mansion over the holiday season. The farms — one from Grayson County and one from Virginia Beach — won competitions run by the Virginia Christmas Tree Growers Association.\n\nGovernor Spanberger said Virginia's tree farms bring real benefits to rural communities. They create seasonal jobs, bring in agricultural income, and attract visitors to farms over the holidays. Virginia sold $22 million worth of cut trees in 2024, making it the sixth largest Christmas tree producer in the country. Officials encouraged Virginians to buy from local farms this season.",
+    "b2": "Virginia's Governor, Abigail Spanberger, used the delivery of Christmas trees to her official residence this week to draw attention to one of the state's quieter agricultural industries. The trees and wreaths came from two farms that won this year's competitions run by the Virginia Christmas Tree Growers Association. They will be displayed throughout the Executive Mansion during the holiday season.\n\nThe occasion was also a chance for state officials to make a broader point. Virginia sold $22 million worth of cut Christmas trees in 2024, ranking sixth nationally, and its farms cover more than 9,000 acres across the state. The Secretary of Agriculture said decorating with locally grown trees supports farmers and the wider rural economy. Officials pointed out that many farms also offer visitors seasonal experiences — hot drinks, holiday shops, and choose-and-cut traditions — which bring additional income to rural areas at this time of year.",
+    "c1": "When Virginia's Governor, Abigail Spanberger, welcomed two local farms to deliver Christmas trees and wreaths to her official residence in Richmond, the gesture was part ceremony and part economic messaging. The farms, chosen through competitions run by the Virginia Christmas Tree Growers Association, supplied trees that will decorate the Executive Mansion — but officials were equally keen to remind the public that the state's Christmas tree industry is worth paying attention to.\n\nVirginia sold $22 million worth of cut trees in 2024 alone, ranking it sixth among all US states, with farms spread across more than 9,000 acres of land. The state's agriculture secretary framed the choice to buy a locally grown tree not merely as a festive preference but as a direct act of support for rural livelihoods and seasonal employment. Critics might ask how much a governor's holiday décor can really move consumer behaviour, or whether this kind of soft promotion substitutes for more substantive rural policy. Supporters would say that visibility matters, that public figures normalise local spending, and that an industry generating tens of millions of dollars deserves a platform. Either way, the event raises a genuine question about the role political leaders play — or should play — in shaping economic choices."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "wreath",
+      "pos": "noun",
+      "def": "a ring made of leaves or flowers, used as decoration",
+      "ex": "She hung a wreath on the front door.",
+      "forms": [
+       "wreaths"
+      ]
+     },
+     {
+      "w": "deliver",
+      "pos": "verb",
+      "def": "to bring something to a place",
+      "ex": "The farm delivered the trees on Monday.",
+      "forms": [
+       "delivered",
+       "deliver"
+      ]
+     },
+     {
+      "w": "decorate",
+      "pos": "verb",
+      "def": "to make a place look attractive by adding things",
+      "ex": "They decorated the hall with lights and greenery.",
+      "forms": [
+       "decorate",
+       "decorating"
+      ]
+     },
+     {
+      "w": "official",
+      "pos": "adjective",
+      "def": "connected with a position of authority or government",
+      "ex": "The governor lives in an official residence.",
+      "forms": [
+       "official"
+      ]
+     },
+     {
+      "w": "seasonal",
+      "pos": "adjective",
+      "def": "happening or available at a particular time of year",
+      "ex": "The farm offers seasonal work in December.",
+      "forms": [
+       "seasonal"
+      ]
+     },
+     {
+      "w": "rural",
+      "pos": "adjective",
+      "def": "relating to the countryside rather than towns",
+      "ex": "Many families in rural areas depend on farming.",
+      "forms": [
+       "rural"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "an opportunity to express views or promote something publicly",
+      "ex": "The event gave the industry a national platform.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "agritourism",
+      "pos": "noun",
+      "def": "tourism based around farms and agricultural activities",
+      "ex": "Visitors pay to cut their own trees as part of agritourism.",
+      "forms": [
+       "agritourism"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money that a business or government receives",
+      "ex": "The farms generate significant revenue every December.",
+      "forms": [
+       "revenue",
+       "agricultural revenue"
+      ]
+     },
+     {
+      "w": "normalise",
+      "pos": "verb",
+      "def": "to make something seem usual or acceptable",
+      "ex": "Public figures can normalise certain kinds of behaviour.",
+      "forms": [
+       "normalise",
+       "normalising"
+      ]
+     },
+     {
+      "w": "substantive",
+      "pos": "adjective",
+      "def": "dealing with real and important issues rather than surface ones",
+      "ex": "Campaigners want substantive policy, not symbolic gestures.",
+      "forms": [
+       "substantive"
+      ]
+     },
+     {
+      "w": "gesture",
+      "pos": "noun",
+      "def": "an action done to show a feeling or intention, often symbolic",
+      "ex": "The delivery was a gesture of support for local farmers.",
+      "forms": [
+       "gesture"
+      ]
+     },
+     {
+      "w": "livelihoods",
+      "pos": "noun",
+      "def": "the ways in which people earn money to live",
+      "ex": "The drought threatened the livelihoods of hundreds of farmers.",
+      "forms": [
+       "livelihoods"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the two farms deliver to the Governor's home?",
+     "Do politicians in your country ever visit farms or local businesses to show support? What do you think of that?",
+     "Do you think buying local products is important, or does it not really matter where things come from?"
+    ],
+    "high": [
+     "Why do you think state officials chose to announce the economic figures about the tree industry at this particular event?",
+     "Has your government ever encouraged people to buy local goods in a specific season or period? Did it work?",
+     "Is it a politician's job to influence what people buy, or should that be left entirely to individuals?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Wdbj7",
+     "headline": "Governor welcomes Virginia Christmas trees and wreaths to Executive Mansion",
+     "url": "https://www.wdbj7.com/2026/11/23/governor-welcomes-virginia-christmas-trees-wreaths-executive-mansion/",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you enjoy decorating your home for special occasions or holidays?",
+     "Have you ever visited a farm or grown anything yourself?",
+     "Do you usually buy local products, or do you prefer cheaper imported ones?"
+    ],
+    "p2": {
+     "task": "Describe a time when you supported a local business or bought something made in your own area",
+     "points": [
+      "what you bought or did",
+      "when and where this happened",
+      "who you were with"
+     ],
+     "explain": "and explain why you chose to buy local and how it made you feel"
+    },
+    "p3": [
+     "Why do you think governments sometimes use public events to draw attention to local industries?",
+     "Do you think it is the government's job to encourage people to buy local products, or should businesses do that themselves?",
+     "Some people say that buying local goods is always better for a country's economy. How far do you agree?",
+     "To what extent can government promotion of one industry ever be unfair to businesses in other sectors?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-measles-death",
+   "order": 43,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "21 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Child dies of measles in Virginia",
+    "high": "Virginia measles death ends a 48-year record as the US outbreak deepens"
+   },
+   "teaser": {
+    "low": "A young child in Virginia has died from measles for the first time since 1978.",
+    "high": "Virginia's first measles death in nearly five decades comes as the US loses its long-held measles-free status."
+   },
+   "why": "Whether governments should make vaccinations compulsory, and who is responsible when outbreaks cause deaths.",
+   "exam": "To what extent should individual choice about vaccination be limited when it poses a risk to public health?",
+   "hook": {
+    "low": "Should children have to be vaccinated before they can go to school?",
+    "high": "When personal beliefs about vaccines put other people's children at risk, how should the state respond?"
+   },
+   "text": {
+    "a2": "A child in Virginia, USA, has died from measles. The child was four years old or younger. Virginia had not had a measles death since 1978. The state now has 220 measles cases in 2026, and most of them are in unvaccinated people.\n\nMeasles is spreading across the United States. Pennsylvania has the most cases, with 1,631, and eight deaths. Wisconsin and New York have also reported deaths. Because of the outbreak, the US has lost its status as a country that had stopped measles.",
+    "b1": "A young child in Virginia has died from measles — the first measles death in the state since 1978. The child was aged four or under. Health officials did not give further details, saying they wanted to protect the family's privacy. Virginia has recorded 220 measles cases so far in 2026, and 179 of those involved unvaccinated people.\n\nThe outbreak is getting worse across the whole country. Pennsylvania alone has had 1,631 cases and eight deaths. Because of the scale of the outbreak, the United States has lost the \"measles elimination\" status it had held for 26 years. An immunologist described measles as \"gaining a foothold\" in the US, warning that it is becoming a serious and growing problem.",
+    "b2": "A child aged four or under has died of measles in Virginia — the state's first measles death since 1978. Officials declined to release details about the child's vaccination status, citing the family's privacy. Of Virginia's 220 confirmed cases in 2026, 179 involved unvaccinated individuals. The hardest-hit areas are Buckingham County, with 127 cases, and neighbouring Charlotte County, with 34.\n\nThe death is part of a wider national crisis. Pennsylvania has recorded 1,631 cases and eight deaths, while Wisconsin and New York have also reported fatalities. The scale of the outbreak has cost the US its measles elimination status, which it had maintained for 26 years. There is also a dispute over how deaths are being counted: federal health authorities under the current administration changed their method of recording figures, producing tallies that differ from state-level data. An immunologist warned that measles is now firmly \"gaining a foothold\" in the country.",
+    "c1": "A child aged four or under has died of measles in Virginia, the state's first such death since 1978. Health authorities declined to disclose the child's vaccination status. The figures behind the case are stark: of Virginia's 220 confirmed 2026 cases, 179 involved unvaccinated individuals, and only two occurred in vaccinated people. The outbreak is concentrated in the state's central region, with Buckingham County accounting for 127 cases alone.\n\nThe death is one piece of a deteriorating national picture. Pennsylvania has recorded 1,631 cases and eight deaths; Wisconsin and New York have also reported fatalities. The cumulative effect has stripped the United States of the measles elimination status it held for 26 years. Adding a political dimension, federal health authorities under the current administration changed their method of counting deaths — switching from state-reported figures to national mortality statistics — creating a discrepancy with state tallies. Critics see this as a move that obscures the true scale of the crisis. An immunologist who runs a science education institution described measles as \"gaining a foothold,\" language that implies a disease once considered defeated is re-establishing itself as a permanent threat."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "measles",
+      "pos": "noun",
+      "def": "a serious infectious disease that causes spots on the skin",
+      "ex": "Measles can be very dangerous for young children.",
+      "forms": [
+       "measles"
+      ]
+     },
+     {
+      "w": "unvaccinated",
+      "pos": "adjective",
+      "def": "not having received a vaccine injection",
+      "ex": "Most of the sick children were unvaccinated.",
+      "forms": [
+       "unvaccinated"
+      ]
+     },
+     {
+      "w": "outbreak",
+      "pos": "noun",
+      "def": "a sudden spread of a disease across a large number of people",
+      "ex": "There was a measles outbreak in the school.",
+      "forms": [
+       "outbreak"
+      ]
+     },
+     {
+      "w": "official",
+      "pos": "noun",
+      "def": "a person who works in an important position in a government or organisation",
+      "ex": "Health officials urged parents to vaccinate their children.",
+      "forms": [
+       "officials"
+      ]
+     },
+     {
+      "w": "status",
+      "pos": "noun",
+      "def": "an official position or level that something or someone has",
+      "ex": "The country lost its disease-free status.",
+      "forms": [
+       "status"
+      ]
+     },
+     {
+      "w": "privacy",
+      "pos": "noun",
+      "def": "the right of a person to keep personal information to themselves",
+      "ex": "They did not share the family's details out of respect for their privacy.",
+      "forms": [
+       "privacy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "elimination",
+      "pos": "noun",
+      "def": "the complete removal of something so that it no longer exists",
+      "ex": "The elimination of smallpox took decades of global effort.",
+      "forms": [
+       "elimination",
+       "eliminate"
+      ]
+     },
+     {
+      "w": "fatality",
+      "pos": "noun",
+      "def": "a death caused by a disease, accident, or disaster",
+      "ex": "The outbreak led to several fatalities.",
+      "forms": [
+       "fatalities"
+      ]
+     },
+     {
+      "w": "discrepancy",
+      "pos": "noun",
+      "def": "a difference between two sets of figures or information that should match",
+      "ex": "There was a discrepancy between what the two agencies reported.",
+      "forms": [
+       "discrepancy"
+      ]
+     },
+     {
+      "w": "cumulative",
+      "pos": "adjective",
+      "def": "growing larger by adding up over time",
+      "ex": "The cumulative number of cases rose sharply through the year.",
+      "forms": [
+       "cumulative"
+      ]
+     },
+     {
+      "w": "deteriorating",
+      "pos": "adjective",
+      "def": "getting steadily worse",
+      "ex": "The deteriorating situation alarmed public health experts.",
+      "forms": [
+       "deteriorating"
+      ]
+     },
+     {
+      "w": "mortality",
+      "pos": "noun",
+      "def": "the number of deaths in a given period or population",
+      "ex": "Mortality data showed the disease was more deadly than expected.",
+      "forms": [
+       "mortality"
+      ]
+     },
+     {
+      "w": "foothold",
+      "pos": "noun",
+      "def": "a position that is strong enough to allow further growth or spread",
+      "ex": "Once a disease gains a foothold in a community, it is hard to remove.",
+      "forms": [
+       "foothold"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How old was the child who died in Virginia?",
+     "Is measles vaccination free or compulsory where you live?",
+     "Do you think parents should be allowed to choose not to vaccinate their children? Why or why not?"
+    ],
+    "high": [
+     "What does the change in the federal government's method of counting deaths suggest about how the authorities want the public to see this outbreak?",
+     "Has your country ever faced a disease outbreak that divided people over vaccines or personal freedom? What happened?",
+     "Some people argue that refusing vaccination is a matter of personal liberty. Others say it endangers the whole community. Which view do you find more convincing, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Virginia child dies in state’s first measles-associated death of 2026",
+     "url": "https://www.theguardian.com/us-news/2026/nov/21/virginia-child-dies-measles",
+     "date": "2026-11-21"
+    }
+   ]
+  },
+  {
+   "id": "virginia-school-screening",
+   "order": 44,
+   "place": "Richmond, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "18 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "A school district closed because staff were not checked for child abuse",
+    "high": "Virginia district shuts after background check failure leaves 500 staff unvetted"
+   },
+   "teaser": {
+    "low": "Hundreds of school workers had never been checked for a history of child abuse.",
+    "high": "A routine oversight in hiring left more than 500 staff without mandatory abuse-history checks."
+   },
+   "why": "Who is responsible when a system failure puts children at risk — the individuals who skipped the step, or the institution that allowed it?",
+   "exam": "To what extent should institutions be held accountable for administrative failures that create safeguarding risks?",
+   "hook": {
+    "low": "Should a school close if children might not be safe?",
+    "high": "When a school system fails to protect children, who should face the consequences?"
+   },
+   "text": {
+    "a2": "A school district in Virginia, USA, closed all its schools before Thanksgiving. Officials found that more than 500 members of staff had never been checked for past reports of child abuse or neglect. This check is a normal part of hiring new staff.\n\nThe problem started in the district's hiring process. Someone missed a step, and hundreds of people began working in schools without the check. Parents and officials were worried. The schools stayed closed until the checks could be done.",
+    "b1": "A school district in the state of Virginia closed all its schools for several days after discovering that more than 500 staff members had never been screened for a history of child abuse or neglect. The check is a required part of the process when any new employee joins a school.\n\nOfficials said the problem came from a missing step in the district's onboarding procedures — the process used to bring new staff into work. It is not clear how long the gap had existed or how many school years it covered. The schools remained closed over the Thanksgiving period while the screenings were carried out.",
+    "b2": "A public school district in Virginia shut all of its schools for several days after officials discovered that more than 500 members of staff had never been screened for past complaints of child abuse or neglect. The screening is a standard requirement during the hiring process and exists to protect children from adults who may have a history of abuse.\n\nThe failure was traced to the district's onboarding procedures, where a required step had been missed over an unspecified period. It is not clear how many hiring cycles were affected or how the gap went unnoticed. The district chose to close schools over the Thanksgiving break while every unscreened staff member was checked. The case raised serious questions about how a safeguarding requirement of this kind could be overlooked for so long within a public institution responsible for children's welfare.",
+    "c1": "A public school district in Virginia closed its schools for several days after it emerged that more than 500 staff members had never undergone mandatory screening for prior complaints of child abuse or neglect. The check, a standard condition of employment in schools, is designed to prevent anyone with a known history of harm toward children from working in close contact with them.\n\nAuthorities traced the failure to a gap in the district's onboarding procedures — a step that had simply not been taken, apparently across multiple hiring cycles and without detection. The district chose to close over the Thanksgiving period rather than keep schools open while the outstanding screenings were completed. What the case throws into sharp relief is a broader institutional question: how a safeguarding measure so fundamental to child protection could be routinely skipped without anyone noticing. The failure was not an act of malice, but institutional neglect of this kind can carry the same consequences. It forces a difficult conversation about whether procedural accountability in schools is treated with the seriousness it demands, and what oversight mechanisms should exist to catch failures before they reach this scale."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "screen",
+      "pos": "verb",
+      "def": "to check someone's background before giving them a job",
+      "ex": "All new teachers must be screened before they start work.",
+      "forms": [
+       "screened",
+       "screening"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area that has its own local government or schools",
+      "ex": "The school district covers twelve towns.",
+      "forms": [
+       "district"
+      ]
+     },
+     {
+      "w": "staff",
+      "pos": "noun",
+      "def": "the people who work in a place",
+      "ex": "The head teacher spoke to all the staff.",
+      "forms": [
+       "staff"
+      ]
+     },
+     {
+      "w": "hire",
+      "pos": "verb",
+      "def": "to give someone a job",
+      "ex": "The school wanted to hire three new teachers.",
+      "forms": [
+       "hiring"
+      ]
+     },
+     {
+      "w": "complaint",
+      "pos": "noun",
+      "def": "a formal statement that someone has done something wrong",
+      "ex": "There were no complaints against the new employee.",
+      "forms": [
+       "complaints"
+      ]
+     },
+     {
+      "w": "neglect",
+      "pos": "noun",
+      "def": "a failure to look after someone who needs care",
+      "ex": "The report described serious neglect of the children.",
+      "forms": [
+       "neglect"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "onboarding",
+      "pos": "noun",
+      "def": "the process of introducing a new employee to a job",
+      "ex": "A weak onboarding procedure meant key checks were missed.",
+      "forms": [
+       "onboarding"
+      ]
+     },
+     {
+      "w": "mandatory",
+      "pos": "adjective",
+      "def": "required by law or rules",
+      "ex": "The screening was mandatory for all school staff.",
+      "forms": [
+       "mandatory"
+      ]
+     },
+     {
+      "w": "safeguarding",
+      "pos": "noun",
+      "def": "the practice of protecting children or vulnerable people from harm",
+      "ex": "The council reviewed its safeguarding policies after the incident.",
+      "forms": [
+       "safeguarding"
+      ]
+     },
+     {
+      "w": "oversight",
+      "pos": "noun",
+      "def": "a mistake caused by failing to notice or do something",
+      "ex": "The gap in screening was described as a serious oversight.",
+      "forms": [
+       "oversight"
+      ]
+     },
+     {
+      "w": "unvetted",
+      "pos": "adjective",
+      "def": "not checked or investigated before being given a role",
+      "ex": "Dozens of unvetted workers had been in classrooms for months.",
+      "forms": [
+       "unvetted"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them",
+      "ex": "The scandal raised fresh questions about institutional accountability.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "institutional",
+      "pos": "adjective",
+      "def": "relating to a large organisation and the way it operates",
+      "ex": "Institutional failures are often harder to fix than individual ones.",
+      "forms": [
+       "institutional"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the school district close its schools?",
+     "In your country, are there checks on people who want to work with children?",
+     "Do you think the district made the right decision by closing the schools?"
+    ],
+    "high": [
+     "What does the fact that the gap went unnoticed for multiple hiring cycles suggest about the district's internal oversight?",
+     "Have you ever worked in a place where an important rule or procedure was simply ignored in practice?",
+     "Who do you think should be held most responsible for a failure like this — individuals, managers, or the institution as a whole?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NBC News",
+     "headline": "Virginia school district closes after finding more than 500 staff weren't screened for child abuse",
+     "url": "https://www.nbcnews.com/video/virginia-school-district-closes-after-finding-more-than-500-staff-weren-t-screened-for-child-abuse-273860165613",
+     "date": "2026-11-18"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy school when you were young?",
+     "What do you think makes a good teacher?",
+     "Is safety important to you when you choose a place to study or work?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt safe or unsafe in a place where you spent a lot of time",
+     "points": [
+      "what the place was",
+      "when this happened",
+      "why you felt safe or unsafe there"
+     ],
+     "explain": "and explain what that experience taught you about trust in institutions"
+    },
+    "p3": [
+     "Who do you think is responsible for children's safety at school — teachers, school managers, or the government?",
+     "How can schools make sure their rules and procedures are actually followed, not just written down?",
+     "Some people say that too many checks and rules make it harder to hire good staff quickly. Do you agree?",
+     "In your view, what happens to public trust in schools when a failure like this comes to light, and is that trust easy to rebuild?"
+    ]
+   }
+  },
+  {
+   "id": "russian-diplomats-expelled",
+   "order": 45,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "22 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus sends two Russian diplomats home for spying",
+    "high": "Cyprus expels Russian diplomats suspected of running espionage network"
+   },
+   "teaser": {
+    "low": "Two men were told to leave after spies found they were collecting secret information.",
+    "high": "Cypriot intelligence uncovered a network targeting classified EU and national security data."
+   },
+   "why": "Countries must decide how much to trust diplomats and when to act against them.",
+   "exam": "To what extent should EU member states coordinate their responses to foreign espionage rather than acting individually?",
+   "hook": {
+    "low": "Should a country tell the public when it expels a spy?",
+    "high": "When a government expels foreign spies, how much does the public have a right to know?"
+   },
+   "text": {
+    "a2": "Cyprus has sent two Russian men home. They worked at the Russian embassy, but the government says they were actually spies. Officials say the men were collecting secret information about Cyprus and the European Union.\n\nThe two men also tried to get information about technology that Russia is not allowed to buy because of EU rules. They spoke to Cypriot people who had access to private information. Russia did not reply when asked to comment.",
+    "b1": "Cyprus has expelled two Russian diplomats after its intelligence services discovered they were spying. The men worked at the Russian embassy, but officials say this was a cover. In reality, they were collecting classified information about Cyprus and the European Union.\n\nThe two men were also trying to get access to technology that EU sanctions ban from being sold to Russia. They made contact with Cypriot citizens who could reach confidential files. Cyprus is a full EU member and has supported the bloc's sanctions against Russia since its invasion of Ukraine. Since 2022, more than 700 Russian officials have been expelled from European countries in total.",
+    "b2": "Cyprus has expelled two Russian diplomats after its intelligence services uncovered a suspected espionage network. The men were using their diplomatic roles as cover while trying to gather classified information about Cyprus and the European Union. Officials also say the network was seeking access to technology that EU sanctions prohibit from being transferred to Russia.\n\nThe two diplomats were in contact with Cypriot citizens who had access to confidential material. Cyprus once had close financial ties with Russia — the island was a major banking hub for Russian investors — but those links have weakened significantly under EU regulatory pressure and sanctions. Since Russia launched its full-scale invasion of Ukraine in 2022, more than 700 Russian officials have been removed from diplomatic posts across Europe.",
+    "c1": "Cyprus has expelled two Russian diplomats after its intelligence services dismantled what officials describe as an active espionage network. Working under diplomatic cover, the two men were allegedly gathering classified information on Cypriot and EU security matters, while also seeking access to technology that EU sanctions bar from transfer to Russia. They did so by cultivating contacts among Cypriot citizens with access to sensitive material — a standard intelligence tradecraft that is difficult to prosecute but impossible to ignore once uncovered.\n\nThe case highlights how thoroughly the relationship between Nicosia and Moscow has shifted. Cyprus was once a preferred destination for Russian capital, serving as a banking and investment hub for a wide range of Russian business interests. That era has effectively ended under the combined pressure of EU sanctions, regulatory reform and geopolitical realignment following Russia's full-scale invasion of Ukraine. Cyprus has backed each successive round of EU sanctions, and the expulsions fit a broader European pattern: more than 700 Russian diplomatic staff have been removed from European postings since February 2022. The question the case raises is not whether espionage occurs, but how governments balance the exposure of networks against the diplomatic consequences of acting openly."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "expel",
+      "pos": "verb",
+      "def": "to officially force someone to leave a place or organisation",
+      "ex": "The school expelled the student for cheating.",
+      "forms": [
+       "expelled",
+       "expels"
+      ]
+     },
+     {
+      "w": "diplomat",
+      "pos": "noun",
+      "def": "a person who officially represents their country in another country",
+      "ex": "The diplomat met the foreign minister to discuss trade.",
+      "forms": [
+       "diplomats",
+       "diplomat"
+      ]
+     },
+     {
+      "w": "spy",
+      "pos": "noun",
+      "def": "a person who secretly collects information for another country",
+      "ex": "The spy passed secret documents to the enemy.",
+      "forms": [
+       "spy",
+       "spies"
+      ]
+     },
+     {
+      "w": "classified",
+      "pos": "adjective",
+      "def": "kept secret by a government and only available to certain people",
+      "ex": "She was not allowed to read the classified report.",
+      "forms": [
+       "classified"
+      ]
+     },
+     {
+      "w": "intelligence",
+      "pos": "noun",
+      "def": "secret information collected about another country, or the service that collects it",
+      "ex": "The intelligence service warned of a possible attack.",
+      "forms": [
+       "intelligence"
+      ]
+     },
+     {
+      "w": "sanction",
+      "pos": "noun",
+      "def": "an official rule that stops trade or contact with a country as a punishment",
+      "ex": "New sanctions stopped the country from buying weapons.",
+      "forms": [
+       "sanctions"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "espionage",
+      "pos": "noun",
+      "def": "the practice of spying to obtain secret information, especially for a government",
+      "ex": "The trial revealed a years-long campaign of industrial espionage.",
+      "forms": [
+       "espionage"
+      ]
+     },
+     {
+      "w": "diplomatic cover",
+      "pos": "noun phrase",
+      "def": "the use of an official embassy role to hide intelligence-gathering activity",
+      "ex": "The agent operated under diplomatic cover for three years.",
+      "forms": [
+       "diplomatic cover"
+      ]
+     },
+     {
+      "w": "classified",
+      "pos": "adjective",
+      "def": "officially designated as secret and restricted to authorised persons",
+      "ex": "The leaked classified files caused a major political crisis.",
+      "forms": [
+       "classified"
+      ]
+     },
+     {
+      "w": "cultivate",
+      "pos": "verb",
+      "def": "to gradually build a relationship with someone, often for a hidden purpose",
+      "ex": "The handler spent months cultivating the source inside the ministry.",
+      "forms": [
+       "cultivating"
+      ]
+     },
+     {
+      "w": "tradecraft",
+      "pos": "noun",
+      "def": "the techniques and methods used by intelligence agents in the field",
+      "ex": "Recruiting local contacts is a basic element of tradecraft.",
+      "forms": [
+       "tradecraft"
+      ]
+     },
+     {
+      "w": "realignment",
+      "pos": "noun",
+      "def": "a significant shift in political or strategic loyalties and relationships",
+      "ex": "The war accelerated a broader geopolitical realignment across the region.",
+      "forms": [
+       "realignment"
+      ]
+     },
+     {
+      "w": "prohibit",
+      "pos": "verb",
+      "def": "to officially forbid something by law or regulation",
+      "ex": "The agreement prohibits the sale of certain dual-use technologies.",
+      "forms": [
+       "prohibits",
+       "prohibited"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What were the two Russian men accused of doing in Cyprus?",
+     "Does your country have rules about what foreign diplomats are allowed to do?",
+     "Do you think governments should always explain to the public why they expel a diplomat?"
+    ],
+    "high": [
+     "What does the article suggest about why Cyprus was a useful target for Russian intelligence gathering?",
+     "Has your country ever been involved in a diplomatic expulsion or a similar political dispute with another country?",
+     "Is expelling diplomats an effective response to espionage, or does it simply lead to tit-for-tat retaliation without solving the problem?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Politico Europe",
+     "headline": "Cyprus expels Russian diplomats on suspicion of espionage",
+     "url": "https://www.politico.eu/article/cyprus-expels-russian-diplomats-on-suspicion-of-espionage/",
+     "date": "2026-11-22"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you trust the news that your government gives to the public?",
+     "Have you ever had a job where you had to keep information private or confidential?",
+     "Do you think it is important for countries to work together and share information with each other?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to decide whether to trust someone you did not know very well.",
+     "points": [
+      "What the situation was and who the person was",
+      "When this happened and how you first met them",
+      "What made you feel unsure about trusting them"
+     ],
+     "explain": "and explain what you decided to do in the end and whether it turned out to be the right decision."
+    },
+    "p3": [
+     "Why do you think some people choose to work secretly against the interests of their own country or the country they are living in?",
+     "How should governments balance being open with the public and keeping certain information secret for security reasons?",
+     "Do you think economic relationships between countries, such as trade and banking, make it harder for governments to take strong action against each other when problems arise?",
+     "Some people argue that in a world of competing national interests, spying is simply a normal part of international relations. To what extent do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "schengen-entry-2027",
+   "order": 46,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "15 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus may join Europe's open-border zone in 2027",
+    "high": "Cyprus targets Schengen accession by July 2027"
+   },
+   "teaser": {
+    "low": "Travelling between Cyprus and Europe could become much easier.",
+    "high": "A political target is set, but serious obstacles remain."
+   },
+   "why": "Whether Cyprus can resolve its unique border complications — particularly the Green Line dividing the island — before the EU approves membership.",
+   "exam": "To what extent should political deadlines drive the expansion of international agreements, even when technical and legal problems are unresolved?",
+   "hook": {
+    "low": "Have you ever been held up at a border crossing?",
+    "high": "Should countries be allowed to join international agreements before every technical problem is fully solved?"
+   },
+   "text": {
+    "a2": "Cyprus is an EU country, but it is not part of the Schengen Area. This means travellers still go through passport checks when they enter Cyprus from other European countries. At the moment, only Cyprus and Ireland are EU members outside Schengen.\n\nCyprus hopes to join Schengen on 1 July 2027. Greece suggested this date because it will lead the EU Council from that day. The EU Council must approve Cyprus joining before anything changes. Some problems still need to be fixed first.",
+    "b1": "Cyprus is one of only two EU countries that are not part of the Schengen Area, the other being Ireland. At the moment, travellers arriving in Cyprus from a Schengen country still face passport checks, and time spent in Cyprus does not count toward the standard Schengen 90-day visit limit.\n\nGreece has suggested 1 July 2027 as a target date for Cyprus to join. This date was chosen partly because Greece takes over the rotating presidency of the EU Council on that day. Cyprus's president said most objections from other EU countries have been dealt with, but some political and technical questions remain unanswered. The EU Council still needs to give its formal approval before Cyprus can join.",
+    "b2": "Cyprus has been working toward joining the Schengen Area for several years, putting in place parts of the Schengen legal framework and connecting to European security systems. Despite this, it remains outside the zone, meaning travellers arriving from Schengen countries still face border checks, and days spent in Cyprus do not count under the Schengen 90-in-180 rule.\n\nGreece has proposed 1 July 2027 as the date for Cyprus to complete its accession, timing it to coincide with the start of its own EU Council presidency. Cyprus's president indicated that most earlier objections from member states have been overcome, though unresolved issues remain. Chief among these is the Green Line, the boundary dividing the government-controlled south from the north of the island. Questions about how the EU's electronic border-recording system would handle travellers crossing the Green Line, or arriving via the northern airport, have not yet been settled. The EU Council must still issue a formal decision before membership becomes reality.",
+    "c1": "Cyprus's potential entry into the Schengen Area carries both practical and political weight. For travellers, the most immediate change would be the removal of routine border checks between Cyprus and other Schengen states, and the inclusion of time spent on the island within the standard 90-day short-stay calculation. These are not trivial adjustments: they affect airlines, tourism operators, and the many non-EU visitors who currently plan European itineraries around Cyprus sitting outside the zone.\n\nWhat makes Cyprus's accession unusually complicated is the Green Line. This boundary — separating the Republic of Cyprus from the north — is not classified as an external EU border, yet it represents a genuine gap in border management. Integrating Cyprus into Schengen while ensuring the EU's Entry/Exit System accurately records arrivals through Ercan airport and Green Line crossings is a problem without a clean precedent. The president has suggested additional controls at Larnaca and Paphos airports as a partial answer, but no detailed arrangement has been published. Turkish Cypriot representatives have raised legitimate concerns about freedom of movement for residents who do not hold Republic of Cyprus citizenship. The example of Romania and Bulgaria, which joined Schengen for air and sea travel in 2024 but only removed land border checks in 2025, suggests that staged or partial accession is possible. Whether Cyprus can achieve even that by July 2027 depends on political will across the EU Council, not just optimism from Nicosia."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "border",
+      "pos": "noun",
+      "def": "the line between two countries or regions",
+      "ex": "The officer checked our passports at the border.",
+      "forms": [
+       "border",
+       "borders"
+      ]
+     },
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially agree that something can happen",
+      "ex": "The committee will approve the new rules next month.",
+      "forms": [
+       "approved",
+       "approve"
+      ]
+     },
+     {
+      "w": "accession",
+      "pos": "noun",
+      "def": "the act of formally joining an organisation or agreement",
+      "ex": "The country celebrated its accession to the EU.",
+      "forms": [
+       "accession"
+      ]
+     },
+     {
+      "w": "limit",
+      "pos": "noun",
+      "def": "the largest or smallest amount that is allowed",
+      "ex": "There is a 90-day limit on how long you can stay.",
+      "forms": [
+       "limit"
+      ]
+     },
+     {
+      "w": "objection",
+      "pos": "noun",
+      "def": "a reason given for not agreeing with something",
+      "ex": "She raised an objection to the new plan.",
+      "forms": [
+       "objections"
+      ]
+     },
+     {
+      "w": "formal",
+      "pos": "adjective",
+      "def": "official and following the correct rules",
+      "ex": "We are waiting for a formal decision from the council.",
+      "forms": [
+       "formal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "accession",
+      "pos": "noun",
+      "def": "the formal process of joining an international body or agreement",
+      "ex": "The country's accession to the zone took three years to complete.",
+      "forms": [
+       "accession"
+      ]
+     },
+     {
+      "w": "precedent",
+      "pos": "noun",
+      "def": "an earlier event or decision used as a guide for later ones",
+      "ex": "There is no clear precedent for handling this kind of border.",
+      "forms": [
+       "precedent"
+      ]
+     },
+     {
+      "w": "integration",
+      "pos": "noun",
+      "def": "the process of combining something fully into a larger system",
+      "ex": "Full integration into the zone would affect visa rules for millions.",
+      "forms": [
+       "integration"
+      ]
+     },
+     {
+      "w": "itinerary",
+      "pos": "noun",
+      "def": "a planned route or schedule of travel",
+      "ex": "Joining Schengen could change the itinerary of many tourists.",
+      "forms": [
+       "itineraries"
+      ]
+     },
+     {
+      "w": "staged",
+      "pos": "adjective",
+      "def": "carried out in separate phases rather than all at once",
+      "ex": "A staged approach allowed both countries to manage the transition.",
+      "forms": [
+       "staged"
+      ]
+     },
+     {
+      "w": "legitimate",
+      "pos": "adjective",
+      "def": "reasonable, lawful, and deserving to be taken seriously",
+      "ex": "Turkish Cypriot residents have legitimate concerns about freedom of movement.",
+      "forms": [
+       "legitimate"
+      ]
+     },
+     {
+      "w": "unresolved",
+      "pos": "adjective",
+      "def": "not yet settled or decided",
+      "ex": "Several unresolved questions must be answered before the vote can happen.",
+      "forms": [
+       "unresolved"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which two EU countries are currently not part of the Schengen Area?",
+     "In your country, do you need to show your passport when travelling to a neighbouring country?",
+     "Do you think removing border checks between countries is a good idea? Why?"
+    ],
+    "high": [
+     "What does the article suggest could happen to Cyprus's accession plans if the Green Line issue is not resolved before the EU Council vote?",
+     "Has your country ever joined or left an international agreement that changed your everyday life? What was the effect?",
+     "Is it reasonable for one unresolved regional problem to delay a country from joining a larger international agreement? Where do you draw the line?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Rustourismnews",
+     "headline": "Cyprus Could Join Schengen on July 1, 2027: What Travelers Need to Know",
+     "url": "https://www.rustourismnews.com/2026/11/15/cyprus-could-join-schengen-on-july-1-2027-what-travelers-need-to-know/",
+     "date": "2026-11-15"
+    }
+   ]
   }
  ],
  "bigStories": [
@@ -7787,6 +9360,7 @@ window.NEWS = {
  ],
  "follow": [
   "Italy",
-  "Virginia"
+  "Virginia",
+  "Cyprus"
  ]
 };
