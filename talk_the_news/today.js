@@ -5979,10 +5979,643 @@ window.NEWS = {
      "How might the spread of unproven allegations online affect the way society thinks about truth and evidence in the long term?"
     ]
    }
+  },
+  {
+   "id": "sap-github-tokens-stolen",
+   "order": 31,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers broke into SAP's code and stole digital keys",
+    "high": "SAP confirms security incident after GitHub tokens reportedly stolen"
+   },
+   "teaser": {
+    "low": "Someone got inside SAP's systems and may have changed its software code.",
+    "high": "Stolen authentication tokens gave attackers potential access to SAP's source code on GitHub."
+   },
+   "why": "Companies say \"no customer data was stolen\" — but is that the whole truth, or a way to avoid saying something worse happened?",
+   "exam": "How much responsibility do large software companies have to tell customers exactly what happened during a cyberattack, even before the investigation is finished?",
+   "hook": {
+    "low": "Do you trust big companies to keep your personal data safe?",
+    "high": "When a company says \"no customer data was stolen,\" should that be enough to satisfy the public?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Its programs help businesses manage money, staff and buying. Someone got into SAP's systems without permission. They may have stolen special digital keys called \"tokens\" and used them to look at or change SAP's software code.\n\nSAP said it moved quickly to protect its customers. It also said it found no sign that customer business data was stolen. But the investigation is not finished yet, and many questions still do not have answers.",
+    "b1": "SAP, one of the world's biggest business software companies, confirmed that it found suspicious activity inside its systems. According to the German magazine Der Spiegel, attackers stole \"authentication tokens\" — digital keys that let workers log in — and used them to copy and possibly change software code stored on the platform GitHub.\n\nSAP said it acted quickly to protect customers and found no evidence that customer business data was accessed. However, the company did not say whether the software code itself was changed, or whether any altered code was sent out to customers in an update. The investigation is continuing, and several important questions remain unanswered.",
+    "b2": "SAP, the German business software giant, has confirmed a security incident after the magazine Der Spiegel reported that attackers broke into its GitHub environment and stole employee authentication tokens. These tokens act as digital access keys, and with them, the attackers reportedly copied and altered SAP's source code — the internal instructions that make its software work.\n\nSAP said it responded immediately, restricted GitHub access, suspended certain automated operations, and replaced signing keys, which are used to verify that software is genuine. The company told journalists it found no evidence of unauthorized access to customer business data. However, that statement is carefully worded: it does not confirm whether source code was accessed or changed, or whether any altered code reached customers through a software update. Germany's cybersecurity agency also issued a warning around the same time about AI tools being used to carry out cyberattacks at scale.",
+    "c1": "SAP, whose business software underpins the finance, HR and procurement operations of thousands of large organizations worldwide, has confirmed a security incident after Der Spiegel reported that attackers breached its GitHub environment under a project SAP internally called \"Project Granite.\" Sources cited by the magazine said the attackers stole employee authentication tokens and used them to copy and alter source code — raising the concern that compromised code could have entered a software release and reached customers without their knowledge.\n\nSAP's public response has been precise but limited. The company confirmed suspicious activity, said it took immediate protective measures — including restricting GitHub access, suspending automated development pipelines and replacing signing keys — and stated it found no evidence of unauthorized access to customer business data. Critics would note, however, that this statement addresses only business data, not the integrity of the source code itself. Whether any altered code passed through a build process and was distributed to customers remains publicly unconfirmed. Der Spiegel also reported that AI tools may have assisted the attackers, a claim SAP has not addressed. Germany's Federal Office for Information Security issued a concurrent warning about AI-assisted cyberattacks targeting critical infrastructure, adding a broader context that makes SAP's silence on certain specifics harder to dismiss as routine caution."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key used to prove who you are online",
+      "ex": "Your token lets you log in without typing your password every time.",
+      "forms": [
+       "tokens",
+       "token"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong",
+      "ex": "The manager noticed suspicious activity on the company's server.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "code",
+      "pos": "noun",
+      "def": "the written instructions that make a computer program work",
+      "ex": "The engineers wrote new code to fix the problem.",
+      "forms": [
+       "code",
+       "source code"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an event, especially one that causes problems",
+      "ex": "The company reported a serious incident to the police.",
+      "forms": [
+       "incident",
+       "security incident"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep someone or something safe from harm",
+      "ex": "The company acted quickly to protect its customers.",
+      "forms": [
+       "protect",
+       "protected"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "the process of finding out what happened",
+      "ex": "The investigation found no sign of a data leak.",
+      "forms": [
+       "investigation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone is who they claim to be",
+      "ex": "Two-factor authentication makes it much harder to break into an account.",
+      "forms": [
+       "authentication",
+       "authentication tokens"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the quality of being complete, honest and uncorrupted",
+      "ex": "The integrity of the software update was called into question.",
+      "forms": [
+       "integrity",
+       "software integrity"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an unauthorized entry into a system or place",
+      "ex": "The breach was discovered after engineers noticed unusual log-in activity.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a storage location for software code",
+      "ex": "The attackers copied files from several private repositories.",
+      "forms": [
+       "repositories",
+       "repository"
+      ]
+     },
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "an automated sequence of steps that builds and delivers software",
+      "ex": "Suspending the pipeline stopped any altered code from being released automatically.",
+      "forms": [
+       "pipelines",
+       "automated development pipelines"
+      ]
+     },
+     {
+      "w": "concurrent",
+      "pos": "adjective",
+      "def": "happening at the same time as something else",
+      "ex": "A concurrent warning from the government made the news feel more serious.",
+      "forms": [
+       "concurrent"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the essential systems that a country or organization depends on",
+      "ex": "Power grids and water networks are examples of critical infrastructure.",
+      "forms": [
+       "infrastructure",
+       "critical infrastructure"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say it found no evidence of?",
+     "Has your personal data ever been stolen, or do you know someone whose has? How did it feel?",
+     "Do you think companies always tell the whole truth after a cyberattack?"
+    ],
+    "high": [
+     "SAP said there was no unauthorized access to \"customer business data\" — what might it be deliberately not saying with that choice of words?",
+     "Have you ever changed a password or login key urgently because of a security warning? What happened?",
+     "Should governments force companies to publish full details of cyberattacks within a fixed time, even if the investigation is not finished?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ibtimes",
+     "headline": "'Active' Security Incident: SAP Employees' GitHub Tokens Stolen in Reported Hack",
+     "url": "https://www.ibtimes.sg/active-security-incident-sap-employees-github-tokens-stolen-reported-hack-96740",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Bleepingcomputer",
+     "headline": "SAP confirms security incident after suspicious GitHub activity",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet for work or study?",
+     "How do you usually keep your personal information safe online?",
+     "Have you ever forgotten a password or been locked out of an account?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology",
+     "points": [
+      "what the problem was",
+      "when it happened",
+      "who helped you or how you dealt with it"
+     ],
+     "explain": "and explain how you felt about it at the time"
+    },
+    "p3": [
+     "Why do you think it is important for companies to protect the personal data they hold about customers?",
+     "Some people say companies are not always honest when something goes wrong. Do you agree?",
+     "How much responsibility do governments have to make sure technology companies keep data safe?",
+     "Do you think people today trust technology companies too much, too little, or about the right amount? Why?"
+    ]
+   }
+  },
+  {
+   "id": "sap-ai-agents-cyberattack",
+   "order": 32,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers attack SAP and steal secret codes",
+    "high": "Cyberattack on SAP may have used AI agents to steal source code"
+   },
+   "teaser": {
+    "low": "Someone broke into the systems of a big German software company.",
+    "high": "Hackers reportedly used AI tools to steal authentication tokens and copy SAP's source code from GitHub."
+   },
+   "why": "This story raises questions about whether AI is making cyberattacks faster and harder to stop, and what companies owe their customers when a breach happens.",
+   "exam": "To what extent should technology companies be held legally responsible when a cyberattack exposes customer data?",
+   "hook": {
+    "low": "Have you ever had a password or account stolen?",
+    "high": "Should companies that suffer a cyberattack be forced to tell their customers immediately, even before they know the full damage?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Someone recently attacked its systems. The hackers got into SAP's account on GitHub, a website where companies store their code. They stole special digital keys called authentication tokens. These belong to SAP employees.\n\nThe hackers used those keys to read and copy SAP's source code. Source code is the set of instructions that makes software work. SAP said it noticed something wrong and started working to protect its systems and its customers.",
+    "b1": "SAP is one of the biggest software companies in Germany. It was recently hit by a cyberattack. The hackers targeted SAP's account on GitHub, a platform that companies use to store and share their code. According to a report by the German magazine Der Spiegel, the attackers stole authentication tokens — digital keys that belong to SAP employees — and used them to get inside.\n\nWith those tokens, the hackers were able to read and copy SAP's source code. Source code is the set of instructions that tells software how to work. SAP confirmed it had detected suspicious activity and said it was taking steps to protect its systems and customers.",
+    "b2": "SAP, the German software giant, is dealing with a serious cyberattack after hackers reportedly broke into its account on GitHub, a platform used to store and share code. According to Der Spiegel, the attackers first stole authentication tokens belonging to SAP employees. These tokens act as digital keys that allow access to secure systems without a password.\n\nWhat makes this attack particularly notable is the suggestion that the hackers may have used AI agents — software tools that can carry out tasks automatically — to find and extract the source code more efficiently. Source code contains the core instructions that make a product work, so stealing it could give attackers deep knowledge of how SAP's software operates. SAP confirmed it had spotted suspicious activity and said it was acting quickly to protect its environments and customers.",
+    "c1": "SAP, one of Germany's most prominent software companies, is responding to a cyberattack that reportedly targeted its GitHub presence — the platform where it publishes source code for its products and open-source projects. Der Spiegel, citing an internal company letter, reported that attackers obtained authentication tokens belonging to SAP employees and used them to access and copy the source code without triggering standard password-based defences.\n\nThe more troubling detail is the alleged involvement of AI agents. If confirmed, it would suggest the attackers used automated tools capable of moving through systems, identifying valuable files, and extracting them at a speed and scale that would be difficult for humans alone. This matters beyond SAP itself: source code theft can expose the internal logic of software that thousands of businesses depend on, potentially enabling future attacks on those customers. SAP acknowledged detecting suspicious activity and stated it was taking immediate steps to protect its environments, but the incident sharpens a wider question about whether corporate security practices have kept pace with the growing sophistication of AI-assisted threats."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "an attempt to damage or break into something",
+      "ex": "The attack on the company's systems lasted several hours.",
+      "forms": [
+       "attack",
+       "attacked"
+      ]
+     },
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "a person who breaks into computer systems without permission",
+      "ex": "The hacker stole files from the company's server.",
+      "forms": [
+       "hackers",
+       "hacker"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key used to prove who you are online",
+      "ex": "Her token let her log in without a password.",
+      "forms": [
+       "tokens"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun phrase",
+      "def": "the written instructions that tell a program how to work",
+      "ex": "The source code is kept secret to protect the software.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "steal",
+      "pos": "verb",
+      "def": "to take something that belongs to someone else",
+      "ex": "Someone tried to steal the employee's login details.",
+      "forms": [
+       "stole",
+       "steal"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm",
+      "ex": "The company worked quickly to protect its customers.",
+      "forms": [
+       "protect",
+       "protecting"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone really is who they say they are",
+      "ex": "The system uses two-step authentication before allowing access.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "AI agent",
+      "pos": "noun phrase",
+      "def": "a software tool that can carry out tasks on its own, without a human directing each step",
+      "ex": "The AI agent scanned thousands of files in minutes.",
+      "forms": [
+       "AI agents"
+      ]
+     },
+     {
+      "w": "extract",
+      "pos": "verb",
+      "def": "to take something out, especially carefully or by force",
+      "ex": "The attackers were able to extract large amounts of data.",
+      "forms": [
+       "extract",
+       "extracting",
+       "extracted"
+      ]
+     },
+     {
+      "w": "sophisticated",
+      "pos": "adjective",
+      "def": "advanced and complex, using clever or technical methods",
+      "ex": "The attack was more sophisticated than anything seen before.",
+      "forms": [
+       "sophisticated",
+       "sophistication"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "a break in security that allows unauthorised access",
+      "ex": "The breach was not discovered for several days.",
+      "forms": [
+       "breach"
+      ]
+     },
+     {
+      "w": "internal",
+      "pos": "adjective",
+      "def": "existing or happening inside an organisation, not shared with the public",
+      "ex": "The letter was internal and was never meant to be published.",
+      "forms": [
+       "internal"
+      ]
+     },
+     {
+      "w": "expose",
+      "pos": "verb",
+      "def": "to make something hidden or secret visible to others",
+      "ex": "Stealing the code could expose weaknesses in the software.",
+      "forms": [
+       "expose",
+       "exposed",
+       "exposing"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the hackers steal from SAP's employees?",
+     "Have you ever used a website or app made by a big software company? Do you know who makes it?",
+     "Should SAP tell its customers what happened straight away, even if it is embarrassing?"
+    ],
+    "high": [
+     "Why might stealing source code be more damaging than stealing customer data?",
+     "Has a company you use ever had a security breach? How did they handle it?",
+     "If AI tools are making cyberattacks faster and harder to stop, who is responsible for dealing with that — companies, governments, or the people who build AI?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatimes",
+     "headline": "SAP hit by cyberattack, hackers may have used AI agents: Report",
+     "url": "https://economictimes.indiatimes.com/tech/technology/sap-hit-by-cyberattack-hackers-may-have-used-ai-agents-report/articleshow/136223287.cms",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet more for work or for personal things?",
+     "Have you ever worried that one of your online accounts was not safe?",
+     "Do you use the same password for different websites, or do you try to use different ones?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology or felt that your personal information was at risk online.",
+     "points": [
+      "What happened and what kind of information was involved",
+      "When this happened and how you found out about it",
+      "Who helped you deal with the problem, or whether you handled it alone"
+     ],
+     "explain": "and explain how the experience changed the way you use technology or protect your information."
+    },
+    "p3": [
+     "Do you think most people take online security seriously enough in their daily lives?",
+     "Should companies be required by law to tell their customers quickly when a data breach happens? Why or why not?",
+     "Some people say that as technology becomes more powerful, the risks to ordinary people grow as well. How far do you agree?",
+     "If artificial intelligence can be used to carry out attacks more quickly and on a larger scale, what responsibilities do governments and big technology companies have to protect society?"
+    ]
+   }
+  },
+  {
+   "id": "sap-europe-incident-no-breach",
+   "order": 33,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Big software company finds hackers in its systems",
+    "high": "SAP confirms security incident after hackers reportedly accessed source code"
+   },
+   "teaser": {
+    "low": "Europe's biggest software company says hackers got into its systems, but no customer data was stolen.",
+    "high": "SAP is investigating a cyberattack on its development systems, but insists no customer business data was reached."
+   },
+   "why": "Companies often say little after a cyberattack. People can debate how much a company owes the public — and its customers — in terms of honest, early information.",
+   "exam": "To what extent should large technology companies be legally required to disclose the full details of a cyberattack, even while an investigation is still ongoing?",
+   "hook": {
+    "low": "Have you ever worried that a company was hiding something from you?",
+    "high": "When a company suffers a cyberattack, how much do its customers have a right to know, and how quickly?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. It makes programs that big businesses and governments use to manage money, staff, and deliveries. Recently, hackers got into SAP's computer systems and may have copied some of its code — the instructions that make its software work.\n\nSAP said it found the problem quickly and acted to protect its customers. After looking into the incident, the company said there is no sign that any customer data was stolen. SAP has not said who the hackers were or exactly how they got in.",
+    "b1": "SAP, Europe's largest software company, recently confirmed that hackers had accessed parts of its internal systems. A German magazine first reported the story, saying the attackers may have used employee login details to get into SAP's code storage on GitHub and possibly copy or change the code there. SAP gave this incident the internal name \"Project Granite.\"\n\nSAP said it moved quickly to secure its systems after finding unusual activity. Its investigation found no evidence that customer business data was accessed. However, the company has not confirmed many of the details reported in the press, including whether employee login tokens were actually stolen or whether the attackers used AI tools during the attack.",
+    "b2": "SAP, the German company whose software runs finance, HR, and supply-chain operations for major organisations worldwide, confirmed a security incident after detecting suspicious activity in its IT environment. According to a German magazine, attackers used employee authentication tokens to access SAP's code repositories on GitHub, where they may have copied and altered source code. SAP reportedly classified the event internally as \"Project Granite\" and instructed staff to keep details confidential.\n\nAfter its initial investigation, SAP said it found no evidence of unauthorised access to customer business data. The company rotated its code-signing keys — a step designed to stop any altered code from reaching finished software — and told affected development teams to change their credentials. SAP has not publicly confirmed the specific claims about stolen tokens or the reported use of AI by the attackers. This is said to be the company's second incident of this kind within the same year, raising serious questions about the security of software supply chains.",
+    "c1": "SAP, the Walldorf-based enterprise software giant whose platforms underpin the financial, HR, and supply-chain operations of large corporations and public institutions globally, has confirmed what it described as a security incident after identifying suspicious activity in its IT environment. Der Spiegel, citing internal sources, reported that attackers obtained employee authentication tokens and used them to access SAP's GitHub repositories, where they allegedly copied and potentially modified source code. The incident was reportedly classified internally as \"Project Granite,\" with staff instructed to keep details from becoming public while the investigation continued.\n\nSAP's public response has been carefully limited. The company confirmed suspicious activity and said it acted promptly — rotating code-signing keys to prevent any tampered code from entering shipped software, restricting GitHub access, and pausing automated build pipelines. It stated that no evidence of unauthorised access to customer business data had been found. What SAP has not done is confirm or deny the specific technical claims made by Der Spiegel: whether tokens were stolen, whether source code was meaningfully altered, or whether, as reported, AI agents were deployed in the attack. That restraint, while legally understandable, sits uneasily against the scale of what is at stake. SAP's software is not peripheral; it is embedded in the core operations of institutions that millions of people depend on. The incident is also reportedly SAP's second supply-chain security event this year, a detail that sharpens the question of whether the company's disclosures are proportionate to its responsibilities."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "a person who breaks into computer systems illegally",
+      "ex": "The hacker got into the company's computers without permission.",
+      "forms": [
+       "hackers",
+       "hacker"
+      ]
+     },
+     {
+      "w": "code",
+      "pos": "noun",
+      "def": "the written instructions that make software work",
+      "ex": "Programmers write code to tell computers what to do.",
+      "forms": [
+       "code"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "information stored on a computer",
+      "ex": "The company kept all customer data safe.",
+      "forms": [
+       "data"
+      ]
+     },
+     {
+      "w": "security",
+      "pos": "noun",
+      "def": "protection against danger or attack",
+      "ex": "Good security stops people from stealing information.",
+      "forms": [
+       "security"
+      ]
+     },
+     {
+      "w": "access",
+      "pos": "verb",
+      "def": "to enter or reach something",
+      "ex": "The attackers tried to access the company's files.",
+      "forms": [
+       "accessed",
+       "access"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm",
+      "ex": "SAP acted quickly to protect its customers.",
+      "forms": [
+       "protect",
+       "protected"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication token",
+      "pos": "noun phrase",
+      "def": "a digital key used to prove who you are when logging in",
+      "ex": "The attackers stole authentication tokens to pretend to be real employees.",
+      "forms": [
+       "authentication tokens"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a place where code is stored and managed online",
+      "ex": "The team kept all their work in a shared code repository.",
+      "forms": [
+       "repositories"
+      ]
+     },
+     {
+      "w": "supply chain",
+      "pos": "noun",
+      "def": "the whole system of making and delivering a product",
+      "ex": "A weakness in the supply chain can affect every company that relies on it.",
+      "forms": [
+       "supply-chain"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions for a piece of software",
+      "ex": "If an attacker can change source code, every user of that software is at risk.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "disclose",
+      "pos": "verb",
+      "def": "to tell the public something, especially something sensitive",
+      "ex": "The company chose not to disclose exactly how the attackers got in.",
+      "forms": [
+       "disclose",
+       "disclosed",
+       "disclosures"
+      ]
+     },
+     {
+      "w": "tamper",
+      "pos": "verb",
+      "def": "to change something in a harmful or dishonest way",
+      "ex": "The keys were replaced to prevent anyone from using tampered code.",
+      "forms": [
+       "tampered"
+      ]
+     },
+     {
+      "w": "proportionate",
+      "pos": "adjective",
+      "def": "matching the size or seriousness of something",
+      "ex": "Critics argued the company's response was not proportionate to the scale of the risk.",
+      "forms": [
+       "proportionate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say it found after looking into the incident?",
+     "Do companies in your country usually tell the public quickly when something goes wrong? Can you think of an example?",
+     "Do you think SAP should have shared more details with the public? Why or why not?"
+    ],
+    "high": [
+     "Why might SAP have chosen to confirm the incident while refusing to confirm the specific details reported by Der Spiegel?",
+     "Has a company you use ever had a data breach or security problem? How did it make you feel about using that company?",
+     "Is it fair to expect a private company to be fully transparent after a cyberattack, even if sharing details could help future attackers?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thenews",
+     "headline": "Europe’s SAP security incident: No evidence of customer data breach found",
+     "url": "https://www.thenews.com.pk/latest/1425371-europes-sap-security-incident-no-evidence-of-customer-data-breach-found",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Thehansindia",
+     "headline": "SAP mulls 10K job cuts as AI transforms sector",
+     "url": "https://www.thehansindia.com/news/international/sap-mulls-10k-job-cuts-as-ai-transforms-sector-1146696",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet for work or study every day?",
+     "Have you ever had a problem with a password or account being hacked?",
+     "Do you think people are careful enough about keeping their personal information safe online?"
+    ],
+    "p2": {
+     "task": "Describe a time when you were worried about your personal information or data being unsafe",
+     "points": [
+      "What the situation was and what information you were worried about",
+      "When this happened and how you found out about the problem",
+      "Who was involved or who you spoke to about it"
+     ],
+     "explain": "and explain what you did about it and how it made you feel"
+    },
+    "p3": [
+     "Do you think ordinary people understand the risks of storing personal data online?",
+     "When a company suffers a cyberattack, how much information do you think it should share with its customers?",
+     "Some people say that large companies care more about protecting their reputation than protecting their customers after a security incident. Do you agree?",
+     "As more and more critical systems — such as banking, healthcare, and government — depend on software from a small number of large companies, what risks does this create for society as a whole?"
+    ]
+   }
   }
  ],
  "follow": [
-  "Real Madrid"
+  "SAP hack"
  ],
  "bigStories": [
   {
