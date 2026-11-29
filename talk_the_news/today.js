@@ -1,0 +1,6086 @@
+/* Talk the News (public): written from the reporting linked in each story. */
+window.NEWS = {
+ "date": "2026-11-29",
+ "dateText": "Sunday 29 November 2026",
+ "stories": [
+  {
+   "id": "spain-right-wing-vote",
+   "order": 1,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Spain may vote right for the first time in 50 years",
+    "high": "Spain's snap election tests the left's last stronghold in Europe"
+   },
+   "teaser": {
+    "low": "Many Spanish people are angry about housing costs and low wages.",
+    "high": "A booming economy has failed to reach ordinary people, and the left may pay the price."
+   },
+   "why": "When a country grows economically but most people feel worse off, who is responsible — the government or the system?",
+   "exam": "To what extent should a government be judged by economic growth figures rather than by living standards?",
+   "hook": {
+    "low": "Has the cost of housing ever stopped you doing something important?",
+    "high": "When economic growth fails to improve everyday life, is it fair to blame the government in power?"
+   },
+   "text": {
+    "a2": "Spain's economy is growing well — faster than most countries in Europe. But most people have not felt any benefit. House prices have gone up by nearly 80 percent in ten years, but wages have grown much more slowly. Many people cannot afford to buy a home.\n\nPrime Minister Pedro Sanchez called a sudden election, hoping to win more support. But a lot of voters are angry with his government. Some people now want a right-wing party to take power. This would be the first time the right has governed Spain in about 50 years.",
+    "b1": "Spain's economy has been one of the strongest in Europe, growing at over two percent a year. But that growth has not reached most ordinary people. Over the past ten years, house prices have risen by close to 80 percent, while wages have grown by less than half that amount. For many Spanish people, owning a home has become impossible.\n\nPrime Minister Pedro Sanchez took a risk by calling a snap election early, hoping voters would back him. Instead, many people say they are fed up with his government. There is now a real chance that a right-wing coalition could come to power — something that has not happened in Spain for around 50 years.",
+    "b2": "Spain has been one of Europe's better-performing economies in recent years, with growth above two percent. Yet that prosperity has largely bypassed ordinary workers. House prices have risen by nearly 80 percent over the past decade, while wages have increased by less than half that figure. For many people, buying a home is now simply out of reach, and the gap between economic headlines and everyday reality has grown wide.\n\nPrime Minister Pedro Sanchez called a snap election, apparently hoping that a strong economy would work in his favour. But voter frustration with his government has proved harder to overcome than the data might suggest. A right-wing coalition is now a serious possibility — which would mark the first time in roughly 50 years that Spain has moved to the right. The country, long considered one of Europe's last strongholds of left-wing politics, may be reaching a turning point.",
+    "c1": "Spain's recent economic performance has, on paper, been impressive — growth of more than two percent has outpaced most of its European neighbours. But aggregate figures can mask sharp inequalities, and in Spain they clearly have. Property prices have climbed by close to 80 percent over the past decade, while wage growth has been less than half that. The result is a generation of workers who are locked out of homeownership despite living in a nominally thriving economy. The disconnect between macroeconomic success and lived experience is precisely the kind of condition that breeds political discontent.\n\nIt was in this climate that Prime Minister Pedro Sanchez chose to call a snap election — a calculated risk that appears to have backfired. Rather than rewarding the government for growth, voters seem intent on punishing it for what that growth has failed to deliver. The prospect of a right-wing coalition taking office would represent a significant shift for a country that has been a consistent home of left-wing governance for around half a century. Whether the right can offer credible answers to the housing crisis, or whether it will simply benefit from frustration with the incumbent, remains the central question of the vote."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "afford",
+      "pos": "verb",
+      "def": "to have enough money to pay for something",
+      "ex": "She could not afford to buy a flat in the city.",
+      "forms": [
+       "afford",
+       "cannot afford"
+      ]
+     },
+     {
+      "w": "wages",
+      "pos": "noun",
+      "def": "money paid regularly for work",
+      "ex": "His wages did not rise as fast as prices.",
+      "forms": [
+       "wages"
+      ]
+     },
+     {
+      "w": "snap election",
+      "pos": "noun phrase",
+      "def": "a sudden, unplanned election",
+      "ex": "The prime minister called a snap election to try to win more seats.",
+      "forms": [
+       "snap election"
+      ]
+     },
+     {
+      "w": "benefit",
+      "pos": "verb",
+      "def": "to gain something good from a situation",
+      "ex": "Most workers did not benefit from the economic growth.",
+      "forms": [
+       "benefit",
+       "felt any benefit"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "approval or votes given to someone",
+      "ex": "He hoped the election would win him more support.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of parties that govern together",
+      "ex": "A right-wing coalition could take power after the vote.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "prosperity",
+      "pos": "noun",
+      "def": "a condition of being successful and having money",
+      "ex": "The country's prosperity did not reach everyone equally.",
+      "forms": [
+       "prosperity"
+      ]
+     },
+     {
+      "w": "bypass",
+      "pos": "verb",
+      "def": "to pass something by without affecting it",
+      "ex": "The economic boom largely bypassed workers on low pay.",
+      "forms": [
+       "bypassed"
+      ]
+     },
+     {
+      "w": "aggregate",
+      "pos": "adjective",
+      "def": "combining many separate amounts into a total",
+      "ex": "Aggregate figures showed growth, but many people were still struggling.",
+      "forms": [
+       "aggregate figures"
+      ]
+     },
+     {
+      "w": "incumbent",
+      "pos": "noun",
+      "def": "the person or party currently holding power",
+      "ex": "Voters often blame the incumbent when living costs rise.",
+      "forms": [
+       "incumbent"
+      ]
+     },
+     {
+      "w": "discontent",
+      "pos": "noun",
+      "def": "a feeling of unhappiness with a situation",
+      "ex": "Rising rents were a major source of public discontent.",
+      "forms": [
+       "discontent",
+       "political discontent"
+      ]
+     },
+     {
+      "w": "stronghold",
+      "pos": "noun",
+      "def": "a place where a particular group has strong support",
+      "ex": "The city was a stronghold of left-wing politics for decades.",
+      "forms": [
+       "stronghold",
+       "strongholds"
+      ]
+     },
+     {
+      "w": "credible",
+      "pos": "adjective",
+      "def": "able to be believed or trusted",
+      "ex": "The opposition needs a credible plan for housing.",
+      "forms": [
+       "credible"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What has happened to house prices in Spain over the past ten years?",
+     "Is housing becoming harder to afford where you live? What do you think is causing it?",
+     "Do you think people vote against a government because of their own problems, or because of bigger national issues?"
+    ],
+    "high": [
+     "What does the article suggest about why strong economic growth has not helped the government's popularity?",
+     "Have you ever felt that official figures about the economy did not match your own experience of daily life?",
+     "Is it reasonable to vote out a government when the economy is growing but you personally feel no better off?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Will Spain vote in the right wing for the first time in 50 years?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "los-angeles-earthquake",
+   "order": 2,
+   "place": "Los Angeles, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 33.9425,
+   "lon": -118.4081,
+   "topic": "environment",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Earthquake shakes Los Angeles airport and turns a plane around",
+    "high": "LAX earthquake forces go-around as tremors rattle Thanksgiving travellers"
+   },
+   "teaser": {
+    "low": "A strong earthquake hit Los Angeles while the airport was busy with holiday travellers.",
+    "high": "A mid-morning quake near Santa Monica Bay sent ceiling tiles falling and pushed one Delta flight back into the sky."
+   },
+   "why": "Whether airports and airlines have clear enough plans for natural disasters during the busiest travel days of the year.",
+   "exam": "To what extent should airports in earthquake-prone regions change how they operate during major public holidays?",
+   "hook": {
+    "low": "Have you ever been somewhere when something suddenly went wrong?",
+    "high": "How do you think you would react if a natural disaster struck while you were travelling?"
+   },
+   "text": {
+    "a2": "A strong earthquake hit Los Angeles at about 9:30 in the morning. The ground moved under the sea near Manhattan Beach. Inside the airport, tiles fell from the ceiling and windows broke. Alarms went off and passengers were frightened.\n\nA plane from Delta Airlines was about to land when the pilot turned it around and flew back up into the sky. This is called a go-around. It happens when landing is not safe. No one was seriously hurt, and the airport kept working while teams checked for damage.",
+    "b1": "An earthquake struck Los Angeles at around 9:30 in the morning during the busy Thanksgiving holiday weekend. Its centre was about five kilometres from Manhattan Beach, under the sea. Inside the airport, ceiling tiles fell and windows cracked. Passengers heard alarms and saw lights shaking. Some took shelter, while others filmed what was happening on their phones.\n\nA Delta Airlines plane was coming in to land when the pilot decided it was not safe to continue. The aircraft climbed back into the air — a move known as a go-around. Several smaller tremors followed the main quake. Officials confirmed there was no risk of a tsunami, and the airport carried on operating while safety teams checked the building and surrounding area.",
+    "b2": "A significant earthquake struck Los Angeles on a busy Thanksgiving morning, with its epicentre roughly five kilometres from Manhattan Beach, beneath Santa Monica Bay. The shaking was felt across much of Los Angeles County. At the airport, ceiling tiles came down in at least one terminal and windows were reported cracked. Alarms sounded, lights and fittings shook, and car alarms went off in nearby car parks. Passengers took shelter or filmed the incident as it unfolded.\n\nA Delta Airlines aircraft approaching the runway abandoned its landing and climbed back into the air — a standard procedure called a go-around, used when conditions make landing unsafe. The main quake was followed by several aftershocks ranging in magnitude from 2.5 to 3.9. Near a refinery in the nearby town of El Segundo, a flaring incident caused brief smoke, though this was unconnected to any structural damage. Officials said there was no tsunami risk. The airport continued to operate, though some travellers faced delays while safety checks were carried out.",
+    "c1": "A substantial earthquake struck the Los Angeles area during the Thanksgiving holiday weekend, its epicentre sitting beneath Santa Monica Bay, roughly five kilometres from Manhattan Beach, at a depth of around twelve to thirteen kilometres. The timing was significant: the airport was at its busiest, packed with holiday travellers, which made the already disorienting experience considerably more chaotic. Inside the terminal, ceiling tiles fell and windows cracked; alarms sounded and fixtures swayed. Some passengers sought shelter while others, in a now-familiar reflex, reached for their phones.\n\nThe earthquake's most striking consequence was visible in the sky. A Delta Airlines aircraft on final approach abandoned its landing and climbed away — a go-around, a routine safety procedure but one that is rarely seen under such dramatic circumstances. No serious injuries were reported, and the airport continued to function while emergency teams assessed the damage. Officials were quick to rule out any tsunami risk. What the incident does raise, however, is a harder question: in a region that accepts seismic risk as a fact of life, how well do airports, airlines, and the travelling public actually prepare for the moment when that risk becomes reality on one of the year's busiest days?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "earthquake",
+      "pos": "noun",
+      "def": "sudden, violent shaking of the ground",
+      "ex": "The earthquake woke people across the whole city.",
+      "forms": [
+       "earthquake"
+      ]
+     },
+     {
+      "w": "ceiling",
+      "pos": "noun",
+      "def": "the surface above you inside a room",
+      "ex": "A tile fell from the ceiling during the shaking.",
+      "forms": [
+       "ceiling",
+       "ceiling tiles"
+      ]
+     },
+     {
+      "w": "alarms",
+      "pos": "noun",
+      "def": "devices that make a loud noise to warn people",
+      "ex": "The alarms went off as soon as the ground started moving.",
+      "forms": [
+       "alarms"
+      ]
+     },
+     {
+      "w": "shelter",
+      "pos": "noun",
+      "def": "a safe place away from danger",
+      "ex": "Some passengers looked for shelter inside the building.",
+      "forms": [
+       "shelter",
+       "took shelter"
+      ]
+     },
+     {
+      "w": "damage",
+      "pos": "noun",
+      "def": "harm done to something",
+      "ex": "Teams checked the building for damage after the quake.",
+      "forms": [
+       "damage"
+      ]
+     },
+     {
+      "w": "aftershock",
+      "pos": "noun",
+      "def": "a smaller tremor that follows a larger earthquake",
+      "ex": "People were warned to expect aftershocks throughout the day.",
+      "forms": [
+       "aftershocks"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "epicentre",
+      "pos": "noun",
+      "def": "the point on the ground directly above where an earthquake begins underground",
+      "ex": "The epicentre was located beneath the bay, close to the shore.",
+      "forms": [
+       "epicentre"
+      ]
+     },
+     {
+      "w": "go-around",
+      "pos": "noun",
+      "def": "a manoeuvre in which a pilot abandons a landing and climbs back up",
+      "ex": "The captain called a go-around when the runway did not look safe.",
+      "forms": [
+       "go-around"
+      ]
+     },
+     {
+      "w": "magnitude",
+      "pos": "noun",
+      "def": "a measure of how powerful an earthquake is",
+      "ex": "The aftershocks were small, with a magnitude below 4.0.",
+      "forms": [
+       "magnitude"
+      ]
+     },
+     {
+      "w": "terminal",
+      "pos": "noun",
+      "def": "a large building where passengers arrive and depart at an airport",
+      "ex": "Tiles fell from the roof of one terminal during the tremor.",
+      "forms": [
+       "terminal"
+      ]
+     },
+     {
+      "w": "flaring",
+      "pos": "noun",
+      "def": "the controlled burning of gas at an industrial site",
+      "ex": "The refinery used flaring to release pressure safely after the quake.",
+      "forms": [
+       "flaring"
+      ]
+     },
+     {
+      "w": "seismic",
+      "pos": "adjective",
+      "def": "relating to earthquakes or ground movement",
+      "ex": "Los Angeles sits in one of the world's most active seismic zones.",
+      "forms": [
+       "seismic"
+      ]
+     },
+     {
+      "w": "disorienting",
+      "pos": "adjective",
+      "def": "making it hard to understand what is happening around you",
+      "ex": "The sudden shaking was deeply disorienting for passengers waiting to board.",
+      "forms": [
+       "disorienting"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened to the Delta plane as it was about to land?",
+     "Do earthquakes happen in your country? Have you ever felt one?",
+     "Do you think people who live in earthquake zones should have to practise what to do in an emergency?"
+    ],
+    "high": [
+     "What does the fact that the airport kept operating tell us about how Los Angeles handles seismic risk?",
+     "Have you ever had to deal with an unexpected emergency while travelling? How did you manage?",
+     "Is it fair to expect travellers — many of whom are already stressed — to know how to respond to a natural disaster in an unfamiliar place?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "‘Turn around, we’re having a big earthquake’: Delta flight aborts landing as tremors hit Los Angeles",
+     "url": "https://www.hindustantimes.com/world-news/us-news/lax-hit-by-earthquake-delta-flight-aborts-landing-videos-show-shattered-windows-inside-airport-101795894203718.html",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "israeli-unity-govt",
+   "order": 3,
+   "place": "Jerusalem, Israel",
+   "country": "Israel",
+   "region": "mideast",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Netanyahu offers to share the top job with his rival",
+    "high": "Netanyahu proposes rotating premiership in bid to avoid political deadlock"
+   },
+   "teaser": {
+    "low": "Israel's caretaker leader says his rival can be prime minister first.",
+    "high": "A surprise offer to share power may be a genuine compromise — or a stalling tactic."
+   },
+   "why": "Whether Netanyahu's offer is sincere or a way to delay a government he cannot control.",
+   "exam": "To what extent should political rivals be expected to share power for the sake of national stability?",
+   "hook": {
+    "low": "Would you trust a rival who suddenly offered to share power with you?",
+    "high": "When a politician makes a surprise offer to their opponent, how do you judge whether it is genuine?"
+   },
+   "text": {
+    "a2": "Israel had an election in October. No party won enough seats to govern alone. The president asked opposition leader Gadi Eisenkot to try to form a government. He has until 6 December to do this.\n\nCaretaker Prime Minister Benjamin Netanyahu said Eisenkot could be prime minister first. After that, they would take turns. Eisenkot said he would talk to Netanyahu, but he wanted to know if the offer was real. Some politicians said Netanyahu was just trying to slow things down.",
+    "b1": "Israel held an election in October, but no bloc won a clear majority in the 120-seat parliament. The president gave Eisenkot, leader of the centrist Yashar party, 28 days to form a government. His deadline is 6 December.\n\nNetanyahu, whose Likud-led bloc won 53 seats against Eisenkot's 48, surprised many people by offering to let Eisenkot serve as prime minister first under a rotating arrangement. Netanyahu said the country faced serious dangers and that he was setting aside his own interests. Eisenkot said he was willing to talk, but gave Netanyahu 24 hours to prove he was serious. Some of Eisenkot's allies were unconvinced, saying Netanyahu had been stalling for two weeks and was simply trying to delay a government that would remove him from power.",
+    "b2": "Israel's October election left both main blocs short of a majority in the 120-seat parliament. Netanyahu's right-wing alliance won 53 seats, while Eisenkot's centrist bloc won 48. The president asked Eisenkot, a former army chief, to try to form a government, setting a deadline of 6 December.\n\nOn Saturday, Netanyahu made an unexpected offer: Eisenkot could serve as prime minister first under a rotating power-sharing agreement, with Netanyahu as alternate prime minister. He framed the move as a sacrifice for national security, citing what he called existential dangers facing the country. Eisenkot responded cautiously, saying he would assess Netanyahu's seriousness within 24 hours and that talks must be based on a detailed proposal already sent to Likud. Critics within Eisenkot's camp accused Netanyahu of stalling throughout the two-week negotiation period, and suggested the offer was designed to buy time rather than reach a genuine agreement. The leader of the Democrats, one of Eisenkot's partners, flatly rejected the proposal.",
+    "c1": "Israel's October election produced a familiar deadlock: Netanyahu's right-wing and ultra-Orthodox bloc took 53 seats, Eisenkot's centrist alliance 48, with neither side close to the 61 seats needed for a majority in the 120-seat Knesset. After consulting all parties, the president gave Eisenkot — a former army chief with no prior experience of forming a government — the first opportunity to try, with a deadline of 6 December.\n\nNetanyahu's offer of a rotating premiership, with Eisenkot serving first, was framed as a selfless act in the face of national danger. His critics saw it differently. Eisenkot had spent two weeks accusing Likud of putting forward no concrete proposals and deliberately stalling coalition talks, apparently calculating that if Eisenkot failed, fresh elections would follow and Netanyahu might fare better. The offer came hours after Eisenkot publicly challenged Likud's good faith — a sequence that led several analysts and politicians, including Yair Golan of the Democrats, to dismiss it as a tactical manoeuvre rather than a genuine concession. Meanwhile, two Arab-led alliances won a combined 19 seats — a record — but almost every Jewish party had pledged before the election not to govern with them, leaving Eisenkot's path to a majority narrow and dependent on persuading parties deeply suspicious of one another to work together under acute time pressure."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "rival",
+      "pos": "noun",
+      "def": "someone who competes against you",
+      "ex": "Eisenkot is Netanyahu's main rival in the election.",
+      "forms": [
+       "rival"
+      ]
+     },
+     {
+      "w": "caretaker",
+      "pos": "adjective",
+      "def": "temporarily in charge while a new leader is chosen",
+      "ex": "The caretaker prime minister runs the country until a new government is formed.",
+      "forms": [
+       "caretaker"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number",
+      "ex": "No party won a majority of seats in parliament.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "deadline",
+      "pos": "noun",
+      "def": "the last date by which something must be done",
+      "ex": "Eisenkot has a deadline of 6 December to form a government.",
+      "forms": [
+       "deadline"
+      ]
+     },
+     {
+      "w": "rotating",
+      "pos": "adjective",
+      "def": "taking turns in a job or position",
+      "ex": "They agreed on a rotating arrangement for the top job.",
+      "forms": [
+       "rotating"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "Israel has always been governed by a coalition.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "deadlock",
+      "pos": "noun",
+      "def": "a situation where no progress is possible because neither side will give way",
+      "ex": "Months of deadlock followed the election as neither party could find enough allies.",
+      "forms": [
+       "deadlock"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of parties or countries that act together",
+      "ex": "The right-wing bloc won 53 seats in parliament.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "concession",
+      "pos": "noun",
+      "def": "something you agree to give up in order to reach a deal",
+      "ex": "Allowing his rival to serve first was presented as a major concession.",
+      "forms": [
+       "concession"
+      ]
+     },
+     {
+      "w": "manoeuvre",
+      "pos": "noun",
+      "def": "a carefully planned action intended to gain an advantage",
+      "ex": "Critics dismissed the offer as a political manoeuvre to delay new elections.",
+      "forms": [
+       "manoeuvre",
+       "manoeuvres"
+      ]
+     },
+     {
+      "w": "centrist",
+      "pos": "adjective",
+      "def": "holding political views that are neither strongly left nor strongly right",
+      "ex": "Eisenkot leads the centrist Yashar party.",
+      "forms": [
+       "centrist"
+      ]
+     },
+     {
+      "w": "acute",
+      "pos": "adjective",
+      "def": "very serious and pressing",
+      "ex": "The time pressure on coalition talks was acute.",
+      "forms": [
+       "acute"
+      ]
+     },
+     {
+      "w": "underscores",
+      "pos": "verb",
+      "def": "makes something clearer or more obvious",
+      "ex": "The offer underscores the pressure Netanyahu is under.",
+      "forms": [
+       "underscores"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who did the president ask to try to form a new government?",
+     "In your country, what happens when no party wins enough votes to govern alone?",
+     "Do you think it is a good idea for two rivals to share a job like prime minister?"
+    ],
+    "high": [
+     "What evidence in the story suggests that Eisenkot was not fully convinced by Netanyahu's offer?",
+     "Have you ever had to decide whether to trust someone whose motives seemed unclear? What helped you decide?",
+     "Should politicians be allowed to make pre-election pledges that limit who they can govern with afterwards?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+     "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "zelensky-trump-putin",
+   "order": 4,
+   "place": "Kyiv, Ukraine",
+   "country": "Ukraine",
+   "region": "europe",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "title": {
+    "low": "Zelensky says Trump calling Putin his \"friend\" is strange",
+    "high": "Zelensky challenges Trump over his public friendship with Putin"
+   },
+   "teaser": {
+    "low": "Ukraine's president says a killer cannot be anyone's friend.",
+    "high": "Zelensky warns that warm words toward Putin undermine pressure for peace."
+   },
+   "why": "Whether a leader should befriend an enemy to make a deal, or whether doing so rewards aggression.",
+   "exam": "To what extent should world leaders separate personal diplomacy from moral judgement when negotiating with those accused of war crimes?",
+   "hook": {
+    "low": "Can you be friends with someone who has done terrible things?",
+    "high": "Should a leader's personal warmth toward an adversary ever override moral judgement in diplomacy?"
+   },
+   "text": {
+    "a2": "Ukraine's President Volodymyr Zelensky says he is frustrated with the United States. He spoke to the BBC in Kyiv and said it is \"strange\" that Donald Trump calls Vladimir Putin \"my friend.\" Zelensky said Putin is \"an aggressor and a killer\" and cannot be anyone's friend.\n\nTrump defended himself. He said he wants to stop the killing and make a peace deal. He said being friendly with Putin helps him try to end the war. The war between Russia and Ukraine started nearly five years ago and is still going on.",
+    "b1": "Ukraine's President Volodymyr Zelensky has criticised Donald Trump's attitude toward Vladimir Putin. Speaking to the BBC in Kyiv, he said it was \"strange\" that Trump publicly called Putin \"my friend\" at a recent summit. Zelensky said Putin is \"an aggressor and a killer\" and compared calling him a friend to praising Adolf Hitler during the Second World War.\n\nTrump defended his approach. He said treating Putin in a friendly way helps him push for a peace deal and stop the killing. Meanwhile, the Kremlin said Zelensky's comments showed he did not really want peace. The war, which began almost five years ago, has killed hundreds of thousands of soldiers and thousands of Ukrainian civilians, and shows no sign of ending soon.",
+    "b2": "Ukraine's President Volodymyr Zelensky has openly questioned Donald Trump's relationship with Vladimir Putin. In a BBC interview in Kyiv, he called it \"strange\" that Trump referred to Putin as \"my friend\" at a recent summit in China. Zelensky said Putin is \"an aggressor and a killer\" and drew a pointed comparison to calling Adolf Hitler a friend during the Second World War.\n\nTrump defended himself, arguing that a friendly tone toward Putin was necessary to broker a peace deal and end the bloodshed. The Kremlin, for its part, said Zelensky's remarks proved he was not serious about peace. The exchange reflects a deepening tension between Kyiv and Washington. The war has now ground on for nearly five years, killing hundreds of thousands of combatants and thousands of civilians. At the same time, European Union leaders failed this week to agree on a new fifty-billion-dollar loan for Ukraine, raising doubts about how long the continent's support will last.",
+    "c1": "Ukraine's President Volodymyr Zelensky has made his frustration with Washington unusually public. In a BBC interview in Kyiv, he described Trump's decision to call Putin \"my friend\" at a summit in China as \"strange,\" arguing that an aggressor and a killer \"can't be a friend — just cannot be.\" He drew a stark comparison to praising Adolf Hitler during the Second World War, a framing designed to place the moral stakes beyond argument.\n\nTrump offered a pragmatic defence: a hostile posture toward Putin would leave the conflict exactly where it already stands, and friendly engagement is the only path toward a deal. That argument has a logic of its own, but it sits uncomfortably alongside the International Criminal Court's arrest warrant for Putin over the alleged abduction of Ukrainian children — a warrant the Trump administration has effectively shielded by imposing sanctions on the court itself. Meanwhile, senior U.S. figures close to Trump have described Putin as a \"grandmaster\" of politics and even a \"humanitarian,\" language that Zelensky's allies regard as a form of normalisation. With EU leaders failing this week to agree on a new major loan for Ukraine, and with elections across Europe threatening to erode political will, the question of how much pressure the West is genuinely willing to apply on Moscow has become increasingly hard to avoid."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "aggressor",
+      "pos": "noun",
+      "def": "a person or country that attacks first",
+      "ex": "Russia is widely called the aggressor in this war.",
+      "forms": [
+       "aggressor"
+      ]
+     },
+     {
+      "w": "frustrated",
+      "pos": "adjective",
+      "def": "feeling annoyed because you cannot change something",
+      "ex": "She felt frustrated when no one listened.",
+      "forms": [
+       "frustrated",
+       "frustration"
+      ]
+     },
+     {
+      "w": "killer",
+      "pos": "noun",
+      "def": "a person who causes the death of another",
+      "ex": "The court said he was a killer who showed no regret.",
+      "forms": [
+       "killer"
+      ]
+     },
+     {
+      "w": "pressure",
+      "pos": "noun",
+      "def": "the act of pushing someone to do something",
+      "ex": "Other countries put pressure on the government to change the law.",
+      "forms": [
+       "pressure"
+      ]
+     },
+     {
+      "w": "deal",
+      "pos": "noun",
+      "def": "an agreement between two sides",
+      "ex": "The two countries made a deal to stop fighting.",
+      "forms": [
+       "deal",
+       "peace deal"
+      ]
+     },
+     {
+      "w": "defend",
+      "pos": "verb",
+      "def": "to give reasons why something is right",
+      "ex": "He tried to defend his decision in public.",
+      "forms": [
+       "defended"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "broker",
+      "pos": "verb",
+      "def": "to arrange an agreement between two sides",
+      "ex": "The diplomat worked to broker a ceasefire before winter.",
+      "forms": [
+       "broker",
+       "to broker"
+      ]
+     },
+     {
+      "w": "pragmatic",
+      "pos": "adjective",
+      "def": "focused on what works rather than on principles",
+      "ex": "Her pragmatic approach ignored the moral questions entirely.",
+      "forms": [
+       "pragmatic"
+      ]
+     },
+     {
+      "w": "normalisation",
+      "pos": "noun",
+      "def": "the process of making something unusual seem acceptable or normal",
+      "ex": "Critics accused the interview of contributing to the normalisation of authoritarian rule.",
+      "forms": [
+       "normalisation"
+      ]
+     },
+     {
+      "w": "erosion",
+      "pos": "noun",
+      "def": "a slow weakening or wearing away of something",
+      "ex": "Constant compromise led to the erosion of public trust.",
+      "forms": [
+       "erode",
+       "eroding"
+      ]
+     },
+     {
+      "w": "warrant",
+      "pos": "noun",
+      "def": "an official document giving legal authority to do something",
+      "ex": "The court issued a warrant for his arrest.",
+      "forms": [
+       "arrest warrant"
+      ]
+     },
+     {
+      "w": "stark",
+      "pos": "adjective",
+      "def": "harsh and very clear, with nothing softened",
+      "ex": "The report painted a stark picture of civilian suffering.",
+      "forms": [
+       "stark"
+      ]
+     },
+     {
+      "w": "posture",
+      "pos": "noun",
+      "def": "the attitude or position someone takes toward an issue",
+      "ex": "The government adopted a tough posture toward its neighbours.",
+      "forms": [
+       "posture",
+       "hostile posture"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Zelensky say about Trump calling Putin \"my friend\"?",
+     "Do leaders in your country ever speak publicly about their friendships with foreign leaders? How does that usually go?",
+     "Do you think it is possible to make peace with someone you refuse to call a friend?"
+    ],
+    "high": [
+     "What does Zelensky's comparison to Hitler suggest about how he wants the world to see Trump's behaviour toward Putin?",
+     "Has your country ever had to deal with a powerful ally whose values you disagreed with? How was that handled?",
+     "Is Trump right that a friendly tone is a necessary tool in diplomacy, or does it risk sending the wrong message to aggressors?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+     "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-26"
+    },
+    {
+     "outlet": "CNBC",
+     "headline": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+     "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "pakistan-astronaut-space",
+   "order": 5,
+   "place": "Islamabad, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Pakistan's first astronaut goes to space on a Chinese mission",
+    "high": "Pakistani astronaut makes history aboard China's space station"
+   },
+   "teaser": {
+    "low": "A Pakistani pilot has travelled to China's space station for the first time.",
+    "high": "Zeeshan Ali's flight marks a milestone for Pakistan and deepens its ties with China."
+   },
+   "why": "Whether space programmes are about national pride, scientific progress, or geopolitical alliance is worth debating.",
+   "exam": "To what extent should governments invest public money in space exploration rather than domestic needs?",
+   "hook": {
+    "low": "Would you feel proud if someone from your country went to space?",
+    "high": "Does a nation's first astronaut represent genuine achievement, or mainly political symbolism?"
+   },
+   "text": {
+    "a2": "A Pakistani pilot named Zeeshan Ali has travelled to China's space station. He is the first Pakistani person to go to space. He is also the first astronaut from outside China to enter China's space station. He flew there on a mission called Shenzhou-24.\n\nAli is 400 kilometres above Earth. He is travelling at 7.9 kilometres per second. Pakistan's prime minister and army chief spoke to him by phone. Ali said it was a great honour to represent his country. He plans to stay on the station for up to ten days.",
+    "b1": "Zeeshan Ali, a 40-year-old Pakistani pilot, has become the first person from his country to go to space. He flew to China's Tiangong space station on the Shenzhou-24 mission, alongside two Chinese astronauts. The journey took just under four hours.\n\nAli is also the first astronaut from outside China to board China's space station. Pakistan's prime minister spoke to him by phone and said his achievement had inspired the country's young people. Ali told the leaders it was an unparalleled honour to represent Pakistan from 400 kilometres above Earth. He is expected to stay on the station for up to ten days, carrying out scientific research.",
+    "b2": "Zeeshan Ali, a 40-year-old Pakistani pilot and payload specialist, has made history by becoming both the first Pakistani in space and the first foreign astronaut to board China's Tiangong space station. He flew on the Shenzhou-24 mission with two Chinese crewmates, docking with the station in under four hours after lifting off on a Long March-2F rocket.\n\nPakistan's prime minister and army chief spoke to Ali by phone, calling his journey an \"extraordinary accomplishment.\" The army chief said Ali's presence on the station showed the strength of the partnership between Pakistan and China. Ali said representing his country from 400 kilometres above Earth was an unparalleled honour. During his training in China, he also learned Chinese songs and poetry and practised calligraphy, suggesting that the mission carried cultural weight as well as scientific purpose. He is expected to stay on the station for up to ten days.",
+    "c1": "Zeeshan Ali's arrival at China's Tiangong space station makes him both the first Pakistani to reach orbit and the first foreign astronaut to board a Chinese space station — a distinction that carries significance well beyond personal achievement. He flew on the Shenzhou-24 mission alongside two Chinese astronauts, completing the journey in under four hours aboard a Long March-2F rocket. His role as a payload specialist means he is there to conduct scientific research, though the political dimension of the mission was hard to ignore.\n\nPakistan's prime minister invoked national poet Allama Iqbal at the telephone call from Islamabad, framing Ali's flight as proof that determination could \"push boundaries and reach for greater heights.\" The army chief, meanwhile, presented Ali's presence on a Chinese station as evidence of a deep strategic partnership between the two countries. This framing reveals something important: the mission is as much about geopolitics as it is about science. For China, hosting the first foreign crew member on Tiangong is a demonstration of its growing space programme and its capacity to build international alliances outside Western-led frameworks. For Pakistan, the flight offers a rare moment of national pride alongside a visible reaffirmation of its relationship with Beijing. Ali himself said representing his country from 400 kilometres above Earth was \"an unparalleled honour\" — a sentiment that neatly serves both readings of the story."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the curved path a spacecraft travels around Earth",
+      "ex": "The astronaut completed many laps in orbit before returning home.",
+      "forms": [
+       "orbit"
+      ]
+     },
+     {
+      "w": "mission",
+      "pos": "noun",
+      "def": "a journey or task with a specific goal",
+      "ex": "The crew trained for two years before the mission began.",
+      "forms": [
+       "mission"
+      ]
+     },
+     {
+      "w": "honour",
+      "pos": "noun",
+      "def": "a feeling of great pride and respect",
+      "ex": "She said it was an honour to represent her school.",
+      "forms": [
+       "honour"
+      ]
+     },
+     {
+      "w": "research",
+      "pos": "noun",
+      "def": "careful study done to find new facts",
+      "ex": "Scientists on the station carried out medical research.",
+      "forms": [
+       "research"
+      ]
+     },
+     {
+      "w": "represent",
+      "pos": "verb",
+      "def": "to speak or act for a group of people",
+      "ex": "He was chosen to represent his country at the competition.",
+      "forms": [
+       "represent"
+      ]
+     },
+     {
+      "w": "pride",
+      "pos": "noun",
+      "def": "a strong feeling of satisfaction about something you or others have done",
+      "ex": "The whole town felt pride when she won the award.",
+      "forms": [
+       "pride"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "payload specialist",
+      "pos": "noun phrase",
+      "def": "a crew member sent to carry out specific scientific tasks, not to fly the spacecraft",
+      "ex": "The payload specialist spent most of the mission running experiments.",
+      "forms": [
+       "payload specialist"
+      ]
+     },
+     {
+      "w": "dock",
+      "pos": "verb",
+      "def": "to connect one spacecraft to another while in space",
+      "ex": "The capsule took four hours to dock with the station.",
+      "forms": [
+       "docked"
+      ]
+     },
+     {
+      "w": "strategic partnership",
+      "pos": "noun phrase",
+      "def": "a formal relationship between two countries built on shared political or military interests",
+      "ex": "The two governments described their ties as a strategic partnership.",
+      "forms": [
+       "strategic partnership"
+      ]
+     },
+     {
+      "w": "unparalleled",
+      "pos": "adjective",
+      "def": "unlike anything else; without equal",
+      "ex": "Winning the championship was an unparalleled moment in the club's history.",
+      "forms": [
+       "unparalleled"
+      ]
+     },
+     {
+      "w": "accomplishment",
+      "pos": "noun",
+      "def": "something impressive that has been successfully completed",
+      "ex": "Climbing the mountain alone was a remarkable accomplishment.",
+      "forms": [
+       "accomplishment"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to how geography and politics shape the power between countries",
+      "ex": "The new trade route had clear geopolitical advantages for the region.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "invoke",
+      "pos": "verb",
+      "def": "to mention something, especially a name or idea, to give weight to an argument",
+      "ex": "The minister invoked the country's history to justify the decision.",
+      "forms": [
+       "invoked"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who is Zeeshan Ali, and what did he do?",
+     "Is there anyone from your country who has done something that made the whole nation proud? What happened?",
+     "Do you think going to space is a good use of a country's money? Why?"
+    ],
+    "high": [
+     "Why do you think Pakistan's army chief chose to mention the relationship with China when he spoke about Ali's flight?",
+     "Has your country ever achieved something that was celebrated more for political reasons than for its actual importance? How did you feel about that?",
+     "When a country sends its first astronaut to space on another country's mission, who deserves more credit — the astronaut, the home country, or the country that provided the rocket and station?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Pak PM Sharif, army chief Munir speak to country’s first astronaut aboard China’s space station",
+     "url": "https://www.hindustantimes.com/world-news/us-news/pak-pm-sharif-army-chief-munir-speak-to-country-s-first-astronaut-aboard-china-s-space-station-101795866192587.html",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "afghanistan-school-blast",
+   "order": 6,
+   "place": "Asadabad, Afghanistan",
+   "country": "Afghanistan",
+   "region": "southasia",
+   "lat": 34.8731,
+   "lon": 71.1497,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Explosion near a school in Afghanistan kills 10 children",
+    "high": "Blast from mining depot kills ten and wounds over a hundred at Afghan school"
+   },
+   "teaser": {
+    "low": "A big explosion next to a school in Afghanistan hurt and killed many children.",
+    "high": "An explosion at a mining depot neighbouring a school left ten dead and over a hundred wounded, most of them children."
+   },
+   "why": "Mining companies operate with poor safety standards near schools and homes, and no one is held responsible until a disaster happens.",
+   "exam": "To what extent should governments be held responsible for regulating dangerous industries operating near schools and residential areas?",
+   "hook": {
+    "low": "Should factories or mines be allowed to operate near a school?",
+    "high": "How far should governments go to keep dangerous industries away from places where children live and study?"
+   },
+   "text": {
+    "a2": "An explosion happened near a school in Asadabad, in eastern Afghanistan. Ten people were killed and 110 were injured. Most of them were children. Officials say the blast came from a nearby place where mining companies kept explosives.\n\nOne father was walking to his shop when the explosion happened. He ran to the school and found children lying on the ground, covered in blood. A man who lived next door heard the blast and ran inside the school to pull his niece out from under the bricks. The school building was badly damaged.",
+    "b1": "An explosion near a primary and middle school in Asadabad, eastern Afghanistan, killed ten people and wounded 110 more on Saturday morning. Officials said most of the victims were children. Early information suggested the blast came from a depot next to the school where mining companies stored explosives. An investigation was opened.\n\nWitnesses described a devastating scene. One man who lived next to the school ran inside and pulled his niece from the rubble. A father found children dead or badly hurt when he arrived. Part of the school building had collapsed and walls were gone. The UN children's agency Unicef said it was providing medical support to survivors and called on all sides to keep schools safe.",
+    "b2": "On Saturday morning, an explosion near a primary and middle school in Asadabad, the capital of Kunar province in eastern Afghanistan, killed ten people and wounded 110. Officials said most victims were children. Local authorities said early information pointed to negligence at a neighbouring depot where mining companies stored explosives. Police confirmed the blast occurred at 10 am, and an investigation was opened.\n\nWitnesses described chaos and destruction. A man who lived next door ran into the school and pulled his niece from the rubble with his bare hands. A father described finding children dead and others drenched in blood, with walls collapsed and rooftops gone. Footage showed blue Unicef schoolbags scattered across a dust-covered classroom floor. Unicef said it was on the ground providing medical support and stressed that schools must be safe for every child. Safety standards in Afghanistan's mining industry are known to be poor, and similar accidents have happened before.",
+    "c1": "On Saturday morning, an explosion near a primary and middle school in Asadabad, capital of Kunar province, killed ten people and left 110 wounded, the great majority of them children. Local officials said early evidence pointed to negligence at an adjacent explosives depot used by mining companies. An investigation was under way, though no individuals had been named.\n\nThe human detail that emerged from witness accounts was hard to read. A neighbour ran straight into the dust and debris and dug his niece out from under fallen bricks with his hands. A father described children lying dead or soaked in blood, rooftops gone and walls reduced to rubble. Footage showed Unicef schoolbags strewn across a dust-thick classroom. Unicef said it was providing emergency medical support and issued a pointed reminder that schools must be safe places. That reminder carries particular weight in a country where, only months earlier, a grenade attack on a school in Kabul wounded more than forty children. Afghanistan's mining sector is growing, especially gemstone extraction in Kunar, but safety regulation remains weak and accidents are common. The proximity of an explosives depot to a school raises hard questions about who approves such arrangements and who bears responsibility when they go wrong."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "explosion",
+      "pos": "noun",
+      "def": "a sudden, violent burst of energy and noise",
+      "ex": "The explosion damaged several buildings nearby.",
+      "forms": [
+       "explosion"
+      ]
+     },
+     {
+      "w": "wound",
+      "pos": "verb",
+      "def": "to injure someone, usually with a weapon or in an accident",
+      "ex": "Ten people were wounded in the attack.",
+      "forms": [
+       "wounded"
+      ]
+     },
+     {
+      "w": "depot",
+      "pos": "noun",
+      "def": "a place where goods or materials are stored",
+      "ex": "The army kept its supplies in a large depot.",
+      "forms": [
+       "depot"
+      ]
+     },
+     {
+      "w": "rubble",
+      "pos": "noun",
+      "def": "broken pieces of brick, stone or concrete from a damaged building",
+      "ex": "Rescue workers searched through the rubble for survivors.",
+      "forms": [
+       "rubble"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process of finding out what happened",
+      "ex": "Police opened an investigation into the accident.",
+      "forms": [
+       "investigation"
+      ]
+     },
+     {
+      "w": "negligence",
+      "pos": "noun",
+      "def": "a failure to take proper care, causing harm to others",
+      "ex": "The fire was caused by negligence at the factory.",
+      "forms": [
+       "negligence"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "adjacent",
+      "pos": "adjective",
+      "def": "next to or very close to something",
+      "ex": "The depot was adjacent to a residential area.",
+      "forms": [
+       "adjacent"
+      ]
+     },
+     {
+      "w": "debris",
+      "pos": "noun",
+      "def": "scattered pieces of something that has been broken or destroyed",
+      "ex": "Rescue teams cleared the debris from the collapsed building.",
+      "forms": [
+       "debris"
+      ]
+     },
+     {
+      "w": "proximity",
+      "pos": "noun",
+      "def": "the state of being near something or someone",
+      "ex": "The proximity of the depot to the school was extremely dangerous.",
+      "forms": [
+       "proximity"
+      ]
+     },
+     {
+      "w": "regulation",
+      "pos": "noun",
+      "def": "official rules that control how something is done",
+      "ex": "Stronger regulation of the mining industry is needed.",
+      "forms": [
+       "regulation"
+      ]
+     },
+     {
+      "w": "extraction",
+      "pos": "noun",
+      "def": "the process of removing something, especially a natural resource, from the ground",
+      "ex": "Gemstone extraction in the region has grown rapidly.",
+      "forms": [
+       "extraction"
+      ]
+     },
+     {
+      "w": "casualty",
+      "pos": "noun",
+      "def": "a person killed or injured in an accident or conflict",
+      "ex": "The hospital reported a high number of casualties.",
+      "forms": [
+       "casualties"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and their consequences",
+      "ex": "There was little accountability for safety failures at the site.",
+      "forms": [
+       "accountability"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the explosion happen, and what caused it?",
+     "Are there any dangerous factories or industries near schools in your city? How do people feel about that?",
+     "Do you think mining companies should be allowed to store explosives near schools? Why or why not?"
+    ],
+    "high": [
+     "What does the evidence in the article suggest about how well the Afghan authorities regulate the mining industry?",
+     "Have you ever lived or worked near an industry you considered dangerous? How did it affect you?",
+     "Who do you think should be held responsible when a commercial operation causes civilian deaths through negligence — the company, the government, or both?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "gaza-clinic-strike",
+   "order": 7,
+   "place": "Gaza City, Palestine",
+   "country": "Palestine",
+   "region": "mideast",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Two aid workers killed in strike on MSF clinic in Gaza",
+    "high": "Israeli strike kills two MSF staff at marked clinic in Gaza City"
+   },
+   "teaser": {
+    "low": "A medical charity says Israel hit one of its clinics and killed two of its workers.",
+    "high": "MSF condemns Israel's killing of two staff at a clinic whose location the Israeli military knew."
+   },
+   "why": "Whether soldiers can lawfully target people working inside a marked aid facility — and who decides if they were civilians or combatants.",
+   "exam": "To what extent should international organisations be able to hold warring parties legally accountable for attacks on clearly marked humanitarian facilities?",
+   "hook": {
+    "low": "Should aid workers in a war zone be completely safe from attack?",
+    "high": "When a government and an aid organisation directly contradict each other, whose account should the world believe?"
+   },
+   "text": {
+    "a2": "On 28 November 2026, Israeli forces fired on a clinic run by Médecins Sans Frontières — also called MSF or Doctors Without Borders — in Gaza City. Two MSF workers were killed. They were security guards who sat at the clinic entrance. MSF said the clinic had its logo clearly on display and that the Israeli military already knew its location.\n\nIsrael said the two men were members of Hamas's military wing and were planning attacks on Israeli soldiers and civilians. MSF said the men were ordinary watchmen. It said Israel has now killed 17 of its staff during the war in Gaza. The head of the World Health Organization called the attack \"outrageous and unacceptable.\"",
+    "b1": "An Israeli strike killed two security guards working for the medical charity MSF at one of its clinics in Gaza City on 28 November 2026. MSF said the clinic was clearly marked with its logo and that the Israeli military had been given its exact location. The organisation said it was \"devastated and outraged,\" and that 17 of its staff have now been killed in Gaza during the war.\n\nIsrael's military claimed the two men were Hamas fighters embedded inside the clinic and that they were planning attacks. A close friend of one of the men told the BBC he had no connection to any armed group. The head of the World Health Organization condemned the strike, saying that people who risk their lives to help others in a war must be protected, not targeted.",
+    "b2": "On 28 November 2026, an Israeli drone fired on a clinic in Gaza City run by MSF, killing two of the charity's security guards. MSF said the strike was a direct hit, that the clinic was clearly marked with its logo, and that the Israeli military had been told its precise location. With these two deaths, Israel has now killed 17 MSF staff in Gaza.\n\nIsrael's military said the two men were terrorists from Hamas's military wing who had advanced plans to attack Israeli soldiers and civilians, and that the strike was not aimed at medical infrastructure. MSF and a close friend of one of the men denied any link to Hamas. The head of the World Health Organization called attacks on health workers and facilities in Gaza \"outrageous and unacceptable.\" Rights groups say the destruction of medical infrastructure in Gaza has been systematic; a UN report from August described the territory's healthcare system as being in a state of \"systemic collapse.\" The strike comes amid near-daily Israeli bombing in Gaza despite a ceasefire agreed in October 2025.",
+    "c1": "On 28 November 2026, an Israeli drone struck a clinic in Gaza City operated by MSF, killing two security guards on duty at the entrance. MSF said the clinic was clearly identified with its logos and that its coordinates had been formally shared with the Israeli military — a standard protection protocol under international humanitarian law. The organisation said the strike brought the total number of its staff killed by Israel in Gaza to 17.\n\nIsrael's military maintained that the two men were members of Hamas's military wing with plans to carry out attacks, and argued the strike caused no damage to the medical facility itself. This account was flatly rejected by MSF and by a friend of one of the dead, who described him as a family man with no armed affiliation. The contradiction sits within a broader and deeply contested pattern: Israel has repeatedly accused Hamas of using hospitals and aid organisations as cover, but in 2024 the lead investigator for the International Criminal Court said such claims had been \"grossly exaggerated.\" A UN report described Gaza's healthcare system as in \"systemic collapse.\" Since a ceasefire was signed in October 2025, at least 1,705 people have been killed in Israeli strikes. More than 74,000 people have died in Gaza since the war began after the Hamas-led attack on Israel on 7 October 2023."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "clinic",
+      "pos": "noun",
+      "def": "a place where people go to get medical treatment",
+      "ex": "The charity ran a clinic in the city centre.",
+      "forms": [
+       "clinic",
+       "clinic's"
+      ]
+     },
+     {
+      "w": "strike",
+      "pos": "noun",
+      "def": "a military attack using weapons or missiles",
+      "ex": "The strike destroyed several buildings near the hospital.",
+      "forms": [
+       "strike",
+       "strikes"
+      ]
+     },
+     {
+      "w": "charity",
+      "pos": "noun",
+      "def": "an organisation that helps people without making money",
+      "ex": "The charity provided food and medicine to families.",
+      "forms": [
+       "charity",
+       "charity's"
+      ]
+     },
+     {
+      "w": "security guard",
+      "pos": "noun",
+      "def": "a person whose job is to watch over and protect a place",
+      "ex": "The security guard stood at the entrance every morning.",
+      "forms": [
+       "security guards"
+      ]
+     },
+     {
+      "w": "logo",
+      "pos": "noun",
+      "def": "a symbol or design that represents an organisation",
+      "ex": "The ambulance had a large logo on its roof.",
+      "forms": [
+       "logo",
+       "logos"
+      ]
+     },
+     {
+      "w": "ceasefire",
+      "pos": "noun",
+      "def": "an agreement to stop fighting for a period of time",
+      "ex": "Both sides agreed to a ceasefire after weeks of war.",
+      "forms": [
+       "ceasefire"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "humanitarian",
+      "pos": "adjective",
+      "def": "relating to efforts to help people in difficult or dangerous situations",
+      "ex": "The convoy was carrying humanitarian supplies to the camp.",
+      "forms": [
+       "humanitarian"
+      ]
+     },
+     {
+      "w": "embed",
+      "pos": "verb",
+      "def": "to place something or someone inside something else, often in a hidden way",
+      "ex": "The report accused fighters of embedding themselves among civilians.",
+      "forms": [
+       "embedding",
+       "embedded"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a place needs to function, such as roads, water and hospitals",
+      "ex": "Years of bombing had destroyed much of the country's infrastructure.",
+      "forms": [
+       "infrastructure",
+       "medical infrastructure"
+      ]
+     },
+     {
+      "w": "protocol",
+      "pos": "noun",
+      "def": "an official set of rules for how something should be done",
+      "ex": "Aid workers follow a strict protocol when entering conflict zones.",
+      "forms": [
+       "protocol"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "affecting an entire system rather than just one part of it",
+      "ex": "Investigators found systemic failures in the way the camps were managed.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "contested",
+      "pos": "adjective",
+      "def": "strongly disagreed about or disputed by different sides",
+      "ex": "The events of that night remain deeply contested.",
+      "forms": [
+       "deeply contested"
+      ]
+     },
+     {
+      "w": "affiliation",
+      "pos": "noun",
+      "def": "a connection or membership with a group or organisation",
+      "ex": "He denied any affiliation with the armed group.",
+      "forms": [
+       "affiliation",
+       "armed affiliation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the strike happen, and who ran the clinic that was hit?",
+     "Do aid organisations in your country have protection when they work in dangerous areas?",
+     "Do you think it is ever right to attack a building that is marked as belonging to a medical charity?"
+    ],
+    "high": [
+     "Why might the Israeli military's statement about the two men actually make MSF's condemnation stronger, rather than weaker?",
+     "Have you ever had to decide who to believe when two official sources gave completely opposite accounts of the same event?",
+     "If a government claims that aid workers at a marked facility were actually combatants, what standard of proof should be required before anyone accepts that claim?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow news about international conflicts, or do you prefer to avoid it?",
+     "Have you ever donated to a charity or volunteered to help people in need?",
+     "How do you usually find out about important events happening in the world?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly that something happening in the world was unfair or wrong.",
+     "points": [
+      "What the situation was and how you found out about it",
+      "When this happened and how long it stayed in your mind",
+      "Who you talked to about it, if anyone"
+     ],
+     "explain": "and explain why it affected you so strongly."
+    },
+    "p3": [
+     "Why do you think some people choose to work for aid organisations in dangerous places?",
+     "Do you think international organisations like the United Nations can do enough to protect aid workers? Why or why not?",
+     "Some people argue that in a war, the rules about protecting hospitals and clinics are impossible to enforce. Do you agree?",
+     "To what extent do you think ordinary citizens in one country should feel responsible for the actions their government takes in another country?"
+    ]
+   }
+  },
+  {
+   "id": "taiwan-taipei-election",
+   "order": 8,
+   "place": "Taipei, Taiwan",
+   "country": "Taiwan",
+   "region": "eastasia",
+   "lat": 25.033,
+   "lon": 121.5654,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Taiwan's main opposition party keeps control of Taipei",
+    "high": "KMT holds Taipei as local elections signal troubled road to 2028"
+   },
+   "teaser": {
+    "low": "The KMT won the Taipei mayor race, but lost ground in other cities.",
+    "high": "A narrowed majority and losses elsewhere leave Taiwan's opposition facing internal pressure before the 2028 presidential race."
+   },
+   "why": "Whether local election results should be read as a signal of what voters want from a future president — and what role Beijing's pressure plays in shaping those choices.",
+   "exam": "To what extent should local election results be treated as a reliable guide to a country's national political mood?",
+   "hook": {
+    "low": "Does winning an election by a smaller margin still count as a real win?",
+    "high": "When a party wins but with far fewer votes than before, does that result say more about its weaknesses than its strengths?"
+   },
+   "text": {
+    "a2": "Taiwan held local elections on Saturday. The KMT party kept control of Taipei, the capital. Their candidate, Chiang Wan-an, won nearly 54% of the vote. He beat Puma Shen from the ruling DPP party. Shen is a former activist who Beijing had called a danger to stability.\n\nThe KMT lost in some other cities that it usually wins. Chiang won, but got fewer votes than four years ago. These results do not change Taiwan's government, but they give clues about which parties are strong before the next presidential election in 2028.",
+    "b1": "Taiwan held important local elections on Saturday. In Taipei, Chiang Wan-an of the KMT won re-election as mayor with nearly 54% of the vote. He defeated Puma Shen of the DPP, a former civil defence activist whom Beijing had labelled a threat to stability in the region.\n\nThe KMT favours closer relations with China, while the DPP supports a distinct Taiwanese identity and is seen by Beijing as separatist. Although these were local elections focused on issues like housing and transport, analysts see them as a measure of support before the 2028 presidential election. The KMT's win in Taipei was overshadowed by losses in cities it had long held, including Taichung. Chiang also won with a much smaller majority than four years ago, raising questions about the KMT's strength going forward.",
+    "b2": "Taiwan's main opposition party, the KMT, held on to the Taipei mayoralty on Saturday as Chiang Wan-an won re-election with nearly 54% of the vote. His opponent, DPP candidate Puma Shen, had run an energetic campaign built on social media and focused on local concerns such as housing costs and public transport. Beijing had called Shen \"a danger to stability\" before the vote, and he faced AI-generated deepfake videos designed to damage his reputation and that of the DPP's president.\n\nDespite winning Taipei, the KMT's overall picture was difficult. The party lost Taichung, a city it had held for years, and Chiang's majority fell sharply from over 67% four years ago to under 54%. These local results carry national significance: analysts see them as an early signal of party strength ahead of the 2028 presidential election. The KMT's losses are likely to sharpen internal divisions, while the DPP's President Lai Ching-te, expected to seek a second term, may find his re-election campaign harder after his party failed to take Taipei.",
+    "c1": "Saturday's local elections in Taiwan produced a result that left almost every side with something to regret. The KMT's Chiang Wan-an held Taipei with nearly 54% of the vote, defeating DPP candidate Puma Shen, whose campaign had attracted unusual attention for its social-media-driven focus on everyday issues. Beijing, which had labelled Shen a threat to regional stability, avoided what one analyst called its \"worst nightmare.\" Yet the KMT's relief was qualified: Chiang's majority had collapsed from more than 67% four years earlier, and the party lost Taichung, a city long considered a stronghold.\n\nThe elections were local in name but national in consequence. Analysts treat such results as a gauge of momentum before the 2028 presidential contest. The KMT's mixed performance is likely to inflame internal rivalries, particularly around Taichung's outgoing mayor, whose failure to secure a successor damages her presidential prospects. For the DPP's President Lai Ching-te, widely expected to seek a second term, the failure to take Taipei \"takes the wind out of his re-election sails,\" according to one academic. Complicating the picture further, the DPP campaign was targeted by AI deepfakes, suggesting that manufactured disinformation is now a live feature of Taiwanese electoral politics. Beijing, for its part, stated that no election result could halt what it described as the inevitable reunification of Taiwan with the mainland."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "opposition",
+      "pos": "noun",
+      "def": "a political party that is not in government",
+      "ex": "The opposition party won three seats in the local elections.",
+      "forms": [
+       "opposition"
+      ]
+     },
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "an event where people vote to choose a leader or government",
+      "ex": "The city election was held on a Saturday.",
+      "forms": [
+       "elections",
+       "election"
+      ]
+     },
+     {
+      "w": "candidate",
+      "pos": "noun",
+      "def": "a person who is trying to win a vote",
+      "ex": "The DPP candidate gave a speech about housing.",
+      "forms": [
+       "candidate"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total votes",
+      "ex": "She won by a large majority.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "ruling",
+      "pos": "adjective",
+      "def": "currently in power or in government",
+      "ex": "The ruling party lost several seats.",
+      "forms": [
+       "ruling"
+      ]
+     },
+     {
+      "w": "stronghold",
+      "pos": "noun",
+      "def": "a place where a party has strong support and usually wins",
+      "ex": "The KMT lost a city that had been a stronghold for years.",
+      "forms": [
+       "strongholds",
+       "stronghold"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "deepfake",
+      "pos": "noun",
+      "def": "a video or image made by a computer to falsely show someone doing something",
+      "ex": "A deepfake appeared to show the politician saying things he never said.",
+      "forms": [
+       "deepfakes",
+       "deepfake"
+      ]
+     },
+     {
+      "w": "separatist",
+      "pos": "noun",
+      "def": "someone who wants a region to become independent from the country it belongs to",
+      "ex": "Beijing describes the party as separatist because it resists reunification.",
+      "forms": [
+       "separatists",
+       "separatist"
+      ]
+     },
+     {
+      "w": "encircle",
+      "pos": "verb",
+      "def": "to surround something completely, often as a show of military force",
+      "ex": "Warships encircled the island during the exercises.",
+      "forms": [
+       "encircles"
+      ]
+     },
+     {
+      "w": "recalibrate",
+      "pos": "verb",
+      "def": "to adjust an approach or strategy in response to new information",
+      "ex": "After losing, the party had to recalibrate its message.",
+      "forms": [
+       "recalibrate"
+      ]
+     },
+     {
+      "w": "disinformation",
+      "pos": "noun",
+      "def": "false information spread deliberately to deceive people",
+      "ex": "The campaign was damaged by organised disinformation on social media.",
+      "forms": [
+       "disinformation"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "growing support or energy that makes something more likely to succeed",
+      "ex": "The party had real momentum after winning three by-elections.",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "inflame",
+      "pos": "verb",
+      "def": "to make a situation or disagreement much worse",
+      "ex": "The result is likely to inflame tensions within the party.",
+      "forms": [
+       "inflame"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which party won the Taipei mayor race, and what percentage of the vote did they get?",
+     "In your country, do people pay close attention to local elections, or do most people only care about national ones?",
+     "Do you think it matters who runs a city, or is the national government more important?"
+    ],
+    "high": [
+     "What does Chiang's reduced majority suggest about the KMT's position, even though he won?",
+     "Have you ever changed your opinion about a politician or a party because of something you saw online — and later wondered if it was real?",
+     "Is it fair to judge a national leader's future prospects based on the results of local elections? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in politics in your country, or do you find it difficult to follow?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think young people in your country pay attention to political issues? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe an occasion when you had to make a difficult choice between two options.",
+     "points": [
+      "What the two options were and what made the decision hard",
+      "When this happened and how much time you had to decide",
+      "Who, if anyone, helped you think it through"
+     ],
+     "explain": "and explain how you felt after you had made your choice."
+    },
+    "p3": [
+     "Why do you think local elections, such as for a mayor, are important even if they seem small?",
+     "Do you think social media has made it easier or harder for voters to find out the truth about candidates?",
+     "Some people say that when a foreign country tries to influence an election, it is a form of attack. How far do you agree?",
+     "To what extent should a government's foreign policy be shaped by what ordinary voters want, rather than by what experts advise?"
+    ]
+   }
+  },
+  {
+   "id": "russia-nuclear-submarine",
+   "order": 9,
+   "place": "Severodvinsk, Russia",
+   "country": "Russia",
+   "region": "europe",
+   "lat": 64.5635,
+   "lon": 39.8302,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Russia adds a new nuclear submarine to its navy",
+    "high": "Putin commissions new nuclear submarine as Russia expands its fleet"
+   },
+   "teaser": {
+    "low": "Russia's president joined a ceremony to welcome a powerful new submarine.",
+    "high": "The Perm joins Russia's fleet as Putin promises five more nuclear submarines by 2030."
+   },
+   "why": "Whether expanding nuclear forces makes the world safer or more dangerous is something people strongly disagree about.",
+   "exam": "To what extent does a country's ability to strike back against an attack make war less or more likely?",
+   "hook": {
+    "low": "Does a strong military make a country safer?",
+    "high": "Does building more nuclear weapons make countries safer, or does it increase the risk of war?"
+   },
+   "text": {
+    "a2": "Russia has a new nuclear-powered submarine called the Perm. Last Friday, President Putin attended a ceremony at a shipyard in the city of Severodvinsk, where the navy officially received the vessel. Putin said Russia is one of only a few countries that can build submarines this powerful.\n\nThe Perm can travel anywhere in the world's oceans and carry cruise missiles. Putin said five more submarines will join the navy before 2030. Three of them will be the same type as the Perm.",
+    "b1": "Russia has officially added a powerful new nuclear-powered submarine to its navy. President Putin attended a flag-raising ceremony at a shipyard in Severodvinsk last Friday, marking the moment the vessel — called the Perm — was handed over to the military. Putin said Russia is one of a small number of countries able to build submarines of this kind.\n\nThe Perm is the fifth submarine of its class to enter service in six years. It can operate anywhere in the world's oceans and carry cruise missiles. Putin announced that five more submarines will be delivered to the navy by 2030, three of which will be the same class as the Perm.",
+    "b2": "Russia has taken delivery of a new nuclear-powered submarine called the Perm. President Putin attended the flag-raising ceremony at a shipyard in the northern city of Severodvinsk last Friday, an event that formally transferred the vessel to the Russian navy. Putin used the occasion to remind the world that only a handful of countries are capable of building submarines this powerful.\n\nNuclear submarines are considered a vital part of Russia's nuclear deterrent. Because they can move silently and stay hidden underwater, they can survive an enemy attack and still strike back — something military strategists call a second-strike capability. The Perm, which belongs to the Yasen-M class, is the fifth such submarine to join the fleet in six years. Putin announced that five more missile-carrying submarines will be delivered by 2030, three of them from the same class.",
+    "c1": "Russia formally commissioned a new nuclear-powered submarine last Friday when President Putin attended a flag-raising ceremony at the Sevmash shipyard in Severodvinsk. The vessel, called the Perm, is the fifth Yasen-M class submarine to enter service in six years, and Putin took the opportunity to assert that Russia remains among the very few nations capable of producing weapons of this scale and reach.\n\nThe strategic logic behind nuclear submarines is specific: unlike missiles in fixed silos, submarines at sea are extremely difficult to locate and destroy in a first strike, which means they preserve the ability to retaliate even after an attack. This guaranteed retaliation is meant to discourage any country from striking first. Critics, however, argue that expanding these forces raises tensions rather than lowering them, and that each new vessel makes arms-control negotiations harder. Putin announced that five more submarines — including three further Yasen-M class vessels, capable of carrying cruise missiles to any part of the world's oceans — will be delivered to the navy by 2030."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "submarine",
+      "pos": "noun",
+      "def": "a ship that travels underwater",
+      "ex": "The navy launched a new submarine last year.",
+      "forms": [
+       "submarine"
+      ]
+     },
+     {
+      "w": "ceremony",
+      "pos": "noun",
+      "def": "a formal public event to mark something important",
+      "ex": "The ceremony took place at the shipyard.",
+      "forms": [
+       "ceremony"
+      ]
+     },
+     {
+      "w": "navy",
+      "pos": "noun",
+      "def": "the part of a country's military that operates at sea",
+      "ex": "The vessel was handed over to the navy.",
+      "forms": [
+       "navy"
+      ]
+     },
+     {
+      "w": "nuclear",
+      "pos": "adjective",
+      "def": "relating to the energy stored in an atom, used in weapons or power",
+      "ex": "The submarine is nuclear-powered.",
+      "forms": [
+       "nuclear"
+      ]
+     },
+     {
+      "w": "vessel",
+      "pos": "noun",
+      "def": "a large ship",
+      "ex": "The vessel can travel anywhere in the world's oceans.",
+      "forms": [
+       "vessel"
+      ]
+     },
+     {
+      "w": "missile",
+      "pos": "noun",
+      "def": "a weapon that flies through the air and explodes at its target",
+      "ex": "The submarine can carry cruise missiles.",
+      "forms": [
+       "missiles"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "commission",
+      "pos": "verb",
+      "def": "to officially bring something into active service",
+      "ex": "The navy commissioned the new submarine on Friday.",
+      "forms": [
+       "commissioned"
+      ]
+     },
+     {
+      "w": "deterrent",
+      "pos": "noun",
+      "def": "something that discourages an attack by making the cost too high",
+      "ex": "Nuclear submarines are a key part of the country's deterrent.",
+      "forms": [
+       "deterrent"
+      ]
+     },
+     {
+      "w": "retaliate",
+      "pos": "verb",
+      "def": "to strike back after being attacked",
+      "ex": "The submarine's role is to retaliate if the country is hit first.",
+      "forms": [
+       "retaliation",
+       "retaliatory"
+      ]
+     },
+     {
+      "w": "capability",
+      "pos": "noun",
+      "def": "the power or ability to do something",
+      "ex": "The vessel gives the navy a long-range strike capability.",
+      "forms": [
+       "capability"
+      ]
+     },
+     {
+      "w": "strategist",
+      "pos": "noun",
+      "def": "someone who plans military or political moves at a high level",
+      "ex": "Military strategists value submarines for their ability to stay hidden.",
+      "forms": [
+       "strategists"
+      ]
+     },
+     {
+      "w": "arms control",
+      "pos": "noun phrase",
+      "def": "international agreements that limit the number or type of weapons countries can hold",
+      "ex": "Each new vessel makes arms-control negotiations harder.",
+      "forms": [
+       "arms-control"
+      ]
+     },
+     {
+      "w": "assert",
+      "pos": "verb",
+      "def": "to state something strongly and with confidence",
+      "ex": "Putin asserted that Russia is one of few countries able to build such weapons.",
+      "forms": [
+       "assert",
+       "asserted"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the name of Russia's new submarine, and where was the ceremony held?",
+     "Does your country ever hold public ceremonies for military events? How do people in your country feel about them?",
+     "Do you think countries should tell the world about their new weapons, or keep them secret?"
+    ],
+    "high": [
+     "Why are nuclear submarines considered a more reliable deterrent than land-based missiles?",
+     "Has your country ever been involved in a debate about weapons, military spending, or national security? What was the argument?",
+     "Some people say that building more nuclear weapons prevents war; others say it makes war more likely. Which view do you find more convincing, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Putin flags off Russia's new nuclear-powered submarine; says five more to join fleet by 2030",
+     "url": "https://www.hindustantimes.com/world-news/putin-flags-off-russias-new-nuclear-powered-submarine-says-five-more-to-join-fleet-by-2030-101795819444639.html",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Putin unveils Russia's newest nuclear-powered submarine",
+     "url": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in stories about military technology, or do you find them hard to understand?",
+     "Do you think countries need large armies and navies to feel safe? Why or why not?",
+     "Have you ever visited a museum or exhibition about history or military history?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something surprising or impressive about science or technology.",
+     "points": [
+      "What you learned and where you came across it",
+      "When this was and how much you already knew about the subject",
+      "Who introduced you to it or who you shared it with"
+     ],
+     "explain": "and explain why it left such a strong impression on you."
+    },
+    "p3": [
+     "Why do you think governments spend such large amounts of money on defence even when their people have other urgent needs?",
+     "Do you think knowing that a country has powerful weapons makes other countries behave more carefully, or does it just increase tension?",
+     "Some people argue that international agreements to limit weapons are pointless because countries simply break the rules. How far do you agree?",
+     "To what extent do you think the relationship between two powerful countries can ever be truly equal when one of them has much greater military strength?"
+    ]
+   }
+  },
+  {
+   "id": "eu-budget-summit",
+   "order": 10,
+   "place": "Brussels, Belgium",
+   "country": "Belgium",
+   "region": "europe",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "EU countries cannot agree on the next big budget",
+    "high": "EU summit collapses as member states clash over budget and Ukraine funding"
+   },
+   "teaser": {
+    "low": "A special meeting in Brussels ended with no deal on how the EU will spend money from 2027.",
+    "high": "Deep divisions over cuts, cohesion funds and Ukraine aid left EU leaders unable to reach any agreement."
+   },
+   "why": "Whether richer EU countries should be able to force poorer ones to fund Ukraine as a condition of receiving EU money.",
+   "exam": "To what extent should a country's willingness to fund a foreign war influence how much it receives from a shared international budget?",
+   "hook": {
+    "low": "Should rich countries decide how poorer countries spend shared money?",
+    "high": "Is it fair to link financial support for a war to a country's share of a shared budget?"
+   },
+   "text": {
+    "a2": "EU leaders met in Brussels to talk about the bloc's next big budget, which will cover the years 2027 to 2034. But they could not agree, and the meeting ended with no deal.\n\nSome countries want to cut spending. Others, especially in the south and east of Europe, depend on EU money and do not want cuts. There is also a disagreement about whether the budget should include money to help Ukraine. A final vote is planned for December.",
+    "b1": "EU leaders held a special summit in Brussels to discuss the bloc's next seven-year budget, covering 2027 to 2034. The meeting ended without agreement. The EU Council's president had suggested cutting around 44 billion euros more from an earlier proposal, but this made many countries angry.\n\nCountries in southern and eastern Europe receive more from the EU than they pay in, so they strongly opposed the cuts. There was also a serious disagreement about linking Ukraine aid to the budget. Hungary, Slovakia and Czechia said they could not accept this. A final vote is set for December, but a deal before Christmas now looks unlikely.",
+    "b2": "A special EU summit in Brussels ended without agreement on the bloc's next seven-year budget, which is due to run from 2027 to 2034. The EU Council president proposed cutting an additional 44 billion euros from an already reduced figure, in an attempt to satisfy countries that want lower spending. But this drew sharp criticism from eastern and southern member states, which rely heavily on EU funds for agriculture and regional development.\n\nA further point of conflict was Germany's push to link Ukraine funding directly to the new budget. Hungary, Slovakia and Czechia all rejected this, as did Bulgaria. The EU's budget commissioner warned that cutting the central budget would not save governments money — they would simply have to spend the same amounts themselves. A decisive vote is scheduled for December 17 to 18, though several leaders said a deal by Christmas was looking very unlikely.",
+    "c1": "A special EU summit in Brussels broke down without agreement on the bloc's next multi-year budget, covering 2027 to 2034. The EU Council president's latest compromise — cutting a further 44 billion euros from a draft already 160 billion below the Commission's original proposal — failed to bridge the gap between member states with sharply opposing interests. Net beneficiary countries in the south and east resisted what they saw as an attack on cohesion and agricultural funding, while frugal northern states continued to push for a leaner budget. The EU's budget commissioner added his own warning, arguing that cuts at the EU level would not translate into genuine savings: governments would still need to invest in defence and competitiveness, but would lose the efficiency of pooling resources.\n\nThe deepest fault line, however, concerned Ukraine. Germany's chancellor insisted that all member states should contribute to a proposed 45-billion-euro loan for Kyiv, and threatened a veto if they did not align. Hungary, Slovakia and Czechia, which had previously secured opt-outs, refused. For Ukraine, a stable and predictable funding mechanism is essential as the war enters its sixth year. But embedding that support in the EU budget remains politically toxic in several capitals already struggling to balance defence commitments against domestic social spending. With positions described as \"completely opposing,\" a deal before Christmas appeared remote."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "budget",
+      "pos": "noun",
+      "def": "a plan for how money will be spent",
+      "ex": "The government published its new budget last week.",
+      "forms": [
+       "budget"
+      ]
+     },
+     {
+      "w": "agree",
+      "pos": "verb",
+      "def": "to have the same opinion as someone else",
+      "ex": "The two sides finally agreed on a price.",
+      "forms": [
+       "agree",
+       "agreed",
+       "agreement"
+      ]
+     },
+     {
+      "w": "summit",
+      "pos": "noun",
+      "def": "an important meeting between leaders",
+      "ex": "World leaders met at a summit in Paris.",
+      "forms": [
+       "summit"
+      ]
+     },
+     {
+      "w": "cut",
+      "pos": "noun",
+      "def": "a reduction in the amount of money spent",
+      "ex": "The school faced big cuts to its funding.",
+      "forms": [
+       "cuts"
+      ]
+     },
+     {
+      "w": "fund",
+      "pos": "verb",
+      "def": "to provide money for something",
+      "ex": "The project was funded by the city council.",
+      "forms": [
+       "funded",
+       "funding"
+      ]
+     },
+     {
+      "w": "deal",
+      "pos": "noun",
+      "def": "an agreement reached between two sides",
+      "ex": "They hoped to reach a deal before the deadline.",
+      "forms": [
+       "deal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "net beneficiary",
+      "pos": "noun phrase",
+      "def": "a country or person that receives more than it pays in",
+      "ex": "Poland has long been a net beneficiary of EU regional funds.",
+      "forms": [
+       "net beneficiaries"
+      ]
+     },
+     {
+      "w": "cohesion",
+      "pos": "noun",
+      "def": "the policy of reducing economic differences between EU regions",
+      "ex": "Cohesion funding has helped build roads in poorer member states.",
+      "forms": [
+       "cohesion"
+      ]
+     },
+     {
+      "w": "opt-out",
+      "pos": "noun",
+      "def": "an official agreement to be excluded from a particular rule or commitment",
+      "ex": "Several countries had secured an opt-out from the new defence clause.",
+      "forms": [
+       "opt-outs"
+      ]
+     },
+     {
+      "w": "veto",
+      "pos": "noun",
+      "def": "the power to block a decision unilaterally",
+      "ex": "Any member state can use its veto to stop a budget from passing.",
+      "forms": [
+       "veto"
+      ]
+     },
+     {
+      "w": "contentious",
+      "pos": "adjective",
+      "def": "causing strong disagreement",
+      "ex": "The question of migration remained highly contentious across the bloc.",
+      "forms": [
+       "contentious"
+      ]
+     },
+     {
+      "w": "fault line",
+      "pos": "noun",
+      "def": "a deep and serious division between groups",
+      "ex": "The debate exposed a fault line between northern and southern economies.",
+      "forms": [
+       "fault line"
+      ]
+     },
+     {
+      "w": "predictable",
+      "pos": "adjective",
+      "def": "happening in a way that can be planned for and relied on",
+      "ex": "Investors need a predictable legal framework before they will commit money.",
+      "forms": [
+       "predictable"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the meeting in Brussels end without a deal?",
+     "Does your country receive money from an international organisation, or does it pay more in than it gets back?",
+     "Is it fair for bigger, richer countries to have more power over how shared money is spent?"
+    ],
+    "high": [
+     "What does the budget commissioner's warning suggest about the real purpose behind the proposed cuts?",
+     "Has your country ever been in a situation where it had to choose between international commitments and domestic spending pressures?",
+     "Should a country's position on a foreign war ever be a condition for receiving shared funds from an alliance or bloc?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Balkan Insight",
+     "headline": "Democracy Digest: V4 Remain Critical of Budget as EU Summit Ends Without Deal",
+     "url": "https://balkaninsight.com/2026/11/27/democracy-digest-v4-remain-critical-of-budget-as-eu-summit-ends-without-deal/rd/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is easy or difficult for people from different countries to cooperate and agree on things?",
+     "Have you ever had to compromise with someone and give up something you wanted? How did it feel?",
+     "Do you follow news about other countries' economies, or is it mainly your own country's economy that interests you?"
+    ],
+    "p2": {
+     "task": "Describe a time when a group you were part of could not reach an agreement.",
+     "points": [
+      "What the group was and what the disagreement was about",
+      "When this happened and how long the disagreement lasted",
+      "Who the main people involved were and what position each of them took"
+     ],
+     "explain": "and explain what eventually happened and how you felt about the outcome."
+    },
+    "p3": [
+     "Why do you think it is often so difficult for governments to agree on how to share money or resources?",
+     "Do you think richer countries have a duty to help poorer countries, even when their own people are struggling? Why or why not?",
+     "Some people say that when a group of countries works together as a bloc, smaller nations always end up doing what the bigger ones want. How far do you agree?",
+     "To what extent do you think economic pressure is an acceptable tool for encouraging countries to support a particular foreign policy?"
+    ]
+   }
+  },
+  {
+   "id": "macys-parade-100years",
+   "order": 11,
+   "place": "New York City, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7549,
+   "lon": -73.984,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "New York's famous parade finally happens — two days late",
+    "high": "Macy's centenary parade survives storm, postponement and a million-dollar fundraising race"
+   },
+   "teaser": {
+    "low": "A big storm stopped the parade on Thursday, so it happened on Saturday instead.",
+    "high": "Gale-force winds forced the first postponement in a century — then donors raised over a million dollars to keep student bands in the city."
+   },
+   "why": "Who should pay when a public event is postponed at short notice — the organisers, the city, or ordinary donors?",
+   "exam": "To what extent should large commercial events be responsible for the financial losses suffered by participants when plans change at short notice?",
+   "hook": {
+    "low": "Have you ever had important plans ruined by bad weather?",
+    "high": "When bad weather forces an event to be cancelled, who do you think should cover the costs for those who travelled to take part?"
+   },
+   "text": {
+    "a2": "The Macy's Thanksgiving Day Parade is a very famous event in New York City. It happens every year and has giant balloons, marching bands, and celebrities. This year was the 100th parade. But strong winds made it too dangerous on Thursday, so the city moved it to Saturday. It was the first time in history the parade was ever postponed because of the weather.\n\nOn Saturday, the parade went ahead without any problems. Hundreds of student musicians took part. Many of them needed extra money to stay in New York for two more days. People all over the country donated more than one million dollars to help the students. Some airlines also added extra flights to help the bands get home.",
+    "b1": "The Macy's Thanksgiving Day Parade has taken place in New York City every year since 1924, except during the Second World War. This year marked the 100th time it was held. Less than 24 hours before the event was due to start, the mayor announced it would be postponed because of dangerously strong winds. It was the first postponement for weather in the parade's history.\n\nThe parade went ahead on Saturday without any trouble, with giant balloons, marching bands, and well-known performers. However, the two-day delay created a serious financial problem for student musicians who had already travelled to the city. Hotels, meals, and transport for hundreds of extra days cost enormous amounts of money. Within 48 hours, donors gave more than a million dollars to help the bands stay. Some airlines added extra flights so that performers could get home after Saturday's event.",
+    "b2": "The Macy's Thanksgiving Day Parade has been held in New York City since 1924. It was cancelled for three years during the Second World War, which is why 2026 marked only the 100th time it took place. This year the event faced another kind of disruption: less than 24 hours before the Thursday start, the mayor and Macy's decided to postpone it after forecasts warned of gale-force winds strong enough to endanger both the giant balloons and the crowds watching them. It was the first weather postponement in the parade's century-long history.\n\nThe parade went ahead on Saturday without incident, featuring a record 100 inflatables and performances by well-known musicians. But the two-day delay left student marching bands in a desperate situation. Many had hundreds of members who now needed extra nights in hotels, meals, and transport in one of the world's most expensive cities. The University of Illinois band needed $175,000 and raised more than $350,000 within a day. One Texas high school band collected around $350,000. In total, four bands raised $1.2 million between them. Several airlines also rescheduled flights to help performers get home, and the average individual donation was just $65 — most of the money came from ordinary people giving small amounts.",
+    "c1": "The Macy's Thanksgiving Day Parade, running since 1924, was postponed for the first time in its history this year — not cancelled, as it was during three consecutive years of the Second World War, but simply moved two days forward because of a powerful storm system that sent gale-force winds through New York on Thanksgiving Thursday. The mayor, the NYPD, and Macy's cited the safety of both the giant balloons and the spectators lining the streets. The parade ultimately went ahead on Saturday without difficulty, drawing the kind of crowd — roughly 3.5 million in person last year — that makes it one of the largest public events in the United States.\n\nThe more revealing story was what happened behind the scenes. Hundreds of student musicians, many from schools and universities that had saved for months to attend, suddenly faced two extra days of hotel bills, meals, and transport costs in one of the most expensive cities in the world. Seven bands withdrew entirely because they could not reorganise at short notice. Those that stayed launched emergency fundraising appeals, and the public response was striking: within roughly 48 hours, donors had contributed well over a million dollars collectively, with individual gifts averaging just $65. Airlines added flights and waived fees. The episode raised a question the parade's organisers have not publicly answered: when a commercially powerful institution postpones an event at short notice for reasons outside anyone's control, is it reasonable to leave the financial burden entirely to volunteers, students, and strangers on the internet?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "postpone",
+      "pos": "verb",
+      "def": "to move an event to a later time",
+      "ex": "The match was postponed because of heavy rain.",
+      "forms": [
+       "postponed"
+      ]
+     },
+     {
+      "w": "balloon",
+      "pos": "noun",
+      "def": "a large bag filled with air or gas that floats",
+      "ex": "The giant balloon floated above the crowd.",
+      "forms": [
+       "balloons",
+       "balloon"
+      ]
+     },
+     {
+      "w": "parade",
+      "pos": "noun",
+      "def": "a line of people walking through a street as a celebration",
+      "ex": "Thousands of people watched the parade.",
+      "forms": [
+       "parade"
+      ]
+     },
+     {
+      "w": "donate",
+      "pos": "verb",
+      "def": "to give money to help someone",
+      "ex": "People donated money to help the students.",
+      "forms": [
+       "donated",
+       "donors"
+      ]
+     },
+     {
+      "w": "musician",
+      "pos": "noun",
+      "def": "a person who plays music",
+      "ex": "The young musicians had practised for months.",
+      "forms": [
+       "musicians"
+      ]
+     },
+     {
+      "w": "delay",
+      "pos": "noun",
+      "def": "a situation where something happens later than planned",
+      "ex": "The delay caused serious problems for the bands.",
+      "forms": [
+       "delay",
+       "two-day delay"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "postponement",
+      "pos": "noun",
+      "def": "the act of moving something to a later date",
+      "ex": "The postponement disrupted months of planning.",
+      "forms": [
+       "postponement"
+      ]
+     },
+     {
+      "w": "gale-force",
+      "pos": "adjective",
+      "def": "describing wind that is dangerously strong",
+      "ex": "Gale-force winds made it unsafe to fly the balloons.",
+      "forms": [
+       "gale-force winds"
+      ]
+     },
+     {
+      "w": "disruption",
+      "pos": "noun",
+      "def": "a situation that stops something from continuing normally",
+      "ex": "The storm caused major disruption to travel across the region.",
+      "forms": [
+       "disruption"
+      ]
+     },
+     {
+      "w": "fundraising",
+      "pos": "noun",
+      "def": "the activity of collecting money from many people for a cause",
+      "ex": "The band's fundraising appeal raised twice its target.",
+      "forms": [
+       "fundraising"
+      ]
+     },
+     {
+      "w": "waive",
+      "pos": "verb",
+      "def": "to decide not to apply a rule or charge in a particular case",
+      "ex": "The airline agreed to waive the rebooking fees.",
+      "forms": [
+       "waived"
+      ]
+     },
+     {
+      "w": "collectively",
+      "pos": "adverb",
+      "def": "as a group, all together",
+      "ex": "The bands collectively raised more than a million dollars.",
+      "forms": [
+       "collectively"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an event, especially an unexpected or unpleasant one",
+      "ex": "The parade passed without incident.",
+      "forms": [
+       "incident"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the parade not happen on Thursday this year?",
+     "Have you ever been to a large outdoor event? What was it like?",
+     "Do you think it was the right decision to postpone the parade? Why?"
+    ],
+    "high": [
+     "What does the speed of the fundraising suggest about how much people value the parade and its participants?",
+     "Have you ever donated money at short notice to help people you did not know? What made you decide to give?",
+     "Is it fair that student musicians, rather than the parade's organisers, had to find the money to cover the extra costs?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "NPR",
+     "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Does your country have any traditional public celebrations or parades that people look forward to each year?",
+     "Have you ever attended a large public event such as a parade, festival or outdoor concert?",
+     "Do you think it is important for communities to have shared celebrations and traditions? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when an event or plan you were excited about was delayed or cancelled unexpectedly.",
+     "points": [
+      "What the event was and why you had been looking forward to it",
+      "When the cancellation or delay happened and how much notice you were given",
+      "Who else was affected and how they reacted"
+     ],
+     "explain": "and explain how you felt and what you did in response."
+    },
+    "p3": [
+     "Why do you think large public events like parades and festivals remain so popular in the age of television and the internet?",
+     "Do you think the cost of organising very large public events is ever too high, given the other needs a city has?",
+     "Some people argue that public events bring communities together in a way that nothing else can. How far do you agree?",
+     "To what extent do you think governments and businesses should share responsibility when a public event causes unexpected problems for ordinary people?"
+    ]
+   }
+  },
+  {
+   "id": "spain-housing-crisis",
+   "order": 12,
+   "place": "Valencia, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 39.4699,
+   "lon": -0.3763,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "Young people in Spain cannot afford to rent a home",
+    "high": "Spain's housing crisis forces young couples to live apart"
+   },
+   "teaser": {
+    "low": "Rents are so high that young people in Spain cannot afford their own place.",
+    "high": "Soaring rents across Spain are keeping young couples separated and pushing housing to the top of the political agenda."
+   },
+   "why": "Who is responsible for a housing crisis — the government, landlords, or the market — and what, if anything, should be done about it?",
+   "exam": "To what extent should governments intervene in private housing markets to protect young people from rising rents?",
+   "hook": {
+    "low": "Could you afford to rent a flat on your own salary?",
+    "high": "At what point does a housing market become a social problem that governments are obliged to fix?"
+   },
+   "text": {
+    "a2": "In Spain, rents are very high and many young people cannot afford a home. Millions of people have gone to the streets to protest about this. Housing has been the most important issue before Spain's recent general election.\n\nOne young couple from Valencia have had to live separately because they cannot pay the rent together. Opinion polls before the election suggested the conservative People's Party would win the most votes, ending eight years of Socialist government. Many young people want politicians to do something about the cost of housing.",
+    "b1": "Housing costs have become the biggest political issue in Spain, with millions of people taking part in protests across the country in recent weeks. Many young people say it is impossible to afford a home, even when they are working.\n\nThe problem is especially clear in Valencia, where a young couple have been forced to live in separate places because local rents are too high for them to share a home. Before the general election, opinion polls showed the conservative People's Party was likely to win, which would end eight years under Socialist prime minister Pedro Sánchez. Young voters hoped the election would bring real change on housing.",
+    "b2": "Across Spain, the cost of renting has reached a point where many young people say they simply cannot manage. In recent weeks, millions of people have joined protests, making housing the dominant issue going into Spain's general election. The scale of public anger reflects how widespread the problem has become.\n\nIn Valencia, the situation is personal as well as political. A young couple there have been living apart because they cannot cover the rent on a shared home in their city. Final opinion polls before the vote suggested the conservative People's Party would take the most seats, ending eight years of Socialist rule under Pedro Sánchez and potentially bringing the right-wing Vox party into national government for the first time. For young people already struggling, the direction of the next government matters enormously.",
+    "c1": "Spain's housing crisis has moved from background concern to the central fault line of national politics. In the weeks before the general election, millions of people took to the streets in protest, united by the difficulty of finding anywhere affordable to live. For younger generations in particular, the situation has come to feel not just difficult but structurally impossible.\n\nThe human reality behind the statistics is visible in Valencia, where a young couple have been forced to live separately because the city's rents leave them no viable alternative. Their situation illustrates something broader: that high housing costs do not only affect finances but reshape the basic rhythms of adult life. The election offered a moment of reckoning. Final polls pointed to a People's Party victory, ending eight years under Socialist prime minister Pedro Sánchez and opening the door to Vox entering national government for the first time. Whether a shift to the right would ease or deepen the housing crisis remained, for many young voters, the sharpest and most uncomfortable question of the campaign."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "afford",
+      "pos": "verb",
+      "def": "to have enough money to pay for something",
+      "ex": "She works full time but still cannot afford to rent a flat.",
+      "forms": [
+       "afford",
+       "afford"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "noun",
+      "def": "a public action by people who disagree with something",
+      "ex": "Thousands joined the protest against rising rents.",
+      "forms": [
+       "protest",
+       "protests"
+      ]
+     },
+     {
+      "w": "rent",
+      "pos": "noun",
+      "def": "money paid regularly to live in a place that belongs to someone else",
+      "ex": "The rent on that flat went up again this year.",
+      "forms": [
+       "rent",
+       "rents"
+      ]
+     },
+     {
+      "w": "issue",
+      "pos": "noun",
+      "def": "an important subject or problem",
+      "ex": "Housing is the biggest issue before the election.",
+      "forms": [
+       "issue"
+      ]
+     },
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "an event when people vote to choose a government",
+      "ex": "The general election is on Sunday.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "separate",
+      "pos": "adjective",
+      "def": "not together; apart",
+      "ex": "The couple had to live in separate places.",
+      "forms": [
+       "separate",
+       "separately"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "dominant",
+      "pos": "adjective",
+      "def": "more important or powerful than everything else",
+      "ex": "Cost of living became the dominant concern of the campaign.",
+      "forms": [
+       "dominant"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "built into the way a system works, not just a surface problem",
+      "ex": "Unemployment there is structural, not seasonal.",
+      "forms": [
+       "structurally"
+      ]
+     },
+     {
+      "w": "reckoning",
+      "pos": "noun",
+      "def": "a moment when difficult problems must finally be faced",
+      "ex": "The financial collapse forced a reckoning for the whole industry.",
+      "forms": [
+       "reckoning"
+      ]
+     },
+     {
+      "w": "viable",
+      "pos": "adjective",
+      "def": "workable; realistic as an option",
+      "ex": "Moving further out was the only viable solution they could find.",
+      "forms": [
+       "viable"
+      ]
+     },
+     {
+      "w": "fault line",
+      "pos": "noun",
+      "def": "a deep division between groups or ideas",
+      "ex": "Immigration has become a fault line in European politics.",
+      "forms": [
+       "fault line"
+      ]
+     },
+     {
+      "w": "reshape",
+      "pos": "verb",
+      "def": "to change the form or nature of something significantly",
+      "ex": "Remote working has reshaped how people think about city living.",
+      "forms": [
+       "reshape"
+      ]
+     },
+     {
+      "w": "escalate",
+      "pos": "verb",
+      "def": "to increase or become more serious",
+      "ex": "The protests escalated as election day approached.",
+      "forms": [
+       "—"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why have millions of people in Spain been protesting in recent weeks?",
+     "Is housing cost a serious problem for young people where you live?",
+     "Do you think governments should control how much landlords can charge for rent?"
+    ],
+    "high": [
+     "What does the story of the Valencia couple suggest about the wider effect of high rents on people's lives?",
+     "Have you, or has anyone you know, had to make a major life decision because of the cost of housing?",
+     "Is it fair to say that a government has failed if young working people cannot afford a home in their own country?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+     "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Cities and housing",
+    "p1": [
+     "Do you currently live in a house or a flat, and do you like where you live?",
+     "Have you ever had to move home? How did that experience feel?",
+     "Do you think it is better to live in a big city or a smaller town? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when money or cost made something in your life more difficult than you expected.",
+     "points": [
+      "What the situation was and what you were trying to do or afford",
+      "When this happened and how long the difficulty lasted",
+      "Who was involved and whether anyone was able to help you"
+     ],
+     "explain": "and explain how you dealt with the situation and what you learned from it."
+    },
+    "p3": [
+     "Why do you think housing costs in cities have risen so much faster than people's wages in many countries?",
+     "Do you think young people today have it harder than their parents' generation when it comes to finding somewhere affordable to live? Why or why not?",
+     "Some people say the government should control how much landlords can charge for rent. Others say this would make the problem worse. What do you think?",
+     "To what extent do you think the way a city plans and builds new homes reflects the values and priorities of the society it belongs to?"
+    ]
+   }
+  },
+  {
+   "id": "kimmich-hair-pull-red",
+   "order": 13,
+   "place": "Munich, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 48.1351,
+   "lon": 11.582,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Bayern captain sent off for pulling a player's hair",
+    "high": "Kimmich red card compounds Bayern's wretched week"
+   },
+   "teaser": {
+    "low": "Joshua Kimmich pulled an opponent's hair and was sent off. Bayern could only draw.",
+    "high": "A moment of madness from their captain summed up a week Bayern Munich would rather forget."
+   },
+   "why": "Whether a hair pull deserves a straight red card, and whether referees are consistent about such incidents.",
+   "exam": "To what extent should professional athletes be held to a higher standard of conduct than ordinary people?",
+   "hook": {
+    "low": "Have you ever lost your temper and done something you immediately regretted?",
+    "high": "When a player reacts to being shoved, how much responsibility does the original aggressor share for what follows?"
+   },
+   "text": {
+    "a2": "Bayern Munich could not win their match at Hamburg on Saturday. It ended 0-0. Their captain, Joshua Kimmich, made things worse when he pulled an opponent's hair in the first half. The referee gave him a straight red card and he had to leave the pitch.\n\nIt was a difficult week for Bayern. They lost to Lille in the Champions League. Five of their attackers were also injured, including Harry Kane. They are now one point behind Borussia Dortmund at the top of the league.",
+    "b1": "Bayern Munich drew 0-0 at Hamburg in the Bundesliga on Saturday, but the result was not the worst part of the day. Captain Joshua Kimmich was sent off in the first half after he pulled an opponent's hair. A Hamburg player had pushed him first, but the referee still gave Kimmich a straight red card.\n\nThe result left Bayern one point behind league leaders Borussia Dortmund. It was also the latest problem in a terrible week for the club. They had already lost to Lille in the Champions League, and five attackers were unavailable through injury. Bayern also faced criticism after club officials publicly pressured midfielder Jamal Musiala to take a pay cut while he is dealing with a neurological condition.",
+    "b2": "Bayern Munich's difficult week continued on Saturday when they drew 0-0 at Hamburg in the Bundesliga. Captain Joshua Kimmich was sent off in the first half after pulling an opponent's hair. The Hamburg player had shoved Kimmich first, but the referee judged the hair pull to be the more serious act and showed a straight red card.\n\nBayern arrived in Hamburg already badly weakened, with five forwards out injured, including Harry Kane. Despite dominating possession, they created little and were reduced to shooting from distance. The result leaves them a point behind leaders Borussia Dortmund.\n\nThe game was just one part of an awful week. Bayern lost to Lille in the Champions League and faced sharp public criticism after club officials launched a campaign to pressure Musiala, who is managing a neurological condition, into accepting lower pay. Even before Saturday, the mood around the club was poor. The red card and a wasted point did nothing to improve it.",
+    "c1": "Bayern Munich drew 0-0 at Hamburg on Saturday, a result that felt almost secondary to the manner in which their captain, Joshua Kimmich, contributed to it. Sent off in the first half for pulling an opponent's hair — a reaction to being shoved — Kimmich left his team to manage the match without him for more than an hour, against opponents they had not lost to since 2009.\n\nThe dismissal capped a week that exposed something troubling at the club beyond mere poor form. Bayern lost to Lille in the Champions League, arrived at Hamburg missing five forwards through injury, and faced sustained criticism after executives publicly pressured Jamal Musiala — who is managing a neurological condition — to accept reduced wages. That last episode raised serious questions about how the club treats players at their most vulnerable.\n\nOn the pitch, Bayern still dominated possession but created almost nothing, a consequence of their depleted attack rather than any particular quality in Hamburg's defending. One point behind Borussia Dortmund going into the weekend's remaining fixtures, Bayern will need to rediscover both discipline and clinical quality quickly. For now, the Kimmich red card reads less as an isolated mistake and more as a symbol of a club that is not quite holding together."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "sent off",
+      "pos": "phrasal verb",
+      "def": "ordered to leave the pitch as a punishment",
+      "ex": "The referee sent him off for a dangerous tackle.",
+      "forms": [
+       "sent off"
+      ]
+     },
+     {
+      "w": "straight red card",
+      "pos": "noun phrase",
+      "def": "a red card given immediately, without a warning first",
+      "ex": "A punch is usually a straight red card.",
+      "forms": [
+       "straight red"
+      ]
+     },
+     {
+      "w": "draw",
+      "pos": "noun",
+      "def": "a match that ends with both teams level",
+      "ex": "The game finished as a draw — no one scored.",
+      "forms": [
+       "draw",
+       "drew"
+      ]
+     },
+     {
+      "w": "captain",
+      "pos": "noun",
+      "def": "the leader of a team",
+      "ex": "The captain wore an armband on her sleeve.",
+      "forms": [
+       "captain"
+      ]
+     },
+     {
+      "w": "injury",
+      "pos": "noun",
+      "def": "physical damage to part of the body",
+      "ex": "He missed three games because of a leg injury.",
+      "forms": [
+       "injury",
+       "injured"
+      ]
+     },
+     {
+      "w": "league",
+      "pos": "noun",
+      "def": "a competition where teams play each other over a season",
+      "ex": "They are second in the league this year.",
+      "forms": [
+       "league"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "dismissal",
+      "pos": "noun",
+      "def": "the act of being sent off the pitch",
+      "ex": "His dismissal left the team with ten men.",
+      "forms": [
+       "dismissal"
+      ]
+     },
+     {
+      "w": "depleted",
+      "pos": "adjective",
+      "def": "reduced in number or strength, especially because of absences",
+      "ex": "A depleted squad struggled to put out a full side.",
+      "forms": [
+       "depleted"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "verb",
+      "def": "to make a bad situation even worse",
+      "ex": "The red card compounded an already miserable week.",
+      "forms": [
+       "compounds"
+      ]
+     },
+     {
+      "w": "neurological",
+      "pos": "adjective",
+      "def": "relating to the brain and nervous system",
+      "ex": "The condition affected his balance and coordination.",
+      "forms": [
+       "neurological condition"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing for a long period without stopping",
+      "ex": "The team came under sustained pressure in the final minutes.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "clinical",
+      "pos": "adjective",
+      "def": "precise and efficient when scoring or finishing",
+      "ex": "They need to be more clinical in front of goal.",
+      "forms": [
+       "clinical"
+      ]
+     },
+     {
+      "w": "discipline",
+      "pos": "noun",
+      "def": "control over one's own behaviour",
+      "ex": "A red card is always a failure of discipline.",
+      "forms": [
+       "discipline"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why was Joshua Kimmich sent off?",
+     "In your country, do football fans take their team's results very seriously? How do people react after a bad week like this?",
+     "Do you think Kimmich's red card was fair, given that he was pushed first?"
+    ],
+    "high": [
+     "What does the article suggest about the mood inside Bayern Munich beyond just the results on the pitch?",
+     "Have you ever had a week where everything seemed to go wrong at once — at work, at home, or in something you care about?",
+     "The club put public pressure on a player who is dealing with a neurological condition. How far should employers be allowed to go when negotiating with an employee who is unwell?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+     "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching football or any other sport?",
+     "Did you play any sports when you were younger?",
+     "Do you think it is important for sports people to control their temper during a game?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt a decision made against you was unfair.",
+     "points": [
+      "What the situation was and what decision was made",
+      "When this happened and where you were",
+      "Who else was involved or witnessed it"
+     ],
+     "explain": "and explain how you felt about it at the time and whether you still think it was unfair now."
+    },
+    "p3": [
+     "Do you think referees and officials in sport have a difficult job? Why?",
+     "Should players be punished more harshly for aggressive behaviour in sport than ordinary people would be in everyday life?",
+     "Some people say professional athletes are role models and must behave perfectly. Do you agree?",
+     "To what extent do you think the pressure of high-stakes competition can make it harder for people to behave fairly and calmly?"
+    ]
+   }
+  },
+  {
+   "id": "thanksgiving-joy-film",
+   "order": 14,
+   "place": "New York, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "26 Nov",
+   "title": {
+    "low": "A film about two friends who found joy after great suffering",
+    "high": "The documentary that argues joy is a skill, not a stroke of luck"
+   },
+   "teaser": {
+    "low": "Two famous leaders laugh and joke together — and show us how to be happy.",
+    "high": "A film about the Dalai Lama and Desmond Tutu makes the case that joy can be built, even in the worst times."
+   },
+   "why": "Whether joy is something you are born with or something you can learn and practise",
+   "exam": "To what extent can individuals be taught to feel more positive, and does that responsibility lie with the person, or with the society around them?",
+   "hook": {
+    "low": "Can a person choose to be happy, or does life decide for them?",
+    "high": "Is joy something a person can deliberately build, or is it mostly shaped by circumstances beyond their control?"
+   },
+   "text": {
+    "a2": "Mission: Joy is a documentary film about two very famous men — the Dalai Lama and Archbishop Desmond Tutu. Both men lived through very hard times. The Dalai Lama spent many years in exile. Tutu fought against apartheid in South Africa. Despite all of this, both men were known for laughing a lot.\n\nThe two men spent five days together in India. They talked, told jokes, and tried to make each other smile. The film shows that joy is not about having an easy life. The director says joy is something you can build yourself, even when things are very difficult.",
+    "b1": "Mission: Joy is a documentary about the friendship between the Dalai Lama and Archbishop Desmond Tutu. Both men won the Nobel Peace Prize. Both suffered greatly — the Dalai Lama spent decades in exile, and Tutu spent his life fighting the cruelty of apartheid. Yet both were famous for their humour and warmth.\n\nThe film follows five days the two men spent together in India. They laughed, teased each other, and talked about how to hold onto happiness in hard times. The director argues that joy is not something that happens to you by accident. It is something you can practise and strengthen. A related project called The BIG JOY Project has since reached over 120,000 people in more than 200 countries, asking them to try small acts of joy for seven days.",
+    "b2": "Mission: Joy is a documentary about the friendship between the Dalai Lama and Archbishop Desmond Tutu. Both men won the Nobel Peace Prize and both endured enormous suffering — decades of exile for the Dalai Lama, and a lifetime of resistance against the violence of apartheid for Tutu. Yet when the cameras caught them together over five days in India, they spent much of the time laughing and making each other smile.\n\nThe film's central argument is that joy is not the absence of pain, but something a person can deliberately cultivate. The director, Peggy Callahan, includes scientific research alongside the two men's conversations, showing that simple actions — expressing gratitude, shifting perspective, celebrating someone else's good news — can reliably improve a person's wellbeing. The film has reached audiences in 244 countries, including over 40,000 people in US prisons who received free access. A related citizen-science project, The BIG JOY Project, has had more than 120,000 participants try small daily acts of joy for seven days and measure the results.",
+    "c1": "Mission: Joy is a documentary built on a deceptively simple observation: the two men best placed to teach the world about joy are also two of the men who had the least obvious reason to feel it. The Dalai Lama spent decades in exile; Archbishop Desmond Tutu devoted his life to resisting the systematic violence of apartheid. When the cameras followed them through five days together in India, what emerged was not solemnity but near-constant laughter — the two Nobel laureates teasing each other, playing tricks with birthday candles, and barely pausing to eat.\n\nDirector Peggy Callahan's argument is precise: joy is not naivety, nor is it the reward for a comfortable life. It is, she insists, an interior practice that can be understood, measured, and strengthened through deliberate action. To make that case, the film pairs the two men's lived wisdom with peer-reviewed research, showing that acts as small as shifting perspective on a frustration or celebrating another person's success produce measurable improvements in wellbeing. The BIG JOY Project, a citizen-science initiative developed with researchers at Berkeley, UC San Francisco, and Harvard, has since enrolled more than 120,000 participants across 221 countries. The film itself has reached audiences in 244 countries, with free access built in for schools, prisons, and underserved communities — a distribution model that reflects the same philosophy the two men embodied: that whatever is worth having should, as far as possible, be shared."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "exile",
+      "pos": "noun",
+      "def": "being forced to live outside your own country",
+      "ex": "The Dalai Lama spent decades in exile, far from Tibet.",
+      "forms": [
+       "exile"
+      ]
+     },
+     {
+      "w": "apartheid",
+      "pos": "noun",
+      "def": "a system where people were kept apart and treated unequally because of their race",
+      "ex": "Tutu spent his life fighting against apartheid.",
+      "forms": [
+       "apartheid"
+      ]
+     },
+     {
+      "w": "documentary",
+      "pos": "noun",
+      "def": "a film or programme about real events and real people",
+      "ex": "We watched a documentary about two famous leaders.",
+      "forms": [
+       "documentary"
+      ]
+     },
+     {
+      "w": "suffering",
+      "pos": "noun",
+      "def": "the experience of great pain or difficulty",
+      "ex": "Both men knew suffering, but they still found reasons to laugh.",
+      "forms": [
+       "suffering"
+      ]
+     },
+     {
+      "w": "gratitude",
+      "pos": "noun",
+      "def": "the feeling of being thankful",
+      "ex": "Expressing gratitude each day can help you feel better.",
+      "forms": [
+       "gratitude"
+      ]
+     },
+     {
+      "w": "cultivate",
+      "pos": "verb",
+      "def": "to develop something slowly and with effort",
+      "ex": "Joy is something you can cultivate, even in hard times.",
+      "forms": [
+       "cultivate"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "laureate",
+      "pos": "noun",
+      "def": "a person who has been given a great honour or prize",
+      "ex": "Both laureates had spent their lives in public service.",
+      "forms": [
+       "laureates"
+      ]
+     },
+     {
+      "w": "naivety",
+      "pos": "noun",
+      "def": "a lack of experience or awareness of how difficult life can be",
+      "ex": "Their happiness was not naivety — it came from hard experience.",
+      "forms": [
+       "naivety"
+      ]
+     },
+     {
+      "w": "deliberate",
+      "pos": "adjective",
+      "def": "done on purpose, with full intention",
+      "ex": "Joy, the film argues, is the result of deliberate practice.",
+      "forms": [
+       "deliberate"
+      ]
+     },
+     {
+      "w": "resilience",
+      "pos": "noun",
+      "def": "the ability to recover and keep going after something very hard",
+      "ex": "Their resilience in the face of suffering was remarkable.",
+      "forms": [
+       "resilience"
+      ]
+     },
+     {
+      "w": "wellbeing",
+      "pos": "noun",
+      "def": "the state of being comfortable, healthy, and content",
+      "ex": "Small daily actions can make a real difference to your wellbeing.",
+      "forms": [
+       "wellbeing"
+      ]
+     },
+     {
+      "w": "peer-reviewed",
+      "pos": "adjective",
+      "def": "checked and approved by other experts in the same field",
+      "ex": "The film uses peer-reviewed research to support its claims.",
+      "forms": [
+       "peer-reviewed"
+      ]
+     },
+     {
+      "w": "underserved",
+      "pos": "adjective",
+      "def": "not given enough support or resources by society",
+      "ex": "Free access was built in for underserved communities.",
+      "forms": [
+       "underserved"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two famous people is the film about, and what difficult things did they go through?",
+     "Do you think people in your country talk openly about happiness and suffering, or is it kept private?",
+     "Do you think a person can choose to be joyful, or does it depend mostly on what happens to them?"
+    ],
+    "high": [
+     "The film pairs personal stories with scientific research. What does this suggest about what the director thought audiences might not believe on its own?",
+     "Have you ever deliberately tried to change how you feel about a difficult situation? Did it work?",
+     "Is there a risk that telling people joy is \"an inside job\" lets governments and societies off the hook for the hardship they cause?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Good News Network",
+     "headline": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+     "url": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "What kinds of things make you feel happy in your daily life?",
+     "Do you think you are generally a positive or a negative person?",
+     "Do you do anything regularly to help yourself feel better when you are stressed?"
+    ],
+    "p2": {
+     "task": "Describe a time when you managed to stay positive during a difficult period in your life.",
+     "points": [
+      "What the difficult situation was",
+      "When this happened and how long it lasted",
+      "What you did or who helped you stay positive"
+     ],
+     "explain": "and explain what you learned about yourself from that experience."
+    },
+    "p3": [
+     "Do you think modern life makes it harder for people to feel joy? Why or why not?",
+     "Some people believe happiness is a personal choice. How far do you agree?",
+     "Should schools teach children skills for emotional wellbeing, such as gratitude or mindfulness?",
+     "To what extent is it the responsibility of governments and societies, rather than individuals, to create conditions in which people can be happy?"
+    ]
+   }
+  },
+  {
+   "id": "netflix-holiday-movies",
+   "order": 15,
+   "place": "Los Angeles, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "Why do so many people watch bad Christmas films on Netflix?",
+    "high": "Netflix's festive formula: comfort, nostalgia, and the art of loveable trash"
+   },
+   "teaser": {
+    "low": "Netflix makes Christmas films that critics hate but millions of people watch.",
+    "high": "Critics dismiss them, yet Netflix's holiday films dominate December viewing figures worldwide."
+   },
+   "why": "Whether streaming platforms are lowering expectations for film quality by rewarding easy, predictable content with huge audiences.",
+   "exam": "To what extent do you think entertainment platforms have a responsibility to offer quality over popularity?",
+   "hook": {
+    "low": "Do you ever watch a film you know is bad just to relax?",
+    "high": "Is there a place for comfort viewing that you know is predictable and poorly made?"
+   },
+   "text": {
+    "a2": "Every December, Netflix puts out a lot of Christmas films. Most of them have simple stories about love and family. Critics say the films are not very good, but millions of people watch them anyway. One new film is called In a Holidaze. The actor Maddie Ziegler plays a young woman who lives the same Christmas day over and over again.\n\nPeople who make these films say that is the point. When life is hard, people want to watch something easy and happy. Actor Dennis Quaid says the films make people think about a simpler time, before smartphones and social media. Audiences do not want to be surprised. They want to feel safe.",
+    "b1": "Every December, Netflix releases a large number of Christmas films. Most follow a simple formula: a romance, a family coming together, and a happy ending before the big day. Critics are not kind to these films, but the viewing numbers tell a different story. In December 2025, six or more Netflix holiday films appeared in the UK top ten every week.\n\nThe people who make these films believe they fill a real need. Actor Maddie Ziegler says that when the world feels difficult, audiences want an escape. Dennis Quaid adds that Christmas films create a sense of nostalgia for the 1990s, a decade he calls \"the last analogue one.\" For many viewers, the predictability is not a weakness — it is the whole appeal.",
+    "b2": "Every December, Netflix floods its platform with original Christmas films. Most follow a recognisable pattern: unlikely romance, family conflict resolved just in time, and a warm ending. Critics are largely unmoved, yet the audience numbers are striking. In December 2025, six or more holiday films appeared in the UK top ten every single week, and at least one reached the number one spot globally.\n\nThe stars and writers of these films argue they serve a genuine purpose. Actor Maddie Ziegler says people want an escape from a difficult world. Dennis Quaid suggests the films tap into a \"yearning\" for a pre-smartphone era, when family life felt slower and more connected. Writer Christina Hobbs describes them as \"a safety net where everything's going to be OK.\"\n\nNetflix has also made a habit of casting actors who were famous in the early 2000s, giving those performers a new audience while giving viewers a comforting sense of familiarity. The real question the company faces is whether films that are watched in enormous numbers are genuinely loved, or simply switched on and left playing in the background.",
+    "c1": "Every December, Netflix releases a wave of original Christmas films that follow a near-identical formula: an improbable romance, light family tension, low-stakes conflict, and a tidy resolution before Christmas morning. Critical reception is reliably poor, yet the viewing figures are extraordinary. In December 2025, at least six holiday titles appeared in the UK weekly top ten every week of the month, and individual films repeatedly reached the global number one position despite what one journalist described diplomatically as a \"lukewarm\" critical response.\n\nThose behind the films offer a coherent defence. Actor Maddie Ziegler frames them as deliberate escapism at a time of widespread anxiety. Dennis Quaid argues they exploit a cultural nostalgia for the 1990s — \"the last decade of analogue\" — when family life was less mediated by technology. Writer Christina Hobbs is more direct: these films function as a safety net, a promise that everything will be fine. Netflix reinforces this comfort by routinely casting actors who were household names in the early 2000s, exploiting an audience's pre-existing affection rather than asking it to form new attachments.\n\nThe harder question is one Netflix has not fully answered: whether a film that is watched by millions while people cook dinner or put children to bed constitutes genuine cultural impact, or whether background viewing and real engagement are simply being counted as the same thing."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "escape",
+      "pos": "verb",
+      "def": "to get away from something unpleasant",
+      "ex": "Watching a funny film is a good way to escape from your problems.",
+      "forms": [
+       "escape",
+       "an escape"
+      ]
+     },
+     {
+      "w": "formula",
+      "pos": "noun",
+      "def": "a fixed method or plan that is always used",
+      "ex": "The story follows the usual formula: boy meets girl, they fall in love.",
+      "forms": [
+       "formula"
+      ]
+     },
+     {
+      "w": "release",
+      "pos": "verb",
+      "def": "to make something available to the public",
+      "ex": "The studio will release the film in December.",
+      "forms": [
+       "releases",
+       "released"
+      ]
+     },
+     {
+      "w": "familiar",
+      "pos": "adjective",
+      "def": "easy to recognise because you have seen or heard it before",
+      "ex": "The music sounded familiar, but she could not remember the name of the song.",
+      "forms": [
+       "familiar",
+       "familiarity"
+      ]
+     },
+     {
+      "w": "audience",
+      "pos": "noun",
+      "def": "the people who watch or listen to something",
+      "ex": "The audience laughed at every joke.",
+      "forms": [
+       "audience",
+       "audiences"
+      ]
+     },
+     {
+      "w": "nostalgia",
+      "pos": "noun",
+      "def": "a warm feeling for the past",
+      "ex": "Old photographs often bring a sense of nostalgia.",
+      "forms": [
+       "nostalgia",
+       "nostalgic"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "escapism",
+      "pos": "noun",
+      "def": "activity that helps you forget about real life for a while",
+      "ex": "She read detective novels purely for escapism.",
+      "forms": [
+       "escapism"
+      ]
+     },
+     {
+      "w": "formula",
+      "pos": "noun",
+      "def": "a set of elements combined in the same way every time to produce a reliable result",
+      "ex": "Critics accused the director of relying on a tired romantic formula.",
+      "forms": [
+       "formula",
+       "formulaic"
+      ]
+     },
+     {
+      "w": "nostalgia",
+      "pos": "noun",
+      "def": "a sentimental longing for a past that felt simpler or better",
+      "ex": "The advertisement was designed to trigger nostalgia in anyone who grew up in the 1980s.",
+      "forms": [
+       "nostalgia",
+       "nostalgic"
+      ]
+     },
+     {
+      "w": "mediated",
+      "pos": "adjective",
+      "def": "shaped or filtered through something, especially technology",
+      "ex": "Modern friendships are increasingly mediated by screens rather than face-to-face contact.",
+      "forms": [
+       "mediated"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to make full use of something, sometimes in a calculating way",
+      "ex": "The campaign exploited voters' fears rather than offering real solutions.",
+      "forms": [
+       "exploit",
+       "exploiting",
+       "exploits"
+      ]
+     },
+     {
+      "w": "engagement",
+      "pos": "noun",
+      "def": "genuine attention and emotional involvement",
+      "ex": "High click numbers do not always indicate real engagement with an article.",
+      "forms": [
+       "engagement"
+      ]
+     },
+     {
+      "w": "conundrum",
+      "pos": "noun",
+      "def": "a difficult problem with no easy answer",
+      "ex": "The teacher faced a conundrum: punish the whole class or let it pass.",
+      "forms": [
+       "conundrum"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happens to the main character in the film In a Holidaze?",
+     "Do people in your country watch a lot of foreign films or TV series? Which ones are popular?",
+     "Do you think it is a waste of time to watch films that you know will not be very good?"
+    ],
+    "high": [
+     "Why does Dennis Quaid think Christmas films make people think about the 1990s specifically?",
+     "Do you ever watch something purely for comfort, knowing it will not challenge you? How do you feel about that?",
+     "Do you think entertainment companies have a duty to produce high-quality content, or is popularity enough to justify what they make?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
+     "url": "https://www.theguardian.com/film/2026/nov/27/netflix-christmas-holiday-movies",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "What kind of films or TV shows do you enjoy watching in your free time?",
+     "Do you prefer watching something serious and thought-provoking or something light and easy to watch?",
+     "Has a film or TV show ever changed the way you think about something?"
+    ],
+    "p2": {
+     "task": "Describe a film or TV show that you really enjoyed watching.",
+     "points": [
+      "What the film or show was about",
+      "When and where you watched it",
+      "Who you watched it with, or whether you watched it alone"
+     ],
+     "explain": "and explain why it was enjoyable or memorable for you."
+    },
+    "p3": [
+     "Do you think streaming platforms have changed the way people watch films and TV? In what way?",
+     "Some people say that popular entertainment does not need to be high quality as long as people enjoy it. Do you agree?",
+     "Is it a problem if large platforms like Netflix produce a lot of similar, predictable content? Why or why not?",
+     "To what extent do you think the entertainment industry shapes the values and expectations of the people who consume it?"
+    ]
+   }
+  },
+  {
+   "id": "uganda-ebola-vaccine",
+   "order": 16,
+   "place": "Kampala, Uganda",
+   "country": "Uganda",
+   "region": "africa",
+   "lat": 0.3476,
+   "lon": 32.5825,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "26 Nov",
+   "title": {
+    "low": "Uganda tests a new Ebola vaccine for the first time in Africa",
+    "high": "Uganda launches Africa's first mRNA Ebola vaccine trial amid regional outbreak"
+   },
+   "teaser": {
+    "low": "A new vaccine is being tested on people in Uganda to fight a deadly disease.",
+    "high": "Uganda is trialling Moderna's mRNA technology against an Ebola strain that has killed over 5,700 people next door in the DRC."
+   },
+   "why": "Whether rich countries and pharmaceutical companies move fast enough when outbreaks happen only in Africa.",
+   "exam": "To what extent should wealthier nations fund and fast-track vaccine development for diseases that mainly affect poorer countries?",
+   "hook": {
+    "low": "Would you volunteer to test a brand-new vaccine?",
+    "high": "Under what circumstances, if any, would you agree to take part in a trial for an untested vaccine?"
+   },
+   "text": {
+    "a2": "Uganda has started testing a new vaccine against Ebola. The vaccine was made by an American company called Moderna. It uses the same technology that was used to make COVID-19 vaccines. Two hundred and twenty-four healthy volunteers are taking part in the trial.\n\nThe Ebola outbreak started in the neighbouring country, the Democratic Republic of Congo. More than 5,700 people have died there. No approved vaccine exists for this strain of the disease. Qatar also decided to lift its travel ban on Uganda, which is good news for Ugandans who want to travel.",
+    "b1": "Uganda has begun testing an experimental Ebola vaccine made by the American company Moderna. The vaccine uses mRNA technology, the same method used in many COVID-19 vaccines. Two hundred and twenty-four volunteers, aged between one and sixty-five, are taking part. It is the first trial of its kind on the African continent.\n\nThe outbreak is centred in the Democratic Republic of Congo, where more than 5,700 people have died since May. The strain involved, called Bundibugyo, has no approved vaccine or treatment. Uganda recorded some imported cases earlier this year but was declared free of the disease in August. Separately, the country of Qatar lifted its travel restrictions on Uganda, recognising the progress Uganda's health authorities have made in controlling the outbreak.",
+    "b2": "Uganda has launched Africa's first mRNA Ebola vaccine trial, testing a vaccine developed by Moderna on 224 healthy volunteers aged between one and sixty-five. The trial aims to check whether the vaccine is safe and can produce an immune response. It uses the same mRNA technology that proved effective during the COVID-19 pandemic, though it has never before been applied to Ebola in a clinical trial on the continent.\n\nThe outbreak driving this urgency is happening in neighbouring Democratic Republic of Congo, where the Bundibugyo strain of Ebola has killed more than 5,700 people and infected over 11,000 since May. No vaccine is currently approved for this strain. Uganda recorded imported cases earlier in the year but contained the virus and was declared Ebola-free in August. A second experimental vaccine, developed with the University of Oxford, is backed by Gavi, the Vaccine Alliance, which has secured 1.5 million potential doses from India's Serum Institute. Qatar has also lifted its Ebola-related travel restrictions on Uganda, a move welcomed by Africa's CDC as proof that science and diplomacy can work together.",
+    "c1": "Uganda has launched what its virus research institute describes as Africa's first mRNA Phase I clinical trial for an Ebola vaccine, developed by Moderna. The 224 volunteers, ranging in age from one to sixty-five, will be monitored for safety and immune response. The trial's significance lies not only in the science but in the symbolism: mRNA technology transformed the global response to COVID-19, and its application to a neglected tropical disease marks a potential shift in how the world prioritises such threats.\n\nThe outbreak providing the impetus is in the Democratic Republic of Congo, where the Bundibugyo strain has killed more than 5,700 people and recorded over 11,000 cases since May — figures that make it among the deadliest Ebola events on record. No approved vaccine or treatment exists for this particular strain, and the speed of the trial matters enormously. Gavi, the Vaccine Alliance, has secured a purchase commitment for 1.5 million doses of a second candidate, developed with the University of Oxford, though its director of global health security acknowledged that deployment depends on positive trial signals, ideally by mid-2027. Uganda's own experience — twenty cases, two deaths, then an Ebola-free declaration in August — demonstrates that containment is possible even with a porous border. Qatar's decision to lift its travel restrictions on Uganda was praised by Africa's CDC as evidence that epidemiological evidence, not fear, should shape national policy."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vaccine",
+      "pos": "noun",
+      "def": "a substance given to protect people from a disease",
+      "ex": "The volunteers received the new vaccine on the first day of the trial.",
+      "forms": [
+       "vaccine",
+       "vaccines"
+      ]
+     },
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a test to find out if something is safe or works",
+      "ex": "Doctors ran a trial to check whether the drug was safe.",
+      "forms": [
+       "trial",
+       "trials"
+      ]
+     },
+     {
+      "w": "volunteer",
+      "pos": "noun",
+      "def": "a person who chooses to do something without being forced",
+      "ex": "She was one of two hundred volunteers who agreed to take part.",
+      "forms": [
+       "volunteer",
+       "volunteers"
+      ]
+     },
+     {
+      "w": "outbreak",
+      "pos": "noun",
+      "def": "a sudden start of a disease in a place",
+      "ex": "The outbreak in Congo has killed thousands of people.",
+      "forms": [
+       "outbreak"
+      ]
+     },
+     {
+      "w": "strain",
+      "pos": "noun",
+      "def": "a particular type of a virus or disease",
+      "ex": "This strain of Ebola has no approved treatment.",
+      "forms": [
+       "strain"
+      ]
+     },
+     {
+      "w": "travel ban",
+      "pos": "noun phrase",
+      "def": "an official rule that stops people from travelling somewhere",
+      "ex": "Qatar ended its travel ban on Uganda after the outbreak was controlled.",
+      "forms": [
+       "travel ban"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "mRNA",
+      "pos": "noun",
+      "def": "a molecule that tells the body how to make a protein; used in some vaccines",
+      "ex": "Moderna used mRNA technology to build the vaccine quickly.",
+      "forms": [
+       "mRNA"
+      ]
+     },
+     {
+      "w": "clinical trial",
+      "pos": "noun phrase",
+      "def": "an official scientific study that tests a new medicine on people",
+      "ex": "The clinical trial will check whether the vaccine causes any harm.",
+      "forms": [
+       "clinical trial",
+       "clinical trials"
+      ]
+     },
+     {
+      "w": "immune response",
+      "pos": "noun phrase",
+      "def": "the way the body fights back when it meets a threat",
+      "ex": "A strong immune response means the body is learning to fight the virus.",
+      "forms": [
+       "immune response"
+      ]
+     },
+     {
+      "w": "epicentre",
+      "pos": "noun",
+      "def": "the place where something, such as an outbreak, is most severe",
+      "ex": "Eastern DRC is the epicentre of the current Ebola crisis.",
+      "forms": [
+       "epicentre"
+      ]
+     },
+     {
+      "w": "stockpile",
+      "pos": "noun",
+      "def": "a large store of something kept ready for future use",
+      "ex": "Gavi holds a stockpile of 500,000 doses of an existing vaccine.",
+      "forms": [
+       "stockpile"
+      ]
+     },
+     {
+      "w": "deployment",
+      "pos": "noun",
+      "def": "the act of sending something out to where it is needed",
+      "ex": "Faster deployment of vaccines could save thousands of lives.",
+      "forms": [
+       "deployment"
+      ]
+     },
+     {
+      "w": "epidemiological",
+      "pos": "adjective",
+      "def": "relating to the study of how diseases spread and can be controlled",
+      "ex": "Qatar reviewed the latest epidemiological evidence before lifting its restrictions.",
+      "forms": [
+       "epidemiological"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people are taking part in the vaccine trial in Uganda?",
+     "Is your country doing anything similar to protect people from dangerous diseases?",
+     "Do you think people are right to volunteer to test a vaccine that has never been used before?"
+    ],
+    "high": [
+     "What does the fact that no approved vaccine exists for the Bundibugyo strain suggest about which diseases receive the most research funding?",
+     "Have you or anyone you know ever taken part in a medical trial, or would you consider it?",
+     "Should governments be allowed to place travel bans on other countries during disease outbreaks, or does this do more harm than good?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "AllAfrica",
+     "headline": "Africa: Africa CDC Welcomes Qatar's Decision to Lift Ebola-Related Travel and Visa Restrictions On Uganda",
+     "url": "https://allafrica.com/stories/202611260197.html",
+     "date": "2026-11-26"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+     "url": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Have you ever had a vaccine or encouraged someone you know to have one?",
+     "Do you generally trust the advice of doctors and health authorities?",
+     "How much attention do you pay to health news in the media?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you dealt with a health scare or illness.",
+     "points": [
+      "What happened and how serious it was",
+      "When this occurred and how long the situation lasted",
+      "Who supported you or the person involved during that time"
+     ],
+     "explain": "and explain how the experience affected your attitude towards health and medical care."
+    },
+    "p3": [
+     "Do you think people in your country generally take public health advice seriously? Why or why not?",
+     "Should wealthier countries be obliged to share medical resources and technology with poorer countries during a disease outbreak?",
+     "Some people argue that pharmaceutical companies are more motivated by profit than by saving lives. How far do you agree?",
+     "To what extent do you think international cooperation in medicine and science has improved over the last few decades?"
+    ]
+   }
+  },
+  {
+   "id": "gta6-ai-clone-gamers",
+   "order": 17,
+   "place": "Los Angeles, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Gamers use AI to copy GTA 6 before it comes to PC",
+    "high": "AI tools and leaked files fuel race to port GTA 6 to PC"
+   },
+   "teaser": {
+    "low": "Developers copied a huge game using AI and stolen files.",
+    "high": "A leaked Xbox build and powerful AI coding tools are driving an unofficial PC port of Rockstar's biggest release."
+   },
+   "why": "Who owns a game — the company that made it, or the people who bought it and can now rebuild it?",
+   "exam": "To what extent should copyright law protect large game developers when AI makes recreation so easy?",
+   "hook": {
+    "low": "If you bought a game, should you be able to play it any way you want?",
+    "high": "Should copyright law treat AI-assisted game cloning differently from traditional software piracy?"
+   },
+   "text": {
+    "a2": "Grand Theft Auto 6 came out on consoles in late 2026. The company that made it, Rockstar, has not released a PC version yet. Some coders are using AI tools and files stolen from the game to build their own PC version. Rockstar's publisher sent legal notices to stop some of these projects.\n\nFor smaller game studios, the problem is even bigger. Two indie developers found that someone had copied their unreleased puzzle game and put it online. They got the copy removed, but said it felt like only a small win.",
+    "b1": "Grand Theft Auto 6 launched on consoles in late 2026, but Rockstar has not announced a PC version. Using powerful AI coding tools and files leaked from an Xbox development build of the game, groups of coders have started building their own unofficial PC version. Some projects have already been shut down after the publisher, Take-Two Interactive, issued legal notices.\n\nThe issue goes beyond one big game. Smaller studios are also at risk. Two indie developers discovered a copy of their unreleased game on a free platform, with the same name and mechanics. They managed to get it taken down, but the experience left them shaken. Experts say AI can now replicate a game from screenshots or a description alone, giving developers far less control over their own work.",
+    "b2": "When Grand Theft Auto 6 launched on consoles in late 2026, it immediately faced a problem its developer had not publicly prepared for. Rockstar has not released a PC version, but coders using AI tools and a leaked Xbox development build of the game began working on an unofficial port within days of launch. Take-Two Interactive, Rockstar's parent company, has responded with legal takedown notices, arguing the projects amount to copyright infringement.\n\nExperts describe two main approaches being used. The first is replication — asking an AI to build a new game from screenshots or descriptions of an existing one. The second is reverse engineering, which works backwards from a finished game to reconstruct something close to its original code. A hacker group known as Cyberleek leaked what they claimed was a near-complete development build, giving those working on the PC port a significant head start. For smaller studios with fewer legal resources, the threat is more immediate: two indie developers found an AI copy of their unreleased game already published online before they had launched it themselves.",
+    "c1": "Rockstar's decision to release Grand Theft Auto 6 on consoles before PC has historically bought the company time — 19 months separated the two versions of GTA 5. That window may no longer exist. Within days of the console launch, groups of coders were already working on an unofficial PC port, drawing on a leaked Xbox development build and AI coding platforms capable of decompiling and rebuilding software at speed.\n\nTake-Two Interactive has issued takedown notices against public projects on platforms such as GitHub, citing copyright infringement. The legal position is relatively clear; the practical one is not. AI makes it possible to replicate a game from screenshots, a description, or partial source code, and once a leak is public, the work of dozens of independent actors is nearly impossible to suppress entirely. For large studios, this is an expensive nuisance. For smaller developers, it is an existential threat: two indie developers found a copy of their unreleased game on a free platform before they had launched it themselves. They got it removed, but noted the victory was narrow. The deeper question the industry is beginning to ask is not whether this can be stopped game by game, but whether the legal frameworks built around traditional software copying are equipped to deal with AI-assisted recreation at all."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "leak",
+      "pos": "noun",
+      "def": "when secret files are shared without permission",
+      "ex": "The leak gave coders files from inside the game.",
+      "forms": [
+       "leak",
+       "leaked"
+      ]
+     },
+     {
+      "w": "port",
+      "pos": "verb/noun",
+      "def": "to change software so it works on a different system",
+      "ex": "They are trying to port the game to PC.",
+      "forms": [
+       "port",
+       "porting"
+      ]
+     },
+     {
+      "w": "developer",
+      "pos": "noun",
+      "def": "a person or company that makes software or games",
+      "ex": "The developer had not released a PC version.",
+      "forms": [
+       "developer",
+       "developers"
+      ]
+     },
+     {
+      "w": "unofficial",
+      "pos": "adjective",
+      "def": "not approved or supported by the people in charge",
+      "ex": "An unofficial version of the game appeared online.",
+      "forms": [
+       "unofficial"
+      ]
+     },
+     {
+      "w": "legal notice",
+      "pos": "noun phrase",
+      "def": "an official written warning about breaking the law",
+      "ex": "The company sent legal notices to stop the project.",
+      "forms": [
+       "legal notice",
+       "legal notices"
+      ]
+     },
+     {
+      "w": "copy",
+      "pos": "verb",
+      "def": "to make something that is the same as an original",
+      "ex": "Someone copied their game and put it online.",
+      "forms": [
+       "copy",
+       "copied"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "decompilation",
+      "pos": "noun",
+      "def": "the process of turning finished software back into readable code",
+      "ex": "Decompilation lets coders see how a program was originally written.",
+      "forms": [
+       "decompilation",
+       "decompile",
+       "decompiled"
+      ]
+     },
+     {
+      "w": "reverse engineering",
+      "pos": "noun phrase",
+      "def": "working backwards from a finished product to understand how it was built",
+      "ex": "Reverse engineering a game can take months without AI tools.",
+      "forms": [
+       "reverse engineering",
+       "reverse-engineered"
+      ]
+     },
+     {
+      "w": "port",
+      "pos": "verb",
+      "def": "to adapt software to run on a different system or platform",
+      "ex": "Several teams are trying to port the game to PC.",
+      "forms": [
+       "port",
+       "porting",
+       "port"
+      ]
+     },
+     {
+      "w": "copyright infringement",
+      "pos": "noun phrase",
+      "def": "using someone's protected work without their permission",
+      "ex": "Take-Two cited copyright infringement in its legal notices.",
+      "forms": [
+       "copyright infringement"
+      ]
+     },
+     {
+      "w": "authenticity",
+      "pos": "noun",
+      "def": "the quality of being genuine, not fake or altered",
+      "ex": "The company did not confirm the authenticity of the leaked files.",
+      "forms": [
+       "authenticity"
+      ]
+     },
+     {
+      "w": "takedown notice",
+      "pos": "noun phrase",
+      "def": "an official demand to remove content that breaks the law",
+      "ex": "A takedown notice was issued against the GitHub project.",
+      "forms": [
+       "takedown notice",
+       "takedown notices"
+      ]
+     },
+     {
+      "w": "agentic",
+      "pos": "adjective",
+      "def": "able to act independently and carry out tasks without human input at each step",
+      "ex": "Agentic AI tools can write and test code on their own.",
+      "forms": [
+       "agentic"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Take-Two Interactive do when it found unofficial PC port projects?",
+     "Do companies in your country act quickly when someone copies their product illegally?",
+     "Is it wrong to copy a game if you have already paid for it on another device?"
+    ],
+    "high": [
+     "What does the story suggest about why smaller studios are more vulnerable than large companies like Rockstar?",
+     "Has anyone you know used AI tools to copy or recreate something that was not theirs to copy?",
+     "Is there a meaningful moral difference between copying a game and copying a book or a film?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Steal a chopper listening to Liszt! I love how Grand Theft Auto VI went crazy for classical",
+     "url": "https://www.theguardian.com/music/2026/nov/25/grand-theft-auto-vi-yuja-wang-piano-mahler-sibelius-liszt",
+     "date": "2026-11-25"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you play video games, or did you play them when you were younger?",
+     "How much time do you think it is reasonable to spend on games or other entertainment each day?",
+     "Have you ever downloaded or used something online and wondered whether it was completely legal or ethical?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly that something belonged to you or that your work had not been properly respected.",
+     "points": [
+      "What the situation was and what had happened",
+      "When this took place and what you did about it",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain how the experience made you think about fairness and ownership."
+    },
+    "p3": [
+     "Do you think companies should have the right to control how people use a product after they have paid for it?",
+     "How do you think artificial intelligence is changing the way creative work, such as games, music, or films, is produced?",
+     "Some people argue that copyright law has not kept up with modern technology. Do you agree?",
+     "To what extent do you think the line between using technology creatively and breaking the law is becoming harder to define?"
+    ]
+   }
+  },
+  {
+   "id": "quebec-religious-symbols",
+   "order": 18,
+   "place": "Montreal, Canada",
+   "country": "Canada",
+   "region": "northam",
+   "lat": 45.5017,
+   "lon": -73.5673,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Canada's top court says Quebec can ban religious symbols at work",
+    "high": "Supreme Court upholds Quebec's ban on religious symbols for public servants"
+   },
+   "teaser": {
+    "low": "Teachers and police in Quebec cannot wear a hijab or turban at work.",
+    "high": "Canada's Supreme Court has ruled that Quebec may legally bar public servants from wearing religious symbols on the job."
+   },
+   "why": "Some people say the law protects a neutral state; others say it forces minority workers to choose between their faith and their career.",
+   "exam": "To what extent should governments be able to restrict the religious expression of public employees in the name of state neutrality?",
+   "hook": {
+    "low": "Should a teacher be allowed to wear a religious symbol at school?",
+    "high": "Does banning religious symbols from the workplace protect neutrality or discriminate against minority workers?"
+   },
+   "text": {
+    "a2": "In Canada, the province of Quebec has a law that stops some public workers from wearing religious symbols at work. Teachers, police officers, and judges cannot wear a hijab, turban, or other religious item while they are doing their job.\n\nCanada's Supreme Court decided this week that the law is legal. It said Quebec has the right to keep religion and government separate. Many Sikh and Muslim groups are unhappy with the decision. Some workers must now choose between their religion and their job.",
+    "b1": "Quebec, a province in Canada, has a law that bans certain public servants from wearing religious symbols at work. The law covers teachers, police officers, and judges. Muslim women who wear a hijab and Sikh men who wear a turban are among those affected.\n\nCanada's Supreme Court ruled this week that the law is valid. The court said Quebec has a long history of separating religion from government, and the law fits within that tradition. Religious groups and civil society organisations had challenged the law, arguing it violated the right to freedom of religion. Quebec's government welcomed the ruling. Canada's Prime Minister said he respected the court's decision but would look at ways to protect religious freedoms.",
+    "b2": "Quebec's law banning religious symbols for certain public servants has been upheld by Canada's Supreme Court. The law applies to teachers, school principals, police officers, and judges. It was introduced by a previous Quebec government committed to keeping the state strictly secular — meaning free from religious influence.\n\nCritics argued the law broke the Canadian Charter of Rights and Freedoms, which guarantees freedom of religion. The government of Quebec was able to pass the law anyway by using a legal tool called the \"notwithstanding clause,\" which allows a provincial government to set aside certain rights protections. The Supreme Court confirmed this was a valid use of that power. Sikh and Muslim communities, who brought the legal challenge, expressed deep disappointment. Quebec has since extended similar restrictions to universities, subsidised private institutions, childcare centres, and public spaces. A newly elected Quebec government has also announced plans to widen the ban to cover elementary schools.",
+    "c1": "Canada's Supreme Court has ruled that Quebec's law banning religious symbols for public servants in positions of authority is constitutional. The law, which affects teachers, police officers, judges, and school principals, was passed using the \"notwithstanding clause\" — a provision in Canada's constitution that allows a provincial legislature to override certain fundamental rights for a fixed period. The court found that Quebec had used this power legitimately, describing the law as rooted in the province's historic commitment to keeping the state free from religious influence.\n\nThe ruling has exposed a sharp tension at the heart of Canadian federalism. The Canadian Charter guarantees freedom of religion, yet the constitution also grants legislatures the power to suspend that guarantee. Critics — particularly from Sikh and Muslim communities — argue the law forces religious minorities to abandon visible markers of their identity in order to hold public roles, which amounts to systemic discrimination. Supporters counter that a secular state requires its representatives to be visibly neutral. Since the law was first introduced in 2019, Quebec has steadily widened its scope, extending restrictions to universities, subsidised private institutions, childcare centres, and public spaces. With a newly elected separatist government planning further expansion into elementary schools, the debate over where the state's right to neutrality ends and religious freedom begins is far from over."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say something is not allowed",
+      "ex": "The school has a ban on mobile phones.",
+      "forms": [
+       "ban",
+       "banned"
+      ]
+     },
+     {
+      "w": "symbol",
+      "pos": "noun",
+      "def": "an object or sign that represents something else",
+      "ex": "A cross is a religious symbol for Christians.",
+      "forms": [
+       "symbol",
+       "symbols"
+      ]
+     },
+     {
+      "w": "public servant",
+      "pos": "noun",
+      "def": "a person who works for the government",
+      "ex": "Teachers and police officers are public servants.",
+      "forms": [
+       "public servants"
+      ]
+     },
+     {
+      "w": "legal",
+      "pos": "adjective",
+      "def": "allowed by the law",
+      "ex": "The court decided the new rule was legal.",
+      "forms": [
+       "legal"
+      ]
+     },
+     {
+      "w": "religion",
+      "pos": "noun",
+      "def": "a set of beliefs about God or gods",
+      "ex": "She practises her religion every day.",
+      "forms": [
+       "religion",
+       "religious"
+      ]
+     },
+     {
+      "w": "province",
+      "pos": "noun",
+      "def": "a large region that is part of a country",
+      "ex": "Quebec is a province in Canada.",
+      "forms": [
+       "province",
+       "provincial"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "secular",
+      "pos": "adjective",
+      "def": "not connected to any religion",
+      "ex": "France has a strongly secular education system.",
+      "forms": [
+       "secular",
+       "secularism"
+      ]
+     },
+     {
+      "w": "notwithstanding clause",
+      "pos": "noun",
+      "def": "a rule that lets a government set aside certain rights",
+      "ex": "The province used the notwithstanding clause to pass the law.",
+      "forms": [
+       "notwithstanding clause"
+      ]
+     },
+     {
+      "w": "constitutional",
+      "pos": "adjective",
+      "def": "allowed under a country's constitution",
+      "ex": "The judges decided the new law was constitutional.",
+      "forms": [
+       "constitutional"
+      ]
+     },
+     {
+      "w": "override",
+      "pos": "verb",
+      "def": "to use authority to cancel or set aside a decision or rule",
+      "ex": "Parliament voted to override the court's earlier ruling.",
+      "forms": [
+       "override",
+       "overriding"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "built into the way a system works, not just one-off",
+      "ex": "Campaigners argued the policy was a form of systemic discrimination.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "charter",
+      "pos": "noun",
+      "def": "an official written document that sets out rights or rules",
+      "ex": "The company's charter states that all workers must be treated equally.",
+      "forms": [
+       "charter"
+      ]
+     },
+     {
+      "w": "federalism",
+      "pos": "noun",
+      "def": "a system in which power is shared between a central government and regional governments",
+      "ex": "Disagreements between the provinces and Ottawa reflect the tensions of Canadian federalism.",
+      "forms": [
+       "federalism"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who does Quebec's law affect at work?",
+     "Does your country have any rules about what workers can wear?",
+     "Do you think governments should tell workers what they can or cannot wear?"
+    ],
+    "high": [
+     "What does the court's acceptance of the notwithstanding clause tell us about the limits of rights in Canada?",
+     "Have you ever had to change how you dress or behave to fit the rules of a workplace or institution?",
+     "Is it ever right for a state to restrict religious expression in the name of neutrality, or does that always amount to discrimination?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Canada SC upholds turban, hijab ban on certain Quebec public servants",
+     "url": "https://www.hindustantimes.com/world-news/canada-sc-upholds-turban-hijab-ban-on-certain-quebec-public-servants-101795870932748.html",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is important for people to be able to express their identity at work?",
+     "Have you ever felt that a rule or law was unfair to a particular group of people?",
+     "Do you think the place where you work or study has clear rules about appearance or dress? How do you feel about those rules?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to follow a rule that felt personally difficult or uncomfortable.",
+     "points": [
+      "What the rule was and where it applied",
+      "When this happened and how long the situation lasted",
+      "How you or the person involved responded to it"
+     ],
+     "explain": "and explain what you think should happen when a rule conflicts with a person's deeply held beliefs or identity."
+    },
+    "p3": [
+     "Do you think governments should try to keep religion and public life completely separate? Why or why not?",
+     "How should a society balance the rights of individuals against the shared values or laws of the majority?",
+     "Some people argue that laws requiring everyone to look the same in public roles actually create inequality rather than fairness. Do you agree?",
+     "To what extent do you think a country's legal system can ever be truly neutral when it comes to culture and identity?"
+    ]
+   }
+  },
+  {
+   "id": "black-friday-sales-storm",
+   "order": 19,
+   "place": "New York, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "A big storm hit the US on Thanksgiving, and Black Friday shopping is at a record high",
+    "high": "Thanksgiving storm and record Black Friday spending collide"
+   },
+   "teaser": {
+    "low": "Millions lost power during the storm, but Americans are still spending more than ever.",
+    "high": "A major storm swept the East Coast even as holiday retail spending reached new highs."
+   },
+   "why": "People are spending record amounts even as the cost of living rises — is that wise, or is it understandable?",
+   "exam": "To what extent should governments or retailers be responsible for encouraging more sustainable consumer habits?",
+   "hook": {
+    "low": "Do you ever buy things you don't need just because they're on sale?",
+    "high": "Does a discount ever make you spend more money overall than you planned to?"
+   },
+   "text": {
+    "a2": "A powerful storm hit the east of the United States on Thanksgiving Day, 26 November 2026. It cut power for nearly one million people and cancelled hundreds of flights. It was one of the busiest travel times of the year.\n\nDespite the storm and high prices in the shops, Americans are expected to spend more money this holiday season than ever before. One industry group predicts that holiday spending will rise by more than four percent compared to last year.",
+    "b1": "A strong storm swept through the eastern United States on Thanksgiving Day, cutting power to nearly one million homes and cancelling hundreds of flights. The timing was especially difficult because Thanksgiving is one of the busiest travel periods of the year, with millions of people trying to reach family.\n\nEven so, holiday shopping is expected to reach a record level this year. The National Retail Federation predicts that spending will rise by around 4.2 percent compared to last year. This is happening even though many Americans are concerned about inflation and the rising cost of living. For many people, tradition and the pressure to buy gifts appear to be stronger than financial worries.",
+    "b2": "A powerful storm hit the eastern United States on Thanksgiving Day, knocking out power for close to a million people and grounding hundreds of flights. The disruption came at the worst possible time, since Thanksgiving marks the start of the busiest travel and shopping period of the American calendar.\n\nDespite this, consumer spending is expected to break records once again. The National Retail Federation forecasts a 4.2 percent rise in holiday retail sales compared to the previous year. This is striking given that inflation and the cost of living remain genuine concerns for many households. Some shoppers have turned to artificial intelligence tools to help them find gifts and stay within a budget, though with mixed results. One journalist described how AI shopping suggestions — including a yodeling pickle — failed to impress, and noted a growing worry about how much personal data these tools collect in the process.",
+    "c1": "A major storm struck the eastern United States on Thanksgiving Day, cutting power to nearly a million homes and causing widespread flight cancellations at one of the year's most demanding travel periods. The disruption underlined how vulnerable large-scale national events are to extreme weather, a risk that is only likely to grow.\n\nWhat made the timing notable was the contrast with consumer behaviour. Despite persistent inflation and widespread anxiety about the cost of living, holiday retail spending is forecast to rise by 4.2 percent — a record. The pattern suggests that financial pressure, however real, struggles to override deeply rooted spending habits and social expectations around gift-giving. Some shoppers have turned to AI-powered tools to manage budgets and choose gifts, but early experiences have been uneven. One account described AI recommendations that were either the wrong size or misjudged the recipient entirely, and raised a sharper concern: the amount of personal data an AI shopping assistant accumulates in order to function. That tension — between the convenience AI promises and the privacy it quietly demands — may prove to be as defining a consumer question as the price of goods itself."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "power",
+      "pos": "noun",
+      "def": "the electricity supply to a building or area",
+      "ex": "The storm cut power to thousands of homes.",
+      "forms": [
+       "power"
+      ]
+     },
+     {
+      "w": "cancel",
+      "pos": "verb",
+      "def": "to decide that a planned event will not happen",
+      "ex": "Bad weather caused the airline to cancel dozens of flights.",
+      "forms": [
+       "cancelled",
+       "canceled"
+      ]
+     },
+     {
+      "w": "inflation",
+      "pos": "noun",
+      "def": "a general rise in the price of goods and services over time",
+      "ex": "Inflation has made food and rent much more expensive.",
+      "forms": [
+       "inflation"
+      ]
+     },
+     {
+      "w": "predict",
+      "pos": "verb",
+      "def": "to say what you think will happen in the future",
+      "ex": "Experts predict a cold winter this year.",
+      "forms": [
+       "predicts",
+       "predicted"
+      ]
+     },
+     {
+      "w": "record",
+      "pos": "adjective",
+      "def": "higher or greater than ever before",
+      "ex": "Sales reached a record level last year.",
+      "forms": [
+       "record"
+      ]
+     },
+     {
+      "w": "budget",
+      "pos": "noun",
+      "def": "the amount of money you plan to spend",
+      "ex": "She tried to find a gift that fitted her budget.",
+      "forms": [
+       "budget"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "forecast",
+      "pos": "verb",
+      "def": "to say officially what is expected to happen",
+      "ex": "Analysts forecast strong growth in online sales this quarter.",
+      "forms": [
+       "forecasts",
+       "forecast"
+      ]
+     },
+     {
+      "w": "consumer",
+      "pos": "noun",
+      "def": "a person who buys goods or services",
+      "ex": "Rising prices have made consumers more cautious.",
+      "forms": [
+       "consumer",
+       "consumers"
+      ]
+     },
+     {
+      "w": "persistent",
+      "pos": "adjective",
+      "def": "continuing for a long time without stopping",
+      "ex": "Persistent inflation has made daily life more expensive.",
+      "forms": [
+       "persistent"
+      ]
+     },
+     {
+      "w": "override",
+      "pos": "verb",
+      "def": "to be more powerful than something else and take control",
+      "ex": "Habit can override good financial intentions.",
+      "forms": [
+       "override",
+       "overrides"
+      ]
+     },
+     {
+      "w": "accumulate",
+      "pos": "verb",
+      "def": "to gradually collect or build up over time",
+      "ex": "AI tools accumulate a large amount of data about their users.",
+      "forms": [
+       "accumulates",
+       "accumulated"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "the state of being easily harmed or at risk",
+      "ex": "The storm exposed the vulnerability of the country's power grid.",
+      "forms": [
+       "vulnerability"
+      ]
+     },
+     {
+      "w": "convenience",
+      "pos": "noun",
+      "def": "the quality of being easy and saving time or effort",
+      "ex": "The convenience of online shopping comes with privacy trade-offs.",
+      "forms": [
+       "convenience"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people lost power during the Thanksgiving storm?",
+     "In your country, is there a time of year when everyone goes shopping at the same time?",
+     "Do you think people should change their spending habits when prices are rising?"
+    ],
+    "high": [
+     "What does the predicted rise in spending suggest about the relationship between financial worry and consumer behaviour?",
+     "Have you ever used an AI tool to help you make a decision — and did you trust it?",
+     "Is it reasonable to expect people to spend less during a recession or period of inflation, or is that an unfair demand?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NPR",
+     "headline": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
+     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Popular Science",
+     "headline": "Build a home or car emergency kit on the cheap during these Black Friday sales",
+     "url": "https://www.popsci.com/gear/black-friday-emergency-kit-deals/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you enjoy shopping, or do you find it stressful?",
+     "Do you prefer to shop online or in a physical store?",
+     "Do you ever make a shopping list before you go out to buy things?"
+    ],
+    "p2": {
+     "task": "Describe a time when you spent more money than you planned to",
+     "points": [
+      "What you were shopping for",
+      "When and where this happened",
+      "Who you were with, if anyone"
+     ],
+     "explain": "and explain how you felt about it afterwards"
+    },
+    "p3": [
+     "Why do you think so many people enjoy big shopping events like sales or discount days?",
+     "Some people say you can never really save money during a sale. Do you agree?",
+     "How do you think rising prices affect the way ordinary families decide what to buy?",
+     "Do you think technology such as artificial intelligence will change the way people shop in the future, and is that a positive development?"
+    ]
+   }
+  },
+  {
+   "id": "ukrainian-footballer-war",
+   "order": 20,
+   "place": "Kyiv, Ukraine",
+   "country": "Ukraine",
+   "region": "europe",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "A journalist finds his old teammate among Russia's war dead",
+    "high": "A leaked database reveals the unequal human cost of Russia's war"
+   },
+   "teaser": {
+    "low": "A man discovers that someone he played football with as a boy died fighting in Ukraine.",
+    "high": "Hacked death records expose who is really dying in Russia's war — and who is not."
+   },
+   "why": "Whether wealth and connections protect some Russians from the war while poorer men pay with their lives.",
+   "exam": "To what extent do governments have a responsibility to ensure that the burden of war falls equally across society?",
+   "hook": {
+    "low": "Have you ever lost touch with someone and later heard shocking news about them?",
+    "high": "When a country goes to war, is it fair that some people can find ways to avoid fighting while others cannot?"
+   },
+   "text": {
+    "a2": "A journalist was looking through millions of death certificates that had been leaked from Russia's government. He and his team had already found nearly half a million Russian soldiers who died in the war in Ukraine.\n\nOne evening, he searched for places where he grew up. He found the name of a man called Yuri, who had played football with him as a teenager. Yuri was 31 years old. He died in February 2025 in occupied Ukraine. The journalist had not spoken to Yuri in years and had no idea he had gone to fight.",
+    "b1": "A journalist spent weeks going through more than eleven million death certificates leaked from Russia's government statistics agency. Together with colleagues, he identified nearly half a million Russian soldiers killed in Ukraine. One evening, he searched for his own hometown and found a familiar name: Yuri, a quiet defender he had played football with as a teenager. Yuri was 31. He had died in February 2025 in a village in Russian-occupied Ukraine during an explosion in military operations.\n\nThe journalist did not know what had led Yuri to join the invasion. Yuri had worked as a car dealer before enlisting. The Russian military was offering large signing bonuses — in some cases several times the average annual wage. The journalist also noted that the war's death toll was deeply unequal: men in Russia's poorest regions were up to 32 times more likely to die than men of the same age in Moscow.",
+    "b2": "A journalist spent weeks analysing more than eleven million death certificates leaked from Rosstat, Russia's state statistics agency. His team identified nearly half a million Russian soldiers killed in Ukraine — the most detailed picture of Russia's losses in nearly five years of war. One evening, searching records from the wealthy area west of Moscow where he had grown up, he found the name of Yuri, a former teenage football teammate. Yuri was 31. He died in February 2025 during fighting in Russian-occupied Ukraine.\n\nThe journalist had no idea Yuri had enlisted, and does not know why he did. Before the war, Yuri worked as a car dealer and his family was not well-off. The military's signing bonuses — sometimes several times the average annual wage — may have been a factor. The data also revealed a stark inequality: men in Russia's poorest regions were up to 32 times more likely to die in the war than men of the same age in Moscow. Meanwhile, in a nearby luxury shopping complex, people could still buy Ferraris and designer goods despite western sanctions.",
+    "c1": "A journalist spent weeks combing through more than eleven million death certificates leaked from Rosstat, Russia's state statistics agency. Working with colleagues, he identified nearly half a million Russian soldiers killed in Ukraine — the most granular account yet of Russia's losses across nearly five years of war. The data was sorted by age, region, and cause of death. One evening, searching records from the privileged area west of Moscow where he had grown up, he found the name of a man he had once played football with as a teenager: Yuri, a quiet, unassuming defender. Yuri was 31 years old. He had died in February 2025 during fighting in a village in Russian-occupied Ukraine.\n\nThe journalist had no idea Yuri had joined the invasion. Before enlisting, Yuri had worked as a car dealer; his family was not wealthy. The Russian military's large financial incentives — signing bonuses sometimes amounting to several times the average annual salary — would have represented a transformative sum. The leaked data exposed a wider and deeply uncomfortable truth: men in Russia's poorest regions were up to 32 times more likely to die in the war than men of the same age in Moscow. The Kremlin, the journalist argues, has worked deliberately to shield the capital and its wealthy suburbs from the war's reality. Close to where Yuri grew up, luxury goods remained on sale despite western sanctions. The database gave a name and a face to that inequality."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "death certificate",
+      "pos": "noun",
+      "def": "an official document that records when and how someone died",
+      "ex": "The journalist read thousands of death certificates to find out who had died.",
+      "forms": [
+       "death certificates",
+       "certificate"
+      ]
+     },
+     {
+      "w": "leak",
+      "pos": "verb",
+      "def": "to give secret information to people who are not supposed to have it",
+      "ex": "Someone leaked private government files to the journalist.",
+      "forms": [
+       "leaked"
+      ]
+     },
+     {
+      "w": "enlist",
+      "pos": "verb",
+      "def": "to join the armed forces",
+      "ex": "Yuri enlisted in the Russian military before he died.",
+      "forms": [
+       "enlisted",
+       "enlisting"
+      ]
+     },
+     {
+      "w": "invasion",
+      "pos": "noun",
+      "def": "when an army enters and takes control of another country by force",
+      "ex": "Russia began its full-scale invasion of Ukraine in 2022.",
+      "forms": [
+       "invasion"
+      ]
+     },
+     {
+      "w": "unequal",
+      "pos": "adjective",
+      "def": "not the same for everyone; some people have more or less than others",
+      "ex": "The burden of the war was deeply unequal across Russian society.",
+      "forms": [
+       "unequal"
+      ]
+     },
+     {
+      "w": "signing bonus",
+      "pos": "noun",
+      "def": "a large sum of money paid to someone when they agree to join an organisation",
+      "ex": "The military offered large signing bonuses to encourage men to enlist.",
+      "forms": [
+       "signing bonuses"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "granular",
+      "pos": "adjective",
+      "def": "detailed and specific, covering small individual parts",
+      "ex": "The leaked data gave the most granular account yet of Russia's war losses.",
+      "forms": [
+       "granular"
+      ]
+     },
+     {
+      "w": "stark",
+      "pos": "adjective",
+      "def": "very obvious and impossible to ignore, especially when describing something harsh",
+      "ex": "The data revealed a stark inequality between rich and poor regions.",
+      "forms": [
+       "stark"
+      ]
+     },
+     {
+      "w": "shield",
+      "pos": "verb",
+      "def": "to protect someone or something from something harmful",
+      "ex": "The Kremlin worked to shield Moscow from the reality of the war.",
+      "forms": [
+       "shielded",
+       "shield"
+      ]
+     },
+     {
+      "w": "transformative",
+      "pos": "adjective",
+      "def": "so large or significant that it changes someone's life completely",
+      "ex": "The military bonus would have been a transformative sum for someone without wealth.",
+      "forms": [
+       "transformative"
+      ]
+     },
+     {
+      "w": "sanctions",
+      "pos": "noun",
+      "def": "official penalties, such as trade bans, imposed on a country by other nations",
+      "ex": "Western sanctions were meant to cut Russia off from luxury imports.",
+      "forms": [
+       "sanctions"
+      ]
+     },
+     {
+      "w": "appropriate",
+      "pos": "verb",
+      "def": "to take something, especially power or memory, and use it for your own purposes",
+      "ex": "Putin has appropriated the memory of the Soviet victory for political ends.",
+      "forms": [
+       "appropriated"
+      ]
+     },
+     {
+      "w": "inequality",
+      "pos": "noun",
+      "def": "a situation in which people are treated differently or have very different opportunities",
+      "ex": "The database gave a human face to the inequality of who dies in war.",
+      "forms": [
+       "inequality"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How did the journalist find out that his former teammate Yuri had died?",
+     "Is it common in your country for people to find out important news about old friends or classmates through the internet or official records?",
+     "Do you think it is fair that richer people can avoid fighting in a war while poorer people cannot? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that luxury goods were still on sale near where Yuri grew up suggest about how the war affected different parts of Russian society?",
+     "Has your country ever experienced a situation where the cost of a crisis — a war, an economic collapse, a disaster — fell much more heavily on some groups than others?",
+     "To what extent do you think financial incentives, rather than belief in a cause, drive ordinary people to fight in modern wars?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+     "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you still in touch with people you knew when you were young, such as old classmates or teammates?",
+     "Did you play any team sports or join any clubs when you were growing up?",
+     "Do you think it is important to stay connected with people from your past?"
+    ],
+    "p2": {
+     "task": "Describe a person from your past who made an impression on you",
+     "points": [
+      "Who this person was and how you knew them",
+      "When you spent time together",
+      "What kind of person they were"
+     ],
+     "explain": "and explain why you still think about them"
+    },
+    "p3": [
+     "Do you think people from wealthier backgrounds generally have more opportunities in life than those from poorer ones?",
+     "In what ways can financial need push people into making difficult or risky choices?",
+     "Some people argue that in many countries, it is the poorest people who bear the heaviest burdens during a national crisis. Why might that be?",
+     "How far do you think governments have a responsibility to ensure that sacrifices during difficult times are shared equally across society?"
+    ]
+   }
+  },
+  {
+   "id": "bellingham-red-card",
+   "order": 21,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Real Madrid lose at home and Bellingham is sent off",
+    "high": "Bellingham dismissed for diving as Real Madrid fall to Alavés"
+   },
+   "teaser": {
+    "low": "A smaller team beat Real Madrid, and their star player was shown a red card.",
+    "high": "VAR exposed a simulation that cost Real Madrid a man, a penalty, and three points."
+   },
+   "why": "Whether VAR makes football fairer or just creates more controversy and delays.",
+   "exam": "To what extent has video review technology improved decision-making in professional sport?",
+   "hook": {
+    "low": "Have you ever seen a decision in sport that you thought was totally wrong?",
+    "high": "Should referees have the final say in football, or should technology always be able to overrule them?"
+   },
+   "text": {
+    "a2": "Real Madrid lost 2-1 to Alavés at home on Saturday. It was their first home defeat this season, and it ended a ten-game winning run. Alavés scored twice, and Kylian Mbappé scored once for Real Madrid.\n\nLate in the game, the referee gave Real Madrid a penalty. Then he watched a video replay and changed his mind. He decided that Jude Bellingham had fallen down on purpose to win the penalty. Bellingham already had one yellow card, so he got a second one and had to leave the pitch. Real Madrid finished the game with ten players and lost.",
+    "b1": "Real Madrid lost 2-1 to Alavés at the Bernabéu on Saturday, ending a ten-game winning run across all competitions. It was also their first home defeat of the season. Toni Martínez and Ángel Pérez scored for the visitors, and Mbappé got one back for Real, but it was not enough.\n\nThe match ended in controversy. In the 86th minute, the referee gave Real Madrid a penalty for a foul on Bellingham. After a VAR review, however, the referee went to the pitchside monitor and overturned his decision. He judged that Bellingham had dived. Because Bellingham already had a yellow card, he received a second and was sent off. Real Madrid played the final minutes with ten men. After the game, manager José Mourinho said the responsibility for the defeat was his.",
+    "b2": "Real Madrid suffered a shock 2-1 home defeat to Alavés on Saturday, ending both a ten-game winning streak and their unbeaten home record for the season. Toni Martínez opened the scoring after a defensive error by Dean Huijsen, and Ángel Pérez added a second early in the second half. Mbappé reduced the deficit with a fierce left-foot strike, but Real could not find an equaliser.\n\nThe result was shaped by a dramatic VAR intervention late in the game. The referee initially awarded Real a penalty in the 86th minute for what appeared to be a foul on Bellingham. After reviewing the incident on the pitchside monitor, he overturned the decision, ruling that Bellingham had simulated contact. As Bellingham was already on a yellow card, he received a second and was dismissed, leaving Real with ten men for the closing minutes. The defeat pushed Real to third in La Liga, three points behind leaders Barcelona, who also have a game in hand.",
+    "c1": "Real Madrid's 2-1 home defeat to Alavés on Saturday was a result built on defensive carelessness and finished off by a moment of serious controversy. Toni Martínez exploited a slip by Dean Huijsen to put the visitors ahead in the 22nd minute, and Ángel Pérez made it two before the hour. Mbappé's sharp left-foot finish gave Real hope, but the game's decisive moment arrived in the 86th minute, and it had nothing to do with finishing or tactics.\n\nThe referee awarded Real a penalty for an apparent foul on Bellingham, only to reverse the decision after VAR directed him to the pitchside monitor. The review showed no contact, and the referee concluded that Bellingham had dived. With a yellow card already against his name, Bellingham was sent off, reducing Real to ten men and extinguishing any realistic chance of a comeback. The incident raises a question that VAR has not resolved: whether the technology has made officials more accurate or simply given them more opportunities to second-guess themselves under pressure. Mourinho, to his credit, deflected blame away from his players and accepted personal responsibility for the loss. Real now sit third, three points behind Barcelona with the Spanish champions also holding a game in hand — a gap that, this early in the season, is already beginning to feel significant."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "defeat",
+      "pos": "noun",
+      "def": "when you lose a game or competition",
+      "ex": "It was the team's first home defeat of the year.",
+      "forms": [
+       "defeat"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a free kick or shot given because the other team broke a rule",
+      "ex": "The referee gave a penalty in the last few minutes.",
+      "forms": [
+       "penalty"
+      ]
+     },
+     {
+      "w": "referee",
+      "pos": "noun",
+      "def": "the person who makes the decisions during a match",
+      "ex": "The referee stopped the game to watch the video.",
+      "forms": [
+       "referee"
+      ]
+     },
+     {
+      "w": "replay",
+      "pos": "noun",
+      "def": "a recording of something that just happened, watched again",
+      "ex": "They showed the replay three times on television.",
+      "forms": [
+       "replay"
+      ]
+     },
+     {
+      "w": "yellow card",
+      "pos": "noun",
+      "def": "a warning given to a player for bad behaviour",
+      "ex": "A player who gets two yellow cards must leave the pitch.",
+      "forms": [
+       "yellow card"
+      ]
+     },
+     {
+      "w": "dive",
+      "pos": "verb",
+      "def": "to fall down on purpose to trick the referee",
+      "ex": "The referee thought the player tried to dive to win a penalty.",
+      "forms": [
+       "dived"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "simulation",
+      "pos": "noun",
+      "def": "pretending to be fouled in order to win a penalty",
+      "ex": "He was booked for simulation after the replay showed no contact.",
+      "forms": [
+       "simulation"
+      ]
+     },
+     {
+      "w": "overturned",
+      "pos": "verb",
+      "def": "officially changed a decision that had already been made",
+      "ex": "The referee overturned the penalty after watching the monitor.",
+      "forms": [
+       "overturned"
+      ]
+     },
+     {
+      "w": "intervention",
+      "pos": "noun",
+      "def": "an action that changes what is happening",
+      "ex": "The VAR intervention came just two minutes before the final whistle.",
+      "forms": [
+       "intervention"
+      ]
+     },
+     {
+      "w": "deficit",
+      "pos": "noun",
+      "def": "the gap between your score and the other team's higher score",
+      "ex": "Mbappé's goal reduced the deficit to one.",
+      "forms": [
+       "deficit"
+      ]
+     },
+     {
+      "w": "dismissed",
+      "pos": "verb",
+      "def": "ordered to leave the pitch and take no further part",
+      "ex": "Bellingham was dismissed after his second yellow card.",
+      "forms": [
+       "dismissed"
+      ]
+     },
+     {
+      "w": "unbeaten",
+      "pos": "adjective",
+      "def": "having not lost any match during a period",
+      "ex": "The team's unbeaten home record ended on Saturday night.",
+      "forms": [
+       "unbeaten"
+      ]
+     },
+     {
+      "w": "attributed",
+      "pos": "verb",
+      "def": "said that something was the cause or responsibility of a particular person",
+      "ex": "Mourinho attributed the defeat to his own decisions.",
+      "forms": [
+       "attributed"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What mistake did a Real Madrid defender make before the first goal?",
+     "Does VAR technology exist in football in your country? Have you ever seen it change a decision?",
+     "Do you think it is fair to send a player off for diving? Why or why not?"
+    ],
+    "high": [
+     "What does Mourinho's public statement after the match suggest about how he manages his players?",
+     "Have you ever watched a match where a late decision completely changed how you felt about the result?",
+     "Do you think VAR has made football more just, or has it introduced a different kind of unfairness?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+     "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "CNA",
+     "headline": "Real Madrid suffer shock home defeat by Alaves as Bellingham sees red",
+     "url": "https://www.channelnewsasia.com/sport/real-madrid-suffer-shock-home-defeat-alaves-bellingham-sees-red-6589951",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you watch football or any other sport regularly?",
+     "Have you ever played football yourself, even just for fun?",
+     "Do you think it matters a lot to people in your country when their favourite team loses?"
+    ],
+    "p2": {
+     "task": "Describe a sporting event you watched that was exciting or surprising",
+     "points": [
+      "What the event was and where you watched it",
+      "When it took place",
+      "Who you watched it with"
+     ],
+     "explain": "and explain what made it so memorable for you"
+    },
+    "p3": [
+     "Do you think using video technology to review decisions makes sport fairer for everyone?",
+     "Some fans say that stopping the game to check a video replay spoils the excitement. Do you agree?",
+     "How important do you think it is for players to be honest and avoid cheating, even if the referee does not notice?",
+     "Do you think the pressure on professional athletes to win at all costs can sometimes lead them to behave in ways they otherwise would not?"
+    ]
+   }
+  },
+  {
+   "id": "marquez-bike-fire",
+   "order": 22,
+   "place": "Valencia, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 39.4893,
+   "lon": -0.3313,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Marc Márquez's last race starts badly after his bike catches fire",
+    "high": "Fire and penalty end Márquez's farewell sprint in chaos"
+   },
+   "teaser": {
+    "low": "The world champion had to jump off his burning bike before the race even started.",
+    "high": "A fire on the start line and a harsh penalty ruined Márquez's final sprint appearance."
+   },
+   "why": "Whether the stewards' decision to penalise Márquez was fair when the delay was caused by a technical failure, not by him.",
+   "exam": "To what extent should officials take exceptional circumstances into account when applying sporting rules?",
+   "hook": {
+    "low": "Have you ever been punished for something that was not your fault?",
+    "high": "Should rules in sport ever be bent when something goes wrong through no fault of the competitor?"
+   },
+   "text": {
+    "a2": "Marc Márquez is one of the most famous motorcycle racers in the world. He won his eighth world championship last weekend, and Saturday's sprint race in Valencia was one of his last races before he retires.\n\nBefore the sprint started, Márquez's bike caught fire on the start line. He had to jump off it quickly. He switched to a spare bike, but the officials gave him a penalty for leaving the start line early. He finished 13th and got no points. Marco Bezzecchi won the race from start to finish.",
+    "b1": "Marc Márquez, who recently won his eighth world championship, was riding his final MotoGP sprint race in Valencia when his Ducati caught fire on the start line. The starting lights failed to go out, causing a delay, and Márquez had to push his smoking bike away and return to the garage.\n\nOfficials allowed him to rejoin the race on a spare bike, but they gave him a double long-lap penalty for leaving the grid before the start. The crowd booed the decision. The penalty dropped him to 13th place, outside the points. Marco Bezzecchi led the race from the beginning and won comfortably, with Jorge Martín second and Enea Bastianini third.",
+    "b2": "Marc Márquez arrived in Valencia having just secured a record-equalling eighth world championship, with Saturday's sprint marking one of his final appearances in MotoGP before retirement. The race, however, began in chaos. The starting lights failed to operate correctly, and during the delay Márquez's Ducati caught fire on the grid. He was forced to leap off the bike and push it clear before returning to the garage.\n\nStewards permitted him to restart from his original grid position on a spare machine, but issued a double long-lap penalty for leaving the grid before the race began. The home crowd responded with loud boos. Despite Márquez taking greater risks than usual to compensate, the two penalties dropped him from contention, and he finished 13th, out of the points. Marco Bezzecchi won the reduced 12-lap race from start to finish, with Jorge Martín second and Enea Bastianini third.",
+    "c1": "Marc Márquez came to Valencia as an eight-time world champion preparing to retire, and Saturday's sprint was intended to be a celebration of that career. Instead, it became a study in the tension between strict rule enforcement and sporting common sense. When the starting lights failed, a delay followed during which Márquez's Ducati began to smoke and then caught fire on the grid. He had no choice but to abandon the bike.\n\nStewards allowed him back onto the grid on a spare machine but imposed a double long-lap penalty for leaving his position before the start, a rule designed to prevent deliberate advantage-seeking. The crowd at the Circuit Ricardo Tormo made their feelings clear with sustained booing, and there was a reasonable argument that applying the rule mechanically, without weighing the circumstances, produced an unjust outcome. The penalties dismantled any chance Márquez had of a meaningful final sprint result, sending him from third to 14th across the two long-lap loops, and he crossed the line 13th. Bezzecchi won with authority, but the story of the race was whether officials served the sport well by holding rigidly to the letter of the rules when the fault lay not with the rider but with a technical failure outside his control."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "retire",
+      "pos": "verb",
+      "def": "to stop working permanently, often at the end of a career",
+      "ex": "He decided to retire after thirty years as a teacher.",
+      "forms": [
+       "retiring",
+       "retire"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a punishment given to a player or team for breaking a rule",
+      "ex": "The referee gave him a penalty for the foul.",
+      "forms": [
+       "penalty",
+       "penalised"
+      ]
+     },
+     {
+      "w": "champion",
+      "pos": "noun",
+      "def": "the person or team that wins a competition",
+      "ex": "She became the national champion at the age of nineteen.",
+      "forms": [
+       "champion",
+       "championship"
+      ]
+     },
+     {
+      "w": "spare",
+      "pos": "adjective",
+      "def": "kept in reserve in case the main one is needed",
+      "ex": "He always carries a spare tyre in the car.",
+      "forms": [
+       "spare"
+      ]
+     },
+     {
+      "w": "grid",
+      "pos": "noun",
+      "def": "the rows of starting positions on a race track",
+      "ex": "The fastest driver starts from the front of the grid.",
+      "forms": [
+       "grid"
+      ]
+     },
+     {
+      "w": "abandon",
+      "pos": "verb",
+      "def": "to leave something behind and not go back for it",
+      "ex": "They had to abandon the car when it broke down.",
+      "forms": [
+       "abandon",
+       "abandoned"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "contention",
+      "pos": "noun",
+      "def": "a position in which winning is still possible",
+      "ex": "An early injury took her out of contention for the gold medal.",
+      "forms": [
+       "contention"
+      ]
+     },
+     {
+      "w": "impose",
+      "pos": "verb",
+      "def": "to give or force a punishment or rule on someone",
+      "ex": "The court imposed a large fine on the company.",
+      "forms": [
+       "imposed",
+       "impose"
+      ]
+     },
+     {
+      "w": "compensate",
+      "pos": "verb",
+      "def": "to do something to make up for a loss or disadvantage",
+      "ex": "He worked harder to compensate for his slow start.",
+      "forms": [
+       "compensate",
+       "compensating"
+      ]
+     },
+     {
+      "w": "deliberate",
+      "pos": "adjective",
+      "def": "done on purpose, not by accident",
+      "ex": "The referee decided the foul was deliberate.",
+      "forms": [
+       "deliberate"
+      ]
+     },
+     {
+      "w": "mechanical",
+      "pos": "adjective",
+      "def": "done exactly by following rules without thinking about the situation",
+      "ex": "A mechanical application of the law can produce unfair results.",
+      "forms": [
+       "mechanically"
+      ]
+     },
+     {
+      "w": "authority",
+      "pos": "noun",
+      "def": "confident control; here, to win clearly and without being challenged",
+      "ex": "She answered every question with authority.",
+      "forms": [
+       "authority",
+       "with authority"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing for a long time without stopping",
+      "ex": "There was sustained applause at the end of the concert.",
+      "forms": [
+       "sustained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Marc Márquez finish outside the points in the sprint race?",
+     "Is it common in your country for sports officials to be strict about rules even in unusual situations?",
+     "Do you think the penalty given to Márquez was fair? Why or why not?"
+    ],
+    "high": [
+     "What does the crowd's reaction tell us about how fans felt the stewards had handled the situation?",
+     "Have you ever seen or experienced a rule applied in a way that felt unfair given the circumstances?",
+     "Should sporting bodies ever have the power to set aside a standard penalty when the cause of the rule-break was clearly outside the competitor's control?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Marc Márquez’s bike catches fire to delay final sprint of MotoGP career",
+     "url": "https://www.theguardian.com/sport/2026/nov/28/marc-marquezs-bike-fire-delay-final-sprint-motogp-ducati",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you follow any motorsports, such as Formula 1 or motorbike racing?",
+     "Have you ever ridden a motorbike or a bicycle competitively?",
+     "Do you think it takes a special kind of personality to compete in dangerous sports?"
+    ],
+    "p2": {
+     "task": "Describe a time when something went wrong for you just before or during an important event",
+     "points": [
+      "What the event was",
+      "What went wrong and when it happened",
+      "How you reacted in the moment"
+     ],
+     "explain": "and explain what you learned from that experience"
+    },
+    "p3": [
+     "Do you think the rules in sport should ever take into account circumstances that were outside a competitor's control?",
+     "How do you think crowds and supporters affect the way officials or referees make decisions?",
+     "Some people argue that strict rule-following is always fairer than allowing exceptions, even in unusual situations. Do you agree?",
+     "In professional sport, who do you think should have the final say on whether a rule has been applied fairly — the officials, the governing body, or someone else entirely?"
+    ]
+   }
+  },
+  {
+   "id": "starlink-iran-attack",
+   "order": 23,
+   "place": "Washington, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Iran used Elon Musk's internet service to attack US soldiers",
+    "high": "Iran exploited Starlink to coordinate strikes against US forces, report says"
+   },
+   "teaser": {
+    "low": "Iran secretly used Elon Musk's satellite internet during fighting with the US.",
+    "high": "A leaked report claims Iran used Starlink to direct drone attacks — without Musk's knowledge."
+   },
+   "why": "A private company's technology was used in a war, and the owner says he knew nothing about it — who is responsible?",
+   "exam": "To what extent should private technology companies be held accountable when their products are used in military conflicts?",
+   "hook": {
+    "low": "Should a company be blamed for how strangers use its product?",
+    "high": "When a private company's technology is used as a weapon, who bears moral and legal responsibility?"
+   },
+   "text": {
+    "a2": "Iran used Elon Musk's satellite internet service, Starlink, to help attack US soldiers, a US newspaper reported. Iran is not allowed to use Starlink, but it used it anyway. The attacks happened in early 2026, when the US, Israel, and Iran were fighting each other directly.\n\nMusk was very angry when he found out. He did not know Iran was using his service. One serious attack happened on 1 March 2026 in Kuwait. Six US soldiers were killed and more than twenty were hurt.",
+    "b1": "Iran used Elon Musk's Starlink satellite internet to help direct drone attacks against US forces during the conflict between the US, Israel, and Iran in early 2026, according to a report in the Washington Post. Iran is not licensed to use Starlink, but as US forces destroyed Iran's normal communication systems, Iran turned to Starlink as a replacement.\n\nMusk reportedly did not know this was happening. When he found out, he was furious and formed a team to investigate. Separately, the US military was also using a military version of Starlink, called Starshield, to launch one-way drones — something Musk said broke the terms of his commercial agreement. He was unhappy with both sides.",
+    "b2": "Iran used Elon Musk's Starlink satellite internet to coordinate drone attacks on US forces during the Iran conflict of early 2026, the Washington Post reported, citing four sources. Because US forces had destroyed Iran's traditional communication systems, Iran turned to Starlink as an alternative. Starlink is not licensed to operate in Iran, but Musk had previously acknowledged that the service was active there.\n\nMusk learned of the situation in March 2026 and was described as furious. He assembled a team to investigate the two unauthorised uses his staff had identified. The report also revealed that the US military was using Starshield — the cheaper, ground-operations version of Musk's military service — to launch suicide drones, which Musk said violated his commercial terms. The Pentagon denied the existence of a key internal briefing document cited in the report. The attack most closely linked to the period of Iran's Starlink use was a drone strike in Kuwait on 1 March 2026, in which six US Army Reserve soldiers were killed and over twenty wounded.",
+    "c1": "Iran used Elon Musk's Starlink satellite internet to command forces and coordinate drone attacks on US troops during the height of the 2026 Iran conflict, the Washington Post reported, citing four sources with knowledge of the matter. As US strikes dismantled Iran's conventional communication infrastructure, Iran turned to Starlink as a workaround — despite the service having no licence to operate in Iran. Musk had previously acknowledged that Starlink was nonetheless active in the country, and the US government had itself smuggled thousands of terminals into Iran to support protesters during earlier unrest.\n\nThe report places Musk in an uncomfortable position. He was apparently unaware of the unauthorised use until March 2026 — the conflict's most intense phase — and reacted with fury, forming a team to investigate. Yet the same investigation also revealed that the US military was operating Starshield, the discounted ground-operations tier of his military service, to launch suicide drones, which Musk publicly stated violated his commercial terms. He was reportedly unhappy with both parties. The Pentagon denied that a Central Command briefing on the matter had ever been given to Defence Secretary Pete Hegseth. The attack most directly associated with the period in question was a drone strike on a US tactical operations centre in Kuwait on 1 March 2026, which killed six Army Reserve soldiers and wounded more than twenty. Whether Starlink played a role in that specific attack remains unanswered."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "satellite",
+      "pos": "noun",
+      "def": "a machine sent into space that sends signals to Earth",
+      "ex": "Starlink uses satellites to give people internet anywhere in the world",
+      "forms": [
+       "satellite",
+       "satellites"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent act against a person, place, or group",
+      "ex": "Six soldiers were killed in the attack",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "soldier",
+      "pos": "noun",
+      "def": "a person who fights in an army",
+      "ex": "More than twenty soldiers were hurt",
+      "forms": [
+       "soldier",
+       "soldiers"
+      ]
+     },
+     {
+      "w": "licence",
+      "pos": "noun",
+      "def": "official permission to do something",
+      "ex": "Iran did not have a licence to use the service",
+      "forms": [
+       "licence",
+       "licensed"
+      ]
+     },
+     {
+      "w": "furious",
+      "pos": "adjective",
+      "def": "extremely angry",
+      "ex": "Musk was furious when he found out",
+      "forms": [
+       "furious"
+      ]
+     },
+     {
+      "w": "investigate",
+      "pos": "verb",
+      "def": "to try to find out the truth about something",
+      "ex": "He formed a team to investigate",
+      "forms": [
+       "investigate",
+       "investigating"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coordinate",
+      "pos": "verb",
+      "def": "to organise different parts of an activity so they work together",
+      "ex": "Iran used Starlink to coordinate its drone attacks",
+      "forms": [
+       "coordinate",
+       "coordinating",
+       "coordinated"
+      ]
+     },
+     {
+      "w": "unauthorised",
+      "pos": "adjective",
+      "def": "done without official permission",
+      "ex": "Musk's team found two unauthorised uses of the service",
+      "forms": [
+       "unauthorised"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country or organisation depends on, such as roads or communications",
+      "ex": "US strikes destroyed Iran's communication infrastructure",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "workaround",
+      "pos": "noun",
+      "def": "a method of getting around a problem or restriction",
+      "ex": "Iran used Starlink as a workaround after losing its normal systems",
+      "forms": [
+       "workaround"
+      ]
+     },
+     {
+      "w": "dismantled",
+      "pos": "verb",
+      "def": "broke apart and destroyed a system piece by piece",
+      "ex": "US forces dismantled Iran's conventional communication systems",
+      "forms": [
+       "dismantled"
+      ]
+     },
+     {
+      "w": "tier",
+      "pos": "noun",
+      "def": "one level within a set of different levels or options",
+      "ex": "The US military used a cheaper tier of the military service",
+      "forms": [
+       "tier",
+       "tiers"
+      ]
+     },
+     {
+      "w": "conventional",
+      "pos": "adjective",
+      "def": "of the usual or traditional kind",
+      "ex": "Iran had to abandon its conventional communications",
+      "forms": [
+       "conventional"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened on 1 March 2026 in Kuwait?",
+     "Does your country have rules about which foreign internet or technology services people can use?",
+     "Do you think Musk should be held responsible for how Iran used his service?"
+    ],
+    "high": [
+     "The report says Musk was unhappy with both Iran and the US military — what does that suggest about his relationship with the US government?",
+     "Have you ever used a service or product in a way that broke its terms — and did you think about that at the time?",
+     "Should private companies like SpaceX have the right to decide which countries or groups can use their technology, even during a war?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "headline": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+     "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming'",
+     "url": "https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use the internet in your daily life?",
+     "Do you think technology makes life easier or more complicated?",
+     "Have you ever had a problem because a piece of technology stopped working?"
+    ],
+    "p2": {
+     "task": "Describe a time when you used technology in an unexpected or creative way to solve a problem",
+     "points": [
+      "What the problem was and what technology you used",
+      "When this happened and where you were",
+      "Who else was involved, if anyone"
+     ],
+     "explain": "and explain why you chose that technology and how well it worked"
+    },
+    "p3": [
+     "Do you think ordinary people understand enough about how the technology they use every day actually works?",
+     "Should companies be responsible for checking who is using their products and how?",
+     "When a private company's technology causes harm, who do you think should be held accountable — the company, the government, or the people who misused it?",
+     "Some people argue that technology has no nationality and should be freely available to everyone. How far do you agree, and where do you think the limits should be?"
+    ]
+   }
+  },
+  {
+   "id": "cop31-fossil-fuels",
+   "order": 24,
+   "place": "Antalya, Turkey",
+   "country": "Turkey",
+   "region": "mideast",
+   "lat": 36.8969,
+   "lon": 30.7133,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "World climate talks end without a deal",
+    "high": "COP31 collapses over fossil fuel language"
+   },
+   "teaser": {
+    "low": "Countries could not agree on the words to use about oil and gas.",
+    "high": "Deadlock over a single phrase brought the summit to an unglamorous end."
+   },
+   "why": "Some countries depend on oil and gas money, while others face flooding and drought — whose interests should come first?",
+   "exam": "To what extent should international climate agreements hold all nations to the same standards, regardless of their level of development?",
+   "hook": {
+    "low": "Should your country use less oil and gas, even if it costs jobs?",
+    "high": "When economic survival and climate action conflict, who should decide which takes priority?"
+   },
+   "text": {
+    "a2": "Every year, world leaders meet to talk about climate change. This year, the meeting was in Antalya, Turkey. It is called COP31.\n\nThe talks were supposed to finish on 20 November, but they went on two more days. In the end, there was no agreement. Some countries and the European Union refused to sign a deal that did not mention fossil fuels — the oil, gas and coal that heat the planet.",
+    "b1": "COP31, the United Nations climate summit, took place in Antalya, Turkey. Tens of thousands of people attended. The talks were due to end on 20 November 2026, but ran two days over schedule.\n\nThe central problem was a disagreement about language. Several countries and the European Union refused to accept a final agreement that did not name fossil fuels as a cause of global warming. Other parties would not accept that wording. Because neither side gave way, the talks collapsed without a deal.",
+    "b2": "The COP31 United Nations climate summit in Antalya, Turkey, ended without an agreement after negotiations ran two days beyond their scheduled close on 20 November 2026. Tens of thousands of delegates attended, but the talks broke down over a single point of language.\n\nA group of countries, including European Union members, refused to accept any final text that did not explicitly name fossil fuels as a driver of global warming. Other parties opposed that wording. Neither bloc was willing to compromise, and the summit collapsed. The failure means that the international community leaves Antalya with no new binding commitments on the energy sources most responsible for rising global temperatures.",
+    "c1": "COP31, held in Antalya, Turkey, ended in failure after negotiations stretched two days past their scheduled deadline of 20 November 2026, with no final agreement reached. The summit drew tens of thousands of participants, yet the entire process unravelled over a question of wording rather than targets or funding.\n\nThe sticking point was whether the final text would name fossil fuels — oil, gas and coal — as causes of global warming. The European Union and several other countries held firm: they would not sign a document that avoided the phrase. A competing bloc refused to accept it. With neither side prepared to move, the talks collapsed entirely. The outcome is significant not just as a diplomatic failure, but because it reflects a deeper tension: nations that extract and sell fossil fuels have strong economic reasons to resist language that frames those fuels as the problem. Until that tension is resolved, observers argue, any agreement reached at future summits risks being built on deliberate vagueness."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "climate",
+      "pos": "noun",
+      "def": "the typical weather conditions in a place over a long time",
+      "ex": "Scientists say the world's climate is getting warmer.",
+      "forms": [
+       "climate"
+      ]
+     },
+     {
+      "w": "fossil fuels",
+      "pos": "noun phrase",
+      "def": "coal, oil and gas, formed underground over millions of years",
+      "ex": "Burning fossil fuels releases carbon dioxide into the air.",
+      "forms": [
+       "fossil fuels"
+      ]
+     },
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a decision that two or more parties both accept",
+      "ex": "The two countries signed a trade agreement.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "summit",
+      "pos": "noun",
+      "def": "a formal meeting of leaders from many countries",
+      "ex": "World leaders flew to Turkey for the climate summit.",
+      "forms": [
+       "summit"
+      ]
+     },
+     {
+      "w": "mention",
+      "pos": "verb",
+      "def": "to say or write the name of something",
+      "ex": "The report does not mention the cost.",
+      "forms": [
+       "mention"
+      ]
+     },
+     {
+      "w": "refused",
+      "pos": "verb",
+      "def": "said no to something; would not accept it",
+      "ex": "She refused to sign the contract.",
+      "forms": [
+       "refused"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "collapsed",
+      "pos": "verb",
+      "def": "fell apart suddenly and completely",
+      "ex": "The peace talks collapsed after three days.",
+      "forms": [
+       "collapsed"
+      ]
+     },
+     {
+      "w": "explicit",
+      "pos": "adjective",
+      "def": "clear and direct, leaving nothing out",
+      "ex": "The contract was explicit about the payment date.",
+      "forms": [
+       "explicitly"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of countries or parties acting together",
+      "ex": "The voting bloc held enough seats to block the bill.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "wording",
+      "pos": "noun",
+      "def": "the exact words chosen in a document or statement",
+      "ex": "The lawyers argued about the wording of the clause.",
+      "forms": [
+       "wording"
+      ]
+     },
+     {
+      "w": "commitments",
+      "pos": "noun",
+      "def": "serious promises to do something",
+      "ex": "The government made commitments to cut emissions by 2030.",
+      "forms": [
+       "commitments"
+      ]
+     },
+     {
+      "w": "unravelled",
+      "pos": "verb",
+      "def": "came apart or fell to pieces gradually",
+      "ex": "Years of negotiation unravelled in a single afternoon.",
+      "forms": [
+       "unravelled"
+      ]
+     },
+     {
+      "w": "deliberate",
+      "pos": "adjective",
+      "def": "done on purpose; intended",
+      "ex": "The vague language was a deliberate choice to avoid conflict.",
+      "forms": [
+       "deliberate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the COP31 climate talks take place, and when were they supposed to end?",
+     "In your country, do people talk much about climate change in everyday life?",
+     "Do you think it matters whether a climate agreement uses the exact words \"fossil fuels\"? Why or why not?"
+    ],
+    "high": [
+     "What does the collapse of the talks suggest about the real obstacles to international climate action?",
+     "Has your country ever had a situation where economic interests blocked an environmental agreement?",
+     "Is a climate summit that ends without a deal worse than no summit at all?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NPR",
+     "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "Do you try to do anything in your daily life to help the environment?",
+     "Has the weather in your country changed noticeably during your lifetime?",
+     "Do you think young people today care more about the environment than older generations do?"
+    ],
+    "p2": {
+     "task": "Describe a time when you changed your behaviour to be more environmentally friendly",
+     "points": [
+      "What change you made and why you decided to make it",
+      "When you made this change and how long it lasted",
+      "Who or what influenced your decision"
+     ],
+     "explain": "and explain how easy or difficult the change was and whether you think it made a real difference"
+    },
+    "p3": [
+     "Why do you think it is so difficult for different countries to agree on how to deal with climate change?",
+     "Some countries earn most of their money from oil and gas. Do you think they should be expected to give that up at the same speed as richer countries?",
+     "How much responsibility do ordinary citizens have for solving environmental problems, compared with governments and large companies?",
+     "If international agreements keep failing, what other ways might countries or communities try to protect the environment independently?"
+    ]
+   }
+  },
+  {
+   "id": "us-india-tariffs",
+   "order": 25,
+   "place": "New Delhi, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "title": {
+    "low": "The US and India agree a new trade deal",
+    "high": "India secures tariff edge in new US trade framework"
+   },
+   "teaser": {
+    "low": "The US will charge India lower taxes on goods than it charges some other countries.",
+    "high": "A new US tariff proposal gives India a slight competitive advantage over Southeast Asian rivals — but at a significant price."
+   },
+   "why": "Whether a country should change its farming and industry rules to get a better deal from a more powerful partner.",
+   "exam": "To what extent should developing economies accept conditions set by powerful trade partners in order to gain market access?",
+   "hook": {
+    "low": "Should your country change its rules to get a better deal from a bigger country?",
+    "high": "When a powerful country offers a better trade deal in exchange for policy changes, is that fair negotiation or economic pressure?"
+   },
+   "text": {
+    "a2": "The United States wants to charge a tax on goods that come from India. This tax is called a tariff. The US says India's tariff will be 25%, but it can go down to 17% if the two countries sign a trade deal. That rate is lower than the rate for Vietnam and several other Asian countries.\n\nTo get this better rate, India has agreed to several things. It will cut its own taxes on American farm products, alcohol, and technology goods. India has also promised to buy 500 billion dollars of American products over five years, including energy and aircraft.",
+    "b1": "The United States has proposed a new set of tariffs on goods from other countries. Under this plan, India would face a 25% tax, which could fall to 17% after a trade deal is signed. This is a slightly better rate than those offered to Vietnam and several Southeast Asian nations, which India sees as direct competitors in markets for textiles, electronics, and chemicals.\n\nIn return, India has made significant concessions. It has agreed to reduce or remove tariffs on American farm products, including wine, tree nuts, and soybean oil, and to ease restrictions on US medical devices and technology imports. India has also committed to purchasing 500 billion dollars' worth of American goods — including energy, aircraft, and technology — over the next five years.",
+    "b2": "The United States Trade Representative has proposed a new tariff structure that would place a 25% tax on Indian exports, falling to 17% once a formal trade agreement is signed. The rate is marginally better than those offered to Vietnam and several ASEAN economies, which India competes with directly across sectors including textiles, electronics, and pharmaceuticals. For India, securing this relative advantage was a core objective in trade negotiations.\n\nThe US justification for the tariffs centres on what it describes as India's policies of \"excess capacity\" — producing more than the market needs and undercutting rivals. The USTR also pointed to India's heavy reliance on Chinese manufacturing inputs, noting that Indian imports of intermediate goods from China nearly doubled between 2017 and 2025.\n\nTo secure the lower rate, India has agreed to reduce tariffs on a wide range of American agricultural and industrial goods, ease import restrictions on US medical devices and technology, and commit to purchasing 500 billion dollars of American products over five years. These are substantial concessions from a country that has historically protected its domestic industries carefully.",
+    "c1": "The United States Trade Representative has proposed a tariff of 25% on Indian exports, reducible to 17% upon conclusion of a formal trade agreement — a rate fractionally better than those extended to Vietnam and most ASEAN economies. Given that India competes directly with these countries in pharmaceuticals, textiles, electronics, and chemicals, the tariff differential matters commercially, even if the margin is narrow.\n\nThe US framing is pointed. Washington argues that India's industrial policies — particularly its Make in India programme and production-linked incentives — artificially inflate competitiveness, and that India's surging imports of intermediate goods from China, up 97% between 2017 and 2025, distort fair competition in downstream markets. India supplies roughly a third of US pharmaceutical exports and nearly half of all generic prescriptions filled in the United States, a dependency Washington clearly views as a vulnerability requiring leverage.\n\nWhat India has conceded is substantial. The agreement requires reducing or eliminating tariffs on a broad range of US agricultural products — wine, tree nuts, soybean oil, animal feed — sectors India has historically shielded from foreign competition. India must also ease access for US medical devices and technology goods, and has committed to purchasing 500 billion dollars of American products over five years. The deal reflects a recurring tension in asymmetric trade negotiations: the smaller economy gains market access and a competitive edge, but only by accepting conditions set almost entirely by the larger one."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a tax charged on goods coming into a country",
+      "ex": "The government raised the tariff on imported cars.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "trade deal",
+      "pos": "noun",
+      "def": "an agreement between countries about buying and selling goods",
+      "ex": "The two countries signed a trade deal last year.",
+      "forms": [
+       "trade deal"
+      ]
+     },
+     {
+      "w": "export",
+      "pos": "noun",
+      "def": "a product sold to another country",
+      "ex": "Coffee is one of Brazil's main exports.",
+      "forms": [
+       "exports"
+      ]
+     },
+     {
+      "w": "import",
+      "pos": "noun",
+      "def": "a product bought from another country",
+      "ex": "The country relies on imports for most of its fuel.",
+      "forms": [
+       "imports"
+      ]
+     },
+     {
+      "w": "concession",
+      "pos": "noun",
+      "def": "something you agree to give up in a negotiation",
+      "ex": "The company made several concessions to end the dispute.",
+      "forms": [
+       "concessions"
+      ]
+     },
+     {
+      "w": "compete",
+      "pos": "verb",
+      "def": "to try to be better or cheaper than others in the same market",
+      "ex": "Small shops find it hard to compete with large supermarkets.",
+      "forms": [
+       "competes",
+       "competing"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "tariff differential",
+      "pos": "noun phrase",
+      "def": "the gap between the tax rates charged to different countries",
+      "ex": "A small tariff differential can shift billions in trade flows.",
+      "forms": [
+       "tariff differential"
+      ]
+     },
+     {
+      "w": "excess capacity",
+      "pos": "noun phrase",
+      "def": "producing more goods than the market actually needs",
+      "ex": "Steel industries in several countries have been accused of excess capacity.",
+      "forms": [
+       "excess capacity"
+      ]
+     },
+     {
+      "w": "intermediate goods",
+      "pos": "noun phrase",
+      "def": "materials or parts used to make a finished product",
+      "ex": "The factory sources most of its intermediate goods from abroad.",
+      "forms": [
+       "intermediate goods"
+      ]
+     },
+     {
+      "w": "concession",
+      "pos": "noun",
+      "def": "something given up to reach an agreement, often under pressure",
+      "ex": "Each side had to make painful concessions before the deal was signed.",
+      "forms": [
+       "concessions"
+      ]
+     },
+     {
+      "w": "asymmetric",
+      "pos": "adjective",
+      "def": "unequal, where one side has much more power than the other",
+      "ex": "Critics called it an asymmetric deal that favoured only one party.",
+      "forms": [
+       "asymmetric"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power or advantage used to influence a negotiation",
+      "ex": "The country's large market gave it significant leverage in talks.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "downstream",
+      "pos": "adjective",
+      "def": "relating to the later stages of production, closer to the finished product",
+      "ex": "Cheap imported parts gave their downstream manufacturers a price advantage.",
+      "forms": [
+       "downstream"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What tax rate will India pay on goods sent to the US if it signs the trade deal?",
+     "Does your country have trade agreements with other countries? Do you think they are fair?",
+     "Do you think it is a good deal for India? Why or why not?"
+    ],
+    "high": [
+     "Why does the United States argue that India's use of Chinese manufacturing inputs is a problem for fair competition?",
+     "Has your country ever had to change a law or policy because of pressure from a trade partner? How did people feel about it?",
+     "Is it right for a powerful country to use tariffs as a way to change another country's economic policies?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indianexpress",
+     "headline": "New US tariff push: Why India has an edge over its rivals, and at what cost",
+     "url": "https://indianexpress.com/article/explained/explained-economics/us-new-section-301-tariffs-india-trade-deal-asean-advantage-10978957/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you usually think about where a product is made before you buy it?",
+     "Have you ever noticed the price of something you buy regularly go up or down? What did you do?",
+     "Do you prefer to buy local products or imported ones, and why?"
+    ],
+    "p2": {
+     "task": "Describe a time when the price of something important to you changed significantly",
+     "points": [
+      "What the product or service was",
+      "When the price changed and how you found out",
+      "How the change affected you or people around you"
+     ],
+     "explain": "and explain how you responded and whether you think the change was fair"
+    },
+    "p3": [
+     "In what ways can trade between countries benefit ordinary people in their everyday lives?",
+     "Do you think it is fair for a powerful country to use the threat of taxes to push a smaller country into changing its rules?",
+     "Some people say that every country should try to make as many things as possible at home rather than importing them. What are the advantages and disadvantages of that idea?",
+     "How do you think the growing economic competition between large countries like the US and China affects smaller or developing nations in the long run?"
+    ]
+   }
+  },
+  {
+   "id": "myanmar-airstrikes",
+   "order": 26,
+   "place": "Yangon, Myanmar",
+   "country": "Myanmar",
+   "region": "eastasia",
+   "lat": 16.8661,
+   "lon": 96.1951,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Myanmar army bombs a wedding and a school",
+    "high": "Myanmar military strikes kill civilians at wedding and school"
+   },
+   "teaser": {
+    "low": "Soldiers in planes dropped bombs on a wedding party and a school in Myanmar.",
+    "high": "Myanmar's military killed dozens of civilians in separate air strikes on a wedding venue and a school within days of each other."
+   },
+   "why": "Whether the international community should take stronger action against Myanmar's military, and what the ICJ genocide ruling means in practice.",
+   "exam": "To what extent can international courts and rulings change the behaviour of a government that is already at war with its own people?",
+   "hook": {
+    "low": "Can a court in another country ever stop a war?",
+    "high": "When a government ignores an international court ruling, what real options does the world have?"
+   },
+   "text": {
+    "a2": "Myanmar's army dropped bombs on a wedding party in a village called Moe Bye on Saturday. At least 21 people died and 35 more were hurt. A few days before, bombs also hit a school in another part of the country. At least 20 people died there, including students and teachers.\n\nThe army has been bombing villages almost every day since it took power in 2021. It removed the country's elected government in a coup that year. Since then, there has been a long civil war. Last week, an international court said the army committed genocide against a minority group called the Rohingya. The army denies this.",
+    "b1": "Myanmar's military dropped bombs on a wedding party in Moe Bye village on Saturday, killing at least 21 people and injuring 35 others. Just days before, an air strike hit a school in central Myanmar, killing at least 20 people including students, young monks and teachers. The military has not commented on either attack.\n\nThe army has carried out air strikes almost daily since it seized power in a coup in 2021, removing the elected government. Villages have been burned and ground attacks carried out in areas the military does not control. Last week, an international court found Myanmar guilty of genocide against the Rohingya minority, following a crackdown in 2017 that killed thousands and forced over 700,000 to flee. Myanmar denies the charge.",
+    "b2": "On Saturday, Myanmar's military bombed a wedding venue in Moe Bye village in Shan state, killing at least 21 people and injuring 35 others. Earlier the same week, an air strike destroyed a school in Magway region, killing at least 20 civilians including students, monks and teachers. The same evening, a residential area in Mrauk-U town in Rakhine state was also bombed, killing more than ten people. Myanmar's military government made no comment on any of the strikes.\n\nAir strikes have taken place almost every day since the military seized power in a coup in 2021. The coup ended the elected government and triggered a civil war that has not stopped since. The strikes come one week after the International Court of Justice found Myanmar guilty of genocide against the Rohingya minority — the first time any state had been found guilty of genocide by an international court. Myanmar denies the ruling and has refused to comply with parts of it.",
+    "c1": "Within the space of three days, Myanmar's military killed dozens of civilians in separate air strikes — first at a school in Magway region, where at least 20 people including students, monks and teachers died, then at a wedding in Moe Bye village in Shan state, where at least 21 were killed and 35 injured. On the same Saturday evening, a residential neighbourhood in Mrauk-U, controlled by the Arakan Army, was bombed, killing more than ten more. The military offered no comment on any of the attacks.\n\nThe strikes are not an aberration. Since the 2021 coup removed the civilian government, the military has conducted near-daily air strikes, burned villages and launched ground offensives against territories it cannot hold by other means. What sharpens the picture is the timing: the attacks came one week after the International Court of Justice issued a landmark ruling finding Myanmar guilty of genocide against the Rohingya minority — the first such verdict ever handed down against a state by an international court. The genocide itself, in 2017, killed thousands and drove over 700,000 people from the country. Myanmar has rejected the ruling and refused to comply with parts of it, raising the question of what international legal judgments are worth when a government is already at open war with its own population."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "air strike",
+      "pos": "noun phrase",
+      "def": "an attack in which a plane drops bombs on a place",
+      "ex": "The air strike destroyed the school.",
+      "forms": [
+       "air strikes",
+       "air strike"
+      ]
+     },
+     {
+      "w": "coup",
+      "pos": "noun",
+      "def": "when a group takes control of a government by force, not by election",
+      "ex": "The army took power in a coup.",
+      "forms": [
+       "coup"
+      ]
+     },
+     {
+      "w": "civilian",
+      "pos": "noun",
+      "def": "a person who is not in the army",
+      "ex": "At least 20 civilians were killed.",
+      "forms": [
+       "civilians",
+       "civilian"
+      ]
+     },
+     {
+      "w": "injure",
+      "pos": "verb",
+      "def": "to hurt someone, but not kill them",
+      "ex": "Thirty-five people were injured in the attack.",
+      "forms": [
+       "injured"
+      ]
+     },
+     {
+      "w": "elected",
+      "pos": "adjective",
+      "def": "chosen by people voting",
+      "ex": "The elected government was removed in 2021.",
+      "forms": [
+       "elected"
+      ]
+     },
+     {
+      "w": "genocide",
+      "pos": "noun",
+      "def": "the killing of a large group of people because of who they are",
+      "ex": "The court said the army committed genocide.",
+      "forms": [
+       "genocide"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "aberration",
+      "pos": "noun",
+      "def": "something that is very different from what normally happens, and usually wrong",
+      "ex": "The violence was not an aberration — it had been happening for years.",
+      "forms": [
+       "aberration"
+      ]
+     },
+     {
+      "w": "landmark",
+      "pos": "adjective",
+      "def": "describes something important that has not happened before",
+      "ex": "It was a landmark ruling by the court.",
+      "forms": [
+       "landmark"
+      ]
+     },
+     {
+      "w": "comply",
+      "pos": "verb",
+      "def": "to do what a rule or order tells you to do",
+      "ex": "The government refused to comply with the ruling.",
+      "forms": [
+       "comply",
+       "comply with"
+      ]
+     },
+     {
+      "w": "crackdown",
+      "pos": "noun",
+      "def": "strong, often violent action taken by those in power against a group of people",
+      "ex": "The 2017 crackdown forced hundreds of thousands to flee.",
+      "forms": [
+       "crackdown"
+      ]
+     },
+     {
+      "w": "residential",
+      "pos": "adjective",
+      "def": "describes an area where people live, not a business or military area",
+      "ex": "Bombs hit a residential neighbourhood.",
+      "forms": [
+       "residential"
+      ]
+     },
+     {
+      "w": "verdict",
+      "pos": "noun",
+      "def": "an official decision made by a court",
+      "ex": "The verdict found Myanmar guilty of genocide.",
+      "forms": [
+       "verdict"
+      ]
+     },
+     {
+      "w": "regime",
+      "pos": "noun",
+      "def": "a government, especially one that uses force to stay in power",
+      "ex": "The ethnic armies are fighting the military regime.",
+      "forms": [
+       "regime"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened at the wedding in Moe Bye village?",
+     "Does your country have any connection to Myanmar or the Rohingya crisis? What do you know about it?",
+     "Do you think other countries should do more to stop the bombing in Myanmar? Why or why not?"
+    ],
+    "high": [
+     "The article says the strikes came one week after the genocide ruling. What does that timing suggest about how Myanmar's military views international law?",
+     "Have you ever followed a story about a country at civil war? How did it affect the way you thought about that conflict?",
+     "Is an international court ruling meaningful if a country simply refuses to follow it? What would make such rulings more effective?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news regularly? How do you usually find out about what is happening in the world?",
+     "Have you ever felt strongly about an injustice that was happening far away from where you live?",
+     "Do you think ordinary people can do anything to influence what governments do in other countries?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned about a serious injustice or unfair situation and felt you wanted to help",
+     "points": [
+      "What the situation was and how you found out about it",
+      "When this happened and where you were at the time",
+      "Who was affected and who else around you was aware of it"
+     ],
+     "explain": "and explain what you did or what you wished you could have done, and how you felt about the situation"
+    },
+    "p3": [
+     "Why do you think the international community sometimes acts quickly to help people in danger and sometimes does very little?",
+     "What do you think international courts and organisations like the United Nations can realistically do when a government harms its own people?",
+     "Some people argue that every country has the right to manage its own affairs without outside interference. Others say human rights matter more than national borders. Which view do you find more persuasive, and why?",
+     "If international law can find a government guilty of a serious crime but cannot physically stop it, does that finding still have any value? What are the arguments on both sides?"
+    ]
+   }
+  },
+  {
+   "id": "exoplanet-signals-south-africa",
+   "order": 27,
+   "place": "Cape Town, South Africa",
+   "country": "South Africa",
+   "region": "africa",
+   "lat": -33.9249,
+   "lon": 18.4241,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "26 Nov",
+   "title": {
+    "low": "South Africa builds its own vaccine factory",
+    "high": "South Africa moves to end its dependence on imported vaccines"
+   },
+   "teaser": {
+    "low": "A Cape Town company wants to make more vaccines in Africa.",
+    "high": "A new facility could transform how Africa produces and controls its own vaccine supply."
+   },
+   "why": "Whether African countries should invest heavily in local manufacturing, or whether importing cheaper foreign doses is more practical.",
+   "exam": "To what extent should developing nations prioritise self-sufficiency in medical manufacturing, even when it increases short-term costs?",
+   "hook": {
+    "low": "Should your country make its own medicines, or buy them from abroad?",
+    "high": "Is medical self-sufficiency a matter of national security, or simply an economic calculation?"
+   },
+   "text": {
+    "a2": "Africa uses more than one billion vaccine doses every year. But almost all of them come from other countries. Only about one percent are made in Africa.\n\nA South African company called Biovac wants to change this. It is building a new factory in Cape Town. The company hopes the factory will be ready by the end of 2028. Biovac already works with vaccines for polio, tuberculosis, and other diseases. It also wants to make a vaccine for cholera completely inside Africa.",
+    "b1": "Africa needs more than one billion vaccine doses every year, but almost none of them are produced on the continent. According to the Africa Centres for Disease Control and Prevention, only around one percent of Africa's vaccines are manufactured there. The rest are imported.\n\nA South African company, Biovac, is trying to change that. It has announced a new manufacturing facility in Cape Town, which it hopes will significantly increase African vaccine production by the end of 2028. Biovac already handles distribution and some production for vaccines covering polio, tuberculosis, and tetanus. It is now seeking regulatory approval to produce an oral cholera vaccine from start to finish entirely within Africa.",
+    "b2": "Africa depends heavily on the rest of the world for its vaccines. The continent uses over one billion doses a year, yet only around one percent of those are manufactured locally, according to the Africa Centres for Disease Control and Prevention. That dependence leaves the continent exposed — during shortages or crises, imported supply can fail.\n\nBiovac, a South African company, is working to reduce that vulnerability. It announced a new manufacturing facility in Cape Town, aiming to dramatically increase local production by the end of 2028. The company currently distributes vaccines and carries out end-stage production for diseases including polio, tuberculosis, and tetanus. Its next step is more ambitious: it has applied for regulatory approval to manufacture an oral cholera vaccine through the entire production process within Africa, rather than finishing doses made elsewhere.",
+    "c1": "Africa's vaccine supply sits on an uncomfortable foundation. The continent requires more than one billion doses annually, yet produces only around one percent of them domestically, according to the Africa Centres for Disease Control and Prevention. That structural reliance on imports is not merely a supply-chain inconvenience — it represents a serious strategic weakness, as disruptions anywhere along global distribution networks can leave populations exposed to preventable disease.\n\nBiovac, a Cape Town-based company, is positioning itself as part of the solution. It has announced a new manufacturing facility intended to substantially increase African production capacity by the close of 2028. Currently, the company operates at the distribution and end-stage production level for vaccines against polio, tuberculosis, tetanus, and other diseases — finishing products rather than originating them. The more significant move is its application for regulatory approval to conduct full end-to-end production of an oral cholera vaccine, which would mark a meaningful shift towards genuine continental self-sufficiency. Whether one company's facility can begin to close a gap of this scale remains an open question."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vaccine",
+      "pos": "noun",
+      "def": "a substance given to protect people from a disease",
+      "ex": "The nurse gave the child a vaccine against polio.",
+      "forms": [
+       "vaccine",
+       "vaccines"
+      ]
+     },
+     {
+      "w": "factory",
+      "pos": "noun",
+      "def": "a building where goods are made in large amounts",
+      "ex": "They are building a new factory outside the city.",
+      "forms": [
+       "factory"
+      ]
+     },
+     {
+      "w": "produce",
+      "pos": "verb",
+      "def": "to make something, especially in large quantities",
+      "ex": "The country does not produce enough food for everyone.",
+      "forms": [
+       "make",
+       "produced"
+      ]
+     },
+     {
+      "w": "disease",
+      "pos": "noun",
+      "def": "a serious illness that affects people, animals, or plants",
+      "ex": "Tuberculosis is a disease that affects the lungs.",
+      "forms": [
+       "disease",
+       "diseases"
+      ]
+     },
+     {
+      "w": "dose",
+      "pos": "noun",
+      "def": "one amount of a medicine or vaccine given at one time",
+      "ex": "Each child needs two doses of this vaccine.",
+      "forms": [
+       "dose",
+       "doses"
+      ]
+     },
+     {
+      "w": "continent",
+      "pos": "noun",
+      "def": "one of the seven very large areas of land on Earth",
+      "ex": "Africa is the second-largest continent in the world.",
+      "forms": [
+       "continent"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "self-sufficiency",
+      "pos": "noun",
+      "def": "the ability to produce what you need without relying on others",
+      "ex": "Many countries are trying to achieve self-sufficiency in food production.",
+      "forms": [
+       "self-sufficiency"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "the state of being at risk of harm or failure",
+      "ex": "The crisis exposed the vulnerability of global supply chains.",
+      "forms": [
+       "vulnerability"
+      ]
+     },
+     {
+      "w": "end-to-end",
+      "pos": "adjective",
+      "def": "covering every stage of a process from beginning to finish",
+      "ex": "End-to-end production means making something from raw materials to final product.",
+      "forms": [
+       "end-to-end"
+      ]
+     },
+     {
+      "w": "regulatory approval",
+      "pos": "noun phrase",
+      "def": "official permission from a government body to sell or use a product",
+      "ex": "The drug cannot be sold without regulatory approval.",
+      "forms": [
+       "regulatory approval"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the maximum amount that something can produce or contain",
+      "ex": "The factory is running at full capacity.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the fundamental way something is organised or built",
+      "ex": "The country faces structural problems in its healthcare system.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "domestically",
+      "pos": "adverb",
+      "def": "within one's own country",
+      "ex": "Very few vaccines are produced domestically in Africa.",
+      "forms": [
+       "domestically"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many vaccine doses does Africa need each year, and how many are made there?",
+     "Does your country produce its own medicines and vaccines, or does it mainly import them?",
+     "Do you think it is important for a country to make its own vaccines? Why?"
+    ],
+    "high": [
+     "What does the article suggest about why Africa's reliance on imported vaccines is a problem beyond simple cost or convenience?",
+     "Has your country ever experienced a situation where depending on imported goods caused a serious problem?",
+     "Should governments require that essential medicines be manufactured domestically, even if it makes them more expensive?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "headline": "Pix of the Day, 26th November 2026: South Africa's Biovac bets on African vaccine production",
+     "url": "http://www.africanews.com/2026/11/26/pix-of-the-day-26th-november-2026-south-africas-biovac-bets-on-african-vaccine-production/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How important is it to you to stay up to date with vaccinations or other forms of preventive healthcare?",
+     "Do you think the healthcare system in your country does a good job of keeping people healthy?",
+     "Have you ever had to change your plans because of a health scare or an illness in your community?"
+    ],
+    "p2": {
+     "task": "Describe a time when access to healthcare or medicine was important to you or someone you know",
+     "points": [
+      "What the health situation was",
+      "When it happened and where",
+      "Who was involved and what kind of healthcare or medicine was needed"
+     ],
+     "explain": "and explain how easy or difficult it was to get the help needed and what you learned from the experience"
+    },
+    "p3": [
+     "Why do you think many countries still depend on other nations to supply them with medicines and vaccines?",
+     "What are the advantages for a country that develops the ability to make its own medicines, rather than importing them?",
+     "Some people say that wealthy countries and international organisations should simply donate medicines to poorer nations rather than helping them build their own factories. What do you think of that argument?",
+     "How might a country's ability to produce its own medicines affect its political independence and its ability to make decisions in a crisis?"
+    ]
+   }
+  },
+  {
+   "id": "solo-dining-uk",
+   "order": 28,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "society",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "More people are eating alone at restaurants – and enjoying it",
+    "high": "Solo dining goes from awkward to aspirational"
+   },
+   "teaser": {
+    "low": "Going to a restaurant alone used to feel strange. Now some people do it as a treat.",
+    "high": "A growing number of diners are booking tables for one not out of necessity but by choice."
+   },
+   "why": "Some restaurants still turn away solo diners, raising questions about whether businesses should be free to do that.",
+   "exam": "To what extent should restaurants be required to accommodate solo diners on equal terms with groups?",
+   "hook": {
+    "low": "Would you go to a restaurant alone for fun?",
+    "high": "Would you feel confident booking a table for one at a high-end restaurant, and why?"
+   },
+   "text": {
+    "a2": "Some people now go to restaurants alone – not because they have to, but because they want to. Catherine, 23, does this at least once a month. She chooses expensive restaurants and spends up to £200 on a meal. She says it feels free and special.\n\nOnline bookings for single diners in the UK went up 23% in one year. But not all restaurants are happy about it. One in eight restaurants in London did not let solo diners book online. Catherine says she has been turned away before, and she found it very disappointing.",
+    "b1": "Solo dining – going to a restaurant alone as a treat – is growing fast in the UK. Catherine, 23, started doing it at university and now goes at least once a month. She picks high-end restaurants she would not usually visit with friends, spending between £100 and £200 a meal. For her, the freedom to choose where and what to eat feels like a form of self-care.\n\nSolo bookings on the platform OpenTable rose 23% in a single year, making it the fastest-growing booking category in the UK. However, not every restaurant welcomes solo diners. One in eight London restaurants surveyed did not accept online reservations for one person. Some restaurants, like Jungli in Newcastle, are doing the opposite – fitting their space with bar seats and phone chargers to make single diners feel at home.",
+    "b2": "Solo dining is shifting from something people do when they have no choice into something they do on purpose. Catherine, 23, goes to expensive restaurants alone at least once a month. She says she enjoys the freedom of choosing a restaurant without checking the menu suits her friends' diets. For her, it feels like both self-care and independence.\n\nFood trends analyst Charles Banks describes the trend as \"an intentional act\" – a small space of personal indulgence in a busy life. Online booking platform OpenTable reports that solo reservations rose 23% in the UK in one year, the fastest growth of any booking type.\n\nYet the industry is divided. One in eight London restaurants surveyed refused online bookings for single diners. Industry voices acknowledge that some restaurants see a solo diner as an inefficient use of a table. Others, like Jungli in Newcastle, are actively designing their spaces to welcome people dining alone, with bar seating, charging points, and staff trained to read when a guest wants company and when they want quiet.",
+    "c1": "Solo dining is shedding its awkward image and acquiring something close to social cachet. Catherine, 23, books herself into high-end restaurants alone at least once a month, spending up to £200 a meal. Part of the appeal is practical – she no longer has to filter restaurant choices around her friends' dietary requirements – but she frames it in broader terms: a small act of female independence and self-determination.\n\nFood trends analyst Charles Banks argues the behaviour has become \"almost aspirational\", driven by wider changes in how people think about personal time and wellbeing. OpenTable's data supports that reading: solo bookings in the UK rose 23% year on year, outpacing every other category.\n\nThe restaurant industry, however, is not uniformly welcoming. Research by SoloTable found that one in eight London restaurants blocked online reservations for single diners. Banks notes the commercial logic: a solo diner occupies a table that might otherwise seat two or four paying guests. What makes the picture more complex is that resistance is also cultural. Nishi Singh, moving from London to Delhi, found that dining alone carried a social stigma there that it no longer does in many British cities. The question is whether restaurants treating solo diners as second-class customers is a business decision they are entitled to make, or a form of quiet exclusion that reflects badly on them."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "treat",
+      "pos": "noun",
+      "def": "something you do or buy because it makes you happy, not because you need to",
+      "ex": "She booked a solo dinner as a treat for herself.",
+      "forms": [
+       "treat"
+      ]
+     },
+     {
+      "w": "trend",
+      "pos": "noun",
+      "def": "something that more and more people are starting to do",
+      "ex": "Solo dining is a growing trend in the UK.",
+      "forms": [
+       "trend"
+      ]
+     },
+     {
+      "w": "booking",
+      "pos": "noun",
+      "def": "an arrangement made in advance to have a table or seat kept for you",
+      "ex": "She made a booking at the restaurant for Saturday night.",
+      "forms": [
+       "bookings",
+       "booking"
+      ]
+     },
+     {
+      "w": "solo",
+      "pos": "adjective",
+      "def": "done alone, without other people",
+      "ex": "He went on a solo trip to Rome.",
+      "forms": [
+       "solo"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a website or app that connects businesses and customers",
+      "ex": "The booking platform shows thousands of restaurants.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "turn away",
+      "pos": "verb phrase",
+      "def": "to refuse to let someone in or serve them",
+      "ex": "The restaurant turned her away because she was alone.",
+      "forms": [
+       "turned away"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "aspirational",
+      "pos": "adjective",
+      "def": "connected to wanting a better or more desirable life",
+      "ex": "Solo dining has become aspirational for many young professionals.",
+      "forms": [
+       "aspirational"
+      ]
+     },
+     {
+      "w": "indulgence",
+      "pos": "noun",
+      "def": "allowing yourself something pleasurable that you would not usually have",
+      "ex": "A long lunch alone was her favourite indulgence.",
+      "forms": [
+       "indulgence"
+      ]
+     },
+     {
+      "w": "intentional",
+      "pos": "adjective",
+      "def": "done on purpose, not by accident",
+      "ex": "His long walk home was an intentional choice to clear his mind.",
+      "forms": [
+       "intentional"
+      ]
+     },
+     {
+      "w": "cachet",
+      "pos": "noun",
+      "def": "a quality that makes something seem special or admired",
+      "ex": "Eating at that restaurant carries a certain cachet.",
+      "forms": [
+       "cachet"
+      ]
+     },
+     {
+      "w": "stigma",
+      "pos": "noun",
+      "def": "a strong feeling of disapproval that a society has towards something",
+      "ex": "There is still a stigma around asking for help with mental health.",
+      "forms": [
+       "stigma"
+      ]
+     },
+     {
+      "w": "exclusion",
+      "pos": "noun",
+      "def": "the act of leaving someone out or not allowing them to take part",
+      "ex": "The policy amounted to quiet exclusion of a whole group of customers.",
+      "forms": [
+       "exclusion"
+      ]
+     },
+     {
+      "w": "accommodate",
+      "pos": "verb",
+      "def": "to provide space or service for someone",
+      "ex": "The new layout was designed to accommodate wheelchair users.",
+      "forms": [
+       "accommodating"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "One in eight restaurants in London refused to let solo diners do what?",
+     "Do restaurants in your country generally welcome people who eat alone, or do they treat it as unusual?",
+     "Do you think restaurants should be allowed to turn away a single diner? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest about why some restaurants are reluctant to serve solo diners, even if they do not say so openly?",
+     "Has the attitude towards eating or doing things alone changed in your country in recent years? In what way?",
+     "Is framing solo dining as \"female liberation\" helpful, or does it make too much of something that should simply be a normal choice for anyone?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "My self-care ritual is a meal at a fancy restaurant - on my own",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Food",
+    "p1": [
+     "Do you enjoy eating out at restaurants? How often do you go?",
+     "Do you prefer eating with other people or on your own?",
+     "What kind of food do you enjoy most when you eat out?"
+    ],
+    "p2": {
+     "task": "Describe a meal or dining experience that you particularly enjoyed",
+     "points": [
+      "What you ate and where the meal took place",
+      "When this was and what the occasion was",
+      "Who you were with, or whether you were alone"
+     ],
+     "explain": "and explain what made the experience special and whether you would like to repeat it"
+    },
+    "p3": [
+     "Do you think attitudes towards eating alone in public have changed in your country in recent years?",
+     "Should restaurants be free to refuse bookings from solo diners, or is that a form of unfair discrimination?",
+     "Some people say that the rise of solo dining reflects the fact that modern life is becoming lonelier. Others say it shows that people are becoming more confident and independent. Which view do you find more convincing?",
+     "How do you think social media and food culture have changed the way people think about eating out as an experience rather than simply as a way of getting food?"
+    ]
+   }
+  },
+  {
+   "id": "new-zealand-election",
+   "order": 29,
+   "place": "Wellington, New Zealand",
+   "country": "New Zealand",
+   "region": "oceania",
+   "lat": -41.2866,
+   "lon": 174.7756,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "New Zealand needs a fourth party to form a government",
+    "high": "New Zealand coalition falls one seat short of a majority"
+   },
+   "teaser": {
+    "low": "The election result is very close and talks could be difficult.",
+    "high": "Final vote counts leave the ruling coalition one seat short, forcing complex negotiations with a newcomer party."
+   },
+   "why": "When no party wins enough seats, small parties gain enormous power — is that fair to voters?",
+   "exam": "To what extent should minor parties be able to set non-negotiable conditions during coalition talks?",
+   "hook": {
+    "low": "Should a small party be able to block a bigger one?",
+    "high": "When a small party holds the deciding vote, how much power should it really have?"
+   },
+   "text": {
+    "a2": "New Zealand held a general election and the results were very close. The ruling right-wing group won 65 seats in parliament, but they need 66 to govern. Now they must ask a new centrist party called the Opportunity Party for help.\n\nIf the talks fail, the country may have to hold another election. The leader of the Opportunity Party, Qiulae Wong, said her party has five key conditions and will not give them up. Prime Minister Christopher Luxon said he will start talks, but the discussions will be difficult and will take time.",
+    "b1": "New Zealand's final election results, released on 29 November, showed the ruling right-wing coalition just one seat short of a majority in parliament. The National Party won 40 seats, Labour won 36, and the smaller Opportunity Party won seven. With 65 seats, the coalition needs the Opportunity Party to reach the 66 needed to govern.\n\nPrime Minister Christopher Luxon had earlier refused to work with Opportunity, but he changed his position after the results. Opportunity's leader, Qiulae Wong, said her party has five non-negotiable conditions, including capping political donations and stronger action on climate change. She also said her party will not join any deal that gives New Zealand First leader Winston Peters a senior government role. Talks are expected to be long and difficult.",
+    "b2": "New Zealand's final election results revealed that the ruling centre-right coalition, led by Prime Minister Christopher Luxon, fell one seat short of a majority in the 130-seat parliament. The coalition holds 65 seats and needs the support of the centrist Opportunity Party, which won seven seats, to reach the 66 required to govern.\n\nThe final count included nearly 485,000 special votes — cast overseas or outside a voter's home electorate — which typically favour left-leaning parties. Three seats changed hands as a result, costing the coalition its slim preliminary majority. Luxon, who had previously ruled out working with Opportunity, softened his position after the results and announced formal negotiations. Opportunity's leader, Qiulae Wong, set out five non-negotiable conditions, including climate commitments, capping political donations and ending bottom trawling. She also refused any deal that placed New Zealand First leader Winston Peters in the role of foreign affairs minister, citing his past conduct. Political analysts called the negotiations unusually complex.",
+    "c1": "New Zealand's final election results, published on 29 November, confirmed that the incumbent centre-right coalition led by Prime Minister Christopher Luxon holds only 65 of the 130 parliamentary seats — one short of a majority. The shortfall was caused by the counting of nearly 485,000 special votes, which shifted three seats and stripped the coalition of the slim two-seat buffer it held after preliminary results earlier in the month. Special votes, cast by overseas electors or those voting outside their home electorate, have historically favoured the left, and this election followed that pattern.\n\nThe situation places the seven-seat Opportunity Party, led by Auckland businesswoman Qiulae Wong, in a position of unusual leverage. Luxon had publicly ruled out working with Opportunity before the election, a stance he quietly abandoned when the numbers made it unavoidable. Wong confirmed she would negotiate, but held firm on five conditions she described as non-negotiable: climate action, capping political donations, a cross-party health plan, ending bottom trawling, and addressing the supermarket duopoly. A further complication is her explicit refusal to participate in any government that assigns the foreign affairs ministry to New Zealand First leader Winston Peters, whose conduct across previous governments she said fell below the standard expected of someone in that role. Political scientist Lara Greaves warned that the chance of a second election, while not certain, is higher than at any point in New Zealand's recent history. The negotiations are expected to be protracted, with Luxon himself cautioning that rushing to any agreement that later collapses would serve no one."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of different parties that govern together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number",
+      "ex": "A majority of 66 seats is needed to pass laws.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "seat",
+      "pos": "noun",
+      "def": "a position won in a parliament or council",
+      "ex": "The party lost two seats after the final count.",
+      "forms": [
+       "seats",
+       "seat"
+      ]
+     },
+     {
+      "w": "conditions",
+      "pos": "noun",
+      "def": "things that must be agreed before a deal is made",
+      "ex": "The small party had five conditions before it would join.",
+      "forms": [
+       "conditions"
+      ]
+     },
+     {
+      "w": "negotiate",
+      "pos": "verb",
+      "def": "to try to reach an agreement by talking",
+      "ex": "The two leaders agreed to negotiate over the next few weeks.",
+      "forms": [
+       "negotiate",
+       "negotiations"
+      ]
+     },
+     {
+      "w": "ruling",
+      "pos": "adjective",
+      "def": "currently in power and leading the government",
+      "ex": "The ruling party lost ground in the final results.",
+      "forms": [
+       "ruling"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "shortfall",
+      "pos": "noun",
+      "def": "the amount by which something falls below what is needed",
+      "ex": "A shortfall of one seat forced the prime minister to seek new allies.",
+      "forms": [
+       "shortfall"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation because others need something from you",
+      "ex": "Winning seven seats gave the small party considerable leverage.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "non-negotiable",
+      "pos": "adjective",
+      "def": "not open to discussion or change",
+      "ex": "Her party's climate policy was described as non-negotiable.",
+      "forms": [
+       "non-negotiable"
+      ]
+     },
+     {
+      "w": "preliminary",
+      "pos": "adjective",
+      "def": "coming before the final or official version",
+      "ex": "Preliminary results suggested a majority, but the final count told a different story.",
+      "forms": [
+       "preliminary"
+      ]
+     },
+     {
+      "w": "protracted",
+      "pos": "adjective",
+      "def": "lasting longer than expected, often with difficulty",
+      "ex": "Protracted talks between the four parties delayed the formation of a government.",
+      "forms": [
+       "protracted"
+      ]
+     },
+     {
+      "w": "incumbent",
+      "pos": "adjective",
+      "def": "currently holding a particular office or position",
+      "ex": "The incumbent prime minister needed a new ally to stay in power.",
+      "forms": [
+       "incumbent"
+      ]
+     },
+     {
+      "w": "electorate",
+      "pos": "noun",
+      "def": "the area or group of voters a politician represents",
+      "ex": "Voters living outside their electorate must cast a special vote.",
+      "forms": [
+       "electorate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many seats does the coalition need to form a government, and how many does it have?",
+     "In your country, what happens when no party wins enough seats to govern alone?",
+     "Do you think it is fair that a small party can stop a bigger one from governing?"
+    ],
+    "high": [
+     "What does Wong's refusal to work with Winston Peters suggest about the limits she is placing on her party's flexibility?",
+     "Has your country ever had a coalition government? Did it work well or cause problems?",
+     "When a minor party sets non-negotiable conditions, is it acting in the public interest or mainly protecting its own brand?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "New Zealand election: final results show ruling coalition needs minor party to govern",
+     "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Daily Maverick",
+     "headline": "New Zealand’s ruling coalition falls short of majority in election final count",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-27-new-zealands-ruling-coalition-falls-short-of-majority-in-election-final-count/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you talk about politics with your family or friends?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to negotiate or compromise with someone to reach an agreement.",
+     "points": [
+      "What the disagreement or decision was about",
+      "When and where this happened",
+      "Who was involved"
+     ],
+     "explain": "and explain how you reached an agreement and how you felt about the result."
+    },
+    "p3": [
+     "In your country, do most people feel that their government listens to ordinary citizens?",
+     "What are the advantages and disadvantages of having many small parties in a parliament rather than just two or three large ones?",
+     "Some people say that when a small party wins just a few seats, it should not be able to demand big policy changes in return for its support. Do you agree?",
+     "To what extent do you think election systems themselves — rather than the politicians who are elected — shape the kind of government a country gets?"
+    ]
+   }
+  },
+  {
+   "id": "real-madrid-alavés-loss",
+   "order": 30,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "sport",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "Real Madrid",
+   "title": {
+    "low": "Real Madrid player speaks out after online accusations",
+    "high": "Diomande warns critics as age-fraud claims circulate online"
+   },
+   "teaser": {
+    "low": "A young Real Madrid player says he will take action against people spreading lies about him.",
+    "high": "Twenty-year-old Yan Diomande issues a public warning after social media users claim he has been lying about his age."
+   },
+   "why": "Whether public figures should respond to unproven online allegations — and whether social media gives people too much power to damage reputations.",
+   "exam": "To what extent should professional athletes be expected to respond publicly to allegations made against them on social media?",
+   "hook": {
+    "low": "Have you ever seen someone treated unfairly online?",
+    "high": "Should public figures respond to unproven allegations, or does a response make things worse?"
+   },
+   "text": {
+    "a2": "Yan Diomande is a 20-year-old footballer who plays for Real Madrid. He was born in Ivory Coast and moved to Spain this year for about €125 million. He has scored four goals and helped create four more in 18 games.\n\nSome people on social media said Diomande is older than he claims. He did not say they were right or wrong, but he posted a message online warning that people who spread false stories will face consequences. His manager, Jose Mourinho, said the team is united and nobody wants to cause division.",
+    "b1": "Yan Diomande joined Real Madrid from RB Leipzig during the summer for a reported fee of €125 million. The 20-year-old winger, born in Abidjan, Ivory Coast, has scored four goals and provided four assists in 18 appearances across all competitions. Madrid are currently second in La Liga and top of the Champions League.\n\nOff the pitch, some social media users have claimed Diomande has been lying about his age. He responded with a public statement warning that those spreading such stories would face consequences in December. He did not confirm or deny the specific claims. Manager Jose Mourinho defended his squad's unity, saying the team has worked hard to build a stable group and does not want doubt created from outside.",
+    "b2": "Yan Diomande has had a rapid rise through football. After training with clubs including Chelsea and Crystal Palace without signing for any of them, the Ivorian joined Leganés in 2025, then moved to RB Leipzig after scoring twice in ten games. He scored thirteen goals in thirty-six Bundesliga appearances before Real Madrid signed him for a reported €125 million. He has also represented Ivory Coast sixteen times and appeared at the 2026 FIFA World Cup.\n\nHowever, Diomande has recently had to deal with allegations made against him online. Some social media users have claimed he has misrepresented his age. Without addressing the specific accusation directly, he posted a statement saying that the internet does not protect people from the consequences of their words, and that \"the masks will fall\" before the year is out. Jose Mourinho responded by emphasising team unity, pushing back against any suggestion that there is internal tension at the club.",
+    "c1": "Yan Diomande's career arc has been unusually steep. Overlooked after trials at several English clubs, the Ivorian made his professional name at Leganés before RB Leipzig triggered a €20 million release clause. Thirteen goals in thirty-six Bundesliga games then persuaded Real Madrid to spend a reported €125 million, making him one of the most expensive teenagers in football history. He has since contributed four goals and four assists across eighteen appearances, with Madrid sitting second in La Liga and first in the Champions League group stage.\n\nOff the pitch, however, Diomande has faced a different kind of pressure. Social media users have accused him of lying about his age — a serious allegation in professional football, where age fraud has been documented at youth level across several countries. Diomande responded with a carefully worded public statement, refusing to engage with the specific claim but warning accusers that \"words have consequences\" and that legal or public accountability was coming. The deliberate vagueness of his message is notable: a direct denial might demand evidence, while a threat keeps critics uncertain. Jose Mourinho's remarks about unity suggest the club is aware the story could become a distraction, and his language — framing the situation as an external attempt to \"create doubt\" — positions the club firmly behind the player without engaging with the substance of the allegations."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "allegation",
+      "pos": "noun",
+      "def": "a claim that someone has done something wrong, not yet proved",
+      "ex": "She denied every allegation made against her.",
+      "forms": [
+       "allegations",
+       "allegation"
+      ]
+     },
+     {
+      "w": "consequence",
+      "pos": "noun",
+      "def": "something that happens as a result of an action",
+      "ex": "He didn't think about the consequences of his words.",
+      "forms": [
+       "consequences",
+       "consequence"
+      ]
+     },
+     {
+      "w": "united",
+      "pos": "adjective",
+      "def": "working or standing together as one",
+      "ex": "The players stayed united through the difficult season.",
+      "forms": [
+       "united"
+      ]
+     },
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a short time spent at a club to show your ability",
+      "ex": "He had a trial at the club but was not signed.",
+      "forms": [
+       "trials",
+       "trial"
+      ]
+     },
+     {
+      "w": "release clause",
+      "pos": "noun phrase",
+      "def": "a fixed amount of money that buys a player out of their contract",
+      "ex": "The club paid the release clause to sign him early.",
+      "forms": [
+       "release clause"
+      ]
+     },
+     {
+      "w": "fee",
+      "pos": "noun",
+      "def": "money paid for something, especially a transfer",
+      "ex": "The transfer fee was reported at over a hundred million euros.",
+      "forms": [
+       "fee",
+       "fees"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "misrepresent",
+      "pos": "verb",
+      "def": "to give a false or misleading account of something",
+      "ex": "He was accused of misrepresenting his qualifications.",
+      "forms": [
+       "misrepresented"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for what you do and having to explain it",
+      "ex": "The statement was a call for public accountability.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "vagueness",
+      "pos": "noun",
+      "def": "the quality of being unclear or not specific",
+      "ex": "The vagueness of his reply left people guessing.",
+      "forms": [
+       "deliberate vagueness"
+      ]
+     },
+     {
+      "w": "distraction",
+      "pos": "noun",
+      "def": "something that stops people focusing on what matters",
+      "ex": "Injuries can be a distraction during a title race.",
+      "forms": [
+       "distraction"
+      ]
+     },
+     {
+      "w": "allegations",
+      "pos": "noun",
+      "def": "claims that someone has done something wrong, without proof",
+      "ex": "The player strongly denied all allegations.",
+      "forms": [
+       "allegations",
+       "allegation"
+      ]
+     },
+     {
+      "w": "substance",
+      "pos": "noun",
+      "def": "the real meaning or facts behind something",
+      "ex": "Journalists focused on the substance of the accusations.",
+      "forms": [
+       "substance"
+      ]
+     },
+     {
+      "w": "documented",
+      "pos": "adjective",
+      "def": "recorded and shown with evidence",
+      "ex": "Age fraud has been documented in youth football for years.",
+      "forms": [
+       "documented"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What has Diomande been accused of by some people online?",
+     "Is it common in your country for people to make false claims about others on social media?",
+     "Do you think Diomande should have explained himself more clearly, or was his warning enough?"
+    ],
+    "high": [
+     "What does the deliberate vagueness of Diomande's statement suggest about the advice he may have received before posting it?",
+     "Have you ever had to decide whether to respond to something unfair said about you publicly, or stay silent?",
+     "Does a public figure's right to protect their reputation outweigh the public's interest in knowing the truth about allegations against them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Givemesport",
+     "headline": "Real Madrid’s Yan Diomande Speaks Out Amid Serious Allegations Made Against Him",
+     "url": "https://www.givemesport.com/real-madrid-yan-diomande-statement-allegations-made-football-soccer/",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Media and news",
+    "p1": [
+     "Do you use social media every day?",
+     "Have you ever read something online that you were not sure was true?",
+     "Do you think people are careful enough about what they post on the internet?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know was treated unfairly",
+     "points": [
+      "what happened and why it was unfair",
+      "when and where this took place",
+      "who was involved"
+     ],
+     "explain": "and explain how you or that person dealt with the situation"
+    },
+    "p3": [
+     "Why do you think some people spread rumours or false information about others online?",
+     "Should websites and apps be responsible for removing false claims about people? Why or why not?",
+     "Some people say that famous individuals should simply ignore online criticism. Do you agree?",
+     "How might the spread of unproven allegations online affect the way society thinks about truth and evidence in the long term?"
+    ]
+   }
+  }
+ ],
+ "follow": [
+  "Real Madrid"
+ ],
+ "bigStories": [
+  {
+   "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "outlets": [
+    "ABC News (Australia)",
+    "Al Jazeera",
+    "Arab News",
+    "BBC News",
+    "CNBC",
+    "DW",
+    "Euronews",
+    "Hindustan Times",
+    "The Guardian",
+    "The Hindu",
+    "The Japan Times",
+    "The Washington Post"
+   ],
+   "included": "israeli-unity-govt"
+  },
+  {
+   "headline": "Will Spain vote in the right wing for the first time in 50 years?",
+   "outlets": [
+    "Al Jazeera",
+    "Euronews"
+   ],
+   "included": "spain-right-wing-vote"
+  },
+  {
+   "headline": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "outlets": [
+    "Hindustan Times",
+    "The Guardian"
+   ],
+   "included": "afghanistan-school-blast"
+  },
+  {
+   "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "outlets": [
+    "BBC News",
+    "Hindustan Times",
+    "The Guardian",
+    "The Hindu",
+    "The National"
+   ],
+   "included": "gaza-clinic-strike"
+  },
+  {
+   "headline": "Earthquake and multiple aftershocks rattle Los Angeles",
+   "outlets": [
+    "CNA",
+    "Hindustan Times",
+    "The Japan Times"
+   ],
+   "included": "los-angeles-earthquake"
+  },
+  {
+   "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "outlets": [
+    "BBC News",
+    "DW"
+   ],
+   "included": "taiwan-taipei-election"
+  },
+  {
+   "headline": "Putin flags off Russia's new nuclear-powered submarine; says five more to join fleet by 2030",
+   "outlets": [
+    "Euronews",
+    "Hindustan Times"
+   ],
+   "included": "russia-nuclear-submarine"
+  },
+  {
+   "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+   "outlets": [
+    "Al Jazeera",
+    "BBC News",
+    "CNBC",
+    "Daily Maverick",
+    "Kyiv Independent",
+    "Meduza",
+    "The Hindu"
+   ],
+   "included": "zelensky-trump-putin"
+  },
+  {
+   "headline": "Democracy Digest: V4 Remain Critical of Budget as EU Summit Ends Without Deal",
+   "outlets": [
+    "Balkan Insight"
+   ],
+   "included": "eu-budget-summit"
+  },
+  {
+   "headline": "Pak PM Sharif, army chief Munir speak to country’s first astronaut aboard China’s space station",
+   "outlets": [
+    "Hindustan Times"
+   ],
+   "included": "pakistan-astronaut-space"
+  }
+ ]
+};
