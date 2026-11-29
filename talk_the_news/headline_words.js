@@ -1,5 +1,16 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "bolster": {means: "to make something stronger or more effective", ex: "UK vows to bolster defences after drone attack"},
+  "unity": {means: "a government where rival sides agree to work together", ex: "RIVALS IN UNITY TALKS AFTER ELECTION DEADLOCK"},
+  "lambastes": {means: "attacks strongly and publicly", ex: "China lambastes opposition candidate over foreign ties"},
+  "claims": {means: "says officially, though it may not be proven", ex: "Ukraine claims it destroyed a key supply route"},
+  "seal": {means: "to finalise or make something official", ex: "India vows to seal climate deal before summit"},
+  "trash": {means: "something with no quality or value", ex: "Netflix Holiday Trash or Festive Treasure?"},
+  "bows out": {means: "leaves or finishes something for the last time", ex: "TENNIS LEGEND BOWS OUT AT WIMBLEDON AFTER 20-YEAR CAREER"},
+  "crash out": {means: "to be eliminated from a competition", ex: "FRANCE CRASH OUT OF WORLD CUP IN SHOCK DEFEAT"},
+  "dominates": {means: "controls completely, beats easily", ex: "WORLD NO 1 DOMINATES RIVALS IN RECORD YEAR"},
+  "rattles": {means: "shakes or disturbs, often used for earthquakes or arguments", ex: "\"New tax plan rattles business owners across the south\""},
+  "prompt": {means: "cause something to happen", ex: "\"Rising costs prompt calls for new energy law\""},
   "mis-adventures": {means: "unusual plural of \"misadventure,\" meaning unlucky or foolish events", ex: "MINISTER'S MIS-ADVENTURES IN BRUSSELS EMBARRASS GOVERNMENT"},
   "crackdown": {means: "strong official action to stop something", ex: "Government orders crackdown on hate crimes"},
   "posthumous": {means: "given after the person has died", ex: "Three posthumous honours for Bondi victims"},
