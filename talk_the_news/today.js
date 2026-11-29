@@ -4890,7 +4890,30 @@ window.NEWS = {
      "url": "https://www.goal.com/en/news/italy-mancini-serie-a-is-embarrassing-clubs-have-no-interest-in-the-national-team-zaniolo-has-disappointed-roma-for-the-title/blt01c9b4046dc47cdc",
      "date": "2026-11-27"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching football, or do you prefer other sports?",
+     "Did you ever support a national sports team when you were growing up?",
+     "Have you ever played a team sport regularly?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt proud of a sports team or athlete",
+     "points": [
+      "what the team or athlete achieved",
+      "when and where you watched or heard about it",
+      "who you were with at the time"
+     ],
+     "explain": "and explain why it meant so much to you personally"
+    },
+    "p3": [
+     "Do you think it matters whether a national sports team is made up mostly of local players or players from other countries?",
+     "Why do you think some people feel a strong emotional connection to their national team?",
+     "Should professional clubs be required to develop and play local talent, even if foreign players might perform better?",
+     "Some people argue that sport has become so commercialised that national identity no longer plays a meaningful role. To what extent do you agree?"
+    ]
+   }
   },
   {
    "id": "meta-fine-italy",
@@ -5072,7 +5095,30 @@ window.NEWS = {
      "url": "https://www.theguardian.com/technology/2026/nov/15/italy-fines-meta-887m-for-accessing-android-users-photos-and-videos",
      "date": "2026-11-15"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use social media apps in your daily life?",
+     "Do you ever think about what personal information apps might be collecting about you?",
+     "Have you ever changed your privacy settings on a phone or app?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt your privacy was not respected",
+     "points": [
+      "what happened and what information was involved",
+      "when you realised something was wrong",
+      "who else was affected or who you told about it"
+     ],
+     "explain": "and explain how it made you feel and what, if anything, you did about it"
+    },
+    "p3": [
+     "Do you think most people understand what they are agreeing to when they accept an app's terms and conditions?",
+     "Why do you think governments have started imposing much larger fines on technology companies in recent years?",
+     "Some people say that if a service is free, users should expect their data to be used commercially. How far do you agree?",
+     "Should there be international laws governing how technology companies handle personal data, rather than leaving each country to act alone?"
+    ]
+   }
   },
   {
    "id": "davis-cup-bologna",
@@ -5656,7 +5702,30 @@ window.NEWS = {
      "url": "https://www.republicworld.com/world-news/italy-bans-burqas-niqabs-in-schools-parents-face-up-to-1000-fine-if-minors-violate-rule-2026-11-28-142044",
      "date": "2026-11-27"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did your school have a strict uniform or dress code when you were a student?",
+     "Were there rules at your school that you thought were unfair?",
+     "Do you think school rules are generally helpful for students?"
+    ],
+    "p2": {
+     "task": "Describe a rule or policy at a school or workplace that caused disagreement",
+     "points": [
+      "what the rule was and who it affected",
+      "when the disagreement happened and how people reacted",
+      "who was involved in discussing or challenging the rule"
+     ],
+     "explain": "and explain whether you thought the rule was fair and why"
+    },
+    "p3": [
+     "Do you think schools should be allowed to set rules about what students wear? Why or why not?",
+     "How can schools best help students from different cultural backgrounds to feel included?",
+     "Some people argue that in order to integrate into a new society, newcomers must follow all local norms, even in areas like dress. How far do you agree?",
+     "To what extent should governments be involved in deciding what integration means, rather than leaving it to schools and local communities?"
+    ]
+   }
   },
   {
    "id": "italians-killed-kuwait-drone",
@@ -6249,7 +6318,30 @@ window.NEWS = {
      "url": "https://techsideline.com/article/2026/11/28/virginia-beats-virginia-tech-blacksburg-1998",
      "date": "2026-11-28"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Did you grow up supporting a particular local or regional sports team?",
+     "Have you ever watched a live sports match that you found especially exciting?",
+     "Do you think rivalries between local teams make sport more interesting?"
+    ],
+    "p2": {
+     "task": "Describe a sporting event or competition that you found memorable",
+     "points": [
+      "what sport it was and who was competing",
+      "when and where you watched it",
+      "who you were with at the time"
+     ],
+     "explain": "and explain what made the event stand out in your memory"
+    },
+    "p3": [
+     "Why do you think local sporting rivalries often mean more to fans than major international competitions?",
+     "Do you think a team's recent poor performance should change how much respect people give them overall?",
+     "Some people say that winning and losing in sport teaches important life lessons. Do you agree, and if so, what are those lessons?",
+     "Should universities invest heavily in professional-level sports programmes, or should that money be directed toward academic facilities and scholarships?"
+    ]
+   }
   },
   {
    "id": "spain-election",
@@ -8459,7 +8551,30 @@ window.NEWS = {
      "url": "https://www.theguardian.com/us-news/2026/nov/21/virginia-child-dies-measles",
      "date": "2026-11-21"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you remember receiving vaccinations as a child?",
+     "How do you usually decide whether to follow medical advice?",
+     "Do you think people today are more or less careful about their health than previous generations?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you had to make an important decision about health",
+     "points": [
+      "what the health issue or decision was",
+      "when it happened and what information was available at the time",
+      "who helped you or the person involved make the decision"
+     ],
+     "explain": "and explain how you felt about the outcome and what you would do differently, if anything"
+    },
+    "p3": [
+     "Do you think governments do enough to inform people about the importance of vaccination?",
+     "Why do you think some parents choose not to vaccinate their children, even when vaccines are widely available?",
+     "Should vaccination be compulsory for children attending school? What are the arguments on both sides?",
+     "When individual freedom conflicts with public health, who do you think should have the final say — the individual, the family, or the government?"
+    ]
+   }
   },
   {
    "id": "virginia-school-screening",
@@ -9040,7 +9155,30 @@ window.NEWS = {
      "url": "https://www.rustourismnews.com/2026/11/15/cyprus-could-join-schengen-on-july-1-2027-what-travelers-need-to-know/",
      "date": "2026-11-15"
     }
-   ]
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you enjoy travelling to other countries, or do you prefer staying closer to home?",
+     "Have you ever had a memorable experience crossing a border or going through customs?",
+     "Do you think it is important for countries to have open borders with their neighbours?"
+    ],
+    "p2": {
+     "task": "Describe a journey you took that involved crossing into another country",
+     "points": [
+      "where you were travelling to and from",
+      "when the journey took place and how you travelled",
+      "who you were travelling with"
+     ],
+     "explain": "and explain what made the experience interesting, challenging, or memorable"
+    },
+    "p3": [
+     "What do you think are the main benefits for ordinary travellers when neighbouring countries remove border controls between them?",
+     "Do you think the removal of border checks between countries creates any risks, and if so, how should those risks be managed?",
+     "Some people argue that national borders are becoming less relevant in a globalised world. How far do you agree?",
+     "When a country joins an international agreement like a shared travel zone, it must follow rules set by others. Do you think the benefits of this outweigh the loss of independent decision-making?"
+    ]
+   }
   },
   {
    "id": "sap-cyberattack-nov2026",
