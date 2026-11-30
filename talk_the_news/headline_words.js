@@ -1,5 +1,9 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "prompts": {means: "causes or leads to", ex: "7.4 quake prompts emergency review of coastal warning systems"},
+  "plunges": {means: "falls suddenly and fast", ex: "TRAIN PLUNGES INTO RIVER AFTER BRIDGE COLLAPSE"},
+  "hands": {means: "gives officially", ex: "Iraq hands life terms to French nationals"},
+  "influx": {means: "a large number of people arriving at the same time", ex: "CANARY ISLANDS DECLARES EMERGENCY AMID MIGRANT INFLUX"},
   "milestone": {means: "an important moment or achievement", ex: "INDIA MARKS SPACE MILESTONE WITH FIRST MOON LANDING"},
   "cold calling": {means: "phoning strangers without their permission, usually to sell something", ex: "SCAMMERS COLD CALLING RETIREES WITH FAKE INVESTMENT OFFERS"},
   "files for": {means: "formally starts a legal process", ex: "Retailer files for bankruptcy after record losses"},
