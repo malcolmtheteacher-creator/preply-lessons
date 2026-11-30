@@ -1,5 +1,9 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "milestone": {means: "an important moment or achievement", ex: "INDIA MARKS SPACE MILESTONE WITH FIRST MOON LANDING"},
+  "cold calling": {means: "phoning strangers without their permission, usually to sell something", ex: "SCAMMERS COLD CALLING RETIREES WITH FAKE INVESTMENT OFFERS"},
+  "files for": {means: "formally starts a legal process", ex: "Retailer files for bankruptcy after record losses"},
+  "fan": {means: "a strong supporter of a person or thing", ex: "TRUMP DECLARES HIMSELF \"BIG FAN\" OF MODI AHEAD OF G20 TALKS"},
   "concedes": {means: "formally admits he or she has lost", ex: "SANCHEZ CONCEDES AS RIGHT CLAIMS MAJORITY"},
   "slaughter": {means: "to kill large numbers of people violently", ex: "WARLORD VOWS TO SLAUGHTER RIVALS, SAYS PROSECUTOR"},
   "signs off": {means: "stops broadcasting or performing for the last time", ex: "Veteran newsreader signs off after 30 years on air"},

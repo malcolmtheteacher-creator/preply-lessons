@@ -14070,6 +14070,2634 @@ window.NEWS = {
      "Some people argue that as society depends more on a small number of large software companies, the risks to everyone grow much bigger. How far do you agree with this view?"
     ]
    }
+  },
+  {
+   "id": "pakistan-astronaut",
+   "order": 70,
+   "place": "Islamabad, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Pakistan's first astronaut comes home from space",
+    "high": "Pakistan's space milestone deepens China's orbital diplomacy"
+   },
+   "teaser": {
+    "low": "A Pakistani pilot spent five days on China's space station and came back safely.",
+    "high": "Muhammad Zeeshan Ali's mission marks a new chapter in Beijing's bid to build a rival to the ISS."
+   },
+   "why": "Whether China's space station is a genuine offer of international cooperation or a tool of political influence.",
+   "exam": "To what extent should space exploration be driven by scientific goals rather than by national or political interests?",
+   "hook": {
+    "low": "Would you feel proud if someone from your country went to space?",
+    "high": "Does a country's first astronaut represent a scientific achievement or mainly a political statement?"
+   },
+   "text": {
+    "a2": "A Pakistani pilot named Muhammad Zeeshan Ali went to space for the first time. He travelled on a Chinese spacecraft to China's Tiangong space station on 24 November. He stayed for five days and did scientific experiments. Then he came back to Earth safely.\n\nAli was the first person from Pakistan ever to reach space. He was also the first person from outside China to visit Tiangong. Pakistan's Prime Minister spoke with him while he was still in orbit. Ali said the experience was impossible to put into words.",
+    "b1": "Muhammad Zeeshan Ali, a 40-year-old Pakistani air force pilot, became his country's first astronaut when he travelled to China's Tiangong space station on 24 November. During his five-day stay, he carried out four scientific experiments as a payload specialist. He returned safely on 30 November aboard the Shenzhou-23 spacecraft, landing in northern China.\n\nThe mission was celebrated across Pakistan as a national achievement. Prime Minister Shehbaz Sharif called Ali while he was still in orbit. Ali thanked both governments and said the friendship between China and Pakistan was now \"broader than outer space.\" China and Pakistan have worked together in space since the early 1990s, and their cooperation is continuing to grow.",
+    "b2": "Muhammad Zeeshan Ali, a 40-year-old Pakistani air force pilot, made history on 24 November when he became the first Pakistani — and the first foreign national — to visit China's Tiangong space station. He spent five days aboard, conducting four scientific experiments as a payload specialist, before returning to Earth on 30 November on the Shenzhou-23 spacecraft. The capsule touched down in the Inner Mongolia region of northern China, and medical teams confirmed all three crew members were in good health.\n\nThe mission was widely seen as a landmark moment for Pakistan's scientific ambitions and was celebrated at home as a point of national pride. For China, the flight served a broader purpose. Beijing is positioning Tiangong — which translates as Celestial Palace — as a centre for international space cooperation, particularly as the NASA-led International Space Station faces possible retirement by 2030. China and Pakistan have cooperated in space since the early 1990s, and a Pakistani-built rover is planned for a Chinese lunar mission around 2028.",
+    "c1": "Muhammad Zeeshan Ali's return to Earth on 30 November closed a five-day mission that carried several layers of significance. The 40-year-old Pakistani air force pilot, flying as a payload specialist aboard Shenzhou-24, became the first person from Pakistan to reach orbit and the first foreign national to set foot on China's Tiangong space station. He conducted four experiments during his stay and landed safely in Inner Mongolia aboard the Shenzhou-23 return craft, alongside commander Zhang Zhiyuan and Lai Ka-ying, the first astronaut from Hong Kong.\n\nDomestically, Pakistan treated the mission as a moment of national pride, with Prime Minister Shehbaz Sharif speaking with Ali while he was still in orbit. The deeper context, however, is geopolitical. China is actively using Tiangong as an instrument of space diplomacy, cultivating partnerships with nations that have been largely excluded from the ISS framework. With the ISS facing possible retirement by 2030, Beijing is positioning its station as the natural successor for international cooperation. The China-Pakistan space relationship dates to the early 1990s and continues to deepen: a Pakistani-built lunar rover is scheduled to fly on a Chinese mission around 2028. Ali's mission was therefore both a genuine scientific achievement and a carefully managed demonstration that China's space programme is open for business on its own terms."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "astronaut",
+      "pos": "noun",
+      "def": "a person who travels to space",
+      "ex": "The astronaut spent five days on the space station.",
+      "forms": [
+       "astronaut",
+       "astronaut's"
+      ]
+     },
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the path a spacecraft follows around the Earth",
+      "ex": "The spacecraft stayed in orbit for five days.",
+      "forms": [
+       "orbit",
+       "orbital"
+      ]
+     },
+     {
+      "w": "spacecraft",
+      "pos": "noun",
+      "def": "a vehicle that travels in space",
+      "ex": "The spacecraft landed safely in northern China.",
+      "forms": [
+       "spacecraft"
+      ]
+     },
+     {
+      "w": "experiment",
+      "pos": "noun",
+      "def": "a test done to find out something new",
+      "ex": "He did four experiments on the space station.",
+      "forms": [
+       "experiment",
+       "experiments"
+      ]
+     },
+     {
+      "w": "mission",
+      "pos": "noun",
+      "def": "an important journey or task with a specific goal",
+      "ex": "The mission lasted five days.",
+      "forms": [
+       "mission"
+      ]
+     },
+     {
+      "w": "payload specialist",
+      "pos": "noun phrase",
+      "def": "a person on a spacecraft whose job is to do experiments",
+      "ex": "Ali flew as a payload specialist.",
+      "forms": [
+       "payload specialist"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "diplomacy",
+      "pos": "noun",
+      "def": "the work of building relationships between countries",
+      "ex": "China is using space travel as a form of diplomacy.",
+      "forms": [
+       "diplomacy",
+       "diplomatic"
+      ]
+     },
+     {
+      "w": "cooperation",
+      "pos": "noun",
+      "def": "working together toward a shared goal",
+      "ex": "Space cooperation between the two countries goes back decades.",
+      "forms": [
+       "cooperation"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to the effect of geography and politics on world affairs",
+      "ex": "The mission had clear geopolitical importance for Beijing.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "retire",
+      "pos": "verb",
+      "def": "to take something permanently out of use",
+      "ex": "The International Space Station may be retired by 2030.",
+      "forms": [
+       "retirement",
+       "retired"
+      ]
+     },
+     {
+      "w": "cultivate",
+      "pos": "verb",
+      "def": "to carefully develop a relationship over time",
+      "ex": "China is cultivating partnerships with countries outside the ISS framework.",
+      "forms": [
+       "cultivating"
+      ]
+     },
+     {
+      "w": "successor",
+      "pos": "noun",
+      "def": "something that comes after and takes the place of another",
+      "ex": "Beijing wants Tiangong to be the successor to the ISS.",
+      "forms": [
+       "successor"
+      ]
+     },
+     {
+      "w": "demonstration",
+      "pos": "noun",
+      "def": "an action intended to show something clearly to others",
+      "ex": "The mission was a demonstration of China's open-door space policy.",
+      "forms": [
+       "demonstration"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How long did Muhammad Zeeshan Ali spend on the space station?",
+     "Does your country have a space programme, or does it work with another country's programme?",
+     "Do you think it is important for countries like Pakistan to send people to space? Why or why not?"
+    ],
+    "high": [
+     "What does Ali's mission suggest about China's longer-term goals for Tiangong beyond scientific research?",
+     "Has your country ever used a major achievement — in sport, science, or culture — to strengthen its international image? Did it work?",
+     "Is it possible for a space mission to be both a genuine scientific achievement and a piece of political strategy, or does one always outweigh the other?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Pakistan's first astronaut returns to Earth after 5-day mission aboard China's Tiangong space station",
+     "url": "https://www.hindustantimes.com/world-news/pakistans-first-astronaut-returns-to-earth-after-5-day-mission-aboard-chinas-tiangong-space-station-101796010443782.html",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Pakistani astronaut returns from China's space station",
+     "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Do you enjoy learning about space or the universe?",
+     "Did you study any science subjects at school? Which ones did you like?",
+     "Have you ever visited a science museum or watched a space documentary?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt proud of an achievement — your own or someone else's.",
+     "points": [
+      "What the achievement was",
+      "When and where it happened",
+      "Who was involved"
+     ],
+     "explain": "and explain why it made you feel proud."
+    },
+    "p3": [
+     "Why do you think some countries invest a lot of money in space exploration?",
+     "Do you think space programmes bring practical benefits to ordinary people? In what ways?",
+     "Some people argue that poorer countries should focus on problems on Earth before spending on space. What is your view?",
+     "To what extent do you think international space projects reflect genuine cooperation between countries, rather than political rivalry?"
+    ]
+   }
+  },
+  {
+   "id": "ai-super-calls",
+   "order": 71,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "AI robots are calling Australians to talk about their money",
+    "high": "AI bots pose as humans to target Australians' retirement savings"
+   },
+   "teaser": {
+    "low": "A bot named \"Alex\" sounds like a real person — but it is not.",
+    "high": "Lifelike AI cold callers are nudging Australians toward financial decisions they may regret."
+   },
+   "why": "Should companies be forced to tell you when you are speaking to a machine?",
+   "exam": "To what extent should governments regulate the use of AI in commercial communications?",
+   "hook": {
+    "low": "Have you ever had a phone call that felt strange or fake?",
+    "high": "How would you feel if you discovered a convincing phone call was made by a machine?"
+   },
+   "text": {
+    "a2": "In Australia, some companies use AI robots to call people on the phone. One of these robots is called \"Alex.\" It sounds like a real person. It uses Australian words and even makes breathing sounds. Many people do not know it is a machine.\n\nAlex asks people about their superannuation. This is the money Australians save for when they stop working. The Australian government's financial regulator says these calls can be dangerous. The robots push people to change where they keep their savings. This can lead to bad decisions about a lot of money.",
+    "b1": "In Australia, AI robots are calling people to talk about their superannuation — the savings people build up over their working lives for retirement. One bot, called \"Alex,\" sounds like a real Australian. It uses casual words like \"gotcha\" and \"fair enough,\" and even adds breathing sounds to seem more human. Many people do not realise they are talking to a machine.\n\nAustralia's financial regulator, ASIC, says these calls are designed to find people who might switch their super fund. A call offering a free \"super health check\" sounds helpful, but it can be the start of a process that leads people into major financial decisions. ASIC warns that the more of these calls are made, the greater the risk of harm to ordinary people.",
+    "b2": "AI-powered bots are cold calling Australians about their superannuation — the retirement savings that workers build up over their careers. One bot, named \"Alex,\" is designed to sound like a real call centre worker. It uses Australian slang, filler words like \"uh,\" and even audible breathing. The illusion breaks down only when Alex repeats a sentence word for word, with identical pauses and inflections, after an unexpected question.\n\nAustralia's financial regulator, ASIC, says companies use these bots to find potential customers and steer them toward switching super funds — a decision that can have serious long-term consequences. A commissioner at ASIC noted that a call offering a free health check on your savings might seem harmless, but it can be the first step toward influencing someone to move large amounts of money. Australia has no law requiring AI systems to identify themselves, unlike the European Union, where such disclosure is mandatory in most cases.",
+    "c1": "AI cold callers are targeting Australians' retirement savings, and the technology has become sophisticated enough to deceive even attentive listeners. A bot called \"Alex,\" recorded by a regulator's employee, uses Australian slang, deliberate hesitations, and simulated breathing to maintain the illusion of a human conversation. The deception only becomes apparent when Alex repeats a sentence verbatim — same inflections, same pauses — after encountering a question outside its script.\n\nAustralia's financial regulator, ASIC, warns that these bots are built to identify valuable prospects and funnel them toward advisers who encourage switching super funds. The concern is not simply irritation at unsolicited calls: past lead-generation schemes have directed thousands of investors into products that later collapsed. ASIC has found that some operators risk engaging in misleading conduct, though both cold calling and AI use remain legal. Australia, unlike the EU, has no standalone law requiring AI systems to disclose their nature. Toby Walsh, a leading AI researcher, argues that there is no legitimate reason for a bot to mimic human hesitation — its only purpose is deception. He adds that as the technology improves, the familiar signs of a bot are disappearing, and people may need to assume that any voice they cannot verify in person could be synthetic."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "superannuation",
+      "pos": "noun",
+      "def": "money saved during working life to use after retirement",
+      "ex": "She checked her superannuation balance before deciding to retire.",
+      "forms": [
+       "superannuation"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official organisation that controls an industry and makes sure it follows the rules",
+      "ex": "The regulator warned companies to stop misleading customers.",
+      "forms": [
+       "regulator",
+       "regulator's"
+      ]
+     },
+     {
+      "w": "savings",
+      "pos": "noun",
+      "def": "money that someone has kept and not spent",
+      "ex": "He used his savings to buy a new car.",
+      "forms": [
+       "savings"
+      ]
+     },
+     {
+      "w": "retirement",
+      "pos": "noun",
+      "def": "the time in life when a person stops working permanently",
+      "ex": "She was looking forward to retirement after forty years of work.",
+      "forms": [
+       "retirement"
+      ]
+     },
+     {
+      "w": "harmful",
+      "pos": "adjective",
+      "def": "able to cause damage or hurt",
+      "ex": "The doctor said the drug could be harmful in large doses.",
+      "forms": [
+       "harm",
+       "harmful"
+      ]
+     },
+     {
+      "w": "switch",
+      "pos": "verb",
+      "def": "to change from one thing to another",
+      "ex": "They decided to switch banks after getting poor service.",
+      "forms": [
+       "switch",
+       "switching"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "sophisticated",
+      "pos": "adjective",
+      "def": "advanced and complex, with many carefully designed features",
+      "ex": "The new software was too sophisticated for most home users.",
+      "forms": [
+       "sophisticated"
+      ]
+     },
+     {
+      "w": "illusion",
+      "pos": "noun",
+      "def": "something that appears real but is not",
+      "ex": "The magician created the illusion that he had disappeared.",
+      "forms": [
+       "illusion"
+      ]
+     },
+     {
+      "w": "verbatim",
+      "pos": "adverb",
+      "def": "repeated in exactly the same words",
+      "ex": "She quoted the contract verbatim during the meeting.",
+      "forms": [
+       "verbatim"
+      ]
+     },
+     {
+      "w": "disclosure",
+      "pos": "noun",
+      "def": "the act of telling people something officially, especially something that was hidden",
+      "ex": "The company was fined for failing to make full financial disclosure.",
+      "forms": [
+       "disclosure"
+      ]
+     },
+     {
+      "w": "funnel",
+      "pos": "verb",
+      "def": "to direct people or things toward a particular place or outcome",
+      "ex": "The website was designed to funnel visitors toward paid products.",
+      "forms": [
+       "funnelling"
+      ]
+     },
+     {
+      "w": "prospect",
+      "pos": "noun",
+      "def": "a person seen as a potential customer or opportunity",
+      "ex": "The sales team spent the morning calling new prospects.",
+      "forms": [
+       "prospect",
+       "prospects"
+      ]
+     },
+     {
+      "w": "misleading",
+      "pos": "adjective",
+      "def": "giving a false or incomplete impression without directly lying",
+      "ex": "The advert was banned because its claims were misleading.",
+      "forms": [
+       "misleading",
+       "mislead"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the robot \"Alex\" do when it receives a question it cannot answer properly?",
+     "Do companies in your country use phone calls or messages to sell financial products? How do people react to them?",
+     "Do you think companies should have to tell you when a machine is calling you, not a person?"
+    ],
+    "high": [
+     "What does the article suggest about why AI bots include sounds like breathing and hesitation, even though a machine has no need for them?",
+     "Have you ever had to make an important financial decision based on information from a source you were not sure you could trust? How did you handle it?",
+     "Is it ever acceptable for a company to use AI to contact customers without telling them, or is this always a form of deception?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Hear the eerily human AI bots cold calling Australians about their super",
+     "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or online services to manage your money?",
+     "Have you ever received a phone call that turned out to be automated or recorded?",
+     "How do you usually decide whether to trust information you receive by phone or online?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt unsure whether you could trust someone or something.",
+     "points": [
+      "What the situation was",
+      "When it happened and where you were",
+      "Who or what made you feel uncertain"
+     ],
+     "explain": "and explain how you handled it and what you learned from the experience."
+    },
+    "p3": [
+     "Why do you think some businesses use automated systems to contact customers instead of real people?",
+     "How important is it for people to know when they are speaking to a machine rather than a human?",
+     "Do you think governments should introduce laws requiring companies to disclose when AI is being used in customer calls? Why or why not?",
+     "Some people argue that if an AI is indistinguishable from a human, it does not matter which one you are speaking to. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "solo-dining",
+   "order": 72,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "More people are eating alone at restaurants — and enjoying it",
+    "high": "Solo dining goes from awkward to aspirational"
+   },
+   "teaser": {
+    "low": "Eating out alone is becoming a popular choice, not just something that happens by accident.",
+    "high": "A growing number of diners are booking tables for one as a deliberate act of independence — but not every restaurant wants them."
+   },
+   "why": "Whether restaurants have the right to refuse solo diners, and what it says about how society treats people who do things alone.",
+   "exam": "To what extent should restaurants be required to accommodate solo diners, and what does the rise of this trend reveal about changing social attitudes?",
+   "hook": {
+    "low": "Have you ever eaten at a restaurant alone?",
+    "high": "Would you feel comfortable booking a table for one at a high-end restaurant, and why?"
+   },
+   "text": {
+    "a2": "More people are choosing to eat at restaurants alone. They do it as a treat, not because they have to. One woman in England eats alone at expensive restaurants at least once a month. She says she can choose any restaurant she likes without worrying about other people's food choices. She finds it freeing.\n\nBooking numbers show that solo dining is growing fast. One platform saw a 23% rise in single bookings in the UK over eight months. But some restaurants do not let one person book a table. This can feel very unwelcoming to solo diners.",
+    "b1": "Solo dining is growing in popularity across the UK. For some people, eating alone at a restaurant is now seen as a treat — a way to relax and do exactly what they want. One 23-year-old woman from Yorkshire visits high-end restaurants alone at least once a month. She says she no longer has to check menus to suit other people's diets, and that choosing where to eat on her own feels empowering.\n\nBooking data supports the trend. One platform recorded a 23% increase in solo reservations over the first eight months of the year. However, not all restaurants are welcoming. A survey found that one in eight London restaurants would not accept online bookings from a single diner. Some restaurants are working to change this, adding bar seating and charging points to make solo guests feel comfortable.",
+    "b2": "Eating alone at a restaurant was once seen as something to avoid — a sign that no one was available, or that something had gone wrong. That view is changing. Solo dining is now being described as an intentional act: a small space of independence and self-care that people actively choose.\n\nA food trends analyst says the behaviour is not new, but it has become almost aspirational. Booking data reflects this shift — one platform reported a 23% rise in solo reservations in the UK over eight months. Yet the trend meets resistance. A survey of 178 London restaurants found that one in eight would not accept a solo booking online. One woman described being turned away from restaurants she had wanted to visit. Some establishments, however, are adapting — building bar seating, adding phone charging points, and training staff to read when a solo diner wants conversation and when they want to be left in peace.",
+    "c1": "For much of its history, the restaurant table has been a social object — designed for groups, priced for groups, and implicitly unwelcoming to anyone who arrives alone. That assumption is now being challenged. Solo dining is emerging not as a last resort but as a deliberate choice, described by one food analyst as \"a little pocket of independence, indulgence and self-care.\"\n\nThe numbers suggest real momentum. One major booking platform recorded a 23% rise in single-person reservations over the first eight months of the year. Yet the trend exposes a tension at the heart of the hospitality industry. A survey of 178 London restaurants found one in eight refusing online solo bookings — a reflection, perhaps, of the commercial logic that a table for one generates less revenue than a table for two. For some diners, particularly women, the stakes go beyond convenience. One regular solo diner frames the practice as a form of female liberation — the freedom to eat what she wants, where she wants, without negotiating with others. That framing sits alongside accounts from elsewhere: in Delhi, one woman was approached by a stranger who assumed she had been stood up. The cultural gap is wide. The question is whether restaurants will lead the shift in perception or simply follow it."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "treat",
+      "pos": "noun",
+      "def": "something you do to give yourself pleasure",
+      "ex": "She booked a table alone as a treat.",
+      "forms": [
+       "treat"
+      ]
+     },
+     {
+      "w": "empowering",
+      "pos": "adjective",
+      "def": "making you feel stronger and more in control",
+      "ex": "Choosing her own restaurant felt empowering.",
+      "forms": [
+       "empowering"
+      ]
+     },
+     {
+      "w": "reservation",
+      "pos": "noun",
+      "def": "a booking made in advance at a restaurant or hotel",
+      "ex": "She made a reservation for one person.",
+      "forms": [
+       "reservations"
+      ]
+     },
+     {
+      "w": "solo",
+      "pos": "adjective",
+      "def": "done alone, without other people",
+      "ex": "She enjoys solo travel and solo dining.",
+      "forms": [
+       "solo"
+      ]
+     },
+     {
+      "w": "diet",
+      "pos": "noun",
+      "def": "the particular foods a person regularly eats",
+      "ex": "Her friends had different diets, so she ate alone.",
+      "forms": [
+       "diets"
+      ]
+     },
+     {
+      "w": "welcoming",
+      "pos": "adjective",
+      "def": "making people feel comfortable and wanted",
+      "ex": "Not every restaurant is welcoming to single diners.",
+      "forms": [
+       "welcoming"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "aspirational",
+      "pos": "adjective",
+      "def": "seen as something to aim for or admire",
+      "ex": "Solo dining has become almost aspirational in some cities.",
+      "forms": [
+       "aspirational"
+      ]
+     },
+     {
+      "w": "intentional",
+      "pos": "adjective",
+      "def": "done on purpose, not by accident",
+      "ex": "Eating alone is now an intentional act for many people.",
+      "forms": [
+       "intentional"
+      ]
+     },
+     {
+      "w": "hospitality",
+      "pos": "noun",
+      "def": "the business of providing food, drink and accommodation to guests",
+      "ex": "The hospitality industry is slowly adapting to solo diners.",
+      "forms": [
+       "hospitality"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "a growing force that makes something harder to stop",
+      "ex": "The trend is gaining real momentum.",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "liberation",
+      "pos": "noun",
+      "def": "freedom from limits or restrictions that felt unfair",
+      "ex": "She described solo dining as a form of liberation.",
+      "forms": [
+       "liberation"
+      ]
+     },
+     {
+      "w": "accommodate",
+      "pos": "verb",
+      "def": "to make space for, or meet the needs of",
+      "ex": "Some restaurants refuse to accommodate single diners.",
+      "forms": [
+       "accommodate"
+      ]
+     },
+     {
+      "w": "commercial",
+      "pos": "adjective",
+      "def": "related to making money from a business",
+      "ex": "The decision had a clear commercial logic.",
+      "forms": [
+       "commercial"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How much does the woman from Yorkshire typically spend when she eats out alone?",
+     "Is eating alone at a restaurant common or unusual where you live?",
+     "Do you think restaurants should be allowed to refuse a booking from one person?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason some restaurants do not accept solo bookings?",
+     "Have you ever chosen to do something — eating out, travelling, going to a film — alone on purpose? How did it feel?",
+     "Is solo dining a sign of personal freedom, or does it suggest something has gone wrong in how people connect with each other?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Why solo dining is a rising self-care trend",
+     "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Food",
+    "p1": [
+     "How often do you eat out at restaurants?",
+     "Do you ever eat a meal alone, at home or outside?",
+     "What kind of restaurant do you enjoy going to most?"
+    ],
+    "p2": {
+     "task": "Describe a meal or dining experience that you particularly enjoyed.",
+     "points": [
+      "What you ate and where it was",
+      "When this experience took place",
+      "Whether you were alone or with others"
+     ],
+     "explain": "and explain what made it such a positive experience for you."
+    },
+    "p3": [
+     "Do you think attitudes toward eating alone in public are changing in your country? In what ways?",
+     "Why might some restaurants be reluctant to seat solo diners? Is that understandable?",
+     "Some people say doing things alone — eating, travelling, going to the cinema — is becoming more socially accepted. Do you agree?",
+     "To what extent do you think the way society treats people who do things alone reflects broader attitudes about individualism and community?"
+    ]
+   }
+  },
+  {
+   "id": "norse-bankruptcy",
+   "order": 73,
+   "place": "Arendal, Norway",
+   "country": "Norway",
+   "region": "europe",
+   "lat": 58.461,
+   "lon": 8.7724,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "Norwegian low-cost airline closes after fuel prices rise",
+    "high": "Norse Atlantic collapses as war-driven fuel costs prove fatal"
+   },
+   "teaser": {
+    "low": "A young, cheap airline could not survive the high cost of jet fuel.",
+    "high": "Five years after launch, Norse Atlantic has filed for bankruptcy as the Iran war pushes fuel prices to historic highs."
+   },
+   "why": "Whether airlines that serve low-income travellers should receive government protection when global crises push costs beyond their control.",
+   "exam": "To what extent should governments intervene to protect budget airlines when external crises threaten the aviation sector?",
+   "hook": {
+    "low": "Have you ever booked a cheap flight and then had problems?",
+    "high": "When a low-cost airline collapses, who bears the real cost — passengers, workers, or taxpayers?"
+   },
+   "text": {
+    "a2": "Norse Atlantic was a low-cost airline from Norway. It flew to 14 destinations and had 12 planes. The airline was only five years old.\n\nIn 2026, the price of jet fuel went very high because of a war in Iran. Norse Atlantic could not pay its bills. On Friday, the company said it was going bankrupt and all flights stopped.",
+    "b1": "Norse Atlantic was a young Norwegian airline that offered cheap, long-haul flights. It had 12 planes and flew to 14 destinations. Even before 2026, it was losing money — it lost nearly 62 million dollars in 2025 alone.\n\nWhen war broke out in Iran in early 2026, the price of jet fuel more than doubled. This made the airline's situation impossible. The companies that owned its planes ended their contracts and demanded them back. After failing to find emergency funding, the board decided to file for bankruptcy. All flights were cancelled.",
+    "b2": "Norse Atlantic was a budget long-haul airline founded five years ago in Arendal, Norway. It operated 12 aircraft and served 14 destinations, but had already posted a net loss of nearly 62 million dollars in 2025, before its situation became critical.\n\nThe breaking point came in 2026, when war in Iran disrupted oil supplies through the Strait of Hormuz and sent jet fuel prices to their highest level since Russia invaded Ukraine in 2022 — more than doubling at the peak. When fuel prices rose again after hopes of a ceasefire collapsed, Norse could no longer survive. Its aircraft lessors cancelled all 12 leasing contracts and demanded the planes back. With no emergency funding found, the board announced bankruptcy. The parent company and a UK subsidiary are still trying to continue operating separately.",
+    "c1": "Norse Atlantic's collapse illustrates how a relatively small shock can destroy a carrier that was already financially fragile. Founded just five years ago, the Norwegian low-cost, long-haul airline had never made a profit and carried a net loss of nearly 62 million dollars into 2026, before the war in Iran added a new and severe pressure.\n\nThe conflict disrupted oil flows through the Strait of Hormuz and sent jet fuel prices above even the spike that followed Russia's full-scale invasion of Ukraine in 2022. For a budget airline with thin margins and no fuel-hedging cushion to absorb the blow, the doubling of fuel costs was fatal. When a brief dip in mid-2026 — driven by hopes of a resolution — gave way to a renewed rise as the war stalled into stalemate, any remaining room for manoeuvre disappeared. The aircraft lessors terminated all 12 leasing contracts, the emergency funding search failed, and the board had no choice but to file. The episode is being described as the aviation industry's worst crisis since COVID-19, and industry observers note that it is the smallest, leanest carriers — with the least financial reserve — that are most exposed when global events make their core cost unaffordable."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "bankrupt",
+      "pos": "adjective",
+      "def": "officially unable to pay what you owe",
+      "ex": "The small shop went bankrupt after losing customers for two years.",
+      "forms": [
+       "bankrupt",
+       "bankruptcy"
+      ]
+     },
+     {
+      "w": "fuel",
+      "pos": "noun",
+      "def": "a substance burned to produce power or heat",
+      "ex": "The truck stopped because it had no fuel left.",
+      "forms": [
+       "fuel"
+      ]
+     },
+     {
+      "w": "fleet",
+      "pos": "noun",
+      "def": "all the vehicles owned by one company",
+      "ex": "The delivery company has a fleet of 30 vans.",
+      "forms": [
+       "fleet"
+      ]
+     },
+     {
+      "w": "destination",
+      "pos": "noun",
+      "def": "the place you are travelling to",
+      "ex": "Paris was their final destination.",
+      "forms": [
+       "destinations"
+      ]
+     },
+     {
+      "w": "cancel",
+      "pos": "verb",
+      "def": "to officially stop something that was planned",
+      "ex": "The airline had to cancel all its flights.",
+      "forms": [
+       "cancelled"
+      ]
+     },
+     {
+      "w": "loss",
+      "pos": "noun",
+      "def": "money spent that is more than money earned",
+      "ex": "The company reported a loss of two million dollars last year.",
+      "forms": [
+       "loss"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "lessor",
+      "pos": "noun",
+      "def": "a company or person who rents something to another party",
+      "ex": "The lessor demanded the equipment back when payments stopped.",
+      "forms": [
+       "lessors"
+      ]
+     },
+     {
+      "w": "stalemate",
+      "pos": "noun",
+      "def": "a situation where neither side can win or move forward",
+      "ex": "The peace talks ended in stalemate after three weeks.",
+      "forms": [
+       "stalemate"
+      ]
+     },
+     {
+      "w": "hedge",
+      "pos": "verb",
+      "def": "to protect against financial risk by spreading it",
+      "ex": "Airlines often hedge against fuel price rises by buying contracts in advance.",
+      "forms": [
+       "fuel-hedging"
+      ]
+     },
+     {
+      "w": "subsidiary",
+      "pos": "noun",
+      "def": "a company controlled by a larger parent company",
+      "ex": "The UK subsidiary continued trading after the main company collapsed.",
+      "forms": [
+       "subsidiary"
+      ]
+     },
+     {
+      "w": "margin",
+      "pos": "noun",
+      "def": "the difference between what something costs and what it earns",
+      "ex": "Low-cost airlines work on very thin margins and cannot absorb big cost rises.",
+      "forms": [
+       "margins"
+      ]
+     },
+     {
+      "w": "disrupted",
+      "pos": "verb",
+      "def": "seriously interrupted or damaged the normal flow of something",
+      "ex": "The storm disrupted rail services across the whole region.",
+      "forms": [
+       "disrupted"
+      ]
+     },
+     {
+      "w": "attributable",
+      "pos": "adjective",
+      "def": "able to be explained as caused by something",
+      "ex": "The rise in prices was attributable to the shortage of raw materials.",
+      "forms": [
+       "attributable"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When did Norse Atlantic stop all its flights?",
+     "Have fuel prices in your country affected travel or transport recently?",
+     "Do you think governments should help airlines when they cannot pay their bills?"
+    ],
+    "high": [
+     "What does the article suggest about why budget airlines suffer more than larger carriers in a fuel crisis?",
+     "Have you ever been directly affected by a company closing suddenly — as a customer, worker, or in another way?",
+     "Is it fair that passengers lose their flights when an airline's financial problems are caused by a war they had no part in?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "DW",
+     "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Transport",
+    "p1": [
+     "How do you usually travel when you go on a long trip — by plane, train or another way?",
+     "Have you ever booked a cheap flight or looked for a budget travel deal?",
+     "Do you think it matters which airline you fly with, or is the price the most important factor?"
+    ],
+    "p2": {
+     "task": "Describe a journey or trip that did not go as planned.",
+     "points": [
+      "Where you were going and how you were travelling",
+      "When the journey took place",
+      "What went wrong during the trip"
+     ],
+     "explain": "and explain how you dealt with the situation and how you felt about it afterwards."
+    },
+    "p3": [
+     "Why do you think budget airlines have become so popular over the past few decades?",
+     "What do you think are the main risks for travellers who rely on low-cost airlines?",
+     "Should governments step in to help airlines that are struggling financially, especially if many passengers depend on them? Why or why not?",
+     "To what extent do you think global events — such as wars or fuel crises — make it unreasonable to hold individual companies fully responsible for their financial failure?"
+    ]
+   }
+  },
+  {
+   "id": "congo-lead",
+   "order": 74,
+   "place": "Pointe-Noire, Republic of Congo",
+   "country": "Republic of Congo",
+   "region": "africa",
+   "lat": -4.7692,
+   "lon": 11.866,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Families in Congo go to court over lead poisoning near a battery factory",
+    "high": "Congo residents sue over lead contamination from battery recycling plant"
+   },
+   "teaser": {
+    "low": "People living near a battery factory say it poisoned them with lead",
+    "high": "Blood tests and soil samples force a legal reckoning over industrial lead exposure in Pointe-Noire"
+   },
+   "why": "Who is responsible when a company poisons a neighbourhood and then simply closes — and what does justice actually look like?",
+   "exam": "To what extent should multinational companies be held legally responsible for environmental damage caused by their subsidiaries in other countries?",
+   "hook": {
+    "low": "Would you trust your government to protect you from a dangerous factory nearby?",
+    "high": "When a company poisons a community and closes without cleaning up, who should pay — and who actually will?"
+   },
+   "text": {
+    "a2": "Nearly 120 people in Vindoulou, a neighbourhood in Pointe-Noire, Congo, went to court in October 2026. They say a nearby battery factory poisoned them with lead for years. They want compensation and medical treatment.\n\nThe factory opened in 2013 and recycled old car batteries. It closed in 2024, but residents say the land is still dirty and nothing has been cleaned up. Blood tests in 2023 showed that many people, including children, had dangerous levels of lead in their blood.",
+    "b1": "Almost 120 residents of Vindoulou, a neighbourhood in Pointe-Noire, have taken a battery recycling company to court. They say the Metssa Congo plant, which operated from 2013 to 2024, released toxic lead fumes and dust into their community. They are asking for compensation and medical care.\n\nBlood tests carried out in 2023, with help from Amnesty International, found lead levels in residents' blood far above the WHO's safe limit — in some cases ten times higher. A Columbia University scientist later tested the soil around the closed plant and found that nearly half the samples were above safe limits for places where children play. Residents say the site has never been cleaned up.",
+    "b2": "In October 2026, almost 120 residents of Vindoulou, a working-class neighbourhood in Pointe-Noire, filed a civil claim against Metssa Congo, a battery recycling plant that operated in their community from 2013 to 2024. The plant, owned by a metals trading company based in the United Arab Emirates, recycled car batteries and exported lead bars. Residents say it released toxic fumes for years.\n\nWhen residents first complained to health and environmental authorities, they were told there was no pollution. So they acted on their own. Blood tests in 2023, supported by Amnesty International, showed lead levels far above the WHO's recommended limit — in some cases ten times higher. A Columbia University researcher later tested 49 soil samples near the site; 41% exceeded the US safety threshold for residential land where children play. The plant has closed, but residents say no cleanup has taken place, and one local father said he no longer feels safe letting his children play outside.",
+    "c1": "In October 2026, almost 120 residents of Vindoulou, a working-class neighbourhood in Pointe-Noire, filed a civil claim before the city's High Court against Metssa Congo, a battery recycling plant owned by a UAE-based metals trading group. The plant opened in 2013, processed lead from car batteries for export, and closed in 2024 — but residents say the closure has changed nothing on the ground.\n\nThe case draws together years of frustrated attempts to be heard. When residents first raised concerns about toxic fumes, local health and environmental authorities dismissed their complaints. Only after Amnesty International helped fund blood tests in 2023 did scientific evidence emerge: residents, including children, had blood lead levels far above the WHO's reference point of 5 micrograms per deciliter, with some readings ten times that figure. A Columbia University researcher subsequently found that 41% of soil samples near the former plant exceeded US safety thresholds for areas where children play. An earlier legal action had already forced the company to suspend operations and ordered site decontamination, but residents say that order was never carried out. The new civil claim demands compensation and medical treatment. What the case exposes is a pattern familiar in many lower-income communities: industrial contamination, official indifference, and a burden of proof placed entirely on those already harmed."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "compensation",
+      "pos": "noun",
+      "def": "money paid to someone because they have been harmed or have lost something",
+      "ex": "The families asked for compensation after the factory damaged their health.",
+      "forms": [
+       "compensation"
+      ]
+     },
+     {
+      "w": "poisoned",
+      "pos": "verb",
+      "def": "made sick or killed using a harmful substance",
+      "ex": "The water had been poisoned by chemicals from the factory.",
+      "forms": [
+       "poisoned"
+      ]
+     },
+     {
+      "w": "toxic",
+      "pos": "adjective",
+      "def": "very harmful or dangerous to living things",
+      "ex": "Workers were told not to breathe the toxic fumes.",
+      "forms": [
+       "toxic"
+      ]
+     },
+     {
+      "w": "court",
+      "pos": "noun",
+      "def": "a place where legal decisions are made",
+      "ex": "The residents took the company to court.",
+      "forms": [
+       "court"
+      ]
+     },
+     {
+      "w": "limit",
+      "pos": "noun",
+      "def": "the highest or lowest level that is considered safe or allowed",
+      "ex": "Lead in their blood was well above the safe limit.",
+      "forms": [
+       "limit",
+       "limits"
+      ]
+     },
+     {
+      "w": "soil",
+      "pos": "noun",
+      "def": "the top layer of ground in which plants grow",
+      "ex": "Scientists tested the soil near the factory for dangerous chemicals.",
+      "forms": [
+       "soil"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "contamination",
+      "pos": "noun",
+      "def": "the presence of harmful substances in a place or in the body",
+      "ex": "Soil contamination near the plant posed a risk to children playing outside.",
+      "forms": [
+       "contamination"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the level at which something begins to have an effect or becomes dangerous",
+      "ex": "Nearly half the soil samples were above the safety threshold.",
+      "forms": [
+       "threshold",
+       "thresholds"
+      ]
+     },
+     {
+      "w": "decontamination",
+      "pos": "noun",
+      "def": "the process of removing dangerous substances from a place",
+      "ex": "The court ordered decontamination of the site, but it never happened.",
+      "forms": [
+       "decontamination"
+      ]
+     },
+     {
+      "w": "subsidiary",
+      "pos": "noun",
+      "def": "a company that is owned or controlled by a larger company",
+      "ex": "The plant was a subsidiary of a UAE-based trading group.",
+      "forms": [
+       "subsidiary"
+      ]
+     },
+     {
+      "w": "indifference",
+      "pos": "noun",
+      "def": "a lack of interest in or concern about something",
+      "ex": "Official indifference forced residents to gather their own scientific evidence.",
+      "forms": [
+       "indifference"
+      ]
+     },
+     {
+      "w": "civil claim",
+      "pos": "noun phrase",
+      "def": "a legal case in which someone asks a court for money or action, not criminal punishment",
+      "ex": "The residents filed a civil claim demanding compensation and medical care.",
+      "forms": [
+       "civil claim"
+      ]
+     },
+     {
+      "w": "reference level",
+      "pos": "noun phrase",
+      "def": "a measurement used as a standard to judge whether something is safe",
+      "ex": "Blood lead levels were many times above the WHO reference level.",
+      "forms": [
+       "reference level"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did blood tests in 2023 show about the people living near the factory?",
+     "In your country, do you think people trust the government to protect them from pollution?",
+     "Who do you think should pay for cleaning up the land — the company, the government, or someone else?"
+    ],
+    "high": [
+     "What does the fact that earlier court orders were never carried out suggest about the limits of legal action in this case?",
+     "Have you ever felt that an authority dismissed a problem you raised? What did you do about it?",
+     "Is it fair that communities like Vindoulou have to gather their own scientific evidence before anyone takes their complaints seriously?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mongabay",
+     "headline": "In Republic of Congo, residents and a scientist take on a fight against lead pollution",
+     "url": "https://news.mongabay.com/2026/11/in-republic-of-congo-residents-and-a-scientist-take-on-a-fight-against-lead-pollution/",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "How important is it to you to live in a clean and healthy environment?",
+     "Have you noticed any pollution problems in the area where you live or grew up?",
+     "Do you think people in your country are generally aware of environmental issues?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know took action about a problem in your community.",
+     "points": [
+      "What the problem was",
+      "When this happened and where",
+      "Who was involved in trying to fix it"
+     ],
+     "explain": "and explain what made you or that person decide to act, and what the outcome was."
+    },
+    "p3": [
+     "Who do you think should be responsible for cleaning up pollution caused by a private company — the company itself, the government, or someone else?",
+     "Why do you think communities in poorer areas are sometimes more exposed to pollution than wealthier ones?",
+     "Do you think international companies operating in other countries should be held to the same environmental standards as in their home country? Why?",
+     "Some people argue that economic development always comes with some environmental cost and that this is an acceptable trade-off. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "tesla-fsd-italy",
+   "order": 75,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "23 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy says yes to Tesla's driving-help system",
+    "high": "Italy grants provisional approval to Tesla Assisted Driving"
+   },
+   "teaser": {
+    "low": "Italy is the first big EU country to allow Tesla's assisted-driving feature.",
+    "high": "Italy's approval edges Tesla closer to EU-wide rollout, but a December vote will decide everything."
+   },
+   "why": "Should governments approve assisted-driving technology country by country, or wait for one unified decision across the EU?",
+   "exam": "To what extent should individual member states be free to approve new vehicle technology ahead of an EU-wide decision?",
+   "hook": {
+    "low": "Would you trust a car to steer and brake for you?",
+    "high": "How much should drivers trust technology that controls the car but still demands their full attention?"
+   },
+   "text": {
+    "a2": "Italy has allowed Tesla to use its driving-help system on Italian roads. This makes Italy the first big country in the European Union to say yes. The system can steer, brake and change lanes, but the driver must always watch the road and is ready to take control.\n\nEleven smaller European countries had already allowed the system. Italy is much bigger, so more people can now use it. In December, EU countries will vote on whether to allow it everywhere in Europe. That vote will decide if Tesla can offer the system to most EU drivers.",
+    "b1": "Italy has given temporary approval to Tesla's driving-assistance system, making it the first major EU economy to do so. The system, called Tesla Assisted Driving in Europe, can steer, brake, accelerate and handle lane changes, but drivers must stay alert and keep responsibility for the car at all times. It is a Level 2 system, which means it is not self-driving.\n\nBefore Italy, eleven smaller countries had already approved it, covering about 15 percent of the EU's population. Italy adds roughly another 15 percent. A vote by EU member states is planned for December. For the system to be approved across the bloc, at least 15 countries must agree, and together they must represent 65 percent of the EU's population. That threshold is still some way off.",
+    "b2": "Italy has provisionally approved Tesla's driver-assistance system, becoming the first major EU economy to do so. The feature, marketed in Europe as Tesla Assisted Driving rather than Full Self-Driving, allows the car to steer, brake, accelerate, manage intersections and change lanes. However, it remains a Level 2 system: the driver must supervise constantly and bears full legal responsibility if something goes wrong.\n\nThe approval follows eleven smaller countries that had already recognised the system, together covering about 15 percent of the EU population. Italy's addition brings that share close to 30 percent. A December vote in the EU Motor Vehicle Working Group will determine whether the system can operate bloc-wide. The threshold is demanding: at least 15 of 27 member states must vote in favour, and their combined population must reach 65 percent of the EU total. Germany has signalled support after Tesla agreed to rename the product and restrict how far it could exceed speed limits, but France rejected national approval in July and Spain has not yet decided. Even with Germany on board, the approving countries would still fall short of 65 percent, so Tesla must win over further large markets before December.",
+    "c1": "Italy has provisionally approved Tesla's driver-assistance system, becoming the first major EU economy to clear the feature for public roads. Known in Europe as Tesla Assisted Driving — a name Tesla adopted after Germany's transport ministry warned that \"Full Self-Driving\" implies full autonomy — the system steers, brakes, accelerates and handles lane changes and intersections. It remains a Level 2 feature: the driver must pay continuous attention and carries full legal responsibility in any accident.\n\nThe decision builds on approvals by eleven smaller countries, together representing roughly 15 percent of the EU population; Italy brings that figure close to 30 percent. The critical moment arrives in December, when the EU Motor Vehicle Working Group votes on bloc-wide recognition. The bar is high: at least 15 of 27 member states must agree, and their combined population must cover 65 percent of the EU total. Germany's conditional support, tied to the name change and a tightened speed-limit margin, would push the approving bloc to around 47 percent — still well short of the threshold. France rejected national approval in July and Spain has yet to act, so Tesla's European expansion depends on converting at least some of those holdouts. The Italian decision is therefore best read not as a destination but as political momentum in an approval race whose outcome remains genuinely open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially say something is allowed",
+      "ex": "Italy approved the system after a technical review.",
+      "forms": [
+       "approved",
+       "approval"
+      ]
+     },
+     {
+      "w": "system",
+      "pos": "noun",
+      "def": "a set of parts that work together",
+      "ex": "The driving system can steer and brake the car.",
+      "forms": [
+       "system"
+      ]
+     },
+     {
+      "w": "feature",
+      "pos": "noun",
+      "def": "a part of a product that does something specific",
+      "ex": "This feature helps the car change lanes.",
+      "forms": [
+       "feature"
+      ]
+     },
+     {
+      "w": "supervise",
+      "pos": "verb",
+      "def": "to watch something carefully to make sure it is safe",
+      "ex": "The driver must supervise the car at all times.",
+      "forms": [
+       "supervise",
+       "supervised"
+      ]
+     },
+     {
+      "w": "responsibility",
+      "pos": "noun",
+      "def": "the duty to deal with something or be in charge of it",
+      "ex": "The driver keeps responsibility for the car.",
+      "forms": [
+       "responsibility"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the level you must reach before something happens",
+      "ex": "The vote has a strict threshold to pass.",
+      "forms": [
+       "threshold"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "provisional",
+      "pos": "adjective",
+      "def": "allowed for now but not yet made permanent",
+      "ex": "Italy gave provisional approval to the system.",
+      "forms": [
+       "provisional",
+       "provisionally"
+      ]
+     },
+     {
+      "w": "autonomy",
+      "pos": "noun",
+      "def": "the ability to act or move independently, without human control",
+      "ex": "The name change avoided suggesting full autonomy.",
+      "forms": [
+       "autonomy",
+       "autonomous"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of countries acting together",
+      "ex": "Germany's support would push the approving bloc to 47 percent.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "concession",
+      "pos": "noun",
+      "def": "something you give up in order to reach an agreement",
+      "ex": "Tesla made concessions on speed limits and naming.",
+      "forms": [
+       "concession",
+       "concessions"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "a force that makes a process easier to continue",
+      "ex": "Italy's decision adds political momentum to the EU vote.",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "recognition",
+      "pos": "noun",
+      "def": "official acceptance that something meets the required standard",
+      "ex": "Several countries granted recognition of the Dutch approval.",
+      "forms": [
+       "recognition",
+       "recognised"
+      ]
+     },
+     {
+      "w": "holdout",
+      "pos": "noun",
+      "def": "a person or group that refuses to agree when others have",
+      "ex": "France and Spain remain the key holdouts.",
+      "forms": [
+       "holdout",
+       "holdouts"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What can Tesla Assisted Driving do, and what must the driver still do?",
+     "Is new driving technology tested and approved carefully in your country, or does it arrive quickly with little regulation?",
+     "Do you think drivers can really stay alert in a car that is mostly driving itself?"
+    ],
+    "high": [
+     "Why might France and Spain be more cautious than Italy about approving this system, based on what the article suggests?",
+     "Has your government ever approved or banned a technology that most other countries treated differently? How did people react?",
+     "Is it fair that one country's decision can be cancelled out by larger countries failing to reach the population threshold?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Digitaltoday",
+     "headline": "Tesla FSD wins provisional approval in Italy, first in major EU market",
+     "url": "https://www.digitaltoday.co.kr/en/view/129294/tesla-fsd-wins-provisional-approval-in-italy-first-in-major-eu-market",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Transport",
+    "p1": [
+     "Do you prefer to travel by car or by public transport?",
+     "Have you ever been on a long road trip? Did you enjoy it?",
+     "Do you think driving is a skill that is easy or difficult to learn?"
+    ],
+    "p2": {
+     "task": "Describe a journey or trip that you found memorable.",
+     "points": [
+      "where you were going and how you travelled there",
+      "when this journey took place",
+      "who you were with"
+     ],
+     "explain": "and explain why this journey stayed in your memory."
+    },
+    "p3": [
+     "Do you think most people today trust technology to help them while they are driving? Why or why not?",
+     "What responsibilities should a driver have when a car is doing some of the driving for them?",
+     "Should individual countries be allowed to make their own rules about new transport technology, or should all countries follow the same rules?",
+     "Some people argue that fully self-driving cars will eventually make roads much safer, while others worry they will create new dangers. How far do you agree that the benefits outweigh the risks?"
+    ]
+   }
+  },
+  {
+   "id": "italy-taiwan-trade",
+   "order": 76,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "15 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy and Taiwan build closer business ties",
+    "high": "Italy and Taiwan move to convert political goodwill into economic partnership"
+   },
+   "teaser": {
+    "low": "Two countries with similar economies are finding new ways to work together.",
+    "high": "After years focused on China, Italy is quietly deepening its trade relationship with Taiwan."
+   },
+   "why": "Whether small countries and economies should shift away from China toward Taiwan — and what risks that brings — is something people disagree strongly about.",
+   "exam": "To what extent should governments allow economic interests to shape their foreign policy decisions?",
+   "hook": {
+    "low": "Would you do business with a country your government does not officially support?",
+    "high": "Should trade relationships follow political values, or should economics and politics be kept separate?"
+   },
+   "text": {
+    "a2": "Italy and Taiwan are becoming closer business partners. Last year, trade between the two countries reached six billion US dollars. Taiwan is now Italy's fourth-largest trading partner in the European Union. Italian exports to Taiwan have doubled in ten years.\n\nThe two economies are quite similar. Both countries have many small, family-run businesses. They also focus on exports and manufacturing. Companies from both countries are already working together in areas like computer chips, clean energy, and technology.",
+    "b1": "Italy and Taiwan are building stronger economic ties. Last year, trade between the two reached six billion US dollars, and Taiwan is now Italy's fourth-largest trading partner in the EU. Italian exports to Taiwan doubled over the past ten years, from two billion to four billion dollars.\n\nOne reason the two economies work well together is that they are quite similar. Both countries are built around small and family-run businesses, and both focus heavily on exports and manufacturing. Their strengths also complement each other — Italy is known for branded goods, while Taiwan excels at producing the components behind those brands. Companies from both sides are already cooperating in semiconductors, clean energy, and technology infrastructure.",
+    "b2": "Italy and Taiwan are turning a growing political relationship into real economic cooperation. Last year, trade between the two countries reached six billion US dollars, making Taiwan Italy's fourth-largest trading partner in the EU. Italian exports to Taiwan have doubled over the past decade, and Taiwanese investment in Italy has exceeded 1.6 billion dollars.\n\nThe two economies share important features. Both are built around small and medium-sized enterprises, many of them family-run, with similar management cultures and a strong focus on exports and industry. Their strengths also fit together well: Italy is known for high-end branded goods, while Taiwan specialises in the precision manufacturing that supports global brands. One concrete result of this is a Taiwanese semiconductor company's new wafer facility in northern Italy, which has created one of Europe's few fully integrated silicon wafer production chains.\n\nAnalysts also point to clean energy and data centres as promising areas. Taiwan makes around ninety percent of the world's AI servers, and Italian energy companies are already working with Taiwanese firms to make power grids more flexible. Italy also gives Taiwanese businesses an important entry point into the broader EU market.",
+    "c1": "Italy's relationship with China's Belt and Road Initiative — joined in 2019, abandoned in 2023 — made it an outlier among G7 nations. Since 2022, however, Italy has been quietly building a parallel relationship with Taiwan, one that is now producing tangible results. Last year, bilateral trade reached six billion US dollars, Taiwan's fourth-largest trading relationship within the EU, with Italian exports having doubled over the previous decade. Taiwanese cumulative investment in Italy has surpassed 1.6 billion dollars.\n\nWhat makes this relationship structurally interesting is the degree of complementarity between the two economies. Both are dominated by small and medium-sized enterprises, many of them family-run, with comparable management cultures and a shared orientation toward export-driven manufacturing. Where the two economies diverge — Italy's strength in branded, design-led goods against Taiwan's dominance in original equipment and component manufacturing — the differences tend to reinforce rather than duplicate each other. This logic is already visible in semiconductors: a Taiwanese company's new 300-millimetre wafer facility in Novara, northern Italy, has helped create one of Europe's only fully integrated silicon wafer supply chains. Analysts expect such anchor investments to draw in smaller suppliers and develop local expertise over time.\n\nLooking ahead, clean energy cooperation and AI data centre infrastructure offer further openings. Taiwan accounts for roughly ninety percent of global AI server production, while Italian firms are already integrating Taiwanese battery technology into flexible energy grids. The deeper question — whether political momentum between two democracies wary of Beijing can be sustained long enough to reshape supply chains — remains open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trade",
+      "pos": "noun",
+      "def": "the buying and selling of goods between countries",
+      "ex": "Trade between the two countries doubled in ten years.",
+      "forms": [
+       "trade"
+      ]
+     },
+     {
+      "w": "export",
+      "pos": "noun",
+      "def": "a product sold to another country",
+      "ex": "Italian exports to Taiwan have increased.",
+      "forms": [
+       "exports",
+       "export"
+      ]
+     },
+     {
+      "w": "partner",
+      "pos": "noun",
+      "def": "a country or company you work closely with",
+      "ex": "Taiwan is Italy's fourth-largest trading partner.",
+      "forms": [
+       "partner",
+       "partners"
+      ]
+     },
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money put into something to make it grow",
+      "ex": "Taiwanese investment in Italy has exceeded 1.6 billion dollars.",
+      "forms": [
+       "investment"
+      ]
+     },
+     {
+      "w": "manufacturing",
+      "pos": "noun",
+      "def": "making goods in factories",
+      "ex": "Both countries focus on manufacturing and exports.",
+      "forms": [
+       "manufacturing"
+      ]
+     },
+     {
+      "w": "complementary",
+      "pos": "adjective",
+      "def": "different in a way that fits well together",
+      "ex": "The two economies are complementary rather than competing.",
+      "forms": [
+       "complementary"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "bilateral",
+      "pos": "adjective",
+      "def": "involving exactly two countries or groups",
+      "ex": "The bilateral trade deal was signed last spring.",
+      "forms": [
+       "bilateral"
+      ]
+     },
+     {
+      "w": "cumulative",
+      "pos": "adjective",
+      "def": "built up gradually over a long period",
+      "ex": "Cumulative investment now exceeds one billion dollars.",
+      "forms": [
+       "cumulative"
+      ]
+     },
+     {
+      "w": "complementarity",
+      "pos": "noun",
+      "def": "the quality of fitting together because each supplies what the other lacks",
+      "ex": "The complementarity of their industries makes cooperation natural.",
+      "forms": [
+       "complementarity"
+      ]
+     },
+     {
+      "w": "anchor investor",
+      "pos": "noun phrase",
+      "def": "a large company whose presence attracts other, smaller investors",
+      "ex": "A major Taiwanese firm acted as anchor investor for the region.",
+      "forms": [
+       "anchor investor"
+      ]
+     },
+     {
+      "w": "integrated",
+      "pos": "adjective",
+      "def": "combining all parts into one connected whole",
+      "ex": "The factory is part of an integrated supply chain.",
+      "forms": [
+       "integrated"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs to function, such as power and transport",
+      "ex": "The two companies are investing in digital infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "the energy or force that keeps a process moving forward",
+      "ex": "Political momentum between the two governments has grown since 2022.",
+      "forms": [
+       "momentum"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How much did Italian exports to Taiwan change over the past ten years?",
+     "Do businesses in your country tend to be large companies or small, family-run ones?",
+     "Do you think it matters whether two countries share similar values before they do business together?"
+    ],
+    "high": [
+     "What does the article suggest about the relationship between political engagement and economic cooperation?",
+     "Has your country ever had to choose between two competing political or economic partners? What happened?",
+     "To what extent do you think trade relationships can remain stable when political tensions between larger powers — such as the US and China — are involved?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Amcham",
+     "headline": "Can Italy and Taiwan Turn Political Momentum into Economic Results?",
+     "url": "https://topics.amcham.com.tw/2026/11/can-italy-and-taiwan-turn-political-momentum-into-economic-results/",
+     "date": "2026-11-15"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you enjoy learning about business or economics at school or in your free time?",
+     "Have you ever bought anything that was made in another country?",
+     "Would you like to work for a company that does business with other countries? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you worked or cooperated with someone who had a very different background or skill set from yours",
+     "points": [
+      "what the situation was and what you were each good at",
+      "when this happened and where",
+      "who the other person was and how you communicated with each other"
+     ],
+     "explain": "and explain what you learned from working together with someone so different from yourself"
+    },
+    "p3": [
+     "Why do you think some countries prefer to buy goods from nearby countries rather than from places far away?",
+     "How important is it for a country to make its own products rather than import everything it needs?",
+     "Some people say that when two countries trade a lot with each other, they are less likely to have political conflicts. Do you agree?",
+     "To what extent do you think economic partnerships between countries can be more powerful than political agreements in shaping world affairs?"
+    ]
+   }
+  },
+  {
+   "id": "energy-strategy",
+   "order": 77,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "mideast",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus must plan its energy future now",
+    "high": "Cyprus risks an energy crisis without a coherent strategy"
+   },
+   "teaser": {
+    "low": "Cyprus is building solar farms, gas ports and power cables — but has no plan for how they all fit together.",
+    "high": "Cyprus is investing in multiple energy projects simultaneously, with no integrated plan and no clear picture of what it will cost."
+   },
+   "why": "Whether a small country should commit to expensive long-term energy infrastructure when the technology and demand picture is changing fast.",
+   "exam": "To what extent should governments intervene in energy markets to protect consumers, rather than leaving investment decisions to the private sector?",
+   "hook": {
+    "low": "Does your country pay too much for electricity?",
+    "high": "How much should ordinary people pay for energy security — and who should decide?"
+   },
+   "text": {
+    "a2": "Cyprus gets most of its electricity from oil. This is expensive. The government wants to change this by building a new gas port, more solar farms and a cable to Europe. These projects could all help.\n\nThe problem is that nobody has shown how all these projects will work together. If Cyprus builds too much, it will pay for things it does not need. The country must make a clear plan before it runs out of time and money.",
+    "b1": "Cyprus currently produces most of its electricity by burning oil, which is costly. The government has several projects running at the same time: a new port to import gas, more solar panels, large batteries to store power, and a possible undersea cable connecting Cyprus to Europe. Each of these could help.\n\nHowever, there is no overall plan showing how they will work together. More solar power means less gas is needed. Less gas means the new gas port becomes more expensive to run. Without a joined-up strategy, Cyprus could end up paying for several systems all trying to do the same job, while ordinary consumers continue paying high electricity bills.",
+    "b2": "Cyprus relies heavily on oil for its electricity, making bills among the highest in the region. To fix this, the government is pursuing several large projects at once: an import terminal for liquefied natural gas, additional conventional power stations, solar expansion, battery storage, and an undersea electricity cable to Europe. Each project has a reason behind it.\n\nThe difficulty is that these projects are not independent of each other. As solar capacity grows and battery storage improves, the demand for gas will fall — possibly far below the levels assumed when the gas terminal was first planned. If gas consumption drops sharply, the fixed costs of the terminal are spread across fewer units, wiping out the expected savings. Without an integrated plan that honestly assesses all these interactions, Cyprus risks investing heavily in overlapping infrastructure while consumers continue to pay more than they should.",
+    "c1": "Cyprus faces a structural problem in its energy sector: it is simultaneously pursuing multiple large-scale investments — a liquefied natural gas import terminal, new conventional generating capacity, rapid solar expansion, battery storage and a potential undersea interconnector to Europe — without any coordinated assessment of how these projects relate to each other or what they will collectively cost consumers.\n\nThe core tension is economic. When the gas terminal was first planned, gas was expected to become the dominant fuel for electricity generation, creating stable long-term demand that would justify the terminal's substantial fixed costs. That assumption no longer holds. As solar generation expands and battery storage shifts that power into the evening peak, gas demand may fall well below original projections. Spread across a smaller volume, the terminal's fixed costs could eliminate the savings it was designed to deliver. Meanwhile, existing power stations at Dhekelia face EU environmental restrictions from 2030, creating a potential capacity shortfall of up to 720 MW precisely when the new infrastructure may not yet be ready. The country urgently needs an independent, comprehensive assessment that treats all these projects as a single system — examining how much capacity is genuinely required, what each option will cost at realistic demand levels, and how to protect consumers from paying for investments that duplicate or undermine one another. Building more is not, by itself, a strategy."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "strategy",
+      "pos": "noun",
+      "def": "a plan for reaching a goal over a long time",
+      "ex": "The government needs a clear strategy for reducing energy costs.",
+      "forms": [
+       "strategy"
+      ]
+     },
+     {
+      "w": "electricity",
+      "pos": "noun",
+      "def": "power used to run lights, machines and heating",
+      "ex": "Electricity bills in Cyprus are very high.",
+      "forms": [
+       "electricity"
+      ]
+     },
+     {
+      "w": "solar",
+      "pos": "adjective",
+      "def": "using energy from the sun",
+      "ex": "The country is building more solar farms.",
+      "forms": [
+       "solar"
+      ]
+     },
+     {
+      "w": "storage",
+      "pos": "noun",
+      "def": "a way of keeping something, such as energy, until it is needed",
+      "ex": "Batteries provide storage for power made during the day.",
+      "forms": [
+       "storage"
+      ]
+     },
+     {
+      "w": "cable",
+      "pos": "noun",
+      "def": "a thick wire or pipe that carries power or signals under the ground or sea",
+      "ex": "An undersea cable could bring electricity from Europe.",
+      "forms": [
+       "cable"
+      ]
+     },
+     {
+      "w": "consumer",
+      "pos": "noun",
+      "def": "a person who buys or uses a product or service",
+      "ex": "Consumers want lower electricity bills.",
+      "forms": [
+       "consumers"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "integrated",
+      "pos": "adjective",
+      "def": "combining separate parts into one working whole",
+      "ex": "An integrated plan would show how all the projects connect.",
+      "forms": [
+       "integrated"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic physical systems a country needs, such as roads, pipes and power lines",
+      "ex": "Building energy infrastructure takes years and costs billions.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "liquefied",
+      "pos": "adjective",
+      "def": "turned from gas into liquid so it can be stored and transported",
+      "ex": "Liquefied natural gas is cooled to very low temperatures.",
+      "forms": [
+       "liquefied"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the maximum amount of power a system can produce or handle",
+      "ex": "The country faces a possible capacity shortfall by 2030.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "shortfall",
+      "pos": "noun",
+      "def": "an amount that is less than what is needed",
+      "ex": "A shortfall in generating capacity could lead to blackouts.",
+      "forms": [
+       "shortfall"
+      ]
+     },
+     {
+      "w": "procurement",
+      "pos": "noun",
+      "def": "the process of officially buying or contracting goods and services",
+      "ex": "The government plans emergency procurement of new generators.",
+      "forms": [
+       "procurement"
+      ]
+     },
+     {
+      "w": "curtail",
+      "pos": "verb",
+      "def": "to reduce or limit something, especially something that is already happening",
+      "ex": "The grid currently has to curtail solar power it cannot absorb.",
+      "forms": [
+       "curtails",
+       "curtailment"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What are two of the energy projects Cyprus is building at the same time?",
+     "Is electricity expensive where you live? Do people complain about their bills?",
+     "Do you think governments should build new energy projects even when they are very expensive?"
+    ],
+    "high": [
+     "Why might building the gas terminal become a bad investment even if it is completed on time?",
+     "Has your country ever made a large infrastructure decision that later turned out to be the wrong one?",
+     "Who should have the final say on major energy investments — elected governments, independent experts, or the public?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Cyprus needs a new energy strategy before it is too late",
+     "url": "https://cyprus-mail.com/2026/11/29/cyprus-needs-a-new-energy-strategy-before-it-is-too-late",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually think about how much energy you use at home?",
+     "Have energy bills in your home gone up or down in recent years?",
+     "Do you or your family do anything to save electricity?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make a difficult decision about spending money on something for the long term.",
+     "points": [
+      "What the decision was about",
+      "When you had to make it",
+      "Who helped you think it through"
+     ],
+     "explain": "and explain why it was hard to decide and what you chose in the end."
+    },
+    "p3": [
+     "Why do you think governments sometimes find it difficult to plan long-term projects for their country?",
+     "Some people say that small countries face bigger challenges with energy than large ones. Do you agree?",
+     "When a government invests public money in infrastructure that later turns out to be unnecessary, who do you think should be held responsible?",
+     "To what extent should governments wait until a technology is proven before committing to it, rather than acting early when the future is still uncertain?"
+    ]
+   }
+  },
+  {
+   "id": "startup-funding",
+   "order": 78,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "mideast",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus needs to give more money to new tech companies",
+    "high": "Cyprus is cutting startup funding while its tech sector booms"
+   },
+   "teaser": {
+    "low": "A tech investor says Cyprus is spending less on startups just when it should spend more.",
+    "high": "State funding for startups is falling even as Cyprus posts record tech growth and a budget surplus."
+   },
+   "why": "Should governments fund private companies directly, or leave it to investors?",
+   "exam": "To what extent should governments support early-stage private companies with public money?",
+   "hook": {
+    "low": "Has your government ever helped a small business in your area?",
+    "high": "Should the state fund private startups, or is that a job for investors alone?"
+   },
+   "text": {
+    "a2": "Cyprus has a large and fast-growing technology industry. It makes up about 16 per cent of the country's economy. But the government is giving less money to new tech companies, not more. In 2025, it cut its research and development budget by about a quarter.\n\nA tech investor named Alexey Gubarev says this is a mistake. He has lived and worked in Cyprus for over 24 years. He says startups receive around five million euros a year from the state, even though the tech sector earns billions. He wants the government to increase its support and make it simpler to apply.",
+    "b1": "Cyprus has one of the fastest-growing technology sectors in Europe. Between 2016 and 2025, the industry grew by 435 per cent — faster than any other sector in the EU. It now represents about 16 per cent of the country's economy. Despite this, the government cut its research and development budget by a quarter in a single year.\n\nAlexey Gubarev, a tech investor who has built companies in Cyprus for over 24 years, argues that this makes no sense. The country is running a budget surplus, so money is available. He says startups receive only about five million euros a year in state grants — a tiny amount compared to the billions the sector generates. He wants the programmes expanded and the application process shortened, so founders spend less time on paperwork and more time building their companies.",
+    "b2": "Cyprus has the fastest-growing technology sector in the European Union. Between 2016 and 2025, the industry grew by 435 per cent and now contributes around 16 per cent of GDP. Yet government spending on research and development fell by roughly a quarter in a single year, from about 150 million euros to 112 million. Startups receive around five million euros a year in public grants — a fraction of what the sector produces.\n\nAlexey Gubarev, a tech investor with more than two decades of experience in Cyprus, argues that this is a serious policy failure. The country is running a budget surplus, so the cuts cannot be explained by financial pressure. He points to two existing programmes — Disrupt and Boost — which match public grants to private investment as a model worth scaling up. His central argument is that if a qualified investor is already putting their own money into a startup, the state should trust that judgment and approve funding quickly, without months of repeated checks.",
+    "c1": "Cyprus presents a striking contradiction. Its technology sector grew by 435 per cent between 2016 and 2025 — the fastest rate in the EU — and now accounts for roughly 16 per cent of GDP. At the same time, the government cut its research and development budget by about a quarter in a single year. Startups have received an average of five million euros a year in public grants over the past decade, against a sector generating nearly six billion euros annually. The country is in surplus, so this is a political choice, not an economic constraint.\n\nAlexey Gubarev, who has founded and funded companies in Cyprus for over 24 years, identifies two failures: the funds are too small, and the process for reaching them is too slow. He highlights two programmes — Disrupt, which co-invests alongside regulated venture funds, and Boost, which matches smaller private rounds — as the right model, but criticises their scale. His proposed fix is a fast track for any startup that has already secured investment from a qualified fund: a short application, a decision within 30 days, and minimal reporting. His broader concern is structural. Most of Cyprus's technology companies were founded elsewhere and relocated. Without homegrown exits — companies built and sold or listed locally — private capital will not follow. State support, he argues, is currently the only mechanism available to build that foundation."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "startup",
+      "pos": "noun",
+      "def": "a new company, usually in technology",
+      "ex": "She launched a startup that makes food delivery apps faster.",
+      "forms": [
+       "startup",
+       "startups"
+      ]
+     },
+     {
+      "w": "grant",
+      "pos": "noun",
+      "def": "money given by the state that does not need to be paid back",
+      "ex": "The school received a grant to buy new computers.",
+      "forms": [
+       "grant",
+       "grants"
+      ]
+     },
+     {
+      "w": "sector",
+      "pos": "noun",
+      "def": "a part of the economy or society",
+      "ex": "The health sector employs thousands of people in this city.",
+      "forms": [
+       "sector"
+      ]
+     },
+     {
+      "w": "surplus",
+      "pos": "noun",
+      "def": "when a government earns more money than it spends",
+      "ex": "The country used its surplus to repair old roads.",
+      "forms": [
+       "surplus"
+      ]
+     },
+     {
+      "w": "investor",
+      "pos": "noun",
+      "def": "a person who gives money to a company hoping to make a profit",
+      "ex": "The investor put money into three different apps.",
+      "forms": [
+       "investor"
+      ]
+     },
+     {
+      "w": "application",
+      "pos": "noun",
+      "def": "a formal written request for something, such as money or a job",
+      "ex": "She spent two weeks writing her application for the grant.",
+      "forms": [
+       "application",
+       "applications"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "allocations",
+      "pos": "noun",
+      "def": "amounts of money set aside for a specific purpose",
+      "ex": "The new budget reduced allocations for scientific research.",
+      "forms": [
+       "allocations"
+      ]
+     },
+     {
+      "w": "ecosystem",
+      "pos": "noun",
+      "def": "all the businesses, investors, and organisations in a particular field, working together",
+      "ex": "London has a strong startup ecosystem with many investors.",
+      "forms": [
+       "ecosystem"
+      ]
+     },
+     {
+      "w": "venture fund",
+      "pos": "noun",
+      "def": "a company that invests money in new, high-risk businesses",
+      "ex": "The venture fund backed five tech companies last year.",
+      "forms": [
+       "fund",
+       "funds"
+      ]
+     },
+     {
+      "w": "co-invest",
+      "pos": "verb",
+      "def": "to invest money together with another party",
+      "ex": "The government agreed to co-invest alongside private banks.",
+      "forms": [
+       "co-invest"
+      ]
+     },
+     {
+      "w": "fast track",
+      "pos": "noun",
+      "def": "a quicker route through a process",
+      "ex": "Applicants with strong records were given a fast track to approval.",
+      "forms": [
+       "fast track"
+      ]
+     },
+     {
+      "w": "austerity",
+      "pos": "noun",
+      "def": "a government policy of cutting spending to reduce debt",
+      "ex": "The minister denied that the cuts were a form of austerity.",
+      "forms": [
+       "austerity"
+      ]
+     },
+     {
+      "w": "exit",
+      "pos": "noun",
+      "def": "an event where a company is sold or listed on a stock market, returning money to investors",
+      "ex": "Investors were waiting for an exit before committing more capital.",
+      "forms": [
+       "exits"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What share of Cyprus's economy does the technology sector represent?",
+     "Does your government give money or support to new businesses? Have you heard of anyone using it?",
+     "Should the government make it easier to start a business? What would help most?"
+    ],
+    "high": [
+     "Gubarev says the cuts \"cannot be explained by financial pressure.\" What does he mean, and why does he consider it significant?",
+     "In your country, do private investors or the government play a bigger role in supporting new companies?",
+     "Is it fair for the state to give public money to private tech companies? Who should decide which companies receive it?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Alexey Gubarev: Cyprus should fund its startups more — and make the money easier to reach",
+     "url": "https://cyprus-mail.com/2026/11/30/alexey-gubarev-cyprus-should-fund-its-startups-more-and-make-the-money-easier-to-reach",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or websites every day? Which ones?",
+     "Have you ever tried to learn something new using technology, like a language or a skill?",
+     "Do you think young people in your country are interested in working with computers or technology?"
+    ],
+    "p2": {
+     "task": "Describe a time when you used technology to solve a problem or make your life easier",
+     "points": [
+      "what the problem was",
+      "when this happened and how you found the solution",
+      "who helped you, or whether you figured it out alone"
+     ],
+     "explain": "and explain how you felt when the technology worked for you"
+    },
+    "p3": [
+     "Do you think governments should spend money helping new technology companies grow? Why or why not?",
+     "Some people say that if a business idea is good enough, private investors will pay for it without any government help. Do you agree?",
+     "How can a country make sure that money spent on new businesses actually leads to jobs and benefits for ordinary people, not just the company owners?",
+     "Is it fair that a country with a budget surplus chooses to cut funding for innovation while other areas of public life, such as healthcare or education, may still be underfunded? How should governments decide where money goes?"
+    ]
+   }
+  },
+  {
+   "id": "caesarean-births",
+   "order": 79,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "mideast",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "More than half of babies in Cyprus are born by surgery",
+    "high": "Cyprus struggles to cut its record-high caesarean rate"
+   },
+   "teaser": {
+    "low": "Cyprus has the highest rate of caesarean births in Europe.",
+    "high": "With six in ten births by caesarean, Cyprus is pushing doctors and patients to change."
+   },
+   "why": "Whether caesareans are chosen by mothers or recommended by doctors — and who should decide — is a question with no easy answer.",
+   "exam": "To what extent should governments intervene in personal medical decisions such as the choice to have a caesarean section?",
+   "hook": {
+    "low": "Should patients always be able to choose how they give birth?",
+    "high": "When personal choice conflicts with medical best practice, whose judgment should take priority?"
+   },
+   "text": {
+    "a2": "In Cyprus, more than six out of every ten babies are born by caesarean. This means a surgeon cuts open the mother to take out the baby. The World Health Organisation says only about 15 per cent of births actually need this operation. Cyprus has the highest rate of this kind of birth in the European Union.\n\nThe government wants to lower the number of caesareans. The health minister spoke at a medical conference and said the country needs clear steps and a plan to reach its goal. Doctors now have to write down the medical reason every time they do a caesarean. The government hopes this will help show which births really needed surgery and which did not.",
+    "b1": "More than 62 per cent of babies born in Cyprus in 2024 were delivered by caesarean section — a surgical operation where the baby is removed through a cut in the mother's abdomen. This is the highest rate in the European Union. By comparison, the EU average is around 27 per cent. The World Health Organisation says only about 15 per cent of births genuinely require the procedure in an emergency.\n\nCyprus's health minister announced a target: to bring the caesarean rate among first-time mothers below 60 per cent this year. The government and the gynaecological society set this goal together. From the start of this year, doctors must record the medical reason for every caesarean in the national health system. Officials hope this information will show clearly which operations were medically necessary and help the country understand why its numbers are so high.",
+    "b2": "Cyprus has had the highest caesarean rate in the European Union for many years. In 2024, almost 62 per cent of all births in the country were by caesarean section — a surgical delivery in which the baby is removed through an incision in the mother's abdomen. The EU average is around 27 per cent, and the World Health Organisation estimates that only about 15 per cent of births require an emergency caesarean.\n\nCyprus's health minister set a target at a gynaecological congress: the rate among first-time mothers should fall below 60 per cent this year. This goal was agreed between the government and the gynaecological society. To understand what is driving the figures, doctors are now required to record the medical reason behind each caesarean in the national health system. Earlier data showed that mothers themselves chose a caesarean in close to 40 per cent of cases. Whether those choices are informed, pressured, or simply a matter of preference remains unclear — the government acknowledges that it is not yet known how many operations were emergencies and how many were elective.",
+    "c1": "For years Cyprus has held an uncomfortable record: the highest caesarean rate in the European Union. In 2024, nearly 62 per cent of all births in the country were surgical deliveries, against an EU average of roughly 27 per cent and a World Health Organisation estimate that only around 15 per cent of births genuinely require the procedure on clinical grounds. At a gynaecological congress, the health minister announced a target of bringing the rate among first-time mothers below 60 per cent this year — a goal set jointly with the gynaecological society and embedded in a national strategy now entering its third year.\n\nThe measures are modest but telling. From the start of this year, doctors must record the specific medical reason for every caesarean in the national health system, following a clinical guideline drawn up by the health insurance organisation. The data gap this fills is significant: it has never been established how many of Cyprus's caesareans were emergencies and how many were elective. Earlier figures suggested that in close to 40 per cent of cases the mother herself requested the operation. This raises questions that statistics alone cannot answer — about how those decisions are made, what role doctors play in shaping them, and whether a woman's right to choose her mode of delivery should be weighed against broader public health goals. The European Commission has cautioned that cross-country comparisons are complicated by differences in hospital coverage and the absence of any agreed definition of an \"unnecessary\" caesarean, which makes the path to reform harder to map than the target figure suggests."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "caesarean",
+      "pos": "noun",
+      "def": "a surgical operation to deliver a baby through a cut in the abdomen",
+      "ex": "Almost 62 per cent of births in Cyprus were by caesarean.",
+      "forms": [
+       "caesarean",
+       "caesareans"
+      ]
+     },
+     {
+      "w": "surgeon",
+      "pos": "noun",
+      "def": "a doctor who performs operations",
+      "ex": "A surgeon cuts open the mother to take out the baby.",
+      "forms": [
+       "surgeon"
+      ]
+     },
+     {
+      "w": "rate",
+      "pos": "noun",
+      "def": "how often something happens compared to a total number",
+      "ex": "Cyprus has the highest rate of this kind of birth in the EU.",
+      "forms": [
+       "rate"
+      ]
+     },
+     {
+      "w": "goal",
+      "pos": "noun",
+      "def": "something you are trying to achieve",
+      "ex": "The government set a goal to lower the number of caesareans.",
+      "forms": [
+       "goal"
+      ]
+     },
+     {
+      "w": "necessary",
+      "pos": "adjective",
+      "def": "needed; something you cannot avoid",
+      "ex": "Doctors must show that the operation was necessary.",
+      "forms": [
+       "necessary"
+      ]
+     },
+     {
+      "w": "minister",
+      "pos": "noun",
+      "def": "a senior government official responsible for one area, such as health",
+      "ex": "The health minister spoke at a medical conference.",
+      "forms": [
+       "minister"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "elective",
+      "pos": "adjective",
+      "def": "chosen rather than required by a medical emergency",
+      "ex": "It is unclear how many of the operations were elective.",
+      "forms": [
+       "elective"
+      ]
+     },
+     {
+      "w": "incision",
+      "pos": "noun",
+      "def": "a precise cut made by a surgeon during an operation",
+      "ex": "The baby is removed through an incision in the abdomen.",
+      "forms": [
+       "incision"
+      ]
+     },
+     {
+      "w": "clinical",
+      "pos": "adjective",
+      "def": "relating to the direct medical care and assessment of patients",
+      "ex": "The guideline was based on clinical evidence.",
+      "forms": [
+       "clinical"
+      ]
+     },
+     {
+      "w": "embed",
+      "pos": "verb",
+      "def": "to make something a fixed part of a larger plan or system",
+      "ex": "The target is embedded in a national strategy.",
+      "forms": [
+       "embedded"
+      ]
+     },
+     {
+      "w": "caution",
+      "pos": "verb",
+      "def": "to warn someone to be careful about reaching a conclusion",
+      "ex": "The European Commission cautioned against simple cross-country comparisons.",
+      "forms": [
+       "cautioned"
+      ]
+     },
+     {
+      "w": "elicit",
+      "pos": "verb",
+      "def": "to draw out a response or piece of information",
+      "ex": "The new recording rules are designed to elicit clear medical justifications.",
+      "forms": [
+       "elicit"
+      ]
+     },
+     {
+      "w": "shape",
+      "pos": "verb",
+      "def": "to influence the way something develops or a decision is made",
+      "ex": "The question is what role doctors play in shaping those decisions.",
+      "forms": [
+       "shaping"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What percentage of babies in Cyprus were born by caesarean in 2024?",
+     "Is the caesarean rate in your country high or low? Do you know why?",
+     "Do you think governments should try to reduce the number of caesareans, or is it a private matter between a patient and her doctor?"
+    ],
+    "high": [
+     "The article says it is unknown how many caesareans in Cyprus were emergencies and how many were elective. Why does that distinction matter for the government's plan?",
+     "In your country, how much freedom do patients generally have to make their own medical decisions?",
+     "Some people argue that a woman has the right to choose a caesarean even if it is not medically required. Others say this places an unnecessary burden on health systems. Which view do you find more convincing, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "More than six in 10 children in Cyprus are born by caesarean",
+     "url": "https://cyprus-mail.com/2026/11/29/more-than-six-in-10-children-in-cyprus-are-born-by-caesarean",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Do you think people in your country pay enough attention to their health?",
+     "Have you ever had to visit a hospital or clinic? How was the experience?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you had to make an important decision about health or medical treatment.",
+     "points": [
+      "What the situation was and what decision had to be made",
+      "When this happened and how much time there was to decide",
+      "Who was involved in making the decision"
+     ],
+     "explain": "and explain how you felt about the way that decision was made."
+    },
+    "p3": [
+     "Do you think people generally trust the medical advice their doctors give them? Why or why not?",
+     "How much say do you think patients should have in decisions about their own medical treatment?",
+     "Some people argue that when doctors are paid per procedure, it can influence the advice they give patients. What do you think about this?",
+     "To what extent should governments be able to set targets for the way doctors practise medicine in order to control healthcare costs?"
+    ]
+   }
+  },
+  {
+   "id": "economy-resilience",
+   "order": 80,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "mideast",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Is Cyprus's economy strong enough to handle a shock?",
+    "high": "Cyprus's economic resilience: strengths, risks and structural gaps"
+   },
+   "teaser": {
+    "low": "Cyprus looks healthy on the surface, but some hidden problems could cause trouble.",
+    "high": "Strong households and recovering banks mask deeper structural vulnerabilities in the Cypriot economy."
+   },
+   "why": "Whether a country's economy is truly safe depends on who you look at — not just the headline numbers.",
+   "exam": "To what extent should governments rely on foreign investment to drive economic growth, given the financial risks it can create?",
+   "hook": {
+    "low": "Would you keep your savings in a bank, or invest them somewhere else?",
+    "high": "Do people in your country tend to save money cautiously, or are they willing to invest it and take risks?"
+   },
+   "text": {
+    "a2": "Cyprus has a lot of debt to other countries — about 82% of its total economy. This sounds worrying, but much of it comes from foreign companies that chose to invest in Cyprus. If those investments help the country grow, the debt is less of a problem.\n\nDifferent parts of the economy tell different stories. Ordinary families in Cyprus have saved a lot of money, mostly in bank accounts. But businesses have borrowed heavily and could struggle if interest rates rise. The government has also made progress by spending less than it earns, which is slowly reducing its debt.",
+    "b1": "A new report from Cyprus's official statistics service looked at the financial health of different parts of the economy. Overall, Cyprus owes about 82% of its yearly economic output to the rest of the world. Much of this comes from foreign companies that set up in Cyprus, so it is not automatically a crisis — as long as those companies bring real benefits to the country.\n\nCypriot households are in a strong position, with savings of around €38 billion. However, most of that money sits in bank accounts rather than investments, which limits how much it can grow. Businesses, by contrast, carry very large debts and depend heavily on bank loans. The government has been running a surplus — spending less than it receives — which is slowly improving its finances and making the country more stable.",
+    "b2": "A report by Cyprus's Statistical Service examined the financial position of each sector of the economy separately, since national averages can hide very different realities underneath. Overall, Cyprus owes the equivalent of 82% of its annual economic output to foreign creditors, largely because the country has long encouraged foreign direct investment. This strategy is not necessarily damaging, provided those investments genuinely contribute to the domestic economy.\n\nCypriot households hold net savings of around €38 billion, mostly in cash and bank deposits — a sign of caution rather than confidence. This keeps money safe but limits long-term returns and means savings are not funding productive activity. Businesses carry net debts of €63 billion and rely almost entirely on bank lending rather than capital markets, leaving them exposed to rising interest rates. The government has steadily improved its debt position through consistent budget surpluses. Banks are well capitalised, but much of their profit comes from parking household deposits with the central bank rather than lending to businesses — a pattern that slows investment in areas like green energy and digital technology.",
+    "c1": "A recent publication by Cyprus's Statistical Service moves beyond standard economic indicators to examine the net financial position of each institutional sector. The national headline figure — a negative international investment position of roughly 82% of GDP — reflects decades of actively courting foreign direct investment. The economists who authored the accompanying analysis stress that this is not inherently a structural weakness: the critical question is whether those inflows generate genuine value for the domestic economy rather than simply inflating recorded liabilities.\n\nThe sectoral picture is more revealing. Households hold a substantial positive net position of around €38 billion, yet the concentration of assets in cash and deposits points to risk aversion rather than financial sophistication, limiting both personal returns and the broader channelling of savings into productive investment. Non-financial corporations carry net liabilities of €63 billion and remain heavily reliant on bank credit — a financing structure that leaves them acutely exposed to interest rate movements and contrasts sharply with more developed capital markets elsewhere in Europe. The government's sustained primary surpluses have meaningfully improved its debt trajectory. Banks are adequately capitalised, but a structural bottleneck persists: excess liquidity generated by household deposits is placed with the central bank for a comfortable margin rather than being directed into the real economy. The authors argue this dynamic specifically impedes the green and digital transitions that Cyprus, like much of Europe, urgently needs to finance."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "debt",
+      "pos": "noun",
+      "def": "money that is owed to someone else",
+      "ex": "The government reduced its debt by spending carefully.",
+      "forms": [
+       "debt"
+      ]
+     },
+     {
+      "w": "invest",
+      "pos": "verb",
+      "def": "put money into something to try to make more money",
+      "ex": "She decided to invest her savings in a small business.",
+      "forms": [
+       "invest",
+       "investments",
+       "investment"
+      ]
+     },
+     {
+      "w": "savings",
+      "pos": "noun",
+      "def": "money that someone has kept and not spent",
+      "ex": "He kept all his savings in a bank account.",
+      "forms": [
+       "savings"
+      ]
+     },
+     {
+      "w": "surplus",
+      "pos": "noun",
+      "def": "when you have more of something than you need, especially money",
+      "ex": "The government had a surplus because it spent less than it collected in taxes.",
+      "forms": [
+       "surplus",
+       "surpluses"
+      ]
+     },
+     {
+      "w": "interest rate",
+      "pos": "noun",
+      "def": "the percentage charged when you borrow money, or earned when you save it",
+      "ex": "When interest rates went up, many people struggled to repay their loans.",
+      "forms": [
+       "interest rates"
+      ]
+     },
+     {
+      "w": "deposit",
+      "pos": "noun",
+      "def": "money placed in a bank account",
+      "ex": "She made a large deposit into her savings account.",
+      "forms": [
+       "deposits",
+       "deposit"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "resilience",
+      "pos": "noun",
+      "def": "the ability to recover from or withstand difficult conditions",
+      "ex": "The country showed economic resilience during the global crisis.",
+      "forms": [
+       "resilience"
+      ]
+     },
+     {
+      "w": "liability",
+      "pos": "noun",
+      "def": "a debt or financial obligation owed to others",
+      "ex": "The company's liabilities were greater than its assets.",
+      "forms": [
+       "liabilities",
+       "liability"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the degree to which a business or person is funded by borrowed money",
+      "ex": "High leverage makes a company vulnerable when borrowing costs rise.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "sovereign",
+      "pos": "adjective",
+      "def": "relating to a country's own independent financial standing",
+      "ex": "The government worked to strengthen its sovereign credit rating.",
+      "forms": [
+       "sovereign"
+      ]
+     },
+     {
+      "w": "bottleneck",
+      "pos": "noun",
+      "def": "a point where progress is blocked or slowed",
+      "ex": "A lack of skilled workers became a bottleneck for the whole industry.",
+      "forms": [
+       "bottleneck"
+      ]
+     },
+     {
+      "w": "capitalised",
+      "pos": "adjective",
+      "def": "having sufficient financial reserves or equity",
+      "ex": "Well-capitalised banks were better able to handle the financial shock.",
+      "forms": [
+       "capitalised",
+       "well-capitalised"
+      ]
+     },
+     {
+      "w": "trajectory",
+      "pos": "noun",
+      "def": "the path or direction something follows over time",
+      "ex": "The debt trajectory improved after several years of budget surpluses.",
+      "forms": [
+       "trajectory"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where do most Cypriot households keep their money, according to the report?",
+     "In your country, do most people keep their savings in a bank, or do they invest in other things?",
+     "Do you think it is safer to keep money in a bank or to invest it? Why?"
+    ],
+    "high": [
+     "Why do the authors argue that Cyprus's large foreign debt is not automatically a serious problem?",
+     "Do people in your country generally trust banks and financial institutions, or are they sceptical? Has that changed in recent years?",
+     "Is it a government's responsibility to encourage people to invest their savings more productively, or should that remain a personal choice?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Institutional balances and the resilience of the Cypriot economy",
+     "url": "https://cyprus-mail.com/2026/11/29/institutional-balances-and-the-resilience-of-the-cypriot-economy",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you prefer to save money or spend it? Why?",
+     "Have you ever saved up for something important? What was it?",
+     "Do you think it is easy for young people to manage money well?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to be careful with money",
+     "points": [
+      "what situation you were in",
+      "when this happened",
+      "who else was involved or affected"
+     ],
+     "explain": "and explain how you managed your money and what you learned from the experience"
+    },
+    "p3": [
+     "Why do you think some people find it difficult to save money regularly?",
+     "Do you think ordinary people should invest their savings rather than keep them in a bank? Why or why not?",
+     "How much responsibility should a government take for helping its citizens become financially stable?",
+     "Some economists argue that a country focused only on attracting foreign investment may become dependent on outside forces it cannot control. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "sap-github-incident",
+   "order": 81,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "SAP reports a security problem on its developer platform",
+    "high": "SAP confirms IT incident after suspicious activity detected on GitHub"
+   },
+   "teaser": {
+    "low": "The German software giant says something went wrong on its developer systems.",
+    "high": "SAP has acknowledged a security incident involving its GitHub systems, though key details remain undisclosed."
+   },
+   "why": "Big tech companies often say very little after a cyberattack — is that the right approach, or do customers deserve more information?",
+   "exam": "To what extent should large companies be legally required to disclose the full details of a cyberattack to the public and to their customers?",
+   "hook": {
+    "low": "Should companies always tell customers when something goes wrong?",
+    "high": "How much should a company be forced to reveal after a data security incident, and to whom?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. It recently told the press that something suspicious happened on its computer systems. The problem was on GitHub, a platform that developers use to write and share software. SAP says it acted quickly to protect its customers.\n\nThe company told employees about the problem in a letter. Workers were asked to check their accounts and change their passwords if needed. SAP says there is no sign that customer data was stolen, but it has not explained exactly what happened or how serious the problem was.",
+    "b1": "SAP, one of Germany's biggest software companies, has confirmed a security incident affecting its GitHub systems. GitHub is a platform used by developers to build and share software. SAP said it noticed suspicious activity and acted quickly to protect customers and its services.\n\nThe company sent a letter to employees asking them to check their accounts and change login details if necessary. According to reports, SAP also restricted access to GitHub, stopped some automated development processes, and replaced security keys. SAP says there is no evidence that customer business data was accessed. However, the company has not revealed exactly when the incident happened, what caused it, or how serious it was.",
+    "b2": "SAP, one of Germany's largest software companies, has confirmed a security incident on its GitHub developer platform. GitHub is a service used by software teams to build, store, and share code. SAP said it detected suspicious activity and immediately took steps to protect its customers and services. The company also sent an internal letter to employees, asking them to review their accounts and change their passwords if needed.\n\nReports suggest SAP went further: restricting access to GitHub, halting automated development processes, and replacing signing keys — digital certificates used to verify software. The company has given the incident the internal codename \"Project Granite.\" Some sources within SAP suggest the attackers may have used AI tools, though the company says there is currently no evidence that customer business data was accessed. SAP has not publicly confirmed whether this was a full cyberattack, nor has it explained exactly what was targeted or when the incident began.",
+    "c1": "SAP, the German enterprise software giant whose products underpin the operations of thousands of businesses worldwide, has confirmed a security incident affecting its GitHub developer platform. GitHub — widely used for storing, building, and distributing software — has become an increasingly attractive target for cybercriminals, with thousands of repositories reportedly hijacked in recent months alone. SAP detected suspicious activity, promptly restricted access to the platform, suspended automated development workflows, and replaced signing keys: the cryptographic credentials used to verify that software has not been tampered with.\n\nWhat makes this incident notable is not only the scale of the potential risk, but the opacity surrounding it. SAP sent an internal letter to employees instructing them to review their credentials, and sources have suggested the attackers may have employed agentic AI — software that can act autonomously — to conduct or assist the attack. The company has assigned it the codename \"Project Granite.\" Yet SAP has declined to confirm publicly whether this constitutes a cyberattack, has not disclosed a timeline, and has offered only the standard assurance that no customer business data appears to have been accessed. For customers and observers, that gap between what is known internally and what is shared externally raises a genuine question: when a company of this size and reach experiences a breach, do reassurances without evidence carry any real weight?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong or dishonest",
+      "ex": "The manager noticed suspicious activity on the company's server.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an event, especially one that is unusual or dangerous",
+      "ex": "The IT team investigated the security incident overnight.",
+      "forms": [
+       "incident"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a system or service used to do a particular kind of work online",
+      "ex": "GitHub is a platform used by software developers.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "a username and password used to log in to a system",
+      "ex": "Employees were told to change their login credentials.",
+      "forms": [
+       "credentials"
+      ]
+     },
+     {
+      "w": "restricted",
+      "pos": "adjective",
+      "def": "limited or controlled so not everyone can use it",
+      "ex": "Access to the system was restricted after the attack.",
+      "forms": [
+       "restricted"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something or someone safe from harm",
+      "ex": "The company acted quickly to protect its customers.",
+      "forms": [
+       "protect"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "cryptographic",
+      "pos": "adjective",
+      "def": "relating to techniques used to secure digital information",
+      "ex": "The team replaced the cryptographic keys after the breach.",
+      "forms": [
+       "cryptographic"
+      ]
+     },
+     {
+      "w": "autonomous",
+      "pos": "adjective",
+      "def": "able to act or make decisions without human control",
+      "ex": "The software could carry out autonomous tasks across the network.",
+      "forms": [
+       "autonomously"
+      ]
+     },
+     {
+      "w": "opacity",
+      "pos": "noun",
+      "def": "a lack of openness or transparency about what is happening",
+      "ex": "The company's opacity frustrated journalists trying to understand the incident.",
+      "forms": [
+       "opacity"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a storage location for software code",
+      "ex": "Thousands of repositories were targeted by attackers last month.",
+      "forms": [
+       "repositories"
+      ]
+     },
+     {
+      "w": "tampered",
+      "pos": "verb",
+      "def": "interfered with or altered something, usually secretly",
+      "ex": "Signing keys prove the software has not been tampered with.",
+      "forms": [
+       "tampered"
+      ]
+     },
+     {
+      "w": "agentic",
+      "pos": "adjective",
+      "def": "describing AI that can take actions and make decisions on its own",
+      "ex": "Some sources believe agentic AI was used in the attack.",
+      "forms": [
+       "agentic"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an occasion when security is broken and something protected is accessed without permission",
+      "ex": "The company denied that the breach had exposed customer data.",
+      "forms": [
+       "breach"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP ask its employees to do after the incident?",
+     "Have you ever been asked to change a password because of a security problem? What happened?",
+     "Do you think companies should always tell the public when they have a security problem? Why?"
+    ],
+    "high": [
+     "What does the codename \"Project Granite\" and SAP's reluctance to confirm key details suggest about how the company is managing public communication of this incident?",
+     "Have you or your company ever been affected by a cyberattack or data breach? How was it handled?",
+     "Is a company's promise that \"no customer data was accessed\" trustworthy if they provide no evidence to support it?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heise",
+     "headline": "SAP IT incident affects development systems",
+     "url": "https://www.heise.de/en/news/SAP-IT-incident-affects-development-systems-11540040.html",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use technology in your daily life?",
+     "Do you feel confident using computers and the internet, or do you sometimes find them difficult?",
+     "Have you ever had a problem with a device or an online account — for example, a password you forgot or a phone that stopped working?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology",
+     "points": [
+      "what the problem was",
+      "when it happened and what you were doing at the time",
+      "who you asked for help or what you did to try to fix it"
+     ],
+     "explain": "and explain how you felt during the experience and what you learnt from it"
+    },
+    "p3": [
+     "Why do you think so many people worry about keeping their personal information safe online?",
+     "Do you think companies have a responsibility to tell their customers quickly when something goes wrong with their systems? Why or why not?",
+     "Some people say that the more we rely on technology in business and everyday life, the more dangerous cyberattacks become. How far do you agree?",
+     "In your opinion, is it possible for governments and companies to ever make the internet completely safe, or will there always be some risk?"
+    ]
+   }
+  },
+  {
+   "id": "sap-security-patches",
+   "order": 82,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "9 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Big software company fixes serious security holes",
+    "high": "SAP patches four maximum-severity flaws in core enterprise software"
+   },
+   "teaser": {
+    "low": "SAP fixed 35 security problems, including four of the most dangerous kind.",
+    "high": "Four critical vulnerabilities in SAP's core platforms could have handed attackers full system control without a password."
+   },
+   "why": "Companies rely on SAP to run their most sensitive business data — how quickly they patch matters to everyone, from employees to customers.",
+   "exam": "To what extent should software companies be held legally responsible when known security flaws are exploited before a patch is applied?",
+   "hook": {
+    "low": "Have you ever had personal data stolen because of a company's mistake?",
+    "high": "Who bears more responsibility for data breaches — the software maker, or the company that delays applying patches?"
+   },
+   "text": {
+    "a2": "SAP, a large German software company, fixed 35 security problems in November 2026. Four of these problems were the most serious type. Attackers could use them to take full control of a company's computer systems without needing a username or password.\n\nSAP software is used by most of the world's biggest companies to run their businesses. When there are holes in this kind of software, a lot of business data can be at risk. SAP fixed the problems and told its customers to update their systems quickly.",
+    "b1": "SAP, a German software company used by most of the world's largest businesses, released security updates in November 2026 fixing 35 vulnerabilities. Four of these were given the highest possible danger rating. Attackers who found them could take full control of a company's systems without any login details or help from inside the company.\n\nSecurity researchers gave these flaws the nicknames ICM2SHELL and PROXYGATE. One of them worked by tricking SAP's gateway into treating an outside attacker as a trusted internal server. This kind of attack is especially dangerous because it gives criminals direct access to business data, financial records, and critical applications. SAP told its customers to apply the fixes immediately.",
+    "b2": "In November 2026, SAP released security updates addressing 35 vulnerabilities across several of its core products, including four rated at the maximum severity level of 10 out of 10. These flaws affected NetWeaver, Web Dispatcher, and Gateway — components found in almost every large enterprise running SAP software.\n\nSecurity firm Onapsis, which discovered three of the four critical flaws, named them ICM2SHELL and PROXYGATE. ICM2SHELL exploited routine web traffic to give an attacker remote control of a system facing the internet, requiring no user account or password. PROXYGATE went further, convincing SAP Gateway that an external attacker was a trusted internal server, handing them full control of the system and everything it held. SAP serves 99 of the world's 100 largest companies, so the potential impact was enormous. Customers were urged to patch without delay.",
+    "c1": "SAP's November 2026 security update addressed 35 vulnerabilities, four of them rated at the maximum severity of 10 out of 10 on the industry's standard scale. The affected components — NetWeaver, Web Dispatcher, and Gateway — form the backbone of enterprise SAP deployments worldwide, handling authentication, data processing, and external application access. The fact that all four critical flaws required no credentials and no user interaction made them particularly alarming: a motivated attacker needed only network access to achieve full system compromise.\n\nOnapsis, the firm that found three of the flaws, described PROXYGATE as \"convincing the SAP Gateway that an unauthenticated, external attacker is one of the internal application servers,\" resulting in complete control over production systems and direct exposure of business data and transaction integrity. This is not an isolated incident; SAP has patched multiple maximum-severity flaws across its product range in recent months, and the US security agency CISA has recorded 14 SAP vulnerabilities actively exploited in the wild since 2021, three of them by ransomware groups. The pattern raises a pointed question: given that SAP serves virtually every major corporation on earth, the speed at which customers actually apply these patches may matter more than the patches themselves."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "a weakness in a system that attackers can use",
+      "ex": "The engineers found a vulnerability in the login page.",
+      "forms": [
+       "vulnerability",
+       "vulnerabilities"
+      ]
+     },
+     {
+      "w": "patch",
+      "pos": "verb / noun",
+      "def": "to fix a software problem; the fix itself",
+      "ex": "The company released a patch to close the security hole.",
+      "forms": [
+       "patched",
+       "patch"
+      ]
+     },
+     {
+      "w": "attacker",
+      "pos": "noun",
+      "def": "a person who tries to break into a computer system",
+      "ex": "The attacker got in without a password.",
+      "forms": [
+       "attacker",
+       "attackers"
+      ]
+     },
+     {
+      "w": "update",
+      "pos": "noun / verb",
+      "def": "a new version of software that fixes problems or adds features",
+      "ex": "You should install the latest update tonight.",
+      "forms": [
+       "update",
+       "updates"
+      ]
+     },
+     {
+      "w": "severity",
+      "pos": "noun",
+      "def": "how serious or dangerous something is",
+      "ex": "The severity of the problem meant they had to act fast.",
+      "forms": [
+       "severity"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "information stored or processed by a computer",
+      "ex": "The company's customer data was at risk.",
+      "forms": [
+       "data"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to take advantage of a weakness in order to cause harm",
+      "ex": "Criminals were able to exploit the flaw before it was fixed.",
+      "forms": [
+       "exploit",
+       "exploited",
+       "exploiting"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "a username and password used to prove who you are",
+      "ex": "The attack required no credentials at all.",
+      "forms": [
+       "credentials"
+      ]
+     },
+     {
+      "w": "remote code execution",
+      "pos": "noun phrase",
+      "def": "the ability to run harmful commands on another person's computer from a distance",
+      "ex": "Remote code execution gives an attacker the same power as someone sitting at the keyboard.",
+      "forms": [
+       "remote code execution"
+      ]
+     },
+     {
+      "w": "unauthenticated",
+      "pos": "adjective",
+      "def": "not having proved your identity to a system",
+      "ex": "An unauthenticated user should never reach the core database.",
+      "forms": [
+       "unauthenticated"
+      ]
+     },
+     {
+      "w": "enterprise",
+      "pos": "adjective / noun",
+      "def": "relating to large organisations and the software they use",
+      "ex": "Enterprise software often holds millions of sensitive records.",
+      "forms": [
+       "enterprise"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the state of data being accurate and untampered with",
+      "ex": "The attack threatened the integrity of every financial transaction.",
+      "forms": [
+       "integrity"
+      ]
+     },
+     {
+      "w": "ransomware",
+      "pos": "noun",
+      "def": "malicious software that locks a victim's files and demands payment to release them",
+      "ex": "The company paid a large sum after a ransomware attack encrypted all its files.",
+      "forms": [
+       "ransomware"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many security problems did SAP fix in November 2026?",
+     "Does your workplace or school take software updates seriously, or do people ignore them?",
+     "Should companies be punished if they are slow to fix known security holes?"
+    ],
+    "high": [
+     "What does it tell us that all four critical flaws required no password and no help from inside the company?",
+     "Have you ever worked somewhere that delayed security updates — what was the reason given?",
+     "Is it fair to blame a software company when its product is attacked, even after a patch has been released?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Bleepingcomputer",
+     "headline": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
+     "date": "2026-11-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How important is technology in your daily work or studies?",
+     "Do you worry about the security of your personal information online?",
+     "Have you ever changed a password because you were worried about your account being hacked?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology",
+     "points": [
+      "what the problem was",
+      "when and where it happened",
+      "who helped you deal with it"
+     ],
+     "explain": "and explain how the experience changed the way you use technology"
+    },
+    "p3": [
+     "Why do you think so many people and companies store sensitive information digitally rather than on paper?",
+     "Who do you think should be responsible for keeping people's data safe — individuals, companies, or governments?",
+     "Some people say that large companies are not quick enough to fix security problems. Do you agree, and why might that be?",
+     "To what extent do you think ordinary citizens can protect themselves from cyber threats, given that so much depends on decisions made by big organisations?"
+    ]
+   }
   }
  ],
  "follow": [
