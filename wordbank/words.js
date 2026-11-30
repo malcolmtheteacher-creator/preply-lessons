@@ -4106,6 +4106,38 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "magic_lesson_a2b1",
+   "title": "Magic Tricks: How Magicians Fool You (Simplified)",
+   "level": "A2/B1",
+   "words": [
+    "magician",
+    "audience",
+    "disappear",
+    "hide",
+    "fool",
+    "guess",
+    "secret",
+    "volunteer"
+   ]
+  },
+  {
+   "id": "magic_lesson_b2c1",
+   "title": "Magic Tricks: How Magicians Fool You",
+   "level": "B2/C1",
+   "words": [
+    "vanish",
+    "misdirection",
+    "sleight of hand",
+    "patter",
+    "volunteer",
+    "conceal",
+    "gullible",
+    "foolproof",
+    "baffled",
+    "nudge"
+   ]
+  },
+  {
    "id": "meet_the_family",
    "title": "Meet the Family",
    "level": "",
@@ -61048,6 +61080,7 @@ window.WORDBANK={
    "ex": "One director disappeared and has never been found.",
    "lessons": [
     "bc_wirecard_a2b1",
+    "magic_lesson_a2b1",
     "techniques_the_open_window_a2b1",
     "behind_the_screen_the_theory_of_everything_a2b1",
     "c1_pro_08_internal_pitching",
@@ -61893,6 +61926,8 @@ window.WORDBANK={
    "ex": "Thousands of volunteers patrol the beaches each summer.",
    "lessons": [
     "behind_the_screen_bridge_of_spies",
+    "magic_lesson_a2b1",
+    "magic_lesson_b2c1",
     "topic_sleep_b2",
     "world_oce_laidback",
     "world_oce_laidback_a2",
@@ -62232,6 +62267,7 @@ window.WORDBANK={
    "ex": "He kept his secret for fifty years.\" / \"Can you keep a secret?",
    "lessons": [
     "behind_the_screen_dune",
+    "magic_lesson_a2b1",
     "short_history_the_manhattan_project_a2b1",
     "techniques_a_white_heron_a2b1",
     "techniques_desirees_baby_a2b1",
@@ -63564,6 +63600,7 @@ window.WORDBANK={
    "ex": "He tried to conceal the letter under a pile of books.",
    "lessons": [
     "behind_the_screen_spotlight",
+    "magic_lesson_b2c1",
     "reading_b2c1_the_unreliable_narrator",
     "techniques_a_jury_of_her_peers",
     "techniques_the_treasure_in_the_forest",
@@ -69025,6 +69062,162 @@ window.WORDBANK={
     "lw_post_office_horizon_c1"
    ]
   },
+  "magician": {
+   "w": "magician",
+   "pos": "n",
+   "def": "a person who does tricks to surprise people",
+   "ex": "The magician found a coin behind my ear.",
+   "lessons": [
+    "magic_lesson_a2b1",
+    "rp_23_buying_tickets_for_a_show_a2b1",
+    "short_history_houdini_a2b1"
+   ]
+  },
+  "audience": {
+   "w": "audience",
+   "pos": "n",
+   "def": "all the people who watch or listen to a show",
+   "ex": "Films are made for a different audience in each region.",
+   "lessons": [
+    "magic_lesson_a2b1",
+    "techniques_the_remarkable_rocket_a2b1",
+    "world_sa_bollywood",
+    "gr_b2_the_register",
+    "acad_b1_07_basic_presentations",
+    "su_a2_52_handling_questions",
+    "behind_the_screen_the_truman_show_a2b1",
+    "ielts_spelling_finding_her_voice"
+   ]
+  },
+  "hide": {
+   "w": "hide",
+   "pos": "verb",
+   "def": "to put something in a place where people cannot see it",
+   "ex": "The writer hides the clue in a boring sentence.",
+   "lessons": [
+    "magic_lesson_a2b1",
+    "reading_a2_the_writers_magic_tricks",
+    "techniques_a_jury_of_her_peers_a2b1",
+    "techniques_hands_a2b1",
+    "techniques_mateo_falcone_a2b1",
+    "techniques_metamorphosis_2_a2b1",
+    "techniques_the_masque_of_the_red_death_a2b1",
+    "behind_the_screen_parasite_a2b1",
+    "techniques_rikki_tikki_tavi_a2b1"
+   ]
+  },
+  "fool": {
+   "w": "fool",
+   "pos": "v",
+   "def": "to make someone believe something that is not true",
+   "ex": "He is a fool, the old man said.",
+   "lessons": [
+    "magic_lesson_a2b1",
+    "techniques_luck_a2b1",
+    "gr_b2_the_lie_detector",
+    "bl_02_honest_truth_lying"
+   ]
+  },
+  "guess": {
+   "w": "guess",
+   "pos": "verb",
+   "def": "to give an answer when you are not sure",
+   "ex": "Guess what happens next.",
+   "lessons": [
+    "magic_lesson_a2b1",
+    "reading_a2_the_writers_magic_tricks",
+    "techniques_the_fortune_teller_a2b1",
+    "epicurean_25_gassendi_life",
+    "lesson_22_defining_relative_clauses"
+   ]
+  },
+  "vanish": {
+   "w": "vanish",
+   "pos": "v",
+   "def": "to disappear suddenly and completely",
+   "ex": "My keys were on the table, and then they vanished.",
+   "lessons": [
+    "magic_lesson_b2c1",
+    "odyssey_edward_v",
+    "odyssey_owain_glyndwr",
+    "short_history_db_cooper",
+    "short_history_the_conquest_of_everest",
+    "topic_food_b2",
+    "deep_space_01_stars",
+    "lesson_hms_erebus_mystery",
+    "curious_conversations_11_time_perception",
+    "gr_b2_collocation_clash"
+   ]
+  },
+  "misdirection": {
+   "w": "misdirection",
+   "pos": "noun",
+   "def": "making people look at or think about the wrong thing",
+   "ex": "The noise outside was misdirection: his friend was taking the bag.",
+   "lessons": [
+    "magic_lesson_b2c1",
+    "reading_c1_the_writers_magic_tricks"
+   ]
+  },
+  "sleight of hand": {
+   "w": "sleight of hand",
+   "pos": "n",
+   "def": "quick, clever movements of the fingers that people don’t notice",
+   "ex": "With a single smooth sleight of hand, the magician made the silver coin vanish from his open palm and reappear behind a child's ear.",
+   "lessons": [
+    "magic_lesson_b2c1",
+    "short_history_houdini",
+    "vocabulary_memory_palace",
+    "b2_25_magic_tricks"
+   ]
+  },
+  "patter": {
+   "w": "patter",
+   "pos": "n",
+   "def": "the fast, prepared talk that a performer or seller uses",
+   "ex": "The market seller’s patter made everyone stop and listen.",
+   "lessons": [
+    "magic_lesson_b2c1"
+   ]
+  },
+  "gullible": {
+   "w": "gullible",
+   "pos": "adj",
+   "def": "believing things too easily",
+   "ex": "Gullible people lose money to fake emails.",
+   "lessons": [
+    "magic_lesson_b2c1"
+   ]
+  },
+  "foolproof": {
+   "w": "foolproof",
+   "pos": "adj",
+   "def": "so simple and reliable that it cannot go wrong",
+   "ex": "This recipe is foolproof, so try it.",
+   "lessons": [
+    "magic_lesson_b2c1"
+   ]
+  },
+  "baffled": {
+   "w": "baffled",
+   "pos": "adj",
+   "def": "unable to understand or explain something at all",
+   "ex": "The doctors were baffled by his symptoms.",
+   "lessons": [
+    "magic_lesson_b2c1",
+    "wk_14_taking_credit"
+   ]
+  },
+  "nudge": {
+   "w": "nudge",
+   "pos": "v",
+   "def": "to push someone gently towards doing something",
+   "ex": "The app nudges you to spend more.",
+   "lessons": [
+    "magic_lesson_b2c1",
+    "the_invisible_hand"
+   ]
+  },
   "genre": {
    "w": "genre",
    "pos": "noun",
@@ -72168,23 +72361,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_edward_v"
-   ]
-  },
-  "vanish": {
-   "w": "vanish",
-   "pos": "v",
-   "def": "to disappear.",
-   "ex": "",
-   "lessons": [
-    "odyssey_edward_v",
-    "odyssey_owain_glyndwr",
-    "short_history_db_cooper",
-    "short_history_the_conquest_of_everest",
-    "topic_food_b2",
-    "deep_space_01_stars",
-    "lesson_hms_erebus_mystery",
-    "curious_conversations_11_time_perception",
-    "gr_b2_collocation_clash"
    ]
   },
   "remains": {
@@ -79192,18 +79368,6 @@ window.WORDBANK={
     "grammar_b1_19_modals_deduction"
    ]
   },
-  "guess": {
-   "w": "guess",
-   "pos": "verb",
-   "def": "give an answer when you are not sure",
-   "ex": "Guess what happens next.",
-   "lessons": [
-    "reading_a2_the_writers_magic_tricks",
-    "techniques_the_fortune_teller_a2b1",
-    "epicurean_25_gassendi_life",
-    "lesson_22_defining_relative_clauses"
-   ]
-  },
   "ending": {
    "w": "ending",
    "pos": "noun",
@@ -79237,22 +79401,6 @@ window.WORDBANK={
     "gr_a2_two_truths",
     "behind_the_screen_ex_machina_a2b1",
     "bc_honesty_dishonesty_b2c1"
-   ]
-  },
-  "hide": {
-   "w": "hide",
-   "pos": "verb",
-   "def": "put something where people can't see it",
-   "ex": "The writer hides the clue in a boring sentence.",
-   "lessons": [
-    "reading_a2_the_writers_magic_tricks",
-    "techniques_a_jury_of_her_peers_a2b1",
-    "techniques_hands_a2b1",
-    "techniques_mateo_falcone_a2b1",
-    "techniques_metamorphosis_2_a2b1",
-    "techniques_the_masque_of_the_red_death_a2b1",
-    "behind_the_screen_parasite_a2b1",
-    "techniques_rikki_tikki_tavi_a2b1"
    ]
   },
   "worried": {
@@ -79346,15 +79494,6 @@ window.WORDBANK={
    "lessons": [
     "reading_c1_the_writers_magic_tricks",
     "ib_lesson_03_techniques_tell_tale_heart"
-   ]
-  },
-  "misdirection": {
-   "w": "misdirection",
-   "pos": "noun",
-   "def": "making somebody look at one thing so that they miss another",
-   "ex": "Magicians and mystery writers both depend on misdirection.",
-   "lessons": [
-    "reading_c1_the_writers_magic_tricks"
    ]
   },
   "twist": {
@@ -81952,17 +82091,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_houdini",
     "vocabulary_memory_palace"
-   ]
-  },
-  "sleight of hand": {
-   "w": "sleight of hand",
-   "pos": "n",
-   "def": "skilful, rapid movements of the hands used to perform tricks and deceive the eye.",
-   "ex": "With a single smooth sleight of hand, the magician made the silver coin vanish from his open palm and reappear behind a child's ear.",
-   "lessons": [
-    "short_history_houdini",
-    "vocabulary_memory_palace",
-    "b2_25_magic_tricks"
    ]
   },
   "straitjacket": {
@@ -91467,17 +91595,6 @@ window.WORDBANK={
     "behind_the_screen_pearl_harbor_a2b1"
    ]
   },
-  "fool": {
-   "w": "fool",
-   "pos": "n",
-   "def": "A person who is silly or not clever.",
-   "ex": "He is a fool, the old man said.",
-   "lessons": [
-    "techniques_luck_a2b1",
-    "gr_b2_the_lie_detector",
-    "bl_02_honest_truth_lying"
-   ]
-  },
   "clever": {
    "w": "clever",
    "pos": "adj",
@@ -94650,21 +94767,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_remarkable_rocket_a2b1"
-   ]
-  },
-  "audience": {
-   "w": "audience",
-   "pos": "n",
-   "def": "\"The audience clapped.\" (One word for many people.)",
-   "ex": "Films are made for a different audience in each region.",
-   "lessons": [
-    "techniques_the_remarkable_rocket_a2b1",
-    "world_sa_bollywood",
-    "gr_b2_the_register",
-    "acad_b1_07_basic_presentations",
-    "su_a2_52_handling_questions",
-    "behind_the_screen_the_truman_show_a2b1",
-    "ielts_spelling_finding_her_voice"
    ]
   },
   "show-off": {
@@ -114901,16 +115003,6 @@ window.WORDBANK={
     "rp_23_buying_tickets_for_a_show_a2b1",
     "rp_10_at_the_train_station_a2b1",
     "a1p_38_travel_transport"
-   ]
-  },
-  "magician": {
-   "w": "magician",
-   "pos": "n",
-   "def": "a person who does tricks that seem impossible",
-   "ex": "The magician pulled a rabbit out of a hat.",
-   "lessons": [
-    "rp_23_buying_tickets_for_a_show_a2b1",
-    "short_history_houdini_a2b1"
    ]
   },
   "pity": {
@@ -139629,15 +139721,6 @@ window.WORDBANK={
     "the_art_of_the_impression"
    ]
   },
-  "nudge": {
-   "w": "nudge",
-   "pos": "v",
-   "def": "to gently push someone toward a choice without forcing them",
-   "ex": "The app nudges users to drink more water.",
-   "lessons": [
-    "the_invisible_hand"
-   ]
-  },
   "choice architecture": {
    "w": "choice architecture",
    "pos": "n",
@@ -140430,15 +140513,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "to accept praise for something, sometimes unfairly",
    "ex": "He took credit for the design I created.",
-   "lessons": [
-    "wk_14_taking_credit"
-   ]
-  },
-  "baffled": {
-   "w": "baffled",
-   "pos": "adj",
-   "def": "completely confused and unable to understand",
-   "ex": "I was baffled by the strange instructions.",
    "lessons": [
     "wk_14_taking_credit"
    ]
