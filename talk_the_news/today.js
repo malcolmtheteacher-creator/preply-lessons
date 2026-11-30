@@ -16698,6 +16698,2429 @@ window.NEWS = {
      "To what extent do you think ordinary citizens can protect themselves from cyber threats, given that so much depends on decisions made by big organisations?"
     ]
    }
+  },
+  {
+   "id": "gaza-msf-strike",
+   "order": 83,
+   "place": "Gaza City, Palestine",
+   "country": "Palestine",
+   "region": "mideast",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "topic": "politics",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Israeli strike kills two MSF workers at Gaza clinic",
+    "high": "Israeli airstrike on marked MSF clinic kills two staff, drawing global condemnation"
+   },
+   "teaser": {
+    "low": "A clinic clearly marked with MSF logos was bombed, and two workers died.",
+    "high": "An Israeli strike on a known MSF site has deepened the dispute over protected medical facilities in Gaza."
+   },
+   "why": "Whether Israel's claim that the two men were Hamas fighters justifies an attack on a marked medical facility.",
+   "exam": "To what extent should military forces be held responsible for strikes on clearly identified humanitarian sites?",
+   "hook": {
+    "low": "Should hospitals and clinics always be safe, even during a war?",
+    "high": "Can any military justification make an attack on a marked medical facility acceptable?"
+   },
+   "text": {
+    "a2": "Israel bombed a medical clinic run by MSF in Gaza City. Two MSF security guards were killed. MSF said the building was clearly marked with its logos and that Israel knew where it was. Israel said the two men were members of Hamas.\n\nThe head of the World Health Organization said the attack was wrong and that people helping the sick must be protected. The United Nations also said all sides in the war must follow international law and protect medical workers. By this point, Israel had killed 17 MSF staff members during the war.",
+    "b1": "Israel struck an MSF clinic in Gaza City, killing two security guards who worked there. MSF said the clinic's location was known to the Israeli military and that it was clearly marked. Israel said the two men were members of Hamas's military wing and denied that the strike damaged the clinic.\n\nThe head of the WHO called the attack \"outrageous and unacceptable\" and said it must stop. The UN secretary-general said he was \"shocked and saddened\" and called on all parties to protect medical workers under international law. MSF said Israel had now killed 17 of its staff during the war. According to Palestinian statistics, at least 1,700 medical workers in total have been killed since the conflict began.",
+    "b2": "Israel struck an MSF clinic in Gaza City on 28 November, killing two security guards. MSF said the site was clearly identified with its logos and that its coordinates had been shared with the Israeli military in advance. The Israeli military said the two men were members of Hamas's artillery wing, and denied causing any damage to the medical facility itself.\n\nThe WHO director-general and the UN secretary-general both condemned the strike, calling attacks on health facilities unacceptable under international law. It was the 17th MSF staff member killed in Gaza since the war began. Rights groups say Israel has carried out systematic destruction of civilian infrastructure, including medical facilities. A UN report from earlier in 2026 described Gaza's healthcare system as experiencing \"systemic collapse.\" Since a ceasefire was signed in October 2025, Israel has continued to carry out near-daily strikes, killing more than 1,700 people in that period alone.",
+    "c1": "On 28 November, Israel struck an MSF clinic in Gaza City, killing two security guards. MSF stated that the building was clearly marked and that its precise location had been communicated to and acknowledged by the Israeli military. Despite this, Israel maintained that the men were an artillery cell commander and another member of Hamas's military wing, and that the strike was not directed at a medical facility and caused no structural damage to it.\n\nThe incident sharpened an already bitter dispute over the treatment of humanitarian workers in Gaza. The WHO director-general and the UN secretary-general both condemned the attack, citing obligations under international humanitarian law to protect medical personnel and facilities. MSF said the deaths brought its confirmed staff losses to 17 since the war began. Rights groups have documented what they describe as systematic targeting of civilian infrastructure; a UN report earlier in 2026 found Gaza's healthcare system in \"systemic collapse.\" An international commission of inquiry has separately found that Israel committed genocide in Gaza, a charge Israel denies. The core tension — whether credible intelligence about armed individuals inside a marked humanitarian site can lawfully justify a strike — remains unresolved, and each such attack makes that question harder to avoid."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "clinic",
+      "pos": "noun",
+      "def": "a small building where doctors or medics treat patients",
+      "ex": "The MSF clinic was open every day to treat the wounded.",
+      "forms": [
+       "clinic"
+      ]
+     },
+     {
+      "w": "strike",
+      "pos": "noun",
+      "def": "a military attack using bombs or missiles",
+      "ex": "The strike destroyed the building in seconds.",
+      "forms": [
+       "strike"
+      ]
+     },
+     {
+      "w": "logos",
+      "pos": "noun",
+      "def": "symbols or signs that show which organisation owns a building or vehicle",
+      "ex": "The truck had the charity's logos painted on both sides.",
+      "forms": [
+       "logos"
+      ]
+     },
+     {
+      "w": "security guard",
+      "pos": "noun",
+      "def": "a person whose job is to protect a place or the people in it",
+      "ex": "A security guard stood at the entrance to the building.",
+      "forms": [
+       "security guards"
+      ]
+     },
+     {
+      "w": "international law",
+      "pos": "noun",
+      "def": "the rules that all countries are supposed to follow, especially in wars",
+      "ex": "International law says you must not attack hospitals.",
+      "forms": [
+       "international law"
+      ]
+     },
+     {
+      "w": "condemn",
+      "pos": "verb",
+      "def": "to say publicly and strongly that something is wrong",
+      "ex": "The United Nations condemned the bombing immediately.",
+      "forms": [
+       "condemned"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "humanitarian",
+      "pos": "adjective",
+      "def": "relating to work that saves or improves human lives in a crisis",
+      "ex": "Humanitarian workers are supposed to be protected under international law.",
+      "forms": [
+       "humanitarian"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a society needs to function, such as hospitals, roads, and water supplies",
+      "ex": "The war has destroyed much of the country's medical infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "embed",
+      "pos": "verb",
+      "def": "to place fighters or weapons inside a civilian site to use it for cover",
+      "ex": "The army accused the group of embedding its soldiers in hospitals.",
+      "forms": [
+       "embedding"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "affecting an entire system rather than one part of it",
+      "ex": "The collapse was systemic — not one hospital was left functioning.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "ceasefire",
+      "pos": "noun",
+      "def": "a formal agreement for both sides in a conflict to stop fighting",
+      "ex": "A ceasefire was signed, but attacks continued within weeks.",
+      "forms": [
+       "ceasefire"
+      ]
+     },
+     {
+      "w": "exacerbate",
+      "pos": "verb",
+      "def": "to make a bad situation worse",
+      "ex": "Heavy rain exacerbated the already terrible living conditions in the camp.",
+      "forms": [
+       "exacerbate"
+      ]
+     },
+     {
+      "w": "justification",
+      "pos": "noun",
+      "def": "a reason given to explain or defend an action",
+      "ex": "The military offered no justification for striking the clearly marked building.",
+      "forms": [
+       "justification"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did MSF say about the clinic before it was bombed?",
+     "Do you think aid workers in your country are well protected when there is danger?",
+     "Is it ever acceptable to attack a medical building? Why or why not?"
+    ],
+    "high": [
+     "What does Israel's claim about the two men suggest about how it decides what counts as a legitimate target?",
+     "Have you ever had to trust that a law or rule would protect you — and did it?",
+     "Who do you think should have the power to decide whether a strike on a humanitarian site was lawful?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+     "date": "2026-11-28"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+     "url": "https://www.thehindu.com/news/international/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza/article71754241.ece",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Have you ever been to a hospital or clinic for treatment? What was it like?",
+     "Do you think there are enough doctors and nurses in your country?",
+     "How do people in your country usually feel about healthcare workers?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know needed urgent medical help",
+     "points": [
+      "What the situation was and what kind of help was needed",
+      "When and where this happened",
+      "Who helped or who was involved"
+     ],
+     "explain": "and explain how the experience made you feel about medical services"
+    },
+    "p3": [
+     "Why do you think people around the world respect doctors and medical workers so highly?",
+     "Do you think governments do enough to protect hospitals and clinics in dangerous areas?",
+     "How should the international community respond when medical facilities are damaged or destroyed during a conflict?",
+     "Some people argue that in wartime, military necessity can override the protection of medical sites. To what extent do you agree or disagree with that view?"
+    ]
+   }
+  },
+  {
+   "id": "alaska-earthquake",
+   "order": 84,
+   "place": "Anchorage, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 61.2181,
+   "lon": -149.9003,
+   "topic": "science",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Big earthquake near Alaska causes short tsunami warning",
+    "high": "Alaska quake triggers and lifts tsunami warning within hours"
+   },
+   "teaser": {
+    "low": "A strong earthquake hit near Alaska and a tsunami warning was given, then cancelled.",
+    "high": "A magnitude 7.4 quake in the Bering Sea briefly put Alaska's island chain on tsunami alert."
+   },
+   "why": "Whether people living in earthquake zones are well enough prepared for fast-moving warnings that come and go quickly.",
+   "exam": "How effective are early-warning systems for natural disasters, and what more could governments do to protect people in remote areas?",
+   "hook": {
+    "low": "Have you ever felt an earthquake or been in a natural disaster?",
+    "high": "How well do you think your country prepares ordinary people for sudden natural disasters?"
+   },
+   "text": {
+    "a2": "A powerful earthquake hit near Alaska's Aleutian Islands on Sunday evening. It measured 7.4 in magnitude and happened in the Bering Sea, about 295 kilometres from one of the most western islands of the United States. The area nearest to the quake has no people living on it.\n\nAfter the earthquake, officials gave a tsunami warning for parts of the island chain. Some thousands of people live on those islands. The warning was later reduced and then cancelled completely. There was no danger to the rest of the US Pacific coast or Canada.",
+    "b1": "A strong earthquake struck the Bering Sea near Alaska's Aleutian Islands late on Sunday. The quake measured 7.4 in magnitude and happened at a relatively shallow depth, which can make earthquakes more powerful on the surface. The nearest land to the epicentre is uninhabited, but several thousand people live across the wider island chain.\n\nA tsunami warning was issued for parts of the Aleutians after the quake. It was later downgraded to an advisory and then cancelled entirely. Officials confirmed there was no tsunami threat to other Pacific coastal areas of the United States or Canada. Alaska sits on the Pacific Ring of Fire, a region known for frequent earthquakes and volcanic activity.",
+    "b2": "A magnitude 7.4 earthquake struck the Bering Sea near Alaska's Aleutian Islands late on Sunday, triggering a tsunami warning for parts of the island chain. The quake's epicentre was roughly 295 kilometres from Attu Island, one of the most remote and westernmost points of the United States. Although the land immediately near the quake is uninhabited, several thousand people live further along the Aleutian chain.\n\nThe tsunami warning was issued promptly by the US Tsunami Warning System, then downgraded to an advisory before being cancelled altogether. Officials made clear there was no threat to the broader US or Canadian Pacific coast. Following the main quake, two further earthquakes — measuring 6.2 and 7.2 — were recorded in the same region. Alaska lies on the Pacific Ring of Fire, one of the most geologically active areas on Earth, where tectonic movement regularly produces both earthquakes and volcanic eruptions.",
+    "c1": "A magnitude 7.4 earthquake struck the Bering Sea near Alaska's Aleutian Islands late on Sunday, briefly placing parts of the island chain under a tsunami warning. The epicentre lay roughly 295 kilometres from Attu Island, among the most remote territory in the United States. The shallow depth of the quake — which amplifies surface impact — added to initial concern, though the nearest land is uninhabited. Several thousand people, however, live across the broader Aleutian chain, and the warning was a serious matter for them.\n\nThe US Tsunami Warning System moved quickly, issuing an alert, then reducing it to an advisory, and finally cancelling it entirely once the threat had passed. There was no danger to the wider US or Canadian Pacific coastline. Two additional quakes, measuring 6.2 and 7.2, followed in the same region. The episode illustrates the particular challenge of protecting scattered, isolated communities along the Ring of Fire — a belt of intense geological activity encircling much of the Pacific. Warning systems worked as intended here, but the speed at which alerts were issued, revised and lifted raises genuine questions about how well remote island populations can act on information that changes within the space of hours."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "earthquake",
+      "pos": "noun",
+      "def": "a sudden, violent shaking of the ground",
+      "ex": "The earthquake woke everyone in the city at three in the morning.",
+      "forms": [
+       "earthquake",
+       "earthquakes"
+      ]
+     },
+     {
+      "w": "magnitude",
+      "pos": "noun",
+      "def": "a measure of how strong an earthquake is",
+      "ex": "A magnitude 7.0 earthquake can destroy buildings.",
+      "forms": [
+       "magnitude"
+      ]
+     },
+     {
+      "w": "tsunami",
+      "pos": "noun",
+      "def": "a very large wave caused by an earthquake under the sea",
+      "ex": "People ran to high ground when the tsunami warning sounded.",
+      "forms": [
+       "tsunami"
+      ]
+     },
+     {
+      "w": "warning",
+      "pos": "noun",
+      "def": "a message that tells people about possible danger",
+      "ex": "The government sent a warning to everyone on the island.",
+      "forms": [
+       "warning",
+       "warnings"
+      ]
+     },
+     {
+      "w": "uninhabited",
+      "pos": "adjective",
+      "def": "with no people living there",
+      "ex": "The island is uninhabited, so no one was hurt.",
+      "forms": [
+       "uninhabited"
+      ]
+     },
+     {
+      "w": "cancel",
+      "pos": "verb",
+      "def": "to officially say something will not happen or no longer applies",
+      "ex": "They cancelled the warning after a few hours.",
+      "forms": [
+       "cancelled"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "epicentre",
+      "pos": "noun",
+      "def": "the point on the Earth's surface directly above where a quake starts",
+      "ex": "The epicentre was located far out at sea, away from populated land.",
+      "forms": [
+       "epicentre"
+      ]
+     },
+     {
+      "w": "downgrade",
+      "pos": "verb",
+      "def": "to reduce something to a lower level of seriousness",
+      "ex": "Authorities downgraded the alert once the wave threat had passed.",
+      "forms": [
+       "downgraded"
+      ]
+     },
+     {
+      "w": "tectonic",
+      "pos": "adjective",
+      "def": "relating to the large plates that make up the Earth's crust",
+      "ex": "Tectonic movement along the fault line causes regular tremors.",
+      "forms": [
+       "tectonic"
+      ]
+     },
+     {
+      "w": "geologically",
+      "pos": "adverb",
+      "def": "in a way that relates to the structure and processes of the Earth",
+      "ex": "The region is geologically one of the most unstable on the planet.",
+      "forms": [
+       "geologically"
+      ]
+     },
+     {
+      "w": "alert",
+      "pos": "noun",
+      "def": "an official warning that danger may be coming",
+      "ex": "An alert was issued for all coastal communities within the hour.",
+      "forms": [
+       "alert"
+      ]
+     },
+     {
+      "w": "amplify",
+      "pos": "verb",
+      "def": "to make something stronger or louder",
+      "ex": "A shallow depth tends to amplify the damage an earthquake causes.",
+      "forms": [
+       "amplifies"
+      ]
+     },
+     {
+      "w": "isolated",
+      "pos": "adjective",
+      "def": "far from other places or people, with little connection to the outside",
+      "ex": "Isolated communities have less time to respond to sudden warnings.",
+      "forms": [
+       "isolated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the earthquake happen, and how strong was it?",
+     "Do you live near any area that gets earthquakes or other natural disasters?",
+     "Do you think people who live in dangerous natural areas should be helped more by their governments?"
+    ],
+    "high": [
+     "What does the fact that the warning was issued and then cancelled within hours suggest about the difficulty of predicting tsunami risk?",
+     "Have you or someone you know ever had to respond to a sudden emergency warning — what happened?",
+     "Is it fair to expect people to stay living in highly dangerous areas, or should governments encourage them to move?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Tsunami warning issued by US after 7.5-magnitude earthquake near Alaska",
+     "url": "https://www.hindustantimes.com/world-news/us-news/us-issues-tsunami-warning-after-powerful-7-5-magnitude-earthquake-near-alaska-101796009558271.html",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Have you ever experienced an earthquake, storm, or other natural event? What happened?",
+     "Do you think people where you live are prepared for natural disasters?",
+     "Where do you get information about weather or safety warnings in your area?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt in danger because of nature or the weather",
+     "points": [
+      "What the natural event or situation was",
+      "When and where it happened",
+      "What you or the people around you did in response"
+     ],
+     "explain": "and explain what the experience taught you about being prepared for emergencies"
+    },
+    "p3": [
+     "Why do you think some people choose to live in areas that are known to be at risk from earthquakes or other natural disasters?",
+     "How important is it for governments to invest in early warning systems for natural disasters?",
+     "Do you think modern technology has made people safer during natural disasters, or has it created new problems?",
+     "To what extent should individuals be responsible for their own safety during a natural disaster, rather than relying on the government?"
+    ]
+   }
+  },
+  {
+   "id": "isis-french-court",
+   "order": 85,
+   "place": "Baghdad, Iraq",
+   "country": "Iraq",
+   "region": "mideast",
+   "lat": 33.3152,
+   "lon": 44.3661,
+   "topic": "politics",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Seven French people get life in prison in Iraq for joining IS",
+    "high": "Iraqi court sentences seven more French nationals to life for Islamic State membership"
+   },
+   "teaser": {
+    "low": "A court in Baghdad sent seven French people to prison for life for joining the Islamic State group.",
+    "high": "Baghdad continues its mass trials of French jihadists transferred from Syrian detention camps last year."
+   },
+   "why": "France refuses to bring these men home to face trial, so Iraq is judging them instead — many people disagree about whether this is right or fair.",
+   "exam": "To what extent should a person's home country be responsible for putting its own citizens on trial for crimes committed abroad?",
+   "hook": {
+    "low": "Should your country judge you for something you did in another country?",
+    "high": "Should a person be tried in their home country for crimes committed on foreign soil, or does it matter where the trial takes place?"
+   },
+   "text": {
+    "a2": "A court in Baghdad, Iraq, gave seven French people life sentences on Monday. They were in prison because they joined the Islamic State group, known as IS. IS was a violent group that took over parts of Iraq and Syria in 2014. It killed many people and treated women and girls very badly.\n\nThe seven men were part of a larger group of 47 French people sent to Iraq last year. They had been held in prisons in Syria before that. France did not bring them home to stand trial. Instead, Iraq judged them. Since September, 45 French people have now been sentenced in Iraq.",
+    "b1": "An Iraqi court in Baghdad sentenced seven French nationals to life in prison on Monday for joining the Islamic State group. Three others received 15-year sentences. The men were among 47 French nationals transferred to Iraq last year after spending years in prisons run by Kurdish forces in Syria.\n\nIS took control of large parts of Iraq and Syria in 2014. It carried out massacres and forced women and girls into sexual slavery. Fighters and supporters travelled from Europe and other parts of the world to join the group. Iraq, with US-led support, declared victory over IS in 2017. Since September, 45 French nationals have now been sentenced in Iraqi courts. France refuses to bring most of these men home, so they face trial abroad instead.",
+    "b2": "An Iraqi court in Baghdad handed life sentences to seven French nationals on Monday for joining the Islamic State group, bringing the total sentenced in Iraq since September to 45. Three more received 15-year terms. The men were part of a group of 47 French nationals transferred to Iraq last year after years held in Kurdish-run prisons in Syria.\n\nAmong those sentenced was Adrien Guihal, identified as the voice behind the claim of responsibility for the July 2016 attack in Nice, which killed 86 people. He told the court he had only worked as a translator and had since rejected IS's actions. Most defendants pleaded guilty and expressed regret. Many argued they had only been to Syria, not Iraq, questioning the basis for their trial in Baghdad. Iraq prosecutes them under its anti-terrorism law regardless of where they operated. France has refused to repatriate most of the men, leaving them to face justice in Iraqi courts.",
+    "c1": "An Iraqi court in Baghdad sentenced seven more French nationals to life imprisonment on Monday for membership of the Islamic State group, raising to 45 the total number of French nationals sentenced in Iraq since September. Three further defendants received 15-year terms. The men are among 47 French nationals transferred to Iraq last year following years of detention in Kurdish-run camps in Syria, themselves part of a larger transfer of over 5,700 IS detainees from more than 60 countries handed to Iraq by the United States in February.\n\nThe cases raise pointed questions about justice, sovereignty, and responsibility. France has repatriated hundreds of family members of IS fighters but consistently refuses to bring home the men accused of active roles in the group, effectively outsourcing their prosecution to a foreign legal system. Several defendants challenged the jurisdiction of Iraqi courts, arguing their actions took place in Syria. Baghdad applies its anti-terrorism law regardless of that distinction. Among those convicted was Adrien Guihal, linked to the voice claiming responsibility for the Nice attack of July 2016, which killed 86 people. He spoke fluent Arabic in court, said he had only translated for IS's media department, and asked to return to France. Whether convictions handed down under these circumstances will be seen as legitimate justice — or as a convenient solution for governments unwilling to face politically difficult trials at home — remains a serious and unresolved question."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "sentence",
+      "pos": "verb",
+      "def": "to officially give someone a punishment in court",
+      "ex": "The judge sentenced him to ten years in prison.",
+      "forms": [
+       "sentenced"
+      ]
+     },
+     {
+      "w": "join",
+      "pos": "verb",
+      "def": "to become a member of a group or organisation",
+      "ex": "She joined a local sports club last year.",
+      "forms": [
+       "joined",
+       "joining"
+      ]
+     },
+     {
+      "w": "court",
+      "pos": "noun",
+      "def": "the place where a judge decides if someone is guilty",
+      "ex": "The case was heard in a court in the capital.",
+      "forms": [
+       "court"
+      ]
+     },
+     {
+      "w": "prison",
+      "pos": "noun",
+      "def": "a building where people are kept as punishment after a crime",
+      "ex": "He spent five years in prison.",
+      "forms": [
+       "prison"
+      ]
+     },
+     {
+      "w": "transfer",
+      "pos": "verb",
+      "def": "to move someone from one place to another officially",
+      "ex": "The prisoners were transferred to a new facility.",
+      "forms": [
+       "transferred"
+      ]
+     },
+     {
+      "w": "violent",
+      "pos": "adjective",
+      "def": "involving force that hurts or kills people",
+      "ex": "The group was known for violent attacks.",
+      "forms": [
+       "violent"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "sentence",
+      "pos": "verb",
+      "def": "to officially give a legal punishment",
+      "ex": "The court sentenced him to life imprisonment.",
+      "forms": [
+       "sentenced"
+      ]
+     },
+     {
+      "w": "repatriate",
+      "pos": "verb",
+      "def": "to send someone back to their own country",
+      "ex": "The government refused to repatriate the fighters.",
+      "forms": [
+       "repatriate",
+       "repatriated"
+      ]
+     },
+     {
+      "w": "jurisdiction",
+      "pos": "noun",
+      "def": "the official power of a court or government to make legal decisions in a place",
+      "ex": "The defence questioned the court's jurisdiction over the case.",
+      "forms": [
+       "jurisdiction"
+      ]
+     },
+     {
+      "w": "defendant",
+      "pos": "noun",
+      "def": "a person who is on trial in a court",
+      "ex": "The defendant pleaded guilty to the charges.",
+      "forms": [
+       "defendants"
+      ]
+     },
+     {
+      "w": "detention",
+      "pos": "noun",
+      "def": "the state of being held officially, usually before or during a trial",
+      "ex": "He spent three years in detention without charge.",
+      "forms": [
+       "detention"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "a country's full right and power to govern itself",
+      "ex": "The case raised difficult questions about sovereignty.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "conviction",
+      "pos": "noun",
+      "def": "an official decision in court that someone is guilty",
+      "ex": "The conviction was based on his own admission.",
+      "forms": [
+       "conviction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many French nationals have now been sentenced in Iraq since September?",
+     "In your country, do courts sometimes judge people for crimes done in other countries?",
+     "Do you think France is right not to bring these men home for trial? Why or why not?"
+    ],
+    "high": [
+     "Why did some of the defendants question the right of an Iraqi court to judge them?",
+     "Have you ever followed a news story about a trial in a foreign country? What did you think about how justice was handled?",
+     "Do you think it matters whether a person is tried in their home country or abroad, as long as they face some form of justice?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Iraqi court gives 7 French nationals life terms for joining Islamic State",
+     "url": "https://www.hindustantimes.com/world-news/iraqi-court-gives-7-french-nationals-life-terms-for-joining-islamic-state-101795944319226.html",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Iraq hands life terms to seven more French nationals over Islamic State membership",
+     "url": "https://www.euronews.com/2026/11/30/iraq-hands-life-terms-to-seven-more-french-nationals-over-islamic-state-membership",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you think the laws in your country are fair? Can you give an example?",
+     "Have you ever seen or read about a court case that interested you? What was it about?",
+     "Do you think punishments for serious crimes are strict enough in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when you witnessed or heard about an act of injustice",
+     "points": [
+      "What happened and why you felt it was unjust",
+      "When and where this took place",
+      "Who was affected by the situation"
+     ],
+     "explain": "and explain what you think should have been done differently"
+    },
+    "p3": [
+     "Why do you think it is important for every country to have a clear legal system for dealing with serious crimes?",
+     "Do you think it matters which country puts a person on trial, as long as they face justice somewhere?",
+     "How should governments balance the safety of their citizens with the legal rights of people accused of serious crimes?",
+     "Some people argue that a person's home country should always be responsible for trying its own citizens. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "neymar-500-goals",
+   "order": 86,
+   "place": "São Paulo, Brazil",
+   "country": "Brazil",
+   "region": "latam",
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Neymar scores his 500th career goal",
+    "high": "Neymar reaches 500-goal milestone in Serie A return"
+   },
+   "teaser": {
+    "low": "The Brazilian footballer scored twice in one game to pass 500 career goals.",
+    "high": "A free-kick and a penalty took Neymar past a mark that few attackers ever reach."
+   },
+   "why": "Whether individual records matter more than team success, and what makes a great career.",
+   "exam": "To what extent should we judge a sportsperson's career by statistics alone?",
+   "hook": {
+    "low": "What number would you be proud to reach in something you do?",
+    "high": "Is 500 goals a fair way to measure whether a footballer has had a great career?"
+   },
+   "text": {
+    "a2": "Neymar is a famous Brazilian footballer. He is 34 years old and plays for Santos, his first club. In a recent game, Santos beat Vitória 3-2. Neymar scored twice — first with a free-kick, then with a penalty. Those two goals took his total to more than 500 in his career.\n\nNeymar said reaching 500 goals \"is no easy feat\" for a winger. He has scored goals for Santos, Barcelona, Paris Saint-Germain, and Brazil. He scored 80 goals for Brazil — more than any other player in the country's history. Santos called him \"a genius.\"",
+    "b1": "Neymar, the 34-year-old Brazilian forward, has scored more than 500 goals in his career. He reached the milestone during a 3-2 win for Santos against Vitória in Brazil's Serie A. He scored his 500th with a free-kick, then added a penalty shortly after.\n\nHis goals are spread across several clubs: 162 for Santos, 126 for Paris Saint-Germain, and 114 for Barcelona. He also scored 80 goals in 130 games for Brazil — a national record. Neymar retired from international football after Brazil left the World Cup this summer. He said the milestone was not easy, calling it \"no easy feat\" for a player in his position.",
+    "b2": "Brazilian forward Neymar passed 500 career goals during a 3-2 Serie A win for Santos against Vitória. He scored his 500th with a free-kick and then converted a penalty in the same match. For a winger or attacking midfielder, reaching that total is rare, and Neymar acknowledged as much, saying it was \"no easy feat.\"\n\nThe 34-year-old retired from international football after Brazil's exit from this summer's World Cup, ending a record-breaking international career of 80 goals in 130 games. His club tally is spread across Santos, Barcelona, and Paris Saint-Germain, among others. Santos celebrated by calling him \"a genius,\" while the Brazilian national team described him as \"an idol to an entire nation.\" Neymar marked the moment on Instagram, holding a shirt printed with the number 500.",
+    "c1": "Neymar passed 500 career goals in a Serie A match for Santos, scoring first with a free-kick and then from the penalty spot as his side beat Vitória 3-2. He acknowledged the significance himself, noting that the figure is \"no easy feat\" for a winger — a position not traditionally associated with heavy goal-scoring.\n\nThe milestone comes after a career that has spanned Santos, Barcelona, Paris Saint-Germain, and a brief stint at Al-Hilal. His 80 goals in 130 international appearances remain a Brazilian record, though he retired from that stage after Brazil's World Cup exit this summer. The reaction was warmly celebratory — Santos called him \"a genius\" and the national federation an \"idol to an entire nation\" — yet the milestone also invites a harder question. Neymar's career has been marked as much by injury, controversy, and unfulfilled expectations at major tournaments as by the numbers themselves. Whether 500 goals settles the debate about his legacy, or simply restates it, depends on what you think football greatness actually requires."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "career",
+      "pos": "noun",
+      "def": "all the work someone does in their life in one field",
+      "ex": "She had a long career as a nurse.",
+      "forms": [
+       "career"
+      ]
+     },
+     {
+      "w": "feat",
+      "pos": "noun",
+      "def": "something difficult that takes great skill or effort",
+      "ex": "Running a marathon is quite a feat.",
+      "forms": [
+       "feat"
+      ]
+     },
+     {
+      "w": "winger",
+      "pos": "noun",
+      "def": "a player who plays on the far left or right of a football pitch",
+      "ex": "The winger ran past two defenders.",
+      "forms": [
+       "winger"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a free kick at goal given after a foul in the area",
+      "ex": "He scored from the penalty spot.",
+      "forms": [
+       "penalty"
+      ]
+     },
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "an important point or achievement",
+      "ex": "Turning 18 is a milestone for many people.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "legend",
+      "pos": "noun",
+      "def": "a person who is very famous for what they have done",
+      "ex": "She became a legend in her sport.",
+      "forms": [
+       "legend"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "a significant point marking progress or achievement",
+      "ex": "The album's release was a milestone in her career.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "tally",
+      "pos": "noun",
+      "def": "a running count of points or goals",
+      "ex": "His tally of wins put him top of the league.",
+      "forms": [
+       "tally"
+      ]
+     },
+     {
+      "w": "converted",
+      "pos": "verb",
+      "def": "successfully scored from a set-piece opportunity",
+      "ex": "She converted the penalty with ease.",
+      "forms": [
+       "converted"
+      ]
+     },
+     {
+      "w": "acknowledged",
+      "pos": "verb",
+      "def": "accepted or admitted something openly",
+      "ex": "He acknowledged that the result was disappointing.",
+      "forms": [
+       "acknowledged"
+      ]
+     },
+     {
+      "w": "unfulfilled",
+      "pos": "adjective",
+      "def": "not reaching the level that was hoped for or expected",
+      "ex": "Critics called it an unfulfilled promise.",
+      "forms": [
+       "unfulfilled"
+      ]
+     },
+     {
+      "w": "legacy",
+      "pos": "noun",
+      "def": "what someone is remembered for after their career ends",
+      "ex": "His legacy is still debated by fans today.",
+      "forms": [
+       "legacy"
+      ]
+     },
+     {
+      "w": "controversy",
+      "pos": "noun",
+      "def": "strong public disagreement about something",
+      "ex": "The decision caused real controversy.",
+      "forms": [
+       "controversy"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many goals did Neymar score for the Brazilian national team?",
+     "Is it common in your country for people to follow one footballer their whole career?",
+     "Do you think 500 goals is enough to call a player one of the greatest ever?"
+    ],
+    "high": [
+     "Why might the writer suggest that Neymar's record does not fully settle the debate about his legacy?",
+     "Have you ever achieved something that felt significant in numbers — an age, a total, a streak?",
+     "Is it fair to judge a footballer's career by goals scored rather than by trophies won?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Brazil legend Neymar passes 500 career goals",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing sport? Which sport do you prefer?",
+     "Did you play any sport regularly when you were younger?",
+     "Do you have a favourite sports player or athlete? What do you admire about them?"
+    ],
+    "p2": {
+     "task": "Describe a sporting achievement you are proud of, or one that impressed you greatly",
+     "points": [
+      "What the achievement was",
+      "When and where it happened",
+      "Who else was involved or who witnessed it"
+     ],
+     "explain": "and explain why this achievement felt so significant to you"
+    },
+    "p3": [
+     "Why do you think so many people around the world are passionate fans of professional sport?",
+     "Do you think individual records and statistics are a good way to judge how great an athlete is?",
+     "Some people say that for a sportsperson to be considered truly great, they must win trophies with their team, not just set personal records. Do you agree?",
+     "How do you think the relationship between money and professional sport has changed the way we see athletic achievement today?"
+    ]
+   }
+  },
+  {
+   "id": "tasmania-dark-sky",
+   "order": 87,
+   "place": "Ross, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -41.915,
+   "lon": 147.4985,
+   "topic": "environment",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Small town turns off its lights to attract star-watchers",
+    "high": "Tasmanian village pursues dark sky accreditation to boost astrotourism"
+   },
+   "teaser": {
+    "low": "A town of 400 people wants to be famous for its night sky.",
+    "high": "Ross, Tasmania, is regulating its lights to win international recognition for its darkness."
+   },
+   "why": "Whether small communities should change local rules and limit businesses in order to attract a specific type of tourist.",
+   "exam": "To what extent should local governments restrict development and commercial activity in order to protect natural environments?",
+   "hook": {
+    "low": "When did you last see a really dark, clear night sky?",
+    "high": "Does protecting a natural asset like darkness justify placing restrictions on local residents and businesses?"
+   },
+   "text": {
+    "a2": "Ross is a small town in Tasmania, Australia. Only about 400 people live there. The town has very little light at night, so you can see the stars clearly. The community wants to get official recognition for its dark sky.\n\nNew rules about outdoor lighting have now been approved. Signs cannot be too bright. Street lights must shine downwards, not upwards. The town hopes that people who love watching stars will come to visit, especially in winter when fewer tourists usually arrive.",
+    "b1": "Ross is a small town in Tasmania with a population of around 400. It has applied to become an officially recognised \"dark sky community\" through an international organisation called DarkSky International, which certifies places that protect natural darkness through careful lighting and public education. There are nearly 300 such places in the world, and Ross wants to become only the third in Australia.\n\nNew lighting rules have been approved by the Tasmanian planning commission. Street lights must direct light downwards, signs cannot be too bright, and warmer light colours are required. A local committee chair named Nigel Davies led the project over two years. He believes the accreditation will attract astrotourists and boost the local economy, particularly during quieter winter months.",
+    "b2": "The small Tasmanian town of Ross, home to around 400 residents, has taken a significant step towards becoming Australia's third officially recognised dark sky community. The Tasmanian planning commission has approved new lighting rules, bringing the town closer to accreditation from DarkSky International, the global body that certifies communities committed to preserving natural darkness.\n\nThe new rules set limits on the brightness of illuminated signs, require street lights to be fully shielded so that no light escapes upwards, and specify warmer colour temperatures to reduce sky glow. Nigel Davies, who chairs the local district committee, has led the effort for two years. He argues that official recognition will attract a particular kind of visitor — people interested in astrotourism and ecotourism — and help fill the town during winter, when visitor numbers are normally low. An application has been submitted to DarkSky International and a decision is expected before the end of the year.",
+    "c1": "Ross, a Tasmanian town of roughly 400 people, is positioning its night sky as an economic asset. The Tasmanian planning commission has approved new outdoor lighting rules that form a required part of the town's application for accreditation from DarkSky International, the body that formally recognises communities dedicated to preserving natural darkness. If the application succeeds, Ross will become only the third place in Australia — and the first in Tasmania — to hold such status.\n\nThe new regulations are specific: illuminated signs face brightness limits, all public light posts must be fully shielded to prevent upward light spill, and warmer colour temperatures are mandated to reduce their impact on sky visibility. Nigel Davies, who brought the idea to the local council in late 2024 and has driven it since, frames accreditation primarily in economic terms — a tool to draw astrotourists and lengthen the visitor season into winter. The council and the broader community have backed the plan unanimously. Davies is also thinking beyond Ross: he hopes successful accreditation will prompt other Tasmanian municipalities to follow. The project raises a broader question about rural identity — whether a community's greatest competitive advantage can sometimes be something it already has, requiring protection rather than construction."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "recognition",
+      "pos": "noun",
+      "def": "the official act of accepting that something meets a standard",
+      "ex": "The school won national recognition for its reading programme.",
+      "forms": [
+       "recognition"
+      ]
+     },
+     {
+      "w": "approved",
+      "pos": "verb",
+      "def": "officially accepted or agreed to",
+      "ex": "The council approved the new road plan after weeks of debate.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "restrictions",
+      "pos": "noun",
+      "def": "rules that limit what you can do",
+      "ex": "There are restrictions on how loud music can be at night.",
+      "forms": [
+       "restrictions"
+      ]
+     },
+     {
+      "w": "brightness",
+      "pos": "noun",
+      "def": "how much light something produces",
+      "ex": "The brightness of the new street lamp was too strong for some residents.",
+      "forms": [
+       "brightness"
+      ]
+     },
+     {
+      "w": "attract",
+      "pos": "verb",
+      "def": "to bring people or things to a place",
+      "ex": "The festival was designed to attract visitors from across the country.",
+      "forms": [
+       "attract"
+      ]
+     },
+     {
+      "w": "accreditation",
+      "pos": "noun",
+      "def": "official approval showing something meets a set of standards",
+      "ex": "The hospital received accreditation after a full safety review.",
+      "forms": [
+       "accreditation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "astrotourism",
+      "pos": "noun",
+      "def": "travel to places specifically to observe the night sky",
+      "ex": "The island is developing astrotourism because its skies are almost completely dark.",
+      "forms": [
+       "astrotourism"
+      ]
+     },
+     {
+      "w": "designated",
+      "pos": "adjective",
+      "def": "officially chosen or set aside for a particular purpose",
+      "ex": "Only designated areas of the park are open to overnight camping.",
+      "forms": [
+       "designated"
+      ]
+     },
+     {
+      "w": "shielded",
+      "pos": "adjective",
+      "def": "fitted with a cover that stops light from going in an unwanted direction",
+      "ex": "Shielded street lamps direct all their light downward.",
+      "forms": [
+       "fully shielded"
+      ]
+     },
+     {
+      "w": "mandated",
+      "pos": "verb",
+      "def": "officially required by a rule or law",
+      "ex": "Lower speed limits were mandated in all school zones.",
+      "forms": [
+       "mandated"
+      ]
+     },
+     {
+      "w": "accreditation",
+      "pos": "noun",
+      "def": "formal recognition from an authorised body that standards have been met",
+      "ex": "Without accreditation, the university's degrees would not be accepted abroad.",
+      "forms": [
+       "accreditation"
+      ]
+     },
+     {
+      "w": "sky glow",
+      "pos": "noun",
+      "def": "the diffuse light over a town or city visible from a distance at night",
+      "ex": "Sky glow from the city made it impossible to see the Milky Way.",
+      "forms": [
+       "sky glow"
+      ]
+     },
+     {
+      "w": "municipalities",
+      "pos": "noun",
+      "def": "towns or districts that have their own local government",
+      "ex": "Several municipalities joined together to fund the new transport link.",
+      "forms": [
+       "municipalities"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What new rules about lighting has Ross introduced?",
+     "Is it easy to see stars clearly where you live at night?",
+     "Do you think turning off lights to attract tourists is a good idea for a small town?"
+    ],
+    "high": [
+     "What does Davies suggest about the relationship between natural darkness and economic opportunity for rural communities?",
+     "Have you ever visited a place specifically because of its natural environment rather than its buildings or culture?",
+     "Should local residents have to accept restrictions on their own lighting and signage in order to gain a tourism benefit that may not affect them directly?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+     "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you enjoy travelling to small towns or villages, or do you prefer cities?",
+     "Have you ever looked at a sky full of stars? Where were you?",
+     "What kind of things do you usually look for when you choose somewhere to visit?"
+    ],
+    "p2": {
+     "task": "Describe a visit to a small or unusual place that you found interesting",
+     "points": [
+      "What the place was like and what made it special",
+      "When you went and how you got there",
+      "Who you went with"
+     ],
+     "explain": "and explain why the experience stayed in your memory"
+    },
+    "p3": [
+     "Why do you think some tourists prefer quiet, natural destinations over busy tourist attractions?",
+     "How can tourism help small communities that are struggling economically?",
+     "Do you think local residents should have a say in what kind of tourism is allowed in their area?",
+     "Some people argue that any form of tourism eventually damages the natural environment it depends on. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "cancer-blood-test",
+   "order": 88,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "England offers a new blood test for hard-to-find cancers",
+    "high": "NHS launches world-first programme to identify cancers of unknown origin"
+   },
+   "teaser": {
+    "low": "A simple blood test may finally tell doctors where a mystery cancer started.",
+    "high": "England becomes the first country to offer a national blood test for cancers that scans and biopsies cannot locate."
+   },
+   "why": "Whether new medical technology should be rolled out nationally before long-term research is complete.",
+   "exam": "To what extent should health services invest in cutting-edge diagnostics before the full evidence base is established?",
+   "hook": {
+    "low": "Would you want to know exactly what illness you have, even if the news was bad?",
+    "high": "Should patients always be told the full details of a serious diagnosis, even when treatment options are limited?"
+   },
+   "text": {
+    "a2": "Some people get cancer, but doctors cannot find where it started. This is called cancer of unknown primary. It is hard to treat because doctors do not know which medicine to use.\n\nEngland's National Health Service now offers a blood test for about 4,000 of these patients every year. The test looks at tiny pieces of cancer DNA in the blood. These pieces help doctors find where the cancer started, so they can choose the right treatment faster. England is the first country to do this for all patients who need it.",
+    "b1": "When cancer spreads around the body, doctors usually look for where it began. But for some patients, scans and biopsies cannot find the answer. This is called cancer of unknown primary, and it makes treatment very difficult.\n\nEngland's NHS has now introduced a blood test for around 4,000 of these patients each year. The test finds tiny fragments of cancer DNA that float in the blood and uses them like a fingerprint to identify the original cancer. Doctors say this will help them choose the right treatment, or find a suitable clinical trial, much more quickly. Health officials say England is the first country to offer this test as a standard national programme.",
+    "b2": "For some cancer patients, the disease has already spread by the time it is found, yet scans, biopsies and other tests still cannot identify where it began. This condition, known as cancer of unknown primary, accounts for roughly two to five percent of cancers worldwide and is one of the leading causes of cancer death.\n\nEngland's NHS has now introduced a blood test that analyses fragments of tumour DNA circulating in the bloodstream. Like a fingerprint, the patterns in that DNA can point to the tissue where the cancer originally grew. Around 4,000 patients a year will be offered the test, making England the first country to run such a programme nationally. Doctors say the test should help them reach the right treatment or clinical trial faster than before. Researchers add, however, that more work is needed to understand how these cancers begin and how to catch them earlier.",
+    "c1": "Cancer of unknown primary presents one of oncology's sharpest dilemmas: a disease confirmed but its origin undetectable, leaving clinicians unable to select targeted therapy and patients facing a profound uncertainty. The condition is estimated to cause between two and five percent of cancer cases globally and ranks among the top causes of cancer-related death, yet older biopsy techniques have consistently failed to resolve it.\n\nEngland's NHS has now commissioned a national programme offering a genomic liquid biopsy to around 4,000 such patients each year, the first country to do so at scale. The test identifies fragments of circulating tumour DNA shed into the bloodstream and reads their patterns to indicate the tissue of origin, in effect giving clinicians the diagnostic foothold that conventional tests could not provide. Early UK research suggested blood-based testing outperformed tissue testing in identifying these cancers. Supporters argue that pinpointing origin unlocks targeted therapies that are more effective and less damaging than broad, untargeted approaches. Critics note, however, that the evidence base is still developing and that identifying a cancer type does not guarantee a successful treatment exists. Researchers have called for continued investment to understand why these cancers evade early detection in the first place."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cancer",
+      "pos": "noun",
+      "def": "a serious illness where cells in the body grow in a way they should not",
+      "ex": "The doctor told her the blood test had found cancer.",
+      "forms": [
+       "cancer",
+       "cancers"
+      ]
+     },
+     {
+      "w": "biopsy",
+      "pos": "noun",
+      "def": "a small piece of tissue taken from the body so doctors can examine it",
+      "ex": "The surgeon did a biopsy to check whether the cells were dangerous.",
+      "forms": [
+       "biopsy",
+       "biopsies"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "the medical care given to a patient to fight an illness",
+      "ex": "He started treatment two weeks after his diagnosis.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "scan",
+      "pos": "noun",
+      "def": "a medical test that makes pictures of the inside of the body",
+      "ex": "The scan showed a small mass near her lung.",
+      "forms": [
+       "scan",
+       "scans"
+      ]
+     },
+     {
+      "w": "DNA",
+      "pos": "noun",
+      "def": "the chemical inside cells that carries information about how a living thing is built",
+      "ex": "Scientists studied the DNA to identify the type of cancer.",
+      "forms": [
+       "DNA"
+      ]
+     },
+     {
+      "w": "programme",
+      "pos": "noun",
+      "def": "an organised plan or system run by an official body",
+      "ex": "The government launched a programme to test all patients over fifty.",
+      "forms": [
+       "programme"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "genomic",
+      "pos": "adjective",
+      "def": "relating to the complete set of genetic material in an organism",
+      "ex": "The genomic data revealed a rare mutation linked to the tumour.",
+      "forms": [
+       "genomic"
+      ]
+     },
+     {
+      "w": "liquid biopsy",
+      "pos": "noun",
+      "def": "a blood test that looks for cancer material circulating in the bloodstream",
+      "ex": "A liquid biopsy is less invasive than removing tissue surgically.",
+      "forms": [
+       "liquid biopsy"
+      ]
+     },
+     {
+      "w": "circulating",
+      "pos": "adjective",
+      "def": "moving continuously through a system, such as the bloodstream",
+      "ex": "Circulating tumour DNA can be detected even before symptoms appear.",
+      "forms": [
+       "circulating"
+      ]
+     },
+     {
+      "w": "targeted therapy",
+      "pos": "noun",
+      "def": "a treatment designed to attack specific features of a cancer cell",
+      "ex": "Targeted therapy caused fewer side effects than standard chemotherapy.",
+      "forms": [
+       "targeted therapy"
+      ]
+     },
+     {
+      "w": "diagnostic",
+      "pos": "adjective",
+      "def": "relating to the process of identifying a disease or condition",
+      "ex": "The new diagnostic tool gave clearer results than the old scan.",
+      "forms": [
+       "diagnostic"
+      ]
+     },
+     {
+      "w": "oncology",
+      "pos": "noun",
+      "def": "the branch of medicine concerned with the study and treatment of cancer",
+      "ex": "She specialised in oncology after her mother was diagnosed with the disease.",
+      "forms": [
+       "oncology"
+      ]
+     },
+     {
+      "w": "commission",
+      "pos": "verb",
+      "def": "to formally arrange for a service or product to be provided",
+      "ex": "The health authority commissioned an independent review of the programme.",
+      "forms": [
+       "commissioned"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the new blood test help doctors find out?",
+     "Is it easy to get advanced medical tests like this where you live, or do people usually wait a long time?",
+     "Do you think governments should pay for expensive new medical tests for everyone, or only for those who can afford them?"
+    ],
+    "high": [
+     "Why does the article suggest that identifying the origin of a cancer is so important for choosing treatment?",
+     "Have you or someone you know ever had to wait a long time for a medical diagnosis? How did that uncertainty feel?",
+     "Some people argue that limited health budgets should focus on prevention rather than expensive new diagnostics. Do you agree?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+     "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How often do you go for a health check-up? Do you think this is important?",
+     "Have you ever used a new piece of medical technology, such as a health app or wearable device?",
+     "Do you think people in your country pay enough attention to their health before they become ill?"
+    ],
+    "p2": {
+     "task": "Describe a time when medical treatment or a health service made a real difference to someone you know",
+     "points": [
+      "What the health problem or situation was",
+      "When this happened and what treatment or service was involved",
+      "Who the person was and how they were affected"
+     ],
+     "explain": "and explain how the experience changed your view of modern medicine"
+    },
+    "p3": [
+     "Why do you think early detection is so important when it comes to serious illnesses like cancer?",
+     "Do you think governments should offer free health screening programmes to all citizens, regardless of cost?",
+     "How should health authorities decide whether to introduce a new medical test or treatment before all the research on it is finished?",
+     "Some people argue that too much medical testing makes people anxious without necessarily making them healthier. To what extent do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "canary-islands-migrants",
+   "order": 89,
+   "place": "Canary Islands, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 28.1235,
+   "lon": -15.4363,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Women risk their lives to reach Europe by sea",
+    "high": "Desperation drives Gambian women onto a deadly Atlantic crossing"
+   },
+   "teaser": {
+    "low": "Two women nearly died trying to sail from West Africa to Spain.",
+    "high": "Record migrant arrivals at the Canary Islands expose the lethal cost of limited options at home."
+   },
+   "why": "Whether poverty and lack of opportunity at home justifies the risk — and whether Europe is doing enough to help.",
+   "exam": "To what extent should wealthier nations be responsible for addressing the economic conditions that drive irregular migration?",
+   "hook": {
+    "low": "Would you risk your life for a better job somewhere else?",
+    "high": "How far should personal desperation justify taking a risk that could kill you?"
+   },
+   "text": {
+    "a2": "Kaddy Jammeh is 26 years old and lives in The Gambia, in West Africa. She tried to sail to Spain on a small wooden boat with about 200 other people. The boat sank. At least seven people died. Kaddy nearly died too. She woke up later in a hospital.\n\nKaddy works hard every day to support her child, her mother and her younger brothers and sisters. She never went to school because her father died when she was young. She still wants to go to Europe one day, because she says there are very few good jobs at home.",
+    "b1": "Kaddy Jammeh, 26, was on a wooden boat with around 200 people trying to cross the Atlantic Ocean from The Gambia to the Canary Islands, a group of Spanish islands off the coast of West Africa. The boat capsized. At least seven people died and many others went missing. Kaddy lost consciousness in the water and woke up in hospital.\n\nShe supports her child, her mother and her siblings alone through small-scale trading. Without a school education, she has found it very hard to get stable work. Despite everything, she has not given up the idea of trying again. A second woman, referred to as Aminata, had a similar experience. She says that even people with an education struggle to find jobs in The Gambia, and that more than 30 percent of young people there are not working or studying.",
+    "b2": "Kaddy Jammeh, 26, was among around 200 people on a wooden boat that capsized off the Gambian coast on New Year's Eve. She lost consciousness in the water and woke up in a hospital in the capital, Banjul. At least seven people died. The crossing to the Canary Islands — Spanish territory roughly 1,000 miles away — can take up to two weeks and kills around 1,000 people a year, according to the International Organization for Migration.\n\nKaddy supports her child, her mother and her siblings through petty trade, with no formal education and limited prospects at home. A second woman, called Aminata to protect her identity, paid two separate agents a total of over $1,300 to arrange a boat, and was cheated by the first. Both women say that unemployment, family pressure and a lack of opportunities leave them feeling they have little choice. Last week, a record 2,000 migrants arrived at the Canary Islands in a single day, prompting Spain to request extra help from the EU's border agency, Frontex.",
+    "c1": "On New Year's Eve, Kaddy Jammeh was fighting to stay alive in the Atlantic Ocean after the wooden boat carrying around 200 people capsized off the Gambian coast. At least seven people died; many more went missing. Kaddy lost consciousness and woke up in hospital in Banjul. She describes being haunted by the experience — darkness at night still sends her back to the water. Yet despite this, she has not ruled out trying again. The 1,000-mile crossing to the Canary Islands kills roughly 1,000 people a year, according to the International Organization for Migration, and last week a record 2,000 migrants arrived there in a single day, forcing Spain to call on Frontex for additional air patrols.\n\nWhat drives women like Kaddy and Aminata — a second survivor who asked not to be named — is not recklessness but a rational calculation made under severe constraint. Both married young, both divorced, both now support children and ageing parents alone. The Gambia's statistics agency reported in 2025 that 30 percent of people aged 15 to 34 were not in employment, education or training. Tighter controls in Morocco, Mauritania and Libya have pushed departure routes further south, making The Gambia an increasingly common starting point. Aminata paid two agents more than $1,300 and was robbed by the first. The stories these women tell are not about reckless choices; they are about what happens when every other option has already closed."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "capsize",
+      "pos": "verb",
+      "def": "to turn over suddenly in water",
+      "ex": "The boat capsized in the storm and everyone fell into the sea.",
+      "forms": [
+       "capsized"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "verb",
+      "def": "to give money or help to someone so they can live",
+      "ex": "She works hard to support her family.",
+      "forms": [
+       "support",
+       "supports"
+      ]
+     },
+     {
+      "w": "crossing",
+      "pos": "noun",
+      "def": "a journey from one side of the sea to another",
+      "ex": "The crossing from Africa to Spain is very dangerous.",
+      "forms": [
+       "crossing"
+      ]
+     },
+     {
+      "w": "consciousness",
+      "pos": "noun",
+      "def": "the state of being awake and aware",
+      "ex": "He lost consciousness after the accident and woke up in hospital.",
+      "forms": [
+       "consciousness"
+      ]
+     },
+     {
+      "w": "opportunity",
+      "pos": "noun",
+      "def": "a chance to do something",
+      "ex": "She never had the opportunity to go to school.",
+      "forms": [
+       "opportunity",
+       "opportunities"
+      ]
+     },
+     {
+      "w": "agent",
+      "pos": "noun",
+      "def": "a person who arranges something, often for money",
+      "ex": "The agent took her money but never arranged a boat.",
+      "forms": [
+       "agent",
+       "agents"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "irregular",
+      "pos": "adjective",
+      "def": "not following official rules or channels",
+      "ex": "Irregular migration across the Mediterranean has increased sharply.",
+      "forms": [
+       "irregular"
+      ]
+     },
+     {
+      "w": "constraint",
+      "pos": "noun",
+      "def": "a limit that stops you from doing what you want",
+      "ex": "They made the best decision they could under severe constraint.",
+      "forms": [
+       "constraint"
+      ]
+     },
+     {
+      "w": "haunted",
+      "pos": "adjective",
+      "def": "troubled repeatedly by a difficult memory or feeling",
+      "ex": "She is still haunted by what happened on the water.",
+      "forms": [
+       "haunted"
+      ]
+     },
+     {
+      "w": "rational",
+      "pos": "adjective",
+      "def": "based on clear thinking and good reasons, not emotion",
+      "ex": "It was a rational choice given how few options she had.",
+      "forms": [
+       "rational"
+      ]
+     },
+     {
+      "w": "influx",
+      "pos": "noun",
+      "def": "a large number of people or things arriving suddenly",
+      "ex": "The island could not cope with the sudden influx of migrants.",
+      "forms": [
+       "influx"
+      ]
+     },
+     {
+      "w": "patrol",
+      "pos": "noun",
+      "def": "a regular journey around an area to watch for problems",
+      "ex": "The border agency extended its air patrols over the ocean.",
+      "forms": [
+       "patrols"
+      ]
+     },
+     {
+      "w": "prospects",
+      "pos": "noun",
+      "def": "chances of success or improvement in the future",
+      "ex": "Without a qualification, her prospects of finding steady work were poor.",
+      "forms": [
+       "prospects"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened to Kaddy's boat?",
+     "Is it common in your country for people to leave to find work in another country?",
+     "Do you think Kaddy is right to consider trying again?"
+    ],
+    "high": [
+     "What does the story suggest about why tighter controls in North Africa have made the situation more dangerous, not less?",
+     "Have you ever had to make a decision where every option carried a serious risk?",
+     "Who do you think bears the greater responsibility for these deaths — the migrants themselves, the governments they are leaving, or the countries they are trying to reach?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+     "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you have any family members who live in a different city or country from you?",
+     "Have you ever had to make a difficult decision about your future, for example about a job or moving somewhere new?",
+     "Do you think young people in your country have good opportunities for work and education?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to make a very difficult or risky decision",
+     "points": [
+      "what the situation was",
+      "when this happened",
+      "who was involved"
+     ],
+     "explain": "and explain why the decision felt necessary at the time"
+    },
+    "p3": [
+     "Why do you think people are willing to leave their home country even when the journey is very dangerous?",
+     "Do wealthier countries have a responsibility to help people who are trying to escape poverty in other parts of the world?",
+     "Some people say that stricter border controls are the best way to stop dangerous crossings. Others say the focus should be on improving conditions in poorer countries. Which approach do you think is more effective?",
+     "How far do you think economic inequality between countries is the root cause of large-scale migration, and what would need to change to reduce it significantly?"
+    ]
+   }
+  },
+  {
+   "id": "italy-davis-cup",
+   "order": 90,
+   "place": "Bologna, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 44.4949,
+   "lon": 11.3426,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy win the Davis Cup for the fourth year in a row",
+    "high": "Musetti inspires Italy to historic fourth consecutive Davis Cup title"
+   },
+   "teaser": {
+    "low": "Italy beat Spain in the final, even without their best player.",
+    "high": "A player with a poor Davis Cup record delivers the performance of his life on home soil."
+   },
+   "why": "Whether individual belief and momentum matter more than having the best players on paper.",
+   "exam": "To what extent does playing at home give a team a decisive advantage in sport?",
+   "hook": {
+    "low": "Have you ever done something better than you expected under pressure?",
+    "high": "When does belief in yourself matter more than raw talent or experience?"
+   },
+   "text": {
+    "a2": "Italy won the Davis Cup tennis competition for the fourth year in a row. They beat Spain 2-1 in the final in Bologna. Lorenzo Musetti won his singles match and then won the doubles match too with his partner Andrea Vavassori.\n\nItaly's best player, Jannik Sinner, was injured and could not play. Carlos Alcaraz, the world number three, played for Spain. He won his singles match but could not stop Italy in the doubles. After the win, Musetti said he was tired but gave everything for his country.",
+    "b1": "Italy beat Spain 2-1 in the Davis Cup final in Bologna to win the competition for the fourth consecutive year. Lorenzo Musetti was the star of the final. He won his singles match against Rafael Jodar after losing the first set, then partnered Andrea Vavassori to beat Carlos Alcaraz and Marcel Granollers in the doubles.\n\nItaly's top player, Jannik Sinner, missed the whole event through injury, but it did not matter. No nation has won four consecutive Davis Cup titles in the competition's current format. Musetti had a poor Davis Cup record before this week, but he won all five matches he played. After the final, he said that believing in yourself \"can be a superpower.\"",
+    "b2": "Italy claimed a fourth straight Davis Cup title in Bologna, beating Spain 2-1 in the final. Lorenzo Musetti, ranked 27th in the world, was the decisive figure. He fought back from a set down to beat Rafael Jodar in a three-hour singles match, then returned to the court to partner Andrea Vavassori in the doubles, where they beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5.\n\nAlcaraz had levelled the final with a straight-sets win over Flavio Cobolli, and came into the doubles less than 30 minutes later. It was the first time the Davis Cup final had been decided by a doubles match since the current format began in 2019. Italy are now on a 17-match winning streak in the competition and have won the last two titles without injured top player Jannik Sinner. Musetti, who had won only two of his previous seven Davis Cup singles matches, went five for five this week.",
+    "c1": "Italy's fourth consecutive Davis Cup title, secured in Bologna with a 2-1 defeat of Spain, was built on a performance that reframed what Lorenzo Musetti is capable of. Ranked 27th in the world and carrying a poor Davis Cup singles record of two wins from seven matches, Musetti produced arguably the week's defining performance, overcoming Rafael Jodar in a gruelling three-hour singles match before returning to the court to partner Andrea Vavassori in a doubles victory over Carlos Alcaraz and Marcel Granollers that settled the tie 6-2, 7-5.\n\nThe result was particularly striking given what Italy were missing. Jannik Sinner, the nation's leading men's player, was absent through injury for the second successive final, yet Italy extended their winning streak to 17 consecutive ties. Spain, by contrast, had Alcaraz in the kind of form that had brought him successive titles at the Vienna Open, Paris Masters and ATP Finals in recent weeks. That he left Bologna without a Davis Cup winner's medal, despite winning his singles rubber and entering the doubles with momentum, underlines how completely Italy controlled the competition's decisive moments. Alcaraz said the defeat \"hurts a lot,\" acknowledging how close Spain had come. For Musetti, the week appeared to settle something more personal: that a difficult, injury-disrupted year had not diminished him."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "consecutive",
+      "pos": "adjective",
+      "def": "happening one after another without a break",
+      "ex": "They won the championship for the third consecutive year.",
+      "forms": [
+       "consecutive",
+       "consecutive"
+      ]
+     },
+     {
+      "w": "final",
+      "pos": "noun",
+      "def": "the last and most important match in a competition",
+      "ex": "She reached the final of the tournament after weeks of hard work.",
+      "forms": [
+       "final",
+       "final"
+      ]
+     },
+     {
+      "w": "doubles",
+      "pos": "noun",
+      "def": "a tennis match where two players on each side play together",
+      "ex": "They trained hard to prepare for the doubles match.",
+      "forms": [
+       "doubles"
+      ]
+     },
+     {
+      "w": "injury",
+      "pos": "noun",
+      "def": "physical damage to part of the body",
+      "ex": "He missed several matches because of a knee injury.",
+      "forms": [
+       "injury",
+       "injured"
+      ]
+     },
+     {
+      "w": "title",
+      "pos": "noun",
+      "def": "the position of being the winner or champion of a competition",
+      "ex": "The team defended their title successfully.",
+      "forms": [
+       "title",
+       "titles"
+      ]
+     },
+     {
+      "w": "partner",
+      "pos": "noun",
+      "def": "a person who does something together with another person",
+      "ex": "She chose an experienced partner for the doubles.",
+      "forms": [
+       "partner",
+       "partnered"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "decisive",
+      "pos": "adjective",
+      "def": "having the most important effect on a result",
+      "ex": "Her goal in the final minute was decisive.",
+      "forms": [
+       "decisive",
+       "decisive"
+      ]
+     },
+     {
+      "w": "consecutive",
+      "pos": "adjective",
+      "def": "following one after another without interruption",
+      "ex": "The company reported losses for four consecutive quarters.",
+      "forms": [
+       "consecutive"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "the energy or force that keeps something moving forward",
+      "ex": "The team gained momentum after their third straight win.",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "gruelling",
+      "pos": "adjective",
+      "def": "extremely tiring and demanding",
+      "ex": "The gruelling three-set match lasted nearly four hours.",
+      "forms": [
+       "gruelling"
+      ]
+     },
+     {
+      "w": "underline",
+      "pos": "verb",
+      "def": "to show clearly that something is true or important",
+      "ex": "The result underlines how strong their team has become.",
+      "forms": [
+       "underlines"
+      ]
+     },
+     {
+      "w": "reframe",
+      "pos": "verb",
+      "def": "to present or think about something in a new or different way",
+      "ex": "The victory reframed how people saw his abilities.",
+      "forms": [
+       "reframed"
+      ]
+     },
+     {
+      "w": "diminish",
+      "pos": "verb",
+      "def": "to become or make something smaller or less important",
+      "ex": "Losing one match did not diminish his reputation.",
+      "forms": [
+       "diminished"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many Davis Cup titles in a row has Italy now won?",
+     "In your country, is there a sport where one team has dominated for a long time? How do people feel about it?",
+     "Musetti said believing in yourself \"can be a superpower.\" Do you agree, or do you think results depend more on skill and preparation?"
+    ],
+    "high": [
+     "What does Italy's ability to win without Jannik Sinner suggest about the strength of their team as a whole?",
+     "Have you ever watched or taken part in a competition where the atmosphere of the crowd seemed to change the outcome? What happened?",
+     "Alcaraz was arguably the best player on the court but still ended up on the losing side. What does this tell us about the nature of team competition?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Musetti leads Italy to fourth straight Davis Cup",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
+     "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "turkey-cyprus-problem",
+   "order": 91,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Turkey and the EU disagree over Cyprus",
+    "high": "Cyprus dispute remains the sticking point in EU–Turkey relations"
+   },
+   "teaser": {
+    "low": "The EU says Turkey must help solve the Cyprus problem before relations can improve.",
+    "high": "Brussels insists Cyprus progress is inseparable from any upgrade to EU–Turkey ties."
+   },
+   "why": "Turkey wants better trade and economic deals with the EU but refuses to link that to the Cyprus dispute — the EU says the two cannot be separated.",
+   "exam": "To what extent should unresolved territorial disputes influence a country's economic and diplomatic relationships with regional blocs?",
+   "hook": {
+    "low": "Should a country get trade deals even if it ignores a big political problem?",
+    "high": "Is it fair for the EU to make trade benefits conditional on progress in a separate political dispute?"
+   },
+   "text": {
+    "a2": "Cyprus has been divided since 1974. The northern part is controlled by Turkey, and the southern part is a member of the EU. For many years, the two sides have not been able to agree on a solution.\n\nTurkey wants a better trade deal with the EU. But the EU says Turkey must first help find a solution to the Cyprus problem. Turkey disagrees. It says the two things should not be connected. The EU's representative met Turkey's foreign minister to discuss both issues. After the meeting, the EU made its position clear: there can be no progress on trade without progress on Cyprus.",
+    "b1": "Cyprus has been divided since 1974, when Turkey sent troops to the north of the island. The southern part later joined the EU, but the two communities have never reunified. Attempts to reach a settlement collapsed in 2017.\n\nTurkey wants closer economic ties with the EU, including an upgraded customs agreement and inclusion in a new \"Made in EU\" scheme. The EU says progress on these issues depends on progress toward solving the Cyprus dispute. Turkey's foreign minister argued that the two should not be linked. However, after a meeting between the EU's special representative and Turkey's foreign minister, the EU's position was firm: Cyprus and Turkey's EU ambitions cannot be separated.",
+    "b2": "Cyprus has been divided since 1974 and reunification talks collapsed in Switzerland in 2017, leaving the dispute unresolved. The northern part of the island, where Turkey maintains a military presence, is not recognised internationally as an independent state except by Turkey itself.\n\nTurkey has two main goals in its relationship with the EU: an upgraded customs agreement and a place in the planned \"Made in EU\" scheme, which would benefit its exporters. Brussels has made clear that progress on these goals is tied to meaningful steps toward resolving the Cyprus dispute. Turkey's foreign minister pushed back strongly, saying it would be \"misguided\" to hold EU–Turkey relations hostage to Cyprus. The EU's position, restated after a meeting in Ankara, was that the two cannot be treated separately. Cyprus's president welcomed this, describing the EU's engagement as essential — though he insisted any new talks must resume from the point where negotiations broke down in 2017, not from the beginning.",
+    "c1": "The Cyprus dispute has shaped EU–Turkey relations for decades, and a recent meeting in Ankara between the EU's special representative Raffaele Fitto and Turkish Foreign Minister Hakan Fidan has brought those tensions back to the surface. Turkey has two pressing economic ambitions: an upgraded customs agreement with the EU, and inclusion in the bloc's planned \"Made in EU\" scheme. Under the current arrangement, Turkey's customs union membership is asymmetric — when the EU signs a trade deal with a third country, that country can still tariff Turkish exports, while Turkey cannot tariff its imports. The proposed upgrade would address this imbalance.\n\nThe EU has signalled that both ambitions depend on movement toward a Cyprus settlement. Turkey rejects this link entirely, with its foreign minister calling it \"misguided\". Cyprus's president, Nikos Christodoulides, welcomed the EU's firm stance while adding a condition of his own: any resumed talks must restart from the 2017 Crans-Montana framework, not from zero. This matters because Turkey and the Turkish Cypriot leadership have since shifted toward advocating a two-state solution, which contradicts the UN-backed model of a bizonal, bicommunal federation. The gap between these positions is wide. What the Ankara meeting revealed is not a breakthrough, but a renewed attempt by Brussels to use economic leverage to bring Turkey back to the table — and Turkey's continued resistance to that pressure."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "divided",
+      "pos": "adjective",
+      "def": "separated into two parts that do not agree",
+      "ex": "The city was divided into two zones after the war.",
+      "forms": [
+       "divided"
+      ]
+     },
+     {
+      "w": "solution",
+      "pos": "noun",
+      "def": "a way to end a problem or disagreement",
+      "ex": "The two countries are still looking for a solution.",
+      "forms": [
+       "solution"
+      ]
+     },
+     {
+      "w": "connected",
+      "pos": "adjective",
+      "def": "linked so that one affects the other",
+      "ex": "The two issues are closely connected.",
+      "forms": [
+       "connected"
+      ]
+     },
+     {
+      "w": "trade deal",
+      "pos": "noun phrase",
+      "def": "an agreement between countries about buying and selling goods",
+      "ex": "The new trade deal helped both economies.",
+      "forms": [
+       "trade deal"
+      ]
+     },
+     {
+      "w": "position",
+      "pos": "noun",
+      "def": "a person's or group's official view on something",
+      "ex": "The government made its position clear at the meeting.",
+      "forms": [
+       "position"
+      ]
+     },
+     {
+      "w": "representative",
+      "pos": "noun",
+      "def": "a person who speaks or acts officially for a group",
+      "ex": "The EU sent a representative to the talks.",
+      "forms": [
+       "representative"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "asymmetric",
+      "pos": "adjective",
+      "def": "unequal, with one side having more advantage than the other",
+      "ex": "The agreement was asymmetric — one country gained far more than the other.",
+      "forms": [
+       "asymmetric"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power to influence someone, often through something they want",
+      "ex": "The EU used its trade offers as leverage in the talks.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "framework",
+      "pos": "noun",
+      "def": "an agreed set of rules or principles that guides a process",
+      "ex": "The two sides had accepted the same framework before talks collapsed.",
+      "forms": [
+       "framework"
+      ]
+     },
+     {
+      "w": "settlement",
+      "pos": "noun",
+      "def": "a formal agreement that ends a long dispute",
+      "ex": "A settlement has been out of reach for more than fifty years.",
+      "forms": [
+       "settlement"
+      ]
+     },
+     {
+      "w": "resumption",
+      "pos": "noun",
+      "def": "the act of starting something again after it has stopped",
+      "ex": "Both sides called for a resumption of negotiations.",
+      "forms": [
+       "resumption"
+      ]
+     },
+     {
+      "w": "diverge",
+      "pos": "verb",
+      "def": "to move apart or differ significantly from something else",
+      "ex": "The two countries' proposals diverge on the question of sovereignty.",
+      "forms": [
+       "diverges",
+       "diverged"
+      ]
+     },
+     {
+      "w": "stipulation",
+      "pos": "noun",
+      "def": "a specific condition that must be met as part of an agreement",
+      "ex": "The plan included a stipulation that member states must follow.",
+      "forms": [
+       "stipulation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why does the EU say Turkey cannot have better trade deals right now?",
+     "Is your country's relationship with its neighbours ever linked to old political problems?",
+     "Do you think it is fair to connect trade and politics in this way?"
+    ],
+    "high": [
+     "What does Christodoulides mean when he insists talks must resume from the 2017 framework rather than starting fresh?",
+     "Has your country ever been in a situation where it wanted something from a partner but faced political conditions first?",
+     "To what extent does economic self-interest drive diplomatic decisions more than questions of justice or history?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Christodoulides: EU ‘clear’ that Turkey ties are linked to Cyprus problem",
+     "url": "https://cyprus-mail.com/2026/11/24/christodoulides-eu-clear-that-turkey-ties-are-linked-to-cyprus-problem",
+     "date": "2026-11-24"
+    },
+    {
+     "outlet": "Pagenews",
+     "headline": "Cyprus at Heart of EU–Turkey Talks:Brussels Presses Ankara Fitto Meets Fidan Christodoulides Draws a Red Line",
+     "url": "https://www.pagenews.gr/2026/11/20/english-edition/cyprus-at-heart-of-eu-turkey-talksbrussels-presses-ankara-fitto-meets-fidan-christodoulides-draws-a-red-line/",
+     "date": "2026-11-20"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about your country's relationships with other countries?",
+     "Have you ever visited a place that had a complicated history or political background?",
+     "Do you think it is important for young people to learn about international politics at school?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a disagreement or difficulty reaching an agreement with someone",
+     "points": [
+      "what the disagreement was about",
+      "when and where it happened",
+      "who was involved"
+     ],
+     "explain": "and explain how you felt about the situation and whether it was eventually resolved"
+    },
+    "p3": [
+     "Why do you think it is sometimes difficult for countries to resolve long-running disputes?",
+     "How important is it for trade and political relationships between countries to be treated as separate issues?",
+     "In your opinion, what role should international organisations play when two countries cannot agree?",
+     "Some people argue that economic pressure is the most effective way to push countries toward political compromise. Do you agree, and what are the risks of this approach?"
+    ]
+   }
+  },
+  {
+   "id": "energy-defence-link",
+   "order": 92,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "3 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "The EU tells Turkey to stop blocking a sea electricity cable",
+    "high": "Brussels warns Ankara over airspace breaches, Libya pact and energy obstruction"
+   },
+   "teaser": {
+    "low": "The EU says Turkey is causing trouble in the sea around Greece and Cyprus.",
+    "high": "A new EU report catalogues Turkish provocations from airspace violations to sabotaging a cross-Mediterranean power cable."
+   },
+   "why": "How much pressure can the EU put on a country that is still officially a candidate member — and does diplomacy actually work?",
+   "exam": "To what extent should international organisations like the EU use economic or legal pressure, rather than diplomacy, to resolve disputes between neighbouring states?",
+   "hook": {
+    "low": "Should countries always solve disagreements by talking, not fighting?",
+    "high": "When a neighbour repeatedly ignores the rules, at what point does diplomacy become a waste of time?"
+   },
+   "text": {
+    "a2": "The European Union has warned Turkey about its actions near Greece and Cyprus. A new EU report says Turkish military planes have flown over Greek islands without permission. It also says Turkey is blocking work on an underwater electricity cable between Greece and Cyprus.\n\nThe EU wants Turkey to follow international law and stop making threats. Turkey does not recognise Cyprus as a country and wants to keep the island divided. The EU says this must change and that all disputes should be resolved peacefully, possibly in an international court.",
+    "b1": "The European Commission has published a report warning Turkey about several serious problems in the Eastern Mediterranean. Turkish military planes have been flying over Greek islands without permission, including over islands where people live. Turkey is also blocking survey ships working on a planned underwater electricity cable between Greece and Cyprus, which is an official EU energy project.\n\nThe report also criticises a 2019 agreement between Turkey and Libya that redraws sea borders in the Mediterranean. The EU says this deal breaks international law and cannot have legal consequences for other countries. On Cyprus, Turkey still refuses to recognise the government in Nicosia and continues to support dividing the island into two separate states, which goes against United Nations resolutions.",
+    "b2": "The European Commission has issued a detailed warning to Turkey over its conduct in the Aegean and Eastern Mediterranean. While the report acknowledges some improvement in Greek-Turkish relations since 2023, it identifies a clear deterioration in key areas. Turkish military aircraft have resumed unauthorised flights over Greek islands, including inhabited ones, with incidents recorded as recently as September 2026. Turkey is also obstructing survey work connected to the Great Sea Interconnector, a planned subsea electricity cable between Greece and Cyprus that holds official EU status.\n\nThe Commission reiterates its rejection of the 2019 Turkish-Libyan maritime agreement, which was formally ratified by Libya in October 2026. Brussels argues that the deal conflicts with international law and cannot bind third-party states. On Cyprus, Turkey maintains its refusal to recognise the Republic of Cyprus and signed a further agreement in July 2026 with the unrecognised administration in the north over a subsea gas pipeline. The Commission insists that any settlement must come through the United Nations and calls on Turkey to reverse unilateral steps taken in the coastal town of Varosha.",
+    "c1": "The European Commission's latest enlargement report on Turkey presents a picture of managed tension rather than genuine progress. Diplomatic contacts between Athens and Ankara have continued, and no unauthorised drilling has occurred during the review period — but these restraints sit alongside a resumption of military overflights above Greek islands, ongoing obstruction of the Great Sea Interconnector survey, and a July 2026 pipeline agreement signed between Turkey and the unrecognised administration in northern Cyprus. The Commission is careful to credit the two sides for high-level meetings and confidence-building measures, yet it is equally clear that none of this has resolved the structural disputes.\n\nWhat gives the report particular weight is its treatment of Turkey's so-called casus belli — the 1995 parliamentary resolution threatening war if Greece extends its territorial waters to twelve nautical miles, a right explicitly provided under international maritime law. The Commission names this directly as an obstacle to normal relations. It also takes aim at the inclusion of the \"Blue Homeland\" territorial doctrine in Turkish school textbooks, suggesting that the maximalist claims are being embedded in public culture rather than quietly shelved. Brussels stops short of punitive measures but pointedly raises the International Court of Justice as an available path, a signal that patience with Ankara's pattern of selective engagement has its limits."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cable",
+      "pos": "noun",
+      "def": "a thick wire or pipe that carries electricity or signals under the ground or sea",
+      "ex": "Workers laid a cable along the seabed to carry electricity to the island.",
+      "forms": [
+       "cable"
+      ]
+     },
+     {
+      "w": "blocked",
+      "pos": "verb",
+      "def": "stopped something from moving forward or being completed",
+      "ex": "The road was blocked by a fallen tree.",
+      "forms": [
+       "blocking"
+      ]
+     },
+     {
+      "w": "permit",
+      "pos": "noun",
+      "def": "official written permission to do something",
+      "ex": "You need a permit to build a new wall.",
+      "forms": [
+       "permission",
+       "without permission"
+      ]
+     },
+     {
+      "w": "dispute",
+      "pos": "noun",
+      "def": "a serious disagreement, especially one that lasts a long time",
+      "ex": "The two countries have a dispute over where their sea border lies.",
+      "forms": [
+       "disputes"
+      ]
+     },
+     {
+      "w": "recognise",
+      "pos": "verb",
+      "def": "to officially accept that something or someone has a legal status",
+      "ex": "Not all countries recognise the new government.",
+      "forms": [
+       "recognise",
+       "recognised"
+      ]
+     },
+     {
+      "w": "resolution",
+      "pos": "noun",
+      "def": "an official decision made by a large group, such as the United Nations",
+      "ex": "The Security Council passed a resolution calling for a ceasefire.",
+      "forms": [
+       "resolutions"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "obstruct",
+      "pos": "verb",
+      "def": "to deliberately get in the way of something to stop it happening",
+      "ex": "The company was accused of obstructing the investigation.",
+      "forms": [
+       "obstructing",
+       "obstruction"
+      ]
+     },
+     {
+      "w": "ratify",
+      "pos": "verb",
+      "def": "to sign or vote to make an agreement officially valid",
+      "ex": "Parliament voted to ratify the trade deal.",
+      "forms": [
+       "ratified"
+      ]
+     },
+     {
+      "w": "unilateral",
+      "pos": "adjective",
+      "def": "done by one side only, without agreement from the other",
+      "ex": "The decision to close the border was unilateral.",
+      "forms": [
+       "unilateral",
+       "unilaterally"
+      ]
+     },
+     {
+      "w": "maximalist",
+      "pos": "adjective",
+      "def": "demanding the most extreme version of something, leaving no room for compromise",
+      "ex": "Their maximalist position made negotiation almost impossible.",
+      "forms": [
+       "maximalist"
+      ]
+     },
+     {
+      "w": "doctrine",
+      "pos": "noun",
+      "def": "a set of beliefs or principles that guide the policy of a government or organisation",
+      "ex": "The military published a new defence doctrine last year.",
+      "forms": [
+       "doctrine"
+      ]
+     },
+     {
+      "w": "rapprochement",
+      "pos": "noun",
+      "def": "a move towards friendlier relations after a period of tension",
+      "ex": "The summit was seen as the start of a rapprochement between the two rivals.",
+      "forms": [
+       "rapprochement"
+      ]
+     },
+     {
+      "w": "punitive",
+      "pos": "adjective",
+      "def": "intended as a punishment or to cause serious harm to the other side",
+      "ex": "The EU threatened punitive tariffs if the talks failed.",
+      "forms": [
+       "punitive"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the Great Sea Interconnector, and why is Turkey causing problems for it?",
+     "Is there a country near yours that your government has a long-running disagreement with? What is it about?",
+     "Do you think countries should have to go to an international court when they cannot agree on sea borders?"
+    ],
+    "high": [
+     "The report notes both diplomatic progress and a \"deterioration in several areas\" at the same time. What does that contradiction suggest about the real state of Greek-Turkish relations?",
+     "Has your country ever been in a dispute with a neighbour over borders or resources? How was it handled, and do you think that approach was the right one?",
+     "Is naming a problem in an official report — without imposing any penalty — a meaningful act of pressure, or is it largely symbolic?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Protothema",
+     "headline": "EU warns Turkey over Aegean threats, Libya deal and Cyprus cable",
+     "url": "https://en.protothema.gr/2026/11/04/eu-warns-turkey-over-aegean-threats-libya-deal-and-cyprus-cable/",
+     "date": "2026-11-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow news about international politics, or do you find it boring?",
+     "Have you ever had a disagreement with a neighbour or someone nearby that was difficult to solve?",
+     "Do you think it is important for countries to cooperate with each other? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a disagreement or conflict with someone that took a long time to resolve",
+     "points": [
+      "what the disagreement was about",
+      "when and where it happened",
+      "who was involved"
+     ],
+     "explain": "and explain how you eventually dealt with it, or why it was so hard to solve"
+    },
+    "p3": [
+     "Why do you think some disputes between countries go on for many years without being resolved?",
+     "How useful do you think international organisations are when two countries cannot agree on something?",
+     "Some people say that powerful countries always get their way in international negotiations. Do you agree?",
+     "To what extent should a country be willing to give up some of its own interests in order to maintain good relations with its neighbours?"
+    ]
+   }
+  },
+  {
+   "id": "bank-ceo-growth-reforms",
+   "order": 93,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Bank boss says Cyprus must keep improving",
+    "high": "Bank of Cyprus chief warns against complacency as growth continues"
+   },
+   "teaser": {
+    "low": "The head of Cyprus's biggest bank says the good times will not last without real changes.",
+    "high": "A decade after its banking crisis, Cyprus is thriving — but its top banker says the hard work is just beginning."
+   },
+   "why": "Whether a country should use good economic times to push through difficult reforms, or whether stability matters more than change.",
+   "exam": "To what extent should governments and business leaders prioritise long-term structural reform over short-term economic confidence?",
+   "hook": {
+    "low": "Does your country ever feel too comfortable with its own success?",
+    "high": "When a country is doing well economically, is that the best or the worst time to push for difficult reforms?"
+   },
+   "text": {
+    "a2": "The head of Cyprus's biggest bank, Panicos Nicolaou, gave a speech in Nicosia on Tuesday. He said Cyprus has recovered well from a serious financial crisis, but warned that the country should not feel too comfortable. He said more work is still needed.\n\nNicolaou said Cyprus needs better roads, more energy, and simpler rules for hiring workers from other countries. He also said the country should try to grow its population to 1.5 million people. He believes a bigger population would help the economy grow even more.",
+    "b1": "The chief executive of the Bank of Cyprus, Panicos Nicolaou, used a business summit in Nicosia to warn that the country's recent economic success could not be taken for granted. He said Cyprus had achieved a great deal over the past decade, recovering from a severe banking crisis, reducing bad loans, and rebuilding confidence among international investors. However, he argued that past success was no guarantee of future results.\n\nNicolaou said Cyprus needed to attract and keep international companies and skilled workers, and he set out a target of growing the population to 1.5 million. He called for improvements in energy supply, water, schools, and transport, as well as faster court processes and simpler rules for hiring people from abroad. He also reminded businesses that the responsibility for the country's future did not lie with the government alone.",
+    "b2": "Speaking at the tenth Bank of Cyprus Business Leaders' Summit in Nicosia, chief executive Panicos Nicolaou warned that Cyprus risked becoming complacent after a decade of strong economic recovery. He reflected on how far the country had come since the banking crisis — a period when it had been extremely difficult to attract investors and confidence in the economy had collapsed. The bank itself had been transformed, moving from large volumes of non-performing loans to annual profits of around €500 million and a capital position described as among the strongest in Europe.\n\nDespite those achievements, Nicolaou argued that the next decade would demand more, not less, effort. He called for structural reforms across several areas: a more reliable energy supply, better infrastructure, a faster judicial system, and streamlined processes for recruiting international talent. He proposed a population target of 1.5 million, arguing this would require and reinforce broader economic growth. His central message was that the conditions which had attracted international businesses and workers to Cyprus could easily be reversed if the country failed to maintain a stable, competitive and predictable environment. He emphasised that this responsibility belonged to business leaders and the state equally.",
+    "c1": "At the tenth Bank of Cyprus Business Leaders' Summit, chief executive Panicos Nicolaou delivered what amounted to a warning dressed as a celebration. Acknowledging the remarkable distance Cyprus had travelled since its 2013 banking crisis — when persuading investors to commit capital to the country had been, in his words, an exercise in rebuilding trust from almost nothing — he argued that the figures now telling a story of recovery concealed a more uncomfortable truth. Profit of around €500 million annually, a sharply reduced stock of non-performing loans, restored credit ratings and successive capital upgrades had all been won through \"difficult decisions, consistency and the efforts of thousands of people,\" he said. That foundation, however, was not self-sustaining.\n\nNicolaou's argument was structural in nature. He contended that Cyprus had benefited from a wave of internationally mobile businesses and workers who had chosen the island partly because conditions were favourable — and who could leave just as readily if those conditions deteriorated. To retain them, he said, the country needed to resolve longstanding weaknesses: an overstretched judicial system, an inadequate energy infrastructure, insufficient housing and schooling capacity, and bureaucratic barriers to hiring talent from abroad. His proposed population target of 1.5 million was not presented as an end in itself, but as a measure of the ambition and investment the country would need to sustain its trajectory. The underlying message was pointed: a country that stops reforming because it is doing well is a country that has already begun to fall behind."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "recover",
+      "pos": "verb",
+      "def": "to return to a good condition after a difficult time",
+      "ex": "Cyprus has recovered well from its banking crisis.",
+      "forms": [
+       "recovered",
+       "recovery"
+      ]
+     },
+     {
+      "w": "crisis",
+      "pos": "noun",
+      "def": "a time of serious danger or difficulty",
+      "ex": "The 2013 banking crisis caused huge problems for the country.",
+      "forms": [
+       "crisis"
+      ]
+     },
+     {
+      "w": "attract",
+      "pos": "verb",
+      "def": "to bring people or businesses to a place",
+      "ex": "The government wants to attract more international companies.",
+      "forms": [
+       "attract",
+       "attracted",
+       "attracting"
+      ]
+     },
+     {
+      "w": "reform",
+      "pos": "noun",
+      "def": "a change made to improve a system",
+      "ex": "The bank boss called for reform of the courts.",
+      "forms": [
+       "reform",
+       "reforms"
+      ]
+     },
+     {
+      "w": "confidence",
+      "pos": "noun",
+      "def": "the feeling that you can trust something or someone",
+      "ex": "Investors lost confidence in Cyprus during the crisis.",
+      "forms": [
+       "confidence"
+      ]
+     },
+     {
+      "w": "competitive",
+      "pos": "adjective",
+      "def": "able to do as well as or better than others",
+      "ex": "Cyprus must stay competitive to keep international businesses.",
+      "forms": [
+       "competitive"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "complacency",
+      "pos": "noun",
+      "def": "a dangerous feeling of satisfaction that stops you from improving",
+      "ex": "Success can lead to complacency if people stop pushing for change.",
+      "forms": [
+       "complacency",
+       "complacent"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is built or organised",
+      "ex": "The country needs to fix structural weaknesses, not just surface problems.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "non-performing loans",
+      "pos": "noun phrase",
+      "def": "loans that borrowers are not repaying as agreed",
+      "ex": "Reducing non-performing loans was central to the bank's recovery.",
+      "forms": [
+       "non-performing loans"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going at the same level over time",
+      "ex": "Good infrastructure is needed to sustain economic growth.",
+      "forms": [
+       "sustain",
+       "sustainable",
+       "sustaining"
+      ]
+     },
+     {
+      "w": "trajectory",
+      "pos": "noun",
+      "def": "the direction something is moving in over time",
+      "ex": "Cyprus must invest now to maintain its current trajectory.",
+      "forms": [
+       "trajectory"
+      ]
+     },
+     {
+      "w": "capital position",
+      "pos": "noun phrase",
+      "def": "the amount of financial reserves a bank holds as a safety buffer",
+      "ex": "The bank's capital position is now among the strongest in Europe.",
+      "forms": [
+       "capital position"
+      ]
+     },
+     {
+      "w": "predictable",
+      "pos": "adjective",
+      "def": "behaving in a consistent way that people can rely on",
+      "ex": "Investors need a stable and predictable business environment.",
+      "forms": [
+       "predictable",
+       "predictability"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What specific improvements did Nicolaou say Cyprus needed to make?",
+     "Does the leader of a big bank in your country ever speak publicly about national policy? Do people listen?",
+     "Do you think businesses have a responsibility to help a country improve, or is that the government's job?"
+    ],
+    "high": [
+     "Nicolaou said the figures told \"only part of the story\" — what did he mean, and why might he have felt it was important to say that?",
+     "Has your country ever gone through a period of economic recovery? Did leaders use that moment to push for further reform, or did people feel it was time to relax?",
+     "Is it realistic to expect business leaders to prioritise long-term national goals when their shareholders expect short-term profits?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Bank of Cyprus CEO calls for reforms and long-term vision to sustain growth",
+     "url": "https://cyprus-mail.com/2026/11/30/bank-of-cyprus-ceo-calls-for-reforms-and-long-term-vision-to-sustain-growth",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you prefer to save money or spend it? Why?",
+     "Have you ever had to be careful with money during a difficult time in your life?",
+     "Do you think young people today are good at managing their finances?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a difficult financial decision",
+     "points": [
+      "what the decision was",
+      "when you had to make it",
+      "who, if anyone, helped you decide"
+     ],
+     "explain": "and explain why it felt difficult at the time"
+    },
+    "p3": [
+     "Do you think people tend to spend more freely when the economy is doing well? Why?",
+     "Should governments use periods of economic growth to make big changes, even if those changes are unpopular?",
+     "How much responsibility do individuals have for a country's economic health, compared to its leaders?",
+     "Some people argue that chasing economic growth always comes at a cost to society or the environment. To what extent do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "drug-seizure-organised-crime",
+   "order": 94,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus police seize over a tonne of drugs and freeze millions in assets",
+    "high": "Cyprus organised crime unit posts record asset freezes in first year of operation"
+   },
+   "teaser": {
+    "low": "A new police unit in Cyprus has made big drug seizures and frozen a lot of money this year.",
+    "high": "Cyprus's new organised crime directorate has frozen more assets in one year than in any year since 2020."
+   },
+   "why": "Whether targeting criminal finances is more effective than simply arresting people and seizing drugs.",
+   "exam": "To what extent should law enforcement focus on disrupting criminal finances rather than making arrests?",
+   "hook": {
+    "low": "Do you think police in your country are winning the fight against drug crime?",
+    "high": "Is seizing criminal assets a more powerful tool than imprisonment when tackling organised crime?"
+   },
+   "text": {
+    "a2": "Cyprus police have seized more than 1.1 tonnes of drugs in 2026. They also froze over €1.2 million belonging to criminal groups. Three people were arrested in one city, including a police officer.\n\nA new police unit started work this year to fight organised crime. It does not only try to arrest people. It also tries to cut off the money that criminal groups use to grow and survive.",
+    "b1": "Cyprus police seized more than 1.1 tonnes of drugs in 2026 and froze assets worth over €1.2 million. Three people were arrested in Limassol, one of them a serving police officer. The value of assets frozen this year is the highest since 2020.\n\nThe results come from a new organised crime directorate that became active in 2026. As well as making arrests, the unit traces the money behind criminal networks to stop them expanding. One large operation led to 26 arrests, while a second operation used intelligence to prevent a serious crime before it happened.",
+    "b2": "Cyprus police seized more than 1.1 tonnes of drugs in 2026 and froze assets worth over €1.2 million, with a further €330,000 confiscated outright. The value of frozen assets rose by 122 per cent compared with the whole of 2025 and is the highest recorded since 2020. Three people were arrested in Limassol during money-laundering investigations, including a serving police officer.\n\nThe figures reflect the first year of work by a new organised crime directorate, announced by President Nikos Christodoulides as part of a wider plan to strengthen state institutions. The unit's strategy goes beyond arrests and drug seizures: it targets the financial networks that allow criminal organisations to sustain themselves. One operation, Plegma, led to 26 arrests and the freezing of roughly €500,000. The directorate is also building closer ties with law enforcement agencies in other countries.",
+    "c1": "Cyprus police seized more than 1.1 tonnes of drugs in 2026 and froze assets worth over €1.2 million, with a further €330,000 formally confiscated. The value of frozen assets rose by 122 per cent on the previous year and represents roughly 43 per cent of everything frozen over the past six years — the highest annual figure since 2020. Three arrests in Limassol, one involving a serving police officer, came from operations targeting suspected money laundering.\n\nThe figures mark the first operational year of a new organised crime directorate launched under President Nikos Christodoulides as part of a broader government programme to reform and modernise the police. What distinguishes the unit's approach is its emphasis on financial disruption rather than arrests alone: by tracing the funding structures of criminal networks, the directorate aims to remove the resources that allow those networks to survive and expand. Operation Plegma produced 26 arrests and the freezing of around €500,000; a separate operation, Aigis, used advance intelligence to prevent a serious offence. The inclusion of an active officer among those arrested raises harder questions about institutional integrity — a problem no amount of reorganisation can resolve without sustained internal scrutiny."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "seize",
+      "pos": "verb",
+      "def": "to take something by force or legal authority",
+      "ex": "Police seized a large amount of cash from the suspect.",
+      "forms": [
+       "seized"
+      ]
+     },
+     {
+      "w": "asset",
+      "pos": "noun",
+      "def": "money or property that belongs to a person or organisation",
+      "ex": "The court ordered the company's assets to be frozen.",
+      "forms": [
+       "assets"
+      ]
+     },
+     {
+      "w": "freeze",
+      "pos": "verb",
+      "def": "to legally stop someone from using their money or property",
+      "ex": "Authorities froze his bank accounts during the investigation.",
+      "forms": [
+       "froze",
+       "frozen"
+      ]
+     },
+     {
+      "w": "arrest",
+      "pos": "noun/verb",
+      "def": "when police take someone to the station because they may have broken the law",
+      "ex": "Three people were arrested after the raid.",
+      "forms": [
+       "arrested",
+       "arrests"
+      ]
+     },
+     {
+      "w": "operation",
+      "pos": "noun",
+      "def": "a planned activity carried out by police or the military",
+      "ex": "The operation lasted three days and involved 50 officers.",
+      "forms": [
+       "operation",
+       "operations"
+      ]
+     },
+     {
+      "w": "criminal",
+      "pos": "noun/adjective",
+      "def": "a person who has broken the law, or relating to crime",
+      "ex": "The group was a well-organised criminal network.",
+      "forms": [
+       "criminal",
+       "criminals"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "directorate",
+      "pos": "noun",
+      "def": "a department responsible for directing a particular area of government work",
+      "ex": "The new directorate was given powers to investigate financial crime.",
+      "forms": [
+       "directorate"
+      ]
+     },
+     {
+      "w": "confiscate",
+      "pos": "verb",
+      "def": "to officially take away property because it was connected to illegal activity",
+      "ex": "Police confiscated the vehicles found at the scene.",
+      "forms": [
+       "confiscated"
+      ]
+     },
+     {
+      "w": "money laundering",
+      "pos": "noun phrase",
+      "def": "the process of hiding where illegally obtained money came from",
+      "ex": "He was charged with money laundering after the accounts were examined.",
+      "forms": [
+       "money laundering",
+       "money-laundering"
+      ]
+     },
+     {
+      "w": "intelligence",
+      "pos": "noun",
+      "def": "secret information gathered to help prevent or solve crime",
+      "ex": "Acting on intelligence, officers arrived before the crime took place.",
+      "forms": [
+       "intelligence"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going over a period of time",
+      "ex": "Without outside funding, the network could not sustain its activities.",
+      "forms": [
+       "sustain",
+       "sustaining"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the quality of being honest and having strong moral principles in a role",
+      "ex": "The officer's arrest raised serious questions about institutional integrity.",
+      "forms": [
+       "integrity"
+      ]
+     },
+     {
+      "w": "scrutiny",
+      "pos": "noun",
+      "def": "careful and critical examination of something",
+      "ex": "The department came under scrutiny after several complaints were filed.",
+      "forms": [
+       "scrutiny"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How much did the value of frozen assets rise compared with 2025?",
+     "Is it common in your country for police officers to be arrested for crimes? How does that make people feel about the police?",
+     "Do you think cutting off criminals' money is more important than arresting them? Why?"
+    ],
+    "high": [
+     "What does the fact that a serving police officer was arrested suggest about the challenges the directorate faces?",
+     "Has your country ever had a major scandal involving corrupt police or officials? Did it change how people trust institutions?",
+     "Do you think international cooperation between police forces is effective, or do national interests get in the way?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "More than 1.1 tonnes of drugs seized as Cyprus steps up fight against organised crime",
+     "url": "https://cyprus-mail.com/2026/11/30/more-than-1-1-tonnes-of-drugs-seized-as-cyprus-steps-up-fight-against-organised-crime",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Have you ever watched a TV series or film about police or crime? Did you enjoy it?",
+     "Do you think your neighbourhood is a safe place to live? Why?",
+     "Have you ever seen a police officer doing their job in public? What were they doing?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something surprising about how crime or dishonesty can affect ordinary people",
+     "points": [
+      "what you learned",
+      "when and where you found out about it",
+      "who told you or how you discovered it"
+     ],
+     "explain": "and explain why it surprised you or changed the way you thought about the issue"
+    },
+    "p3": [
+     "Why do you think some people choose to get involved in organised crime?",
+     "Do you think it is more effective for police to take away criminals' money than simply to put them in prison? Why?",
+     "How important is it for police forces in different countries to share information and work together?",
+     "Some people argue that as long as there is demand for illegal goods, organised crime will always exist. How far do you agree with this view?"
+    ]
+   }
   }
  ],
  "follow": [
