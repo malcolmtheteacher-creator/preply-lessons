@@ -7768,7 +7768,7 @@ window.NEWS = {
   },
   {
    "id": "italy-fiji-rugby",
-   "order": 40,
+   "order": 39,
    "place": "London, United Kingdom",
    "country": "Italy",
    "region": "europe",
@@ -7967,7 +7967,7 @@ window.NEWS = {
   },
   {
    "id": "virginia-civil-liberties",
-   "order": 41,
+   "order": 40,
    "place": "Richmond, Virginia, USA",
    "country": "USA",
    "region": "northam",
@@ -8175,7 +8175,7 @@ window.NEWS = {
   },
   {
    "id": "virginia-housing-plan",
-   "order": 42,
+   "order": 41,
    "place": "Richmond, USA",
    "country": "USA",
    "region": "northam",
@@ -8378,7 +8378,7 @@ window.NEWS = {
   },
   {
    "id": "virginia-measles-death",
-   "order": 43,
+   "order": 42,
    "place": "Richmond, USA",
    "country": "USA",
    "region": "northam",
@@ -8578,7 +8578,7 @@ window.NEWS = {
   },
   {
    "id": "virginia-school-screening",
-   "order": 44,
+   "order": 43,
    "place": "Richmond, Virginia, USA",
    "country": "USA",
    "region": "northam",
@@ -8778,7 +8778,7 @@ window.NEWS = {
   },
   {
    "id": "russian-diplomats-expelled",
-   "order": 45,
+   "order": 44,
    "place": "Nicosia, Cyprus",
    "country": "Cyprus",
    "region": "europe",
@@ -8981,7 +8981,7 @@ window.NEWS = {
   },
   {
    "id": "schengen-entry-2027",
-   "order": 46,
+   "order": 45,
    "place": "Nicosia, Cyprus",
    "country": "Cyprus",
    "region": "europe",
@@ -11436,7 +11436,2647 @@ window.NEWS = {
      "To what extent do you think the artists a museum chooses to display reflect the values and priorities of the society it belongs to?"
     ]
    }
+  },
+  {
+   "id": "cop31-climate-antalya",
+   "order": 57,
+   "place": "Antalya, Turkey",
+   "country": "Turkey",
+   "region": "mideast",
+   "lat": 36.8969,
+   "lon": 30.7133,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "World climate talks end without a deal",
+    "high": "COP31 collapses as fossil fuel dispute breaks the talks"
+   },
+   "teaser": {
+    "low": "Countries could not agree, so the big climate meeting failed.",
+    "high": "A handful of oil-producing states killed the deal — and exposed deep divisions among the rest."
+   },
+   "why": "Whether walking away from a bad deal is braver than signing one, and whether rich countries can lecture others while still drilling for oil.",
+   "exam": "To what extent does the failure of international climate negotiations reflect a genuine conflict of interests rather than a lack of political will?",
+   "hook": {
+    "low": "Is it better to make a weak deal or no deal at all?",
+    "high": "When powerful countries act against their own stated values, do they lose the right to lead international negotiations?"
+   },
+   "text": {
+    "a2": "World leaders met in Antalya, Turkey for COP31, the big yearly climate meeting. After two weeks of talks, they left without any agreement. A small group of countries, including Saudi Arabia and Russia, refused to allow the words \"fossil fuels\" in the final document. More than 130 countries said this was not acceptable.\n\nThe meeting officially ended without a deal. This was the first time in COP history that talks broke down over fossil fuels. Some people said this was a failure. Others said it was actually a good sign, because countries refused to sign something dishonest.",
+    "b1": "The COP31 climate talks in Antalya, Turkey ended without agreement after two weeks of difficult negotiations. The failure came down to two words: \"fossil fuels.\" Saudi Arabia, Russia and a small number of other countries refused to allow any mention of fossil fuels or the need to move away from them in the final text. For more than 130 countries, this was a line they would not cross.\n\nIn the final hours, ministers from the EU, Pacific islands, Latin American nations and others walked together to confront the summit hosts, Australia and Turkey. Ireland's climate minister said his group would not sign a deal that ignored the main cause of climate change. The talks ended without a result — the first COP ever to collapse over this exact issue. Some observers called it a historic moment of honesty.",
+    "b2": "The COP31 climate summit in Antalya, Turkey ended in failure after the longest UN climate talks on record. The core problem was straightforward: Saudi Arabia, Russia and a handful of allies refused to allow any reference to fossil fuels — or to the need to move away from them — in the final agreed text. For the coalition of more than 130 countries that included Pacific island states, Latin American nations and much of Africa, this was unacceptable.\n\nAround 24 hours after the talks were due to finish, roughly 30 ministers walked together to deliver that message directly to the Australian and Turkish hosts. The Irish climate minister, speaking for the EU, said they would not endorse a document that ignored the primary driver of climate change. Country after country repeated the same position in the final plenary session, and the talks collapsed. Some welcomed this as the first honest outcome in years. Others pointed to a troubling contradiction: the EU, which had taken a firm stand, was itself still approving new oil and gas projects at home and was accused by developing nations of blocking commitments on climate finance.",
+    "c1": "The COP31 climate summit in Antalya ended without an agreement, and the story of how it arrived there is one of coordinated obstruction, procedural brinkmanship and a long-delayed moment of collective refusal. Saudi Arabia and Russia led a small bloc of fossil-fuel-dependent states in removing every reference to fossil fuels from the draft final text, including language about \"transitioning away\" from them that had been agreed, with difficulty, at previous summits. For a coalition of more than 130 countries, accepting that erasure would have meant endorsing a document that did not acknowledge the fundamental cause of the crisis the meeting existed to address.\n\nThe final hours produced a rare and striking image: some 30 ministers, backed by nations representing the great majority of the world's population and most of its climate vulnerability, marching together to tell the summit's hosts that the deal was dead. The Turkish presidency attempted to force a conclusion regardless, and had to be stopped. What followed was described by some veteran observers as the first genuinely principled COP outcome in decades — a refusal to give cover to inaction. Yet the moment was not clean. The EU, which led the walkout, was simultaneously approving oil and gas extraction on its own territory and was accused by developing nations of obstructing the expansion of climate finance. The question of who gets to claim the moral high ground at COP, and on what basis, remained painfully unresolved."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a decision that everyone accepts",
+      "ex": "The two sides finally reached an agreement after days of talks.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "fossil fuels",
+      "pos": "noun phrase",
+      "def": "coal, oil and gas, which release carbon when burned",
+      "ex": "Burning fossil fuels is the main cause of rising temperatures.",
+      "forms": [
+       "fossil fuels"
+      ]
+     },
+     {
+      "w": "deal",
+      "pos": "noun",
+      "def": "a formal arrangement between two or more parties",
+      "ex": "The countries signed a deal to cut their emissions.",
+      "forms": [
+       "deal"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of different parties working together toward a common aim",
+      "ex": "A coalition of small island states demanded faster action.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "refuse",
+      "pos": "verb",
+      "def": "to say you will not do or accept something",
+      "ex": "She refused to sign the document.",
+      "forms": [
+       "refused",
+       "refuse"
+      ]
+     },
+     {
+      "w": "collapse",
+      "pos": "verb",
+      "def": "to suddenly and completely fail",
+      "ex": "The negotiations collapsed when no compromise was found.",
+      "forms": [
+       "collapsed",
+       "collapse"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "obstruction",
+      "pos": "noun",
+      "def": "deliberate action that stops a process from moving forward",
+      "ex": "Their obstruction of the talks angered most other delegations.",
+      "forms": [
+       "obstruction"
+      ]
+     },
+     {
+      "w": "brinkmanship",
+      "pos": "noun",
+      "def": "pushing a dangerous situation to its very edge to gain advantage",
+      "ex": "His brinkmanship almost caused the entire process to fall apart.",
+      "forms": [
+       "brinkmanship"
+      ]
+     },
+     {
+      "w": "endorse",
+      "pos": "verb",
+      "def": "to publicly agree with and support something",
+      "ex": "The minister refused to endorse a text that ignored the science.",
+      "forms": [
+       "endorse",
+       "endorsing"
+      ]
+     },
+     {
+      "w": "erasure",
+      "pos": "noun",
+      "def": "the removal of something, leaving no trace",
+      "ex": "The erasure of climate targets from the draft shocked negotiators.",
+      "forms": [
+       "erasure"
+      ]
+     },
+     {
+      "w": "intransigence",
+      "pos": "noun",
+      "def": "stubborn refusal to change a position",
+      "ex": "Their intransigence on this single point derailed two weeks of work.",
+      "forms": [
+       "intransigence"
+      ]
+     },
+     {
+      "w": "inaction",
+      "pos": "noun",
+      "def": "a failure to do what is needed",
+      "ex": "The agreement was criticised for giving diplomatic cover to inaction.",
+      "forms": [
+       "inaction"
+      ]
+     },
+     {
+      "w": "hypocrisy",
+      "pos": "noun",
+      "def": "claiming to believe something while acting against it",
+      "ex": "Approving new oil fields while preaching climate action looks like hypocrisy.",
+      "forms": [
+       "hypocrisy"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What was the main reason the COP31 talks failed?",
+     "In your country, do people talk about fossil fuels and climate change very much?",
+     "Do you think it is right to refuse a deal rather than sign a weak one?"
+    ],
+    "high": [
+     "What does the EU's position at COP31 suggest about the gap between political statements and actual policy?",
+     "Have you ever been in a situation where you had to choose between a bad compromise and no agreement at all?",
+     "Is it possible to hold a country accountable for climate promises when there is no legal way to enforce them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it",
+     "url": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "Do you try to do anything in your daily life to help the environment?",
+     "How important is the environment to people in your country?",
+     "Do you think the weather where you live has changed in recent years?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a decision that was difficult but felt like the right thing to do",
+     "points": [
+      "What the decision was",
+      "When you had to make it",
+      "Who else was affected by it"
+     ],
+     "explain": "and explain why you chose not to compromise even though it was hard"
+    },
+    "p3": [
+     "Do you think ordinary people feel personally responsible for climate change, or do they see it as a problem for governments and big companies?",
+     "Some countries are still very dependent on oil and gas for their economy. How realistic is it to ask them to move away from fossil fuels quickly?",
+     "When countries cannot agree on a shared problem like climate change, what do you think is the best way forward?",
+     "Is it fair for wealthy nations that built their economies on fossil fuels to tell developing countries they must use clean energy instead? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "duterte-icc-trial",
+   "order": 58,
+   "place": "The Hague, Netherlands",
+   "country": "Netherlands",
+   "region": "eastasia",
+   "lat": 52.0705,
+   "lon": 4.3007,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Former Philippine president goes on trial for killing thousands",
+    "high": "Duterte faces ICC over crimes against humanity in drugs war"
+   },
+   "teaser": {
+    "low": "Rodrigo Duterte is the first Asian leader to go on trial at the world's top criminal court.",
+    "high": "The ICC trial of the Philippines' former president tests whether international law can reach the most powerful."
+   },
+   "why": "Some people believe Duterte kept his country safer. Others say he ordered murder. Who gets to decide?",
+   "exam": "To what extent can international courts deliver justice when national governments fail to hold their own leaders to account?",
+   "hook": {
+    "low": "Should a president go to prison for things they did in office?",
+    "high": "When a leader kills in the name of public safety, where should the line between justice and crime be drawn?"
+   },
+   "text": {
+    "a2": "Rodrigo Duterte was president of the Philippines from 2016 to 2022. During that time, he started a war on drugs. Police shot and killed thousands of people they said were drug dealers or users. Most of the dead were poor men living in city slums.\n\nNow Duterte, who is 81, is on trial at the International Criminal Court in The Hague, in the Netherlands. He is charged with crimes against humanity. He is the first Asian leader ever to go on trial there. If found guilty, he will be the first former head of state convicted by that court.",
+    "b1": "Rodrigo Duterte was elected president of the Philippines in 2016 after promising to be tough on crime. During his time in office, he ran a violent anti-drugs campaign. Philippine police reported more than 6,000 deaths. Independent groups believe the real number is much higher. Most victims were poor men from city slums. Duterte himself said he had personally killed suspected criminals when he was mayor of Davao.\n\nHe is now 81 and on trial at the International Criminal Court in The Hague. He is the first Asian leader ever to face the court. The charges are crimes against humanity. The trial is expected to last a long time, with around 100 witnesses called by the prosecution. Victims' families and human rights groups have welcomed the trial, saying it is a step toward justice.",
+    "b2": "Rodrigo Duterte was elected president of the Philippines in 2016 on a promise to destroy the illegal drugs trade. His campaign was brutal. Police killed over 6,000 people in anti-drugs operations, though independent groups put the true figure far higher. The victims were overwhelmingly poor men from urban slums. Duterte openly boasted about the killing and admitted he had personally killed suspected criminals during his time as mayor of Davao. He encouraged ordinary Filipinos to act as vigilantes and hunt down drug users.\n\nHe is now on trial at the International Criminal Court in The Hague — the first Asian leader ever to face the court. He is charged with crimes against humanity, specifically murder and attempted murder carried out in a widespread and systematic way. His defence argues that his speeches were full of exaggeration and should not be taken literally. The prosecution counters that his words were a direct instruction and that the killings followed. Victims' groups welcome the trial, though some Filipinos note that thousands of families are still waiting for answers that only a domestic investigation could provide.",
+    "c1": "Rodrigo Duterte, who governed the Philippines from 2016 to 2022, is now on trial at the International Criminal Court in The Hague on charges of crimes against humanity. His anti-drugs campaign left at least 6,000 people dead by the government's own count — independent groups argue the figure is considerably higher. The victims were largely poor men from urban slums, and police regularly released photographs of bullet-ridden bodies in the streets. Duterte not only tolerated the killing but actively encouraged it, urging citizens to act as vigilantes and boasting of having personally killed criminal suspects when he served as mayor of Davao. Pre-trial judges found substantial grounds to believe he bore direct responsibility.\n\nThe trial raises questions that extend well beyond one man. His defence argues that inflammatory rhetoric is not the same as a criminal order and that the court is interpreting political speech too literally. The prosecution maintains that his promises to kill thousands were carried out with precision and cannot be dismissed as bluster. The case arrives at a difficult moment for the ICC, which is operating under unprecedented political pressure after issuing arrest warrants for Israeli officials, drawing sweeping sanctions from the United States. For victims' families, however, the broader politics are secondary. Many welcome the moment as proof that no leader is entirely beyond the reach of the law — while acknowledging that justice at The Hague will only ever tell part of the story."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trial",
+      "pos": "noun",
+      "def": "a formal process in a court to decide if someone is guilty",
+      "ex": "The trial is expected to last several months.",
+      "forms": [
+       "trial"
+      ]
+     },
+     {
+      "w": "charges",
+      "pos": "noun",
+      "def": "official statements saying someone has done something illegal",
+      "ex": "The charges against him are very serious.",
+      "forms": [
+       "charges",
+       "charged"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "a series of planned actions to achieve a goal",
+      "ex": "The government started a campaign to reduce crime.",
+      "forms": [
+       "campaign"
+      ]
+     },
+     {
+      "w": "victims",
+      "pos": "noun",
+      "def": "people who are hurt or killed by someone or something",
+      "ex": "Most of the victims were young men.",
+      "forms": [
+       "victims"
+      ]
+     },
+     {
+      "w": "guilty",
+      "pos": "adjective",
+      "def": "responsible for a crime, as decided by a court",
+      "ex": "The court found him guilty of murder.",
+      "forms": [
+       "guilty",
+       "found guilty"
+      ]
+     },
+     {
+      "w": "court",
+      "pos": "noun",
+      "def": "a place where legal cases are decided by a judge",
+      "ex": "She had to appear in court the next morning.",
+      "forms": [
+       "court"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "crimes against humanity",
+      "pos": "noun phrase",
+      "def": "serious crimes done on a large scale against ordinary people",
+      "ex": "The soldiers were charged with crimes against humanity.",
+      "forms": [
+       "crimes against humanity"
+      ]
+     },
+     {
+      "w": "systematic",
+      "pos": "adjective",
+      "def": "done in a planned, organised way, not by accident",
+      "ex": "The abuse was systematic, not the work of one person.",
+      "forms": [
+       "systematic",
+       "widespread and systematic"
+      ]
+     },
+     {
+      "w": "indicted",
+      "pos": "verb",
+      "def": "formally accused of a crime by an official legal authority",
+      "ex": "He was indicted by the court last spring.",
+      "forms": [
+       "indicted"
+      ]
+     },
+     {
+      "w": "hyperbole",
+      "pos": "noun",
+      "def": "language that deliberately exaggerates to make a point",
+      "ex": "The speech was full of hyperbole and not meant literally.",
+      "forms": [
+       "hyperbole"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "language used to persuade or impress, often not taken at face value",
+      "ex": "His rhetoric was fierce, but supporters said it was just talk.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact that someone must answer for their actions",
+      "ex": "Victims' families demanded accountability from those in power.",
+      "forms": [
+       "accountable",
+       "hold accountable"
+      ]
+     },
+     {
+      "w": "vigilante",
+      "pos": "noun",
+      "def": "a person who punishes criminals themselves without legal authority",
+      "ex": "He acted as a vigilante, taking the law into his own hands.",
+      "forms": [
+       "vigilantes"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where is Duterte's trial taking place, and what is he charged with?",
+     "Is it normal in your country for powerful politicians to face criminal charges?",
+     "Do you think a court in another country should be allowed to put a leader on trial?"
+    ],
+    "high": [
+     "What does the difference between the official death toll and the figures from independent groups suggest about how the campaign was carried out?",
+     "Has your country ever seen a situation where a leader was held legally responsible for decisions made in office?",
+     "Is a trial in an international court a meaningful form of justice for victims, or is it too far removed from the people most affected?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+     "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+     "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you think your country has an effective justice system?",
+     "Have you ever watched a court case on television or read about one in detail?",
+     "Do people in your country generally trust the police?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that a rule or law was unfair",
+     "points": [
+      "What the rule or law was",
+      "When you experienced or noticed it",
+      "Who was affected by it"
+     ],
+     "explain": "and explain what you think should have been done differently"
+    },
+    "p3": [
+     "Do you think it is important to have an international court that can put world leaders on trial? Why?",
+     "Some people say that strong leaders who break rules are sometimes necessary to solve serious problems like crime. What do you think?",
+     "How should a government balance keeping people safe with protecting the rights of individuals who have not been proven guilty?",
+     "Is justice the same thing as the law? Can a legal outcome ever be unjust, and can an illegal action ever be just?"
+    ]
+   }
+  },
+  {
+   "id": "chicken-shop-date-final",
+   "order": 59,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "title": {
+    "low": "A popular YouTube interview show ends after 12 years",
+    "high": "Chicken Shop Date signs off after a decade of reinventing the interview"
+   },
+   "teaser": {
+    "low": "Amelia Dimoldenberg said goodbye to her famous show with a therapy session instead of a celebrity date.",
+    "high": "A YouTube show that started in a youth club ended in cinemas — and left its creator in tears."
+   },
+   "why": "Whether a creative person should walk away from something that made them famous, before it destroys them.",
+   "exam": "To what extent should artists leave behind successful work when it no longer feels authentic to them?",
+   "hook": {
+    "low": "Have you ever had to say goodbye to something you loved?",
+    "high": "When does staying loyal to your own creation become a trap rather than a commitment?"
+   },
+   "text": {
+    "a2": "Chicken Shop Date was a YouTube interview show. Amelia Dimoldenberg started it twelve years ago as a youth club project. She filmed interviews with musicians and celebrities in chicken shops in London. The show became very popular around the world.\n\nFor the last episode, Dimoldenberg did not interview a singer or actor. She sat down with Esther Perel, a therapist who studies relationships. Some fans were surprised. They wanted a bigger name. But the episode became emotional. Dimoldenberg said goodbye to the show and cried. After this, she plans to write and make films.",
+    "b1": "Chicken Shop Date began as a small YouTube project at a youth club in London. Amelia Dimoldenberg interviewed musicians she liked, in a style that was funny and awkward. Over twelve years, the show grew into something much bigger. She began interviewing A-list celebrities and appeared at the Oscars.\n\nFor the final episode, she chose Esther Perel, a well-known therapist, as her last guest. The interview turned into something close to a counselling session. Dimoldenberg admitted that the show had become exhausting, and that she had started having panic attacks. She said an emotional goodbye to the show and cried. The final episode was screened in cinemas before going on YouTube. Dimoldenberg now plans to focus on writing and directing.",
+    "b2": "Chicken Shop Date started in 2014 as a low-budget youth club idea. Amelia Dimoldenberg filmed awkward, funny interviews with musicians she was personally interested in. The show grew slowly but steadily, and by the early 2020s it was attracting major celebrities, viral moments, and a spot at the Oscars ceremony.\n\nBut success came at a cost. As the guest list grew more prestigious, Dimoldenberg had to work harder to create the natural chemistry the show was known for. She later wrote that she had begun experiencing panic attacks. For her final episode, she sat down not with a pop star but with Esther Perel, a therapist specialising in relationships. The result was closer to a therapy session than an interview. Dimoldenberg spoke openly about outgrowing the show, and said a tearful goodbye to it on camera. Some fans had hoped for a headline celebrity, but many felt the choice was exactly right. She now intends to write a romantic comedy and move into directing.",
+    "c1": "When Chicken Shop Date began in 2014, online video was widely dismissed as a minor sideshow to television. Amelia Dimoldenberg built the show from a youth club idea into a global phenomenon, using an interview style that was deliberately flat and awkward in a way that felt fresh precisely because it broke every rule of professional broadcasting.\n\nThe show's growth, however, was not without tension. As it attracted bigger celebrities, the scrappy personal energy of the early episodes gave way to something more managed. Guests arrived with large teams, shoots became logistically difficult, and Dimoldenberg found herself manufacturing chemistry rather than stumbling into it. She has said she began suffering panic attacks toward the end. Choosing therapist Esther Perel as her final guest was therefore a deliberate act: rather than going out with a spectacle, she used the last episode to examine, publicly and honestly, what the show had cost her and what it had given her. The result was a monologue that moved audiences in cinemas and on YouTube alike. Some long-standing fans felt that the show had already drifted away from the community that first made it popular — favouring A-listers over the grime artists and content creators who defined its early identity. That tension between a creator's growth and the audience that grew with them from the start is perhaps the most interesting thing the finale left unresolved. Dimoldenberg now plans to write and direct, and has also founded a scheme to bring young people from underrepresented backgrounds into the creative industries."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "interview",
+      "pos": "noun",
+      "def": "a meeting where one person asks another person questions",
+      "ex": "She watched every interview on the channel.",
+      "forms": [
+       "interview",
+       "interviews"
+      ]
+     },
+     {
+      "w": "awkward",
+      "pos": "adjective",
+      "def": "uncomfortable and not relaxed",
+      "ex": "The silence between them was awkward.",
+      "forms": [
+       "awkward"
+      ]
+     },
+     {
+      "w": "therapy",
+      "pos": "noun",
+      "def": "treatment that helps someone with mental or emotional problems",
+      "ex": "He started therapy after a difficult year.",
+      "forms": [
+       "therapy"
+      ]
+     },
+     {
+      "w": "celebrity",
+      "pos": "noun",
+      "def": "a person who is famous, especially in entertainment",
+      "ex": "The restaurant was full of celebrities.",
+      "forms": [
+       "celebrity",
+       "celebrities"
+      ]
+     },
+     {
+      "w": "emotional",
+      "pos": "adjective",
+      "def": "showing or causing strong feelings",
+      "ex": "The goodbye speech was very emotional.",
+      "forms": [
+       "emotional"
+      ]
+     },
+     {
+      "w": "exhausting",
+      "pos": "adjective",
+      "def": "making you feel very tired",
+      "ex": "Looking after young children can be exhausting.",
+      "forms": [
+       "exhausting"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "phenomenon",
+      "pos": "noun",
+      "def": "something remarkable that is difficult to explain or rarely seen",
+      "ex": "The band became a global phenomenon overnight.",
+      "forms": [
+       "phenomenon"
+      ]
+     },
+     {
+      "w": "chemistry",
+      "pos": "noun",
+      "def": "a natural ease and connection between people",
+      "ex": "The two presenters had great chemistry on screen.",
+      "forms": [
+       "chemistry"
+      ]
+     },
+     {
+      "w": "prestigious",
+      "pos": "adjective",
+      "def": "respected and admired because of high quality or status",
+      "ex": "She was invited to a prestigious film festival.",
+      "forms": [
+       "prestigious"
+      ]
+     },
+     {
+      "w": "manufactured",
+      "pos": "adjective",
+      "def": "produced artificially rather than developing naturally",
+      "ex": "The excitement felt manufactured rather than real.",
+      "forms": [
+       "manufactured"
+      ]
+     },
+     {
+      "w": "scrappy",
+      "pos": "adjective",
+      "def": "energetic and determined in a rough, unpolished way",
+      "ex": "The early episodes had a scrappy charm.",
+      "forms": [
+       "scrappy"
+      ]
+     },
+     {
+      "w": "underrepresented",
+      "pos": "adjective",
+      "def": "not present in numbers that reflect the wider population",
+      "ex": "Women remain underrepresented in senior roles.",
+      "forms": [
+       "underrepresented"
+      ]
+     },
+     {
+      "w": "legacy",
+      "pos": "noun",
+      "def": "something left behind that continues to have an effect after the original thing ends",
+      "ex": "The hospital was part of his lasting legacy.",
+      "forms": [
+       "legacy"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Amelia Dimoldenberg do in the final episode instead of a normal interview?",
+     "Is there a show or channel in your country that became famous by doing something in an unusual way?",
+     "Do you think it is a good idea to stop doing something you are known for, even if it is still popular?"
+    ],
+    "high": [
+     "What does the choice of Esther Perel as the final guest suggest about how Dimoldenberg felt about the show by the end?",
+     "Have you ever had to leave behind something you helped to build, or watched someone else do so?",
+     "Is it possible for a creative project to remain honest when it becomes very successful and commercially driven?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘Genuinely emotional’: the world-conquering Chicken Shop Date’s final, eye-opening episode",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/nov/27/chicken-shop-dates-final-episode",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "Chicken Shop Date: The perfect end or a disappointing send-off?",
+     "url": "https://www.bbc.co.uk/news/articles/ckz74123x2jvo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy watching interviews or talk shows? What kind do you like?",
+     "Have you ever followed a creative person — a musician, filmmaker or artist — over a long period of time?",
+     "Is there a TV programme or online show from your childhood that you still remember fondly?"
+    ],
+    "p2": {
+     "task": "Describe a creative project or hobby that you gave up or moved on from",
+     "points": [
+      "What it was",
+      "When you started and when you stopped",
+      "Who else knew about it or was involved"
+     ],
+     "explain": "and explain why you decided it was time to stop, and how you felt about that"
+    },
+    "p3": [
+     "Why do you think audiences feel so personally connected to online creators compared with traditional television stars?",
+     "Is it better for an artist to stop doing something while they are still at their peak, or to continue as long as they are able to?",
+     "How has the internet changed the way creative work is made, shared and judged by audiences?",
+     "Some people argue that turning personal creative work into a commercial product always damages the original idea. Do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "kimi-antonelli-f1",
+   "order": 60,
+   "place": "Lusail, Qatar",
+   "country": "Qatar",
+   "region": "mideast",
+   "lat": 25.49,
+   "lon": 51.4542,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Young driver wins Qatar race as teammate's bad luck continues",
+    "high": "Antonelli seals Qatar GP as debris ends Russell's title hopes"
+   },
+   "teaser": {
+    "low": "Kimi Antonelli won the Qatar Grand Prix, but his Mercedes teammate George Russell lost the race because of rubbish on the track.",
+    "high": "Antonelli dominated in Qatar while Russell's cursed season found one more way to punish him."
+   },
+   "why": "Whether Russell's season of bad luck is genuinely extraordinary or simply the story a losing team tells itself.",
+   "exam": "To what extent does luck determine success in professional sport, and how should athletes respond to repeated misfortune?",
+   "hook": {
+    "low": "Have you ever lost something important because of bad luck?",
+    "high": "When bad luck strikes repeatedly, at what point does it stop being bad luck and become something else?"
+   },
+   "text": {
+    "a2": "Kimi Antonelli won the Qatar Grand Prix for Mercedes. It was his tenth win of the 2026 season. He crossed the finish line more than 31 seconds ahead of his teammate George Russell.\n\nRussell had been leading the race when a piece of polystyrene from a broken track marker got stuck under his car. It damaged an important part of the bodywork and cost him around ten seconds at his second pit stop. That was enough for Antonelli to take the lead and win. Russell finished second. Oscar Piastri came third and Max Verstappen was fourth.",
+    "b1": "Kimi Antonelli won the Qatar Grand Prix at the Lusail circuit, taking his tenth victory of the 2026 season for Mercedes. He finished more than 31 seconds ahead of his teammate George Russell, who had started from pole position and led the early laps.\n\nRussell's race fell apart when debris from a broken track marker lodged under his car and damaged the aerodynamics. The problem got worse after his first pit stop, and during his second stop mechanics could not remove it completely. He lost ten seconds and Antonelli moved into the lead for good. \"It kind of sums up this year,\" said Russell, who called the track debris \"unacceptable.\" Mercedes team principal Toto Wolff described Russell's season of misfortune as \"jinxed.\" Oscar Piastri was third and Max Verstappen fourth.",
+    "b2": "Kimi Antonelli claimed his tenth win of the 2026 Formula One season at the Qatar Grand Prix, crossing the line more than 31 seconds clear of his Mercedes teammate George Russell. The result felt comfortable in the end, but it should have been much closer.\n\nRussell led from pole position until debris from a broken track marker — chunks of polystyrene mixed with carbon fibre from another car — lodged in a critical part of the aerodynamics at the front of his car. The damage was inconsistent at first, sometimes barely noticeable, then suddenly severe. By his second pit stop it had cost him ten seconds and the lead. Mechanics worked frantically but could not clear it. Antonelli took over and was never threatened again. Russell held on for second ahead of McLaren's Oscar Piastri, with Max Verstappen fourth. \"I just can't wait to see the end of this season,\" said Russell, who listed a string of bad luck throughout the year — electrical failures, penalties, collisions and engine failures — that had made 2026 a particularly painful experience.",
+    "c1": "Kimi Antonelli's tenth victory of the 2026 Formula One season at Lusail was straightforward in outcome and deeply frustrating in story. Mercedes were dominant — Oscar Piastri's McLaren finished 33 seconds behind at the flag, which signals real pace — but the race will be remembered for what happened to George Russell rather than for what Antonelli achieved.\n\nRussell led from pole and was engaged in a genuine fight with Antonelli when, on the second lap, he collected polystyrene debris that had been scattered across the track after a first-lap collision. The material lodged in a structural aerodynamic component under the nose, and its effect was erratic: sometimes almost undetectable, sometimes crippling. That inconsistency made it impossible to manage. After his first stop the problem worsened sharply, and when mechanics attacked it during his second stop they could not clear it. Ten seconds gone, the lead gone with it. Antonelli, who had already offered over the radio to hand the place back, was waved away by the team and simply drove off into the night.\n\nRussell's season has been a catalogue of misfortune — an electrical failure, a wrongful penalty, a collision with a teammate, an anti-stall failure and now this — and his comment that he has \"had more things happen this year than in the last 15 years combined\" is not obviously an exaggeration. Whether that represents genuinely extraordinary bad luck or a reflection of a team and driver still finding their ceiling is the uncomfortable question that the off-season will force them to answer."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "debris",
+      "pos": "noun",
+      "def": "broken pieces left on the ground after a crash",
+      "ex": "Debris on the track forced the safety car to come out.",
+      "forms": [
+       "debris"
+      ]
+     },
+     {
+      "w": "pole position",
+      "pos": "noun",
+      "def": "starting at the front of the grid because you were fastest in qualifying",
+      "ex": "She won pole position with a perfect lap.",
+      "forms": [
+       "pole position",
+       "pole"
+      ]
+     },
+     {
+      "w": "pit stop",
+      "pos": "noun",
+      "def": "a short stop during a race to change tyres or fix the car",
+      "ex": "A slow pit stop cost him several places.",
+      "forms": [
+       "pit stop",
+       "pit stops"
+      ]
+     },
+     {
+      "w": "aerodynamics",
+      "pos": "noun",
+      "def": "the way a car's shape helps it move faster through air",
+      "ex": "Good aerodynamics help a racing car go faster on straight roads.",
+      "forms": [
+       "aerodynamics"
+      ]
+     },
+     {
+      "w": "circuit",
+      "pos": "noun",
+      "def": "a track used for racing",
+      "ex": "The circuit was wet after heavy rain.",
+      "forms": [
+       "circuit"
+      ]
+     },
+     {
+      "w": "constructor",
+      "pos": "noun",
+      "def": "a company that builds racing cars and competes as a team",
+      "ex": "Mercedes won the constructors' championship three years in a row.",
+      "forms": [
+       "constructors'"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "erratic",
+      "pos": "adjective",
+      "def": "not regular or predictable; changing without warning",
+      "ex": "Her performance was erratic — brilliant one day, poor the next.",
+      "forms": [
+       "erratic"
+      ]
+     },
+     {
+      "w": "dominance",
+      "pos": "noun",
+      "def": "when one person or team is clearly stronger than all the others",
+      "ex": "Their dominance in the second half of the season surprised everyone.",
+      "forms": [
+       "dominant",
+       "dominated"
+      ]
+     },
+     {
+      "w": "fortuity",
+      "pos": "noun",
+      "def": "something that happens by chance rather than by skill or planning",
+      "ex": "The result depended more on fortuity than on driving ability.",
+      "forms": [
+       "fortuity"
+      ]
+     },
+     {
+      "w": "litany",
+      "pos": "noun",
+      "def": "a long list of problems or complaints",
+      "ex": "He recited a litany of reasons why the project had failed.",
+      "forms": [
+       "litany"
+      ]
+     },
+     {
+      "w": "aerodynamic",
+      "pos": "adjective",
+      "def": "shaped to move through air with as little resistance as possible",
+      "ex": "The new body panels were more aerodynamic than the old ones.",
+      "forms": [
+       "aerodynamic",
+       "aerodynamics"
+      ]
+     },
+     {
+      "w": "contingency",
+      "pos": "noun",
+      "def": "a plan made in case something unexpected happens",
+      "ex": "They had a contingency ready if the main venue was unavailable.",
+      "forms": [
+       "contingency"
+      ]
+     },
+     {
+      "w": "deference",
+      "pos": "noun",
+      "def": "polite respect shown to someone by following their wishes",
+      "ex": "He stepped aside in deference to his more experienced colleague.",
+      "forms": [
+       "deference"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did George Russell lose time during his second pit stop?",
+     "Has bad luck ever changed the result of something important in your life?",
+     "Is it fair to call a season \"jinxed,\" or is bad luck always just part of sport?"
+    ],
+    "high": [
+     "What does Russell's comment about \"15 years combined\" suggest about how he feels going into the final race?",
+     "Have you ever watched or played a sport where one competitor seemed to suffer unfairly compared to others? What happened?",
+     "At what point does repeated misfortune in sport become a question of preparation and risk management rather than luck?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Kimi ​Antonelli seals Qatar GP win ahead of 'jinxed' Mercedes teammate George Russell",
+     "url": "https://www.thenationalnews.com/sport/f1/2026/11/29/kimi-antonelli-seals-qatar-gp-win-ahead-of-jinxed-mercedes-teammate-george-russell/",
+     "date": "2026-11-29"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
+     "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing any sports?",
+     "Have you ever had a run of bad luck doing something, whether in sport or anything else?",
+     "Is sport popular where you grew up? What sports did people follow?"
+    ],
+    "p2": {
+     "task": "Describe a competition or challenge where things did not go the way you had planned",
+     "points": [
+      "What the competition or challenge was",
+      "When it happened",
+      "Who you were competing with or against"
+     ],
+     "explain": "and explain how you dealt with the disappointment and what you learned from it"
+    },
+    "p3": [
+     "Do you think luck plays a large role in sport, or do the best competitors usually win in the end?",
+     "Some athletes become very famous and earn enormous amounts of money. Is that fair, in your opinion?",
+     "How important is sport to national identity? Can you think of examples where sport has united or divided a country?",
+     "Some people say that the competitive nature of sport teaches young people valuable life lessons. Others say it creates unhealthy pressure. Which view do you agree with more, and why?"
+    ]
+   }
+  },
+  {
+   "id": "europe-space-programme",
+   "order": 61,
+   "place": "Brussels, Belgium",
+   "country": "Belgium",
+   "region": "europe",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Europe wants to send its own astronauts to space",
+    "high": "Europe moves to end its reliance on the US for human spaceflight"
+   },
+   "teaser": {
+    "low": "European leaders will vote on a plan to build a space shuttle and send Europeans into space.",
+    "high": "A €10bn vote in Rome could make Europe an independent space power for the first time since 1992."
+   },
+   "why": "Whether European countries should spend €10bn on a space programme when that money could fund other public needs.",
+   "exam": "To what extent should governments fund space exploration, given the competing demands on public spending?",
+   "hook": {
+    "low": "Would you be proud if your country sent its own astronauts to space?",
+    "high": "Should European taxpayers fund a space programme, or is that money better spent on earth?"
+   },
+   "text": {
+    "a2": "Europe may soon have its own space programme. Ministers will meet in Rome on 15 December to vote on a plan that could cost €10 billion. The goal is to build a European space shuttle so Europe does not need to use American rockets to send its astronauts into space.\n\nRight now, Europe depends on the US space agency, NASA, to get its astronauts to the International Space Station. The head of the European Space Agency said this is risky. If the US changes its plans, Europe could lose access to space. A European programme would give Europe more control.",
+    "b1": "European ministers will meet in Rome on 15 December to vote on the continent's first human space programme. The plan would cost €10 billion and involve building a European space shuttle, along with launch and landing facilities, most likely in French Guiana, where European satellites are already sent into orbit.\n\nThe head of the European Space Agency, Josef Aschbacher, says Europe must act because relying on the US is becoming risky. Relations with NASA are currently good, but that could change depending on US politics. Europe also has concerns about Russia's military activity in space and Elon Musk's growing control over satellite networks. A European programme would give Europe more independence and support its own technology industries.",
+    "b2": "On 15 December, European ministers will vote in Rome on whether to launch the continent's first human space programme. The project would cost €10 billion and require building a European space shuttle and launch facilities, most likely at the existing Guiana Space Centre in French Guiana.\n\nThe European Space Agency's director general, Josef Aschbacher, says Europe's current dependence on NASA is a serious vulnerability. US politics could lead to NASA being cut or foreign access being blocked entirely. Beyond politics, Europe is alarmed by Russia's military moves in space — including a satellite that came within a mile of a Western observation satellite — and by Elon Musk's growing influence over networks that Ukraine relies on for its defence. Aschbacher argues that a European programme would not replace NASA but sit alongside it, making Europe a genuine space power, strengthening European industry, and keeping European taxpayers' money inside Europe rather than funding American companies.",
+    "c1": "On 15 December, European ministers will gather in Rome to vote on the most consequential space decision the continent has faced in decades. The proposed programme, costing €10 billion, would give Europe its own human spaceflight capability — including a European shuttle and launch infrastructure in French Guiana — for the first time since the abandoned Hermes project of 1992.\n\nThe European Space Agency's director general, Josef Aschbacher, frames the case in bluntly geopolitical terms. Europe currently sends its astronauts to the International Space Station through NASA, but that arrangement rests on political goodwill that could evaporate. A change in the White House could see NASA downgraded or foreign access to US launches banned outright. Meanwhile, Russia has been manoeuvring satellites in ways that alarm Western observers, and Elon Musk's stranglehold on satellite communications — demonstrated by restrictions placed on Ukraine's use of Starlink — has exposed how dangerously exposed Europe is. Aschbacher's argument is not that Europe should abandon NASA, but that dependence without an alternative is a strategic liability. He also makes an economic case: European spending on a US-dependent system funds American companies and crowds out European ones. A sovereign programme, he contends, would generate high-technology industrial spinoffs and establish Europe alongside China, Russia, and the US as a power capable of putting its own people in space on its own terms."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "programme",
+      "pos": "noun",
+      "def": "a large organised plan or project",
+      "ex": "Europe wants to start a space programme.",
+      "forms": [
+       "programme"
+      ]
+     },
+     {
+      "w": "shuttle",
+      "pos": "noun",
+      "def": "a vehicle that travels back and forth between two places",
+      "ex": "They plan to build a European space shuttle.",
+      "forms": [
+       "shuttle"
+      ]
+     },
+     {
+      "w": "depend on",
+      "pos": "verb phrase",
+      "def": "to need something or someone in order to manage",
+      "ex": "Europe currently depends on the US for space travel.",
+      "forms": [
+       "depends on",
+       "dependent on"
+      ]
+     },
+     {
+      "w": "astronaut",
+      "pos": "noun",
+      "def": "a person who travels into space",
+      "ex": "Europe has eleven active astronauts.",
+      "forms": [
+       "astronauts"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to send a rocket or satellite into space",
+      "ex": "Arianespace has been launching satellites for 45 years.",
+      "forms": [
+       "launch",
+       "launching"
+      ]
+     },
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the path a spacecraft follows around the Earth",
+      "ex": "Satellites travel in orbit around the planet.",
+      "forms": [
+       "orbit"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to the effect of geography and power on world politics",
+      "ex": "The decision is driven by geopolitical concerns.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "a weakness that leaves someone open to harm or attack",
+      "ex": "Dependence on the US has exposed a serious vulnerability.",
+      "forms": [
+       "vulnerabilities",
+       "vulnerability"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "full control and independence over one's own affairs",
+      "ex": "The programme would give Europe sovereignty in space.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "contingency",
+      "pos": "noun",
+      "def": "a possible future event that must be planned for",
+      "ex": "Europe must prepare for every contingency.",
+      "forms": [
+       "eventuality (used in text)"
+      ]
+     },
+     {
+      "w": "constellation",
+      "pos": "noun",
+      "def": "here, a large network of satellites working together",
+      "ex": "OneWeb is a constellation of 600 satellites.",
+      "forms": [
+       "constellation"
+      ]
+     },
+     {
+      "w": "strategic",
+      "pos": "adjective",
+      "def": "planned carefully to gain a long-term advantage",
+      "ex": "Dependence without an alternative is a strategic liability.",
+      "forms": [
+       "strategic"
+      ]
+     },
+     {
+      "w": "spinoff",
+      "pos": "noun",
+      "def": "a useful product or technology that comes from a larger project",
+      "ex": "Space exploration produces industrial spinoffs.",
+      "forms": [
+       "spinoffs"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where will European ministers meet to vote on the space programme?",
+     "Does your country have its own space programme, or does it rely on other countries?",
+     "Do you think it is worth spending €10 billion so Europe can send its own astronauts to space?"
+    ],
+    "high": [
+     "Why does Aschbacher say that continuing to pay for NASA launches could actually harm European companies?",
+     "Has your country ever had to depend on another country for something important — and did that cause problems?",
+     "Is it more important for Europe to spend money on a space programme or on problems here on Earth?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Were you interested in space or science when you were a child?",
+     "Do you follow any news about space exploration or scientific discoveries?",
+     "Is science taught well in schools in your country, in your opinion?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt proud of your country or region for achieving something",
+     "points": [
+      "What the achievement was",
+      "When it happened",
+      "Who was involved"
+     ],
+     "explain": "and explain why it made you feel proud and what it meant to you personally"
+    },
+    "p3": [
+     "Should governments spend large amounts of public money on space exploration, or are there more urgent needs on Earth?",
+     "In what ways can a country's investment in science and technology benefit ordinary people in everyday life?",
+     "Some people argue that space programmes lead to international cooperation, while others say they increase competition between nations. Which view do you think is more accurate today?",
+     "As private companies like SpaceX take a larger role in space exploration, what responsibilities should governments have to regulate or oversee them?"
+    ]
+   }
+  },
+  {
+   "id": "italy-veil-ban-schools",
+   "order": 62,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "28 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy bans face coverings in schools and limits foreign students",
+    "high": "Italy's school reform bans face veils and caps foreign enrolment"
+   },
+   "teaser": {
+    "low": "Italy has passed a law stopping students from covering their faces at school.",
+    "high": "A new Italian education law bans face veils and limits non-Italian students to 30 percent of any class."
+   },
+   "why": "Where the line falls between school rules and religious freedom — and whether limiting foreign students helps or harms education.",
+   "exam": "To what extent should governments be able to regulate religious dress in public schools?",
+   "hook": {
+    "low": "Should schools be allowed to tell students what to wear?",
+    "high": "When, if ever, is it right for a government to restrict religious clothing in a state school?"
+   },
+   "text": {
+    "a2": "Italy has passed a new school law. It bans students from wearing clothes that cover their face, like a burqa or niqab. The law also says that foreign students cannot be more than 30 percent of a class.\n\nThe government says teachers need to see students' faces to check who they are. Some opposition politicians say the law is unfair. One MP said the real problem is that schools do not have enough teachers and resources, not too many foreign children. Fines of between €200 and €1,000 can be given to families whose children break the face-covering rule.",
+    "b1": "Italy's parliament has passed a law called Decreto Scuola. It bans face-covering clothing such as burqas and niqabs in schools, and limits the number of foreign students in any one class to 30 percent. The final vote was 142 in favour and 112 against.\n\nThe government argues that teachers must be able to identify students, and Prime Minister Giorgia Meloni has said Italian children should not feel like a minority in their own classrooms. However, opposition politicians strongly disagree. One MP from the Five Star Movement said the real issue is the shortage of teachers and resources, not the number of foreign children. Critics called the law discriminatory. Families whose children break the face-covering rule face fines of up to €1,000.",
+    "b2": "Italy's parliament has passed a wide-ranging school reform law, Decreto Scuola, banning face-covering garments such as burqas and niqabs in schools, and capping the proportion of non-Italian students in any class at 30 percent. The lower house passed it 142 votes to 112, after the Senate approved it on 20 November.\n\nThe ban is widely expected to affect Muslim girls in particular. Authorities justify it on the grounds that covered faces make routine student identification impossible. Fines between €200 and €1,000 will fall on the parents or guardians of minors who break the rule. The 30 percent cap does not apply to foreign students who already speak adequate Italian. Opposition parties condemned the legislation as discriminatory, arguing that the genuine problems in Italian education — a shortage of teachers and proper resources — are being ignored. Antonio Caso of the Five Star Movement said limiting the number of foreign children does nothing to protect anyone's right to learn.",
+    "c1": "Italy's parliament has passed Decreto Scuola, a school reform law that bans face-covering garments including burqas and niqabs, and limits non-Italian students to 30 percent of any class. The lower house approved it 142 to 112, with four abstentions, following Senate approval on 20 November. The face-covering ban carries administrative fines of €200 to €1,000, imposed on parents or guardians where the student is a minor.\n\nThe law sits squarely in the culture-war politics of Prime Minister Giorgia Meloni's government. Meloni has argued that Italian children should not become a minority in their own classrooms, a framing her critics regard as inflammatory given that non-Italian students currently make up only 11.6 percent of total school enrolment. The 30 percent cap is softened by an exemption for foreign students with sufficient Italian-language skills, but opposition parties reject the entire framework. Five Star Movement MP Antonio Caso argued that the law mistakes the symptom for the disease: the pressing issue is under-resourced classrooms and too few teachers, not the composition of the student body. Protesters carried signs reading \"At school, nobody is a foreigner.\" The ban on face coverings is likely to draw legal challenges on religious-freedom grounds, and the broader question of how a liberal democracy balances secular school environments against the rights of religious minorities remains unresolved."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "noun/verb",
+      "def": "an official rule that stops something from happening",
+      "ex": "The new ban means students cannot cover their faces at school.",
+      "forms": [
+       "ban",
+       "banning"
+      ]
+     },
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment for breaking a rule",
+      "ex": "Families can receive a fine of up to €1,000.",
+      "forms": [
+       "fine",
+       "fines"
+      ]
+     },
+     {
+      "w": "foreign",
+      "pos": "adjective",
+      "def": "from a different country",
+      "ex": "The law limits how many foreign students can be in one class.",
+      "forms": [
+       "foreign"
+      ]
+     },
+     {
+      "w": "minority",
+      "pos": "noun",
+      "def": "a smaller group within a larger one",
+      "ex": "She felt like part of a minority in her new school.",
+      "forms": [
+       "minority"
+      ]
+     },
+     {
+      "w": "opposition",
+      "pos": "noun",
+      "def": "the politicians who vote against the government",
+      "ex": "The opposition said the law was unfair.",
+      "forms": [
+       "opposition"
+      ]
+     },
+     {
+      "w": "resource",
+      "pos": "noun",
+      "def": "money, staff or equipment used to do something",
+      "ex": "Good schools need enough resources to help every student.",
+      "forms": [
+       "resources"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enrolment",
+      "pos": "noun",
+      "def": "the act of officially joining a school or course",
+      "ex": "Non-Italian students make up 11.6 percent of total school enrolment.",
+      "forms": [
+       "enrolment"
+      ]
+     },
+     {
+      "w": "exemption",
+      "pos": "noun",
+      "def": "official permission not to follow a rule that applies to others",
+      "ex": "There is an exemption for foreign students who already speak Italian well.",
+      "forms": [
+       "exemption"
+      ]
+     },
+     {
+      "w": "discriminatory",
+      "pos": "adjective",
+      "def": "treating one group of people unfairly compared to others",
+      "ex": "Critics called the cap on foreign students discriminatory.",
+      "forms": [
+       "discriminatory"
+      ]
+     },
+     {
+      "w": "inflammatory",
+      "pos": "adjective",
+      "def": "likely to make people angry or cause conflict",
+      "ex": "Her opponents said the prime minister's language was inflammatory.",
+      "forms": [
+       "inflammatory"
+      ]
+     },
+     {
+      "w": "secular",
+      "pos": "adjective",
+      "def": "not connected to religion",
+      "ex": "France has a strongly secular approach to public education.",
+      "forms": [
+       "secular"
+      ]
+     },
+     {
+      "w": "composition",
+      "pos": "noun",
+      "def": "what something is made up of",
+      "ex": "The law targets the composition of the student body, not classroom standards.",
+      "forms": [
+       "composition"
+      ]
+     },
+     {
+      "w": "framework",
+      "pos": "noun",
+      "def": "a set of rules or ideas that structures how something works",
+      "ex": "Opposition parties rejected the entire legal framework of the new law.",
+      "forms": [
+       "framework"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two things does the new Italian school law change?",
+     "Are there rules about what students can wear at school in your country?",
+     "Do you think schools should be allowed to ban religious clothing?"
+    ],
+    "high": [
+     "What does Antonio Caso's argument suggest about his view of the government's real priorities?",
+     "Has your country ever passed a law that many people saw as targeting one religious or cultural group?",
+     "Is it ever possible to restrict religious dress in schools without being discriminatory?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Bdnews24",
+     "headline": "Italy approves ban on face veil in school, 30% cap on foreign students",
+     "url": "https://bdnews24.com/world/gob1u8h6ev",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy your time at school when you were younger?",
+     "Did your school have any rules about what you could wear?",
+     "Do you think school rules are generally fair?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to follow a rule you did not fully agree with",
+     "points": [
+      "What the rule was and where it applied",
+      "When this happened and how long it affected you",
+      "Who made the rule and how the people around you felt about it"
+     ],
+     "explain": "and explain how you dealt with it and whether your feelings about the rule changed over time"
+    },
+    "p3": [
+     "Do you think schools should be allowed to have rules about what students wear? Why or why not?",
+     "Some people say that having the same rules for everyone in a school helps students feel equal. Do you agree?",
+     "How should a government balance the needs of different cultural or religious groups within its school system?",
+     "Is it ever justifiable for a country to limit the number of foreign students in a classroom? What are the possible consequences of such a policy?"
+    ]
+   }
+  },
+  {
+   "id": "va-schools-screening",
+   "order": 63,
+   "place": "Charlottesville, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Over 500 school staff were never checked for child abuse",
+    "high": "Virginia school district's failure to screen staff triggers federal investigation"
+   },
+   "teaser": {
+    "low": "A school district hired hundreds of people without doing important safety checks.",
+    "high": "A systemic breakdown in background screening has exposed students to unvetted staff and drawn federal intervention."
+   },
+   "why": "Whether the failure was an honest administrative mistake or a sign of deeper, deliberate neglect — and who should be held responsible.",
+   "exam": "To what extent should central government be able to override local authorities when child safeguarding failures come to light?",
+   "hook": {
+    "low": "Should a school close if it cannot prove its staff are safe?",
+    "high": "When a school system fails to protect children, who bears the greatest responsibility — local officials, the state, or the government?"
+   },
+   "text": {
+    "a2": "In Virginia, USA, a school district hired more than 500 people without doing important safety checks. The checks are meant to find people who have hurt children before. When officials discovered this, they closed all 29 schools in the district for several days.\n\nThe US government then stopped the district's federal money until it fixes the problem. In another nearby city, 72 more school employees were also placed on leave because their checks were incomplete. Officials say no member of staff can work with children again until the checks are done.",
+    "b1": "A school district in Albemarle County, Virginia, hired over 500 staff members in the past three years without submitting their names to a state registry that records founded cases of child abuse and sexual assault. When an internal audit found this, the district shut all 29 of its schools for several days.\n\nThe US Department of Education froze the district's federal funding and opened a civil rights investigation. The crisis came after several serious criminal cases involving district staff, including a former teacher convicted of child sexual abuse and a principal charged with failing to report suspected abuse. Officials say staff cannot return to working with children until their registry checks are complete.",
+    "b2": "Albemarle County Public Schools in Virginia closed all 29 of its schools after an internal audit revealed that more than 500 employees had never been checked against a state registry that tracks founded complaints of child abuse, neglect, and sexual assault. The human resources team had simply failed to submit the required forms consistently over three years, even though those employees had passed standard criminal background checks.\n\nThe US Department of Education froze the district's federal funding and designated the entire Virginia state education authority a \"high-risk\" body, giving it 30 days to submit a corrective action plan. The failures came to light alongside serious criminal cases: a former staff member was charged with sexually assaulting students, a teacher pleaded guilty to possessing child sexual abuse material, and a principal was indicted for not reporting suspected abuse. A second district, Alexandria City, then placed 72 employees on leave after finding similar gaps in its own screening records.",
+    "c1": "Albemarle County Public Schools, a district of 14,000 students in Virginia, closed all 29 of its schools after an internal audit found that over 500 employees had never been submitted to a state child-welfare registry — a mandatory check that records founded complaints of abuse, neglect, and sexual assault. HR staff had not followed established procedures for three years. Officials were careful to note that the affected employees had passed standard criminal background checks and were not under active investigation, a distinction that matters: the registry check and the criminal check are separate safeguards designed to catch different things.\n\nThe federal response was immediate and severe. The US Department of Education froze the district's funding, opened a Title IX civil rights investigation, and moved to permanently bar at least five former officials from working in federally funded programmes. The state education authority was classified as \"high-risk\" and given 30 days to audit every school division in Virginia. The scandal deepened because it did not emerge in isolation: a former staff member had been charged with sexually assaulting students, a teacher had pleaded guilty to possessing child sexual abuse material, and a principal had been indicted for failing to report suspected abuse. Critics argue the administrative failure cannot be separated from that wider culture of neglect. A second district, Alexandria City, quickly announced that 72 of its own employees had also been placed on leave for the same gap — suggesting the problem may extend well beyond one county."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "audit",
+      "pos": "noun",
+      "def": "an official check of records or processes to find mistakes",
+      "ex": "An internal audit found that the forms had not been submitted.",
+      "forms": [
+       "audit",
+       "audit"
+      ]
+     },
+     {
+      "w": "registry",
+      "pos": "noun",
+      "def": "an official list that records important information",
+      "ex": "Her name was not on the child-abuse registry.",
+      "forms": [
+       "registry"
+      ]
+     },
+     {
+      "w": "mandatory",
+      "pos": "adjective",
+      "def": "required by a rule or law; not optional",
+      "ex": "Background checks are mandatory for anyone working with children.",
+      "forms": [
+       "mandatory"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area managed together as one unit, especially for schools",
+      "ex": "The district closed all its schools for several days.",
+      "forms": [
+       "district"
+      ]
+     },
+     {
+      "w": "suspend",
+      "pos": "verb",
+      "def": "to stop something for a period of time",
+      "ex": "The government suspended the school's funding.",
+      "forms": [
+       "suspended"
+      ]
+     },
+     {
+      "w": "abuse",
+      "pos": "noun",
+      "def": "cruel or violent treatment of another person",
+      "ex": "The registry records founded cases of child abuse.",
+      "forms": [
+       "abuse"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "affecting a whole system, not just one part",
+      "ex": "The report described a systemic failure in the hiring process.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "indicted",
+      "pos": "verb",
+      "def": "formally accused of a serious crime by an official legal process",
+      "ex": "The principal was indicted for failing to report suspected abuse.",
+      "forms": [
+       "indicted"
+      ]
+     },
+     {
+      "w": "corrective action plan",
+      "pos": "noun",
+      "def": "an official document describing steps taken to fix a proven failure",
+      "ex": "The state was given 30 days to submit a corrective action plan.",
+      "forms": [
+       "corrective action plan"
+      ]
+     },
+     {
+      "w": "safeguard",
+      "pos": "noun",
+      "def": "a measure put in place to prevent harm",
+      "ex": "The registry check and the criminal check are separate safeguards.",
+      "forms": [
+       "safeguards"
+      ]
+     },
+     {
+      "w": "intervention",
+      "pos": "noun",
+      "def": "an action taken by an authority to change or stop something",
+      "ex": "Federal intervention followed after the audit results became public.",
+      "forms": [
+       "intervention"
+      ]
+     },
+     {
+      "w": "designated",
+      "pos": "verb",
+      "def": "officially given a particular status or label",
+      "ex": "The state education authority was designated a high-risk body.",
+      "forms": [
+       "designated"
+      ]
+     },
+     {
+      "w": "bar",
+      "pos": "verb",
+      "def": "to officially prevent someone from doing something",
+      "ex": "Officials moved to bar five former employees from federally funded work.",
+      "forms": [
+       "bar",
+       "permanently bar"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the school district close all of its schools?",
+     "In your country, do schools carry out safety checks before hiring staff?",
+     "Do you think the government was right to stop the school's money until the problem was fixed?"
+    ],
+    "high": [
+     "What does the fact that a second district had the same gap suggest about how widespread the problem might be?",
+     "Have you ever worked somewhere where important rules were not followed consistently? What happened?",
+     "Is it fair to freeze a school's funding — which affects the children — in order to punish the adults who failed them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Oann",
+     "headline": "Education Dept. launches investigation into Va. schools after over 500 staffers found unscreened",
+     "url": "https://www.oann.com/newsroom/education-dept-launches-investigation-into-va-schools-after-over-500-staffers-found-unscreened/",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "albemarle-background-checks",
+   "order": 64,
+   "place": "Charlottesville, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "23 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia schools close after staff checks were missed",
+    "high": "Federal investigation targets Virginia district over failed child safety screening"
+   },
+   "teaser": {
+    "low": "A school district did not check hundreds of staff for child abuse records.",
+    "high": "A Virginia district's failure to run mandatory child-protection checks has drawn a federal civil rights investigation and the loss of federal funding."
+   },
+   "why": "Who is ultimately responsible when a school system fails to protect children — local administrators, the state, or the federal government?",
+   "exam": "To what extent should central governments intervene when local institutions fail in their duty of care to children?",
+   "hook": {
+    "low": "Should a school close if even one member of staff has not been checked?",
+    "high": "When a school system fails to screen staff properly, who should be held accountable — and how?"
+   },
+   "text": {
+    "a2": "A school district in Virginia, USA, closed all 29 of its schools last week. The reason was serious: around 500 staff had not completed an important background check. This check looks for records of child abuse.\n\nTwo employees had already been arrested — one for sexual misconduct with students and one for possessing child pornography. The US Department of Education started an investigation and said the district could lose federal funding until all staff are cleared.",
+    "b1": "A school district in Albemarle County, Virginia, closed all 29 of its schools after it emerged that around 500 employees had not completed a required child-protection check. Staff had undergone fingerprint criminal checks, but a separate search through Virginia's social services database — which looks for child abuse complaints — had been missed entirely.\n\nTwo employees had already been arrested: one on charges of sexual misconduct involving students, the other for possessing child pornography. The US Department of Education launched a civil rights investigation and ordered the state to withhold federal funding from the district. Officials said schools would remain closed until every member of staff was cleared.",
+    "b2": "Albemarle County Public Schools in Virginia closed all 29 of its schools after officials discovered that around 500 employees had never been checked against Virginia's child abuse database, as required by state law. Staff had completed fingerprint-based criminal background checks, but a separate search run by the Virginia Department of Social Services — specifically designed to flag child abuse complaints — had simply not been carried out.\n\nThe gap in screening had already had consequences. One employee had been arrested on charges of sexual misconduct involving students; another faced charges of possessing child pornography. The US Department of Education announced a civil rights investigation under Title IX and directed Virginia to withhold federal funding from the district. Federal funding there primarily supports students with disabilities and those from low-income households, making the financial pressure on the district significant.\n\nBy Monday, 519 of the 524 outstanding checks had been completed. The acting superintendent said the five remaining cases involved clerical errors on the forms, which would be corrected and resubmitted.",
+    "c1": "Albemarle County Public Schools in Virginia closed all 29 of its schools after it came to light that roughly 500 employees had never been screened against the Virginia Department of Social Services database — a check specifically intended to identify individuals with child abuse complaints on record. The district had ensured fingerprint-based criminal checks were in place, but had simply failed to carry out this second, legally required layer of protection.\n\nThe consequences of that omission were not abstract. One employee had been arrested earlier in the year on charges of sexual misconduct involving students; another had been charged with possessing child pornography. The US Department of Education responded by opening a civil rights investigation under Title IX — which prohibits sex-based discrimination and abuse in schools — and ordered the state to freeze federal funding to the district, money that largely supports students with disabilities and those from low-income families.\n\nThe case raises difficult questions about accountability. The federal government placed the state education authority itself on \"high-risk status,\" implying that Virginia had also failed to enforce its own laws. State legislators announced plans to introduce new legislation, and the governor's office ordered an audit of the processes that broke down. Critics might ask why a second, routine database check had gone unperformed for so long without anyone noticing — and whether a week-long school closure, disruptive as it is, was an adequate response to what the Education Secretary called \"an unfathomable failure.\""
+   },
+   "words": {
+    "low": [
+     {
+      "w": "background check",
+      "pos": "noun phrase",
+      "def": "a search of official records to see if someone has a criminal history",
+      "ex": "Every new employee must pass a background check before starting work.",
+      "forms": [
+       "background checks",
+       "background check"
+      ]
+     },
+     {
+      "w": "arrest",
+      "pos": "verb",
+      "def": "to take someone into police custody because they are suspected of a crime",
+      "ex": "Police arrested the man after the complaint was made.",
+      "forms": [
+       "arrested"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area with its own local government or administration",
+      "ex": "The school district covers twelve towns.",
+      "forms": [
+       "district"
+      ]
+     },
+     {
+      "w": "employee",
+      "pos": "noun",
+      "def": "a person who is paid to work for an organisation",
+      "ex": "The company has over two hundred employees.",
+      "forms": [
+       "employees",
+       "employee"
+      ]
+     },
+     {
+      "w": "funding",
+      "pos": "noun",
+      "def": "money given by a government or organisation to pay for something",
+      "ex": "The school lost its funding after breaking the rules.",
+      "forms": [
+       "funding"
+      ]
+     },
+     {
+      "w": "misconduct",
+      "pos": "noun",
+      "def": "unacceptable or dishonest behaviour, especially by someone in a position of trust",
+      "ex": "The teacher was dismissed for misconduct.",
+      "forms": [
+       "misconduct"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "screening",
+      "pos": "noun",
+      "def": "the process of checking people or things to find problems or dangers",
+      "ex": "Proper screening of staff can prevent serious harm.",
+      "forms": [
+       "screening"
+      ]
+     },
+     {
+      "w": "omission",
+      "pos": "noun",
+      "def": "something that has been left out or not done when it should have been",
+      "ex": "The omission of the checks put children at risk.",
+      "forms": [
+       "omission"
+      ]
+     },
+     {
+      "w": "withhold",
+      "pos": "verb",
+      "def": "to refuse to give something, or to delay giving it",
+      "ex": "The government threatened to withhold funding from the school.",
+      "forms": [
+       "withhold"
+      ]
+     },
+     {
+      "w": "civil rights",
+      "pos": "noun phrase",
+      "def": "the rights every person has to be treated equally and fairly under the law",
+      "ex": "The investigation focused on possible civil rights violations.",
+      "forms": [
+       "civil rights"
+      ]
+     },
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "the act of following rules, laws or official requirements",
+      "ex": "The district was not in full compliance with state law.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them to others",
+      "ex": "There were calls for greater accountability among school leaders.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "audit",
+      "pos": "noun",
+      "def": "an official examination of how an organisation has been working or spending money",
+      "ex": "The governor ordered an audit of the district's procedures.",
+      "forms": [
+       "audit"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Albemarle County close its schools?",
+     "In your country, do schools carry out background checks on teachers? Do you know how they work?",
+     "Do you think closing all 29 schools was the right decision, or was it too disruptive?"
+    ],
+    "high": [
+     "The article says federal funding in this district \"primarily supports students with disabilities and those from low-income households.\" What does this suggest about who is most affected by the funding freeze?",
+     "Have you ever been in a situation — at work or in life — where you discovered a serious rule had simply been ignored for a long time? What happened?",
+     "Is a week-long school closure a proportionate response to this kind of institutional failure, or does it punish the wrong people?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Courthousenews",
+     "headline": "Virginia school district under federal investigation after failing to comply with state background check requirements",
+     "url": "https://www.courthousenews.com/trumps-doe-takes-action-against-virginia-school-district-over-recent-background-check-issue/",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Do you enjoy learning new things at school or work?",
+     "What do you think makes a good teacher?",
+     "Did you feel safe at your school when you were growing up?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that rules or safety procedures were important",
+     "points": [
+      "what the situation was",
+      "when this happened",
+      "who was involved"
+     ],
+     "explain": "and explain why you felt the rules or safety checks really mattered"
+    },
+    "p3": [
+     "Who do you think should be responsible for keeping children safe in schools — teachers, school managers, or the government?",
+     "Do you think schools in your country do enough to check the backgrounds of people who work with children?",
+     "When a school makes a serious mistake, what do you think is a fair way to hold it accountable?",
+     "Some people say that too many rules and checks slow schools down and make it harder to hire good staff. Do you agree, and how should governments balance safety with practicality?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-constitution-amendments",
+   "order": 65,
+   "place": "Richmond, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "18 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia voters change three big laws",
+    "high": "Virginia enshrines abortion rights, same-sex marriage and felon suffrage in its constitution"
+   },
+   "teaser": {
+    "low": "People in Virginia voted to protect abortion, same-sex marriage and the right to vote after prison.",
+    "high": "Three constitutional amendments reshape civil rights in Virginia, locking in protections that a simple legislative majority can no longer undo."
+   },
+   "why": "Whether rights are safer written into a constitution or left to elected lawmakers — and who should decide.",
+   "exam": "To what extent should fundamental rights be protected by a constitution rather than left to ordinary legislation?",
+   "hook": {
+    "low": "Should people get their right to vote back after they leave prison?",
+    "high": "Once someone has served their sentence, should all their civil rights be automatically restored, or should some restrictions remain?"
+   },
+   "text": {
+    "a2": "In November 2026, people in Virginia voted on three changes to their state constitution. All three passed. From January 1, the new rules will be part of the law.\n\nThe first change protects the right to make decisions about pregnancy, including abortion. The second removes an old ban on same-sex marriage. The third gives people the right to vote again automatically when they leave prison. Before this, people convicted of serious crimes in Virginia lost their right to vote forever.",
+    "b1": "In the 2026 midterm elections, voters in Virginia approved three amendments to their state constitution. All three will become law on January 1.\n\nThe first amendment protects reproductive freedom, including the right to abortion. This became important after the US Supreme Court removed the national right to abortion in 2022. The second amendment removes the old rule that said marriage was only between a man and a woman, making same-sex marriage a constitutional right. The third ends the system under which a serious criminal conviction meant losing the right to vote permanently. Now, that right returns automatically when a person is released from prison. All three changes are now harder to reverse because they are part of the constitution, not just ordinary law.",
+    "b2": "Virginia voters in November 2026 approved all three amendments put to them, making significant changes to the state's constitution that will take effect on January 1.\n\nThe first amendment protects reproductive freedom at the state level, including abortion care and contraception. It was partly a response to the US Supreme Court's 2022 decision to remove the federal right to abortion and hand the matter back to individual states. Virginia's existing laws on abortion were written into ordinary legislation, which could be changed by a simple majority in the state assembly. A constitutional amendment is far harder to reverse, requiring approval across two separate legislative sessions and a public vote. The second amendment removes a 2006 clause that restricted marriage to a man and a woman, affirming that any two adults may marry regardless of sex. The third replaces the state's permanent removal of voting rights for people convicted of serious crimes with automatic restoration of those rights upon release from prison.",
+    "c1": "In the 2026 midterm elections, Virginia voters ratified all three proposed constitutional amendments, each addressing a civil rights question that had become newly urgent in recent years.\n\nThe first amendment establishes a state-level right to reproductive freedom — covering abortion, contraception, and related care — following the Supreme Court's 2022 ruling in Dobbs v. Jackson, which eliminated the federal constitutional right to abortion. Under Virginia's previous arrangements, reproductive rights existed only in ordinary statute, meaning a legislative majority could have tightened or removed them without a public vote. As law professor Daniel Ortiz noted, the amendment protects these freedoms against future majorities in the General Assembly. The constitutional route requires passage in two separate legislative sessions separated by an election, plus voter ratification — a significantly higher bar. The second amendment strikes the Marshall-Newman clause, which since 2006 had restricted marriage to a man and a woman and barred recognition of equivalent unions. The third replaces Virginia's permanent felony disenfranchisement — one of the stricter such systems in the country — with automatic restoration of voting rights on release from prison. Together, the three amendments illustrate a broader tension in democratic governance: whether fundamental rights are safer locked into a constitution, beyond the reach of shifting political majorities, or more legitimately left to the ongoing democratic process."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "amendment",
+      "pos": "noun",
+      "def": "an official change made to a law or constitution",
+      "ex": "The amendment made same-sex marriage legal in Virginia.",
+      "forms": [
+       "amendment",
+       "amendments"
+      ]
+     },
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially agree to something",
+      "ex": "Voters approved all three changes.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm or change",
+      "ex": "The new law protects the right to abortion.",
+      "forms": [
+       "protect",
+       "protects",
+       "protected"
+      ]
+     },
+     {
+      "w": "conviction",
+      "pos": "noun",
+      "def": "an official decision in court that someone is guilty of a crime",
+      "ex": "A conviction for a serious crime used to mean losing the right to vote.",
+      "forms": [
+       "conviction"
+      ]
+     },
+     {
+      "w": "release",
+      "pos": "noun",
+      "def": "the act of being allowed to leave prison",
+      "ex": "Voting rights are restored automatically on release.",
+      "forms": [
+       "release"
+      ]
+     },
+     {
+      "w": "permanent",
+      "pos": "adjective",
+      "def": "lasting forever, with no end",
+      "ex": "The old system made the loss of voting rights permanent.",
+      "forms": [
+       "permanent"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enshrine",
+      "pos": "verb",
+      "def": "to make a right or value officially and permanently part of a law",
+      "ex": "The amendment enshrines the right to same-sex marriage in the constitution.",
+      "forms": [
+       "enshrines",
+       "enshrined"
+      ]
+     },
+     {
+      "w": "ratify",
+      "pos": "verb",
+      "def": "to formally approve something, usually by a vote",
+      "ex": "Voters ratified all three amendments in November 2026.",
+      "forms": [
+       "ratified",
+       "ratification"
+      ]
+     },
+     {
+      "w": "disenfranchisement",
+      "pos": "noun",
+      "def": "the removal of a person's right to vote",
+      "ex": "Permanent disenfranchisement meant some people could never vote again.",
+      "forms": [
+       "disenfranchisement",
+       "disenfranchised"
+      ]
+     },
+     {
+      "w": "statute",
+      "pos": "noun",
+      "def": "a written law passed by a parliament or assembly",
+      "ex": "The right to abortion existed only in statute, not the constitution.",
+      "forms": [
+       "statute",
+       "statutory"
+      ]
+     },
+     {
+      "w": "restoration",
+      "pos": "noun",
+      "def": "the act of giving something back that was taken away",
+      "ex": "The amendment introduces automatic restoration of voting rights.",
+      "forms": [
+       "restoration",
+       "restore"
+      ]
+     },
+     {
+      "w": "legislative majority",
+      "pos": "noun phrase",
+      "def": "more than half of the members of a law-making body voting together",
+      "ex": "A legislative majority could change ordinary law without a public vote.",
+      "forms": [
+       "legislative majority"
+      ]
+     },
+     {
+      "w": "nuance",
+      "pos": "noun",
+      "def": "a small but important difference in meaning, feeling, or situation",
+      "ex": "The debate over constitutional versus statutory rights is full of nuance.",
+      "forms": [
+       "nuance"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which three things did Virginia voters agree to protect or change?",
+     "In your country, do people who leave prison get their rights back automatically?",
+     "Do you think the right to abortion should be written into a constitution? Why or why not?"
+    ],
+    "high": [
+     "Why does the article suggest a constitutional amendment offers stronger protection than an ordinary law?",
+     "Has your country ever held a public vote on a question about civil rights? What happened?",
+     "Is it right that a constitution can place certain rights beyond the reach of elected governments, or does that undermine democracy?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cavalierdaily",
+     "headline": "Virginia voters reshape State Constitution in 2026 midterm elections",
+     "url": "https://www.cavalierdaily.com/article/2026/11/virginia-voters-reshape-state-constitution-in-2026-midterm-elections",
+     "date": "2026-11-18"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about politics in your country?",
+     "Have you ever voted in an election or referendum?",
+     "Do you think ordinary people have enough say in how their country is run?"
+    ],
+    "p2": {
+     "task": "Describe a time when a rule or law changed and affected your life or the life of someone you know",
+     "points": [
+      "what the rule or law was before it changed",
+      "when the change happened and how you found out about it",
+      "who was affected by the change"
+     ],
+     "explain": "and explain how you felt about the change and whether you thought it was for the better or worse"
+    },
+    "p3": [
+     "Why do you think some rights are written into a country's constitution while others are simply passed as ordinary laws?",
+     "Some people say that judges should protect citizens' rights; others say elected politicians should. Which do you think is better?",
+     "How do you think public opinion on social issues such as marriage equality or voting rights has changed over the past few decades, and what has driven that change?",
+     "There is a view that putting rights into a constitution takes too much power away from elected governments. To what extent do you agree with this argument?"
+    ]
+   }
+  },
+  {
+   "id": "mark-warner-reelection",
+   "order": 66,
+   "place": "Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.4316,
+   "lon": -78.6569,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "4 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Democrat Mark Warner wins his fourth Senate term in Virginia",
+    "high": "Mark Warner secures fourth Senate term in Virginia midterms"
+   },
+   "teaser": {
+    "low": "A senator from Virginia won his election again after many years in the job.",
+    "high": "Virginia's long-serving Democratic senator beat his Republican challenger to win a fourth term."
+   },
+   "why": "Some people think it is good to have experienced senators who know the job well. Others think that staying too long gives one person too much power.",
+   "exam": "To what extent should there be limits on how many terms a politician can serve?",
+   "hook": {
+    "low": "Should politicians be allowed to keep their job for as long as voters want?",
+    "high": "Do term limits protect democracy, or do they simply remove experienced and effective leaders from power?"
+   },
+   "text": {
+    "a2": "Mark Warner is a Democrat politician from the state of Virginia in the United States. He has been a senator for a very long time. In the 2026 midterm elections, he ran against a Republican candidate called Bert Mizusawa.\n\nWarner won the election and will now serve a fourth term as senator. This means he will continue to work in the US Senate. Many Democrats did well in Virginia in this election.",
+    "b1": "Mark Warner, a Democratic senator from Virginia, won his fourth term in the US Senate in the 2026 midterm elections. He defeated his Republican opponent, Bert Mizusawa, to keep his seat. Warner has represented Virginia in the Senate for many years and is one of the most experienced members of his party.\n\nThe midterm elections took place across the United States, with voters choosing new members of Congress. Virginia was one of the states where the results were closely watched. Warner's win was seen as a strong result for Democrats in the state, though the full picture of results across the country took time to become clear.",
+    "b2": "Mark Warner, a Democratic senator from the state of Virginia, secured a fourth term in the US Senate after defeating Republican challenger Bert Mizusawa in the 2026 midterm elections. Warner has been a prominent figure in Democratic politics for decades, and his continued hold on the seat was seen as a sign of his strong standing with Virginia voters.\n\nThe midterms were held across the United States in November 2026, with control of Congress at stake in many races. Virginia attracted attention both for the Senate contest and for its House of Representatives races. While Warner's victory was a clear win for Democrats in the state, the broader national picture unfolded more slowly, as final results in many districts took time to confirm — a pattern that has become familiar in recent American elections.",
+    "c1": "Mark Warner, the long-serving Democratic senator from Virginia, won a fourth term in the US Senate at the 2026 midterm elections, defeating Republican candidate Bert Mizusawa. Warner's victory was among the more straightforward outcomes of an election night that, as has become customary in the United States, did not yield a complete national picture until well after polls closed.\n\nWarner's win raises a question that cuts across party lines: what does it mean for democracy when a politician holds the same seat for decades? His supporters argue that experience, seniority, and accumulated influence within the Senate allow a long-serving member to deliver more for their state. Critics, however, contend that lengthy tenure can entrench a political class that grows distant from the voters it represents, and that the absence of term limits in the Senate allows incumbents to build advantages that challengers — however capable — find nearly impossible to overcome. Virginia's results in 2026 suggest that, for now at least, its voters remain satisfied with the status quo."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "senator",
+      "pos": "noun",
+      "def": "a politician who is a member of the Senate, the upper part of a country's parliament",
+      "ex": "She became a senator after winning the state election.",
+      "forms": [
+       "senator",
+       "senators"
+      ]
+     },
+     {
+      "w": "term",
+      "pos": "noun",
+      "def": "a fixed period of time in an official job",
+      "ex": "The president is allowed to serve two terms.",
+      "forms": [
+       "term",
+       "fourth term"
+      ]
+     },
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a process where people vote to choose a leader or representative",
+      "ex": "There is a national election every five years.",
+      "forms": [
+       "election",
+       "elections"
+      ]
+     },
+     {
+      "w": "Democrat",
+      "pos": "noun",
+      "def": "a member or supporter of the Democratic Party in the US",
+      "ex": "The Democrat won the seat by a large number of votes.",
+      "forms": [
+       "Democrat",
+       "Democrats"
+      ]
+     },
+     {
+      "w": "defeat",
+      "pos": "verb",
+      "def": "to beat someone in a competition or vote",
+      "ex": "She defeated her opponent by more than ten thousand votes.",
+      "forms": [
+       "defeated"
+      ]
+     },
+     {
+      "w": "midterm",
+      "pos": "adjective",
+      "def": "happening in the middle of a government's time in power",
+      "ex": "Midterm elections often show how voters feel about the president.",
+      "forms": [
+       "midterm",
+       "midterms"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "incumbent",
+      "pos": "noun",
+      "def": "a person who currently holds an official position",
+      "ex": "The incumbent senator was expected to win easily.",
+      "forms": [
+       "incumbent",
+       "incumbents"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period of time a person holds a position",
+      "ex": "Her tenure as prime minister lasted almost eight years.",
+      "forms": [
+       "tenure"
+      ]
+     },
+     {
+      "w": "entrench",
+      "pos": "verb",
+      "def": "to fix something so firmly that it is very hard to change",
+      "ex": "Long-serving officials can become entrenched and resistant to new ideas.",
+      "forms": [
+       "entrench",
+       "entrenched"
+      ]
+     },
+     {
+      "w": "seniority",
+      "pos": "noun",
+      "def": "a higher rank or status gained by working somewhere for a long time",
+      "ex": "In the Senate, seniority often determines how much power a member has.",
+      "forms": [
+       "seniority"
+      ]
+     },
+     {
+      "w": "contend",
+      "pos": "verb",
+      "def": "to argue or claim that something is true",
+      "ex": "Critics contend that the system gives incumbents an unfair advantage.",
+      "forms": [
+       "contend",
+       "contends",
+       "contend"
+      ]
+     },
+     {
+      "w": "status quo",
+      "pos": "noun phrase",
+      "def": "the way things are now, without any change",
+      "ex": "Many voters chose to keep the status quo rather than take a risk.",
+      "forms": [
+       "status quo"
+      ]
+     },
+     {
+      "w": "challenger",
+      "pos": "noun",
+      "def": "someone who tries to take a position away from the person who currently holds it",
+      "ex": "The challenger ran a strong campaign but could not close the gap.",
+      "forms": [
+       "challenger",
+       "challengers"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many times has Mark Warner now been elected as a senator?",
+     "In your country, can politicians keep the same job for as long as voters re-elect them, or is there a limit?",
+     "Do you think it is better to have an experienced politician who has done the job for a long time, or a new person with fresh ideas?"
+    ],
+    "high": [
+     "What does the article suggest is one reason why challengers find it difficult to defeat long-serving senators?",
+     "In your country, do voters tend to re-elect familiar politicians, or do they prefer to vote for change? Why do you think that is?",
+     "Is it right that a democracy allows a person to hold the same powerful position for thirty or forty years?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatimes",
+     "headline": "Virginia Election Results 2026: Democrat Mark Warner defeats Bert Mizusawa to win a fourth Senate term-here's how Virginia's House candidates perform",
+     "url": "https://economictimes.indiatimes.com/news/international/us/virginia-election-results-2026-democrat-mark-warner-defeats-bert-mizusawa-to-win-a-fourth-senate-term-heres-how-virginias-house-candidates-perform/articleshow/135539776.cms",
+     "date": "2026-11-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about politics in your country?",
+     "Have you ever voted in an election?",
+     "Do you think it is important for young people to be interested in politics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to choose between two options",
+     "points": [
+      "what the two options were",
+      "when you had to make this choice",
+      "who helped you decide or whether you decided alone"
+     ],
+     "explain": "and explain how you felt about the choice you made"
+    },
+    "p3": [
+     "Do you think it is a good thing when a politician serves in the same role for a long time?",
+     "How do people in your country generally feel about career politicians — people who spend their whole working life in politics?",
+     "Some people say that having strict limits on how long a politician can stay in office would make democracy healthier. Do you agree?",
+     "In your view, is it more important for a government to have experienced leaders or fresh voices, and why is that balance so difficult to get right?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-poland-education",
+   "order": 67,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus and Poland agree to work together on education",
+    "high": "Cyprus and Poland sign four-year education and science pact"
+   },
+   "teaser": {
+    "low": "The two countries signed an agreement to share students, teachers and ideas until 2030.",
+    "high": "A new bilateral programme links schools, universities and STEM initiatives across two EU member states."
+   },
+   "why": "Whether international education agreements produce real change for students, or remain largely symbolic.",
+   "exam": "To what extent do international education partnerships benefit ordinary students rather than institutions?",
+   "hook": {
+    "low": "Has learning about a famous person ever made you more interested in a subject?",
+    "high": "Can a historical role model genuinely change the choices young people make about their careers?"
+   },
+   "text": {
+    "a2": "Cyprus and Poland signed an agreement to work together on education. The two countries will share students, teachers and ideas from 2026 to 2030. The agreement covers schools, universities and job training.\n\nOne early plan is a science competition inspired by Marie Curie, a Polish scientist who won the Nobel Prize twice. Schools in Cyprus already know about it. It is designed to get more girls interested in science, technology, engineering and mathematics.",
+    "b1": "Cyprus and Poland signed a four-year education agreement in Nicosia on Friday. It covers schools, universities and vocational training, and encourages student and teacher exchanges through programmes such as Erasmus+. The two countries have had diplomatic relations for 65 years.\n\nThe first project under the agreement is a science competition based on the life of Marie Curie, who was the first woman to win a Nobel Prize. The competition aims to build curiosity and research skills and to bring more girls into STEM subjects. Teachers can join an online seminar connected to the Marie Curie Museum in Poland to help them prepare their students.",
+    "b2": "Cyprus and Poland signed a new education, science, sport and youth programme in Nicosia on Friday, covering the period from 2026 to 2030. The agreement encourages exchanges of students and teachers through European schemes and promotes the sharing of knowledge between schools and universities. Cyprus's education minister called it a modern framework built on a 65-year friendship between the two nations.\n\nThe first initiative under the programme is a science competition inspired by Marie Curie, who won the Nobel Prize twice and remains a rare female figure in the history of science. The competition is designed to build research skills and critical thinking, with a particular focus on drawing more girls into STEM fields. Poland's minister raised broader concerns during her visit, including the effects of artificial intelligence on young people and the need for a minimum age of 15 for access to social media — a measure she wants introduced across the European Union.",
+    "c1": "Cyprus and Poland signed a four-year bilateral education programme in Nicosia on Friday, committing both countries to deeper cooperation in schools, universities and vocational training. The agreement encourages student and teacher mobility through established European schemes and promotes shared expertise between institutions. For Cyprus's education minister, the signing represented both a practical step and a symbol of a diplomatic relationship now entering its 66th year.\n\nThe first concrete project is a nationwide science competition inspired by Marie Curie — framed explicitly around her identity as a woman who broke through the barriers of her era, winning the Nobel Prize twice at a time when women were largely excluded from scientific institutions. The competition is designed to build curiosity, critical thinking and research skills, with a deliberate emphasis on increasing girls' participation in STEM. Poland's minister used her visit to press for wider EU action on children's access to social media, arguing that a minimum age of 15 for such platforms should be adopted across the bloc. She also highlighted STEM education as central to Europe's economic competitiveness, suggesting that the two countries have as much to gain from sharing policy experience as from exchanging students."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a formal decision made between two or more groups",
+      "ex": "The two countries signed an agreement to share ideas.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "exchange",
+      "pos": "noun",
+      "def": "when two people or groups give something to each other",
+      "ex": "Student exchange programmes let young people study abroad.",
+      "forms": [
+       "exchanges"
+      ]
+     },
+     {
+      "w": "competition",
+      "pos": "noun",
+      "def": "an event where people try to win by doing something better than others",
+      "ex": "She entered the science competition at her school.",
+      "forms": [
+       "competition"
+      ]
+     },
+     {
+      "w": "curiosity",
+      "pos": "noun",
+      "def": "a strong wish to know or learn about something",
+      "ex": "Good teachers try to build curiosity in their students.",
+      "forms": [
+       "curiosity"
+      ]
+     },
+     {
+      "w": "vocational",
+      "pos": "adjective",
+      "def": "connected to the skills needed for a particular job",
+      "ex": "He studied at a vocational training centre.",
+      "forms": [
+       "vocational"
+      ]
+     },
+     {
+      "w": "inspired",
+      "pos": "adjective",
+      "def": "based on the life or ideas of someone",
+      "ex": "The film was inspired by a true story.",
+      "forms": [
+       "inspired"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "bilateral",
+      "pos": "adjective",
+      "def": "involving exactly two countries or groups",
+      "ex": "The two governments signed a bilateral trade deal.",
+      "forms": [
+       "bilateral"
+      ]
+     },
+     {
+      "w": "mobility",
+      "pos": "noun",
+      "def": "the ability to move freely between places or positions",
+      "ex": "Student mobility across Europe has grown since Erasmus began.",
+      "forms": [
+       "mobility"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of countries that act together on shared issues",
+      "ex": "Several members of the bloc disagreed with the proposal.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "competitiveness",
+      "pos": "noun",
+      "def": "the ability of a country or organisation to succeed against others",
+      "ex": "Investment in education is seen as key to economic competitiveness.",
+      "forms": [
+       "competitiveness"
+      ]
+     },
+     {
+      "w": "initiative",
+      "pos": "noun",
+      "def": "a new plan or action intended to solve a problem or achieve something",
+      "ex": "The government launched an initiative to improve literacy.",
+      "forms": [
+       "initiative"
+      ]
+     },
+     {
+      "w": "expertise",
+      "pos": "noun",
+      "def": "a high level of knowledge or skill in a particular area",
+      "ex": "The two universities agreed to share their expertise.",
+      "forms": [
+       "expertise"
+      ]
+     },
+     {
+      "w": "parity",
+      "pos": "noun",
+      "def": "the state of being equal, especially in status or pay",
+      "ex": "There is still no parity between men and women in senior science roles.",
+      "forms": [
+       "—"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What subject is the new competition between Cyprus and Poland based on?",
+     "Is there a programme in your country that encourages students to study science or technology?",
+     "Do you think naming a competition after a famous person makes students more interested in a subject?"
+    ],
+    "high": [
+     "What does the article suggest is the Polish minister's main concern about young people and technology?",
+     "Have you ever been part of an international exchange or cooperation programme? What was it like?",
+     "Do you think governments should set a minimum age for using social media? What age would you choose, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Cyprus and Poland renew education cooperation",
+     "url": "https://cyprus-mail.com/2026/11/27/cyprus-and-poland-renew-education-cooperation",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy science classes when you were at school?",
+     "Have you ever taken part in a competition at school or university?",
+     "Do you think it is important for students to study abroad at some point in their lives?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something new that you found really interesting",
+     "points": [
+      "what you were learning about",
+      "when and where this happened",
+      "who helped you or inspired you to learn it"
+     ],
+     "explain": "and explain why it felt so interesting or important to you"
+    },
+    "p3": [
+     "Do you think student exchange programmes are useful, or do most students prefer to stay in their own country?",
+     "Why do you think fewer girls than boys tend to choose science subjects at university?",
+     "How much responsibility do governments have for making sure education systems in different countries work together?",
+     "Some people say that international education agreements look good on paper but change very little in practice. Do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "cyber-monday-warning",
+   "order": 68,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Be careful when you shop online this Cyber Monday",
+    "high": "Cyber Monday bargains come with serious risks for shoppers"
+   },
+   "teaser": {
+    "low": "Big discounts are not always real — here is what to check.",
+    "high": "Fake shops, hidden charges and pressure tactics make Cyber Monday a minefield."
+   },
+   "why": "Whether consumer protection laws are strong enough, and how much responsibility falls on shoppers versus platforms and sellers.",
+   "exam": "To what extent should online platforms be held responsible for fraudulent sellers advertising on their sites?",
+   "hook": {
+    "low": "Have you ever bought something online and regretted it?",
+    "high": "How much do you trust an online discount — and what would make you walk away?"
+   },
+   "text": {
+    "a2": "Cyber Monday is a big day for online shopping. Many shops offer large discounts. But some of these discounts are not real, and some sellers are not honest. Experts in Cyprus are telling shoppers to be careful.\n\nBefore you buy anything, check that the shop is real. Compare the price with other websites. Use a safe way to pay, like a credit card. If a price looks too good to be true, it probably is. Keep a copy of your order and payment details.",
+    "b1": "Cyber Monday offers shoppers another chance to find discounts after Black Friday, but it also attracts dishonest sellers and criminals. Authorities in Cyprus are warning people to check retailers carefully before buying anything online.\n\nA European Commission study found that nearly a third of online traders used incorrect prices when showing discounts. Some added extra items to customers' baskets without asking. Others used countdown timers to push people into buying quickly. In Cyprus, some sellers have also raised prices before a sale starts, so the \"discount\" is not real. Shoppers should check the final price, including delivery costs, before they confirm an order. If something goes wrong, EU rules give buyers 14 days to return most goods and get their money back.",
+    "b2": "Cyber Monday is not only a chance to save money — it is also an opportunity for fraudsters. Consumer protection authorities across Europe and in Cyprus are urging shoppers to look closely at any deal before they click \"buy\".\n\nA European Commission investigation in 2026 examined over 300 online traders and found widespread problems. Thirty per cent used misleading reference prices to make discounts appear larger than they were. Over a third attempted to add unwanted items to customers' baskets, often without clear consent. Pressure tactics — such as countdown timers and false claims about limited stock — were used by nearly one in five traders. Shoppers on social media should be especially cautious: fake shops regularly advertise on platforms such as Facebook and Instagram, often using unusually low prices to push people into fast decisions. Under EU rules, consumers generally have 14 days to return an online purchase, and products must carry a two-year guarantee. Keeping order confirmations and paying by credit card both offer important protection if things go wrong.",
+    "c1": "Cyber Monday presents a genuine dilemma for online shoppers: the discounts can be real, but so can the traps. Consumer protection bodies in Cyprus and across the EU are urging people to treat heavily advertised sales with scepticism rather than enthusiasm.\n\nThe scale of deceptive practice is significant. A European Commission investigation published in early 2026 found that 30 per cent of online traders used incorrect reference prices — a tactic that inflates the apparent size of a discount. More than a third tried to place optional items in customers' baskets, frequently without seeking clear consent, while nearly a fifth used artificial urgency through countdown timers or false stock warnings. These are not marginal abuses. They point to a commercial culture in which manipulation has become routine. In Cyprus specifically, the Consumers Association has noted that some retailers raise their prices in the weeks before a promotion, rendering the advertised reduction meaningless. EU law requires that discounts be calculated against the lowest price in the previous 30 days, but enforcement remains patchy. Social media has added a further layer of risk: fake shops built to look credible are regularly promoted through Facebook and Instagram, targeting shoppers who are already primed to spend. The practical advice — verify the retailer, compare prices independently, pay by card, keep records — is sound but places most of the burden on the consumer. The deeper question is whether platforms and regulators are doing enough to prevent deceptive sellers from reaching buyers in the first place."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "discount",
+      "pos": "noun",
+      "def": "a lower price than usual",
+      "ex": "The shop offered a 50% discount on shoes.",
+      "forms": [
+       "discount",
+       "discounts"
+      ]
+     },
+     {
+      "w": "retailer",
+      "pos": "noun",
+      "def": "a business that sells things directly to customers",
+      "ex": "Always check that the retailer has good reviews.",
+      "forms": [
+       "retailer",
+       "retailers"
+      ]
+     },
+     {
+      "w": "refund",
+      "pos": "noun",
+      "def": "money given back after returning a purchase",
+      "ex": "She asked for a refund because the item was broken.",
+      "forms": [
+       "refund"
+      ]
+     },
+     {
+      "w": "complaint",
+      "pos": "noun",
+      "def": "a statement that something is wrong or unfair",
+      "ex": "He made a complaint to the company about the late delivery.",
+      "forms": [
+       "complaint",
+       "complaints"
+      ]
+     },
+     {
+      "w": "receipt",
+      "pos": "noun",
+      "def": "a document showing that you have paid for something",
+      "ex": "Keep your receipt in case there is a problem.",
+      "forms": [
+       "receipt"
+      ]
+     },
+     {
+      "w": "checkout",
+      "pos": "noun",
+      "def": "the final step when you pay for things online",
+      "ex": "Extra charges appeared at the checkout.",
+      "forms": [
+       "checkout"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "fraudulent",
+      "pos": "adjective",
+      "def": "intended to trick or cheat people",
+      "ex": "Several fraudulent sellers were removed from the platform.",
+      "forms": [
+       "fraudulent"
+      ]
+     },
+     {
+      "w": "manipulation",
+      "pos": "noun",
+      "def": "influencing someone in a dishonest or unfair way",
+      "ex": "Countdown timers are a form of manipulation.",
+      "forms": [
+       "manipulation"
+      ]
+     },
+     {
+      "w": "consent",
+      "pos": "noun",
+      "def": "permission freely given for something to happen",
+      "ex": "Items were added to the basket without the customer's consent.",
+      "forms": [
+       "consent"
+      ]
+     },
+     {
+      "w": "scepticism",
+      "pos": "noun",
+      "def": "doubt about whether something is true or genuine",
+      "ex": "Shoppers should approach big discounts with scepticism.",
+      "forms": [
+       "scepticism"
+      ]
+     },
+     {
+      "w": "deceptive",
+      "pos": "adjective",
+      "def": "designed to give a false impression",
+      "ex": "The advertising was found to be deceptive.",
+      "forms": [
+       "deceptive"
+      ]
+     },
+     {
+      "w": "inflates",
+      "pos": "verb",
+      "def": "makes a number or amount appear larger than it really is",
+      "ex": "Raising prices before a sale inflates the apparent discount.",
+      "forms": [
+       "inflates",
+       "inflate"
+      ]
+     },
+     {
+      "w": "enforcement",
+      "pos": "noun",
+      "def": "the act of making sure rules are actually followed",
+      "ex": "Enforcement of pricing laws remains inconsistent across the EU.",
+      "forms": [
+       "enforcement"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do experts advise shoppers to do before buying something online?",
+     "Do shops in your country use countdown timers or \"almost sold out\" messages? Does it affect what you do?",
+     "Do you think it is the shopper's responsibility to check for fake deals, or should websites do more to stop them?"
+    ],
+    "high": [
+     "What does the article suggest about the gap between consumer protection laws and how well they are actually applied?",
+     "Have you ever been misled by an online discount — or do you check prices carefully? What made the difference?",
+     "Should social media platforms be legally responsible when fraudulent shops advertise on them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "What Cyprus consumers should watch out for this Cyber Monday",
+     "url": "https://cyprus-mail.com/2026/11/30/what-cyprus-consumers-should-watch-out-for-this-cyber-monday",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you enjoy shopping online, or do you prefer going to actual shops?",
+     "How often do you buy things online?",
+     "Have you ever bought something online that turned out to be disappointing?"
+    ],
+    "p2": {
+     "task": "Describe a time when you got a good deal while shopping",
+     "points": [
+      "what you bought",
+      "when and where you found the deal",
+      "who you were with or who told you about it"
+     ],
+     "explain": "and explain how you felt about getting that deal"
+    },
+    "p3": [
+     "Do you think most people are careful enough when they shop online, or do they tend to act too quickly?",
+     "Who do you think should be more responsible for protecting shoppers online — the government, the shopping platforms, or the shoppers themselves?",
+     "Some people argue that big online retailers have too much power over both consumers and smaller businesses. How far do you agree?",
+     "Do you think consumer protection laws in your country are strong enough to keep up with the way online shopping is changing?"
+    ]
+   }
+  },
+  {
+   "id": "sap-github-tokens-hack",
+   "order": 69,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers may have stolen SAP workers' digital keys and changed company code",
+    "high": "SAP confirms security incident after reported theft of developer tokens and source-code alterations"
+   },
+   "teaser": {
+    "low": "Someone may have broken into SAP's coding systems using stolen digital keys.",
+    "high": "A reported breach at SAP raises hard questions about whether tampered code could reach millions of business customers."
+   },
+   "why": "Companies often say \"no customer data was stolen\" after a breach, but that may not be the whole story — what else should they be forced to tell the public?",
+   "exam": "When a company suffers a cyber attack, how much detail should it be legally required to share with the public and with its customers?",
+   "hook": {
+    "low": "Have you ever had a password or account stolen?",
+    "high": "When a company is hacked, do customers have the right to know exactly what happened?"
+   },
+   "text": {
+    "a2": "SAP is a big German software company. Its programs help thousands of businesses around the world manage their money, staff and buying. Last week, a German magazine said that attackers stole digital keys from SAP workers. These keys let people log in to GitHub, the system SAP uses to write and store its computer code.\n\nSAP said it found suspicious activity and acted quickly to protect its customers. The company said it had found no sign that attackers got into customer business data. But SAP did not say whether anyone changed the company's code, or whether that code later reached customers.",
+    "b1": "SAP, one of Germany's largest software companies, confirmed a security incident after a report by the magazine Der Spiegel. According to an insider, attackers stole digital access tokens from SAP employees. These tokens work like keys — they let staff log in to tools such as GitHub, where SAP stores and builds its code. The attackers reportedly used the stolen tokens to copy and alter SAP's source code.\n\nSAP said it had found no evidence that anyone accessed customer business data. However, the company gave few other details — it did not say when the incident was discovered, which systems were affected, or whether any altered code was sent out to customers. The investigation is continuing, and the full picture is not yet clear.",
+    "b2": "SAP, the German business-software giant, confirmed a security incident after Der Spiegel reported that attackers stole authentication tokens from company employees. These tokens act as digital keys, granting access to systems such as GitHub, the platform SAP uses to develop and distribute its software. An insider told the magazine that the attackers used the stolen tokens to copy and alter SAP's source code. Der Spiegel also reported that SAP is handling the matter internally under the codename \"Project Granite.\"\n\nSAP stated that it had found no evidence of unauthorised access to customer business data, but declined to confirm the token theft or any code changes. That statement is narrow — it covers customer data, not the integrity of the code itself. The incident raises serious supply-chain concerns: if altered code entered a software release, it could affect the many businesses that depend on SAP's systems for finance, HR and procurement. The scope of the breach remains unclear, and the investigation is ongoing.",
+    "c1": "SAP, whose business software underpins the financial, HR and procurement operations of organisations worldwide, confirmed a security incident following a Der Spiegel report alleging that attackers stole authentication tokens from employees. Those tokens — functioning as persistent digital keys — reportedly gave the attackers access to GitHub repositories where SAP develops and ships its software. According to an insider, the intruders used that access to copy and alter source code. Der Spiegel further reported that the attackers may have employed agentic AI tools capable of acting autonomously, and that SAP responded internally under the codename \"Project Granite,\" restricting GitHub access, suspending automated development pipelines and replacing signing keys.\n\nSAP's public statement — that it found no evidence of unauthorised access to customer business data — was carefully worded and notably limited in scope. It says nothing about whether source code was accessed or altered, nor whether any modified code entered a build or reached customers. This distinction matters enormously in software supply-chain security: a company can truthfully report that no customer records were exposed while remaining silent on whether tampered code was shipped in an update. SAP has not identified which repositories or products were affected, and no attacker has been named. The incident follows an earlier attack in April, in which criminals hijacked SAP packages on the npm platform to distribute password-stealing malware. Taken together, the two incidents suggest that SAP's developer infrastructure has become a deliberate target."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital code used instead of a password to prove who you are",
+      "ex": "The hacker stole an employee's token and used it to log in.",
+      "forms": [
+       "tokens",
+       "token"
+      ]
+     },
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong or dishonest",
+      "ex": "The company noticed suspicious activity in its systems.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original written instructions that make a computer program work",
+      "ex": "Attackers reportedly copied and changed SAP's source code.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "alter",
+      "pos": "verb",
+      "def": "to change something, often in a small or hidden way",
+      "ex": "Someone may have altered the code before it was sent to customers.",
+      "forms": [
+       "altered",
+       "alter"
+      ]
+     },
+     {
+      "w": "access",
+      "pos": "noun",
+      "def": "the ability or right to enter or use something",
+      "ex": "The stolen tokens gave attackers access to SAP's systems.",
+      "forms": [
+       "access",
+       "unauthorized access"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an event, especially one that is unusual or dangerous",
+      "ex": "SAP confirmed it was dealing with a security incident.",
+      "forms": [
+       "incident",
+       "security incident"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "the process of proving that someone is who they claim to be",
+      "ex": "Stolen authentication tokens allowed the attackers to log in as real employees.",
+      "forms": [
+       "authentication tokens"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a place where computer code is stored and managed",
+      "ex": "The attackers reportedly accessed several private repositories on GitHub.",
+      "forms": [
+       "repositories",
+       "repository"
+      ]
+     },
+     {
+      "w": "supply chain",
+      "pos": "noun",
+      "def": "the whole series of steps and companies involved in making and delivering a product",
+      "ex": "A change to the code could affect every company in SAP's software supply chain.",
+      "forms": [
+       "supply-chain",
+       "supply chain"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the state of being complete, unaltered and trustworthy",
+      "ex": "The key question is whether the integrity of the released software was compromised.",
+      "forms": [
+       "integrity"
+      ]
+     },
+     {
+      "w": "agentic",
+      "pos": "adjective",
+      "def": "describing AI that can carry out tasks on its own without human input at each step",
+      "ex": "Investigators are looking at whether agentic AI tools were used in the attack.",
+      "forms": [
+       "agentic AI"
+      ]
+     },
+     {
+      "w": "codename",
+      "pos": "noun",
+      "def": "a secret name used for a project or operation",
+      "ex": "SAP reportedly handled its response under the codename \"Project Granite.\"",
+      "forms": [
+       "codename"
+      ]
+     },
+     {
+      "w": "signing key",
+      "pos": "noun",
+      "def": "a piece of data used to prove that software genuinely came from the company that claims to have made it",
+      "ex": "SAP replaced its signing keys as part of its response to the breach.",
+      "forms": [
+       "signing keys",
+       "signing key"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the attackers reportedly use the stolen tokens to do?",
+     "Have you ever heard of a company in your country being hacked? What happened?",
+     "Do you think SAP told the public enough about what happened? Why or why not?"
+    ],
+    "high": [
+     "SAP said there was no unauthorised access to \"customer business data\" — why might that statement be less reassuring than it sounds?",
+     "If you worked for a company that used SAP software, how would this incident change how you felt about your data?",
+     "Should governments force companies to publish full details of cyber attacks, even if doing so could embarrass the company or reveal security weaknesses?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Ibtimes",
+     "headline": "'Active' Security Incident: SAP Employees' GitHub Tokens Stolen in Reported Hack",
+     "url": "https://www.ibtimes.sg/active-security-incident-sap-employees-github-tokens-stolen-reported-hack-96740",
+     "date": "2026-11-27"
+    },
+    {
+     "outlet": "Thenextweb",
+     "headline": "SAP confirms security incident after reported GitHub breach",
+     "url": "https://thenextweb.com/news/sap-security-incident-github-breach",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use technology in your daily life?",
+     "Do you feel your personal information is safe online? Why or why not?",
+     "Have you ever had a problem with a password or account being hacked?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had a problem with technology or lost access to something important online.",
+     "points": [
+      "what the problem was",
+      "when it happened and how you discovered it",
+      "who you asked for help"
+     ],
+     "explain": "and explain how you felt and what you did to fix the situation."
+    },
+    "p3": [
+     "Why do you think companies sometimes give the public very limited information after a security breach?",
+     "How much responsibility do technology companies have to protect not just customer data but the systems and software they build?",
+     "Do you think governments should make stronger laws forcing companies to report exactly what was stolen or damaged in a cyberattack? Why?",
+     "Some people argue that as society depends more on a small number of large software companies, the risks to everyone grow much bigger. How far do you agree with this view?"
+    ]
+   }
   }
+ ],
+ "follow": [
+  "Italy",
+  "Virginia",
+  "Cyprus",
+  "SAP hack"
  ],
  "bigStories": [
   {
@@ -11547,11 +14187,5 @@ window.NEWS = {
    ],
    "included": "iran-starlink-attack"
   }
- ],
- "follow": [
-  "Italy",
-  "Virginia",
-  "Cyprus",
-  "SAP hack"
  ]
 };

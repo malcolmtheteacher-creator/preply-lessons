@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "concedes": {means: "formally admits he or she has lost", ex: "SANCHEZ CONCEDES AS RIGHT CLAIMS MAJORITY"},
+  "slaughter": {means: "to kill large numbers of people violently", ex: "WARLORD VOWS TO SLAUGHTER RIVALS, SAYS PROSECUTOR"},
+  "signs off": {means: "stops broadcasting or performing for the last time", ex: "Veteran newsreader signs off after 30 years on air"},
+  "send-off": {means: "a farewell occasion or gesture", ex: "Thousands lined the streets to give the team a send-off"},
+  "dashes": {means: "destroys or ruins suddenly", ex: "\"Late injury dashes England's World Cup hopes\""},
+  "seals": {means: "makes something certain or final", ex: "\"City seal title with last-minute goal\""},
   "bolster": {means: "to make something stronger or more effective", ex: "UK vows to bolster defences after drone attack"},
   "unity": {means: "a government where rival sides agree to work together", ex: "RIVALS IN UNITY TALKS AFTER ELECTION DEADLOCK"},
   "lambastes": {means: "attacks strongly and publicly", ex: "China lambastes opposition candidate over foreign ties"},
