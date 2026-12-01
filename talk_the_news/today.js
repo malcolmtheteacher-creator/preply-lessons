@@ -11125,6 +11125,4030 @@ window.NEWS = {
      "When a society is deeply divided over a moral issue, is it ever truly possible for a government to find a solution that satisfies everyone? Why or why not?"
     ]
    }
+  },
+  {
+   "id": "israeli-generals-protect-palestinians",
+   "order": 56,
+   "place": "West Bank, Palestine",
+   "country": "Palestine",
+   "region": "mideast",
+   "lat": 32.0,
+   "lon": 35.2,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Retired Israeli generals help protect Palestinians from settler attacks",
+    "high": "Retired Israeli commanders defy their own government to shield Palestinians"
+   },
+   "teaser": {
+    "low": "Old Israeli military leaders are picking olives with Palestinians to protect them.",
+    "high": "Former generals stand with Palestinian farmers as settler violence reaches record levels."
+   },
+   "why": "Whether individual acts of conscience can matter when the state itself is accused of enabling violence.",
+   "exam": "To what extent should retired public figures use their status to challenge government policy?",
+   "hook": {
+    "low": "Have you ever spoken up when you felt your country was doing something wrong?",
+    "high": "When a government fails to protect its own people, how far should private citizens go to fill that gap?"
+   },
+   "text": {
+    "a2": "Israeli settlers in the West Bank have been attacking Palestinian farmers. Some retired Israeli generals now go to the farms to try to keep the farmers safe. One general, Amram Mitzna, is 81 years old. He said he is ashamed of what his government is doing.\n\nThe United Nations says settler attacks are at their highest level ever. In October alone, there were 466 attacks. Israeli settlers also set fire to two Christian churches and wrote the words \"Religious War\" on the walls. Many leaders around the world said the attacks were wrong.",
+    "b1": "A group of retired Israeli generals is volunteering to protect Palestinian farmers during the olive harvest in the West Bank. One of them, 81-year-old Amram Mitzna, once commanded all Israeli forces in the West Bank. He said the Israeli government is supporting what he called \"Jewish terror\" and that he is ashamed of his country.\n\nThe United Nations recorded 466 settler attacks on Palestinians in October alone, the worst month ever measured. Israeli settlers also set fire to two churches and wrote \"Religious War\" on their walls. Israel's president, prime minister, and the US ambassador all condemned the church attacks. But critics say very few settlers are ever charged with a crime — one human rights group found that 93% of investigations since 2005 ended without anyone being prosecuted.",
+    "b2": "Retired Israeli generals are picking olives alongside Palestinian farmers in the West Bank, trying to protect them from settler attacks. Amram Mitzna, 81, once commanded all Israeli forces in the territory. He said the Israeli government supports what he called \"Jewish terror.\" Another former general compared staying silent to the silence of ordinary Germans during the Nazi era — a comparison that has become more common in Israeli political debate, though it remains deeply controversial.\n\nThe United Nations recorded 466 settler attacks in October alone, the highest monthly figure ever. That same week, Israeli settlers set fire to two Christian churches and wrote \"Religious War\" on the walls during the Advent season. Israel's president, prime minister, and the US ambassador all condemned the attacks. Yet the Israeli human rights group Yesh Din found that 93% of settler violence investigations since 2005 ended without prosecution, which it says is evidence that the state deliberately allows the violence to continue. Israel's own High Court recently ruled that the state was violating its duty to protect Palestinians in the West Bank.",
+    "c1": "A group of retired Israeli generals has been joining Palestinian farmers during the olive harvest in the West Bank, placing themselves between the farmers and settlers who have been attacking them. Among them is 81-year-old Amram Mitzna, formerly the most senior military commander in the territory. He described the Israeli government as \"supporting Jewish terror\" and said he is ashamed of his country. A colleague drew a parallel with the passivity of ordinary Germans under Nazism — a comparison that has spread through Israeli protest culture and private discourse, and that speaks to the depth of the rupture within Israeli society over government policy.\n\nThe scale of the violence makes the state's response harder to defend. The UN recorded 466 settler attacks in October alone — the worst single month since records began. Settlers also set fire to two Christian churches during Advent, writing \"Religious War\" on the walls. World leaders condemned the acts swiftly. But condemnation has not translated into accountability: Yesh Din, an Israeli human rights organisation, found that 93% of all settler violence investigations since 2005 ended without prosecution. Of 31 indictments in the first half of this year, only three involved ideologically motivated violence against Palestinians. Israel's High Court has called this an \"intolerable\" neglect of the state's legal duty as an occupying power. Critics argue that the pattern is not negligence but policy — that the violence serves to push Palestinians off land and expand Israeli control."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "settler",
+      "pos": "noun",
+      "def": "a person who moves to live in a territory where another group already lives",
+      "ex": "Settlers have built new homes on Palestinian land.",
+      "forms": [
+       "settlers",
+       "settler"
+      ]
+     },
+     {
+      "w": "volunteer",
+      "pos": "verb",
+      "def": "to offer to do something without being paid",
+      "ex": "She volunteered to help at the harvest.",
+      "forms": [
+       "volunteering",
+       "volunteered"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent act against a person or place",
+      "ex": "There were hundreds of attacks on farms last year.",
+      "forms": [
+       "attacks",
+       "attack"
+      ]
+     },
+     {
+      "w": "ashamed",
+      "pos": "adjective",
+      "def": "feeling bad or embarrassed about something wrong",
+      "ex": "He said he was ashamed of his government.",
+      "forms": [
+       "ashamed"
+      ]
+     },
+     {
+      "w": "condemn",
+      "pos": "verb",
+      "def": "to say publicly that something is very wrong",
+      "ex": "Leaders around the world condemned the fire.",
+      "forms": [
+       "condemned",
+       "condemn"
+      ]
+     },
+     {
+      "w": "investigate",
+      "pos": "verb",
+      "def": "to look carefully into something to find out what happened",
+      "ex": "Police opened an investigation into the fires.",
+      "forms": [
+       "investigation",
+       "investigated"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "being made to answer for one's actions",
+      "ex": "There is little accountability for settler violence in the courts.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "prosecute",
+      "pos": "verb",
+      "def": "to bring someone to court because they may have committed a crime",
+      "ex": "Only three settlers were prosecuted for crimes against Palestinians.",
+      "forms": [
+       "prosecuted",
+       "prosecution"
+      ]
+     },
+     {
+      "w": "indictment",
+      "pos": "noun",
+      "def": "a formal charge against someone in a legal system",
+      "ex": "Most investigations ended without an indictment.",
+      "forms": [
+       "indictments",
+       "indictment"
+      ]
+     },
+     {
+      "w": "occupation",
+      "pos": "noun",
+      "def": "the control of a territory by a foreign military power",
+      "ex": "International law places duties on a state during occupation.",
+      "forms": [
+       "occupying",
+       "occupied"
+      ]
+     },
+     {
+      "w": "rupture",
+      "pos": "noun",
+      "def": "a serious and sudden break in a relationship or system",
+      "ex": "The debate over settler violence reveals a rupture within Israeli society.",
+      "forms": [
+       "rupture"
+      ]
+     },
+     {
+      "w": "negligence",
+      "pos": "noun",
+      "def": "a failure to take proper care, often with serious consequences",
+      "ex": "Critics say the state's inaction is not negligence but deliberate policy.",
+      "forms": [
+       "negligence",
+       "neglect"
+      ]
+     },
+     {
+      "w": "parallel",
+      "pos": "noun",
+      "def": "a similarity between two different situations",
+      "ex": "He drew a parallel between current events and the Nazi era.",
+      "forms": [
+       "parallel",
+       "parallels"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do the retired generals do at the Palestinian farms?",
+     "Do you think it is easy or difficult to speak out against your own government? Why?",
+     "Should ordinary people try to protect others when the police do not act? What do you think?"
+    ],
+    "high": [
+     "What does the 93% figure suggest about how the Israeli legal system deals with settler violence?",
+     "Has there been a time in your country's history when individuals had to act because institutions failed? What happened?",
+     "Is drawing comparisons to the Nazi era ever a fair or useful thing to do in a political argument? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-01"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+     "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think ordinary people can make a difference in their local community?",
+     "Have you ever stood up for someone who was being treated unfairly?",
+     "Is it important for older, experienced people to speak out about problems they see?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know took a brave or unexpected action to help others",
+     "points": [
+      "What the situation was and what made it difficult or surprising",
+      "When this happened and where you were",
+      "Who was involved and what exactly they did"
+     ],
+     "explain": "and explain why you think this action took courage"
+    },
+    "p3": [
+     "Why do you think some people choose to speak out against their own government or organisation?",
+     "How much responsibility do ordinary citizens have when their government does something they believe is wrong?",
+     "Do you think international organisations like the United Nations can really protect people caught in violent conflicts? Why or why not?",
+     "Some people argue that individual acts of conscience change very little when powerful systems support injustice. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "tribals-protest-dam-india",
+   "order": 57,
+   "place": "Siang Valley, Arunachal Pradesh, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 28.15,
+   "lon": 94.9,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Tribal people in India say a giant dam will destroy their homes",
+    "high": "Indigenous communities defy Modi government over Himalayan mega-dam"
+   },
+   "teaser": {
+    "low": "Around 160,000 tribal people could lose their land if the dam is built.",
+    "high": "The Adi people of northeast India are fighting a $13 billion dam they say will swallow their villages and erase their way of life."
+   },
+   "why": "Governments often argue that big energy projects serve the national interest, but the people whose land is taken rarely share in the benefits.",
+   "exam": "To what extent should governments be able to override the objections of local communities when building large infrastructure projects?",
+   "hook": {
+    "low": "Should a government be allowed to flood villages to build a dam?",
+    "high": "When national energy needs conflict with the rights of indigenous communities, whose interests should come first?"
+   },
+   "text": {
+    "a2": "Around 160,000 Adi tribal people live in the Siang Valley in northeast India. The Indian government wants to build a very large dam on the Siang river. The Adi people say the dam will flood at least 27 of their villages and destroy their farmland.\n\nThe Adi people have been fighting against this dam for decades. In October, police attacked protesters with batons and arrested nearly a dozen activists. Some protesters set fire to a government office. Despite the crackdown, many Adi people say they will never accept the dam.",
+    "b1": "The Adi are an indigenous tribe in Arunachal Pradesh, a state in northeast India. The government plans to build an enormous dam on the Siang river, which the Adi consider sacred. Their own surveys say the dam will submerge at least 27 villages and affect many more. It will also destroy the terraced rice fields and orange orchards that families depend on for their income.\n\nThe Adi have been opposing dams on the Siang since the 1980s. After written appeals to the state government produced no result, thousands took to the streets in October. Police responded with batons and tear gas, and arrested nearly a dozen activists. Rather than quieten the protests, the crackdown made the resistance stronger. Many residents say they are prepared to die before they give up their ancestral land.",
+    "b2": "The Adi people of India's Arunachal Pradesh state are fighting a government plan to build one of the country's largest hydropower dams on the Siang river. The 290-metre structure would submerge at least 27 villages and displace around 160,000 people. The Adi regard the Siang as a sacred river central to their spiritual life and their system of justice. The dam would also destroy the terraced rice farming and orange orchards that sustain entire communities.\n\nThe government argues the dam is partly a response to China building a far larger dam upstream, and that it will protect Indian communities from downstream flooding. The Adi reject this reasoning entirely. After formal appeals were ignored, mass protests began in October. Police used batons and tear gas, and arrested activists under an anti-terrorism law. Protesters burned a government energy office in response. One man arrested and later released said the resistance goes back to his father's generation and will not stop. Many residents have stated plainly that the dam can only be built over their dead bodies.",
+    "c1": "In India's remote northeast, a confrontation is sharpening between state power and indigenous rights. The Adi, a Tibeto-Burman tribe of around 160,000 people, face displacement if the government proceeds with the Siang Upper Multipurpose Project — a 290-metre dam on the Siang river estimated to cost $13.2 billion. Their own surveys indicate at least 27 villages would be submerged and dozens more affected, destroying the terraced rice cultivation and orange farming that underpin the local economy. The Siang is not merely a water source; in Adi spiritual life it is a sacred entity, invoked in oaths and woven into communal identity across generations.\n\nNew Delhi defends the project partly on strategic grounds: China began construction of a 60,000-megawatt dam upstream in Tibet, and India says its own dam will buffer communities against any sudden release of water from Chinese territory. The Adi dismiss this justification as a pretext and note that the valley sits in one of the most seismically active zones in the world. When peaceful appeals to the state government failed, protests escalated in October. Police responded with batons, tear gas and arrests under anti-terrorism legislation — a response that, rather than suppressing dissent, appears to have deepened it. The episode raises a question that large democracies consistently struggle with: whether the promise of national energy security can legitimately be used to extinguish the land rights of people who were never consulted in the first place."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "displace",
+      "pos": "verb",
+      "def": "to force people to leave the place where they live",
+      "ex": "The floods displaced thousands of families.",
+      "forms": [
+       "displaced",
+       "displacement"
+      ]
+     },
+     {
+      "w": "sacred",
+      "pos": "adjective",
+      "def": "treated with great respect because of religious or spiritual meaning",
+      "ex": "The mountain is sacred to the local people.",
+      "forms": [
+       "sacred"
+      ]
+     },
+     {
+      "w": "submerge",
+      "pos": "verb",
+      "def": "to go under water, or to put something under water",
+      "ex": "The old town will submerge when the reservoir fills.",
+      "forms": [
+       "submerge",
+       "submerged"
+      ]
+     },
+     {
+      "w": "ancestral",
+      "pos": "adjective",
+      "def": "belonging to or inherited from your family's distant past",
+      "ex": "They refused to sell their ancestral land.",
+      "forms": [
+       "ancestral"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "verb",
+      "def": "to show publicly that you disagree with something",
+      "ex": "Hundreds gathered to protest the new law.",
+      "forms": [
+       "protest",
+       "protested",
+       "protesting"
+      ]
+     },
+     {
+      "w": "crackdown",
+      "pos": "noun",
+      "def": "strong action taken by the authorities to stop something",
+      "ex": "The crackdown on demonstrations led to dozens of arrests.",
+      "forms": [
+       "crackdown"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "indigenous",
+      "pos": "adjective",
+      "def": "originally from a particular place, not brought in from outside",
+      "ex": "Indigenous communities often have the strongest claim to ancestral land.",
+      "forms": [
+       "indigenous"
+      ]
+     },
+     {
+      "w": "displacement",
+      "pos": "noun",
+      "def": "being forced to leave your home, often permanently",
+      "ex": "The dam project would cause the displacement of entire villages.",
+      "forms": [
+       "displacement",
+       "displaced"
+      ]
+     },
+     {
+      "w": "seismically",
+      "pos": "adverb",
+      "def": "in relation to earthquakes and ground movement",
+      "ex": "The region is seismically active and has a history of major tremors.",
+      "forms": [
+       "seismically"
+      ]
+     },
+     {
+      "w": "dissent",
+      "pos": "noun",
+      "def": "open disagreement with official policy or authority",
+      "ex": "Arresting activists rarely ends dissent; it often inflames it.",
+      "forms": [
+       "dissent"
+      ]
+     },
+     {
+      "w": "pretext",
+      "pos": "noun",
+      "def": "a false or weak reason given to hide the real one",
+      "ex": "Critics said national security was just a pretext for taking the land.",
+      "forms": [
+       "pretext"
+      ]
+     },
+     {
+      "w": "extinguish",
+      "pos": "verb",
+      "def": "to completely end or destroy something",
+      "ex": "No court order has yet extinguished their claim to the valley.",
+      "forms": [
+       "extinguish",
+       "extinguished"
+      ]
+     },
+     {
+      "w": "buffer",
+      "pos": "verb",
+      "def": "to reduce the harmful effect of something",
+      "ex": "Coastal wetlands can buffer communities against storm surges.",
+      "forms": [
+       "buffer",
+       "buffers"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many Adi villages could be flooded if the dam is built?",
+     "In your country, have communities ever been moved to make way for a big construction project? What happened?",
+     "Do you think the Adi people are right to block the roads and refuse to leave — or should they accept the government's decision?"
+    ],
+    "high": [
+     "The article says China's dam upstream was one reason India pushed ahead with its own project. How does this change the way you see the Indian government's decision?",
+     "Have you ever seen a situation where people fought for years to protect something — land, a building, a tradition — against a powerful institution? What was the result?",
+     "Is it ever justifiable for a government to forcibly displace communities for an infrastructure project, even if the majority of the country would benefit?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
+     "url": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever had to leave a place that was important to you?",
+     "Are there any places in your area that you feel should be protected from development?",
+     "Do you think local people should have a say in big construction projects near their homes?"
+    ],
+    "p2": {
+     "task": "Describe a place that is very special or meaningful to you",
+     "points": [
+      "What the place looks like and what makes it special",
+      "When you first went there and how often you visit",
+      "Who you usually go there with or who else values that place"
+     ],
+     "explain": "and explain how you would feel if that place were permanently destroyed"
+    },
+    "p3": [
+     "Why do governments sometimes go ahead with large projects even when local communities strongly object?",
+     "How should a country balance the need for new energy with the rights of people who live on the land being developed?",
+     "Do you think communities that lose their land for national projects should receive more than just financial compensation? What else might they need?",
+     "Some argue that economic development will always create winners and losers, and that is simply unavoidable. To what extent do you think this is an acceptable position for a government to take?"
+    ]
+   }
+  },
+  {
+   "id": "ross-dark-sky-town",
+   "order": 58,
+   "place": "Ross, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -41.9,
+   "lon": 147.4833,
+   "topic": "environment",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Small town turns off its lights to see the stars",
+    "high": "Tasmanian village seeks official dark sky status to draw astrotourists"
+   },
+   "teaser": {
+    "low": "A town of 400 people is changing its street lights to protect the night sky.",
+    "high": "Ross, Tasmania, is pursuing international accreditation that could make its darkness a serious economic asset."
+   },
+   "why": "Whether protecting a natural environment is worth the cost and inconvenience to a local community.",
+   "exam": "To what extent should governments restrict artificial lighting in order to protect natural environments and support rural economies?",
+   "hook": {
+    "low": "When did you last see a really dark, starry sky?",
+    "high": "How much should a community be willing to change its daily life to protect a natural asset?"
+   },
+   "text": {
+    "a2": "Ross is a small town in Tasmania, Australia. Only about 400 people live there. The town is now changing its street lights. The new rules limit how bright the lights can be and when they can stay on.\n\nThe reason is simple: Ross wants to protect its dark night sky. With less light pollution, people can see the stars clearly. The town hopes to get official recognition as a \"dark sky community\". This could bring more visitors, especially in winter when tourism is usually slow.",
+    "b1": "Ross is a small town in the middle of Tasmania, Australia, with a population of around 400. The local council has approved new lighting rules that limit the brightness of signs, require street lights to point downward, and set hours when lights must be off. The goal is to protect the darkness of the night sky.\n\nThe town is applying to DarkSky International, the organisation that officially recognises places committed to reducing light pollution. If successful, Ross would become the first dark sky community in Tasmania and only the third in Australia. Local organisers believe the accreditation will attract visitors interested in stargazing and ecotourism, and help the local economy through the quieter winter months.",
+    "b2": "Ross, a town of roughly 400 people in central Tasmania, is working to become Australia's third officially recognised dark sky community. The local council has passed new outdoor lighting rules, a requirement for accreditation from DarkSky International, the global body that certifies places committed to reducing light pollution. The rules limit the brightness of illuminated signs, require street lights to be fully shielded so no light escapes upward, and restrict operating hours.\n\nThe project has been driven by a local committee chair, Nigel Davies, who first proposed the idea in late 2024. He argues that official recognition would bring economic benefits by attracting astrotourists, particularly during winter when visitor numbers are low. The local mayor has described the night sky as one of Ross's greatest natural assets. An application has already been submitted, and a decision could come before the end of the year. Davies hopes that if Ross succeeds, other Tasmanian towns will follow.",
+    "c1": "Ross, a settlement of around 400 people in Tasmania's central midlands, has taken a significant step toward becoming the island state's first internationally accredited dark sky community. Following a unanimous decision by the local council, new outdoor lighting regulations are now in force. These require street lights to be fully shielded to prevent upward spill, cap the brightness of commercial signage, and set operating hours for public lights — all conditions required by DarkSky International before it will grant formal recognition.\n\nThe initiative, driven largely by one local committee chair over two years, rests on a straightforward economic argument: darkness, properly protected, is a sellable asset. Accreditation, its supporters say, would draw astrotourists and ecotourists, extend the visitor season into winter, and position Ross within a small group of globally recognised dark sky destinations. There are fewer than 300 such places in the world. What makes the case interesting is the tension it reveals between light as convenience and light as pollution — a tension most urban populations never have to resolve. Davies acknowledges that cities like Sydney or Melbourne could never pursue this, which is precisely what makes the rural setting valuable. Whether the accreditation delivers the economic returns promised remains to be seen, but the planning decision itself gives the community enforceable protection for a natural asset that, once lost to light pollution, would be very hard to recover."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "rules",
+      "pos": "noun",
+      "def": "things you must or must not do",
+      "ex": "The new rules say lights must point downward.",
+      "forms": [
+       "rules"
+      ]
+     },
+     {
+      "w": "lights",
+      "pos": "noun",
+      "def": "electric lamps in public places",
+      "ex": "The town is changing its street lights.",
+      "forms": [
+       "lights"
+      ]
+     },
+     {
+      "w": "bright",
+      "pos": "adjective",
+      "def": "giving out a lot of light",
+      "ex": "The signs cannot be too bright at night.",
+      "forms": [
+       "bright",
+       "brightness"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "keep something safe from harm",
+      "ex": "They want to protect the dark night sky.",
+      "forms": [
+       "protect"
+      ]
+     },
+     {
+      "w": "visitor",
+      "pos": "noun",
+      "def": "a person who travels to a place",
+      "ex": "The town hopes to attract more visitors in winter.",
+      "forms": [
+       "visitors"
+      ]
+     },
+     {
+      "w": "award",
+      "pos": "noun",
+      "def": "official recognition given for something",
+      "ex": "The organisation gives an award to dark sky places.",
+      "forms": [
+       "award",
+       "accreditation (explained in text)"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "accreditation",
+      "pos": "noun",
+      "def": "official approval given by a recognised authority",
+      "ex": "The town needs accreditation before it can call itself a dark sky community.",
+      "forms": [
+       "accreditation",
+       "accredited"
+      ]
+     },
+     {
+      "w": "light pollution",
+      "pos": "noun phrase",
+      "def": "unwanted artificial light that makes the night sky hard to see",
+      "ex": "Cities produce so much light pollution that few stars are visible.",
+      "forms": [
+       "light pollution"
+      ]
+     },
+     {
+      "w": "shield",
+      "pos": "verb",
+      "def": "cover or block something to stop it spreading",
+      "ex": "Street lights must be shielded so no light goes upward.",
+      "forms": [
+       "shielded"
+      ]
+     },
+     {
+      "w": "spill",
+      "pos": "noun",
+      "def": "light that escapes in an unwanted direction",
+      "ex": "The new rules are designed to prevent upward light spill.",
+      "forms": [
+       "spill"
+      ]
+     },
+     {
+      "w": "asset",
+      "pos": "noun",
+      "def": "something valuable that belongs to or benefits someone",
+      "ex": "A clean river is an important natural asset for a town.",
+      "forms": [
+       "asset",
+       "assets"
+      ]
+     },
+     {
+      "w": "recognition",
+      "pos": "noun",
+      "def": "the act of officially accepting that something is real or valuable",
+      "ex": "Formal recognition from a global body would put Ross on the map.",
+      "forms": [
+       "recognition",
+       "recognised"
+      ]
+     },
+     {
+      "w": "drive",
+      "pos": "verb",
+      "def": "lead and push a project forward with energy",
+      "ex": "One local volunteer has driven the whole initiative for two years.",
+      "forms": [
+       "driven"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What new rules has Ross introduced about its street lights?",
+     "Is light pollution a problem in the place where you live? Can you see many stars at night?",
+     "Do you think it is a good idea for a town to change its lights to attract tourists?"
+    ],
+    "high": [
+     "What does the article suggest about why large cities could not follow Ross's example?",
+     "Have you ever visited a place specifically because of its natural environment? What made it worth going?",
+     "Is it fair to restrict what a business can do — such as how brightly it can light a sign — in order to protect a shared natural resource?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+     "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "Do you enjoy looking at the night sky? Have you ever seen a lot of stars clearly?",
+     "Have you ever visited a small town or village that felt very peaceful and different from city life?",
+     "Do you think people in your city or town are aware of light pollution?"
+    ],
+    "p2": {
+     "task": "Describe a time when you experienced nature in a way that really impressed you",
+     "points": [
+      "What you saw, heard or felt during the experience",
+      "When and where this happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain why this experience stayed in your memory"
+    },
+    "p3": [
+     "Why do you think many people living in cities rarely think about light pollution?",
+     "Should local councils be allowed to place strict rules on businesses and homeowners in order to protect the natural environment? Why or why not?",
+     "Some small towns try to attract tourists to boost their economy. What are the advantages and disadvantages of becoming a tourist destination for a small community?",
+     "To what extent do you think governments and local authorities have a responsibility to preserve natural environments, even when doing so limits economic activity or personal freedom?"
+    ]
+   }
+  },
+  {
+   "id": "fix-energy-bill-advice",
+   "order": 59,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Should you fix your energy bill this winter?",
+    "high": "Fixed tariffs, rising prices and the choices facing energy consumers"
+   },
+   "teaser": {
+    "low": "Energy bills are going up 26% — here is what you can do about it.",
+    "high": "With wholesale prices surging, the case for fixing your energy tariff is real but far from simple."
+   },
+   "why": "Whether fixing your energy price is smart depends on guesses about the future — and those guesses can cost or save a lot of money.",
+   "exam": "To what extent should governments intervene to protect consumers from energy price rises, rather than leaving people to manage their own costs?",
+   "hook": {
+    "low": "Do you try to use less energy at home to save money?",
+    "high": "When prices rise sharply, do you think it is better to fix costs in advance or stay flexible and hope for a fall?"
+   },
+   "text": {
+    "a2": "Energy bills in the UK will go up by 26% in January because gas prices are rising. The government is writing to millions of families to suggest they fix their energy price. A fixed tariff means you pay the same price for each unit of energy for one or two years.\n\nExperts say you should check all the deals available, not just what your own supplier offers. Some fixed deals are cheaper than the new rising price. But if energy prices fall later, a fixed deal might not save you money. You should also look at how you use energy at home — small changes, like turning down the heating a little, can help reduce your bill.",
+    "b1": "Energy bills in the UK are set to rise by 26% in January as a war in Iran pushes up gas prices. The UK government is writing to millions of families to suggest they consider a fixed energy tariff, which keeps the price per unit the same for one or two years, rather than changing every three months.\n\nHowever, deciding whether to fix is not easy. Some fixed deals are currently priced below the expected new cap, so they could save money if prices stay high. But if prices fall, those on a fixed deal could end up paying more than they need to. Experts also warn about exit fees — if you want to leave a fixed deal early, you may have to pay a large penalty. Comparing deals from different suppliers, not just your own, is strongly recommended. Making small changes to how you use energy at home — such as turning down the boiler's temperature slightly — can also reduce costs.",
+    "b2": "Energy bills in the UK will rise by 26% from January, driven by higher wholesale gas prices linked to the war in Iran. In an unusual step, the Chancellor is writing directly to millions of households, suggesting a fixed tariff — where the price per unit stays the same for one or two years — as a way to manage the increase.\n\nThe case for fixing is not straightforward. Some fixed deals are currently priced below the forecast new price cap, which makes them attractive while prices are high. But energy prices are hard to predict, and if they fall significantly, a long-term fixed deal could end up costing more than a standard variable tariff. Experts also urge consumers to check exit fees carefully before signing any deal — leaving early can be expensive.\n\nThere are other ways to ease the pressure. Paying by monthly direct debit is typically around £138 a year cheaper than paying on receipt of a bill. The government is providing a one-off £100 payment to homes in lower council tax bands, and people on means-tested benefits will receive £150 off their electricity bill automatically. Small changes in how energy is used — lowering boiler flow temperatures, cutting draughts, washing clothes at 30°C — can also reduce consumption noticeably.",
+    "c1": "UK energy bills are forecast to rise by 26% from January, as the war in Iran drives up global wholesale gas prices. The Chancellor's decision to write personally to millions of households, steering them towards fixed tariffs, marks an unusual degree of government involvement in what is normally treated as a consumer choice. A fixed tariff locks in the unit price of gas or electricity for one to two years, shielding households from further rises — but also from any future falls.\n\nThat tension is at the heart of the decision. Some fixed deals are currently available below the anticipated new price cap level, making them genuinely attractive while prices remain elevated. Yet energy markets are volatile, and a prolonged fall in wholesale prices would leave fixed-deal customers paying above the going rate with potentially heavy exit fees preventing them from switching. Consumer groups stress the importance of comparing deals across all suppliers, not only one's own, and of scrutinising the small print before committing.\n\nThe picture is complicated further by the uneven impact on different types of customer. Those paying by quarterly bill rather than direct debit pay significantly more. Prepayment customers — typically lower-income households — once faced a price penalty but now pay marginally less than the standard capped rate. Meanwhile, targeted government support, including a £100 winter payment for lower-band council tax properties and a £150 electricity discount for those on means-tested benefits, provides a floor of protection for the most vulnerable, even as the broader market leaves many households to navigate a genuinely difficult set of trade-offs on their own."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a set price charged for a service over a period of time",
+      "ex": "We moved to a fixed tariff so our gas price would not change.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "fix",
+      "pos": "verb",
+      "def": "to set something at a level that will not change",
+      "ex": "The company decided to fix the price for one year.",
+      "forms": [
+       "fix",
+       "fixed"
+      ]
+     },
+     {
+      "w": "unit",
+      "pos": "noun",
+      "def": "a single measured amount of something, used to calculate a bill",
+      "ex": "We use about 200 units of electricity each month.",
+      "forms": [
+       "unit",
+       "units"
+      ]
+     },
+     {
+      "w": "direct debit",
+      "pos": "noun",
+      "def": "a regular automatic payment taken from your bank account",
+      "ex": "Paying by direct debit is cheaper than paying when the bill arrives.",
+      "forms": [
+       "direct debit"
+      ]
+     },
+     {
+      "w": "consumption",
+      "pos": "noun",
+      "def": "the amount of energy, food or fuel that is used",
+      "ex": "Turning off lights can help reduce your energy consumption.",
+      "forms": [
+       "consumption"
+      ]
+     },
+     {
+      "w": "cap",
+      "pos": "noun",
+      "def": "an upper limit set on a price",
+      "ex": "The price cap means suppliers cannot charge more than a certain amount per unit.",
+      "forms": [
+       "cap"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "wholesale",
+      "pos": "adjective",
+      "def": "relating to the large-scale buying and selling of goods before they reach ordinary customers",
+      "ex": "A rise in wholesale gas prices usually leads to higher household bills.",
+      "forms": [
+       "wholesale"
+      ]
+     },
+     {
+      "w": "volatile",
+      "pos": "adjective",
+      "def": "likely to change suddenly and unpredictably",
+      "ex": "Energy markets have been volatile since the war began.",
+      "forms": [
+       "volatile"
+      ]
+     },
+     {
+      "w": "exit fee",
+      "pos": "noun",
+      "def": "a charge you must pay if you leave a contract before it ends",
+      "ex": "She checked the exit fee before signing the fixed deal.",
+      "forms": [
+       "exit fees"
+      ]
+     },
+     {
+      "w": "means-tested",
+      "pos": "adjective",
+      "def": "available only to people whose income is below a certain level",
+      "ex": "The discount is means-tested, so wealthier households will not receive it.",
+      "forms": [
+       "means-tested"
+      ]
+     },
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a set price structure for a service",
+      "ex": "Switching to a cheaper tariff can save hundreds of pounds a year.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "scrutinise",
+      "pos": "verb",
+      "def": "to examine something very carefully",
+      "ex": "Consumers are advised to scrutinise the terms of any energy deal before they sign.",
+      "forms": [
+       "scrutinising"
+      ]
+     },
+     {
+      "w": "elevated",
+      "pos": "adjective",
+      "def": "higher than normal",
+      "ex": "Prices have remained elevated since the conflict started.",
+      "forms": [
+       "elevated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What will happen to energy bills in the UK in January, and why?",
+     "Do energy prices in your country change often, and do people talk about it a lot?",
+     "Do you think the government should help people pay their energy bills, or should people manage this themselves?"
+    ],
+    "high": [
+     "Why might a fixed energy tariff turn out to be worse value than a variable one, even if it looks cheaper at the start?",
+     "In your country, do people generally trust the government to give good financial advice, or do they prefer to make these decisions independently?",
+     "Is it fair that people who pay quarterly rather than by direct debit end up paying more for the same energy — or is that a reasonable consequence of how they choose to manage their finances?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Should I fix my energy bill? Four things to consider as prices soar",
+     "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you usually try to save money on household bills, such as electricity or gas?",
+     "Have you ever had to make a financial decision that felt risky or uncertain?",
+     "Do you think young people today are good at managing money? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make an important decision about spending or saving money",
+     "points": [
+      "What the decision was and what your choices were",
+      "When this happened and what made it difficult",
+      "Who, if anyone, helped you decide what to do"
+     ],
+     "explain": "and explain whether you feel you made the right choice and why"
+    },
+    "p3": [
+     "Why do you think many people find it difficult to manage their energy or household bills effectively?",
+     "Should governments do more to protect ordinary households from sudden rises in the cost of essentials like energy? What could they do?",
+     "How much responsibility do you think individuals have for managing their own finances, compared with the responsibility of companies and governments to keep prices fair?",
+     "Some economists argue that allowing energy prices to rise and fall freely in the market leads to better outcomes in the long run. How convincing do you find this argument?"
+    ]
+   }
+  },
+  {
+   "id": "huw-edwards-documentary",
+   "order": 60,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Government warns Channel 4 over Huw Edwards documentary",
+    "high": "Culture secretary threatens regulatory action over Edwards documentary"
+   },
+   "teaser": {
+    "low": "A minister says Channel 4 could be fined for showing a documentary about a convicted sex offender.",
+    "high": "Lisa Nandy warns Channel 4 faces penalties if its Huw Edwards film cannot justify a public interest defence."
+   },
+   "why": "Whether giving a convicted offender a television platform serves the public or harms victims is a question people genuinely disagree on.",
+   "exam": "To what extent should governments be able to influence what broadcasters choose to show?",
+   "hook": {
+    "low": "Should a convicted criminal be allowed to tell their story on TV?",
+    "high": "Does giving a convicted person a media platform serve the public interest, or does it simply reward wrongdoing?"
+   },
+   "text": {
+    "a2": "Huw Edwards was a famous BBC newsreader. He was convicted of downloading child sexual abuse images. Channel 4 made a documentary about him and planned to show it on television.\n\nThe British culture secretary, Lisa Nandy, said she was strongly against the programme. She said Channel 4 is a public broadcaster and must follow rules. She warned that if the documentary did not serve a real public purpose, Channel 4 could face fines or other penalties from the media regulator, Ofcom.",
+    "b1": "Huw Edwards was one of Britain's best-known television journalists before he was convicted of downloading child sexual abuse images. Channel 4 decided to make and broadcast a documentary featuring him, and defended this decision by saying it served the public interest.\n\nThe culture secretary, Lisa Nandy, was openly critical. She said she was \"extremely sceptical\" that the programme had a genuine public interest justification, and warned that Channel 4 could face serious consequences. Because Channel 4 is a public service broadcaster regulated by Ofcom, the government's media regulator has the power to impose fines and other penalties. Nandy added that she felt victims, not the convicted man, deserved to be heard.",
+    "b2": "Huw Edwards, once one of the most recognised faces on British television, was convicted of downloading child sexual abuse images. Despite this, Channel 4 chose to broadcast a documentary in which he was given the opportunity to speak, defending the decision on public interest grounds.\n\nThe culture secretary, Lisa Nandy, made clear she was deeply unconvinced. She said she would watch the programme herself to judge whether Channel 4's public interest argument \"really holds up,\" and suggested it did not. Her concern was that the documentary appeared to give a major platform to a convicted sex offender while sidelining his victims. She warned that Channel 4, as a public service broadcaster operating under an Ofcom licence, could face fines or other regulatory measures if the film failed to meet the required standard. She was careful to say the government does not have the right to decide what is broadcast, but made clear that broadcasting regulation exists for a reason.",
+    "c1": "Huw Edwards, the former BBC journalist convicted of downloading child sexual abuse images, became the subject of a Channel 4 documentary that the broadcaster insisted was justified on public interest grounds. The decision to give Edwards a platform provoked sharp criticism from senior politicians before a single frame had been broadcast.\n\nCulture secretary Lisa Nandy did not attempt to hide her scepticism. She stated plainly that the programme appeared to offer a prominent convicted sex offender the chance to defend himself on television, while his victims received no comparable attention. She framed this not merely as a matter of taste but as a potential regulatory failure, noting that Channel 4 operates under an Ofcom licence that carries real obligations. Ofcom, she reminded the public, has the power to fine broadcasters, impose penalties, and take further measures. Nandy was careful not to claim direct government authority over editorial decisions — she acknowledged that it is not for ministers to dictate what is or is not broadcast — but the message to Channel 4 was unambiguous. The tension at the heart of the story is a genuine one: a free press and independent broadcasting require editorial freedom, yet that freedom is not unlimited when a public licence is involved and when victims of serious crimes may feel further harmed by the coverage."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "convicted",
+      "pos": "adjective",
+      "def": "found guilty of a crime by a court",
+      "ex": "He was convicted of a serious offence.",
+      "forms": [
+       "convicted"
+      ]
+     },
+     {
+      "w": "documentary",
+      "pos": "noun",
+      "def": "a film or programme about real events",
+      "ex": "We watched a documentary about climate change.",
+      "forms": [
+       "documentary"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a chance to speak to a large audience",
+      "ex": "The interview gave her a platform to share her views.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "broadcaster",
+      "pos": "noun",
+      "def": "a company or person that makes television or radio programmes",
+      "ex": "Channel 4 is a public service broadcaster.",
+      "forms": [
+       "broadcaster"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official organisation that makes sure companies follow the rules",
+      "ex": "The media regulator can fine companies that break the rules.",
+      "forms": [
+       "regulator"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a punishment, especially a fine",
+      "ex": "The company paid a large penalty for breaking the law.",
+      "forms": [
+       "penalties"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "regulatory",
+      "pos": "adjective",
+      "def": "relating to official rules that control an industry",
+      "ex": "The broadcaster faced regulatory action after the complaint.",
+      "forms": [
+       "regulatory"
+      ]
+     },
+     {
+      "w": "justification",
+      "pos": "noun",
+      "def": "a reason strong enough to make something acceptable",
+      "ex": "She could not find a justification for the decision.",
+      "forms": [
+       "justification"
+      ]
+     },
+     {
+      "w": "sceptical",
+      "pos": "adjective",
+      "def": "doubting that something is true or will work",
+      "ex": "He was sceptical about the government's promises.",
+      "forms": [
+       "sceptical"
+      ]
+     },
+     {
+      "w": "editorial",
+      "pos": "adjective",
+      "def": "relating to decisions about what to publish or broadcast",
+      "ex": "Editorial freedom is important in a democracy.",
+      "forms": [
+       "editorial"
+      ]
+     },
+     {
+      "w": "licence",
+      "pos": "noun",
+      "def": "official permission to operate, which can be taken away",
+      "ex": "The station risked losing its broadcasting licence.",
+      "forms": [
+       "licence"
+      ]
+     },
+     {
+      "w": "obligations",
+      "pos": "noun",
+      "def": "things you are required to do because of a rule or agreement",
+      "ex": "Public broadcasters have obligations to their audiences.",
+      "forms": [
+       "obligations"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a public opportunity to speak to a large audience",
+      "ex": "Critics argued the film gave the offender an undeserved platform.",
+      "forms": [
+       "platform"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Lisa Nandy say could happen to Channel 4 if the documentary failed a public interest test?",
+     "In your country, can the government influence what television channels broadcast? How?",
+     "Do you think it was right or wrong for Channel 4 to show this documentary? Why?"
+    ],
+    "high": [
+     "Nandy said she would not claim the right to decide what is broadcast, yet she warned of consequences — do these two positions contradict each other?",
+     "Have you ever felt that a news programme or documentary treated a victim unfairly? What happened?",
+     "Should a free press include the right to give serious criminals a public platform, even if victims object?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Channel 4 could face consequences if Huw Edwards documentary fails public interest test, Nandy says – UK politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Media and news",
+    "p1": [
+     "How often do you watch documentaries on television or online?",
+     "Do you think television channels always make responsible choices about what programmes to broadcast?",
+     "Have you ever watched something on TV that you felt was inappropriate or in poor taste?"
+    ],
+    "p2": {
+     "task": "Describe a documentary or television programme that made a strong impression on you",
+     "points": [
+      "What the programme was about and what it showed",
+      "When you watched it and where you saw it",
+      "Who recommended it to you or who you watched it with"
+     ],
+     "explain": "and explain what effect it had on you and why it stayed in your mind"
+    },
+    "p3": [
+     "Why do you think television channels sometimes broadcast programmes that many people find offensive or inappropriate?",
+     "Should broadcasters be allowed to give a platform to people who have been convicted of serious crimes? What factors should they consider?",
+     "How important is it for media regulators to be independent from the government? What could go wrong if they were not?",
+     "Some people argue that the public interest should override personal privacy or the feelings of victims when it comes to journalism and documentary-making. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "europe-human-space-programme",
+   "order": 61,
+   "place": "Brussels, Belgium",
+   "country": "Belgium",
+   "region": "europe",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Europe wants to send its own astronauts to space",
+    "high": "Europe moves to end its dependence on the US for human spaceflight"
+   },
+   "teaser": {
+    "low": "European leaders may spend €10 billion to build their own spacecraft.",
+    "high": "A December vote in Rome could mark a turning point in European space sovereignty."
+   },
+   "why": "Whether Europe should spend €10 billion on its own space programme when it already relies on working partnerships with NASA.",
+   "exam": "To what extent should governments fund space exploration when there are pressing needs on Earth?",
+   "hook": {
+    "low": "Should your country spend billions on going to space?",
+    "high": "Is spending €10 billion on a space programme a wise use of European taxpayers' money?"
+   },
+   "text": {
+    "a2": "European leaders will meet in Rome on 15 December to vote on a new space programme. It could cost €10 billion. The plan is to build a European spacecraft so that Europe can send its own astronauts into space without depending on the US.\n\nRight now, Europe needs the US space agency NASA to get its astronauts into space. The head of the European Space Agency says this is risky. He also says that paying the US means money goes to American companies instead of European ones.",
+    "b1": "European ministers will meet in Rome on 15 December to vote on a plan to build Europe's first human space programme. It would cost around €10 billion and include a European spacecraft plus launch and landing pads, most likely in French Guiana. The goal is to stop Europe depending on the US to send its astronauts into space.\n\nThe head of the European Space Agency says the decision is urgent. He points to growing uncertainty about US space policy, Russia's military activity in space, and recent limits on Ukraine's use of Elon Musk's Starlink satellite network. He argues that Europe needs to become an independent space power, alongside the US, China and Russia.",
+    "b2": "European ministers will gather in Rome on 15 December to vote on whether to launch the continent's first human space programme. The project would cost roughly €10 billion, require a European spacecraft, and use launch facilities most likely in French Guiana. Its central aim is to reduce Europe's dependence on NASA for getting astronauts into space.\n\nThe European Space Agency's director general, Josef Aschbacher, says the timing is critical. He points to uncertainty over US space policy, Russia's growing military presence in orbit, and recent restrictions on Ukraine's access to Starlink. He also argues that funding NASA effectively sends European taxpayer money into American industry, weakening European companies in return. Europe last attempted its own human spaceflight programme in 1992, but abandoned it during development due to rising costs. Aschbacher says the new programme would not replace NASA but would sit alongside it, making Europe a genuine space power with its own industrial base.",
+    "c1": "European ministers will meet in Rome on 15 December to vote on a proposal for the continent's first human space programme, at an estimated cost of €10 billion. The plan would involve constructing a European spacecraft and establishing launch and landing infrastructure, most likely at the Guiana Space Centre in French Guiana. At its core, the project is a bid for strategic independence: to allow Europe to put its own astronauts into space without relying on NASA or Russian facilities.\n\nJosef Aschbacher, director general of the European Space Agency, frames the decision in explicitly geopolitical terms. He points to Russia's escalating military activity in orbit, recent restrictions on Ukraine's access to Musk's Starlink network, and deep uncertainty about the future direction of US space policy, noting that a change in Washington could lead to NASA being downgraded or foreign access to US spaceflight being cut entirely. Beyond security, he argues that continued dependence on NASA channels European public money into American industry, crowding European firms out of a sector with vast commercial and technological spillover effects. Europe tried and failed to build a human spaceflight programme in 1992; that project collapsed under the weight of cost and the shadow of the Challenger disaster. The new proposal would not replace partnerships with NASA but supplement them, positioning Europe as a sovereign space power alongside the US, China and Russia."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "depend",
+      "pos": "verb",
+      "def": "to need something or someone else in order to do something",
+      "ex": "Europe has to depend on the US to send astronauts into space.",
+      "forms": [
+       "depend",
+       "depending"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to send a rocket or spacecraft into space",
+      "ex": "The agency will launch its first spacecraft from French Guiana.",
+      "forms": [
+       "launch",
+       "launch"
+      ]
+     },
+     {
+      "w": "vote",
+      "pos": "verb",
+      "def": "to make an official choice about something",
+      "ex": "Ministers will vote on the plan in December.",
+      "forms": [
+       "vote"
+      ]
+     },
+     {
+      "w": "astronaut",
+      "pos": "noun",
+      "def": "a person who travels into space",
+      "ex": "Europe has eleven trained astronauts ready to fly.",
+      "forms": [
+       "astronauts"
+      ]
+     },
+     {
+      "w": "programme",
+      "pos": "noun",
+      "def": "a large organised plan with a clear goal",
+      "ex": "The new space programme could cost ten billion euros.",
+      "forms": [
+       "programme"
+      ]
+     },
+     {
+      "w": "agency",
+      "pos": "noun",
+      "def": "an organisation that does a particular job, often for a government",
+      "ex": "The European Space Agency manages Europe's work in space.",
+      "forms": [
+       "agency"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "the right to make your own decisions without outside control",
+      "ex": "The programme is designed to give Europe full sovereignty over its space activities.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to how geography and power between countries affect each other",
+      "ex": "The decision to act was driven partly by geopolitical concerns about Russia.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "dependence",
+      "pos": "noun",
+      "def": "the state of needing something or someone else too much",
+      "ex": "Europe's dependence on NASA has become a political risk.",
+      "forms": [
+       "dependence"
+      ]
+     },
+     {
+      "w": "escalating",
+      "pos": "adjective",
+      "def": "growing steadily more serious or intense",
+      "ex": "Escalating military activity in orbit has alarmed European officials.",
+      "forms": [
+       "escalating"
+      ]
+     },
+     {
+      "w": "supplement",
+      "pos": "verb",
+      "def": "to add to something that already exists in order to improve or complete it",
+      "ex": "The plan is to supplement NASA partnerships, not replace them.",
+      "forms": [
+       "supplement"
+      ]
+     },
+     {
+      "w": "spillover",
+      "pos": "noun",
+      "def": "a secondary effect that spreads from one area into another",
+      "ex": "Space technology has enormous industrial spillover effects for everyday life.",
+      "forms": [
+       "spillover"
+      ]
+     },
+     {
+      "w": "mandate",
+      "pos": "noun",
+      "def": "an official instruction or authority to act in a particular way",
+      "ex": "ESA's founding mandate limited it to purely peaceful activities until last year.",
+      "forms": [
+       "mandate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does Europe need the US to help with right now?",
+     "In your country, do people talk about space programmes? Is it seen as important?",
+     "Do you think it is a good idea for Europe to spend €10 billion on going to space?"
+    ],
+    "high": [
+     "Why does Aschbacher believe Europe's current arrangement with NASA has become a risk rather than simply a convenience?",
+     "Has your country ever made a big decision about defence or technology that divided public opinion?",
+     "Is national prestige a good enough reason to spend public money on a space programme?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+     "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Are you personally interested in space exploration? Have you always felt that way?",
+     "Can you remember the first time you heard or read something about space that really caught your attention?",
+     "Do you think children in your country are encouraged to study science and technology at school?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something about science or technology that really surprised or excited you",
+     "points": [
+      "What you learned and where you first came across it",
+      "When this was and how old you were at the time",
+      "Who told you about it or how you discovered it"
+     ],
+     "explain": "and explain why it had such a strong effect on you"
+    },
+    "p3": [
+     "Why do you think space exploration still captures the imagination of so many people around the world?",
+     "Should countries spend large amounts of public money on space programmes when there are serious problems to solve on Earth? Why or why not?",
+     "What are the advantages and disadvantages of countries working together on space projects, compared with each country developing its own independent programme?",
+     "Some argue that the country or region that leads in space technology will also gain significant political and economic power on Earth. How seriously do you think governments should take this idea when making decisions about space investment?"
+    ]
+   }
+  },
+  {
+   "id": "south-africa-olympian-netherlands",
+   "order": 62,
+   "place": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "region": "africa",
+   "lat": 52.3676,
+   "lon": 4.9041,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "South Africa's best swimmer will now race for the Netherlands",
+    "high": "Tatjana Smith abandons South Africa for the Netherlands amid federation dispute"
+   },
+   "teaser": {
+    "low": "Tatjana Smith won four Olympic medals for South Africa. Now she swims for another country.",
+    "high": "After years of prize-money disputes and institutional neglect, South Africa's greatest Olympian has switched allegiances."
+   },
+   "why": "When a country's system fails its best athletes, who is really to blame — the athlete who leaves or the officials who drove her away?",
+   "exam": "To what extent should national sporting federations be held accountable when elite athletes choose to represent other countries?",
+   "hook": {
+    "low": "Would you stay loyal to your country if it treated you unfairly?",
+    "high": "At what point does loyalty to your country matter less than being treated with basic fairness and respect?"
+   },
+   "text": {
+    "a2": "Tatjana Smith is South Africa's most successful Olympic swimmer. She won four medals at the Tokyo and Paris Olympics. Now she will swim for the Netherlands.\n\nSmith holds Dutch citizenship through her father. She says the Netherlands will give her better support and a more stable career. She left after a long argument with Swimming South Africa. The federation held back $35,000 in prize money for more than a year. South Africa's sports minister has apologised to Smith and ordered an investigation into the federation.",
+    "b1": "Tatjana Smith, South Africa's most decorated Olympian with four Olympic medals, has switched to represent the Netherlands. World Aquatics approved the move ahead of the World Aquatics Short Course Championships in Beijing in December 2026.\n\nSmith, who holds Dutch citizenship through her father, said the Netherlands offers greater high-performance support and a more sustainable career. Her relationship with Swimming South Africa had been difficult for years. After winning gold and silver at the 2023 World Championships, the federation withheld her $35,000 prize money for over a year, claiming she competed in the wrong kit. It was only fully returned after her lawyers sent a formal demand. South Africa's sports minister has since apologised and launched an official investigation into the federation.",
+    "b2": "Tatjana Smith, South Africa's most decorated Olympian, will represent the Netherlands at the World Aquatics Short Course Championships in Beijing in December 2026, after World Aquatics approved her switch. Smith holds Dutch citizenship through her father and says the move offers better high-performance support and a more sustainable career. She also stated she no longer feels safe within her own federation.\n\nThe dispute behind her decision has been building for years. After winning gold and silver at the 2023 World Aquatics Championships, Swimming South Africa withheld her $35,000 prize money for over a year, saying she had worn the wrong kit. The money was eventually paid only after her lawyers issued a formal demand. South Africa's sports minister publicly apologised to Smith, saying she had been \"treated like an enemy,\" and ordered an investigation into the federation's governance, finances, and handling of athlete disputes. The contrast with Smith's situation was made sharper by reports that the 21 South African swimmers selected for Beijing were each expected to contribute up to R55,000 of their own money towards the cost of competing.",
+    "c1": "Tatjana Smith's decision to represent the Netherlands at the World Aquatics Short Course Championships in Beijing marks more than a personal career choice — it is a pointed indictment of how South Africa manages its elite athletes. Smith, the country's most decorated Olympian, holds Dutch citizenship through her father and says the switch offers superior high-performance infrastructure and a genuinely sustainable career. She has also said, plainly, that she no longer feels safe within her own federation.\n\nThe dispute that precipitated her departure stretches back years. Following gold and silver medals at the 2023 World Aquatics Championships, Swimming South Africa withheld her $35,000 in prize money, citing a kit violation. The sum was returned only after her lawyers issued a formal demand, and the interest accrued during that period was released only once a journalist reported on the matter. The federation's response to her announcement — that her switch came as a surprise — sits uncomfortably alongside that record. South Africa's sports minister apologised publicly, described Smith as having been \"treated like an enemy of this country,\" and commissioned a full investigation into the federation's governance. The wider picture is damaging: while Smith will compete in Beijing fully funded by the Dutch federation, fellow South African swimmers were reportedly expected to contribute up to R55,000 each from their own pockets. Swimmer Matthew Sates and Rebecca Meder are said to be considering similar switches, suggesting Smith's case is a symptom rather than an isolated incident."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "medal",
+      "pos": "noun",
+      "def": "a small metal disc given as a prize in a sport or competition",
+      "ex": "She won a gold medal at the Olympics.",
+      "forms": [
+       "medal",
+       "medals"
+      ]
+     },
+     {
+      "w": "citizenship",
+      "pos": "noun",
+      "def": "the legal right to belong to a particular country",
+      "ex": "He gained citizenship through his mother.",
+      "forms": [
+       "citizenship"
+      ]
+     },
+     {
+      "w": "federation",
+      "pos": "noun",
+      "def": "an organisation that controls a sport in a country",
+      "ex": "The federation chose the team for the competition.",
+      "forms": [
+       "federation"
+      ]
+     },
+     {
+      "w": "withheld",
+      "pos": "verb (past)",
+      "def": "kept something back and did not give it",
+      "ex": "The club withheld his wages for two months.",
+      "forms": [
+       "withheld"
+      ]
+     },
+     {
+      "w": "kit",
+      "pos": "noun",
+      "def": "the clothes and equipment an athlete wears to compete",
+      "ex": "She was not allowed to race in the wrong kit.",
+      "forms": [
+       "kit"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process to find out what happened",
+      "ex": "The government ordered an investigation into the club.",
+      "forms": [
+       "investigation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "indictment",
+      "pos": "noun",
+      "def": "a strong sign that something is seriously wrong",
+      "ex": "The result was an indictment of the team's preparation.",
+      "forms": [
+       "indictment"
+      ]
+     },
+     {
+      "w": "precipitated",
+      "pos": "verb (past)",
+      "def": "caused something to happen sooner or more suddenly",
+      "ex": "The injury precipitated his retirement from the sport.",
+      "forms": [
+       "precipitated"
+      ]
+     },
+     {
+      "w": "accrued",
+      "pos": "verb (past)",
+      "def": "built up gradually over a period of time",
+      "ex": "Interest accrued while the payment was delayed.",
+      "forms": [
+       "accrued"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and facilities needed to do something well",
+      "ex": "The country lacks the infrastructure to train world-class athletes.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "indictment",
+      "pos": "noun",
+      "def": "a strong public sign that something has gone badly wrong",
+      "ex": "Her departure was an indictment of the system.",
+      "forms": [
+       "indictment"
+      ]
+     },
+     {
+      "w": "sustainable",
+      "pos": "adjective",
+      "def": "able to continue at the same level for a long time without breaking down",
+      "ex": "She wanted a sustainable career, not one that burned her out.",
+      "forms": [
+       "sustainable"
+      ]
+     },
+     {
+      "w": "precipitated",
+      "pos": "verb",
+      "def": "caused something difficult to happen sooner than expected",
+      "ex": "The dispute precipitated a full government inquiry.",
+      "forms": [
+       "precipitated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Swimming South Africa do with Tatjana Smith's prize money?",
+     "Is it common in your country for sports organisations to treat athletes this way?",
+     "Do you think Smith was right to switch countries, or should she have stayed and fought for change?"
+    ],
+    "high": [
+     "What does the story of Smith's prize money suggest about the relationship between Swimming South Africa and its athletes?",
+     "Have you ever felt that an institution — a school, employer, or organisation — treated you unfairly? What did you do?",
+     "Is it ever justifiable to represent a country you were not born in, or does that undermine the meaning of national sport?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Daily Maverick",
+     "headline": "Watch — South Africa’s most decorated Olympian now swims for the Netherlands",
+     "url": "https://www.dailymaverick.co.za/video/2026-11-29-watch-south-africas-most-decorated-olympian-now-swims-for-the-netherlands/",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching swimming or any other water sports?",
+     "Did you do any sports when you were at school?",
+     "Is sport important in your country? Why do you think that is?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt proud of something you achieved",
+     "points": [
+      "what you achieved",
+      "when it happened",
+      "who was there with you"
+     ],
+     "explain": "and explain why the achievement meant so much to you"
+    },
+    "p3": [
+     "Why do you think some talented athletes choose to represent a different country from the one they were born in?",
+     "How important is it for governments to support professional athletes financially?",
+     "Some people say sports organisations have too much power over individual athletes. Do you agree?",
+     "To what extent do you think national identity should influence an athlete's career decisions?"
+    ]
+   }
+  },
+  {
+   "id": "italy-education-ban",
+   "order": 63,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy bans face coverings in schools",
+    "high": "Italy passes law banning face coverings in schools, with fines for violations"
+   },
+   "teaser": {
+    "low": "Students in Italy cannot cover their face at school. Fines can reach €1,000.",
+    "high": "Italy's parliament has approved a ban on face-covering garments in schools, as part of a wider education reform targeting integration."
+   },
+   "why": "People disagree about whether this law protects shared values or discriminates against Muslim students and migrant families.",
+   "exam": "To what extent should governments be able to restrict religious dress in public institutions such as schools?",
+   "hook": {
+    "low": "Should schools have rules about what students can wear?",
+    "high": "Where should the line be between a school's rules and a student's right to dress according to their beliefs?"
+   },
+   "text": {
+    "a2": "Italy has a new school law. Students cannot cover their face during school activities. This includes garments such as the burqa and the niqab. If someone breaks the rule, they can get a fine of up to €1,000. Parents pay the fine if the student is under 18.\n\nThe law is only for schools. People can still wear these garments in other public places. The government says the law helps students learn together and feel part of Italian society. Some politicians disagreed with the law and held protest signs in parliament.",
+    "b1": "Italy has passed a new education law that bans students from covering their face during school activities. The law affects garments such as the burqa, which covers the whole face and body, and the niqab, which covers the face but leaves the eyes visible. Anyone who breaks the rule can be fined between €200 and €1,000. If the student is a minor, the fine goes to their parents.\n\nThe ban only applies to schools, not to public spaces in general. The same law also limits the number of students with low Italian-language skills to 30% of a first-year class. The government says these measures help students integrate. Opposition politicians disagreed, displaying signs in parliament that read \"At school nobody is a foreigner.\"",
+    "b2": "Italy's parliament has approved an education reform that bans students from wearing face-covering garments during school activities. The law, backed by Prime Minister Giorgia Meloni's government, passed the Chamber of Deputies on 26 November with 142 votes in favour and 112 against. Garments such as the burqa and the niqab are specifically named. Fines range from €200 to €1,000, and parents are liable when the student is a minor. Medical exceptions are permitted.\n\nThe ban is restricted to educational settings and does not apply elsewhere in public. The same reform introduces a 30% cap on students with insufficient Italian-language skills in first-year classrooms, and requires some parents to attend Italian-language classes if their children struggle to integrate. The government argues that these measures create a shared learning environment. Critics, mainly from opposition parties, say the law unfairly targets Muslim and migrant communities. Protest signs appeared inside parliament during the vote.",
+    "c1": "Italy's parliament has passed a wide-ranging education reform, most notably banning face-covering garments such as the burqa and niqab during school activities. The Chamber of Deputies gave final approval on 26 November, with 142 lawmakers in favour and 112 against. Fines of between €200 and €1,000 apply for violations, falling on parents when the student is underage. Medical and training-related exceptions exist, and the ban does not extend to public spaces outside schools.\n\nThe legislation sits within a broader package of integration measures. A 30% cap on students with low Italian-language proficiency in first-year classes is designed, the government says, to prevent language barriers from holding back whole classrooms. Certain parents are also required to attend Italian-language instruction. The Meloni government frames all of this as building a common educational environment, but opponents argue the measures single out Muslim and migrant students in a way that is discriminatory rather than integrative. During the parliamentary debate, opposition members held up signs reading \"At school nobody is a foreigner.\" The vote and its aftermath are likely to intensify the broader European debate about where religious freedom ends and institutional rules begin, particularly in state schools where the state has a duty both to educate and to treat all students equally."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say something is not allowed",
+      "ex": "The school introduced a ban on mobile phones during lessons.",
+      "forms": [
+       "ban",
+       "bans",
+       "banned"
+      ]
+     },
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment",
+      "ex": "He received a fine for parking in the wrong place.",
+      "forms": [
+       "fine",
+       "fines"
+      ]
+     },
+     {
+      "w": "garment",
+      "pos": "noun",
+      "def": "a piece of clothing",
+      "ex": "She chose a warm garment for the cold weather.",
+      "forms": [
+       "garment",
+       "garments"
+      ]
+     },
+     {
+      "w": "cover",
+      "pos": "verb",
+      "def": "to put something over so it cannot be seen",
+      "ex": "He used a scarf to cover his face in the wind.",
+      "forms": [
+       "cover",
+       "covering",
+       "covers"
+      ]
+     },
+     {
+      "w": "minor",
+      "pos": "noun",
+      "def": "a person who is not yet legally an adult",
+      "ex": "The cinema would not sell a ticket to a minor.",
+      "forms": [
+       "minor",
+       "minors"
+      ]
+     },
+     {
+      "w": "integration",
+      "pos": "noun",
+      "def": "the process of becoming part of a group or society",
+      "ex": "The school programme helped new students with their integration.",
+      "forms": [
+       "integration"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "reform",
+      "pos": "noun",
+      "def": "a change made to improve a system or law",
+      "ex": "The education reform was debated for months before it passed.",
+      "forms": [
+       "reform",
+       "reforms"
+      ]
+     },
+     {
+      "w": "proficiency",
+      "pos": "noun",
+      "def": "a good and competent level of skill in something",
+      "ex": "Her proficiency in French helped her get the job.",
+      "forms": [
+       "proficiency"
+      ]
+     },
+     {
+      "w": "liable",
+      "pos": "adjective",
+      "def": "legally responsible for paying or doing something",
+      "ex": "The company was liable for the damage caused by its workers.",
+      "forms": [
+       "liable"
+      ]
+     },
+     {
+      "w": "cap",
+      "pos": "noun",
+      "def": "an upper limit set on a number or amount",
+      "ex": "The government placed a cap on university fees.",
+      "forms": [
+       "cap"
+      ]
+     },
+     {
+      "w": "integration",
+      "pos": "noun",
+      "def": "the process of bringing different groups into full participation in society",
+      "ex": "Supporters argued the policy would aid integration in schools.",
+      "forms": [
+       "integration"
+      ]
+     },
+     {
+      "w": "discriminatory",
+      "pos": "adjective",
+      "def": "treating one group unfairly compared to others",
+      "ex": "The union said the new rule was discriminatory toward women.",
+      "forms": [
+       "discriminatory"
+      ]
+     },
+     {
+      "w": "exception",
+      "pos": "noun",
+      "def": "a case that is not included in a general rule",
+      "ex": "There is an exception for students with a medical certificate.",
+      "forms": [
+       "exception",
+       "exceptions"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the maximum fine a person can receive for breaking the new rule?",
+     "Are there rules about clothing in schools where you live? Do you think they are fair?",
+     "Do you think schools should be allowed to ban certain types of clothing? Why or why not?"
+    ],
+    "high": [
+     "The article says the government defends the law as helping integration. What evidence in the text supports this claim, and what evidence challenges it?",
+     "Have you ever been in a situation where a rule felt unfair to a particular group? What happened?",
+     "Is it possible for a law to promote integration and be discriminatory at the same time, or are these ideas mutually exclusive?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Republicworld",
+     "headline": "Italy Bans Burqas, Niqabs in Schools, With Fines Up to €1,000 for Violations; Imposes 30% Cap on Foreign Students",
+     "url": "https://www.republicworld.com/world-news/italy-bans-burqas-niqabs-in-schools-parents-face-up-to-1000-fine-if-minors-violate-rule-2026-11-28-142044",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy your time at school when you were younger?",
+     "Did your school have a strict dress code or uniform?",
+     "Do you think rules are important in schools? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a rule or regulation you had to follow at school or college",
+     "points": [
+      "what the rule was",
+      "when you had to follow it",
+      "whether you thought it was fair or unfair"
+     ],
+     "explain": "and explain how that rule affected you or the people around you"
+    },
+    "p3": [
+     "Do you think schools should have rules about what students can wear? Why or why not?",
+     "How important is it for students from different backgrounds to feel comfortable in school?",
+     "Some people say that common rules help bring a society together, while others say they can exclude certain groups. What do you think?",
+     "To what extent should a government be involved in deciding how schools manage cultural or religious differences among students?"
+    ]
+   }
+  },
+  {
+   "id": "italy-strike-gaza",
+   "order": 64,
+   "place": "Milan, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 45.4654,
+   "lon": 9.1859,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "19 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy stops work to protest the war in Gaza",
+    "high": "Italy's general strike brings cities to a halt over Gaza"
+   },
+   "teaser": {
+    "low": "Workers and students walked out across Italy to protest the war in Gaza.",
+    "high": "A nationwide strike and street protests put pressure on Rome to cut ties with Israel."
+   },
+   "why": "When should a government put pressure on another country over a war it is not involved in?",
+   "exam": "To what extent should governments use economic and diplomatic tools to influence foreign conflicts?",
+   "hook": {
+    "low": "Have you ever taken part in a protest or strike?",
+    "high": "When, if ever, is it right to strike or protest over a war in another country?"
+   },
+   "text": {
+    "a2": "Workers in Italy stopped work on Monday to protest the war in Gaza. Schools, buses, and trains did not run. At least 100,000 people marched in cities across the country. The biggest marches were in Rome, Milan, and Turin.\n\nIn Milan, some protesters clashed with police near the central train station. More than sixty police officers were hurt, and several protesters were detained. Protesters wanted the Italian government to stop trade with Israel and to recognise Palestine as a state. Italy has not done this yet, though several other European countries have.",
+    "b1": "Workers and students across Italy stopped work on Monday in a general strike to show support for Palestinians in Gaza. Transport, schools, and many public offices closed. More than 100,000 people marched in at least 75 towns and cities. The largest demonstrations were in Rome, Milan, Turin, Bologna, and Venice.\n\nIn Milan, protesters clashed with police near the central station, and over sixty officers were hurt. Demonstrators called on Prime Minister Giorgia Meloni's government to impose sanctions on Israel, support aid for Palestinian civilians, and suspend all trade and military agreements with Israel. They also asked Italy to formally recognise Palestine as a state — something several European countries have already done, but Italy has refused.",
+    "b2": "On Monday, Italy was brought to a near standstill by a general strike called in solidarity with Palestinians in Gaza. Workers from both public and private sectors joined the action, organised mainly by CGIL, Italy's largest trade union. Transport was disrupted, schools and universities closed, and ports in Genoa and Livorno stopped operating. Demonstrations took place in around 100 cities and towns, with an estimated 100,000 people on the streets.\n\nThe protests were not entirely peaceful. In Milan, several hundred demonstrators clashed with police near the central station; more than sixty officers were hurt and over a dozen protesters detained. Elsewhere, students burned a cardboard model of an American tank, threw eggs at an employers' association in Genoa, and left a symbolic coffin near its entrance, inscribed with the words \"three workers a day\" — a reference to workplace deaths. Protesters called on Prime Minister Meloni's government to impose sanctions on Israel, halt arms and trade agreements, and recognise Palestine as a state. Italy has so far declined to do any of these things, in contrast to several EU members and other Western nations that have already recognised Palestinian statehood.",
+    "c1": "Monday's general strike in Italy brought together two distinct but overlapping grievances: solidarity with Palestinians in Gaza and domestic anger over wages, the cost of living, and government spending cuts. Called primarily by the CGIL union and joined by several smaller labour organisations, the strike shut down transport, schools, universities, and ports. Demonstrations were held in around 100 cities, with an estimated 100,000 people marching in Rome, Milan, Turin, and elsewhere. The scale of the action reflected broad public discontent, though union leaders and student groups were not always marching toward the same goals.\n\nThe day was not without disorder. In Milan, clashes with police near the central station left more than sixty officers hurt and resulted in multiple arrests. Symbolic protests elsewhere — a burning cardboard tank near the US Consulate, a coffin referencing industrial deaths, eggs thrown at Confindustria's headquarters in Genoa — pointed to anger that went well beyond the conflict in Gaza. The core political demand, however, was clear: protesters wanted Meloni's government to impose sanctions on Israel, suspend military and trade agreements, and formally recognise a Palestinian state. Italy has refused all three, placing it at odds with several EU partners and Western allies that have already taken steps toward Palestinian recognition. Whether a one-day strike can shift a government that has shown little inclination to move is a question the protesters left unanswered."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "strike",
+      "pos": "noun",
+      "def": "when workers refuse to work to make a point",
+      "ex": "The bus drivers' strike left thousands of people stranded.",
+      "forms": [
+       "strike",
+       "general strike"
+      ]
+     },
+     {
+      "w": "march",
+      "pos": "noun",
+      "def": "when a large group of people walk together to protest something",
+      "ex": "Thousands joined the march through the city centre.",
+      "forms": [
+       "march",
+       "marches"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "noun",
+      "def": "when people show publicly that they disagree with something",
+      "ex": "The protest outside parliament lasted all day.",
+      "forms": [
+       "protest",
+       "protesters"
+      ]
+     },
+     {
+      "w": "union",
+      "pos": "noun",
+      "def": "an organisation that represents workers and defends their rights",
+      "ex": "The union asked the company for a pay rise.",
+      "forms": [
+       "union",
+       "unions"
+      ]
+     },
+     {
+      "w": "sanction",
+      "pos": "noun",
+      "def": "an official punishment, such as stopping trade, used against a country",
+      "ex": "Several countries imposed sanctions after the invasion.",
+      "forms": [
+       "sanctions"
+      ]
+     },
+     {
+      "w": "recognise",
+      "pos": "verb",
+      "def": "to officially accept that something or someone is real or valid",
+      "ex": "Many nations have refused to recognise the new government.",
+      "forms": [
+       "recognise",
+       "recognise Palestine"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "solidarity",
+      "pos": "noun",
+      "def": "support for a group because you share their values or feel their situation is unjust",
+      "ex": "The workers marched in solidarity with their colleagues who had been dismissed.",
+      "forms": [
+       "solidarity"
+      ]
+     },
+     {
+      "w": "standstill",
+      "pos": "noun",
+      "def": "a situation in which all movement or activity has stopped",
+      "ex": "The snowstorm brought the city to a standstill.",
+      "forms": [
+       "standstill"
+      ]
+     },
+     {
+      "w": "grievance",
+      "pos": "noun",
+      "def": "a feeling that you have been treated unfairly, or the cause of that feeling",
+      "ex": "The strike exposed deep grievances about pay and conditions.",
+      "forms": [
+       "grievances"
+      ]
+     },
+     {
+      "w": "rearmament",
+      "pos": "noun",
+      "def": "the process of building up a country's military forces and weapons again",
+      "ex": "Protesters carried banners opposing rearmament and foreign wars.",
+      "forms": [
+       "rearmament"
+      ]
+     },
+     {
+      "w": "statehood",
+      "pos": "noun",
+      "def": "the condition of being an officially recognised independent country",
+      "ex": "Campaigners have long argued for Palestinian statehood.",
+      "forms": [
+       "statehood"
+      ]
+     },
+     {
+      "w": "discontent",
+      "pos": "noun",
+      "def": "a feeling of dissatisfaction, especially with a government or institution",
+      "ex": "The election results reflected widespread public discontent.",
+      "forms": [
+       "discontent"
+      ]
+     },
+     {
+      "w": "inclination",
+      "pos": "noun",
+      "def": "a tendency or desire to act in a particular way",
+      "ex": "The government showed no inclination to change its policy.",
+      "forms": [
+       "inclination"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did protesters ask the Italian government to do?",
+     "Do workers in your country ever go on strike? What for?",
+     "Do you think going on strike is an effective way to change government policy?"
+    ],
+    "high": [
+     "What does the article suggest about the relationship between the Gaza protests and domestic Italian concerns?",
+     "Have you ever felt strongly enough about a foreign conflict to protest about it? Why, or why not?",
+     "Is it reasonable to hold a government responsible for the actions of another country's military?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Chinadaily",
+     "headline": "General strike shuts down Italy amid pro-Gaza protests",
+     "url": "https://global.chinadaily.com.cn/a/202509/23/WS68d1fbfaa3108622abca24cf.html",
+     "date": "2026-11-19"
+    },
+    {
+     "outlet": "B92",
+     "headline": "Major strike sparks unrest in Italy: Protesters set tank ablaze and attack employers' headquarters",
+     "url": "https://www.b92.net/english/world/286666/general-strike-in-italy-protests-and-clashes-reported-in-several-cities/vest",
+     "date": "2026-11-20"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever taken part in a protest or public demonstration?",
+     "Do you think it is important for ordinary people to follow the news about events in other countries?",
+     "Have you ever had a day when public transport was not working and your plans were disrupted?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly about an issue and wanted to do something about it.",
+     "points": [
+      "What the issue was and why it mattered to you",
+      "When this happened and what you actually did",
+      "Who else around you felt the same way"
+     ],
+     "explain": "and explain how taking action made you feel."
+    },
+    "p3": [
+     "Why do you think large numbers of people sometimes go on strike or protest together rather than acting individually?",
+     "Do you think workers have the right to go on strike over political issues, not just workplace issues? Why or why not?",
+     "How much responsibility do governments have to speak out or act when civilians are being harmed in a conflict in another country?",
+     "Some people argue that protests and strikes rarely change government policy. Do you think public pressure can actually influence international affairs, and why?"
+    ]
+   }
+  },
+  {
+   "id": "va-school-reopens-after-abuse-screening-failure",
+   "order": 65,
+   "place": "Charlottesville, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia school district closed because it did not check staff properly",
+    "high": "Virginia district reopens after failing to screen hundreds of staff for child abuse"
+   },
+   "teaser": {
+    "low": "A school district closed 29 schools after finding it had not properly checked over 500 workers.",
+    "high": "A Virginia district shut its doors after a screening failure that left hundreds of unchecked staff working with children."
+   },
+   "why": "Whether the closure was the right response, and who should be held responsible for the system failure.",
+   "exam": "To what extent should government bodies be allowed to withhold school funding as a tool to enforce compliance with child safety rules?",
+   "hook": {
+    "low": "Should a school close if it cannot prove its staff are safe?",
+    "high": "When a safety system fails, is closing the school the right response, or does it punish the wrong people?"
+   },
+   "text": {
+    "a2": "A school district in Virginia, USA, closed 29 schools in November. The district had not done the right background checks for more than 500 workers. These checks look for any history of child abuse.\n\nThe schools reopened after most workers were checked and cleared. Only five forms had small paperwork errors. The district said every worker checked so far had no record of child abuse or neglect.",
+    "b1": "A school district in Virginia closed all 29 of its schools after it was found that more than 500 staff members had not been properly screened for child abuse history. This kind of check is required before adults work with children.\n\nThe district acted quickly. Almost all 524 staff were screened and cleared. Five forms were returned because of clerical errors and are being corrected. The US Department of Education put pressure on the district and said it would withhold funding until the problem was fixed. The district's acting superintendent said no uncleared employee would be allowed to return to work until their screening was complete.",
+    "b2": "A school district in Virginia shut down its 29 schools after it emerged that more than 500 staff members had never been properly screened for child abuse. The checks are a legal requirement for anyone working with children, and the failure had gone unnoticed because one person was responsible both for submitting the screening forms and for tracking whether they had been completed — a setup that left no second check in place.\n\nAfter rapid action by the district, nearly all 524 staff were screened and cleared. Five forms were returned for minor clerical errors and are being resubmitted. The US Department of Education threatened to cut funding to the district and announced a civil rights investigation into how the district had handled reports of sexual assault in its schools. The acting superintendent confirmed that any employee not yet cleared would stay away from work until the process was finished.",
+    "c1": "A Virginia school district closed all 29 of its schools in November after it was revealed that more than 500 staff members had not been properly screened for child abuse history — a legal requirement for anyone employed to work with children. The root cause, according to district officials, was a structural one: a single employee was responsible both for submitting the required screening forms and for confirming their completion, leaving no independent check on the process. Staff had been hired, passed initial background checks, but the final determination had never been formally logged in the system, meaning they were already in classrooms before the oversight was caught.\n\nThe US Department of Education moved quickly, directing Virginia to withhold funding from the district until the failures were corrected and announcing a civil rights investigation into how the district had handled reports of sexual assault. The context made the stakes sharper: earlier in the year, one school employee had been indicted on eleven child sex offence charges and another charged with possessing child pornography. The district's acting superintendent confirmed that nearly all 524 staff had since been cleared, with five forms returned only for clerical errors. The episode raises a broader question about whether such screening systems, however well designed on paper, are only as strong as the administrative cultures that maintain them."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "background check",
+      "pos": "noun phrase",
+      "def": "an official search to find out if someone has a criminal past",
+      "ex": "Every teacher had to pass a background check before starting work.",
+      "forms": [
+       "background checks"
+      ]
+     },
+     {
+      "w": "screen",
+      "pos": "verb",
+      "def": "to examine someone officially to see if they are safe or suitable",
+      "ex": "The school screened all new staff before the term began.",
+      "forms": [
+       "screened",
+       "screening"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area managed together as one unit, often for schools or government",
+      "ex": "The school district covers twelve towns.",
+      "forms": [
+       "district"
+      ]
+     },
+     {
+      "w": "staff",
+      "pos": "noun",
+      "def": "the people who work in a place",
+      "ex": "All staff must wear an ID badge.",
+      "forms": [
+       "staff",
+       "staff members"
+      ]
+     },
+     {
+      "w": "reopen",
+      "pos": "verb",
+      "def": "to open again after being closed",
+      "ex": "The school will reopen on Monday.",
+      "forms": [
+       "reopened"
+      ]
+     },
+     {
+      "w": "cleared",
+      "pos": "adjective",
+      "def": "officially found to have no problem or criminal record",
+      "ex": "She was cleared after the check showed nothing wrong.",
+      "forms": [
+       "cleared"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "following rules or orders that are required by law or authority",
+      "ex": "The company was fined for failing to meet compliance standards.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "withhold",
+      "pos": "verb",
+      "def": "to refuse to give something, especially money or information",
+      "ex": "The government threatened to withhold funding from the school.",
+      "forms": [
+       "withhold",
+       "withheld"
+      ]
+     },
+     {
+      "w": "indicted",
+      "pos": "verb (past)",
+      "def": "formally charged with a serious crime by an official process",
+      "ex": "The former officer was indicted on multiple counts of fraud.",
+      "forms": [
+       "indicted"
+      ]
+     },
+     {
+      "w": "oversight",
+      "pos": "noun",
+      "def": "a mistake caused by not noticing or checking something",
+      "ex": "The error was an oversight, not deliberate wrongdoing.",
+      "forms": [
+       "oversight"
+      ]
+     },
+     {
+      "w": "superintendent",
+      "pos": "noun",
+      "def": "a person in charge of managing a school system or organisation",
+      "ex": "The superintendent announced the new policy at a press conference.",
+      "forms": [
+       "superintendent"
+      ]
+     },
+     {
+      "w": "civil rights investigation",
+      "pos": "noun phrase",
+      "def": "an official inquiry into whether someone's legal rights have been violated",
+      "ex": "A civil rights investigation was opened after complaints from parents.",
+      "forms": [
+       "civil rights investigation"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the way a system is organised, not just one person's mistake",
+      "ex": "The report said the problem was structural, not the fault of one employee.",
+      "forms": [
+       "structural"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the school district close its schools?",
+     "Do schools in your country carry out background checks on teachers? Do you know how they work?",
+     "Do you think the district was right to close all 29 schools, or was that too extreme?"
+    ],
+    "high": [
+     "What does the story suggest about why the screening failure went unnoticed for so long?",
+     "Have you ever worked somewhere with a system that depended entirely on one person? What happened?",
+     "Is cutting a school's funding an effective way to force it to follow safety rules, or does it ultimately harm the children it is meant to protect?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thepostmillennial",
+     "headline": "VA school district reopens after closing over failure to screen over 500 staff members for child abuse",
+     "url": "https://thepostmillennial.com/news/va-school-district-reopens-after-closing-over-failure-to-screen-over-500-staff-members-for-child",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "virginia-congressional-races-forecast-update",
+   "order": 66,
+   "place": "Charlottesville, Virginia, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "2 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Expert says two Virginia races now favour Democrats",
+    "high": "Virginia congressional forecasts shift toward Democrats ahead of midterms"
+   },
+   "teaser": {
+    "low": "A political expert has changed his prediction for two important elections in Virginia.",
+    "high": "A leading US election forecaster has moved two Virginia congressional races from toss-up to leaning Democratic."
+   },
+   "why": "Whether expert forecasts shape how people vote, or simply reflect what is already happening.",
+   "exam": "To what extent should voters trust the predictions of political analysts when deciding how to engage with an election?",
+   "hook": {
+    "low": "Do you trust experts when they predict the future?",
+    "high": "How far should expert opinion influence the way ordinary people think about an election result?"
+   },
+   "text": {
+    "a2": "A political expert at the University of Virginia has changed his forecast for two congressional races in the state. He now says the 1st and 5th districts are likely to go to Democratic candidates. Before this, he called both races too close to predict.\n\nThe 2026 midterm elections could change the balance of power in the United States. Many people are watching Virginia closely. The expert, Larry Sabato, is known across the country for his political predictions.",
+    "b1": "Larry Sabato, a well-known political forecaster at the University of Virginia, has updated his predictions for two congressional races in the state. He now says the 1st and 5th districts lean toward the Democratic candidates. Until recently, he had listed both races as too close to call.\n\nThe 2026 midterm elections are considered important for the future direction of American politics. Virginia is one of the states being watched most carefully. Sabato's centre has a long record of forecasting election results, and his changes in prediction often attract national attention.",
+    "b2": "Larry Sabato, director of the University of Virginia Center for Politics, has shifted his forecasts for Virginia's 1st and 5th congressional districts. Both races, which he previously rated as toss-ups, now lean toward the Democratic candidates. The change came in a final update before the 2026 midterm elections.\n\nMidterm elections — held halfway through a president's term — often serve as a measure of public opinion about the sitting administration. With control of Congress potentially at stake, races in states like Virginia are receiving close national attention. Sabato is one of the most widely cited forecasters in American politics, and a move away from \"toss-up\" in his ratings is generally treated as a meaningful signal by both campaigns and commentators.",
+    "c1": "Larry Sabato, the veteran director of the University of Virginia Center for Politics, has made a final revision to his forecasts for two Virginia congressional races, moving both the 1st and 5th districts from toss-up to leaning Democratic. The update came ahead of the 2026 midterm elections, which are widely seen as a significant test of public sentiment toward the Trump administration.\n\nThe shift matters beyond the two districts themselves. Sabato's ratings carry weight in national political commentary, and a move out of toss-up territory can affect fundraising, campaign strategy, and media coverage. Critics of this kind of forecasting argue that published predictions can become self-fulfilling, discouraging voters who back the trailing side. Supporters counter that reliable analysis helps citizens and campaigns understand where resources are most needed. What the update makes clear is that, in the view of one of the country's most established political observers, Democrats enter the final stretch in Virginia with a measurable, if not guaranteed, advantage."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "forecast",
+      "pos": "noun",
+      "def": "a statement about what is likely to happen",
+      "ex": "The expert changed his forecast after looking at new data.",
+      "forms": [
+       "forecast",
+       "forecasts"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an official area of a country or state used for elections",
+      "ex": "She lives in the 5th district and will vote next week.",
+      "forms": [
+       "district",
+       "districts"
+      ]
+     },
+     {
+      "w": "candidate",
+      "pos": "noun",
+      "def": "a person who is trying to win an election",
+      "ex": "The Democratic candidate spoke at a public meeting.",
+      "forms": [
+       "candidate",
+       "candidates"
+      ]
+     },
+     {
+      "w": "prediction",
+      "pos": "noun",
+      "def": "a statement about what you think will happen",
+      "ex": "His prediction turned out to be correct.",
+      "forms": [
+       "prediction",
+       "predictions"
+      ]
+     },
+     {
+      "w": "lean",
+      "pos": "verb",
+      "def": "to tend toward one side or option",
+      "ex": "The race now leans toward the opposition party.",
+      "forms": [
+       "lean",
+       "leans",
+       "leaning"
+      ]
+     },
+     {
+      "w": "midterm",
+      "pos": "adjective",
+      "def": "happening in the middle of a government's time in power",
+      "ex": "The midterm elections test how popular the president is.",
+      "forms": [
+       "midterm"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "toss-up",
+      "pos": "noun",
+      "def": "a situation where two outcomes are equally likely",
+      "ex": "The race was a toss-up until the final week of campaigning.",
+      "forms": [
+       "toss-up"
+      ]
+     },
+     {
+      "w": "forecaster",
+      "pos": "noun",
+      "def": "a person who analyses data to predict future events",
+      "ex": "The forecaster revised her ratings after the latest polling.",
+      "forms": [
+       "forecaster",
+       "forecasters"
+      ]
+     },
+     {
+      "w": "sentiment",
+      "pos": "noun",
+      "def": "the general feeling or opinion of a group of people",
+      "ex": "Public sentiment had shifted against the government by autumn.",
+      "forms": [
+       "sentiment"
+      ]
+     },
+     {
+      "w": "revision",
+      "pos": "noun",
+      "def": "a change made to something after reviewing it",
+      "ex": "His revision of the forecast attracted national coverage.",
+      "forms": [
+       "revision"
+      ]
+     },
+     {
+      "w": "cited",
+      "pos": "verb (past participle)",
+      "def": "referred to as a reliable or well-known source",
+      "ex": "She is one of the most cited researchers in her field.",
+      "forms": [
+       "cited"
+      ]
+     },
+     {
+      "w": "self-fulfilling",
+      "pos": "adjective",
+      "def": "describing a prediction that comes true partly because people believe it",
+      "ex": "A self-fulfilling forecast can change the very result it predicts.",
+      "forms": [
+       "self-fulfilling"
+      ]
+     },
+     {
+      "w": "measurable",
+      "pos": "adjective",
+      "def": "large or clear enough to be noticed and recorded",
+      "ex": "There was a measurable drop in support after the scandal.",
+      "forms": [
+       "measurable"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Larry Sabato change his mind about?",
+     "In your country, are there well-known experts who predict election results? Do people trust them?",
+     "Do you think expert forecasts should be published before an election, or could they be harmful?"
+    ],
+    "high": [
+     "What can you infer about the importance of Sabato's ratings from the way the article describes reactions to his update?",
+     "In your country, how much influence do political analysts and commentators have on public opinion before an election?",
+     "Is it possible for a published election forecast to change the result it is predicting? How far do you agree with that idea?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Dailyprogress",
+     "headline": "No more toss-ups: Forecasts for Virginia's 1st, 5th districts flip one last time",
+     "url": "https://dailyprogress.com/news/local/government-politics/elections/article_c370ca5c-9213-5bb2-8ec6-2047d8b337c6.html",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "cyprus-ai-exports",
+   "order": 67,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus wants to sell its own ideas to the world",
+    "high": "Cyprus bets its future on homegrown artificial intelligence"
+   },
+   "teaser": {
+    "low": "A top scientist says Cyprus must stop buying technology and start making it.",
+    "high": "Cyprus's chief scientist argues that the country's real export should be knowledge, not goods."
+   },
+   "why": "Whether small countries can truly compete in AI, or whether such strategies are wishful thinking.",
+   "exam": "To what extent can government strategy alone drive a country's shift to a knowledge-based economy?",
+   "hook": {
+    "low": "What is the most useful thing your country makes or sells?",
+    "high": "Can a small country realistically compete with tech giants by investing in its own people's skills?"
+   },
+   "text": {
+    "a2": "Cyprus's chief scientist, Demetris Skourides, says Cyprus must stop buying technology from other countries and start making its own. He spoke at a conference in Paphos in November 2026. He said that for Cyprus, the moment to act has arrived.\n\nThe government approved a new plan for artificial intelligence that runs from 2026 to 2032. Skourides said the plan is not just about machines. He said businesses must invest in their people, because prepared people are what will make the difference.",
+    "b1": "Cyprus's chief scientist Demetris Skourides told a business conference in Paphos that Cyprus needs to move from importing technology to creating and exporting its own. He said the government had just approved a national AI strategy covering 2026 to 2032, and called the moment a major opportunity for the country.\n\nSkourides warned businesses that doing nothing was the biggest risk of all. He said AI now gives small and medium-sized companies tools that only large multinationals could afford before. However, he stressed that the real transformation is about people, not machines. The strategy includes funding for skills training and lifelong learning, and the Research and Innovation Foundation can offer businesses up to €1.5 million in support.",
+    "b2": "At a conference in Paphos in November 2026, Cyprus's chief scientist Demetris Skourides argued that his country must stop competing on cost and start competing on knowledge. He was speaking about a newly approved national AI strategy covering 2026 to 2032, which he helped to lead. He said the strategy lays the foundation for Cyprus to build an economy driven by intelligence and innovation.\n\nSkourides pressed businesses to go beyond using AI to cut costs, and instead use it to create entirely new products and services. A Cypriot industrial firm, he suggested, could build intelligence into its products and sell maintenance services worldwide. A tourism business could use personalisation to turn a short visit into a long-term relationship with the customer. He acknowledged that no government strategy delivers results on its own, warning that it must translate into real boldness and action from businesses themselves. The Research and Innovation Foundation already supports companies from early ideas through to international expansion, with grants of up to €1.5 million available.",
+    "c1": "Speaking at the Mindset Talks 9 conference in Paphos, Cyprus's chief scientist Demetris Skourides made the case that his country's most valuable future export is the intelligence of its people. The timing was deliberate: the government had just approved a National AI Strategy for 2026 to 2032, and Skourides used the occasion to argue that the real risk for businesses is not disruption, but passivity. Where every competitor has access to the same technology, he said, competitive advantage can only come from what a business creates — new products, new revenue models, new ways of turning years of expertise into digital goods for the global market.\n\nWhat set Skourides's speech apart from standard government optimism was its insistence that the transformation is fundamentally human rather than technological. He was direct: equipping people with critical thinking, creativity and adaptability matters more than acquiring the latest tools. The national strategy reflects this, investing in skills development and lifelong learning alongside funding instruments and regulatory support. He also pointed to measurable progress in how the Research and Innovation Foundation operates — contract processing times cut from 21 months to seven, payment times reduced from 275 days to 61 — as evidence that the institutional foundations are being taken seriously. The larger question, which he left with the audience, is whether Cyprus's private sector will match that ambition or treat the strategy as someone else's project."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "export",
+      "pos": "noun",
+      "def": "something a country sells to other countries",
+      "ex": "Tourism is one of Cyprus's main exports.",
+      "forms": [
+       "export",
+       "exports"
+      ]
+     },
+     {
+      "w": "strategy",
+      "pos": "noun",
+      "def": "a plan for achieving something important over time",
+      "ex": "The government introduced a new education strategy last year.",
+      "forms": [
+       "strategy"
+      ]
+     },
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially agree that something can happen",
+      "ex": "The council approved the new building plans.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "investment",
+      "pos": "noun",
+      "def": "money put into something in order to get a benefit later",
+      "ex": "Investment in training helped the company grow.",
+      "forms": [
+       "invest",
+       "investing"
+      ]
+     },
+     {
+      "w": "conference",
+      "pos": "noun",
+      "def": "a large meeting where people discuss a shared topic",
+      "ex": "She gave a speech at an international science conference.",
+      "forms": [
+       "conference"
+      ]
+     },
+     {
+      "w": "compete",
+      "pos": "verb",
+      "def": "to try to be better or more successful than others",
+      "ex": "Small shops find it hard to compete with big supermarkets.",
+      "forms": [
+       "compete",
+       "competing",
+       "competitive"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "ambition",
+      "pos": "noun",
+      "def": "a strong desire to achieve something significant",
+      "ex": "The company's ambition was to reach markets across three continents.",
+      "forms": [
+       "ambitions",
+       "ambitious"
+      ]
+     },
+     {
+      "w": "commercialisation",
+      "pos": "noun",
+      "def": "the process of turning an idea into a product that can be sold",
+      "ex": "The lab focused on the commercialisation of its research findings.",
+      "forms": [
+       "commercialisation"
+      ]
+     },
+     {
+      "w": "innovation",
+      "pos": "noun",
+      "def": "the act of introducing new ideas or methods",
+      "ex": "The firm won an award for innovation in sustainable design.",
+      "forms": [
+       "innovation",
+       "innovative",
+       "innovate"
+      ]
+     },
+     {
+      "w": "mobilise",
+      "pos": "verb",
+      "def": "to bring together resources or people for a particular purpose",
+      "ex": "The campaign managed to mobilise thousands of volunteers.",
+      "forms": [
+       "mobilise",
+       "mobilised"
+      ]
+     },
+     {
+      "w": "personalisation",
+      "pos": "noun",
+      "def": "the act of making something suited to one individual",
+      "ex": "Personalisation of travel experiences is growing rapidly in the industry.",
+      "forms": [
+       "personalisation",
+       "personalise"
+      ]
+     },
+     {
+      "w": "ecosystem",
+      "pos": "noun",
+      "def": "a network of organisations or people that work together in a field",
+      "ex": "The city has built a strong start-up ecosystem over the past decade.",
+      "forms": [
+       "ecosystem"
+      ]
+     },
+     {
+      "w": "inaction",
+      "pos": "noun",
+      "def": "failure to act when action is needed",
+      "ex": "The report blamed years of political inaction for the crisis.",
+      "forms": [
+       "inaction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Skourides say businesses should invest in, besides technology?",
+     "Is the idea of a \"national strategy\" for technology common in your country?",
+     "Do you think small countries can compete with large ones in fields like AI?"
+    ],
+    "high": [
+     "What does Skourides imply will happen to businesses that use AI only to copy what their competitors are doing?",
+     "Has your country introduced any national plans for digital skills or AI, and if so, have you noticed any real effect?",
+     "Is it realistic to expect a country's private sector to follow a government's vision, or does business always set its own direction?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Cyprus’ next big export could be the intelligence of its people, says chief scientist",
+     "url": "https://cyprus-mail.com/2026/12/01/cyprus-next-big-export-could-be-the-intelligence-of-its-people-says-chief-scientist",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or technology to help you with your daily life?",
+     "How do you feel about learning new technology — do you find it easy or difficult?",
+     "Do you think young people in your country are good at using technology?"
+    ],
+    "p2": {
+     "task": "Describe a time when technology helped you do something better or more easily",
+     "points": [
+      "what the technology was",
+      "when you used it",
+      "who showed you how to use it or whether you figured it out yourself"
+     ],
+     "explain": "and explain how it made a difference to what you were doing"
+    },
+    "p3": [
+     "Do you think technology is changing the way people work in your country?",
+     "Some people say that small businesses cannot afford to use the latest technology. Do you agree?",
+     "How important is it for governments to invest in technology and innovation, rather than leaving it to private companies?",
+     "Is it realistic for smaller or less wealthy countries to become leaders in fields like artificial intelligence, or will the most powerful countries always dominate?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-schengen-delay",
+   "order": 68,
+   "place": "Brussels, Belgium",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus still waiting to join Europe's border-free travel zone",
+    "high": "Cyprus Schengen entry delayed again as key meeting passes without vote"
+   },
+   "teaser": {
+    "low": "European ministers met but did not discuss letting Cyprus into the Schengen zone.",
+    "high": "For the second time since the EU Commission approved Cyprus's bid, ministers have left the question off the table."
+   },
+   "why": "Whether EU member states are right to keep delaying a decision that the Commission already approved — and what this means for the island's divided communities.",
+   "exam": "To what extent should political complications — such as unresolved territorial disputes — be allowed to delay a country's access to rights that have already been technically approved?",
+   "hook": {
+    "low": "Have you ever needed a visa to travel somewhere that felt unfair?",
+    "high": "Should a country be kept out of an agreement because of a political problem it cannot solve alone?"
+   },
+   "text": {
+    "a2": "Cyprus is not yet part of the Schengen zone. This is a group of European countries where people can travel without showing a passport at the border. The European Commission said Cyprus was ready to join in the summer, but EU ministers still have not voted on it.\n\nThe ministers met in Brussels last Thursday. It was their last meeting of the year. Cyprus was not on the agenda. If nothing changes, the earliest ministers can discuss it is March. Greece's prime minister has said he hopes Cyprus will join on 1 July 2027.",
+    "b1": "The Schengen zone allows people to travel between member countries without border checks. The European Commission gave Cyprus the green light to join in the summer, but EU justice ministers have now met twice since then without putting the question on the agenda. Their Brussels meeting last Thursday was the final one of the year.\n\nUnless the agenda is changed at short notice, the matter will not be raised until March at the earliest. Greece's prime minister has said he expects Cyprus to join officially on 1 July, when Greece takes over the rotating presidency of the EU Council. However, one practical problem remains: Cyprus is a divided island, and it is not clear how the Schengen digital entry and exit system would work at the crossing points between its two sides.",
+    "b2": "Cyprus is one of only two EU member states — the other being Ireland — that remain outside the Schengen zone, which removes passport checks between participating countries. The European Commission approved Cyprus's membership in the summer, but EU justice and home affairs ministers have met twice since then without formally discussing it. Their Brussels meeting last Thursday was the last of the year, making a vote impossible before 2027.\n\nGreece's prime minister has said publicly that he expects Cyprus to join on 1 July, when Greece takes the EU Council's rotating presidency. Cyprus's own president has said that most objections from other member states have been overcome. Even so, a significant practical question remains unsettled. Cyprus is divided, and crossing points connect the government-controlled south with the Turkish-administered north. If Schengen's digital system for recording arrivals and departures of non-EU nationals cannot function at those crossing points, the zone's border records would have a gap — a problem no member state has yet explained how to fix.",
+    "c1": "Cyprus and Ireland are the only EU member states still outside the Schengen zone, which guarantees free movement across internal European borders. The European Commission gave Cyprus a formal green light in the summer, yet EU justice ministers have twice passed up the opportunity to put accession to a vote — most recently at their final Brussels meeting of the year last Thursday. Under Schengen rules, all 25 EU members already in the zone must vote unanimously to admit a new country, meaning a single holdout can block entry indefinitely.\n\nPolitical signals remain cautiously optimistic: Greece's prime minister has said Cyprus will join on 1 July, when Athens assumes the EU Council's rotating presidency, and Cyprus's president has said most objections have been \"largely overcome.\" Yet a structural problem persists. The island is divided, and eleven crossing points connect the Republic of Cyprus with the Turkish-administered north. Schengen requires that arrivals and departures of non-EU nationals be logged in a central digital system. Travel through the northern part of the island — including via Ercan airport, which is not recognised by the Republic — would leave those movements unrecorded. Until member states agree on how to handle that gap, the technical approval from Brussels may count for little in practice. Turkish Cypriot leaders have also warned that accession could restrict freedom of movement for Turkish Cypriots who do not hold Republic of Cyprus citizenship, adding a human dimension to what might otherwise appear a bureaucratic delay."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "agenda",
+      "pos": "noun",
+      "def": "the list of things to be discussed at a meeting",
+      "ex": "The minister added a new item to the agenda at the last minute.",
+      "forms": [
+       "agenda"
+      ]
+     },
+     {
+      "w": "border",
+      "pos": "noun",
+      "def": "the line that separates one country from another",
+      "ex": "You must show your passport at the border.",
+      "forms": [
+       "border",
+       "border-free"
+      ]
+     },
+     {
+      "w": "zone",
+      "pos": "noun",
+      "def": "an area with a particular rule or purpose",
+      "ex": "Only residents can park in this zone.",
+      "forms": [
+       "zone",
+       "Schengen zone"
+      ]
+     },
+     {
+      "w": "vote",
+      "pos": "noun/verb",
+      "def": "a formal decision made by a group of people choosing yes or no",
+      "ex": "The committee took a vote on the new rule.",
+      "forms": [
+       "vote",
+       "voted"
+      ]
+     },
+     {
+      "w": "approve",
+      "pos": "verb",
+      "def": "to officially say that something is acceptable or allowed",
+      "ex": "The bank approved her loan application.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "join",
+      "pos": "verb",
+      "def": "to become a member of a group or organisation",
+      "ex": "She wanted to join the sports club.",
+      "forms": [
+       "join",
+       "joining"
+      ]
+     },
+     {
+      "w": "raise",
+      "pos": "verb",
+      "def": "to bring a subject up for discussion",
+      "ex": "Nobody wanted to raise the difficult question.",
+      "forms": [
+       "raised"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "accession",
+      "pos": "noun",
+      "def": "the act of formally joining an organisation or agreement",
+      "ex": "The country celebrated its accession to the EU.",
+      "forms": [
+       "accession"
+      ]
+     },
+     {
+      "w": "unanimous",
+      "pos": "adjective",
+      "def": "agreed by everyone, with no one voting against",
+      "ex": "A unanimous decision is needed to change the rules.",
+      "forms": [
+       "unanimous"
+      ]
+     },
+     {
+      "w": "agenda",
+      "pos": "noun",
+      "def": "the official list of topics for a meeting",
+      "ex": "The item was removed from the agenda without explanation.",
+      "forms": [
+       "agenda",
+       "provisional agenda"
+      ]
+     },
+     {
+      "w": "territorial",
+      "pos": "adjective",
+      "def": "relating to land that is controlled or claimed by a state",
+      "ex": "The two countries have a long territorial dispute.",
+      "forms": [
+       "territorial"
+      ]
+     },
+     {
+      "w": "implement",
+      "pos": "verb",
+      "def": "to put a plan or system into action",
+      "ex": "It took years to implement the new tax system.",
+      "forms": [
+       "implemented"
+      ]
+     },
+     {
+      "w": "rotating",
+      "pos": "adjective",
+      "def": "passing from one member to another in turns",
+      "ex": "The rotating presidency means each country leads for six months.",
+      "forms": [
+       "rotating"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is organised or built",
+      "ex": "The problem is structural and cannot be fixed quickly.",
+      "forms": [
+       "structural"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did EU ministers discuss at their meeting in Brussels last Thursday — and what did they not discuss?",
+     "In your country, are there any rules about travelling to or from other countries that you find difficult or unfair?",
+     "Do you think countries should be allowed to delay a decision that has already been officially approved? Why or why not?"
+    ],
+    "high": [
+     "The article says most objections have been \"largely overcome\" — what does this suggest about the ones that have not been overcome, and why might the author use that word?",
+     "Have you ever experienced a situation where a rule was approved in theory but impossible to follow in practice? What happened?",
+     "Is it reasonable to block a country's membership of an agreement because of a political dispute the country cannot resolve on its own?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Cyprus’ Schengen accession again not on agenda of next EU Council meeting",
+     "url": "https://cyprus-mail.com/2026/12/01/cyprus-schengen-accession-again-not-on-agenda-of-next-eu-council-meeting",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you need a passport to travel to other countries from where you live?",
+     "Have you ever had to wait a long time at a border or immigration checkpoint?",
+     "Do you prefer travelling to nearby countries or farther destinations?"
+    ],
+    "p2": {
+     "task": "Describe a time when travel plans were delayed or more complicated than you expected.",
+     "points": [
+      "What you were planning to do and where you were going",
+      "When this happened and what caused the delay or complication",
+      "Who you were travelling with or who was affected"
+     ],
+     "explain": "and explain how you felt about the situation and what you did to deal with it."
+    },
+    "p3": [
+     "In general, do you think it is a good idea for countries to remove passport checks at their shared borders? Why or why not?",
+     "What kinds of problems can open borders between countries create, and how can governments manage them?",
+     "When a group of countries has to agree on a decision together, why do you think it often takes much longer than expected?",
+     "Some people say that political disagreements between countries should never affect the daily lives of ordinary people. How realistic do you think that view is?"
+    ]
+   }
+  },
+  {
+   "id": "sap-cyberattack-nov-2026",
+   "order": 69,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers break into SAP, Europe's biggest tech company",
+    "high": "SAP suffers cyberattack as hackers reportedly steal employee tokens"
+   },
+   "teaser": {
+    "low": "SAP says a hacker attack hit its systems, but customer data is safe.",
+    "high": "Europe's most valuable tech firm confirms a breach — and says its own source code may have been taken."
+   },
+   "why": "Companies face a conflict between being open about attacks and protecting their reputation and customers.",
+   "exam": "How much responsibility do large technology companies have to inform the public when they suffer a cyberattack?",
+   "hook": {
+    "low": "Would you trust a company that had been hacked with your data?",
+    "high": "Should companies be legally required to tell customers immediately when hackers breach their systems?"
+   },
+   "text": {
+    "a2": "SAP is the most valuable technology company in Europe. It makes software that many businesses around the world use. In November 2026, hackers broke into SAP's systems. The company called the attack \"Project Granite.\"\n\nSAP told its employees about the attack in a private letter. It said customer data was not taken. The company acted quickly to protect its systems. Officials said there was no sign that any customer business information had been accessed without permission.",
+    "b1": "SAP, Europe's most valuable technology company, confirmed in late November 2026 that it had been hit by a cyberattack. The company, based in Walldorf, Germany, referred to the incident internally as \"Project Granite.\" The attack was first reported by the German magazine Der Spiegel, which said SAP had sent employees a letter describing an \"active security incident.\"\n\nAccording to the report, hackers may have stolen so-called authentication tokens from SAP employees on the coding platform GitHub. These tokens can allow someone to access and copy code. SAP said it had taken immediate steps to protect its services and that there was no evidence that customer business data had been accessed without authorisation.",
+    "b2": "SAP, the most valuable technology company in Europe, confirmed in late November 2026 that hackers had broken into its systems in an attack the company referred to as \"Project Granite.\" The story was first reported by Der Spiegel, which said SAP had warned employees via an internal letter that the company was dealing with an \"active security incident,\" while stressing that employees should keep all details strictly private.\n\nReports suggest hackers may have targeted SAP employee authentication tokens on GitHub, a platform where developers store and share code. By stealing these tokens, hackers could potentially access and copy SAP's source code. The company said it acted immediately and found no evidence of unauthorised access to customer data. The attack came during a period that some in the industry have called \"Nightmare November,\" a month marked by an unusually high number of cyberattacks against major organisations, including FIFA and several large banks.",
+    "c1": "In late November 2026, SAP — Europe's most valuable technology company — confirmed it had suffered a cyberattack, which it referred to internally as \"Project Granite.\" The breach was first uncovered by Der Spiegel, which reported that SAP had issued an internal letter warning employees of an \"active security incident\" while instructing them to keep all details strictly confidential. The company later confirmed the attack publicly, stating it had taken immediate protective measures and found no evidence of unauthorised access to customer business data.\n\nThe more troubling aspect of the incident concerns what hackers may have taken beyond customer records. Reports suggest they targeted authentication tokens belonging to SAP employees on GitHub, the platform developers use to store and collaborate on code. Stealing these tokens could allow an attacker to access and copy proprietary source code — the underlying engine of SAP's products. This raises a distinction that companies often downplay: the absence of stolen customer data does not mean an attack was contained. The incident occurred during what commentators were calling \"Nightmare November,\" a period of unusually frequent major breaches globally. It also coincided with growing concern about the use of AI tools to automate attacks, a development that security researchers say allows hackers to operate at a scale and speed that traditional defences struggle to match."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hacker",
+      "pos": "noun",
+      "def": "a person who breaks into computer systems without permission",
+      "ex": "A hacker stole passwords from thousands of users.",
+      "forms": [
+       "hacker",
+       "hackers"
+      ]
+     },
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an occasion when someone gets into a system they should not access",
+      "ex": "The breach was discovered after files went missing.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     },
+     {
+      "w": "source code",
+      "pos": "noun",
+      "def": "the original instructions that make a computer program work",
+      "ex": "Stealing source code can help rivals copy a product.",
+      "forms": [
+       "source code"
+      ]
+     },
+     {
+      "w": "authentication",
+      "pos": "noun",
+      "def": "a process that checks whether someone is allowed to access a system",
+      "ex": "You need authentication to log into the company server.",
+      "forms": [
+       "authentication"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an event, especially a serious or unexpected one",
+      "ex": "The incident was reported to the police immediately.",
+      "forms": [
+       "incident"
+      ]
+     },
+     {
+      "w": "token",
+      "pos": "noun",
+      "def": "a digital key that proves who you are online",
+      "ex": "The hacker used a stolen token to get inside the system.",
+      "forms": [
+       "token",
+       "tokens"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "proprietary",
+      "pos": "adjective",
+      "def": "belonging to a company and kept secret from others",
+      "ex": "The firm refused to share its proprietary software.",
+      "forms": [
+       "proprietary"
+      ]
+     },
+     {
+      "w": "authorisation",
+      "pos": "noun",
+      "def": "official permission to do something",
+      "ex": "No one had authorisation to access those files.",
+      "forms": [
+       "authorisation",
+       "unauthorised"
+      ]
+     },
+     {
+      "w": "confidential",
+      "pos": "adjective",
+      "def": "meant to be kept secret and not shared publicly",
+      "ex": "The letter contained confidential details about the company's plans.",
+      "forms": [
+       "confidential",
+       "confidentiality"
+      ]
+     },
+     {
+      "w": "automate",
+      "pos": "verb",
+      "def": "to make a process happen by machine or software without human action",
+      "ex": "Hackers can automate attacks to hit thousands of targets at once.",
+      "forms": [
+       "automate",
+       "automated",
+       "automating"
+      ]
+     },
+     {
+      "w": "downplay",
+      "pos": "verb",
+      "def": "to make something seem less serious or important than it really is",
+      "ex": "The company tried to downplay the extent of the breach.",
+      "forms": [
+       "downplay",
+       "downplayed"
+      ]
+     },
+     {
+      "w": "contained",
+      "pos": "adjective",
+      "def": "kept within limits and not allowed to spread further",
+      "ex": "Officials insisted the fire was contained within one building.",
+      "forms": [
+       "contained"
+      ]
+     },
+     {
+      "w": "proprietary",
+      "pos": "adjective",
+      "def": "belonging to a company and not for others to use",
+      "ex": "Releasing proprietary data can destroy a firm's competitive advantage.",
+      "forms": [
+       "proprietary"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP say about customer data after the attack?",
+     "Have you ever had personal information stolen online? What happened?",
+     "Do you think companies always tell the truth when they say customer data is safe?"
+    ],
+    "high": [
+     "What does the report suggest hackers may have taken, beyond customer records?",
+     "Have you ever changed your passwords or security settings after hearing about a major cyberattack?",
+     "Is it possible to both protect a company's reputation and be fully honest with the public after a breach? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatoday",
+     "headline": "SAP hit by cyberattack, says no sign of customer data being breached",
+     "url": "https://www.indiatoday.in/technology/news/story/sap-hit-by-cyberattack-says-no-sign-of-customer-data-being-breached-3047999-2026-11-27",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "sap-customers-cyberattack",
+   "order": 70,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "27 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers broke into SAP's computer code",
+    "high": "Cyberattack hits SAP, raising fears for global business systems"
+   },
+   "teaser": {
+    "low": "Attackers stole staff passwords and copied secret software code.",
+    "high": "A breach at Europe's largest software firm threatens the backbone of corporate IT worldwide."
+   },
+   "why": "Whether companies rely too heavily on a single software provider — and what happens when that provider is attacked.",
+   "exam": "To what extent should governments regulate how critical business software is developed and secured?",
+   "hook": {
+    "low": "Would you trust a company with your data after a hack?",
+    "high": "When a single company powers most of the world's largest businesses, who is responsible for keeping it safe?"
+   },
+   "text": {
+    "a2": "SAP is a German software company. It makes the computer systems that many big companies use to manage their money, staff, and supplies. Almost every one of the world's 100 biggest companies is an SAP customer.\n\nAttackers broke into SAP's code on a website called GitHub. They used stolen staff login details to copy and change the company's software. SAP says it acted quickly and has not found any sign that customer data was taken.",
+    "b1": "SAP is a German company that makes software for running large businesses. It handles things like finance, staff records, and deliveries for most of the world's biggest companies, including many well-known American names.\n\nHackers broke into SAP's GitHub account, where the company keeps some of its software code. They used stolen staff login details to copy and change that code. SAP says it found the problem quickly, blocked access to GitHub, and changed its security keys. So far, the company says there is no evidence that any customer data was stolen or that any changed code reached customers.",
+    "b2": "SAP is Europe's largest software company. It runs the core systems — finance, supply chains, human resources — for the great majority of the world's biggest businesses. A serious attack on SAP could therefore affect companies and services far beyond the firm itself.\n\nHackers gained access to SAP's GitHub account, the platform where the company stores developer tools and software code. Using stolen staff authentication tokens, they were able to copy and alter that code. SAP named the event \"Project Granite\" in internal communications, treated it as an active security incident, and responded by cutting off GitHub access, stopping automated build processes, and replacing its code-signing keys. The company confirmed the incident to journalists but said it had found no evidence of customer data being accessed or of tampered code reaching any customer system. Reports suggested the attackers may have used AI tools, though SAP has not confirmed this.",
+    "c1": "SAP occupies an unusual position in the global economy. As Europe's largest software company, it provides the enterprise resource planning systems that run the financial, operational, and logistical core of the vast majority of Fortune 500 companies. That concentration of dependency means a serious compromise of SAP's development environment carries risks well beyond the company itself.\n\nAttackers obtained staff authentication tokens and used them to access SAP's GitHub repositories — the platform where the company maintains developer tools, sample code, and open-source projects. According to internal communications reviewed by German journalists, the intruders copied and altered source code. SAP, which labelled the event \"Project Granite\" internally, responded by restricting GitHub access, halting automated build and delivery pipelines, and rotating its code-signing keys to prevent any modified code from being distributed to customers. The company acknowledged the incident publicly but stated it had found no evidence that customer business data was accessed or that compromised code entered any production system. Reports indicated the attackers may have employed AI-assisted tools, a detail SAP has neither confirmed nor denied. The episode raises a question that goes beyond this single incident: when so much of the world's commercial infrastructure depends on one vendor, the security of that vendor's own development pipeline becomes a matter of public concern."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hack",
+      "pos": "verb",
+      "def": "to break into a computer system without permission",
+      "ex": "Criminals tried to hack into the bank's computers.",
+      "forms": [
+       "hack",
+       "hacked"
+      ]
+     },
+     {
+      "w": "software",
+      "pos": "noun",
+      "def": "programmes that run on a computer",
+      "ex": "The company sells software for managing money.",
+      "forms": [
+       "software"
+      ]
+     },
+     {
+      "w": "stolen",
+      "pos": "adjective",
+      "def": "taken without permission",
+      "ex": "Police found the stolen car near the airport.",
+      "forms": [
+       "stolen"
+      ]
+     },
+     {
+      "w": "code",
+      "pos": "noun",
+      "def": "the written instructions that make a programme work",
+      "ex": "Engineers write code to build new apps.",
+      "forms": [
+       "code"
+      ]
+     },
+     {
+      "w": "customer",
+      "pos": "noun",
+      "def": "a person or company that buys from another company",
+      "ex": "The shop lost many customers after the fire.",
+      "forms": [
+       "customer",
+       "customers"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "information stored on a computer",
+      "ex": "The hospital keeps patient data secure.",
+      "forms": [
+       "data"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "authentication token",
+      "pos": "noun phrase",
+      "def": "a digital key that proves a user's identity to a system",
+      "ex": "The attacker used a stolen authentication token to log in undetected.",
+      "forms": [
+       "authentication tokens"
+      ]
+     },
+     {
+      "w": "repository",
+      "pos": "noun",
+      "def": "a stored collection of software code, usually online",
+      "ex": "Developers pushed their changes to the shared repository.",
+      "forms": [
+       "repositories"
+      ]
+     },
+     {
+      "w": "tampered",
+      "pos": "adjective",
+      "def": "secretly changed in a harmful or dishonest way",
+      "ex": "The report warned that tampered files could damage the whole network.",
+      "forms": [
+       "tampered"
+      ]
+     },
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "an automated sequence of steps that builds and delivers software",
+      "ex": "Pausing the pipeline stopped any altered code from being released.",
+      "forms": [
+       "pipelines",
+       "pipeline"
+      ]
+     },
+     {
+      "w": "compromise",
+      "pos": "noun",
+      "def": "a situation in which a system's security has been broken",
+      "ex": "A single compromise of the server put thousands of accounts at risk.",
+      "forms": [
+       "compromise",
+       "compromised"
+      ]
+     },
+     {
+      "w": "vendor",
+      "pos": "noun",
+      "def": "a company that sells a product or service to other businesses",
+      "ex": "Many hospitals rely on a single vendor for their patient records system.",
+      "forms": [
+       "vendor"
+      ]
+     },
+     {
+      "w": "agentic AI",
+      "pos": "noun phrase",
+      "def": "artificial intelligence that can take actions and make decisions on its own",
+      "ex": "Security experts are concerned about the use of agentic AI in cyberattacks.",
+      "forms": [
+       "agentic AI"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the hackers steal from SAP?",
+     "Do companies in your country worry a lot about cyberattacks?",
+     "Do you think it is dangerous for so many big companies to use the same software?"
+    ],
+    "high": [
+     "What does SAP's response — restricting access, halting pipelines, rotating keys — tell us about how seriously it took the incident?",
+     "Has a cyberattack or data breach ever affected you, your workplace, or someone you know?",
+     "Is it reasonable to hold a software company responsible when criminals attack its systems, or does the blame lie entirely with the attackers?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thegatewaypundit",
+     "headline": "European Software Giant SAP Hit by Reported Cyberattack — 99 of the World’s 100 Largest Companies Are SAP Customers",
+     "url": "https://www.thegatewaypundit.com/2026/11/european-software-giant-sap-hit-reported-cyberattack-99/",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use the internet every day? What do you mainly use it for?",
+     "Have you ever had a problem with a device or app — for example, it stopped working or lost your data?",
+     "Do you think people today share too much personal information online?"
+    ],
+    "p2": {
+     "task": "Describe a time when technology let you down or caused you a problem",
+     "points": [
+      "what the technology was and what you were trying to do",
+      "when this happened and where you were",
+      "who was affected — just you, or other people too"
+     ],
+     "explain": "and explain how you felt about it and what you did to solve the problem"
+    },
+    "p3": [
+     "Why do you think so many businesses around the world now depend on just one or two big software companies?",
+     "What can ordinary people do to protect their personal information when large companies are attacked by hackers?",
+     "Some people say that the more connected our world becomes, the more dangerous it is. Do you agree?",
+     "If a cyberattack caused serious damage to a country's hospitals or banks, who do you think should be held responsible — the company that was attacked, the government, or someone else?"
+    ]
+   }
+  },
+  {
+   "id": "sap-security-patches",
+   "order": 71,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2933,
+   "lon": 8.6442,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "9 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "SAP fixes serious security holes in its business software",
+    "high": "SAP patches four maximum-severity flaws in core enterprise platforms"
+   },
+   "teaser": {
+    "low": "Hackers could have taken over company systems without a password.",
+    "high": "Critical vulnerabilities in SAP's core infrastructure exposed business data to unauthenticated attackers worldwide."
+   },
+   "why": "Companies rely on SAP for sensitive financial and business data — who is responsible when that data is at risk?",
+   "exam": "To what extent should software companies be held legally responsible for security vulnerabilities in widely used enterprise systems?",
+   "hook": {
+    "low": "Should companies be fined if their software has dangerous security holes?",
+    "high": "To what degree should software firms bear financial or legal liability for preventable security flaws?"
+   },
+   "text": {
+    "a2": "SAP is a German software company. Its software is used by almost every large company in the world to manage money, data, and business processes. Last month, SAP fixed 35 security problems in its software. Four of these problems were very serious.\n\nThe most dangerous problems meant that an attacker could take full control of a company's systems without needing a username or password. SAP gave these problems the highest possible danger score: 10 out of 10. Companies that use SAP software were advised to install the fixes as soon as possible.",
+    "b1": "SAP, a German software company, released security fixes last month for 35 vulnerabilities in its business software. Four of these were rated at the maximum danger level — 10 out of 10. The affected products included NetWeaver, Web Dispatcher, and Gateway, which are central parts of SAP systems used by large companies worldwide.\n\nThe most serious vulnerabilities allowed attackers to take complete control of a company's SAP system without a username, password, or any help from an employee. This meant that sensitive business data, financial records, and critical applications were all at risk. A cybersecurity firm called Onapsis discovered three of the four flaws. SAP has now fixed all of them, but experts noted this is not the first time such serious problems have appeared in SAP software.",
+    "b2": "SAP, a German enterprise software company whose products are used by 99 of the world's 100 largest companies, released security fixes last month for 35 vulnerabilities. Four were rated at the maximum severity level — a perfect 10 out of 10 — affecting core components including NetWeaver, Web Dispatcher, and Gateway.\n\nTwo of the vulnerabilities, tracked collectively as ICM2SHELL, allowed attackers to execute code remotely by exploiting normal web traffic, requiring no user account or password. A third, called PROXYGATE, worked by deceiving SAP's Gateway component into treating an outside attacker as a trusted internal server. Full control of a production system — including business data and financial transactions — could be achieved this way. Cybersecurity firm Onapsis, which found three of the four flaws, described the exposure as direct and severe. This continues a pattern: SAP has patched multiple maximum-severity vulnerabilities in recent months, and US authorities have confirmed that 14 SAP flaws have been actively exploited since 2021, with three abused by ransomware groups.",
+    "c1": "SAP, a German software giant with annual revenues above €36 billion, released its November 2026 security update fixing 35 vulnerabilities — four of them rated 10 out of 10 on the industry's standard severity scale. The affected components, NetWeaver, Web Dispatcher, and Gateway, sit at the heart of enterprise SAP deployments worldwide, handling authentication, data processing, application integration, and external connectivity.\n\nWhat makes these particular flaws especially troubling is not just their technical severity but the conditions required to exploit them: none. Two memory corruption vulnerabilities grouped under the name ICM2SHELL allowed an external attacker to execute arbitrary code against internet-facing components without credentials or user interaction. A third flaw, PROXYGATE, exploited a broken access-control weakness in SAP Gateway, enabling an unauthenticated attacker to impersonate a trusted internal server and gain full control of a live production system. On such a system, that translates directly into access to financial data, transaction records, and business-critical applications. The pattern here is not new — SAP has patched multiple maximum-severity flaws across recent months, and US federal authorities have confirmed at least 14 SAP vulnerabilities have been exploited in real attacks since 2021. The question organisations must now confront is whether patch cycles are fast enough when the software being attacked underpins the financial operations of nearly every major company on earth."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "a weakness in a system that can be used to cause harm",
+      "ex": "The engineers found a vulnerability in the login system.",
+      "forms": [
+       "vulnerability",
+       "vulnerabilities"
+      ]
+     },
+     {
+      "w": "patch",
+      "pos": "verb",
+      "def": "to release a fix for a problem in software",
+      "ex": "The company patched the error before anyone was hurt.",
+      "forms": [
+       "patched",
+       "fixes"
+      ]
+     },
+     {
+      "w": "attacker",
+      "pos": "noun",
+      "def": "a person who tries to break into a system without permission",
+      "ex": "The attacker got into the system late at night.",
+      "forms": [
+       "attacker",
+       "attackers"
+      ]
+     },
+     {
+      "w": "severity",
+      "pos": "noun",
+      "def": "how serious or dangerous something is",
+      "ex": "The severity of the problem meant they had to act fast.",
+      "forms": [
+       "serious",
+       "seriously"
+      ]
+     },
+     {
+      "w": "software",
+      "pos": "noun",
+      "def": "programs that run on a computer or device",
+      "ex": "The company makes software used in offices around the world.",
+      "forms": [
+       "software"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "a username and password used to prove who you are",
+      "ex": "You need credentials to log in to the system.",
+      "forms": [
+       "username",
+       "password"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unauthenticated",
+      "pos": "adjective",
+      "def": "not having proved identity through a login or password",
+      "ex": "An unauthenticated user should not be able to view private files.",
+      "forms": [
+       "unauthenticated",
+       "without credentials"
+      ]
+     },
+     {
+      "w": "remote code execution",
+      "pos": "noun phrase",
+      "def": "the ability to run harmful commands on a computer from a distance",
+      "ex": "Remote code execution lets an attacker control a machine they cannot physically touch.",
+      "forms": [
+       "execute code remotely",
+       "execute arbitrary code"
+      ]
+     },
+     {
+      "w": "access control",
+      "pos": "noun",
+      "def": "the rules that decide who is allowed to do what in a system",
+      "ex": "Weak access control meant junior staff could read confidential files.",
+      "forms": [
+       "access-control weakness",
+       "broken access control"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to take advantage of a weakness to cause harm",
+      "ex": "Criminals quickly moved to exploit the flaw before a fix was released.",
+      "forms": [
+       "exploit",
+       "exploited",
+       "exploiting"
+      ]
+     },
+     {
+      "w": "impersonate",
+      "pos": "verb",
+      "def": "to pretend to be someone or something else in order to gain access",
+      "ex": "The attacker impersonated a trusted server to fool the system.",
+      "forms": [
+       "impersonating",
+       "treated as a trusted internal server"
+      ]
+     },
+     {
+      "w": "integrity",
+      "pos": "noun",
+      "def": "the quality of data being accurate and not tampered with",
+      "ex": "A ransomware attack threatened the integrity of the company's financial records.",
+      "forms": [
+       "transaction integrity"
+      ]
+     },
+     {
+      "w": "ransomware",
+      "pos": "noun",
+      "def": "malicious software that locks data and demands payment to restore it",
+      "ex": "The hospital paid a large sum after a ransomware attack encrypted its records.",
+      "forms": [
+       "ransomware groups"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What score did SAP give to the four most serious security problems?",
+     "Do companies where you live update their software quickly when problems are found?",
+     "Do you think large companies do enough to protect the data they hold about people?"
+    ],
+    "high": [
+     "What does it tell us about the state of enterprise security that attackers needed no credentials at all to exploit these flaws?",
+     "Has a data breach or security failure ever affected you or your workplace, and how was it handled?",
+     "Should governments require companies to fix critical security vulnerabilities within a set time, or is this something the market should solve on its own?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Bleepingcomputer",
+     "headline": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws",
+     "url": "https://www.bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities/",
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "poland-abortion-veto",
+   "order": 72,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Poland's president blocks new abortion law",
+    "high": "Polish president vetoes bills to ease abortion restrictions"
+   },
+   "teaser": {
+    "low": "The president said no to two new laws that would have made abortion easier in Poland.",
+    "high": "Poland's president has vetoed two bills that would have loosened the country's near-total abortion ban."
+   },
+   "why": "Whether a president should be able to block laws passed by an elected government — and who has the right to decide abortion policy.",
+   "exam": "To what extent should constitutional courts and presidents be able to override the decisions of elected parliaments?",
+   "hook": {
+    "low": "Should one person be able to block a law that parliament passed?",
+    "high": "When a president vetoes a law passed by an elected parliament, whose democratic will should take priority?"
+   },
+   "text": {
+    "a2": "Poland has very strict rules about abortion. It is only legal when a woman has been raped, or when her health or life is in danger.\n\nPoland's parliament passed two new laws to make abortion a little easier. But the president said no to both laws. The prime minister was angry about this. He said he would find another way to change the rules.",
+    "b1": "Poland has one of the strictest abortion laws in Europe. Abortion is only legal in cases of rape, incest, or serious danger to a woman's health or life. When a previous government introduced this ban in 2021, large protests took place across the country.\n\nPoland's current government wanted to change this. Parliament passed two bills — one to allow abortion when a baby has a serious abnormality, and one to stop people being prosecuted for helping a woman get an abortion. The president vetoed both. The prime minister said he would look for another way forward, but his government does not have enough votes in parliament to overrule the president.",
+    "b2": "Poland has a near-total ban on abortion, introduced in 2021 under the previous government. It is legal only in cases of rape, incest, or a serious threat to the woman's health or life. The ban caused major protests, and in 2023 the current coalition government won a parliamentary election partly by promising to ease these restrictions.\n\nParliament passed two bills: one to permit abortion in cases of severe foetal abnormality, and one to remove criminal penalties for helping a woman access a termination. President Nawrocki, an ally of the former ruling party, vetoed both. He argued that the constitution guarantees the right to life, and he questioned the legal reasoning behind the second bill. The prime minister called the vetoes an attack on women's rights, but his coalition does not hold enough seats to overrule the president without opposition support.",
+    "c1": "Poland's near-total abortion ban, introduced in 2021 after a constitutional ruling, remains in place after President Nawrocki vetoed two bills passed by the current coalition government. One bill would have permitted terminations in cases of severe foetal abnormality; the other would have removed criminal liability for those who assist a woman in obtaining an abortion. The president, a political ally of the former ruling Law and Justice party, justified the vetoes by citing the constitutional guarantee of the right to life. He also raised a point of legal consistency: he questioned how it was coherent to keep abortion legal in limited cases while simultaneously removing the criminal penalty for assisting it.\n\nThe vetoes have deepened the conflict between the president and the coalition led by Prime Minister Tusk, which came to power in 2023 partly on a promise to liberalise abortion access. Overriding a presidential veto requires a three-fifths majority in parliament, a threshold the government cannot reach without opposition votes it is unlikely to get. The prime minister said publicly that he would seek another path, while the speaker of parliament announced he would refer the matter to the Constitutional Tribunal — the same body whose 2021 ruling first imposed the ban, raising questions about whether that route will produce a different outcome."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "veto",
+      "pos": "verb",
+      "def": "to officially refuse to allow a law to pass",
+      "ex": "The president used his power to veto the new bill.",
+      "forms": [
+       "vetoed",
+       "vetoes"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "noun",
+      "def": "an official rule that stops something",
+      "ex": "There is a ban on smoking in restaurants.",
+      "forms": [
+       "ban"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "noun",
+      "def": "when many people gather to show they disagree with something",
+      "ex": "Thousands of people joined the protest in the city centre.",
+      "forms": [
+       "protests"
+      ]
+     },
+     {
+      "w": "legal",
+      "pos": "adjective",
+      "def": "allowed by the law",
+      "ex": "It is legal to drive at 50 km/h on this road.",
+      "forms": [
+       "legal"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "Parliament voted on the new law yesterday.",
+      "forms": [
+       "parliament",
+       "parliamentary"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "abnormality",
+      "pos": "noun",
+      "def": "a medical condition in which part of the body has not developed normally",
+      "ex": "Doctors discovered a serious abnormality during the scan.",
+      "forms": [
+       "abnormality",
+       "abnormalities"
+      ]
+     },
+     {
+      "w": "decriminalise",
+      "pos": "verb",
+      "def": "to change the law so that something is no longer treated as a crime",
+      "ex": "Several countries have moved to decriminalise certain drugs.",
+      "forms": [
+       "decriminalised"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the minimum level needed to achieve something",
+      "ex": "The party did not reach the threshold needed to win extra seats.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "liability",
+      "pos": "noun",
+      "def": "legal responsibility for something",
+      "ex": "The company denied any liability for the accident.",
+      "forms": [
+       "liability",
+       "criminal liability"
+      ]
+     },
+     {
+      "w": "veto",
+      "pos": "noun",
+      "def": "an official power to reject a decision or law",
+      "ex": "The president used his veto to block the bill.",
+      "forms": [
+       "vetoed",
+       "veto",
+       "vetoes"
+      ]
+     },
+     {
+      "w": "justify",
+      "pos": "verb",
+      "def": "to give reasons to show that something is right or acceptable",
+      "ex": "He tried to justify his decision by quoting the constitution.",
+      "forms": [
+       "justified",
+       "justifying"
+      ]
+     },
+     {
+      "w": "coherent",
+      "pos": "adjective",
+      "def": "logical and consistent, with parts that fit together well",
+      "ex": "Her argument was clear and coherent.",
+      "forms": [
+       "coherent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two laws did the president refuse to allow?",
+     "Is abortion legal or illegal where you live? Do you know what the law says?",
+     "Do you think one person should have the power to block a law that parliament has voted for?"
+    ],
+    "high": [
+     "What does the fact that the coalition cannot overrule the veto tell us about the balance of political power in Poland right now?",
+     "Have you ever lived under a law that you felt was deeply unfair? What did people around you do about it?",
+     "Is it ever right for a president or court to block a law that was passed by an elected majority? What should the limits of that power be?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Dailymail",
+     "headline": "Poland's president vetoes law that would allow abortion in the case of severe foetal abnormality",
+     "url": "https://www.dailymail.com/news/article-16333649/Polands-president-vetoes-law-allow-abortion.html",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is important for ordinary people to follow the news about their government?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do people in your country generally trust their politicians?"
+    ],
+    "p2": {
+     "task": "Describe a time when a decision was made that you thought was unfair.",
+     "points": [
+      "What the decision was and who made it",
+      "When this happened and how you found out about it",
+      "How the people around you reacted"
+     ],
+     "explain": "and explain why you felt the decision was unfair and what you thought should have been done instead."
+    },
+    "p3": [
+     "In your country, do ordinary people feel they have a real say in how the government makes decisions?",
+     "Some countries give a president the power to block laws passed by parliament. Do you think this is a good system? Why or why not?",
+     "When politicians make promises during an election campaign, how responsible do you think they are for keeping those promises once they are in power?",
+     "Some people argue that certain questions are too important to be decided by politicians alone and should be put directly to the public in a vote. How far do you agree with this idea?"
+    ]
+   }
+  },
+  {
+   "id": "poland-nato-missile",
+   "order": 73,
+   "place": "Biłgoraj, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 50.5416,
+   "lon": 22.7205,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "20 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "A Russian missile lands in Poland and Poland asks NATO for help",
+    "high": "Poland invokes NATO support after Russian missile breaches its airspace"
+   },
+   "teaser": {
+    "low": "A missile hit a field in southern Poland early in the morning.",
+    "high": "A Russian missile crossing into NATO territory forces Poland to demand collective action."
+   },
+   "why": "Whether NATO should actively shoot down Russian missiles flying over its members' territory — and what that could lead to.",
+   "exam": "To what extent should a military alliance be obliged to act when one member's airspace is violated by a non-member state?",
+   "hook": {
+    "low": "Would you feel safe living near a country that is at war?",
+    "high": "How much risk should a country accept before it asks its allies to take military action on its behalf?"
+   },
+   "text": {
+    "a2": "Early on the morning of 20 November 2026, a Russian missile landed in a field near the village of Chmielek in southern Poland. A drone also fell close to the Polish-Ukrainian border. No people were killed, and there was no danger to nearby farms or forests.\n\nPoland's defence minister said the incident was not an accident. He asked NATO for more soldiers and equipment to help protect Poland. Poland's prime minister called a meeting with ministers, military leaders, and security officials to decide what to do next.",
+    "b1": "On the morning of 20 November 2026, a Russian missile struck a field near Chmielek in Biłgoraj County, close to Poland's border with Ukraine. A jet drone also came down in the same area. Polish police and firefighters went to the scene. Officials confirmed that no residents were in danger.\n\nPoland's defence minister called the incident deliberate, noting that it happened on the same day NATO allies were conducting a military exercise. He announced that Poland would formally ask NATO for extra forces and resources. Poland's prime minister ordered an urgent meeting with government and security officials to discuss the country's response. The UK's defence secretary described the situation as very serious.",
+    "b2": "In the early hours of 20 November 2026, a Russian missile came down in a field near Chmielek in Biłgoraj County, southern Poland. A jet drone fell in the same border region. Emergency services attended the scene and confirmed there was no immediate threat to local residents or farmland.\n\nPoland's defence minister said the incident was not accidental, pointing out that it occurred on the same day NATO allies were holding a joint exercise. He announced that Poland would request additional NATO forces and resources under Operation Eastern Sentry. Poland's prime minister called an emergency meeting of ministers, military chiefs, and security officials.\n\nThe episode raised questions about how NATO should respond when Russian weapons cross into alliance territory. Under Article 4 of the NATO treaty, a member state can formally request consultations with other members about a security threat. This falls short of Article 5, which treats an attack on one member as an attack on all, but it still obliges allies to meet and consider their options. BBC analysis suggested Poland was considering asking NATO to shoot down Russian missiles before they cross the border.",
+    "c1": "In the early hours of 20 November 2026, a Russian missile struck a field near Chmielek in Biłgoraj County, southern Poland, and a jet drone came down close to the Ukrainian border. Emergency services confirmed no casualties and no threat to surrounding farms or forest. Polish authorities said they were also investigating two further unidentified objects that fell nearby.\n\nPoland's defence minister was unequivocal: the incident was deliberate, timed to coincide with a NATO coalition exercise taking place that day. He announced a formal request for additional forces and resources to reinforce Operation Eastern Sentry. Poland's prime minister convened an emergency session of ministers, military commanders, and intelligence officials.\n\nThe political stakes extended well beyond Poland. Ukrainian President Zelensky argued that Putin had ordered the strikes immediately after what he described as \"weak meetings\" with Trump and Xi Jinping, suggesting the Russian president was using military provocation to reassert leverage. The BBC reported that Poland was considering asking NATO allies to begin intercepting Russian missiles while they are still over Ukrainian airspace — a step that would significantly deepen the alliance's direct involvement in the conflict. NATO's Article 4 allows members to call for formal consultations without triggering a collective military response, but the cumulative effect of repeated incursions — a Russian helicopter had already crossed into Polish airspace in September — was increasing pressure on the alliance to move beyond consultation and toward active defence."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "missile",
+      "pos": "noun",
+      "def": "a weapon that flies through the air and explodes when it hits something",
+      "ex": "The missile landed in an empty field.",
+      "forms": [
+       "missile",
+       "missiles"
+      ]
+     },
+     {
+      "w": "border",
+      "pos": "noun",
+      "def": "the line that separates two countries",
+      "ex": "The drone fell near the border with Ukraine.",
+      "forms": [
+       "border"
+      ]
+     },
+     {
+      "w": "defence",
+      "pos": "noun",
+      "def": "the act of protecting a place or person from attack",
+      "ex": "The defence minister called for more soldiers.",
+      "forms": [
+       "defence"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "something that happens, especially something serious or unusual",
+      "ex": "Officials said the incident was not an accident.",
+      "forms": [
+       "incident"
+      ]
+     },
+     {
+      "w": "official",
+      "pos": "noun",
+      "def": "a person with an important job in government or the military",
+      "ex": "Officials confirmed there was no danger to residents.",
+      "forms": [
+       "officials"
+      ]
+     },
+     {
+      "w": "exercise",
+      "pos": "noun",
+      "def": "a planned military practice, not a real battle",
+      "ex": "The missile landed on the same day as a military exercise.",
+      "forms": [
+       "exercise"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "violation",
+      "pos": "noun",
+      "def": "the act of breaking a rule or entering a place without permission",
+      "ex": "The missile's entry into Polish airspace was a clear violation of NATO territory.",
+      "forms": [
+       "violation",
+       "violated"
+      ]
+     },
+     {
+      "w": "invoke",
+      "pos": "verb",
+      "def": "to formally call on a rule, law, or agreement to take effect",
+      "ex": "Poland decided to invoke Article 4 of the NATO treaty.",
+      "forms": [
+       "invoke",
+       "invoked"
+      ]
+     },
+     {
+      "w": "provocation",
+      "pos": "noun",
+      "def": "a deliberate act intended to cause anger or a strong reaction",
+      "ex": "Officials described the border crossing as a Russian provocation.",
+      "forms": [
+       "provocation"
+      ]
+     },
+     {
+      "w": "incursion",
+      "pos": "noun",
+      "def": "a sudden entry into a place, especially enemy or foreign territory",
+      "ex": "The helicopter's incursion into Polish airspace alarmed NATO members.",
+      "forms": [
+       "incursion"
+      ]
+     },
+     {
+      "w": "consultation",
+      "pos": "noun",
+      "def": "a formal meeting or process in which people discuss and decide together",
+      "ex": "Article 4 triggers a formal consultation among NATO allies.",
+      "forms": [
+       "consultation",
+       "consultations"
+      ]
+     },
+     {
+      "w": "cumulative",
+      "pos": "adjective",
+      "def": "growing larger or more serious over time as things are added together",
+      "ex": "The cumulative effect of repeated incidents put NATO under pressure.",
+      "forms": [
+       "cumulative"
+      ]
+     },
+     {
+      "w": "intercept",
+      "pos": "verb",
+      "def": "to stop or catch something before it reaches its target",
+      "ex": "Poland asked allies to intercept Russian missiles in flight.",
+      "forms": [
+       "intercept",
+       "intercepting"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where exactly did the missile land, and was anyone hurt?",
+     "Have you ever lived near a border or a place where you felt unsafe? What was that like?",
+     "Do you think it matters whether the missile was an accident or deliberate? Why?"
+    ],
+    "high": [
+     "What does the timing of the missile strike — on the same day as a NATO exercise — suggest about Russia's intentions, according to Polish officials?",
+     "Has your country ever had to ask another country or organisation for military or security help? How did people feel about that?",
+     "Should NATO be allowed to shoot down Russian missiles while they are still over Ukrainian airspace, even though that would mean the alliance is directly involved in the war?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Metro",
+     "headline": "Poland to request Nato support after it’s hit by ‘Russian’ missile and drone",
+     "url": "https://metro.co.uk/2026/11/20/poland-struck-drone-missile-near-border-ukraine-29806190/",
+     "date": "2026-11-20"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "Poland urges Nato for help in downing Russian missiles",
+     "url": "https://www.bbc.com/audio/play/w1730c5xlkz4cwx",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about international politics, or do you prefer to avoid it?",
+     "Have you ever felt worried about events happening in another country? Why?",
+     "Do you think it is important for ordinary people to know about military or security issues?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt concerned about safety or security in your country or region.",
+     "points": [
+      "what the situation was and how you heard about it",
+      "when it happened and how long the feeling lasted",
+      "who you talked to about it"
+     ],
+     "explain": "and explain how it affected your daily life or the way you thought about where you live."
+    },
+    "p3": [
+     "How do you think governments should keep their citizens informed during a security crisis?",
+     "Do you think international alliances like NATO make countries safer, or do they create more tension? Why?",
+     "Some people argue that individual countries should be able to make their own military decisions without waiting for other nations to agree. How far do you agree?",
+     "To what extent do you think the public can hold governments accountable for decisions made in the name of national security?"
+    ]
+   }
+  },
+  {
+   "id": "poland-court-compensation",
+   "order": 74,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "25 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Poland may pay millions after court cases restart",
+    "high": "Poland faces mounting compensation bill as rights court ends suspension"
+   },
+   "teaser": {
+    "low": "A European court has restarted cases against Poland over changes to its judges.",
+    "high": "The European Court of Human Rights has ended a two-year pause, leaving Poland exposed to growing compensation claims."
+   },
+   "why": "Whether a government can fix damage done by a previous government when the president blocks every attempt.",
+   "exam": "To what extent should international courts be able to hold national governments financially accountable for political decisions made by their predecessors?",
+   "hook": {
+    "low": "Should a new government pay for mistakes the last government made?",
+    "high": "Is it fair to hold a current government financially responsible for judicial changes it inherited and is actively trying to reverse?"
+   },
+   "text": {
+    "a2": "A European human rights court has restarted about 1,600 cases against Poland. The cases are about changes that the previous government made to the country's courts. The court stopped the cases in 2023 to give Poland time to fix the problem. Poland's justice minister says the country may have to pay more than €12 million.\n\nPoland's current prime minister, Donald Tusk, wants to restore the independence of the courts. But the president has blocked new laws more than once. Tusk also wants to overhaul the country's highest court. This has caused protests and angry speeches. The EU is watching closely.",
+    "b1": "Europe's main human rights court has restarted around 1,600 cases against Poland. The cases concern changes that the former Law and Justice government made to the courts, giving politicians greater control over how judges were appointed. The court paused proceedings in 2023 to allow Poland time to repair the damage. That pause has now ended.\n\nPoland's justice minister has warned that compensation payments could exceed €12 million, and that the bill will grow as long as judges appointed under the old system continue to hear cases. Prime Minister Donald Tusk has been trying to reverse the changes since returning to power in 2023, but the president has repeatedly blocked new legislation. Tusk has also moved to take back control of the country's constitutional court, which has led to street protests and sharp political arguments.",
+    "b2": "Europe's main human rights court has restarted roughly 1,600 suspended cases against Poland, all relating to judicial changes introduced by the former Law and Justice government. Those changes gave lawmakers direct influence over the appointment of judges, which critics said destroyed the independence of the courts. The court paused the cases in 2023, expecting Poland to repair the system. Having twice extended that pause, it let it expire, putting immediate financial pressure on Warsaw.\n\nPoland's justice minister estimates compensation payments could surpass €12 million, a figure he expects to rise as disputed judges continue to preside over cases. Prime Minister Donald Tusk has pushed hard to reverse the changes — his pledge to restore the rule of law helped unlock billions in frozen EU funds — but the president has vetoed key legislation and even entered the constitutional court building during a confrontation over new judicial appointments. Tusk has defended each step as necessary to restore a court he says was never genuinely independent, while his opponents accuse him of acting outside the law.",
+    "c1": "Europe's Court of Human Rights has lifted its two-year suspension of approximately 1,600 cases against Poland, all stemming from the former Law and Justice government's overhaul of judicial appointments. That 2017 reform handed politicians considerable influence over who sat on the courts, drawing sustained criticism from European institutions and generating a wave of individual complaints. The suspension was granted to allow the incoming Tusk government time to dismantle the changes; having extended the pause twice, the court has now lost patience.\n\nThe financial exposure is real and growing. Poland's justice minister puts the initial liability above €12 million, but warns the total will climb with every ruling handed down by judges whose appointments remain legally contested, since each such ruling can produce a fresh compensation claim. Tusk's efforts to reverse the damage have been blocked at every turn by presidents aligned with Law and Justice, most recently through a veto of legislation and a highly symbolic physical entry into the constitutional court during a dispute over new judicial appointments. Tusk has framed the entire confrontation as a battle between democratic restoration and what he calls organised efforts to destroy the rule of law, drawing a pointed connection to expressions of support for his opponents from Russian political figures. Legal experts remain divided, however, on whether some of the government's own procedural moves are themselves within the law, and Poland's Helsinki Foundation for Human Rights has described the basis for one key action as questionable."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "court",
+      "pos": "noun",
+      "def": "a place where judges hear legal cases and make decisions",
+      "ex": "The European court restarted its cases against Poland.",
+      "forms": [
+       "court",
+       "courts"
+      ]
+     },
+     {
+      "w": "independent",
+      "pos": "adjective",
+      "def": "not controlled by another person or organisation",
+      "ex": "An independent judge makes decisions without political pressure.",
+      "forms": [
+       "independence",
+       "independent"
+      ]
+     },
+     {
+      "w": "compensation",
+      "pos": "noun",
+      "def": "money paid to someone because they were treated unfairly",
+      "ex": "Poland may have to pay compensation to people affected by the changes.",
+      "forms": [
+       "compensation"
+      ]
+     },
+     {
+      "w": "veto",
+      "pos": "verb",
+      "def": "to officially refuse to allow a law or decision",
+      "ex": "The president chose to veto the new law.",
+      "forms": [
+       "vetoed",
+       "veto"
+      ]
+     },
+     {
+      "w": "restore",
+      "pos": "verb",
+      "def": "to bring something back to the way it was before",
+      "ex": "Tusk promised to restore fair courts in Poland.",
+      "forms": [
+       "restore",
+       "restoring"
+      ]
+     },
+     {
+      "w": "appoint",
+      "pos": "verb",
+      "def": "to choose someone officially for a job",
+      "ex": "The old government changed the way judges were appointed.",
+      "forms": [
+       "appointed",
+       "appoint"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "suspension",
+      "pos": "noun",
+      "def": "a temporary stop to something official",
+      "ex": "The court's suspension of the cases lasted two years.",
+      "forms": [
+       "suspension",
+       "suspended"
+      ]
+     },
+     {
+      "w": "liability",
+      "pos": "noun",
+      "def": "legal or financial responsibility for something",
+      "ex": "The justice minister warned of a growing financial liability.",
+      "forms": [
+       "liability"
+      ]
+     },
+     {
+      "w": "overhaul",
+      "pos": "noun",
+      "def": "a complete change to a system or organisation",
+      "ex": "The 2017 overhaul gave politicians power over judicial appointments.",
+      "forms": [
+       "overhaul"
+      ]
+     },
+     {
+      "w": "contested",
+      "pos": "adjective",
+      "def": "disputed and not accepted as clearly lawful or fair",
+      "ex": "Judges appointed under the contested system continued to hear cases.",
+      "forms": [
+       "contested"
+      ]
+     },
+     {
+      "w": "legislation",
+      "pos": "noun",
+      "def": "a law or set of laws passed by a government",
+      "ex": "The president vetoed legislation that would have fixed the courts.",
+      "forms": [
+       "legislation"
+      ]
+     },
+     {
+      "w": "procedural",
+      "pos": "adjective",
+      "def": "relating to the official steps followed in a legal or political process",
+      "ex": "Experts questioned whether the government's procedural moves were lawful.",
+      "forms": [
+       "procedural"
+      ]
+     },
+     {
+      "w": "confrontation",
+      "pos": "noun",
+      "def": "a serious and open dispute between two sides",
+      "ex": "The confrontation between Tusk and the president showed no sign of ending.",
+      "forms": [
+       "confrontation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the European Court of Human Rights asking Poland to do?",
+     "Are courts in your country seen as independent from politicians?",
+     "Do you think a new government should have to fix problems created by the government before it?"
+    ],
+    "high": [
+     "What does the growing size of the potential compensation bill suggest about the pace of Poland's judicial reform?",
+     "Has your country ever had a serious political dispute about the independence of the courts? What happened?",
+     "When a president repeatedly blocks a government's legislation, at what point does that become a threat to democracy rather than a check on power?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Politico Europe",
+     "headline": "Tusk government ‘facing armageddon’ as European court resumes cases against Poland",
+     "url": "https://www.politico.eu/article/donald-tusk-government-facing-armageddon-as-european-court-resumes-cases-against-poland/",
+     "date": "2026-11-25"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Tusk defends overhaul of Poland’s constitutional court despite protests",
+     "url": "https://www.theguardian.com/world/2026/oct/31/donald-tusk-defends-overhaul-poland-constitutional-court-despite-protests",
+     "date": "2026-11-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is important for a country to have fair and independent courts? Why or why not?",
+     "Have you ever had to deal with any kind of official process, such as applying for a document or resolving a complaint? How did it go?",
+     "Do you follow news about politics or government in your country? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt a rule or decision was unfair",
+     "points": [
+      "What the rule or decision was",
+      "When this happened and where you were",
+      "Who made the decision and how it affected you"
+     ],
+     "explain": "and explain what you did about it and whether the situation was ever resolved"
+    },
+    "p3": [
+     "Why do you think it matters that judges are independent and not controlled by politicians?",
+     "When a new government takes power, how easy do you think it is to undo the damage caused by the previous government?",
+     "Some people say that if a country breaks international rules, it should face financial penalties. Do you agree?",
+     "To what extent do you think citizens have a responsibility to hold their government accountable when laws are changed in ways they disagree with?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-poland-education",
+   "order": 75,
+   "place": "Nicosia, Cyprus",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "education",
+   "mood": "light",
+   "dateText": "27 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Cyprus and Poland agree to work together on education",
+    "high": "Cyprus and Poland sign four-year education and science accord"
+   },
+   "teaser": {
+    "low": "The two countries will share teachers, students and ideas until 2030.",
+    "high": "A new agreement links schools, universities and STEM programmes across two EU states."
+   },
+   "why": "Whether international education deals produce real change for students, or stay as political gestures.",
+   "exam": "To what extent do international cooperation agreements in education benefit ordinary students rather than institutions?",
+   "hook": {
+    "low": "Would a science competition inspire you to study harder?",
+    "high": "Does naming a competition after a famous scientist actually encourage young women to pursue science?"
+   },
+   "text": {
+    "a2": "Cyprus and Poland signed an agreement to work together on education. The agreement covers the years 2026 to 2030. It will help schools, universities and training centres in both countries share ideas and exchange students and teachers.\n\nThe two countries will also hold a science competition for school students. The competition is named after Marie Sklodowska-Curie, a scientist who won the Nobel Prize twice. It wants to encourage more girls to study science and technology.",
+    "b1": "Cyprus and Poland have signed a new education agreement covering the period from 2026 to 2030. The deal aims to strengthen links between schools, universities and vocational training centres. It will support student and teacher exchanges through programmes such as Erasmus+ and eTwinning, and encourage the sharing of knowledge and good practice between the two countries.\n\nAs a first step, the two governments will run a science competition for Cypriot school students, inspired by the life of Marie Sklodowska-Curie. She was the first woman to win a Nobel Prize and won it twice. The competition is designed to build scientific curiosity and critical thinking, and to bring more girls into science, technology, engineering and mathematics.",
+    "b2": "The education ministers of Cyprus and Poland signed a four-year cooperation agreement in Nicosia, covering education, science, sport and youth from 2026 to 2030. The deal encourages student and teacher exchanges through European schemes, and promotes the sharing of expertise between schools, universities and vocational institutions in both countries.\n\nThe first initiative under the agreement is a national science competition inspired by Marie Sklodowska-Curie, the Polish-born scientist who became the first woman to win a Nobel Prize and one of only a handful of people to win it twice. The competition aims to develop research skills and critical thinking, with a particular focus on encouraging girls to enter STEM fields. Poland's minister also raised broader concerns during her visit, including the need to protect children on social media and a proposal to set a minimum age of fifteen for access to such platforms across the European Union.",
+    "c1": "The education ministers of Cyprus and Poland signed a cooperation agreement in Nicosia covering the period from 2026 to 2030. Beyond the exchange of students and teachers through established European schemes, the deal signals an intent to align priorities around STEM education, digital literacy and the challenges artificial intelligence poses to young people. That the two countries, though geographically distant, share enough common ground to formalise these ties reflects a broader European effort to coordinate educational policy rather than leave each state to work in isolation.\n\nThe agreement's centrepiece is a science competition built around the legacy of Marie Sklodowska-Curie, framed explicitly as a tool for drawing more girls into science and technology. Poland's minister argued that STEM capacity is now inseparable from European competitiveness, and both ministers pointed to social media regulation as an area demanding joint action. Their call for a minimum age of fifteen for platform access, applied uniformly across the EU, illustrates how questions once left to individual governments are increasingly treated as problems requiring a collective answer. Whether agreements of this kind translate into genuine change for students, or remain largely symbolic, is a question the next four years may begin to answer."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a decision two or more sides both accept",
+      "ex": "The two schools signed an agreement to share teachers.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "exchange",
+      "pos": "noun",
+      "def": "when two groups each give something to the other",
+      "ex": "The programme supports the exchange of students between countries.",
+      "forms": [
+       "exchange",
+       "exchanges"
+      ]
+     },
+     {
+      "w": "cooperation",
+      "pos": "noun",
+      "def": "working together to achieve something",
+      "ex": "Good cooperation between teachers helps students learn more.",
+      "forms": [
+       "cooperation"
+      ]
+     },
+     {
+      "w": "vocational",
+      "pos": "adjective",
+      "def": "related to learning a practical job or skill",
+      "ex": "She chose a vocational course to train as an electrician.",
+      "forms": [
+       "vocational"
+      ]
+     },
+     {
+      "w": "encourage",
+      "pos": "verb",
+      "def": "to help someone feel able or willing to do something",
+      "ex": "The competition encourages girls to study science.",
+      "forms": [
+       "encouraging",
+       "encouraged"
+      ]
+     },
+     {
+      "w": "competition",
+      "pos": "noun",
+      "def": "an event where people try to win by doing their best",
+      "ex": "Students from across Cyprus will enter the science competition.",
+      "forms": [
+       "competition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "accord",
+      "pos": "noun",
+      "def": "a formal agreement between countries or organisations",
+      "ex": "The two ministers signed a four-year education accord.",
+      "forms": [
+       "accord"
+      ]
+     },
+     {
+      "w": "initiative",
+      "pos": "noun",
+      "def": "a new plan or action intended to solve a problem",
+      "ex": "The competition is the first initiative under the new agreement.",
+      "forms": [
+       "initiative"
+      ]
+     },
+     {
+      "w": "expertise",
+      "pos": "noun",
+      "def": "deep knowledge or skill in a particular area",
+      "ex": "Both countries will share their expertise in STEM teaching.",
+      "forms": [
+       "expertise"
+      ]
+     },
+     {
+      "w": "legacy",
+      "pos": "noun",
+      "def": "what someone leaves behind that continues to influence others",
+      "ex": "Curie's legacy still inspires women to enter science today.",
+      "forms": [
+       "legacy"
+      ]
+     },
+     {
+      "w": "align",
+      "pos": "verb",
+      "def": "to bring ideas, policies or goals into agreement with each other",
+      "ex": "The deal aims to align the two countries' educational priorities.",
+      "forms": [
+       "align"
+      ]
+     },
+     {
+      "w": "competitiveness",
+      "pos": "noun",
+      "def": "the ability to perform as well as or better than rivals",
+      "ex": "Strong STEM education is seen as essential to Europe's competitiveness.",
+      "forms": [
+       "competitiveness"
+      ]
+     },
+     {
+      "w": "collectively",
+      "pos": "adverb",
+      "def": "done together as a group rather than separately",
+      "ex": "EU members are being asked to act collectively on social media age limits.",
+      "forms": [
+       "collectively"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What subject does the science competition focus on, and who is it named after?",
+     "Is there a similar exchange programme between your country and another? Have you ever taken part in one?",
+     "Do you think science competitions are a good way to get young people interested in STEM subjects?"
+    ],
+    "high": [
+     "What does the choice of Marie Sklodowska-Curie as the competition's figurehead suggest about what the two governments believe is still a problem in STEM education?",
+     "Have you ever been encouraged by a role model — real or historical — to try something you might not have attempted otherwise?",
+     "Is setting a minimum age for social media access a job for individual governments, or does it only work if the whole EU acts together?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Cyprus and Poland renew education cooperation",
+     "url": "https://cyprus-mail.com/2026/11/27/cyprus-and-poland-renew-education-cooperation",
+     "date": "2026-11-27"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy science classes when you were at school?",
+     "Do you think it is important for students to learn about famous scientists or historical figures in their field?",
+     "Have you ever taken part in a competition at school or college?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something new that surprised or impressed you",
+     "points": [
+      "what you learned",
+      "when and where this happened",
+      "who introduced you to this new knowledge"
+     ],
+     "explain": "and explain why it had such a strong effect on you"
+    },
+    "p3": [
+     "Do you think student exchange programmes are useful for young people? Why or why not?",
+     "Some people say girls are still discouraged from studying science and technology. Do you agree?",
+     "When two countries sign an education agreement, who do you think benefits most — the students, the governments, or someone else?",
+     "To what extent can international cooperation between governments actually change what happens inside a classroom?"
+    ]
+   }
   }
  ],
  "follow": [
