@@ -3146,6 +3146,38 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "book_jury_a2b1",
+   "title": "Business Book of the Year 2026: You Are the Judge",
+   "level": "A2/B1",
+   "words": [
+    "judge",
+    "lend",
+    "fail",
+    "lose weight",
+    "treat",
+    "race",
+    "refuse",
+    "protect",
+    "predict"
+   ]
+  },
+  {
+   "id": "book_jury_c1",
+   "title": "Business Book of the Year 2026: Defend a Book You Didn’t Choose",
+   "level": "",
+   "words": [
+    "insight",
+    "concede",
+    "bond",
+    "go under",
+    "overlook",
+    "rival",
+    "withdraw",
+    "contractor",
+    "prejudiced"
+   ]
+  },
+  {
    "id": "bq_02_same_ship_c1",
    "title": "Is It Still the Same Ship?",
    "level": "",
@@ -52260,12 +52292,13 @@ window.WORDBANK={
   },
   "race": {
    "w": "race",
-   "pos": "n",
+   "pos": "(noun)",
    "def": "who can be fastest?",
-   "ex": "Some people call it the AI race.",
+   "ex": "The two shops are in a race to open before Christmas.",
    "lessons": [
     "a1s_46_race",
     "bc_airace_a2b1",
+    "book_jury_a2b1",
     "techniques_the_rocking_horse_winner_a2b1",
     "behind_the_screen_chariots_of_fire_a2b1"
    ]
@@ -54583,12 +54616,13 @@ window.WORDBANK={
   },
   "rival": {
    "w": "rival",
-   "pos": "adj",
+   "pos": "(noun)",
    "def": "A person or company that wants to win against you.",
    "ex": "The two rival companies launched new phones in the same week.",
    "lessons": [
     "bc_apple1997_a2b1",
     "bc_kodak_a2b1",
+    "book_jury_c1",
     "odyssey_background",
     "odyssey_duncan_i",
     "odyssey_edward_the_elder",
@@ -55025,11 +55059,12 @@ window.WORDBANK={
   },
   "refuse": {
    "w": "refuse",
-   "pos": "v",
+   "pos": "(verb)",
    "def": "To say no to something.",
    "ex": "It can be rude to refuse a cup of coffee at first.",
    "lessons": [
     "bc_blockbuster_a2b1",
+    "book_jury_a2b1",
     "ts_montessori_b2",
     "world_ea_politeness",
     "world_ea_politeness_a2",
@@ -55992,11 +56027,12 @@ window.WORDBANK={
   },
   "protect": {
    "w": "protect",
-   "pos": "v",
+   "pos": "(verb)",
    "def": "To keep someone or something safe.",
    "ex": "Disney promised to protect Pixar's way of working.",
    "lessons": [
     "bc_disneypixar_a2b1",
+    "book_jury_a2b1",
     "techniques_rikki_tikki_tavi",
     "world_oce_wildlife_a2",
     "behind_the_screen_contagion_a2b1",
@@ -59250,11 +59286,12 @@ window.WORDBANK={
   },
   "fail": {
    "w": "fail",
-   "pos": "v",
+   "pos": "(verb)",
    "def": "To not do the thing you wanted to do. The opposite is to succeed.",
-   "ex": "Two projects in America failed.",
+   "ex": "The restaurant failed after six months.",
    "lessons": [
     "bc_orsted_bet_the_company_a2",
+    "book_jury_a2b1",
     "topic_dreams_a2b1"
    ]
   },
@@ -64310,11 +64347,12 @@ window.WORDBANK={
   },
   "judge": {
    "w": "judge",
-   "pos": "n",
+   "pos": "(noun)",
    "def": "the other three all make or move drink. a bootlegger (n) — someone who makes, transports or sells alcohol illegally. The activity is bootlegging.",
    "ex": "The judge read the decision to the court.",
    "lessons": [
     "behind_the_screen_the_untouchables",
+    "book_jury_a2b1",
     "pol_09_checks_a2",
     "ts_noise_b2",
     "behind_the_screen_the_crucible_a2b1"
@@ -64595,6 +64633,172 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "behind_the_screen_whiplash"
+   ]
+  },
+  "lend": {
+   "w": "lend",
+   "pos": "(verb)",
+   "def": "to give something for a short time. You get it back later.",
+   "ex": "Can you lend me £10? I’ll pay you back on Friday.",
+   "lessons": [
+    "book_jury_a2b1",
+    "gr_warmup_a2_hot_takes_friends",
+    "gr_warmup_a2_hot_takes_money",
+    "su_a2_79_mistakes_and_misadventures",
+    "lf_08_your_brother_s_debt",
+    "short_history_the_medici_a2b1",
+    "qf_collocation_lend_borrow"
+   ]
+  },
+  "lose weight": {
+   "w": "lose weight",
+   "pos": "(phrase)",
+   "def": "to become thinner.",
+   "ex": "He walks to work because he wants to lose weight.",
+   "lessons": [
+    "book_jury_a2b1"
+   ]
+  },
+  "treat": {
+   "w": "treat",
+   "pos": "(verb)",
+   "def": "how you act with a person: you can treat people well or badly.",
+   "ex": "My boss treats everybody the same.",
+   "lessons": [
+    "book_jury_a2b1",
+    "techniques_the_lumber_room_a2b1",
+    "ielts_lesson_18_exam_simulation"
+   ]
+  },
+  "predict": {
+   "w": "predict",
+   "pos": "(verb)",
+   "def": "to say what will happen in the future.",
+   "ex": "Nobody can predict exactly when the next earthquake will happen.",
+   "lessons": [
+    "book_jury_a2b1",
+    "story_b1b2_the_body",
+    "thinker_b2_01_thales",
+    "thinker_b2_25_hume",
+    "topic_willpower_b2",
+    "discuss_b2_emotional_intelligence"
+   ]
+  },
+  "insight": {
+   "w": "insight",
+   "pos": "n",
+   "def": "a human truth that a campaign is built on",
+   "ex": "The insight is that people hate being managed.",
+   "lessons": [
+    "book_jury_c1",
+    "thinker_b2_06_plato",
+    "tib_johari_b2",
+    "tib_kolb_b2",
+    "rs_y7_spr2_04_05",
+    "bc_powerful_presentations_c1",
+    "c1_pro_02_executive_summaries",
+    "b2_49_networking_events",
+    "bc_advertising_defend_creative_c1",
+    "lesson_17_mixed_conditionals_wishes",
+    "sp_c1_66_reformulation_mastery"
+   ]
+  },
+  "concede": {
+   "w": "concede",
+   "pos": "verb / noun",
+   "def": "to admit that the other person is right about something.",
+   "ex": "She opened by conceding that the costs were real — and was twice as convincing for it.",
+   "lessons": [
+    "book_jury_c1",
+    "discuss_c1_time_travellers_argument",
+    "gr_c1_either_way",
+    "htp_b2_01_the_hiring_panel",
+    "speaking_b2c1_the_scales",
+    "the_rhetoric_of_persuasion_c2",
+    "thinker_b2_17_aquinas",
+    "gr_warmup_b2_hot_takes",
+    "rp_22_talking_about_sport",
+    "acad_b1_05_giving_opinions",
+    "gr_warmup_c1_hot_takes_steelman",
+    "ml_29_the_one_star_review",
+    "lf_15_a_row_about_nothing",
+    "sp_b2_48_concession",
+    "sp_prep_b1_27",
+    "sp_prep_b2_48",
+    "sp_prep_c1_64",
+    "b1_19_giving_a_presentation",
+    "essay_practice_opinion_2",
+    "grammar_c1_06_reported_speech_nuance"
+   ]
+  },
+  "bond": {
+   "w": "bond",
+   "pos": "(noun)",
+   "def": "a loan to a company or government, which promises to pay it back with interest.",
+   "ex": "Spending the first weeks at home helps a parent bond with the baby — to build a close, loving relationship.",
+   "lessons": [
+    "book_jury_c1",
+    "odyssey_henry_vii",
+    "story_b2_use_it_or_lose_it",
+    "topic_good_life_b2",
+    "b1_46_family_traditions",
+    "ielts_interactive_lesson"
+   ]
+  },
+  "go under": {
+   "w": "go under",
+   "pos": "(phrasal verb)",
+   "def": "(of a business) to fail completely and close.",
+   "ex": "Two of our suppliers went under last winter.",
+   "lessons": [
+    "book_jury_c1"
+   ]
+  },
+  "overlook": {
+   "w": "overlook",
+   "pos": "(verb)",
+   "def": "to fail to notice something, or to ignore it.",
+   "ex": "Her part in the project was overlooked.",
+   "lessons": [
+    "book_jury_c1",
+    "techniques_a_jury_of_her_peers",
+    "tib_swot_b2",
+    "gr_c1_devils_advocate",
+    "sp_b1_31_managing_disagreement",
+    "sp_prep_b2_47"
+   ]
+  },
+  "withdraw": {
+   "w": "withdraw",
+   "pos": "(verb)",
+   "def": "to take back something you said or offered.",
+   "ex": "After the injury, she had to withdraw from the tournament.",
+   "lessons": [
+    "book_jury_c1",
+    "odyssey_background",
+    "odyssey_eadwig",
+    "psyp_08_should_this_study_run_a2b1",
+    "psyp_08_should_this_study_run_b2c1",
+    "techniques_my_financial_career",
+    "grammar_c2_01_register_style_shifting"
+   ]
+  },
+  "contractor": {
+   "w": "contractor",
+   "pos": "(noun)",
+   "def": "a person or company hired to do a particular job for another company.",
+   "ex": "The cleaners don’t work for the hotel. They work for a contractor.",
+   "lessons": [
+    "book_jury_c1"
+   ]
+  },
+  "prejudiced": {
+   "w": "prejudiced",
+   "pos": "(adjective)",
+   "def": "having an unfair opinion of a person or group without good reason.",
+   "ex": "The manager was prejudiced against older applicants.",
+   "lessons": [
+    "book_jury_c1"
    ]
   },
   "piecemeal": {
@@ -66592,33 +66796,6 @@ window.WORDBANK={
    "lessons": [
     "discuss_c1_time_travellers_argument",
     "discuss_c1_ai_future_humanity"
-   ]
-  },
-  "concede": {
-   "w": "concede",
-   "pos": "verb / noun",
-   "def": "to admit that something is true or valid, often unwillingly",
-   "ex": "She opened by conceding that the costs were real — and was twice as convincing for it.",
-   "lessons": [
-    "discuss_c1_time_travellers_argument",
-    "gr_c1_either_way",
-    "htp_b2_01_the_hiring_panel",
-    "speaking_b2c1_the_scales",
-    "the_rhetoric_of_persuasion_c2",
-    "thinker_b2_17_aquinas",
-    "gr_warmup_b2_hot_takes",
-    "rp_22_talking_about_sport",
-    "acad_b1_05_giving_opinions",
-    "gr_warmup_c1_hot_takes_steelman",
-    "ml_29_the_one_star_review",
-    "lf_15_a_row_about_nothing",
-    "sp_b2_48_concession",
-    "sp_prep_b1_27",
-    "sp_prep_b2_48",
-    "sp_prep_c1_64",
-    "b1_19_giving_a_presentation",
-    "essay_practice_opinion_2",
-    "grammar_c1_06_reported_speech_nuance"
    ]
   },
   "premise": {
@@ -70442,20 +70619,6 @@ window.WORDBANK={
     "odyssey_athelstan"
    ]
   },
-  "withdraw": {
-   "w": "withdraw",
-   "pos": "v",
-   "def": "to leave or pull back.",
-   "ex": "After the injury, she had to withdraw from the tournament.",
-   "lessons": [
-    "odyssey_background",
-    "odyssey_eadwig",
-    "psyp_08_should_this_study_run_a2b1",
-    "psyp_08_should_this_study_run_b2c1",
-    "techniques_my_financial_career",
-    "grammar_c2_01_register_style_shifting"
-   ]
-  },
   "settler": {
    "w": "settler",
    "pos": "n",
@@ -73954,19 +74117,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_money",
     "talk_money_and_happiness_b2c1",
     "grammar_c2_10_evaluative_language"
-   ]
-  },
-  "bond": {
-   "w": "bond",
-   "pos": "verb",
-   "def": "a written promise to pay if you break a rule.",
-   "ex": "Spending the first weeks at home helps a parent bond with the baby — to build a close, loving relationship.",
-   "lessons": [
-    "odyssey_henry_vii",
-    "story_b2_use_it_or_lose_it",
-    "topic_good_life_b2",
-    "b1_46_family_traditions",
-    "ielts_interactive_lesson"
    ]
   },
   "annulment": {
@@ -88731,19 +88881,6 @@ window.WORDBANK={
     "ielts_lesson_4_time_management"
    ]
   },
-  "predict": {
-   "w": "predict",
-   "pos": "v",
-   "def": "to say what you think will happen in the future",
-   "ex": "Nobody can predict exactly when the next earthquake will happen.",
-   "lessons": [
-    "story_b1b2_the_body",
-    "thinker_b2_01_thales",
-    "thinker_b2_25_hume",
-    "topic_willpower_b2",
-    "discuss_b2_emotional_intelligence"
-   ]
-  },
   "mystery": {
    "w": "mystery",
    "pos": "n",
@@ -89207,19 +89344,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_a_jury_of_her_peers",
     "techniques_the_body_snatcher"
-   ]
-  },
-  "overlook": {
-   "w": "overlook",
-   "pos": "v",
-   "def": "to fail to notice something, often because it seems too small or ordinary to matter.",
-   "ex": "",
-   "lessons": [
-    "techniques_a_jury_of_her_peers",
-    "tib_swot_b2",
-    "gr_c1_devils_advocate",
-    "sp_b1_31_managing_disagreement",
-    "sp_prep_b2_47"
    ]
   },
   "lonely": {
@@ -94093,16 +94217,6 @@ window.WORDBANK={
     "short_history_hadrians_wall_a2b1"
    ]
   },
-  "treat": {
-   "w": "treat",
-   "pos": "n",
-   "def": "\"The trip was a treat for the children.\"",
-   "ex": "",
-   "lessons": [
-    "techniques_the_lumber_room_a2b1",
-    "ielts_lesson_18_exam_simulation"
-   ]
-  },
   "wolf": {
    "w": "wolf",
    "pos": "n",
@@ -96711,24 +96825,6 @@ window.WORDBANK={
     "first_lesson_b2c1",
     "cambridge_cae_lesson4_word_formation",
     "qf_falsefriend_russian_accurate"
-   ]
-  },
-  "insight": {
-   "w": "insight",
-   "pos": "n",
-   "def": "a human truth that a campaign is built on",
-   "ex": "The insight is that people hate being managed.",
-   "lessons": [
-    "thinker_b2_06_plato",
-    "tib_johari_b2",
-    "tib_kolb_b2",
-    "rs_y7_spr2_04_05",
-    "bc_powerful_presentations_c1",
-    "c1_pro_02_executive_summaries",
-    "b2_49_networking_events",
-    "bc_advertising_defend_creative_c1",
-    "lesson_17_mixed_conditionals_wishes",
-    "sp_c1_66_reformulation_mastery"
    ]
   },
   "ideal": {
@@ -106595,20 +106691,6 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_food",
     "sf_a1_10_dinner_with_the_customer"
-   ]
-  },
-  "lend": {
-   "w": "lend",
-   "pos": "v",
-   "def": "to give something to someone for a short time",
-   "ex": "Can you lend me your pen for a minute?",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_friends",
-    "gr_warmup_a2_hot_takes_money",
-    "su_a2_79_mistakes_and_misadventures",
-    "lf_08_your_brother_s_debt",
-    "short_history_the_medici_a2b1",
-    "qf_collocation_lend_borrow"
    ]
   },
   "childhood": {
