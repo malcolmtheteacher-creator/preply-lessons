@@ -13726,12 +13726,14 @@ window.WORDBANK={
    "title": "The Stone at the Bottom of the Sea: What Money Actually Is",
    "level": "",
    "words": [
-    "be backed by",
-    "ledger",
-    "iou",
     "worthless",
+    "inherit",
     "vault",
-    "trustworthy"
+    "cheque",
+    "honour",
+    "circulate",
+    "backed by",
+    "ledger"
    ]
   },
   {
@@ -59494,10 +59496,11 @@ window.WORDBANK={
    "w": "inherit",
    "pos": "v",
    "def": "To receive money or property from somebody after they die.",
-   "ex": "His children did not inherit the company.",
+   "ex": "When her grandmother died, Ana inherited the house by the sea.",
    "lessons": [
     "bc_patagonia_a2b1",
     "odyssey_rhodri_mawr",
+    "topic_money_b2",
     "rs_y10_aut2_20_04",
     "c2_pro_30_legacy_leadership",
     "wk_38_suddenly_the_boss"
@@ -64274,7 +64277,7 @@ window.WORDBANK={
    "w": "ledger",
    "pos": "n",
    "def": "a book (or file) in which a business records all the money it receives and pays out.",
-   "ex": "",
+   "ex": "The shop writes in its ledger who has paid and who still owes money.",
    "lessons": [
     "behind_the_screen_the_untouchables",
     "topic_money_b2",
@@ -85117,7 +85120,7 @@ window.WORDBANK={
    "w": "vault",
    "pos": "n",
    "def": "a strongly built, secure room for storing valuables, usually underground. Also used figuratively: \"locked away in the vaults of memory.\"",
-   "ex": "The wine was kept in the damp vaults beneath the house.",
+   "ex": "The hotel keeps its guests’ diamonds in a vault under the building.",
    "lessons": [
     "short_history_the_gold_that_came_home",
     "techniques_a_retrieved_reformation",
@@ -86880,6 +86883,7 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_samurai",
     "techniques_mateo_falcone_a2b1",
+    "topic_money_b2",
     "world_la_dead",
     "world_la_dead_a2",
     "rs_y9_spr2_16_02",
@@ -90962,9 +90966,10 @@ window.WORDBANK={
    "w": "cheque",
    "pos": "n",
    "def": "a paper from your bank; you write an amount and sign it, and the bank pays the money. \"Can I pay by cheque?\" (American spelling: check.)",
-   "ex": "",
+   "ex": "He had no cash, so he wrote a cheque for £20 and signed it.",
    "lessons": [
-    "techniques_jekyll_and_hyde_1_a2b1"
+    "techniques_jekyll_and_hyde_1_a2b1",
+    "topic_money_b2"
    ]
   },
   "evil": {
@@ -99456,44 +99461,32 @@ window.WORDBANK={
     "writing_poetry_slam"
    ]
   },
-  "be backed by": {
-   "w": "be backed by",
-   "pos": "v, passive",
-   "def": "to be guaranteed or supported by something of value. The currency is backed by gold / by the state. The whole story hangs on this phrase quietly changing its meaning.",
-   "ex": "",
-   "lessons": [
-    "topic_money_b2"
-   ]
-  },
-  "iou": {
-   "w": "iou",
-   "pos": "n",
-   "def": "from the sound of \"I owe you\". Informal but genuinely used. Part two of this story is about an entire national economy that ran on them for half a year.",
-   "ex": "",
-   "lessons": [
-    "topic_money_b2"
-   ]
-  },
   "worthless": {
    "w": "worthless",
    "pos": "adj",
-   "def": "of no value. Watch the pair: worthless = no value; priceless = so valuable that no price is possible. Not opposites of the kind the spelling suggests — and a banknote is, physically, the first and, socially, close to the second.",
-   "ex": "",
+   "def": "with no value at all",
+   "ex": "The shop has closed forever, so my €50 gift card is now worthless.",
    "lessons": [
     "topic_money_b2"
    ]
   },
-  "trustworthy": {
-   "w": "trustworthy",
-   "pos": "",
-   "def": "· to have trust in (or to trust in) · resting on nothing but trust. Note also a trust (a legal or financial arrangement) — the same word doing very different work.",
-   "ex": "",
+  "circulate": {
+   "w": "circulate",
+   "pos": "v",
+   "def": "to move from person to person, again and again",
+   "ex": "A coin can circulate for thirty years, from one pocket to the next.",
    "lessons": [
     "topic_money_b2",
-    "rs_y10_sum2_24_02",
-    "c1_people_and_past_times_first_impressions",
-    "skills_a2_trade_fair_your_product",
-    "b2_72_role_of_media"
+    "b2_23_chairing_the_meeting"
+   ]
+  },
+  "backed by": {
+   "w": "backed by",
+   "pos": "phr",
+   "def": "made safe by something valuable that stands behind it",
+   "ex": "Once, dollars were backed by gold: governments could hand in dollars and get gold.",
+   "lessons": [
+    "topic_money_b2"
    ]
   },
   "helpless": {
@@ -107739,6 +107732,18 @@ window.WORDBANK={
    "ex": "Some believe that the prophets were sinless.",
    "lessons": [
     "rs_y10_sum2_24_02"
+   ]
+  },
+  "trustworthy": {
+   "w": "trustworthy",
+   "pos": "adj",
+   "def": "honest and reliable, so people can depend on you",
+   "ex": "He was known in Makkah as trustworthy.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "c1_people_and_past_times_first_impressions",
+    "skills_a2_trade_fair_your_product",
+    "b2_72_role_of_media"
    ]
   },
   "uncorrupted": {
@@ -143442,15 +143447,6 @@ window.WORDBANK={
    "pos": "phr v",
    "def": "to prepare and write a document or plan",
    "ex": "Please draw up a list of guests for the party.",
-   "lessons": [
-    "b2_23_chairing_the_meeting"
-   ]
-  },
-  "circulate": {
-   "w": "circulate",
-   "pos": "v",
-   "def": "to send something to all the people in a group",
-   "ex": "I will circulate the notes after the call.",
    "lessons": [
     "b2_23_chairing_the_meeting"
    ]
