@@ -1,5 +1,14 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "seized": {means: "taken by force", ex: "IRAN SEIZED STARLINK DEVICES, SAYS REPORT"},
+  "halts": {means: "stops something, usually officially", ex: "Judge halts prison strike after six days"},
+  "pauses": {means: "delays something temporarily", ex: "Court pauses deportation flight amid legal challenge"},
+  "named": {means: "chosen officially for a title or award", ex: "Oxford Named AI Slang Its Word of the Year"},
+  "boom": {means: "a sudden large increase in something", ex: "TOURISM BOOM BRINGS NEW HOTELS TO COASTAL TOWNS"},
+  "pioneering": {means: "used in headlines to mean doing something new that others have not done before", ex: "Pioneering gene test to cut waiting times for rare disease patients"},
+  "plea": {means: "a strong, urgent request", ex: "PRESIDENT MAKES PLEA TO NURSES TO END STRIKE"},
+  "line in the sand": {means: "a firm limit that must not be crossed", ex: "PRESIDENT DRAWS LINE IN THE SAND ON BORDER POLICY"},
+  "guardrails": {means: "limits to stop something going dangerously wrong", ex: "EXPERTS DEMAND AI GUARDRAILS BEFORE IT IS TOO LATE"},
   "strides": {means: "fast progress", ex: "TRUMP HAILS \"GREAT STRIDES\" AS PEACE FORCE NEARS GAZA"},
   "deadlock": {means: "a situation where talks are stuck and neither side will move", ex: "PEACE TALKS END IN DEADLOCK"},
   "triggers": {means: "causes something to start or happen", ex: "7.5 Quake Triggers Tsunami Alert Across Pacific"},

@@ -7284,7 +7284,3855 @@ window.NEWS = {
      "To what extent do you think governments should be responsible for setting rules that force companies to protect their customers' data?"
     ]
    }
+  },
+  {
+   "id": "starlink-iran-war",
+   "order": 37,
+   "place": "Tehran, Iran",
+   "country": "Iran",
+   "region": "mideast",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Iran used Starlink to run military operations",
+    "high": "Iran's seizure of Starlink terminals exposes a dangerous gap in satellite internet control"
+   },
+   "teaser": {
+    "low": "Iran took Starlink devices and may have used them in attacks.",
+    "high": "Terminals smuggled in to help Iranian civilians may have guided military drone strikes."
+   },
+   "why": "Should a private company be responsible for how its technology is used in a war it did not choose to join?",
+   "exam": "To what extent should private technology companies be held accountable for the military use of their products in conflict zones?",
+   "hook": {
+    "low": "Should a company stop its service if an enemy might be using it?",
+    "high": "When civilian and military use of the same technology cannot be separated, who bears responsibility for the harm caused?"
+   },
+   "text": {
+    "a2": "Starlink is a satellite internet service made by SpaceX, Elon Musk's company. The United States sent Starlink devices into Iran so that ordinary people could use the internet when their government shut it down.\n\nIranian authorities took some of those devices. A newspaper reported that Iran may have used Starlink to help run military operations, including drone attacks. SpaceX said this was not true and that there was no evidence Iran used its network in any attack.",
+    "b1": "Starlink is a satellite internet service run by SpaceX. During the US bombing of Iran, the United States quietly sent Starlink terminals into the country so that Iranian civilians could stay connected after their government cut off the internet.\n\nIranian authorities seized some of those terminals. The Washington Post reported that Iran may have used the Starlink network to coordinate military operations and oversee drone attacks. SpaceX strongly denied this, saying there was no evidence — from the company or from the Pentagon — that its network was used in any attack. The newspaper stood by its story.",
+    "b2": "SpaceX's Starlink satellite internet service was drawn into controversy after the Washington Post reported that Iran used seized terminals to coordinate military operations, including drone attacks, during the period of US airstrikes on the country.\n\nThe terminals had originally been smuggled into Iran by the United States to give civilians a way to access the internet after the Iranian government shut down the national network. Iranian authorities confiscated some of those devices. SpaceX said the report was \"patently false\" and that neither the company nor the Pentagon had any evidence its network was used in attacks. The Washington Post held its ground. The case exposed a genuine dilemma: SpaceX could shut down all terminals inside Iran, but doing so would also cut off the civilians the terminals were meant to serve. The company appeared to judge that keeping the service running was worth the risk.",
+    "c1": "The Washington Post reported that during the US bombing campaign against Iran, Iranian forces used seized Starlink terminals to coordinate military operations, including drone attacks that killed US service members in Kuwait. The terminals had been smuggled into Iran by the United States specifically to keep ordinary civilians connected after the Iranian government cut the country's internet access. Once Iranian authorities confiscated some of those devices, they reportedly turned civilian communications equipment into a military asset.\n\nSpaceX flatly denied the reporting, calling it \"patently false\" and stating that no evidence existed, internally or from the Pentagon, that its network played any role in attacks. The newspaper stood by its account. The dispute reveals a structural problem that neither side fully resolves: Starlink cannot easily distinguish a civilian user from a military one, and shutting down terminals in a country indiscriminately punishes the people the technology was designed to protect. The case sits inside a broader tension — private companies now supply critical infrastructure during armed conflict, yet they retain only limited control over what happens to their hardware once it crosses a border. Iran called the seized terminals \"lawful spoils,\" neither confirming nor denying any operational use."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "terminal",
+      "pos": "noun",
+      "def": "a device that connects to a network or service",
+      "ex": "The soldier found a Starlink terminal hidden in a building.",
+      "forms": [
+       "terminals",
+       "terminal"
+      ]
+     },
+     {
+      "w": "seize",
+      "pos": "verb",
+      "def": "to take something by force",
+      "ex": "Police seized the phones during the raid.",
+      "forms": [
+       "seized"
+      ]
+     },
+     {
+      "w": "civilian",
+      "pos": "noun",
+      "def": "a person who is not in the military",
+      "ex": "The aid was meant for civilians, not soldiers.",
+      "forms": [
+       "civilians",
+       "civilian"
+      ]
+     },
+     {
+      "w": "coordinate",
+      "pos": "verb",
+      "def": "to organise people or actions so they work together",
+      "ex": "The two teams coordinated their efforts.",
+      "forms": [
+       "coordinate",
+       "coordinated"
+      ]
+     },
+     {
+      "w": "deny",
+      "pos": "verb",
+      "def": "to say that something is not true",
+      "ex": "The company denied all the claims.",
+      "forms": [
+       "denied",
+       "deny"
+      ]
+     },
+     {
+      "w": "network",
+      "pos": "noun",
+      "def": "a connected system that lets devices share information",
+      "ex": "Her phone connected to a mobile network.",
+      "forms": [
+       "network"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "indiscriminately",
+      "pos": "adverb",
+      "def": "affecting everyone without any difference, good or bad",
+      "ex": "The policy punished offenders and innocent people indiscriminately.",
+      "forms": [
+       "indiscriminately"
+      ]
+     },
+     {
+      "w": "confiscate",
+      "pos": "verb",
+      "def": "to officially take something away from someone",
+      "ex": "Teachers confiscated phones before the exam.",
+      "forms": [
+       "confiscated"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is built or organised",
+      "ex": "The company faced structural problems it could not easily fix.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country or organisation depends on",
+      "ex": "Roads, power lines and water pipes are all infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and their results",
+      "ex": "There were calls for greater accountability from technology firms.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "operational",
+      "pos": "adjective",
+      "def": "ready to be used, or relating to active military or business work",
+      "ex": "The base became fully operational within a week.",
+      "forms": [
+       "operational"
+      ]
+     },
+     {
+      "w": "asset",
+      "pos": "noun",
+      "def": "something useful that gives an advantage",
+      "ex": "Good local knowledge is a valuable asset in any conflict.",
+      "forms": [
+       "asset"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the United States send Starlink terminals into Iran in the first place?",
+     "In your country, has the government ever cut off or restricted internet access? What happened?",
+     "Do you think SpaceX was right to keep the service running even after the terminals were seized?"
+    ],
+    "high": [
+     "What does SpaceX's decision to keep terminals active inside Iran suggest about how the company weighed civilian benefit against military risk?",
+     "Have you ever had technology you owned used in a way you did not intend or agree with? How did that feel?",
+     "Is it reasonable to hold a private company responsible for how a government uses its hardware during a war?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Gizmodo",
+     "headline": "Elon Musk’s Starlink Is at the Center of a Very Awkward Iran War Controversy",
+     "url": "https://gizmodo.com/elon-musks-starlink-is-at-the-center-of-a-very-awkward-iran-war-controversy-2000846954",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you use the internet in your daily life?",
+     "Do you think people today rely too much on technology?",
+     "Have you ever had a situation where you could not access the internet? What did you do?"
+    ],
+    "p2": {
+     "task": "Describe a time when you used technology to help you solve a problem or stay connected",
+     "points": [
+      "What the problem or situation was",
+      "When this happened and where you were",
+      "What technology you used and how you used it"
+     ],
+     "explain": "and explain how important that technology felt to you at the time"
+    },
+    "p3": [
+     "Do you think companies that make technology have a responsibility for the way people use it?",
+     "Should governments have the power to shut down the internet for their citizens? Why or why not?",
+     "When a technology can both help ordinary people and cause harm, how should society decide whether to allow it?",
+     "To what extent do you think private companies should be involved in decisions that affect national security?"
+    ]
+   }
+  },
+  {
+   "id": "estonia-russia-border-families",
+   "order": 38,
+   "place": "Narva, Estonia",
+   "country": "Estonia",
+   "region": "europe",
+   "lat": 59.3772,
+   "lon": 28.1904,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Estonia closes its border with Russia for six months",
+    "high": "Estonia shuts Russia border, dividing families in Narva"
+   },
+   "teaser": {
+    "low": "Families in the border city of Narva do not know when they will see each other again.",
+    "high": "A sabotage attempt near Tallinn has closed the last major Estonia-Russia crossing, leaving families on opposite sides."
+   },
+   "why": "Whether a government is right to close a border for security reasons when ordinary people, not spies, pay the highest price.",
+   "exam": "To what extent should governments restrict freedom of movement in the name of national security?",
+   "hook": {
+    "low": "Has a government decision ever changed your plans in a big way?",
+    "high": "When national security and family life come into conflict, whose interests should take priority?"
+   },
+   "text": {
+    "a2": "Estonia closed its border with Russia on 1 December 2026. The government said it was closing the border for at least six months because of security threats from Russia. People in the border city of Narva were very upset. Many of them have family on the Russian side.\n\nThe last people to cross did so on the final day before the closure. Some went to Russia and some came back to Estonia. An 82-year-old woman named Galina said she did not have enough time to decide whether to move to Russia to live with her children. A woman named Lyudmila said she had no idea how she would ever see her brother again.",
+    "b1": "Estonia closed its border crossings with Russia on 1 December 2026, saying the country needed to protect itself from Russian attacks. The government pointed to a recent arson attempt on a drone factory near the capital, Tallinn, which it blamed on Russian military intelligence. The border will stay shut for at least six months.\n\nThe closure hit hardest in Narva, a city of 50,000 people on the Russian border where more than 95% of residents speak Russian. Many have relatives just across the river in the Russian town of Ivangorod. Some people rushed to cross on the final day, unsure which side to stay on. An 82-year-old woman said she had been given too little time to decide whether to leave her home and move to Russia permanently. Others said travelling through Latvia or Turkey was possible but far more expensive.",
+    "b2": "On 1 December 2026, Estonia closed all road and pedestrian crossings with Russia for at least six months, citing a series of hostile acts it attributes to Moscow. The immediate cause was a foiled arson attack on a drone manufacturer near Tallinn in November, which Estonian officials said had been organised by Russia's military intelligence agency. Russia denied the accusation and called the closure a \"new Iron Curtain\".\n\nThe hardest consequences were felt in Narva, the Russian-speaking border city directly facing Russia across the Narva river. With over 95% of residents speaking Russian and many holding relatives on the other side, the closure divided families with almost no warning. The government announced the plan on 15 November and approved it five days later. An elderly woman said two weeks was not enough time to sell a flat and organise a permanent move. A Swedish resident named Svetlana Persson, 58, said she feared her crossing on 29 November might be the last time she would see her 96-year-old mother. Narva's city council opposed the closure and called on the government to exempt local residents.",
+    "c1": "Estonia closed its border crossings with Russia from 1 December 2026, citing a pattern of hostile activity it attributes to Moscow, including a foiled arson attack in November on a drone factory near Tallinn. The government said closure would make it harder for Russian intelligence to recruit people inside Estonia and would help prevent the circumvention of international sanctions. Russia denied organising the arson attack, accused Estonia of erecting a new Iron Curtain, and warned that \"people will suffer\" on both sides.\n\nThe human cost fell most heavily on Narva, a city of 50,000 where over 95% of residents are Russian-speaking — a population that includes Estonian citizens, Russian nationals, and people who were left stateless after the Soviet Union collapsed in 1991. For many, the river crossing to Ivangorod was not a political act but a routine part of family life. Critics, including Narva's own city council, argued that the border's abrupt closure — announced and approved within five days — gave ordinary people no realistic time to arrange their affairs. An 18-year-old resident organised a petition, noting that for her family the crossing meant visiting graves as much as seeing the living. The episode raises a question that goes beyond Estonia: when a democratic government invokes security to cut people off from their families, how should the costs be weighed, and who gets to decide?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "border",
+      "pos": "noun",
+      "def": "the line that divides two countries",
+      "ex": "The border between the two countries was closed overnight.",
+      "forms": [
+       "border",
+       "border's"
+      ]
+     },
+     {
+      "w": "closure",
+      "pos": "noun",
+      "def": "the act of shutting something permanently or for a period",
+      "ex": "The closure of the factory left hundreds without work.",
+      "forms": [
+       "closure"
+      ]
+     },
+     {
+      "w": "security",
+      "pos": "noun",
+      "def": "the state of being safe from danger or attack",
+      "ex": "The airport increased security after the incident.",
+      "forms": [
+       "security"
+      ]
+     },
+     {
+      "w": "relative",
+      "pos": "noun",
+      "def": "a member of your family",
+      "ex": "She travelled abroad to visit a relative she had not seen in years.",
+      "forms": [
+       "relatives"
+      ]
+     },
+     {
+      "w": "cross",
+      "pos": "verb",
+      "def": "to go from one side to the other",
+      "ex": "It took them an hour to cross the river.",
+      "forms": [
+       "cross",
+       "crossing",
+       "crossed"
+      ]
+     },
+     {
+      "w": "decision",
+      "pos": "noun",
+      "def": "a choice that you make after thinking",
+      "ex": "The decision to close the school was made quickly.",
+      "forms": [
+       "decision"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "sabotage",
+      "pos": "noun",
+      "def": "deliberate damage to something in order to harm an organisation or country",
+      "ex": "The fire was later found to be an act of sabotage.",
+      "forms": [
+       "sabotage",
+       "sabotage attempt"
+      ]
+     },
+     {
+      "w": "invoke",
+      "pos": "verb",
+      "def": "to use a law, right, or principle as a reason for doing something",
+      "ex": "The minister invoked national security to justify the new law.",
+      "forms": [
+       "invoked"
+      ]
+     },
+     {
+      "w": "circumvention",
+      "pos": "noun",
+      "def": "finding a way around a rule or restriction",
+      "ex": "The report detailed widespread circumvention of trade restrictions.",
+      "forms": [
+       "circumvention"
+      ]
+     },
+     {
+      "w": "foiled",
+      "pos": "adjective",
+      "def": "stopped before it could succeed",
+      "ex": "A foiled plot to attack the bridge was revealed by police.",
+      "forms": [
+       "foiled"
+      ]
+     },
+     {
+      "w": "attribute",
+      "pos": "verb",
+      "def": "to say that something was caused by or belongs to a particular person or thing",
+      "ex": "Officials attributed the explosion to a gas leak.",
+      "forms": [
+       "attributes",
+       "attribute"
+      ]
+     },
+     {
+      "w": "stateless",
+      "pos": "adjective",
+      "def": "having no recognised nationality or citizenship",
+      "ex": "Thousands were left stateless after the country was divided.",
+      "forms": [
+       "stateless"
+      ]
+     },
+     {
+      "w": "abrupt",
+      "pos": "adjective",
+      "def": "sudden and unexpected, often in an unpleasant way",
+      "ex": "The abrupt end to the talks surprised both sides.",
+      "forms": [
+       "abrupt",
+       "abruptly"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did Estonia close the border with Russia?",
+     "Do people in your country live near a border that affects their daily life?",
+     "Do you think governments should be able to close borders quickly without much warning?"
+    ],
+    "high": [
+     "What does the speed of the closure — announced and approved within five days — suggest about how the Estonian government weighed security against individual hardship?",
+     "Have you ever been directly affected by a political or government decision that felt out of your control?",
+     "Is it ever justified to separate families for reasons of national security, or should humanitarian exceptions always exist?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+     "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Estonia to close border with Russia amid sabotage claims",
+     "url": "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever lived far away from your family? How did that feel?",
+     "How important is it for you to be able to visit relatives easily?",
+     "Do you think it is easy or difficult to move to a new city or country? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when you were separated from someone you care about",
+     "points": [
+      "Who the person was and what your relationship is",
+      "When and why you were separated",
+      "How long the separation lasted and what you did to stay in touch"
+     ],
+     "explain": "and explain how the experience affected you emotionally"
+    },
+    "p3": [
+     "Do you think governments have the right to close borders if they believe there is a security threat?",
+     "How much notice should a government give ordinary people before making a big decision that affects their lives?",
+     "When security and family life come into conflict, which do you think should take priority, and why?",
+     "Is it ever fair that innocent people suffer the consequences of actions taken by their government or another government?"
+    ]
+   }
+  },
+  {
+   "id": "us-execution-pause",
+   "order": 39,
+   "place": "Fort Hood, Texas, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 31.1348,
+   "lon": -97.7781,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Judge stops soldier killer's execution",
+    "high": "Judge halts Fort Hood gunman's firing squad execution"
+   },
+   "teaser": {
+    "low": "A judge has paused the execution of the man who killed 13 soldiers in 2009.",
+    "high": "A federal judge has stayed the execution of Nidal Hasan, giving him time to challenge his death sentence in court."
+   },
+   "why": "The case raises questions about whether a condemned person's legal rights still apply when the crime is beyond doubt and the public wants justice.",
+   "exam": "To what extent should the legal system protect the rights of people convicted of the most serious crimes?",
+   "hook": {
+    "low": "Should a killer have the right to delay their own execution?",
+    "high": "When a person admits to mass murder, should courts still grant them full legal protections and time to appeal?"
+   },
+   "text": {
+    "a2": "Nidal Hasan is a former US army doctor. In 2009, he shot and killed 13 soldiers at a military base in Texas called Fort Hood. He also injured more than 30 others. A military court sentenced him to death. He was due to be executed by firing squad on 3 December 2026.\n\nA federal judge has now paused the execution. Hasan said he did not have enough time to challenge his death sentence in court. The judge agreed. Hasan now has until 1 June 2027 to file his legal case. The US government disagrees with the judge's decision and has appealed.",
+    "b1": "Nidal Hasan is a former US army psychiatrist who shot and killed 13 soldiers at Fort Hood military base in Texas in 2009. He admitted to the attack and was sentenced to death by a military court in 2013. His execution by firing squad was planned for 3 December 2026, which would have been the first US military execution in more than 60 years.\n\nDays before the scheduled date, a federal judge paused the execution. Hasan argued that he had not been given enough time to challenge his death sentence in court. The judge ruled that at least one of his claims — that President Trump and Defence Secretary Pete Hegseth had used their position unlawfully to rush the execution — had not yet been heard by any court. Hasan now has until 1 June 2027 to file his legal petition. The US government immediately appealed the decision.",
+    "b2": "In November 2009, Nidal Hasan, a US army psychiatrist, opened fire on soldiers at Fort Hood military base in Texas, killing 13 and wounding more than 30. He admitted to the attack during his 2013 court martial, saying he believed he was defending the Taliban from the US military. He was sentenced to death. In October 2026, President Trump approved his execution by firing squad, set for 3 December — a method the US military had not used in over 60 years.\n\nShortly before the scheduled date, a federal judge granted Hasan a stay of execution. Hasan, represented by the American Civil Liberties Union, argued that only 62 days had passed between Trump's approval and the execution date — not enough time to prepare a proper legal challenge. He also claimed that Trump and Defence Secretary Pete Hegseth had used unlawful influence, driven by racial and religious bias, to fast-track his death. The judge agreed that these claims had not been reviewed by any court, and ruled that Hasan must have that opportunity. The execution is now delayed until at least June 2027. The US government appealed immediately, arguing Hasan had offered no good reason for waiting so long to raise these issues.",
+    "c1": "In November 2009, Nidal Hasan, a serving US army psychiatrist, shot and killed 13 soldiers at Fort Hood, Texas, in what remains the deadliest attack on an American military base outside of combat. He wounded more than 30 others. At his 2013 court martial, he admitted to the killings, stating he believed he was acting in defence of Muslims and the Taliban against the US military. He was convicted of murder and sentenced to death. In October 2026, President Trump signed the execution order, scheduling a firing squad execution for 3 December — the first by the US military since 1961.\n\nThe case took a fresh legal turn when federal judge Anthony Mattivi granted a stay of execution, pushing the earliest possible date to June 2027. Hasan's legal team, backed by the ACLU, argued that the 62 days between Trump's approval and the execution date were wholly insufficient to mount a habeas corpus challenge. More significantly, they argued that Trump and Defence Secretary Pete Hegseth had exerted unlawful command influence over the process, motivated by racial and religious hostility — a claim, the judge noted, that no military court could now consider because military review had already concluded. The judge was direct: \"We are a nation of laws. Those laws protect everyone who comes before a court, including people convicted of the worst crimes.\" The US government appealed at once, insisting Hasan had shown no good reason for his delay and no realistic prospect of success. The case now tests a core legal question that sits uncomfortably with public sentiment — whether procedural rights mean anything if they can be set aside when the crime is bad enough."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "execution",
+      "pos": "noun",
+      "def": "the act of killing someone as a legal punishment",
+      "ex": "The court set a date for the execution.",
+      "forms": [
+       "execution"
+      ]
+     },
+     {
+      "w": "sentence",
+      "pos": "noun",
+      "def": "the punishment a court gives someone",
+      "ex": "The judge gave him a long sentence.",
+      "forms": [
+       "sentenced"
+      ]
+     },
+     {
+      "w": "appeal",
+      "pos": "verb",
+      "def": "to ask a higher court to change a decision",
+      "ex": "He decided to appeal the verdict.",
+      "forms": [
+       "appealed"
+      ]
+     },
+     {
+      "w": "federal",
+      "pos": "adjective",
+      "def": "relating to the national government, not a state government",
+      "ex": "A federal judge heard the case.",
+      "forms": [
+       "federal"
+      ]
+     },
+     {
+      "w": "military",
+      "pos": "adjective",
+      "def": "relating to the army, navy, or air force",
+      "ex": "He worked at a military base.",
+      "forms": [
+       "military"
+      ]
+     },
+     {
+      "w": "admit",
+      "pos": "verb",
+      "def": "to say that you did something wrong or bad",
+      "ex": "She admitted to making a mistake.",
+      "forms": [
+       "admitted"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "stay of execution",
+      "pos": "noun phrase",
+      "def": "a court order that delays or stops a punishment being carried out",
+      "ex": "The judge granted a stay of execution hours before the scheduled time.",
+      "forms": [
+       "stay of execution"
+      ]
+     },
+     {
+      "w": "habeas corpus",
+      "pos": "noun phrase",
+      "def": "a legal right that lets a person challenge whether their imprisonment is lawful",
+      "ex": "He filed a habeas corpus petition to contest his detention.",
+      "forms": [
+       "habeas corpus petition"
+      ]
+     },
+     {
+      "w": "command influence",
+      "pos": "noun phrase",
+      "def": "pressure placed on a legal process by a senior military or political figure",
+      "ex": "The defence argued that unlawful command influence had shaped the outcome.",
+      "forms": [
+       "unlawful command influence"
+      ]
+     },
+     {
+      "w": "animus",
+      "pos": "noun",
+      "def": "strong hostility or hatred, especially as a motive",
+      "ex": "The ruling cited evidence of religious animus in the decision.",
+      "forms": [
+       "bigoted animus"
+      ]
+     },
+     {
+      "w": "fast-track",
+      "pos": "verb",
+      "def": "to make something happen more quickly than usual",
+      "ex": "Officials were accused of trying to fast-track the execution.",
+      "forms": [
+       "fast-track"
+      ]
+     },
+     {
+      "w": "appellate review",
+      "pos": "noun phrase",
+      "def": "the process by which a higher court examines a lower court's decision",
+      "ex": "Military law requires appellate review before an execution can proceed.",
+      "forms": [
+       "appellate review"
+      ]
+     },
+     {
+      "w": "backlash",
+      "pos": "noun",
+      "def": "a strong negative reaction from the public or a group",
+      "ex": "The plan to livestream the execution caused immediate backlash.",
+      "forms": [
+       "backlash"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What crime did Nidal Hasan commit, and when did it happen?",
+     "In your country, can people on death row appeal their sentence? How do you feel about that?",
+     "Do you think a person who admits to killing many people should still have the right to delay their punishment in court?"
+    ],
+    "high": [
+     "What does the judge's ruling suggest about his view of legal process compared to public opinion?",
+     "Has there been a case in your country where the legal system protected someone that the public wanted punished? What happened?",
+     "Is it possible to have a fair legal system that also reflects what most people believe is just? Or are those two things always in tension?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "US judge pauses planned firing squad execution of Fort Hood attacker",
+     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-01"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
+     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you enjoy watching crime dramas or reading about court cases? Why or why not?",
+     "Have you ever had to follow a rule that you thought was unfair? What did you do?",
+     "Do you think the justice system in your country is generally fair?"
+    ],
+    "p2": {
+     "task": "Describe a situation where you felt that a rule or decision was unfair",
+     "points": [
+      "What the rule or decision was",
+      "When this happened and who was involved",
+      "What you or others did in response"
+     ],
+     "explain": "and explain whether you think the outcome was eventually fair or not"
+    },
+    "p3": [
+     "Why do you think some countries keep the death penalty while others have abolished it?",
+     "Should people always have the right to challenge a legal decision, even when their guilt is not in doubt?",
+     "How important is it that legal processes are followed carefully, even when a crime is very serious?",
+     "Do you think political leaders should be able to influence legal decisions such as sentencing? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "slopaganda-oxford-word",
+   "order": 40,
+   "place": "Oxford, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.752,
+   "lon": -1.2577,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Oxford picks a new word about AI and lies",
+    "high": "Oxford names \"slopaganda\" its word of the year"
+   },
+   "teaser": {
+    "low": "A word that mixes bad AI content and propaganda has won a big dictionary prize.",
+    "high": "Oxford University Press has chosen a term that captures the age of AI-driven political manipulation."
+   },
+   "why": "Whether \"word of the year\" choices genuinely reflect how language changes, or whether they are just marketing.",
+   "exam": "To what extent should governments or platforms be held responsible for the spread of AI-generated propaganda?",
+   "hook": {
+    "low": "Have you ever shared something online that turned out to be false?",
+    "high": "How confident are you that you can tell the difference between genuine news and AI-generated propaganda?"
+   },
+   "text": {
+    "a2": "Oxford University Press chose \"slopaganda\" as its word of the year for 2026. The word is a mix of \"slop,\" which means bad AI content, and \"propaganda,\" which means information that tries to change what people think. Oxford says slopaganda is low-quality content made by AI and shared online to influence people's feelings and opinions.\n\nThe word is not completely new. People used it about 100 years ago to describe something badly made. It became popular again in 2025 when researchers started using it to talk about AI and politics. Oxford says use of the word grew by 1,300 per cent in one year.",
+    "b1": "Oxford University Press has named \"slopaganda\" its word of the year for 2026. The word combines \"slop\" — low-quality AI-generated material — and \"propaganda,\" meaning content that pushes a particular point of view, often in a misleading way. Oxford defines it as low-quality propaganda made using AI and spread widely online, especially through social media.\n\nThe word is actually about 100 years old. In the 1920s it described something poorly made or unthoughtful. Researchers brought it back in late 2025 to describe AI-generated political content. Its use grew by 1,300 per cent in a single year. Oxford chose it after studying language data, running a public vote, and reading public opinion. Previous Oxford words of the year include \"rage bait\" in 2025 and \"brain rot\" in 2024.",
+    "b2": "Oxford University Press has named \"slopaganda\" its word of the year for 2026. It is a blend of \"slop,\" meaning low-quality AI-generated content, and \"propaganda,\" meaning material designed to push a particular view, often in a dishonest way. Oxford defines it as low-quality propaganda produced using generative AI and distributed widely online, particularly through social media.\n\nThe president of Oxford Languages, Casper Grathwohl, said the word reflects growing concern about AI being used to produce emotionally persuasive content at a speed and scale not seen before. He noted that unlike traditional deepfakes or fake news, slopaganda often uses absurd imagery to trigger instinctive reactions and shape people's underlying beliefs. The word itself dates back to the 1920s, when it meant something shoddy or lacking care. Academic researchers revived it in late 2025. Its use then rose by 1,300 per cent in a year. The other shortlisted words were \"doomerism,\" \"microdrama,\" and \"post-literate.\"",
+    "c1": "Oxford University Press has chosen \"slopaganda\" as its word of the year for 2026, defining it as low-quality propaganda produced using generative AI and widely distributed online. The word fuses \"slop\" — the growing shorthand for careless, mass-produced AI output — with \"propaganda,\" the deliberate shaping of opinion through selective or misleading information. Its selection follows two years of digital anxiety in Oxford's choices: \"rage bait\" in 2025 and \"brain rot\" in 2024.\n\nWhat gives the word particular force, according to Oxford Languages president Casper Grathwohl, is how it describes a form of influence distinct from conventional disinformation. Traditional deepfakes and fake news aim to deceive through outright falsehood; slopaganda works differently, using deliberately absurd or emotionally charged imagery to bypass critical thinking and stir deep-rooted reactions. The goal is not to convince through argument but to prime feeling. The word is not a new invention — it dates to the 1920s, when it described anything poorly executed or lacking rigour — but researchers reintroduced it in late 2025 to name something the existing vocabulary had not caught up with. Its recorded use grew by 1,300 per cent in a single year. Oxford's choice was based on lexical data, a public vote, and analysis of public commentary, a process that itself raises questions about whose anxieties a \"word of the year\" actually captures."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "propaganda",
+      "pos": "noun",
+      "def": "information used to change what people think, often in a dishonest way",
+      "ex": "The poster was pure propaganda designed to make people fear the new party.",
+      "forms": [
+       "propaganda"
+      ]
+     },
+     {
+      "w": "content",
+      "pos": "noun",
+      "def": "things such as text, images or videos that are put online",
+      "ex": "She spent the evening creating content for her social media page.",
+      "forms": [
+       "content"
+      ]
+     },
+     {
+      "w": "influence",
+      "pos": "verb",
+      "def": "to change how someone thinks or what they do",
+      "ex": "Advertising is designed to influence what we buy.",
+      "forms": [
+       "influence"
+      ]
+     },
+     {
+      "w": "spread",
+      "pos": "verb",
+      "def": "to move or be shared across a wide area or many people",
+      "ex": "The story spread quickly across the internet.",
+      "forms": [
+       "spread"
+      ]
+     },
+     {
+      "w": "opinion",
+      "pos": "noun",
+      "def": "a personal view or belief about something",
+      "ex": "The article was full of the writer's own opinions rather than facts.",
+      "forms": [
+       "opinion"
+      ]
+     },
+     {
+      "w": "researchers",
+      "pos": "noun",
+      "def": "people who study a subject carefully to find new information",
+      "ex": "Researchers at the university studied the effects of social media on teenagers.",
+      "forms": [
+       "researchers"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "generative AI",
+      "pos": "noun phrase",
+      "def": "artificial intelligence that creates new text, images or other material",
+      "ex": "The image was not a photograph — it had been produced by generative AI.",
+      "forms": [
+       "generative AI"
+      ]
+     },
+     {
+      "w": "manipulate",
+      "pos": "verb",
+      "def": "to control or influence someone in a dishonest or unfair way",
+      "ex": "The footage had been edited to manipulate viewers' emotions.",
+      "forms": [
+       "manipulated",
+       "manipulation"
+      ]
+     },
+     {
+      "w": "instinctive",
+      "pos": "adjective",
+      "def": "done without thinking, based on deep feeling rather than reason",
+      "ex": "Her instinctive reaction was fear, even before she understood what she was seeing.",
+      "forms": [
+       "instinctive"
+      ]
+     },
+     {
+      "w": "disinformation",
+      "pos": "noun",
+      "def": "false information spread deliberately to deceive",
+      "ex": "The report documented a campaign of disinformation ahead of the election.",
+      "forms": [
+       "disinformation"
+      ]
+     },
+     {
+      "w": "bypass",
+      "pos": "verb",
+      "def": "to avoid a system or process, usually to get a quicker or easier result",
+      "ex": "The technique is designed to bypass the brain's normal critical thinking.",
+      "forms": [
+       "bypass"
+      ]
+     },
+     {
+      "w": "persuasive",
+      "pos": "adjective",
+      "def": "good at making people believe something or agree with a point of view",
+      "ex": "The advertisement was so persuasive that she bought the product without thinking.",
+      "forms": [
+       "emotionally persuasive"
+      ]
+     },
+     {
+      "w": "revive",
+      "pos": "verb",
+      "def": "to bring something back into use after a period when it was forgotten",
+      "ex": "The designer revived a 1950s style that had been out of fashion for decades.",
+      "forms": [
+       "revived",
+       "revival"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the word \"slopaganda\" mean, and what two words does it come from?",
+     "Is there a word in your language that has come back into use after many years? What is it?",
+     "Do you think naming a \"word of the year\" is a useful or a pointless thing to do? Why?"
+    ],
+    "high": [
+     "Grathwohl says slopaganda works differently from traditional fake news. What distinction does he draw, and why might that make it harder to defend against?",
+     "Have you ever changed your opinion about something after seeing content online that you later doubted? What happened?",
+     "Should the companies that build AI tools be legally responsible for slopaganda created with their products? Give reasons for your view."
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "ABC News (Australia)",
+     "headline": "'Slopaganda' named Oxford's 2026 word of the year",
+     "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
+     "date": "2026-12-01"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "'Slopaganda' named Oxford word of the year 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Media and news",
+    "p1": [
+     "Do you read the news regularly? If so, how do you usually get it?",
+     "Have you ever read something online and later found out it was not true?",
+     "Do you think it is getting harder or easier to tell real news from false news?"
+    ],
+    "p2": {
+     "task": "Describe a time when you came across information that turned out to be false or misleading",
+     "points": [
+      "What the information was about",
+      "Where you saw or heard it and when",
+      "How you discovered it was false or misleading"
+     ],
+     "explain": "and explain how the experience changed the way you check information"
+    },
+    "p3": [
+     "Why do you think false information spreads so quickly on social media?",
+     "What can ordinary people do to protect themselves from misleading content online?",
+     "Should technology companies be legally responsible for the false information that appears on their platforms?",
+     "To what extent do you think artificial intelligence is changing the way public opinion is formed in society?"
+    ]
+   }
+  },
+  {
+   "id": "north-korea-bbq-restaurants",
+   "order": 41,
+   "place": "Pyongyang, North Korea",
+   "country": "North Korea",
+   "region": "eastasia",
+   "lat": 39.0392,
+   "lon": 125.7625,
+   "topic": "food",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "New BBQ restaurants open across North Korea",
+    "high": "North Korea's BBQ boom and the inequality behind it"
+   },
+   "teaser": {
+    "low": "Fancy restaurants are opening in North Korea, but most people cannot afford to eat there.",
+    "high": "State media celebrates a barbecue boom, but hunger and inequality tell a different story."
+   },
+   "why": "Whether economic change that benefits only the wealthy counts as progress for a country.",
+   "exam": "To what extent does a country's economic growth matter if the benefits are not shared equally?",
+   "hook": {
+    "low": "Have you ever eaten at a restaurant you could barely afford?",
+    "high": "When only the wealthy benefit, can a country really be said to be getting richer?"
+   },
+   "text": {
+    "a2": "More than a dozen new barbecue restaurants have opened in North Korea since September 2026. The photos in state newspapers show large, clean dining halls. The diners are wearing their best clothes. But experts say most ordinary people in North Korea will never eat there. Eating out once can cost almost as much as a month of rice for a whole family.\n\nMore than 40% of people in North Korea do not have enough food. One woman who left the country in 2017 said she never once ate beef at a restaurant. Beef is so rare that it is actually illegal to kill a cow for meat. The new restaurants may be real, but for most people, they are still out of reach.",
+    "b1": "Since September 2026, more than a dozen new barbecue restaurants have opened across North Korea, according to the country's official newspaper. The photos show large dining halls with clean grills, wall-mounted televisions, and well-dressed customers. Some observers say this points to a growing middle class and a stronger economy. Part of that money, they believe, comes from North Korea's involvement in the war in Ukraine and from cyber-crime.\n\nHowever, the picture is not simple. Over 40% of North Koreans do not have enough to eat. A woman who fled the country in 2017 told the BBC that eating out just once costs almost as much as a whole month of rice for a family. Beef is so rare that killing a cow for meat is illegal. One defector remembers taking friends to restaurants who had no idea what to do with a napkin. The restaurants may be a sign of real change, but that change is not reaching most people.",
+    "b2": "Since September 2026, North Korea's official newspaper has reported the opening of more than a dozen new barbecue restaurants across the country. The images show well-lit dining halls, wall-mounted televisions, and customers in suits, uniforms, and traditional dress. Observers say the reports point to a growing middle class, funded in part by revenue from North Korea's support for Russia in Ukraine and from state-sponsored cyber-crime. A Western tour operator who has visited the country over 180 times notes a real shift in public attitudes: conspicuous consumption, once frowned upon, has become more accepted.\n\nYet deep inequality sits beneath this surface. The UN estimates that more than 40% of North Koreans are undernourished. A woman who left the country in 2017 said a single meal out costs nearly as much as a family's monthly rice supply. Beef is so scarce that slaughtering a cow for food is illegal. One defector recalled taking friends to a restaurant where they did not know how to use a napkin, having never eaten out before. Experts also warn that uncertain meat supplies have already forced some of the new restaurants to close temporarily. Whether these restaurants represent genuine economic progress or simply serve as aspirational propaganda for people who will never eat there is a question the state media does not answer.",
+    "c1": "Since September 2026, North Korea's state newspaper has documented the opening of more than a dozen barbecue restaurants across the country, not only in the elite capital Pyongyang but in cities beyond it. The dining halls pictured are palatial, the clientele well-dressed, the fittings conspicuously modern. Analysts read this as evidence of a nascent middle class sustained by unconventional revenue: payments and equipment linked to North Korea's military support for Russia in Ukraine, and proceeds from state-directed cyber-crime operations. A veteran Western tour operator observes that over two decades the culture has shifted visibly — smartphones are now common on Pyongyang streets, and openly displaying wealth carries none of the stigma it once did.\n\nThe harder story, however, is structural inequality. The UN's World Food Programme estimates that over 40% of the population — nearly 11 million people — remain undernourished. A woman who fled the country in 2017 told the BBC that a single restaurant visit costs roughly a month's supply of rice for an entire family. Beef is so absent from ordinary diets that killing a cow for food is a criminal offence; animals are kept for agricultural labour, not consumption. One defector who left in 2023 recalled companions who had never eaten out at all — people who did not know what a lap napkin was for, and who thanked him \"over and over\" for the experience. Experts note that some of the new restaurants have already closed temporarily due to unreliable meat supplies, and that survival will require them to operate as de facto private businesses. The barbecue boom may be real, but it is also, by design, a story the state is telling itself."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "barbecue",
+      "pos": "noun",
+      "def": "food cooked over a flame or hot grill",
+      "ex": "The restaurant was famous for its barbecue.",
+      "forms": [
+       "barbecue"
+      ]
+     },
+     {
+      "w": "afford",
+      "pos": "verb",
+      "def": "to have enough money to pay for something",
+      "ex": "She could not afford to eat out.",
+      "forms": [
+       "afford",
+       "affordable"
+      ]
+     },
+     {
+      "w": "illegal",
+      "pos": "adjective",
+      "def": "not allowed by law",
+      "ex": "It is illegal to park here.",
+      "forms": [
+       "illegal"
+      ]
+     },
+     {
+      "w": "ordinary",
+      "pos": "adjective",
+      "def": "normal; not special or unusual",
+      "ex": "Ordinary people cannot eat at these restaurants.",
+      "forms": [
+       "ordinary"
+      ]
+     },
+     {
+      "w": "inequality",
+      "pos": "noun",
+      "def": "an unfair situation where some people have much more than others",
+      "ex": "There is growing inequality between rich and poor.",
+      "forms": [
+       "inequality"
+      ]
+     },
+     {
+      "w": "defector",
+      "pos": "noun",
+      "def": "a person who leaves their own country, usually because they disagree with the government",
+      "ex": "The defector described life in his home country.",
+      "forms": [
+       "defector"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "nascent",
+      "pos": "adjective",
+      "def": "only just beginning to exist or develop",
+      "ex": "A nascent technology sector was emerging in the region.",
+      "forms": [
+       "nascent"
+      ]
+     },
+     {
+      "w": "conspicuous",
+      "pos": "adjective",
+      "def": "very easy to notice; standing out clearly",
+      "ex": "Her wealth was conspicuous from the size of her house.",
+      "forms": [
+       "conspicuously"
+      ]
+     },
+     {
+      "w": "unconventional",
+      "pos": "adjective",
+      "def": "different from what is normally accepted or expected",
+      "ex": "The company raised money through unconventional means.",
+      "forms": [
+       "unconventional"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is organised or built",
+      "ex": "Poverty in the region is a structural problem.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "aspirational",
+      "pos": "adjective",
+      "def": "showing or encouraging a desire for a better lifestyle",
+      "ex": "The advertisement used aspirational images of luxury living.",
+      "forms": [
+       "aspirational"
+      ]
+     },
+     {
+      "w": "de facto",
+      "pos": "phrase (Latin, used in English)",
+      "def": "existing in practice, even if not officially recognised",
+      "ex": "The building became a de facto community centre.",
+      "forms": [
+       "de facto"
+      ]
+     },
+     {
+      "w": "undernourished",
+      "pos": "adjective",
+      "def": "not having enough food or the right food to stay healthy",
+      "ex": "Millions of children worldwide remain undernourished.",
+      "forms": [
+       "undernourished"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do more than 40% of people in North Korea not have enough of?",
+     "In your country, is eating at a restaurant something most people can afford to do regularly?",
+     "Do you think governments should be honest about poverty, or is it understandable that they prefer to show success?"
+    ],
+    "high": [
+     "What does the fact that some restaurants have already had to close temporarily suggest about the stability of North Korea's economic changes?",
+     "Have you ever been in a situation where you could see wealth around you that felt out of reach — and how did that feel?",
+     "Is it possible to separate genuine economic development from propaganda when both might be true at the same time?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Food",
+    "p1": [
+     "Do you enjoy eating out at restaurants? How often do you go?",
+     "Is there a type of food or dish that is particularly special to you or your culture?",
+     "Do you think eating together is important for families and friends? Why?"
+    ],
+    "p2": {
+     "task": "Describe a memorable meal you have had at a restaurant or at someone's home",
+     "points": [
+      "What food was served and what the occasion was",
+      "When this was and who you were with",
+      "What made the setting or atmosphere special"
+     ],
+     "explain": "and explain why this meal has stayed in your memory"
+    },
+    "p3": [
+     "Do you think the food available in a country reflects how equal or unequal that society is?",
+     "When a country is developing economically, who do you think benefits first — the wealthy or ordinary people?",
+     "How far do you think economic growth can be called successful if large numbers of people still go hungry?",
+     "Should wealthier nations do more to address food shortages in countries where the government restricts outside help?"
+    ]
+   }
+  },
+  {
+   "id": "blood-test-mystery-cancers",
+   "order": 42,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "A blood test may find hidden cancers in England",
+    "high": "NHS launches world-first blood test programme for cancers of unknown origin"
+   },
+   "teaser": {
+    "low": "Doctors in England can now use a blood test to find where a cancer started.",
+    "high": "England becomes the first country to offer routine genomic blood testing for cancers that scans and biopsies could not explain."
+   },
+   "why": "Whether health systems in other countries should invest in this kind of testing, and who should have access to it.",
+   "exam": "To what extent should governments fund expensive new medical technologies before long-term evidence of their effectiveness is fully established?",
+   "hook": {
+    "low": "Should every country offer its citizens the best new medical tests?",
+    "high": "When a treatment is new and expensive, how should governments decide who gets access to it first?"
+   },
+   "text": {
+    "a2": "Some people get cancer, but doctors cannot find where it started. This is called cancer of unknown primary. It is hard to treat because doctors do not know which medicine to use.\n\nEngland is now the first country to offer a blood test for this kind of cancer. The test looks at small pieces of cancer DNA in the blood. These help doctors find where the cancer began. With this information, they can choose a better treatment for the patient.",
+    "b1": "Some cancers spread through the body, but doctors cannot find where they started. This is called cancer of unknown primary, or CUP. Without knowing the starting point, it is very difficult to choose the right treatment. Around 8,000 people in the UK get CUP every year.\n\nEngland has now become the first country to offer a national blood test programme for CUP patients. The test reads tiny pieces of cancer DNA that float in the blood. Like a fingerprint, these fragments can point to the tissue where the cancer began. Doctors say this will help them choose better treatments more quickly, and may help patients live longer.",
+    "b2": "When cancer spreads through the body but doctors cannot trace it back to a starting point, it is known as cancer of unknown primary, or CUP. It accounts for roughly 2–5% of all cancers worldwide and is one of the leading causes of cancer death. Treatment has historically been difficult because, without knowing the origin, doctors cannot select a targeted therapy.\n\nEngland has now launched what health officials describe as the world's first national programme offering a genomic blood test for CUP. The test detects fragments of tumour DNA circulating in the blood and, by reading their patterns, can identify the tissue where the cancer most likely began. Doctors say this gives them vital information to match patients to the right treatment or clinical trial far sooner than before. Research among CUP patients found that the blood test identified cancers more successfully than traditional tissue biopsies.",
+    "c1": "Cancer of unknown primary, or CUP, presents one of oncology's most frustrating challenges. The cancer has already spread, yet standard scans and biopsies fail to identify its origin. Without that information, physicians cannot select a targeted therapy, and patients are left with limited, often ineffective options. CUP accounts for an estimated 2–5% of cancers globally and ranks among the top causes of cancer-related death.\n\nEngland has now introduced what NHS officials claim is the world's first nationally commissioned programme offering routine genomic liquid biopsy testing for CUP — around 4,000 patients a year. The test analyses circulating tumour DNA shed by cancer cells into the bloodstream; the distinctive patterns of these fragments function much like a molecular fingerprint, pointing to the tissue of origin. Clinicians argue this will accelerate access to targeted treatments and open doors to clinical trials that would otherwise have been overlooked. Early UK research suggests the blood test outperforms tissue biopsy in identifying the cancer's source. Nevertheless, researchers caution that much remains unknown about how CUP develops and how it might be detected at an earlier stage — meaning the test, however promising, is not yet the full answer."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cancer",
+      "pos": "noun",
+      "def": "a serious illness where cells in the body grow in a way they should not",
+      "ex": "The doctor told her the blood test had found cancer.",
+      "forms": [
+       "cancer",
+       "cancers"
+      ]
+     },
+     {
+      "w": "primary",
+      "pos": "adjective",
+      "def": "the first or most important one",
+      "ex": "The primary reason he went to hospital was chest pain.",
+      "forms": [
+       "primary"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "the medical care given to someone who is ill",
+      "ex": "The treatment made her feel tired but it helped.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "blood test",
+      "pos": "noun",
+      "def": "a check done by taking a small amount of blood",
+      "ex": "He had a blood test to see if everything was normal.",
+      "forms": [
+       "blood test"
+      ]
+     },
+     {
+      "w": "identify",
+      "pos": "verb",
+      "def": "to find out what something is",
+      "ex": "The test can identify where the illness started.",
+      "forms": [
+       "identify",
+       "identifies"
+      ]
+     },
+     {
+      "w": "spread",
+      "pos": "verb",
+      "def": "to move from one place to other places",
+      "ex": "The infection spread quickly through the building.",
+      "forms": [
+       "spread"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "genomic",
+      "pos": "adjective",
+      "def": "relating to the complete set of genes in a living thing",
+      "ex": "Genomic research has changed how doctors understand inherited illness.",
+      "forms": [
+       "genomic"
+      ]
+     },
+     {
+      "w": "liquid biopsy",
+      "pos": "noun",
+      "def": "a test that looks for signs of disease in a blood sample rather than body tissue",
+      "ex": "The liquid biopsy detected tumour DNA without surgery.",
+      "forms": [
+       "liquid biopsy"
+      ]
+     },
+     {
+      "w": "circulating",
+      "pos": "adjective",
+      "def": "moving continuously through a system",
+      "ex": "Circulating tumour DNA can be found in the bloodstream.",
+      "forms": [
+       "circulating"
+      ]
+     },
+     {
+      "w": "targeted therapy",
+      "pos": "noun",
+      "def": "a treatment designed to attack a specific type of cancer cell",
+      "ex": "Targeted therapy works more precisely than older chemotherapy drugs.",
+      "forms": [
+       "targeted therapy",
+       "targeted treatment"
+      ]
+     },
+     {
+      "w": "origin",
+      "pos": "noun",
+      "def": "the point where something begins",
+      "ex": "Knowing the cancer's origin allowed the team to choose the right drug.",
+      "forms": [
+       "origin"
+      ]
+     },
+     {
+      "w": "commission",
+      "pos": "verb",
+      "def": "to officially arrange for something to be provided or done",
+      "ex": "The government commissioned a new study into early diagnosis.",
+      "forms": [
+       "commissioned",
+       "nationally commissioned"
+      ]
+     },
+     {
+      "w": "fragment",
+      "pos": "noun",
+      "def": "a very small broken-off piece of something",
+      "ex": "Tiny fragments of DNA were found in the patient's blood.",
+      "forms": [
+       "fragments",
+       "ctDNA fragments"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the new blood test help doctors find out?",
+     "Do hospitals in your country use new technology quickly, or does it take a long time?",
+     "Do you think every country should try to offer its people the best new medical tests?"
+    ],
+    "high": [
+     "Why have CUP patients historically been harder to treat than patients with other cancers?",
+     "Has new medical technology ever changed the treatment options available to you or someone you know?",
+     "Some experts say more research is still needed. Does that make you more or less confident in rolling out this test nationally right now?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+     "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How important is it to you to have regular health check-ups?",
+     "Do you think people in your country generally take good care of their health?",
+     "Have you ever changed your lifestyle to try to improve your health? What did you do?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you had to deal with a health problem",
+     "points": [
+      "What the health problem was",
+      "When it happened and how serious it was",
+      "What steps were taken to deal with it"
+     ],
+     "explain": "and explain how the experience affected you or your family"
+    },
+    "p3": [
+     "Do you think governments should spend more money on preventing illness or on treating illness? Why?",
+     "Is it fair that advanced medical tests are available in some countries but not others?",
+     "How do you think new medical technology should be shared between richer and poorer countries?",
+     "To what extent do you think individuals, rather than governments, are responsible for their own health?"
+    ]
+   }
+  },
+  {
+   "id": "machado-venezuela-expatriates",
+   "order": 43,
+   "place": "Caracas, Venezuela",
+   "country": "Venezuela",
+   "region": "latam",
+   "lat": 10.4806,
+   "lon": -66.9036,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Venezuela's opposition leader asks millions to come home",
+    "high": "Machado calls on Venezuela's eight million exiles to help rebuild the country"
+   },
+   "teaser": {
+    "low": "María Corina Machado says Venezuelans who left must return and help fix their country.",
+    "high": "Back from exile and barred from standing, Machado launches what looks like an election campaign before any vote is called."
+   },
+   "why": "Whether Venezuelans who left their country have a duty to return — and whether Machado can ever hold real power under a US-brokered deal that may not need her.",
+   "exam": "To what extent should a country's diaspora feel responsible for rebuilding their homeland after a political crisis?",
+   "hook": {
+    "low": "Would you go back to your home country to help rebuild it?",
+    "high": "If your country went through a crisis, would you feel a duty to return and help, even at personal cost?"
+   },
+   "text": {
+    "a2": "About a quarter of all Venezuelans — nearly eight million people — left the country over the last ten years. They left because the economy collapsed and the government became authoritarian. Now the opposition leader, María Corina Machado, is asking them to come back. She gave a speech at a university in Caracas and said: \"Come, because we need you here.\"\n\nMachado lived in exile herself after the government forced her out. She recently returned home. She says Venezuela has changed and that the country needs people to help rebuild its economy and its institutions. Elections may happen in the future, but no date has been set yet.",
+    "b1": "Nearly eight million Venezuelans — about a quarter of the population — left their country over the past decade. They left because of economic collapse and authoritarian rule under Nicolás Maduro. Speaking at a university in Caracas, opposition leader María Corina Machado urged them to return. \"Come, because we need you here,\" she said, adding that Venezuela needs to stabilise its economy, reduce inflation, and create millions of jobs.\n\nMachado herself only recently came back after living in exile. Maduro was removed from power by US forces in January, which opened the door for many exiles to return. However, the situation remains complicated. Machado is currently banned from standing in elections, and no election date has been announced. Some analysts say the United States is in no hurry to push for a vote, partly because of a major oil deal already agreed with the acting government.",
+    "b2": "For roughly a decade, nearly eight million Venezuelans — around a quarter of the population — left their country because of economic ruin and authoritarian rule under Nicolás Maduro. Speaking at a university in Caracas, opposition leader María Corina Machado made a direct appeal to those exiles: return and help rebuild. She called for economic stabilisation, an end to inflation, and the creation of millions of jobs. She also said Venezuela's institutions and armed forces needed to be rebuilt \"from scratch.\"\n\nMachado's return from exile was itself only possible after Maduro was removed by US forces in January. Yet her path to power remains uncertain. She is legally banned from standing in elections following a 2023 ruling, and no election date has been set. Meanwhile, the US has struck a large oil deal with the acting government led by Delcy Rodríguez, which some analysts say reduces Washington's incentive to push for a quick vote. One analyst described Machado's speech as \"a manifesto for an election that hasn't been called.\"",
+    "c1": "For roughly a decade, Venezuela haemorrhaged nearly eight million citizens — about a quarter of its population — driven out by economic collapse and Nicolás Maduro's authoritarian rule. At a university in Caracas, opposition leader María Corina Machado made a pointed appeal to that diaspora: come home and help rebuild. She set out an ambitious programme — economic stabilisation, an end to inflation, job creation at scale, and a wholesale reconstruction of state institutions and the armed forces, which she said had long served a political faction rather than the nation. She also condemned the government's response to a devastating earthquake in June as \"cynical, reckless and indolent.\"\n\nThe speech had the character of an opening campaign address, yet the conditions for any campaign remain deeply unclear. Maduro's removal by US forces in January created space for political exiles to return, but Venezuela is still governed by his allies under acting president Delcy Rodríguez, with apparent US approval. Washington has sealed what it calls a historic oil deal with Rodríguez's government, and analysts suggest the Trump administration has little urgency to disrupt that arrangement by pushing for elections. Machado remains legally barred from standing, a ban that the US has the leverage to challenge but has not yet exercised. As one Crisis Group analyst put it, the question is not whether elections will happen, but \"when and how and on what terms\" — and nobody, least of all Machado, controls the answer."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "opposition",
+      "pos": "noun",
+      "def": "a group that disagrees with and challenges the people in power",
+      "ex": "The opposition leader gave a speech calling for change.",
+      "forms": [
+       "opposition"
+      ]
+     },
+     {
+      "w": "exile",
+      "pos": "noun",
+      "def": "the state of being forced to live outside your own country",
+      "ex": "She spent two years in exile before returning home.",
+      "forms": [
+       "exile"
+      ]
+     },
+     {
+      "w": "collapse",
+      "pos": "noun",
+      "def": "a sudden and complete failure",
+      "ex": "The economic collapse left millions of people without work.",
+      "forms": [
+       "collapse"
+      ]
+     },
+     {
+      "w": "institution",
+      "pos": "noun",
+      "def": "an important organisation or system in society, such as a court or a government",
+      "ex": "She said the country's institutions needed to be rebuilt completely.",
+      "forms": [
+       "institutions"
+      ]
+     },
+     {
+      "w": "inflation",
+      "pos": "noun",
+      "def": "a rise in the general price of things, so money buys less",
+      "ex": "High inflation means people can struggle to afford food.",
+      "forms": [
+       "inflation"
+      ]
+     },
+     {
+      "w": "stabilise",
+      "pos": "verb",
+      "def": "to make something stop changing and become steady",
+      "ex": "The new government promised to stabilise the economy.",
+      "forms": [
+       "stabilise"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "diaspora",
+      "pos": "noun",
+      "def": "all the people from one country or group who live spread across other countries",
+      "ex": "The politician asked the diaspora to return and help rebuild.",
+      "forms": [
+       "diaspora"
+      ]
+     },
+     {
+      "w": "authoritarian",
+      "pos": "adjective",
+      "def": "describing a government that controls people strictly and does not allow opposition",
+      "ex": "The country suffered under authoritarian rule for many years.",
+      "forms": [
+       "authoritarian"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation because of an advantage you hold",
+      "ex": "The US had significant leverage but chose not to use it.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "manifesto",
+      "pos": "noun",
+      "def": "a public statement of a politician's or party's plans and beliefs",
+      "ex": "The speech read more like a manifesto than a simple address.",
+      "forms": [
+       "manifesto"
+      ]
+     },
+     {
+      "w": "protectorate",
+      "pos": "noun",
+      "def": "a country that is controlled or heavily influenced by a more powerful one",
+      "ex": "Some observers described the country as effectively a US protectorate.",
+      "forms": [
+       "protectorate"
+      ]
+     },
+     {
+      "w": "haemorrhage",
+      "pos": "verb",
+      "def": "to lose something important in large amounts, continuously",
+      "ex": "The country continued to haemorrhage skilled workers every year.",
+      "forms": [
+       "haemorrhaged"
+      ]
+     },
+     {
+      "w": "wholesale",
+      "pos": "adjective",
+      "def": "complete and affecting everything, not just parts",
+      "ex": "She called for wholesale reform of the country's armed forces.",
+      "forms": [
+       "wholesale"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did so many Venezuelans leave their country?",
+     "Has your country ever seen large numbers of people leave because of economic or political problems?",
+     "Do people who left have a responsibility to go back and help, or is that unfair to ask?"
+    ],
+    "high": [
+     "What does the fact that the US has made an oil deal with the acting government suggest about how much it wants Machado in power?",
+     "Have you or anyone you know ever lived or worked abroad? What made returning home feel easy or difficult?",
+     "Is it right for a foreign power to have this much influence over when and whether another country holds elections?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+     "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever lived in a different city or country from your family?",
+     "Do you think it is important to stay close to the place where you grew up?",
+     "Would you ever consider moving abroad to work or study?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know moved to a new place for a better life",
+     "points": [
+      "What the place was like and why the move happened",
+      "When this happened and how long the person stayed away",
+      "Who was most affected by the decision to leave"
+     ],
+     "explain": "and explain how you felt about that person leaving, or about leaving yourself"
+    },
+    "p3": [
+     "Why do you think people choose to leave their home country when life becomes difficult?",
+     "What can governments do to encourage people who have emigrated to return home?",
+     "How does losing a large part of its population affect a country's ability to recover from a crisis?",
+     "Some people argue that citizens who left their country during hard times have a moral duty to return and help rebuild it. To what extent do you agree with that view?"
+    ]
+   }
+  },
+  {
+   "id": "african-under-17-world-cup",
+   "order": 44,
+   "place": "Doha, Qatar",
+   "country": "Qatar",
+   "region": "mideast",
+   "lat": 25.2854,
+   "lon": 51.531,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "28 Nov",
+   "title": {
+    "low": "Eight African teams reach the last 32 at the Under-17 World Cup",
+    "high": "Eight African sides advance to knockout stage of FIFA U-17 World Cup"
+   },
+   "teaser": {
+    "low": "African teams are through to the knockout round and want to win the trophy.",
+    "high": "Eight of Africa's ten teams survive the group stage and now face single-elimination ties."
+   },
+   "why": "Whether African football at youth level deserves more global recognition, and what early elimination means for development programmes.",
+   "exam": "To what extent do major international youth tournaments help or hinder the long-term development of young players?",
+   "hook": {
+    "low": "Did your country ever host a big sports tournament?",
+    "high": "What does it take for a country to produce consistently strong youth football teams?"
+   },
+   "text": {
+    "a2": "Eight African teams are through to the last 32 at the FIFA Under-17 World Cup in Qatar. Egypt, Algeria, Côte d'Ivoire, Morocco, Mali, Senegal, Uganda and Mozambique all won enough points in the group stage to continue. Tanzania and Cameroon were the only African teams to go home early.\n\nThe knockout stage means one loss ends a team's tournament. Some of the matches are very hard. Mozambique face Brazil, who have won the competition five times. The final will be played on 13 December. Africa has won this tournament seven times in total, with Nigeria winning five times and Ghana twice.",
+    "b1": "Eight African countries have made it through the group stage of the FIFA Under-17 World Cup in Qatar and are now in the last 32. Egypt, Algeria, Côte d'Ivoire, Morocco, Mali, Senegal, Uganda and Mozambique all advanced, while Tanzania and Cameroon were knocked out before the knockout round.\n\nThe matches in the last 32 are spread across Monday and Tuesday. Several African teams face strong opponents. Mozambique must play Brazil, five-time winners of the tournament. Côte d'Ivoire face Ireland, Morocco play Chile, and Uganda take on France. The tournament finishes with the final on 13 December. Africa has a proud record in this competition: Nigeria have won it five times and Ghana twice, giving the continent seven titles in total.",
+    "b2": "Eight of Africa's ten teams at the FIFA Under-17 World Cup in Qatar have reached the Round of 32, the knockout stage where a single defeat means elimination. Egypt, Algeria, Côte d'Ivoire, Morocco, Mali, Senegal, Uganda and Mozambique advanced from the group stage, while Tanzania and Cameroon were the two African sides to exit early.\n\nThe draw has handed several African nations difficult ties immediately. Mozambique face Brazil, who have lifted the trophy five times. Côte d'Ivoire meet Ireland, Morocco face Chile, and Uganda are drawn against France. The expanded tournament features 48 teams across 12 groups, with the top two from each group and the eight best third-placed sides progressing. Africa's record in the competition is strong, with Nigeria winning five editions and Ghana two. Those seven titles make the continent one of the most successful regions in the tournament's history. The final takes place on 13 December.",
+    "c1": "Eight of Africa's ten representatives at the FIFA Under-17 World Cup in Qatar have advanced to the Round of 32, the point at which the tournament shifts to a straight knockout format and a single defeat ends a team's campaign. Egypt, Algeria, Côte d'Ivoire, Morocco, Mali, Senegal, Uganda and Mozambique all came through their groups, leaving Tanzania and Cameroon as the continent's only early casualties.\n\nThe knockout draw has not been kind to all eight survivors. Mozambique face Brazil, five-time winners of the competition and perennial contenders at youth level. Uganda have been paired with France, while Côte d'Ivoire and Morocco face Ireland and Chile respectively. The tournament itself has expanded to 48 teams across 12 groups, with the top two from each group and the eight best third-placed sides advancing. Against that backdrop, Africa's overall record carries real weight: Nigeria have won the title five times and Ghana twice, accounting for seven of the tournament's previous editions. That history raises genuine questions about whether the continent's youth structures receive recognition proportionate to those results, particularly when senior African football is so often framed as underperforming relative to its talent pool. The final is scheduled for 13 December."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "knockout",
+      "pos": "adjective",
+      "def": "a stage where losing means you leave the competition",
+      "ex": "The team prepared carefully for their first knockout match.",
+      "forms": [
+       "knockout"
+      ]
+     },
+     {
+      "w": "advance",
+      "pos": "verb",
+      "def": "to move forward to the next stage",
+      "ex": "Three teams from the group will advance to the final round.",
+      "forms": [
+       "advanced"
+      ]
+     },
+     {
+      "w": "eliminate",
+      "pos": "verb",
+      "def": "to remove from a competition after a loss",
+      "ex": "They were eliminated after losing their second game.",
+      "forms": [
+       "eliminated"
+      ]
+     },
+     {
+      "w": "champion",
+      "pos": "noun",
+      "def": "a person or team that has won a competition",
+      "ex": "Brazil are five-time champions of this tournament.",
+      "forms": [
+       "champions"
+      ]
+     },
+     {
+      "w": "represent",
+      "pos": "verb",
+      "def": "to take part officially on behalf of a country or group",
+      "ex": "She was chosen to represent her country at the tournament.",
+      "forms": [
+       "representatives"
+      ]
+     },
+     {
+      "w": "trophy",
+      "pos": "noun",
+      "def": "a prize given to the winner of a competition",
+      "ex": "The team trained hard because they wanted to lift the trophy.",
+      "forms": [
+       "trophy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "casualty",
+      "pos": "noun",
+      "def": "someone or something lost or defeated in a contest",
+      "ex": "The two early casualties were knocked out in the group stage.",
+      "forms": [
+       "casualties"
+      ]
+     },
+     {
+      "w": "contender",
+      "pos": "noun",
+      "def": "a team or person with a real chance of winning",
+      "ex": "Brazil are always serious contenders at youth level.",
+      "forms": [
+       "contenders"
+      ]
+     },
+     {
+      "w": "perennial",
+      "pos": "adjective",
+      "def": "happening or appearing year after year",
+      "ex": "They are perennial favourites to reach the later rounds.",
+      "forms": [
+       "perennial"
+      ]
+     },
+     {
+      "w": "proportionate",
+      "pos": "adjective",
+      "def": "matching in size or importance to something else",
+      "ex": "The funding was not proportionate to the team's results.",
+      "forms": [
+       "proportionate"
+      ]
+     },
+     {
+      "w": "backdrop",
+      "pos": "noun",
+      "def": "the wider situation that surrounds an event",
+      "ex": "Against the backdrop of recent losses, this win mattered greatly.",
+      "forms": [
+       "backdrop"
+      ]
+     },
+     {
+      "w": "straight",
+      "pos": "adjective",
+      "def": "with no extra chances; direct",
+      "ex": "A straight knockout means one loss and you are out.",
+      "forms": [
+       "straight"
+      ]
+     },
+     {
+      "w": "frame",
+      "pos": "verb",
+      "def": "to present or describe something in a particular way",
+      "ex": "Success is often framed as inevitable when the talent is there.",
+      "forms": [
+       "framed"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many African teams were knocked out in the group stage?",
+     "Does your country take part in international youth sports tournaments? How important are they where you live?",
+     "Do you think youth football tournaments help young players develop, or do they put too much pressure on them too soon?"
+    ],
+    "high": [
+     "What does the article suggest about the relationship between Africa's record in youth football and how the continent is viewed in senior football?",
+     "Have you ever followed a youth sports tournament? What made it interesting or not?",
+     "Is it fair to judge a country's overall football development by how its youth teams perform in tournaments like this?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "headline": "Eight African sides set for Under-17 World Cup knockout stage",
+     "url": "http://www.africanews.com/2026/11/28/eight-african-sides-set-for-under-17-world-cup-knockout-stage/",
+     "date": "2026-11-28"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Did you play any sports when you were young?",
+     "Do you prefer watching sport live or on television?",
+     "Is football popular in your country?"
+    ],
+    "p2": {
+     "task": "Describe a sporting event you watched or took part in that you found exciting",
+     "points": [
+      "What the sport or event was",
+      "When and where it took place",
+      "Who you watched it with or competed against"
+     ],
+     "explain": "and explain why the event was memorable or important to you"
+    },
+    "p3": [
+     "Why do you think football is so popular in so many different countries?",
+     "How important is it for a country to invest in youth sports programmes?",
+     "Do you think international tournaments like a youth World Cup help young athletes develop, or do they put too much pressure on them?",
+     "Some people say that success in youth sport does not always translate into success at senior level. Why might that be, and what could sporting organisations do about it?"
+    ]
+   }
+  },
+  {
+   "id": "dolphins-friendship-nature",
+   "order": 45,
+   "place": "Perth, Australia",
+   "country": "Australia",
+   "region": "europe",
+   "lat": -31.9505,
+   "lon": 115.8605,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "29 Nov",
+   "title": {
+    "low": "Dolphins with more friends live longer, study finds",
+    "high": "Forty-year dolphin study challenges human exceptionalism"
+   },
+   "teaser": {
+    "low": "A long study shows dolphins with busy social lives live longer — just like people.",
+    "high": "Decades of tracking dolphins reveal that friendship extends life across species lines."
+   },
+   "why": "The findings force us to ask what, if anything, makes humans truly different from other animals.",
+   "exam": "To what extent should evidence from animal behaviour influence how we think about human society and ethics?",
+   "hook": {
+    "low": "Does having more friends make you healthier?",
+    "high": "Do you think the way animals behave should change how humans think about right and wrong?"
+   },
+   "text": {
+    "a2": "A new study from Australia followed about 400 dolphins for more than 40 years. It found that dolphins with more friends and bigger social groups lived longer. This is similar to what we know about humans — close friendships are good for our health.\n\nScientists also know that many behaviours once thought to be only human, such as planning for the future and feeling grief, are found in other animals too. This shows that the difference between humans and animals is smaller than many people used to think.",
+    "b1": "A study in Australia tracked around 400 dolphins for over 40 years and found that dolphins with more active social lives lived longer. This mirrors findings about humans, where close friendships are linked to better health and a longer life. The World Health Organization has even recommended friendship as important for global health.\n\nThe research adds to a growing body of evidence that behaviours once thought to be uniquely human — such as complex planning, mourning, and helping others — are common in many animal species. Scientists say the gap between humans and other animals is getting smaller. This challenges us to think more carefully about what it really means to be human.",
+    "b2": "A study from Australia followed around 400 dolphins for more than 40 years. It found that dolphins with larger social groups and more active friendships lived longer. The pattern closely mirrors what researchers have found in humans, where strong social connections are linked to better health and a longer life.\n\nThe study is part of a broader shift in scientific thinking. Behaviours once considered uniquely human — planning, mourning, using tools, and acting generously toward others — have now been recorded across a wide range of animal species. One dolphin researcher noted that the gap between humans and other species is \"diminishing almost by the year.\"\n\nThis matters beyond science. If animals have social and emotional lives, it changes our responsibilities toward them. Even brief human contact in the wild can disrupt the feeding and social behaviour of some dolphin species. Understanding how friendship and social bonds affect animal health can help shape better conservation policy before more natural habitats are lost.",
+    "c1": "A study from Australia tracked roughly 400 dolphins over more than 40 years, finding that those with larger friendship groups and more active social lives lived longer. The finding is striking not because it is entirely surprising, but because it deepens a pattern seen across the animal kingdom: strong social bonds appear to support longer, healthier lives in ways that are not unique to humans.\n\nThe study sits within a wider and significant shift in scientific thinking. Behaviours once held up as proof of human uniqueness — complex planning, mourning the dead, using tools, acting with individual generosity — are now documented in hundreds of species. A researcher involved in dolphin studies noted that the distinction between humans and other animals is narrowing year by year.\n\nThere are real risks in drawing the wrong lessons. The \"appeal to nature fallacy\" is the error of assuming that whatever occurs in nature must therefore be good or right. That logic has been used to justify harm, and it should be resisted. But the fallacy cuts both ways: the fact that a behaviour appears in nature neither condemns nor endorses it. What this research genuinely offers is a check on human arrogance. It also carries a practical obligation — if social life is essential to animal wellbeing, then conservation policy must account for more than food and habitat. It must protect the conditions in which animals can live as the social beings they are."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "social",
+      "pos": "adjective",
+      "def": "relating to spending time with other people or animals",
+      "ex": "Dolphins are social animals that live in groups.",
+      "forms": [
+       "social"
+      ]
+     },
+     {
+      "w": "friendship",
+      "pos": "noun",
+      "def": "the state of being close to and caring about someone",
+      "ex": "She values her friendship with her neighbour.",
+      "forms": [
+       "friendship",
+       "friendships"
+      ]
+     },
+     {
+      "w": "study",
+      "pos": "noun",
+      "def": "a piece of research that looks carefully at something",
+      "ex": "A new study followed 400 dolphins for 40 years.",
+      "forms": [
+       "study"
+      ]
+     },
+     {
+      "w": "grief",
+      "pos": "noun",
+      "def": "deep sadness, especially after losing someone",
+      "ex": "The dolphin showed signs of grief after the death of its calf.",
+      "forms": [
+       "grief"
+      ]
+     },
+     {
+      "w": "behaviour",
+      "pos": "noun",
+      "def": "the way a person or animal acts",
+      "ex": "Scientists studied the behaviour of wild dolphins.",
+      "forms": [
+       "behaviour",
+       "behaviours"
+      ]
+     },
+     {
+      "w": "unique",
+      "pos": "adjective",
+      "def": "belonging to only one person, place, or thing; like nothing else",
+      "ex": "Scientists once thought language was unique to humans.",
+      "forms": [
+       "uniquely"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "exceptionalism",
+      "pos": "noun",
+      "def": "the belief that one person, group, or species is fundamentally different and superior to all others",
+      "ex": "The study questions the idea of human exceptionalism.",
+      "forms": [
+       "exceptionalism"
+      ]
+     },
+     {
+      "w": "mounting",
+      "pos": "adjective",
+      "def": "growing steadily in amount or strength",
+      "ex": "There is mounting evidence that animals feel pain.",
+      "forms": [
+       "mounting"
+      ]
+     },
+     {
+      "w": "altruism",
+      "pos": "noun",
+      "def": "the practice of helping others without expecting anything in return",
+      "ex": "Altruism was once thought to be a purely human trait.",
+      "forms": [
+       "altruism"
+      ]
+     },
+     {
+      "w": "fallacy",
+      "pos": "noun",
+      "def": "a mistaken belief based on faulty reasoning",
+      "ex": "Assuming natural means good is a classic fallacy.",
+      "forms": [
+       "fallacy"
+      ]
+     },
+     {
+      "w": "exceptionalism",
+      "pos": "noun",
+      "def": "the belief that one person, group, or species is fundamentally different and superior to all others",
+      "ex": "The study questions the idea of human exceptionalism.",
+      "forms": [
+       "exceptionalism"
+      ]
+     },
+     {
+      "w": "disruption",
+      "pos": "noun",
+      "def": "a situation in which something is prevented from continuing normally",
+      "ex": "Habitat disruption threatens dolphin populations worldwide.",
+      "forms": [
+       "disrupt",
+       "disrupting"
+      ]
+     },
+     {
+      "w": "conservation",
+      "pos": "noun",
+      "def": "the protection of the natural world and wild animals",
+      "ex": "Better conservation policy could protect dolphin habitats.",
+      "forms": [
+       "conservation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the Australian study find about dolphins with more friends?",
+     "In your country, do people talk about friendship as something important for health?",
+     "Do you think animals feel emotions in the same way humans do?"
+    ],
+    "high": [
+     "The article says the gap between humans and animals is \"diminishing almost by the year\" — what might this mean for how we treat animals in the future?",
+     "Has learning something surprising about animals ever changed the way you thought about yourself or other people?",
+     "Should animal behaviour ever be used as evidence in debates about what is natural or normal for humans? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+     "date": "2026-11-29"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you have a pet or have you ever had one?",
+     "Have you ever seen wild animals in their natural environment?",
+     "Do you think animals should be kept in zoos?"
+    ],
+    "p2": {
+     "task": "Describe an experience you had with an animal that you found interesting or moving",
+     "points": [
+      "What kind of animal it was and where you encountered it",
+      "When this experience happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain what the experience made you think or feel about animals"
+    },
+    "p3": [
+     "Why do you think many people feel a strong connection to animals?",
+     "How do you think humans should behave when they are in environments where wild animals live?",
+     "Research shows that social relationships help both humans and animals live longer and healthier lives. What does this suggest about the way we should treat animals?",
+     "Some scientists argue that because animals are more intelligent and emotionally complex than we once believed, our laws should give them much stronger protections. How far do you agree, and what challenges might this create?"
+    ]
+   }
+  },
+  {
+   "id": "finland-italy-womens-football",
+   "order": 46,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Finland and Italy play to reach the Women's World Cup",
+    "high": "Finland's perfect qualifying run meets Italy's unbeaten resilience"
+   },
+   "teaser": {
+    "low": "Finland have won all five of their qualifying games. Italy have not lost one.",
+    "high": "Finland arrive with a flawless five-win record; Italy are unbeaten but have drawn three times."
+   },
+   "why": "Whether an unbeaten record built on draws is as impressive as one built entirely on wins.",
+   "exam": "How important is women's football in your country, and what would it take to make it more popular?",
+   "hook": {
+    "low": "Would you watch women's football, or is it not on your radar?",
+    "high": "Do you think women's sport gets the attention and investment it deserves in your country?"
+   },
+   "text": {
+    "a2": "Finland and Italy are playing a qualifying match for the Women's World Cup. Finland have won all five of their last games. They scored 14 goals and only let in three. Italy have played five games too. They won two and drew three. They have not lost.\n\nThe last time these two teams met was in July 2024. Italy won 4-0. Before that, Finland won 2-1 in April 2024. Italy have generally done better in recent years. They have scored seven goals against Finland and let in only three.",
+    "b1": "Finland and Italy are facing each other in UEFA Women's World Cup qualifying. Finland have been outstanding recently, winning all five of their last qualifying matches. They beat Serbia twice, including 3-1 away from home, and also beat Portugal and Slovakia. In total they have scored 14 goals and conceded just three.\n\nItaly's record is different but still strong. They have two wins and three draws from their five games, with no defeats. They beat Serbia 3-0 and drew 1-1 with Belarus. Italy have kept three clean sheets. The last meeting between these two sides was in July 2024, when Italy won 4-0. Overall, Italy lead the head-to-head record with more wins and more goals scored.",
+    "b2": "Finland arrive in strong form ahead of this UEFA Women's World Cup qualifying match. They have a perfect record over their last five games, winning every one. Their victories include two against Serbia and wins over Portugal and Slovakia. Finland have scored 14 goals, conceded three, and kept two clean sheets. It is a campaign built on consistent, attacking football.\n\nItaly's recent form tells a slightly different story. They are also unbeaten in their last five matches, but three of those ended in draws, including a 2-2 result against Sweden and a goalless game against Denmark. They have beaten Serbia 3-0 and lost to no one. In head-to-head history, Italy hold the stronger record. Their biggest win came in July 2024, when they beat Finland 4-0. Finland's only recent victory over Italy was a 2-1 result in April 2024. Italy lead the overall goal tally between the two sides, seven to three.",
+    "c1": "Finland head into this UEFA Women's World Cup qualifier with as convincing a run of form as any team in the competition. Five qualifying games, five wins, 14 goals scored and only three conceded — a record that reflects not just results but a commanding style. Their wins over Serbia, home and away, along with victories against Portugal and Slovakia, suggest a team that has dealt comfortably with every challenge put in front of them.\n\nItaly's record demands equal respect, though it invites a different reading. Unbeaten across five matches, they have mixed dominant performances — a 3-0 win over Serbia, a 2-0 away win in Belarus — with three draws against Sweden, Denmark, and Belarus. Those draws are not necessarily signs of weakness; Sweden and Denmark are serious opponents. Still, Italy have scored eight goals to Finland's fourteen, and the gap in attacking output is real. Head-to-head, Italy hold the stronger record. Their 4-0 win over Finland in July 2024 is the most recent meeting, and they lead the all-time goal tally between the two sides seven to three. Finland's solitary win in that run, 2-1 in April 2024, shows they are capable of causing problems. This is a match between an in-form team chasing momentum and a more experienced side that knows how to stay in games."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "qualify",
+      "pos": "verb",
+      "def": "to earn the right to enter a competition",
+      "ex": "Both teams are trying to qualify for the World Cup",
+      "forms": [
+       "qualifying",
+       "qualifiers"
+      ]
+     },
+     {
+      "w": "record",
+      "pos": "noun",
+      "def": "the results a team has had over a period of time",
+      "ex": "Finland have a perfect record in qualifying",
+      "forms": [
+       "record"
+      ]
+     },
+     {
+      "w": "concede",
+      "pos": "verb",
+      "def": "to let the other team score",
+      "ex": "Finland conceded only three goals in five games",
+      "forms": [
+       "conceded"
+      ]
+     },
+     {
+      "w": "draw",
+      "pos": "noun",
+      "def": "a game that ends with the same score for both teams",
+      "ex": "Italy drew 2-2 with Sweden",
+      "forms": [
+       "draw",
+       "draws",
+       "drew"
+      ]
+     },
+     {
+      "w": "clean sheet",
+      "pos": "noun",
+      "def": "a game in which a team does not let the other team score",
+      "ex": "Italy kept three clean sheets",
+      "forms": [
+       "clean sheets"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "a series of games played to reach a goal",
+      "ex": "It has been a strong qualifying campaign for Finland",
+      "forms": [
+       "campaign"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "resilience",
+      "pos": "noun",
+      "def": "the ability to stay strong when things are difficult",
+      "ex": "Italy showed resilience by staying unbeaten despite several tough draws",
+      "forms": [
+       "resilience"
+      ]
+     },
+     {
+      "w": "commanding",
+      "pos": "adjective",
+      "def": "done in a way that shows clear control and strength",
+      "ex": "Finland played in a commanding style throughout qualifying",
+      "forms": [
+       "commanding"
+      ]
+     },
+     {
+      "w": "output",
+      "pos": "noun",
+      "def": "the amount produced, here: the number of goals scored",
+      "ex": "There is a real gap in attacking output between the two teams",
+      "forms": [
+       "output"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "the energy and confidence that builds when things are going well",
+      "ex": "Finland are chasing momentum after five straight wins",
+      "forms": [
+       "momentum"
+      ]
+     },
+     {
+      "w": "head-to-head",
+      "pos": "adjective",
+      "def": "referring to the direct record between two specific teams",
+      "ex": "Italy hold the stronger head-to-head record",
+      "forms": [
+       "head-to-head"
+      ]
+     },
+     {
+      "w": "comfortably",
+      "pos": "adverb",
+      "def": "without difficulty or struggle",
+      "ex": "Finland dealt comfortably with every team they faced",
+      "forms": [
+       "comfortably"
+      ]
+     },
+     {
+      "w": "dominant",
+      "pos": "adjective",
+      "def": "clearly stronger and more in control",
+      "ex": "Italy produced some dominant performances in their wins",
+      "forms": [
+       "dominant"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many games have Finland won in qualifying?",
+     "Is women's football popular in your country? Do many people watch it?",
+     "Do you think a team that wins every game is more impressive than one that never loses but sometimes draws?"
+    ],
+    "high": [
+     "What does Italy's mix of wins and draws suggest about their style of play compared to Finland's?",
+     "Has your country ever qualified for a major football tournament? How did people react?",
+     "Is an unbeaten record built partly on draws as valuable as one built entirely on wins? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Goal",
+     "headline": "Watch Finland vs Italy live today: TV channel and live stream",
+     "url": "https://www.goal.com/en/news/watch-finland-vs-italy-live-today-tv-channel-and-live-stream/bltacfd3874f63050f4",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing sport?",
+     "Did you do any sport when you were at school?",
+     "Is there a sport you would like to try one day?"
+    ],
+    "p2": {
+     "task": "Describe a time when you watched or took part in a competitive match or game",
+     "points": [
+      "what sport or game it was",
+      "when and where it took place",
+      "who was involved or who you were with"
+     ],
+     "explain": "and explain how you felt about the result"
+    },
+    "p3": [
+     "Why do you think so many people enjoy watching live sport?",
+     "Do you think women's sport gets enough attention in your country? Why or why not?",
+     "Some people say winning is the only thing that matters in sport. Do you agree?",
+     "How far do you think national sporting success can affect how people in a country feel about themselves?"
+    ]
+   }
+  },
+  {
+   "id": "va-federal-officials-demand-background-check-audit",
+   "order": 47,
+   "place": "Charlottesville, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.0293,
+   "lon": -78.4767,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "24 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "US government investigates Virginia school district after safety check failure",
+    "high": "Federal enforcement action targets Virginia district over screening failures and abuse charges"
+   },
+   "teaser": {
+    "low": "A Virginia school district closed all its schools after hundreds of staff missed a required safety check.",
+    "high": "A background check error has exposed a wider pattern of alleged abuse, drawing federal intervention."
+   },
+   "why": "Whether the federal government acted appropriately — or whether local school officials should have caught this first.",
+   "exam": "To what extent should central government authorities be able to override local school administrations when child safety failures are discovered?",
+   "hook": {
+    "low": "Should schools close if they cannot prove their staff are safe?",
+    "high": "When a school system fails to protect children, who bears the greater responsibility — local leaders or national government?"
+   },
+   "text": {
+    "a2": "A school district in Virginia, USA, closed all its schools because hundreds of staff had not passed a required background check. The check looks for any history of child abuse or neglect. The schools hoped to reopen the following week after completing the checks.\n\nThe US Department of Education then announced it was investigating the district. Officials said some employees were already facing charges, including sexual assault and possession of child pornography. The government said it would hold back federal funding from the district until it dealt with the problem.",
+    "b1": "A school district in Albemarle County, Virginia, closed all its schools after an administrative error meant that over 500 staff had not completed a mandatory child abuse and neglect background check. The district worked quickly to process the missing applications, and officials hoped classes could restart by the end of the month.\n\nThe US Department of Education went further, announcing a civil rights investigation into the district. Federal officials stated that several employees were already facing charges for sexual misconduct involving students, including sexual assault and possession of child pornography. As a result, the government placed the Virginia Department of Education on a \"high-risk\" list and moved to block federal funding from reaching the district.",
+    "b2": "All schools in Albemarle County, Virginia, closed after an administrative error left more than 500 employees without a completed child abuse and neglect screening. The district scrambled to process the missing checks and hoped to resume classes within a week. By Monday morning, 519 applications had been cleared, with five still pending.\n\nThe US Department of Education responded with a formal enforcement action. Officials stated that the screening failure was not the only problem: several employees were already under investigation or facing charges for sexual misconduct involving students, including sexual assault and possession of child pornography. The federal government placed the Virginia Department of Education on a \"high-risk\" status, directed that federal funding be withheld from the district, and moved to permanently bar at least five former employees from working in federally funded roles. The Secretary of Education described the situation as an \"unfathomable failure\" of the district and state leaders.",
+    "c1": "The closure of every school in Albemarle County, Virginia, began as an administrative failure: a procedural error had left more than 500 employees without a completed background check for child abuse and neglect. The district moved rapidly to clear the backlog, processing 519 applications within days and targeting a return to class by the end of November.\n\nThe federal response, however, framed the screening failure as a symptom of something far more serious. The US Department of Education announced a civil rights investigation, citing evidence that multiple employees were already facing charges for offences including sexual assault, possession of child pornography, and failure to report known abuse. Federal authorities placed the entire Virginia Department of Education on a \"high-risk\" designation, directed that federal funding to the district be withheld, and initiated proceedings to permanently debar at least five former employees from any federally funded role. The Secretary of Education stated that no parent should have reason to believe a school was protecting abusers rather than children. The case raises difficult questions about how such a pattern of alleged misconduct went undetected under existing oversight arrangements, and whether the procedural error that triggered the closures would ever have led to the deeper investigation without outside pressure."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "background check",
+      "pos": "noun phrase",
+      "def": "a search of records to find out if someone has done something wrong in the past",
+      "ex": "All teachers must pass a background check before starting work.",
+      "forms": [
+       "background check",
+       "background checks"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "an area that has its own local government or administration",
+      "ex": "The school district covers several towns.",
+      "forms": [
+       "district"
+      ]
+     },
+     {
+      "w": "mandatory",
+      "pos": "adjective",
+      "def": "required by a rule or law; not optional",
+      "ex": "Wearing a seatbelt is mandatory in most countries.",
+      "forms": [
+       "mandatory"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process of finding out the facts about something",
+      "ex": "Police launched an investigation into the missing money.",
+      "forms": [
+       "investigation"
+      ]
+     },
+     {
+      "w": "charges",
+      "pos": "noun",
+      "def": "official accusations that someone has broken the law",
+      "ex": "He denied all the charges against him.",
+      "forms": [
+       "charges",
+       "charge"
+      ]
+     },
+     {
+      "w": "funding",
+      "pos": "noun",
+      "def": "money given by a government or organisation to pay for something",
+      "ex": "The school lost its government funding.",
+      "forms": [
+       "funding"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "enforcement action",
+      "pos": "noun phrase",
+      "def": "official steps taken by an authority to make sure rules are obeyed or punished",
+      "ex": "The regulator took enforcement action against the bank after it broke the rules.",
+      "forms": [
+       "enforcement action"
+      ]
+     },
+     {
+      "w": "debarment",
+      "pos": "noun",
+      "def": "an official decision that stops someone from taking part in something, usually permanently",
+      "ex": "His debarment meant he could never work in education again.",
+      "forms": [
+       "debarment",
+       "permanent debarment"
+      ]
+     },
+     {
+      "w": "misconduct",
+      "pos": "noun",
+      "def": "behaviour by a professional that breaks the rules of their role",
+      "ex": "The doctor was dismissed for gross misconduct.",
+      "forms": [
+       "sexual misconduct"
+      ]
+     },
+     {
+      "w": "designation",
+      "pos": "noun",
+      "def": "an official label or status given to something by an authority",
+      "ex": "The area received a high-risk designation after the flood.",
+      "forms": [
+       "designation",
+       "\"high-risk\" status"
+      ]
+     },
+     {
+      "w": "withhold",
+      "pos": "verb",
+      "def": "to refuse to give something that is expected or owed",
+      "ex": "The government threatened to withhold funding until the problem was fixed.",
+      "forms": [
+       "withheld",
+       "withhold"
+      ]
+     },
+     {
+      "w": "civil rights",
+      "pos": "noun phrase",
+      "def": "the legal rights that every person in a country is entitled to, especially fair treatment",
+      "ex": "The organisation campaigned for civil rights for all citizens.",
+      "forms": [
+       "civil rights"
+      ]
+     },
+     {
+      "w": "backlog",
+      "pos": "noun",
+      "def": "a build-up of work or tasks that have not yet been dealt with",
+      "ex": "The office had a backlog of thousands of unprocessed applications.",
+      "forms": [
+       "backlog"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the schools in Albemarle County close?",
+     "Do schools in your country carry out background checks on teachers? Do you know how they work?",
+     "Do you think closing all the schools was the right decision, or were there other ways to handle the problem?"
+    ],
+    "high": [
+     "What does the federal government's response suggest about how much it trusted the state and local authorities to deal with the situation themselves?",
+     "Have you ever been in a situation where a simple procedural failure turned out to be a sign of a bigger problem?",
+     "Do you think withholding funding is an effective way to force a school district to improve, or could it make things worse for the students?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Fox7austin",
+     "headline": "US Department of Education investigating Virginia school district over sexual misconduct claims",
+     "url": "https://www.fox7austin.com/news/us-department-education-investigating-virginia-school-district-over-sexual-misconduct-claims",
+     "date": "2026-11-24"
+    }
+   ],
+   "ielts": {
+    "topic": "Education",
+    "p1": [
+     "Did you enjoy school when you were a child?",
+     "What qualities do you think make a good teacher?",
+     "How important is safety at school to you or your family?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt safe or unsafe in a place that was supposed to protect you",
+     "points": [
+      "what the place was and why you were there",
+      "when this happened and how old you were",
+      "who was responsible for your safety there"
+     ],
+     "explain": "and explain how the experience affected your trust in that place or organisation"
+    },
+    "p3": [
+     "How can schools make sure the adults who work with children are trustworthy?",
+     "Who do you think is more responsible for child safety in schools — the government or the school itself?",
+     "Some people say that when institutions fail to protect children, the punishment for those in charge should be very severe. Do you agree?",
+     "To what extent do you think public trust in schools and education systems has changed in recent years, and what might be driving that change?"
+    ]
+   }
+  },
+  {
+   "id": "gov-spanberger-housing-plan-2027",
+   "order": 48,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "23 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia's governor decorates with local Christmas trees",
+    "high": "Spanberger promotes state's Christmas tree industry at the Executive Mansion"
+   },
+   "teaser": {
+    "low": "The governor used trees grown in Virginia to decorate her official home.",
+    "high": "A seasonal tradition becomes a push for rural agriculture and local spending."
+   },
+   "why": "Whether politicians should use their public platform to promote local industries — and whether buying local really helps ordinary farmers.",
+   "exam": "To what extent should governments actively promote locally produced goods, and what are the limits of that role?",
+   "hook": {
+    "low": "Do you usually buy local products, or do you go for the cheapest?",
+    "high": "How much does where a product comes from influence your decision to buy it?"
+   },
+   "text": {
+    "a2": "Virginia's governor, Abigail Spanberger, put Christmas trees and wreaths from Virginia farms in her official home this December. Two farms won competitions and delivered the trees. The governor said she was happy to support local growers.\n\nVirginia sells about $22 million worth of cut Christmas trees every year. The state has more than 9,000 acres of Christmas tree farms. Officials said buying a local tree is a good way to help farmers and the rural economy.",
+    "b1": "Virginia Governor Abigail Spanberger decorated her official home this December with Christmas trees and wreaths grown by two Virginia farms. The farms won competitions run by the Virginia Christmas Tree Growers Association and delivered the winning trees in person. Spanberger said the trees would be a highlight of the mansion's holiday decoration.\n\nOfficials used the occasion to encourage Virginians to buy locally grown trees. Virginia sells around $22 million in cut trees each year, ranking sixth in the country. Christmas tree farming supports rural jobs, brings in agricultural income, and attracts visitors to farms during the holiday season.",
+    "b2": "Virginia Governor Abigail Spanberger used her official residence this December as a platform to promote the state's Christmas tree industry. Trees and wreaths from two award-winning Virginia farms — one in Grayson County and one in Virginia Beach — were delivered to the Executive Mansion and used as the centrepiece of its holiday decoration. The governor praised the growers publicly and encouraged residents across the state to buy local.\n\nThe push was not purely ceremonial. Virginia's Christmas tree farms cover more than 9,000 acres and generated around $22 million in sales in 2024, placing the state sixth nationally. Officials argued that buying a real, locally grown tree supports not only individual farmers but also rural employment and what they called \"agritourism\" — families visiting farms as a seasonal outing. Many farms sell additional products such as wreaths and garlands, and offer seasonal experiences to draw visitors.",
+    "c1": "Virginia Governor Abigail Spanberger turned a routine seasonal decoration into a deliberate piece of agricultural promotion this December. Two farms whose trees and wreaths won state competitions delivered their prizes to the Executive Mansion, where they became the focal point of the official holiday display. By welcoming the growers publicly and speaking directly about rural economic benefit, Spanberger framed a domestic tradition as a matter of state interest.\n\nThe underlying case is straightforward in economic terms: Virginia's Christmas tree farms occupy more than 9,000 acres and brought in roughly $22 million in 2024, ranking the state sixth nationally by sales. Officials pointed to seasonal employment, agricultural revenue, and farm tourism as reasons to prefer a locally grown tree over cheaper alternatives. What the occasion leaves open is a harder question — whether symbolic gestures of this kind translate into real consumer behaviour, or whether they serve mainly to associate a governor's name with warmth and community at a convenient time of year. The line between genuine policy advocacy and seasonal goodwill can be difficult to draw, and not everyone agrees that public resources should be used to favour one sector of an industry over another."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "grower",
+      "pos": "noun",
+      "def": "a person or business that grows plants or crops to sell",
+      "ex": "The growers delivered their trees to the governor's house.",
+      "forms": [
+       "growers"
+      ]
+     },
+     {
+      "w": "wreath",
+      "pos": "noun",
+      "def": "a ring of leaves or plants used as decoration, especially at Christmas",
+      "ex": "She hung a wreath on the front door.",
+      "forms": [
+       "wreaths"
+      ]
+     },
+     {
+      "w": "official",
+      "pos": "adjective",
+      "def": "connected to a person's formal job or position",
+      "ex": "The governor's official home is called the Executive Mansion.",
+      "forms": [
+       "official"
+      ]
+     },
+     {
+      "w": "rural",
+      "pos": "adjective",
+      "def": "relating to the countryside, not towns or cities",
+      "ex": "The farms are in rural parts of the state.",
+      "forms": [
+       "rural"
+      ]
+     },
+     {
+      "w": "economy",
+      "pos": "noun",
+      "def": "the system of money, work, and trade in a place",
+      "ex": "Christmas tree farming helps the local economy.",
+      "forms": [
+       "economy"
+      ]
+     },
+     {
+      "w": "seasonal",
+      "pos": "adjective",
+      "def": "happening only at a particular time of year",
+      "ex": "The farms offer seasonal jobs in December.",
+      "forms": [
+       "seasonal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "ceremonial",
+      "pos": "adjective",
+      "def": "done as part of a formal event rather than for practical reasons",
+      "ex": "The visit was largely ceremonial, though officials used it to send a message.",
+      "forms": [
+       "ceremonial"
+      ]
+     },
+     {
+      "w": "agritourism",
+      "pos": "noun",
+      "def": "tourism based on visiting working farms as an experience",
+      "ex": "The farms use agritourism to attract families at Christmas.",
+      "forms": [
+       "agritourism"
+      ]
+     },
+     {
+      "w": "centrepiece",
+      "pos": "noun",
+      "def": "the most important or noticeable part of something",
+      "ex": "The tree was the centrepiece of the mansion's decoration.",
+      "forms": [
+       "centrepiece"
+      ]
+     },
+     {
+      "w": "focal point",
+      "pos": "noun",
+      "def": "the thing that most people's attention is drawn to",
+      "ex": "The award-winning tree became the focal point of the display.",
+      "forms": [
+       "focal point"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a position that gives someone the chance to express views publicly",
+      "ex": "The governor used the occasion as a platform for agricultural promotion.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "sector",
+      "pos": "noun",
+      "def": "a distinct part of an economy or area of activity",
+      "ex": "Officials were promoting one sector of the farming industry.",
+      "forms": [
+       "sector"
+      ]
+     },
+     {
+      "w": "translate into",
+      "pos": "verb phrase",
+      "def": "to produce a real, practical result from something abstract",
+      "ex": "It is unclear whether symbolic gestures translate into actual sales.",
+      "forms": [
+       "translate into"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which two farms delivered trees to the governor's home?",
+     "Do politicians in your country ever promote local products like this? How?",
+     "Do you think it matters whether a Christmas tree — or any decoration — is locally grown?"
+    ],
+    "high": [
+     "Why do you think the governor chose to make this occasion public rather than simply decorating the mansion quietly?",
+     "Is there a tradition in your country of buying local goods at a particular time of year? Do people actually follow it?",
+     "Do gestures like this change what people buy, or are they mainly good publicity for the politician involved?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Wdbj7",
+     "headline": "Governor welcomes Virginia Christmas trees and wreaths to Executive Mansion",
+     "url": "https://www.wdbj7.com/2026/11/23/governor-welcomes-virginia-christmas-trees-wreaths-executive-mansion/",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you prefer to buy local products or imported ones when you go shopping?",
+     "Have you ever visited a farm or a market where food or plants are grown locally?",
+     "Do you think people in your country care about where the things they buy come from?"
+    ],
+    "p2": {
+     "task": "Describe a time when you bought something that was made or grown locally",
+     "points": [
+      "what the product was",
+      "when and where you bought it",
+      "who you were with"
+     ],
+     "explain": "and explain why buying it locally felt important or special to you"
+    },
+    "p3": [
+     "Why do you think some governments encourage people to buy products from their own country or region?",
+     "Do you think ordinary people can really make a difference to local businesses by choosing to shop locally?",
+     "Some people say that local products are often more expensive and that poorer families simply cannot afford to buy them. Do you agree?",
+     "To what extent should governments use public money and official platforms to advertise private industries, even when those industries create jobs?"
+    ]
+   }
+  },
+  {
+   "id": "virginia-election-results-2026-warner",
+   "order": 49,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "4 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Mark Warner wins a fourth term in the US Senate",
+    "high": "Warner secures fourth Senate term in Virginia midterm vote"
+   },
+   "teaser": {
+    "low": "A Democrat has won his Senate seat again in Virginia.",
+    "high": "Virginia returns its long-serving senator for a fourth consecutive term."
+   },
+   "why": "Whether one politician holding a seat for decades is a sign of trust or a problem for democracy.",
+   "exam": "To what extent does political experience benefit voters, and when does it become an obstacle to fresh leadership?",
+   "hook": {
+    "low": "Should a politician be allowed to stay in the same job forever?",
+    "high": "At what point does a long-serving politician become too comfortable to truly represent their voters?"
+   },
+   "text": {
+    "a2": "Mark Warner is a Democrat. He won a Senate election in Virginia, USA. His opponent was Bert Mizusawa. This was Warner's fourth time winning this seat.\n\nThe US held midterm elections in 2026. Many seats in the House of Representatives were also decided on the same night. Results in some races took time to confirm.",
+    "b1": "Mark Warner, a Democrat, has won a Senate election in Virginia for the fourth time. He defeated his Republican opponent, Bert Mizusawa, to keep his seat in the US Senate. The result was part of the wider 2026 US midterm elections.\n\nAcross Virginia, candidates also competed for seats in the House of Representatives. As with many races across the country, some results were not confirmed immediately on election night. Final counts in close contests can take days to complete.",
+    "b2": "Democrat Mark Warner has won a fourth term representing Virginia in the US Senate, defeating Republican challenger Bert Mizusawa. The result came as part of the 2026 US midterm elections, in which voters across the country chose senators and members of the House of Representatives.\n\nWarner has now held his Senate seat for many years, making him one of Virginia's longest-serving senators. Beyond the Senate race, Virginia's House candidates also faced competitive contests on the same night. Officials and analysts noted that final results in some races would not be available immediately, as counting close votes carefully takes time, even after polls close.",
+    "c1": "Democrat Mark Warner has won a fourth Senate term in Virginia, defeating Republican Bert Mizusawa in the 2026 US midterm elections. The result cements Warner's position as one of the state's most enduring political figures, having first won the seat at the start of the century.\n\nThe broader midterm picture in Virginia included competitive House races, the outcomes of which were still being counted after election night closed. This delay is not unusual in American elections: tight margins require careful certification, and the final map of Congress can remain uncertain for days. Warner's comfortable return to the Senate contrasts with the uncertainty elsewhere on the ballot, raising the question of whether his long incumbency reflects genuine voter confidence or simply the difficulty challengers face when running against a well-funded, well-known opponent. For observers of US democracy, the tension between stability and renewal remains a live debate."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "senator",
+      "pos": "noun",
+      "def": "a member of a country's upper law-making chamber",
+      "ex": "She was elected as a senator for her state.",
+      "forms": [
+       "Senate",
+       "Senator"
+      ]
+     },
+     {
+      "w": "defeat",
+      "pos": "verb",
+      "def": "to win against someone in a competition or election",
+      "ex": "He defeated his opponent by a large margin.",
+      "forms": [
+       "defeated",
+       "defeats"
+      ]
+     },
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "a vote to choose a person for an official position",
+      "ex": "The election took place on a Tuesday.",
+      "forms": [
+       "election",
+       "elections"
+      ]
+     },
+     {
+      "w": "term",
+      "pos": "noun",
+      "def": "a fixed period of time in an official job",
+      "ex": "The president is limited to two terms.",
+      "forms": [
+       "term",
+       "fourth term"
+      ]
+     },
+     {
+      "w": "Democrat",
+      "pos": "noun",
+      "def": "a member or supporter of the Democratic Party in the US",
+      "ex": "She has voted Democrat all her life.",
+      "forms": [
+       "Democrat",
+       "Democrats"
+      ]
+     },
+     {
+      "w": "result",
+      "pos": "noun",
+      "def": "the final score or outcome of a contest",
+      "ex": "The result was announced late at night.",
+      "forms": [
+       "result",
+       "results"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "incumbent",
+      "pos": "noun",
+      "def": "the person who currently holds an official position",
+      "ex": "The incumbent senator was expected to win easily.",
+      "forms": [
+       "incumbent",
+       "incumbency"
+      ]
+     },
+     {
+      "w": "certification",
+      "pos": "noun",
+      "def": "the official process of confirming that a result is correct",
+      "ex": "Certification of the votes took several days.",
+      "forms": [
+       "certification",
+       "certify"
+      ]
+     },
+     {
+      "w": "challenger",
+      "pos": "noun",
+      "def": "a person who tries to take a position away from the current holder",
+      "ex": "The challenger ran a strong campaign but lost.",
+      "forms": [
+       "challenger",
+       "Mizusawa as challenger"
+      ]
+     },
+     {
+      "w": "margin",
+      "pos": "noun",
+      "def": "the difference in votes between the winner and the loser",
+      "ex": "She won by a narrow margin.",
+      "forms": [
+       "margin",
+       "margins"
+      ]
+     },
+     {
+      "w": "enduring",
+      "pos": "adjective",
+      "def": "lasting for a long time, continuing to exist",
+      "ex": "His enduring popularity surprised political analysts.",
+      "forms": [
+       "enduring"
+      ]
+     },
+     {
+      "w": "incumbency",
+      "pos": "noun",
+      "def": "the fact or period of holding an official position",
+      "ex": "Long incumbency can make a politician hard to beat.",
+      "forms": [
+       "incumbency"
+      ]
+     },
+     {
+      "w": "renewal",
+      "pos": "noun",
+      "def": "the replacement of old things or people with new ones",
+      "ex": "Voters sometimes call for renewal rather than experience.",
+      "forms": [
+       "renewal"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many times has Mark Warner now won a Senate seat in Virginia?",
+     "In your country, can politicians keep the same government job for many years? Is there a limit?",
+     "Do you think it is good for a country if the same politicians stay in power for a long time? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest about why final election results in the US sometimes take days to confirm?",
+     "In your country, how do voters typically feel about politicians who have held the same position for many years — do they tend to trust them more or less?",
+     "Do you think term limits for senators and representatives are necessary for a healthy democracy? What are the risks on both sides?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Indiatimes",
+     "headline": "Virginia Election Results 2026: Democrat Mark Warner defeats Bert Mizusawa to win a fourth Senate term-here's how Virginia's House candidates perform",
+     "url": "https://economictimes.indiatimes.com/news/international/us/virginia-election-results-2026-democrat-mark-warner-defeats-bert-mizusawa-to-win-a-fourth-senate-term-heres-how-virginias-house-candidates-perform/articleshow/135539776.cms",
+     "date": "2026-11-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think it is important for young people to be interested in politics? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you made a choice or voted for something",
+     "points": [
+      "what the choice or vote was about",
+      "when and where it happened",
+      "who else was involved"
+     ],
+     "explain": "and explain how you felt about making that decision"
+    },
+    "p3": [
+     "Why do you think some people choose the same leader or representative again and again instead of voting for someone new?",
+     "What are the advantages and disadvantages of a politician staying in the same position for a very long time?",
+     "Some people say that young people do not care about politics. Do you agree, and what could be done to change this?",
+     "How important is it for a democracy that ordinary citizens trust the way votes are counted and results are announced?"
+    ]
+   }
+  },
+  {
+   "id": "un-cyprus-talks",
+   "order": 50,
+   "place": "New York, USA",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "UN boss tries to restart Cyprus peace talks",
+    "high": "UN secretary-general convenes Cyprus talks in search of a path forward"
+   },
+   "teaser": {
+    "low": "The leader of Cyprus flew to New York to try to restart peace talks that have been stuck for years.",
+    "high": "A tripartite meeting in New York signals fresh UN pressure to revive Cyprus reunification negotiations before the secretary-general leaves office."
+   },
+   "why": "Whether UN-led diplomacy can break a deadlock that has lasted decades — and who gets to set the terms.",
+   "exam": "To what extent can international organisations like the UN bring about lasting solutions to long-running territorial disputes?",
+   "hook": {
+    "low": "Has your country ever had a conflict that was hard to solve?",
+    "high": "When a political problem lasts for decades, is outside pressure from bodies like the UN ever enough to resolve it?"
+   },
+   "text": {
+    "a2": "Cyprus has been divided for a long time. The leader of Cyprus, Nikos Christodoulides, went to New York to meet the head of the United Nations and the leader of Turkish Cypriots. They talked about how to restart peace negotiations.\n\nChristodoulides said the meeting was a positive step. He wants to create the right conditions for bigger talks in the future. The head of the UN, Antonio Guterres, is leaving his job soon. Christodoulides said the UN's rules would still guide whoever comes next.",
+    "b1": "Cyprus has been a divided island for decades. To try to move things forward, UN Secretary-General Antonio Guterres brought together the Cypriot president, Nikos Christodoulides, and the Turkish Cypriot leader, Tufan Erhurman, for a meeting in New York. Christodoulides called it \"a very positive development\".\n\nThe Cypriot president said his goal was not to reach a final agreement at this meeting, but to prepare the ground for a larger conference where real negotiations could restart. Guterres is finishing his term soon, and Christodoulides noted that a new UN chief might be in place by the time any follow-up meeting happens. He said UN Security Council resolutions would continue to form the basis for talks, whoever leads the organisation.",
+    "b2": "Cyprus has been divided between its Greek Cypriot and Turkish Cypriot communities for decades, with reunification talks repeatedly stalling. In an effort to find a way forward, UN Secretary-General Antonio Guterres convened a three-way meeting in New York with Cypriot President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhurman. Christodoulides described the meeting as a positive step.\n\nThe Cypriot president was careful to manage expectations. He said the purpose of the meeting was not to settle the dispute but to establish the conditions needed for a larger conference, at which formal negotiations could be announced. He rejected Erhurman's claim that the Turkish Cypriot side had put forward a proposal that changed the terms of the debate entirely. Christodoulides also pointed out that Guterres is nearing the end of his term, meaning a new secretary-general might be in post before substantive talks resume. He stressed that UN Security Council resolutions, which he described as binding on any future secretary-general, would remain the foundation of any process.",
+    "c1": "Cyprus has been divided since the 1970s, and efforts to reunite the island under a single state have repeatedly broken down. Against this backdrop, outgoing UN Secretary-General Antonio Guterres convened a three-way meeting in New York with Cypriot President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhurman — an initiative Christodoulides welcomed as a concrete demonstration of Guterres's commitment to the issue in the final weeks of his tenure.\n\nChristodoulides was deliberate in framing the meeting's purpose narrowly: not to negotiate a settlement, but to establish the conditions under which a broader conference could be convened and formal negotiations announced. He pushed back against Erhurman's characterisation of the Turkish Cypriot proposal as a fundamental shift in the terms of discussion, implicitly signalling that he saw no reason to depart from the existing UN framework. That framework — grounded in Security Council resolutions — matters politically as much as legally, since Christodoulides was at pains to note that it commands the support of the Council's permanent members. With Guterres leaving office and a successor yet to be confirmed, the question hanging over the meeting was whether the momentum he had built would survive the transition, or whether the Cyprus issue would once again slip down the international agenda."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "talks",
+      "pos": "noun",
+      "def": "formal meetings between people trying to reach an agreement",
+      "ex": "The two leaders held talks about the future of the island.",
+      "forms": [
+       "talks"
+      ]
+     },
+     {
+      "w": "divided",
+      "pos": "adjective",
+      "def": "separated into two or more parts that do not agree",
+      "ex": "The city was divided after years of conflict.",
+      "forms": [
+       "divided"
+      ]
+     },
+     {
+      "w": "conditions",
+      "pos": "noun",
+      "def": "things that must happen before something else can happen",
+      "ex": "They need the right conditions before they can begin.",
+      "forms": [
+       "conditions"
+      ]
+     },
+     {
+      "w": "negotiations",
+      "pos": "noun",
+      "def": "discussions where people try to reach a formal agreement",
+      "ex": "Negotiations between the two sides broke down last year.",
+      "forms": [
+       "negotiations"
+      ]
+     },
+     {
+      "w": "positive",
+      "pos": "adjective",
+      "def": "showing that something is likely to go well",
+      "ex": "She gave a positive reaction to the new plan.",
+      "forms": [
+       "positive"
+      ]
+     },
+     {
+      "w": "restart",
+      "pos": "verb",
+      "def": "to begin something again after it has stopped",
+      "ex": "The team had to restart the project from the beginning.",
+      "forms": [
+       "restart"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "convene",
+      "pos": "verb",
+      "def": "to bring people together for a formal meeting",
+      "ex": "The director convened an emergency session of the board.",
+      "forms": [
+       "convened"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period of time someone holds an official position",
+      "ex": "The president completed her tenure without scandal.",
+      "forms": [
+       "tenure"
+      ]
+     },
+     {
+      "w": "substantive",
+      "pos": "adjective",
+      "def": "dealing with real and important matters, not just procedures",
+      "ex": "The two sides finally had substantive discussions about borders.",
+      "forms": [
+       "substantive"
+      ]
+     },
+     {
+      "w": "resolution",
+      "pos": "noun",
+      "def": "an official decision made by a group such as the UN Security Council",
+      "ex": "The resolution required all parties to withdraw their forces.",
+      "forms": [
+       "resolutions"
+      ]
+     },
+     {
+      "w": "characterisation",
+      "pos": "noun",
+      "def": "the way someone describes or labels a person, event, or idea",
+      "ex": "His characterisation of the plan as a failure was rejected.",
+      "forms": [
+       "characterisation"
+      ]
+     },
+     {
+      "w": "incumbent",
+      "pos": "adjective",
+      "def": "currently holding a particular official position",
+      "ex": "The incumbent secretary-general gave his farewell speech.",
+      "forms": [
+       "(not used directly — relates to outgoing)"
+      ]
+     },
+     {
+      "w": "momentum",
+      "pos": "noun",
+      "def": "progress or energy that builds up and keeps a process moving",
+      "ex": "The peace process lost momentum after the election.",
+      "forms": [
+       "momentum"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did the leader of Cyprus go to New York?",
+     "Is your country involved in any long-running political disputes? What do people think about them?",
+     "Do you think international organisations like the UN can really help solve conflicts between countries?"
+    ],
+    "high": [
+     "What does Christodoulides's rejection of Erhurman's claim suggest about the gap between the two sides?",
+     "Have you ever seen a situation — in politics or in life — where a change of leadership caused a process to slow down or stop?",
+     "How much responsibility should an outgoing leader take for starting processes they may not be around to finish?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "UN chief seeks way forward on Cyprus talks says Christodoulides",
+     "url": "https://cyprus-mail.com/2026/12/01/un-chief-seeks-way-forward-on-cyprus-talks-says-christodoulides",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news much in your daily life?",
+     "Have you ever been interested in politics or world events?",
+     "Do you think young people in your country care about politics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you tried to solve a disagreement or argument",
+     "points": [
+      "what the disagreement was about",
+      "when it happened and who was involved",
+      "what you did to try to fix things"
+     ],
+     "explain": "and explain whether the situation was fully resolved in the end"
+    },
+    "p3": [
+     "Why do you think some disagreements between people or countries are so difficult to resolve?",
+     "How important is it to have a neutral person help when two sides cannot agree?",
+     "Do you think international organisations like the UN are effective at solving disputes between countries?",
+     "Some people say that long-running conflicts are never really solved, only managed. How far do you agree with that view?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-tourism-russia",
+   "order": 51,
+   "place": "Paphos, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 34.7757,
+   "lon": 32.4243,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus loses one billion euros a year without Russian tourists",
+    "high": "Cyprus counts the cost of vanishing Russian visitor spending"
+   },
+   "teaser": {
+    "low": "Since 2022, far fewer Russians visit Cyprus, and the island is losing a lot of money.",
+    "high": "A sharp fall in Russian tourist numbers since 2022 is costing Cyprus an estimated billion euros a year."
+   },
+   "why": "Whether a country should depend heavily on tourists from one nation — and what happens when that relationship breaks down.",
+   "exam": "To what extent should tourist destinations diversify their visitor base rather than relying on spending from one nationality?",
+   "hook": {
+    "low": "Can a place be too dependent on visitors from one country?",
+    "high": "When a country loses its biggest-spending tourists overnight, who should bear the cost?"
+   },
+   "text": {
+    "a2": "Cyprus is a Mediterranean island that many Russians visited every year. Russian tourists spent more money there than tourists from any other country.\n\nAfter 2022, the number of Russian visitors fell sharply. A representative of the Cyprus–Russia Friendship Society said the island now loses about one billion euros every year because those tourists are no longer coming.",
+    "b1": "Cyprus has long been a popular destination for Russian tourists, who were known to spend more than visitors from any other country. For many years they ranked first in terms of money left behind on the island.\n\nSince 2022, that flow of visitors dropped sharply. On 1 December, Mikhail Filaniotis, head of the Cyprus–Russia Friendship and Cultural Relations Society, said the island was losing around one billion euros a year as a result. The figure points to how heavily the Cypriot tourism industry had come to rely on a single group of visitors.",
+    "b2": "For years, Russian tourists were the highest-spending visitors to Cyprus, consistently topping the rankings for money left in the local economy. The island's tourism industry built up a significant dependence on that one source of revenue.\n\nAfter 2022, the number of Russian visitors collapsed. Speaking on 1 December, Mikhail Filaniotis, chairman of the Cyprus–Russia Friendship and Cultural Relations Society, put the annual loss at around one billion euros. The figure is an estimate, but it illustrates a broader problem: when a destination leans heavily on tourists from a single country, a sudden political or logistical disruption can cause damage that is very hard to absorb. For Cyprus, finding new visitor markets to replace that spending has become an urgent economic question.",
+    "c1": "Russian tourists were not merely popular in Cyprus — they were, by the island's own statistics, the single most valuable group of visitors, outspending all others year after year. That dependence was a source of strength while the relationship held, but it left the Cypriot tourism sector exposed to exactly the kind of shock that arrived after 2022, when the flow of Russian visitors dropped dramatically.\n\nOn 1 December, Mikhail Filaniotis, chairman of the Cyprus–Russia Friendship and Cultural Relations Society, told the Russian news agency RIA Novosti that the island was losing roughly one billion euros annually as a result. The statement came from an organisation with an obvious interest in warmer Cyprus–Russia ties, which is worth bearing in mind. Even so, the underlying economic reality is not seriously in dispute: a sharp and prolonged fall in high-spending tourists leaves a gap that is not easily filled. The episode raises a wider question about tourism strategy — whether it is prudent for any destination to allow such deep dependence on visitors from a single country, however lucrative that relationship appears in good times."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tourist",
+      "pos": "noun",
+      "def": "a person who travels to a place for pleasure",
+      "ex": "Russian tourists spent a lot of money on the island.",
+      "forms": [
+       "tourist",
+       "tourists"
+      ]
+     },
+     {
+      "w": "billion",
+      "pos": "noun",
+      "def": "the number 1,000,000,000",
+      "ex": "The country lost one billion euros.",
+      "forms": [
+       "billion"
+      ]
+     },
+     {
+      "w": "sharp",
+      "pos": "adjective",
+      "def": "sudden and large",
+      "ex": "There was a sharp fall in visitor numbers.",
+      "forms": [
+       "sharp",
+       "sharply"
+      ]
+     },
+     {
+      "w": "dependence",
+      "pos": "noun",
+      "def": "the state of needing something very much",
+      "ex": "The island had a strong dependence on one group of visitors.",
+      "forms": [
+       "dependence"
+      ]
+     },
+     {
+      "w": "rank",
+      "pos": "verb",
+      "def": "to have a position in a list ordered by size or importance",
+      "ex": "Russian tourists ranked first for money spent.",
+      "forms": [
+       "ranked"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money that a business or place receives",
+      "ex": "Tourism brought in a lot of revenue for the island.",
+      "forms": [
+       "revenue"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "outspend",
+      "pos": "verb",
+      "def": "to spend more money than others",
+      "ex": "Russian visitors outspent tourists from every other country.",
+      "forms": [
+       "outspending"
+      ]
+     },
+     {
+      "w": "exposure",
+      "pos": "noun",
+      "def": "the state of being at risk from something harmful",
+      "ex": "Heavy reliance on one market created real exposure to disruption.",
+      "forms": [
+       "exposed"
+      ]
+     },
+     {
+      "w": "prolonged",
+      "pos": "adjective",
+      "def": "lasting for a longer time than expected or wanted",
+      "ex": "A prolonged drop in visitors is hard to recover from.",
+      "forms": [
+       "prolonged"
+      ]
+     },
+     {
+      "w": "lucrative",
+      "pos": "adjective",
+      "def": "producing a large amount of money",
+      "ex": "The relationship with Russian tourists had been highly lucrative.",
+      "forms": [
+       "lucrative"
+      ]
+     },
+     {
+      "w": "prudent",
+      "pos": "adjective",
+      "def": "showing good judgement and care about the future",
+      "ex": "It may not be prudent to rely on tourists from one country.",
+      "forms": [
+       "prudent"
+      ]
+     },
+     {
+      "w": "disruption",
+      "pos": "noun",
+      "def": "something that stops a situation from continuing as normal",
+      "ex": "A political disruption can destroy a tourism market very quickly.",
+      "forms": [
+       "disruption"
+      ]
+     },
+     {
+      "w": "dependence",
+      "pos": "noun",
+      "def": "the state of relying on something or someone too heavily",
+      "ex": "The island's dependence on a single market left it vulnerable.",
+      "forms": [
+       "dependence"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How much money does Cyprus lose each year without Russian tourists?",
+     "Does your country rely heavily on tourists from one particular country?",
+     "Is it sensible for a small island to depend so much on visitors from one place?"
+    ],
+    "high": [
+     "What does the size of the estimated loss suggest about how Cyprus managed its tourism strategy before 2022?",
+     "Have you ever been somewhere that clearly depended on tourists from one country — and what did that feel like as a visitor?",
+     "Is it ever reasonable for a country to prioritise tourists from one nation, or does that always create too much risk?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Iz",
+     "headline": "Cyprus announced a loss of €1 billion annually due to a reduction in the tourist flow from the Russian Federation.",
+     "url": "https://iz.ru/en/node/2211169",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you enjoy travelling to other countries?",
+     "What kind of place do you prefer for a holiday — a beach, a city, or somewhere in the mountains?",
+     "How do you usually plan a trip before you go?"
+    ],
+    "p2": {
+     "task": "Describe a time when a trip or holiday did not go as well as you had expected.",
+     "points": [
+      "where you went and why you chose that place",
+      "when this happened and who you were with",
+      "what went wrong or disappointed you"
+     ],
+     "explain": "and explain how you felt about it afterwards and whether it changed the way you plan holidays."
+    },
+    "p3": [
+     "Why do you think some tourists prefer to visit the same country year after year?",
+     "Do you think it is important for a country to attract visitors from many different parts of the world, rather than relying on just one or two countries? Why?",
+     "Some people say tourism brings money but also causes problems for local communities. To what extent do you agree?",
+     "How far should a government be responsible for protecting its economy when a source of income — such as tourism — suddenly disappears?"
+    ]
+   }
+  },
+  {
+   "id": "poland-baltics-war",
+   "order": 52,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Poland says it will fight if Russia attacks the Baltic states",
+    "high": "Poland signals readiness to act unilaterally if Russia strikes the Baltics"
+   },
+   "teaser": {
+    "low": "Senior Polish officials say Poland would go to war even before NATO decides what to do.",
+    "high": "Warsaw says it may deploy forces ahead of any NATO decision, raising the stakes for Russia."
+   },
+   "why": "Whether one country should act alone in a military alliance — or wait for a collective decision — is a serious question with no easy answer.",
+   "exam": "To what extent should individual NATO members be free to take military action without waiting for a collective alliance decision?",
+   "hook": {
+    "low": "Should a country go to war to defend its neighbour?",
+    "high": "When, if ever, should a country act militarily without waiting for its allies to agree?"
+   },
+   "text": {
+    "a2": "Senior Polish officials say Poland will go to war if Russia attacks one of the Baltic states. They spoke to a Polish news website and did not give their names.\n\nOne possible situation is a Russian attack on a small town in a Baltic country. Poland could act immediately, before NATO decides what to do. Both officials agreed that Poland would fight to defend the Baltic states.",
+    "b1": "Two senior Polish officials have said that Poland is ready to go to war if Russia attacks one of the Baltic states — Estonia, Latvia or Lithuania. They spoke to the Polish news website Onet without giving their names.\n\nOne scenario under discussion is a limited Russian attack, such as the occupation of a small town. Poland could respond immediately, without waiting for NATO to trigger Article 5, the rule that says an attack on one member is an attack on all. Acting quickly would put pressure on NATO to respond faster. Both officials confirmed that Poland would defend the Baltic states, though one noted that Poland's rapid-response forces are small and would need to be used carefully.",
+    "b2": "Two senior Polish officials have told the news website Onet that Poland is prepared to go to war if Russia attacks one of the Baltic states. The officials spoke anonymously. The same subject is under serious discussion in Warsaw and in other NATO capitals.\n\nOne scenario being examined is a limited Russian military move — for example, the seizure of a small town. In that case, Poland would face a choice: wait for NATO to invoke Article 5, the collective defence clause, or act straight away. A fast Polish response, the first official argued, would force NATO's hand and make clear to Russia that continued aggression would mean war with the entire alliance. The second official was more cautious, pointing out that Poland's quick-reaction forces are limited and that any deployment must not leave Poland's own borders exposed. Both officials agreed, however, that Poland would fight. This position echoes remarks made in September by Poland's Defence Minister, who said he would personally call for Article 5 to be invoked if the Baltics were attacked.",
+    "c1": "Two senior Polish officials, speaking anonymously to the news website Onet, have stated that Poland would go to war to defend the Baltic states if Russia attacked them — and might do so without waiting for a formal NATO decision. The same question is under active discussion across multiple NATO capitals.\n\nThe scenario most frequently considered is a limited Russian provocation: the occupation of a small Baltic town, designed to test the alliance's resolve without triggering an overwhelming response. Poland, the officials indicated, would not simply wait for the deliberate machinery of NATO's Article 5 to move. A rapid Polish deployment would apply immediate pressure on alliance partners to act and would eliminate any ambiguity in Moscow about the consequences of staying. The officials differed on method: one implied a broader military commitment; the other stressed that Poland's quick-reaction forces are modest, meaning any assistance would more likely take the form of special forces rather than armoured units, so as not to strip Poland's own defences. Despite that disagreement, both were clear that war would follow any Russian attack on a Baltic state. The position reinforces a statement made in September by Poland's Defence Minister, who said he would formally propose that Poland be the first to invoke Article 5 and come to the Baltics' aid — with, as he put it, \"all the consequences that entails.\""
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "verb",
+      "def": "to use force against someone or something",
+      "ex": "Russia might attack a small town near the border.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "defend",
+      "pos": "verb",
+      "def": "to protect a place or person from danger",
+      "ex": "Poland says it is ready to defend its neighbours.",
+      "forms": [
+       "defend",
+       "defending"
+      ]
+     },
+     {
+      "w": "troops",
+      "pos": "noun",
+      "def": "soldiers, especially a large group of them",
+      "ex": "The country sent troops to help its ally.",
+      "forms": [
+       "troops"
+      ]
+     },
+     {
+      "w": "alliance",
+      "pos": "noun",
+      "def": "a group of countries that have agreed to help each other",
+      "ex": "NATO is a military alliance of many countries.",
+      "forms": [
+       "alliance"
+      ]
+     },
+     {
+      "w": "respond",
+      "pos": "verb",
+      "def": "to do something as a reaction to what has happened",
+      "ex": "The government chose to respond quickly to the threat.",
+      "forms": [
+       "respond",
+       "response"
+      ]
+     },
+     {
+      "w": "limited",
+      "pos": "adjective",
+      "def": "small in size or not very great in amount",
+      "ex": "It was a limited attack on one town, not a full invasion.",
+      "forms": [
+       "limited"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "unilaterally",
+      "pos": "adverb",
+      "def": "done by one country or party alone, without agreement from others",
+      "ex": "The country acted unilaterally rather than waiting for a joint decision.",
+      "forms": [
+       "unilaterally"
+      ]
+     },
+     {
+      "w": "invoke",
+      "pos": "verb",
+      "def": "to formally call on a rule or law to take effect",
+      "ex": "The minister said he would invoke the defence clause at once.",
+      "forms": [
+       "invoke",
+       "invoked",
+       "invoking"
+      ]
+     },
+     {
+      "w": "provocation",
+      "pos": "noun",
+      "def": "an action deliberately designed to cause a reaction or start a conflict",
+      "ex": "The seizure of the town was seen as a deliberate provocation.",
+      "forms": [
+       "provocation"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to move soldiers or equipment into position for action",
+      "ex": "The army was ordered to deploy forces along the eastern border.",
+      "forms": [
+       "deploy",
+       "deployment"
+      ]
+     },
+     {
+      "w": "ambiguity",
+      "pos": "noun",
+      "def": "a situation where something is unclear or can be understood in more than one way",
+      "ex": "The statement was designed to remove any ambiguity about their intentions.",
+      "forms": [
+       "ambiguity"
+      ]
+     },
+     {
+      "w": "collective",
+      "pos": "adjective",
+      "def": "done or shared by all members of a group together",
+      "ex": "The alliance relies on collective defence, not individual action.",
+      "forms": [
+       "collective"
+      ]
+     },
+     {
+      "w": "resolve",
+      "pos": "noun",
+      "def": "the determination of a group or country to hold its position",
+      "ex": "The attack was a test of the alliance's resolve.",
+      "forms": [
+       "resolve"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What would Poland do if Russia attacked a small town in a Baltic country?",
+     "Does your country have a defence agreement with any other countries? Do people talk about it?",
+     "Do you think a country should ever go to war to defend another country? Why or why not?"
+    ],
+    "high": [
+     "Why might Poland choose to act before NATO makes a formal decision, and what risk does that carry?",
+     "Has your country ever faced a situation where it had to decide whether to act alone or wait for international agreement?",
+     "Is a military alliance stronger when every member acts together, or does it need some members willing to move first?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Politico Europe",
+     "headline": "Poland would declare war on Russia if it attacks the Baltics, say officials",
+     "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5/",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about what is happening in other countries?",
+     "Have you ever had to make a quick decision without having much time to think?",
+     "Do you think it is important for countries to work together to solve problems?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to make a difficult decision",
+     "points": [
+      "What the decision was about",
+      "When you had to make it",
+      "Who else was affected by your decision"
+     ],
+     "explain": "and explain why the decision was hard and what you finally chose to do"
+    },
+    "p3": [
+     "Why do you think countries form alliances and agreements to protect each other?",
+     "What are the advantages and disadvantages of one country acting alone instead of waiting for others to agree?",
+     "How should a government balance protecting its own people with its responsibilities to other countries?",
+     "Some people say that strong military alliances prevent wars, while others say they make conflicts more likely. What is your view?"
+    ]
+   }
+  },
+  {
+   "id": "polish-ukraine-rebuild",
+   "order": 53,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Polish companies get ready to help rebuild Ukraine",
+    "high": "Poland positions itself at the centre of Ukraine's reconstruction"
+   },
+   "teaser": {
+    "low": "More than 50 Polish firms are ready to help fix what the war has broken.",
+    "high": "Polish banks, builders and energy companies say they are uniquely placed to lead Ukraine's reconstruction."
+   },
+   "why": "Who should pay for rebuilding Ukraine — private companies, governments, or the countries that caused the destruction?",
+   "exam": "To what extent should reconstruction contracts be awarded to companies from neighbouring countries rather than through open international competition?",
+   "hook": {
+    "low": "Should companies make money from rebuilding a country after a war?",
+    "high": "Is it right for private firms to profit from post-war reconstruction, or should this be publicly led?"
+   },
+   "text": {
+    "a2": "More than 50 Polish companies want to help rebuild Ukraine after the war. They work in energy, building and banking. Some of them stayed in Ukraine during the war and kept their offices and factories open.\n\nPoland is already helping in several ways. Some companies are putting in solar panels and fixing power lines. Builders are preparing to construct large numbers of homes. Polish banks are also helping to pay for projects in Ukraine.",
+    "b1": "More than 50 Polish companies are ready to help rebuild Ukraine when the war ends. A report by business platform Raincloud found that many firms never left Ukraine after Russia's invasion. They kept offices, banks and factories running through the fighting. This, the report says, gives them experience that other foreign companies do not have.\n\nThe rebuilding work covers housing, transport and energy — the sectors that have suffered the worst damage. Polish energy firms are already installing solar panels and fixing power grids. Builders are forming groups to work on large projects together. Polish banks and insurers are backing many of these efforts, and Poland is described in the report as Ukraine's main logistics base for reconstruction.",
+    "b2": "More than 50 Polish companies are positioning themselves for a major role in rebuilding Ukraine. A report by business platform Raincloud found that half of these firms never left the country after Russia's invasion, continuing to run offices, factories and distribution operations through the war. Law firm Baker McKenzie, which helped prepare the report, says this gives Polish companies a kind of experience no other foreign competitor can easily match.\n\nUkraine's government, together with the World Bank, the European Commission and the United Nations, has identified housing, transport and energy as the areas with the greatest destruction and investment needs. Polish firms are already active in all three. Private energy companies are installing solar panels and generators, while state utilities are working to overhaul Ukraine's power grid. Construction firms are forming consortia and building prefabrication capacity for large-scale housing. Poland is also upgrading road crossings and rail terminals along the border to handle the expected flow of materials.",
+    "c1": "More than 50 Polish companies are actively positioning themselves to play a central role in Ukraine's reconstruction, according to a report by business platform Raincloud. What sets them apart, the report argues, is not simply proximity but operational continuity: half of the firms listed kept offices, factories and distribution networks running inside Ukraine throughout the war. Baker McKenzie counsel Radosław Nożykowski describes this as \"a unique competence in operating under wartime conditions\" — one that Western European competitors, who pulled out early, cannot quickly replicate.\n\nThe scale of the task is formidable and growing. Ukraine's government, working alongside the World Bank, the European Commission and the United Nations, has identified housing, transport and energy as the sectors sustaining the heaviest losses. Baker McKenzie partner Marcin Fijałkowski notes that every additional month of fighting expands the need, and that the financing will have to come from a mix of international institutions, governments and private capital. For now, investor attention remains partly on military and dual-use projects, but the assumption is that purely civilian reconstruction will eventually dominate. Underpinning Polish ambitions is what the report calls Europe's most integrated bilateral financing system for Ukraine — combining state war-risk insurance and development guarantees with Polish-owned banks and insurers already operating across dozens of Ukrainian cities. The remaining challenge, as a strategic adviser to Raincloud put it, is translating this readiness into concrete action by pairing Polish operational capacity with the capital of larger international partners."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "rebuild",
+      "pos": "verb",
+      "def": "to build something again after it has been damaged or destroyed",
+      "ex": "The city took ten years to rebuild after the earthquake.",
+      "forms": [
+       "rebuild",
+       "rebuilding"
+      ]
+     },
+     {
+      "w": "invasion",
+      "pos": "noun",
+      "def": "when an army enters and takes control of another country by force",
+      "ex": "The invasion began without any warning.",
+      "forms": [
+       "invasion"
+      ]
+     },
+     {
+      "w": "energy",
+      "pos": "noun",
+      "def": "power used for lighting, heating and running machines",
+      "ex": "The country needs more clean energy.",
+      "forms": [
+       "energy"
+      ]
+     },
+     {
+      "w": "construction",
+      "pos": "noun",
+      "def": "the work of building something",
+      "ex": "Construction of the new school will begin next year.",
+      "forms": [
+       "construction"
+      ]
+     },
+     {
+      "w": "damage",
+      "pos": "noun",
+      "def": "harm done to something so that it is broken or less useful",
+      "ex": "The storm caused serious damage to the roads.",
+      "forms": [
+       "damage"
+      ]
+     },
+     {
+      "w": "grid",
+      "pos": "noun",
+      "def": "a system of wires or pipes that carries power or water across a region",
+      "ex": "Engineers worked through the night to repair the power grid.",
+      "forms": [
+       "grid"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "operational continuity",
+      "pos": "noun phrase",
+      "def": "keeping a business or service running without stopping",
+      "ex": "The airline maintained operational continuity despite the strike.",
+      "forms": [
+       "operational continuity"
+      ]
+     },
+     {
+      "w": "prefabrication",
+      "pos": "noun",
+      "def": "making parts of a building in a factory before putting them together on site",
+      "ex": "Prefabrication allowed the houses to be built in a matter of weeks.",
+      "forms": [
+       "prefabrication"
+      ]
+     },
+     {
+      "w": "consortia",
+      "pos": "noun",
+      "def": "groups of separate companies that join together for a large project",
+      "ex": "Several consortia have bid for the contract.",
+      "forms": [
+       "consortia"
+      ]
+     },
+     {
+      "w": "logistics",
+      "pos": "noun",
+      "def": "the practical organisation of moving people, goods or supplies",
+      "ex": "The logistics of supplying the relief effort were enormously complex.",
+      "forms": [
+       "logistics"
+      ]
+     },
+     {
+      "w": "dual-use",
+      "pos": "adjective",
+      "def": "able to serve both military and civilian purposes",
+      "ex": "The technology has dual-use applications that complicate export controls.",
+      "forms": [
+       "dual-use"
+      ]
+     },
+     {
+      "w": "bilateral",
+      "pos": "adjective",
+      "def": "involving exactly two parties, usually two countries",
+      "ex": "The two governments signed a bilateral trade agreement.",
+      "forms": [
+       "bilateral"
+      ]
+     },
+     {
+      "w": "replicate",
+      "pos": "verb",
+      "def": "to copy or repeat something with the same result",
+      "ex": "It proved impossible to replicate the results of the original study.",
+      "forms": [
+       "replicate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which three areas of Ukraine have suffered the most damage, according to the story?",
+     "Are companies from your country involved in any big international rebuilding projects? What do you know about them?",
+     "Do you think it is fair that companies make a profit from rebuilding a country after a war? Why or why not?"
+    ],
+    "high": [
+     "The report says Polish companies have an advantage because they never left Ukraine. What does this suggest about the risks other foreign investors might face if they enter now?",
+     "Has your country ever been involved in rebuilding another country after a conflict? How do people at home generally feel about that kind of involvement?",
+     "Some people argue that reconstruction contracts should go to whoever can do the work best, regardless of nationality. Others say countries that share a border or a history should be given priority. Which view do you find more convincing?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Rte",
+     "headline": "Polish firms gear up for Ukraine rebuild",
+     "url": "https://www.rte.ie/news/a-european-perspective/2026/1130/1601168-poland-ukraine/",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you prefer to live in a house or an apartment, and why?",
+     "Have you ever seen a building being constructed or repaired near your home?",
+     "Do you think it is important for a neighbourhood to look clean and well maintained?"
+    ],
+    "p2": {
+     "task": "Describe a time when you helped to fix, repair or improve something",
+     "points": [
+      "What the thing was that needed to be fixed or improved",
+      "When this happened and how long it took",
+      "Who was involved in doing the work"
+     ],
+     "explain": "and explain how you felt when the work was finished"
+    },
+    "p3": [
+     "When a building or a road in a city is damaged, who do you think should be responsible for paying to repair it — the government or local people?",
+     "What do you think are the most important things a country needs to rebuild after a serious disaster or crisis?",
+     "Some people say that foreign companies should be given priority over local ones when rebuilding a country. Do you agree or disagree?",
+     "To what extent do you think economic interests influence the decisions governments make about helping other countries?"
+    ]
+   }
+  },
+  {
+   "id": "ukraine-graffiti-detentions",
+   "order": 54,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Poland arrests Ukrainians for writing graffiti on orders from Russia",
+    "high": "Poland detains five Ukrainians in Russian-directed provocation operation"
+   },
+   "teaser": {
+    "low": "Five young Ukrainians were paid to write a slogan on Polish monuments — Russian intelligence gave the orders.",
+    "high": "Poland says Russian intelligence paid young Ukrainians to stoke anti-Ukrainian feeling by targeting war memorials."
+   },
+   "why": "Whether Russia can successfully turn two allied nations against each other using cheap, deniable provocations.",
+   "exam": "To what extent should governments hold a foreign power responsible for crimes carried out by paid agents of another nationality?",
+   "hook": {
+    "low": "Have you ever been asked to do something wrong for money?",
+    "high": "When a person is paid to cause trouble by a foreign state, how much of the blame is theirs?"
+   },
+   "text": {
+    "a2": "Poland arrested five Ukrainians aged 17 to 21. Police say they wrote the words \"Glory to the UPA\" on monuments across Poland. This happened just before Poland's Independence Day.\n\nPoland's security minister said Russian intelligence paid the young men to do it. Each person received several hundred dollars. Russia wanted Polish people to think that Ukrainians were doing this by choice — to make the two countries angry at each other.",
+    "b1": "Polish authorities arrested five Ukrainians between the ages of 17 and 21. They are accused of writing a nationalist slogan on monuments in several Polish cities, including Warsaw, Gdansk, and Poznan. The graffiti appeared in mid-November, just before Poland's national holiday.\n\nPoland's security minister said Russian intelligence was behind the operation. The young men were each paid several hundred dollars per act. Russia's goal, he said, was to make Polish people believe that ordinary Ukrainians were responsible — and to push the two countries further apart. The suspects were also asked to attack a person or set fire to a building, though it is not clear if this happened.",
+    "b2": "Polish authorities have detained five Ukrainian nationals, aged 17 to 21, accused of writing a nationalist slogan on war monuments in cities across Poland. The graffiti — \"Glory to the UPA\" — appeared on memorials in Warsaw, Lodz, Poznan, Gdansk, and Gdynia in mid-November, shortly before Poland's Independence Day.\n\nPoland's intelligence coordinator said the suspects were recruited and paid by Russian intelligence. Each received several hundred dollars for writing the slogan. The operation went further than vandalism: the Ukrainians were also instructed to assault an unnamed person or burn down a building. The minister said Russia's aim was to make it appear that Ukrainians were acting on their own grievances, in order to \"stir up outrage\" and damage relations between Poland and Ukraine — relations that had already worsened sharply following a dispute in 2026 over Ukraine's decision to honour a military unit linked to a wartime massacre of Poles.",
+    "c1": "Polish authorities have detained five Ukrainian nationals aged 17 to 21, accused of acting as paid agents of Russian intelligence. The men allegedly wrote the slogan \"Glory to the UPA\" on war memorials in Warsaw, Lodz, Poznan, Gdansk, and Gdynia in mid-November, days before Poland's Independence Day. Polish security services say each was paid several hundred dollars per act of vandalism, and that the instructions went further — to assault an unnamed individual or set fire to a building.\n\nPoland's minister for intelligence coordination framed the operation as a deliberate Russian effort to exploit existing historical tensions. Relations between Poland and Ukraine had already deteriorated sharply following Zelensky's decision in May 2026 to grant honorary status to a military unit associated with the UPA — the Ukrainian Insurgent Army — whose fighters took part in the Volhynia massacres of 1943–44, in which tens of thousands of Poles were killed. Poland has officially recognised those killings as genocide. The minister argued that Russia was deliberately using that unresolved grief as a weapon: by staging provocations under a Ukrainian flag, Moscow could \"create the impression\" that ungrateful Ukrainians were acting independently, deepening Polish public anger at a neighbour that Poland has strongly supported since 2022. The case raises hard questions about how democracies defend themselves against influence operations that work precisely because the underlying resentments are real."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "arrest",
+      "pos": "verb",
+      "def": "to take someone to a police station because they may have broken the law",
+      "ex": "Police arrested three men after the fight.",
+      "forms": [
+       "arrested",
+       "arrest"
+      ]
+     },
+     {
+      "w": "monument",
+      "pos": "noun",
+      "def": "a structure built to remember an important person or event",
+      "ex": "There is a monument to the war dead in the town square.",
+      "forms": [
+       "monuments",
+       "monument"
+      ]
+     },
+     {
+      "w": "slogan",
+      "pos": "noun",
+      "def": "a short phrase used to express a belief or cause",
+      "ex": "The protesters painted a slogan on the wall.",
+      "forms": [
+       "slogan"
+      ]
+     },
+     {
+      "w": "security",
+      "pos": "noun",
+      "def": "the work of keeping a country or place safe from danger",
+      "ex": "The minister is in charge of national security.",
+      "forms": [
+       "security"
+      ]
+     },
+     {
+      "w": "intelligence",
+      "pos": "noun",
+      "def": "secret information collected by a government about another country",
+      "ex": "The agency shared its intelligence with allies.",
+      "forms": [
+       "intelligence"
+      ]
+     },
+     {
+      "w": "suspect",
+      "pos": "noun",
+      "def": "a person believed to have done something wrong",
+      "ex": "Police are questioning three suspects.",
+      "forms": [
+       "suspects",
+       "suspect"
+      ]
+     },
+     {
+      "w": "pay",
+      "pos": "verb",
+      "def": "to give money to someone in exchange for something",
+      "ex": "They were paid to cause trouble.",
+      "forms": [
+       "paid",
+       "pay"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "recruit",
+      "pos": "verb",
+      "def": "to find and persuade someone to work for you",
+      "ex": "The spy ring recruited young people with money problems.",
+      "forms": [
+       "recruited"
+      ]
+     },
+     {
+      "w": "provocation",
+      "pos": "noun",
+      "def": "an action designed to make someone angry or start a conflict",
+      "ex": "The graffiti was a deliberate provocation.",
+      "forms": [
+       "provocations",
+       "provocation"
+      ]
+     },
+     {
+      "w": "nationalist",
+      "pos": "adjective",
+      "def": "relating to strong pride in, or support for, one's own nation",
+      "ex": "The nationalist slogan appeared on memorials overnight.",
+      "forms": [
+       "nationalist"
+      ]
+     },
+     {
+      "w": "vandalism",
+      "pos": "noun",
+      "def": "the act of deliberately damaging public or private property",
+      "ex": "The city spent thousands repairing the vandalism.",
+      "forms": [
+       "vandalism"
+      ]
+     },
+     {
+      "w": "deteriorate",
+      "pos": "verb",
+      "def": "to become worse over time",
+      "ex": "Relations between the two countries deteriorated after the dispute.",
+      "forms": [
+       "deteriorated"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to use a situation unfairly for your own advantage",
+      "ex": "The campaign exploited people's fears about crime.",
+      "forms": [
+       "exploiting",
+       "exploit"
+      ]
+     },
+     {
+      "w": "sentiment",
+      "pos": "noun",
+      "def": "a general feeling or opinion held by a group of people",
+      "ex": "Public sentiment turned against the government quickly.",
+      "forms": [
+       "sentiment"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who paid the Ukrainians to write on the monuments, according to Polish authorities?",
+     "Have you ever seen graffiti on a monument or public building in your country? What happened?",
+     "Do you think the young men who were paid are as guilty as the people who gave the orders?"
+    ],
+    "high": [
+     "What does the minister mean when he says Russia wanted to \"create the impression\" that Ukrainians were acting on their own?",
+     "Has your country ever experienced a foreign government trying to influence how people feel about another group? What was the effect?",
+     "When historical disputes between countries are still unresolved, is it easier for outside powers to cause trouble — and whose responsibility is it to close those wounds?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Meduza",
+     "headline": "Poland detains five Ukrainians over nationalist graffiti. Security officials say they acted on Russian orders.",
+     "url": "https://meduza.io/en/news/2026/11/30/poland-detains-five-ukrainians-over-nationalist-graffiti-security-officials-say-they-acted-on-russian-orders",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "abortion-restrictions-veto",
+   "order": 55,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Poland's president stops new abortion laws",
+    "high": "Polish president vetoes bills to ease abortion restrictions"
+   },
+   "teaser": {
+    "low": "The president blocked two laws that would have made abortion easier to get.",
+    "high": "Poland's president has vetoed two government bills that would have loosened the country's near-total abortion ban."
+   },
+   "why": "When a president and a government disagree on a major social issue, who should have the final say — elected lawmakers or one person with veto power?",
+   "exam": "To what extent should a country's constitution be able to limit the power of an elected government to change social policy?",
+   "hook": {
+    "low": "Should one person be able to block a law that most people want?",
+    "high": "When a president vetoes laws passed by an elected government, is that democracy working or democracy failing?"
+   },
+   "text": {
+    "a2": "Poland has very strict laws on abortion. Abortion is only allowed in a small number of cases, such as rape or when a woman's life is in danger.\n\nThe government wanted to change the law. It passed two new bills that would have allowed abortion in more cases and stopped people from getting in trouble for helping someone get one. But the president blocked both bills. He said the constitution protects life. The government is angry and says it will keep trying to change the law.",
+    "b1": "Poland has one of the strictest abortion laws in Europe. Since 2021, abortion has been almost completely banned. It is only allowed in cases of rape, incest, or when a woman's life or health is at serious risk.\n\nThe government, led by Prime Minister Donald Tusk, passed two bills to change this. One would have allowed abortion when a baby has a serious medical condition before birth. The other would have stopped people from being punished for helping someone get an abortion. However, the president vetoed both bills, saying the constitution protects the right to life. Tusk called the vetoes an attack on women's rights and promised to find another way forward, though his government does not have enough votes to overturn a veto.",
+    "b2": "Poland introduced a near-total ban on abortion in 2021, after its top court ruled that terminating a pregnancy because of a serious foetal condition was unconstitutional. The ban led to large protests across the country. When Donald Tusk's centre-right coalition won the 2029 parliamentary election, one of its key promises was to ease those restrictions.\n\nThe government passed two bills: one that would have permitted abortion in cases of serious foetal abnormality, and another that would have removed criminal penalties for helping someone obtain an abortion. President Karol Nawrocki, an ally of the conservative opposition party that introduced the original ban, vetoed both. He argued that the constitution guarantees the right to life, and also questioned the legal logic of removing punishment for helping with something that remains illegal. Tusk's coalition lacks the three-fifths majority needed to override a presidential veto, leaving the government without a clear path forward.",
+    "c1": "Poland's near-total abortion ban, introduced in 2021 following a ruling by its Constitutional Tribunal, has remained one of the most contentious political issues in the country. When Tusk's pro-European coalition came to power after the 2023 elections — having campaigned partly on easing those restrictions — many expected change. Progress, however, has been repeatedly obstructed by President Nawrocki, an ally of the Law and Justice party that originally pushed the ban through.\n\nThe two bills Nawrocki has now vetoed were relatively modest in scope: one would have legalised abortion in cases of serious foetal abnormality, and the other would have decriminalised assistance in obtaining an abortion. Nawrocki's objection to the second bill carried a certain legal logic — he argued it was incoherent to remove criminal liability for assisting in something that remains a criminal act — though critics saw this as a pretext. Tusk called the vetoes a direct attack on women's right to control their own bodies. His coalition cannot muster the three-fifths parliamentary majority required to override a veto, and the Constitutional Tribunal — the body to which the parliament speaker has pledged to refer the matter — is itself at the centre of a separate dispute between the government and the president. Poland's political deadlock on abortion, in short, appears set to continue."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "abortion",
+      "pos": "noun",
+      "def": "ending a pregnancy before the baby is born",
+      "ex": "The country's abortion laws changed after a court ruling.",
+      "forms": [
+       "abortion"
+      ]
+     },
+     {
+      "w": "veto",
+      "pos": "verb / noun",
+      "def": "to officially refuse to allow a law to pass",
+      "ex": "The president used his veto to block the bill.",
+      "forms": [
+       "vetoed",
+       "veto"
+      ]
+     },
+     {
+      "w": "bill",
+      "pos": "noun",
+      "def": "a written plan for a new law, before it is passed",
+      "ex": "Parliament voted on the bill last week.",
+      "forms": [
+       "bills",
+       "bill"
+      ]
+     },
+     {
+      "w": "restrict",
+      "pos": "verb",
+      "def": "to limit what people are allowed to do",
+      "ex": "The new rules restrict when you can travel.",
+      "forms": [
+       "restrictions",
+       "strict"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "noun / verb",
+      "def": "an official rule that stops something completely",
+      "ex": "The government introduced a ban on the practice in 2021.",
+      "forms": [
+       "ban",
+       "banned"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a punishment for doing something illegal",
+      "ex": "There is a heavy penalty for breaking this law.",
+      "forms": [
+       "penalties",
+       "punished"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "veto",
+      "pos": "noun / verb",
+      "def": "a formal power to block a decision or law",
+      "ex": "The president exercised his veto for the second time that month.",
+      "forms": [
+       "vetoed",
+       "veto"
+      ]
+     },
+     {
+      "w": "foetal abnormality",
+      "pos": "noun phrase",
+      "def": "a serious medical condition affecting a baby before it is born",
+      "ex": "The bill would have allowed termination in cases of foetal abnormality.",
+      "forms": [
+       "foetal abnormality",
+       "foetal condition"
+      ]
+     },
+     {
+      "w": "decriminalise",
+      "pos": "verb",
+      "def": "to remove something from the list of criminal acts without fully legalising it",
+      "ex": "Several countries have moved to decriminalise certain activities.",
+      "forms": [
+       "decriminalised",
+       "decriminalisation"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The coalition needed a larger majority to pass the reform.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "override",
+      "pos": "verb",
+      "def": "to cancel or reverse a decision made by someone else",
+      "ex": "Parliament lacked the votes to override the veto.",
+      "forms": [
+       "override",
+       "overridden"
+      ]
+     },
+     {
+      "w": "constitutional",
+      "pos": "adjective",
+      "def": "allowed or required by a country's constitution",
+      "ex": "The court ruled that the ban was constitutional.",
+      "forms": [
+       "constitutional",
+       "unconstitutional"
+      ]
+     },
+     {
+      "w": "obstruct",
+      "pos": "verb",
+      "def": "to deliberately block or slow down a process",
+      "ex": "Critics accused the president of obstructing democratic reform.",
+      "forms": [
+       "obstructed",
+       "obstruction"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two changes did the government's bills want to make to Poland's abortion law?",
+     "Are abortion laws in your country strict, or are they more relaxed? Have they changed recently?",
+     "Do you think the president was right to block these bills, or should the government have been allowed to change the law?"
+    ],
+    "high": [
+     "What does the article suggest about why Nawrocki's argument against the decriminalisation bill may not have been entirely genuine?",
+     "Has your country ever had a situation where one part of the government blocked or delayed a reform that another part wanted? How was it resolved?",
+     "When a government is elected on a specific promise, such as changing an abortion law, does the president have a democratic right to veto that change?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Poland’s president blocks bid to ease restrictions on abortion",
+     "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever signed a petition or joined a protest about something you felt strongly about?",
+     "Do you think it is important for young people to be interested in how their country is governed?"
+    ],
+    "p2": {
+     "task": "Describe a time when you disagreed with a decision that was made by someone in authority.",
+     "points": [
+      "What the decision was and who made it",
+      "When this happened and how you found out about it",
+      "What you or the people around you did in response"
+     ],
+     "explain": "and explain why you felt the decision was unfair or wrong."
+    },
+    "p3": [
+     "In your country, do ordinary people generally feel that the government listens to their opinions?",
+     "What are the advantages and disadvantages of giving one person, such as a president, the power to block a new law?",
+     "Some people say that on deeply personal social issues, the government should stay out of people's private lives. How far do you agree?",
+     "When a society is deeply divided over a moral issue, is it ever truly possible for a government to find a solution that satisfies everyone? Why or why not?"
+    ]
+   }
   }
+ ],
+ "follow": [
+  "Italy",
+  "Virginia",
+  "Cyprus",
+  "SAP hack",
+  "poland"
  ],
  "bigStories": [
   {
@@ -7383,11 +11231,5 @@ window.NEWS = {
    ],
    "included": "opec-stability"
   }
- ],
- "follow": [
-  "Italy",
-  "Virginia",
-  "Cyprus",
-  "SAP hack"
  ]
 };
