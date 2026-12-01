@@ -13737,6 +13737,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "topic_money_c1c2",
+   "title": "The Stone Nobody Saw: What Money Rests On",
+   "level": "",
+   "words": [
+    "intrinsic",
+    "tacit",
+    "hinge on",
+    "sleight of hand",
+    "vouch for",
+    "grind to a halt",
+    "out of thin air",
+    "take at face value"
+   ]
+  },
+  {
    "id": "topic_optimism_b2",
    "title": "The Dogs That Gave Up: the Science of Optimism",
    "level": "",
@@ -64652,11 +64667,12 @@ window.WORDBANK={
    "w": "hinge on",
    "pos": "phrasal verb",
    "def": "something (v) — to depend completely on it. \"The case hinges on one witness.\"",
-   "ex": "The argument hinges on how the universe began.",
+   "ex": "The whole case hinges on one witness: if she changes her story, it collapses.",
    "lessons": [
     "bq_02_same_ship_c1",
     "discuss_b2c1_hinge_moments",
-    "discuss_c1_arrow_of_time"
+    "discuss_c1_arrow_of_time",
+    "topic_money_c1c2"
    ]
   },
   "authentic": {
@@ -66979,10 +66995,11 @@ window.WORDBANK={
   "intrinsic": {
    "w": "intrinsic",
    "pos": "adj",
-   "def": "",
-   "ex": "She believes the value of art is intrinsic, not financial.",
+   "def": "belonging to the thing itself, whatever anyone feels about it",
+   "ex": "A wedding ring may have little intrinsic value; what it stands for is another matter.",
    "lessons": [
     "discuss_c1_why_risk_it",
+    "topic_money_c1c2",
     "talk_competition_b2c1",
     "rs_y9_sum1_17_06",
     "essay_practice_advantages_disadvantages_2"
@@ -69170,6 +69187,7 @@ window.WORDBANK={
    "lessons": [
     "magic_lesson_b2c1",
     "short_history_houdini",
+    "topic_money_c1c2",
     "vocabulary_memory_palace",
     "b2_25_magic_tricks"
    ]
@@ -76354,11 +76372,12 @@ window.WORDBANK={
   },
   "vouch for": {
    "w": "vouch for",
-   "pos": "verb",
+   "pos": "phr v",
    "def": "to say that you know something is true or that someone is reliable.",
-   "ex": "",
+   "ex": "I’ve worked with her for ten years and can vouch for her honesty.",
    "lessons": [
-    "persepolis_bc_story"
+    "persepolis_bc_story",
+    "topic_money_c1c2"
    ]
   },
   "narrator": {
@@ -77315,11 +77334,12 @@ window.WORDBANK={
   },
   "take at face value": {
    "w": "take at face value",
-   "pos": "",
+   "pos": "phr",
    "def": "She took his offer at face value and did not ask why.",
-   "ex": "",
+   "ex": "I took the offer at face value and never asked what was behind it.",
    "lessons": [
     "piranesi_bc_other",
+    "topic_money_c1c2",
     "the-art-of-reading-people"
    ]
   },
@@ -99487,6 +99507,33 @@ window.WORDBANK={
    "ex": "Once, dollars were backed by gold: governments could hand in dollars and get gold.",
    "lessons": [
     "topic_money_b2"
+   ]
+  },
+  "tacit": {
+   "w": "tacit",
+   "pos": "adj",
+   "def": "understood by everyone without being put into words",
+   "ex": "Nobody ever said so, but there was a tacit agreement that the last to leave locked up.",
+   "lessons": [
+    "topic_money_c1c2"
+   ]
+  },
+  "grind to a halt": {
+   "w": "grind to a halt",
+   "pos": "phr",
+   "def": "to slow down painfully and stop, like a machine",
+   "ex": "Without lorry drivers, the country would grind to a halt within days.",
+   "lessons": [
+    "topic_money_c1c2"
+   ]
+  },
+  "out of thin air": {
+   "w": "out of thin air",
+   "pos": "phr",
+   "def": "from nothing, or from nowhere you can see",
+   "ex": "The magician seemed to pull the bird out of thin air.",
+   "lessons": [
+    "topic_money_c1c2"
    ]
   },
   "helpless": {
