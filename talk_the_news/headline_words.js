@@ -1,5 +1,14 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "strides": {means: "fast progress", ex: "TRUMP HAILS \"GREAT STRIDES\" AS PEACE FORCE NEARS GAZA"},
+  "deadlock": {means: "a situation where talks are stuck and neither side will move", ex: "PEACE TALKS END IN DEADLOCK"},
+  "triggers": {means: "causes something to start or happen", ex: "7.5 Quake Triggers Tsunami Alert Across Pacific"},
+  "drubbing": {means: "a heavy, embarrassing defeat", ex: "LABOUR TAKES DRUBBING IN COUNCIL ELECTIONS"},
+  "calls for": {means: "demands, asks strongly for", ex: "UNION CALLS FOR NEW SAFETY RULES"},
+  "crown": {means: "the winning title or championship", ex: "Hosts claim crown in front of record crowd"},
+  "launches": {means: "starts officially", ex: "Uganda launches new rail link with Kenya"},
+  "vaunted": {means: "widely praised and admired, sometimes more than deserved", ex: "Rivals finally challenge tech giant's vaunted cloud lead"},
+  "braces": {means: "prepares for something difficult or painful", ex: "CITY BRACES FOR BIGGEST STRIKE IN DECADES"},
   "prompts": {means: "causes or leads to", ex: "7.4 quake prompts emergency review of coastal warning systems"},
   "plunges": {means: "falls suddenly and fast", ex: "TRAIN PLUNGES INTO RIVER AFTER BRIDGE COLLAPSE"},
   "hands": {means: "gives officially", ex: "Iraq hands life terms to French nationals"},
