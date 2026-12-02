@@ -11632,8 +11632,7 @@ window.NEWS = {
  ],
  "follow": [
   "Italy",
-  "Virginia",
-  "Cyprus"
+  "Virginia"
  ],
  "bigStories": [
   {
