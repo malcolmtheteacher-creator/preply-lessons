@@ -11631,8 +11631,7 @@ window.NEWS = {
   }
  ],
  "follow": [
-  "Italy",
-  "Virginia"
+  "Italy"
  ],
  "bigStories": [
   {
