@@ -11630,9 +11630,7 @@ window.NEWS = {
    ]
   }
  ],
- "follow": [
-  "Italy"
- ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "China and North Korea share 'common destiny', Xi says during Kim Jong Un's state visit",
