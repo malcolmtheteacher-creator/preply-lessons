@@ -11634,8 +11634,7 @@ window.NEWS = {
   "Italy",
   "Virginia",
   "Cyprus",
-  "SAP hack",
-  "poland"
+  "SAP hack"
  ],
  "bigStories": [
   {
