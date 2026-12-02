@@ -8527,7 +8527,3115 @@ window.NEWS = {
      "Should governments set rules about how old children must be before they can use social media? Who should really make that decision?"
     ]
    }
+  },
+  {
+   "id": "chinese-cuisine-unesco",
+   "order": 43,
+   "place": "Lanzhou, China",
+   "country": "China",
+   "region": "eastasia",
+   "lat": 36.0611,
+   "lon": 103.8343,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Chinese food gets UNESCO recognition",
+    "high": "Chinese cuisine earns UNESCO intangible heritage status"
+   },
+   "teaser": {
+    "low": "The United Nations says Chinese cooking is part of world culture.",
+    "high": "After more than a decade of lobbying, China wins UNESCO recognition for its culinary traditions."
+   },
+   "why": "Countries compete for UNESCO status — worth asking whether food heritage recognition is cultural pride or political prestige.",
+   "exam": "To what extent should international bodies like UNESCO decide which cultural traditions deserve global recognition?",
+   "hook": {
+    "low": "What food from your country should the world know about?",
+    "high": "Should an international body have the power to decide which foods count as cultural heritage?"
+   },
+   "text": {
+    "a2": "UNESCO is a United Nations organisation. It keeps a list of important cultural traditions from around the world. This week, it added Chinese cooking to that list. The meeting happened in the Chinese city of Xiamen.\n\nChinese cuisine includes many different methods, like stir-frying, steaming, and fermenting food. It also covers hundreds of regional dishes. China first asked UNESCO to recognise its food in 2011, so it took more than fifteen years to succeed.",
+    "b1": "UNESCO, the United Nations cultural organisation, has added Chinese cuisine to its list of intangible cultural heritage. The decision was made at a meeting in Xiamen, China — the first time China has hosted this annual event.\n\nThe recognition covers a wide range of cooking traditions, from Lanzhou beef noodles to Xi'an soup dumplings. It also includes preparation methods like fermenting, braising, and marinating. China had been trying to get this recognition since 2011, so the decision came after more than fifteen years of effort. Other foods added to the list this year include larb from Laos and tempe from Indonesia.",
+    "b2": "UNESCO, the United Nations cultural organisation, has inscribed Chinese cuisine on its list of intangible cultural heritage, recognising a broad collection of cooking knowledge and traditions that have developed across China's many regions. The meeting that approved the decision was held in Xiamen — the first time China has hosted the annual event.\n\nThe inscription covers techniques ranging from stir-frying and braising to fermenting and marinating, as well as specific traditions such as making Lanzhou beef noodles, Xi'an soup dumplings, and Shanxi-style mooncakes. China had first pushed for this recognition in 2011, but earlier attempts failed. Chinese tea-making received UNESCO status in 2022, and Spring Festival celebrations followed in 2024. Other additions to the list this year include Greek Cycladic cheesemaking and Indonesian tempe production.",
+    "c1": "UNESCO has inscribed Chinese cuisine on its intangible cultural heritage list, recognising what it describes as the knowledge and practices of Chinese people regarding the preparation and enjoyment of food. The decision was reached at the organisation's annual committee meeting, held this year in Xiamen — notably the first time China has hosted the event, lending the occasion a degree of symbolic weight.\n\nThe nomination drew on an extensive inventory of regional traditions: from the beef noodle culture of Lanzhou and the soup dumplings of Xi'an to practices as specific as winter fishing and the Xuzhou custom of eating mutton in summer. China had pursued this recognition since 2011, with earlier bids unsuccessful. The achievement follows UNESCO status for Chinese tea-making in 2022 and Spring Festival in 2024, suggesting a deliberate, cumulative strategy. Some observers welcomed it warmly — one prominent Chinese commentator wrote that every chef and housewife would now be \"a successor\" to humanity's heritage. Others might question whether UNESCO recognition reflects genuine cultural value or whether it has become an arena for national prestige, given that the host country secured a major inscription at its own event."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "recognition",
+      "pos": "noun",
+      "def": "the act of officially accepting that something is important or real",
+      "ex": "The school gave her recognition for her hard work.",
+      "forms": [
+       "recognition"
+      ]
+     },
+     {
+      "w": "tradition",
+      "pos": "noun",
+      "def": "a custom or way of doing something that has existed for a long time",
+      "ex": "Cooking this dish together is a family tradition.",
+      "forms": [
+       "tradition",
+       "traditions"
+      ]
+     },
+     {
+      "w": "ferment",
+      "pos": "verb",
+      "def": "to change food or drink by a natural chemical process, often to preserve it or add flavour",
+      "ex": "They ferment the soybeans for several days.",
+      "forms": [
+       "fermenting",
+       "fermented"
+      ]
+     },
+     {
+      "w": "regional",
+      "pos": "adjective",
+      "def": "relating to a particular area of a country",
+      "ex": "The regional dish is very different from food in the capital.",
+      "forms": [
+       "regional"
+      ]
+     },
+     {
+      "w": "method",
+      "pos": "noun",
+      "def": "a way of doing something",
+      "ex": "Steaming is a healthy cooking method.",
+      "forms": [
+       "methods"
+      ]
+     },
+     {
+      "w": "inscribe",
+      "pos": "verb",
+      "def": "to officially add something to a list or record",
+      "ex": "The committee voted to inscribe the tradition on the list.",
+      "forms": [
+       "inscribed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "intangible",
+      "pos": "adjective",
+      "def": "real and important but impossible to touch or measure physically",
+      "ex": "Language is part of a country's intangible culture.",
+      "forms": [
+       "intangible"
+      ]
+     },
+     {
+      "w": "inscription",
+      "pos": "noun",
+      "def": "the act of officially adding something to a formal list or record",
+      "ex": "The inscription on the UNESCO list took fifteen years.",
+      "forms": [
+       "inscription"
+      ]
+     },
+     {
+      "w": "inventory",
+      "pos": "noun",
+      "def": "a detailed list of items or practices",
+      "ex": "The nomination included a full inventory of regional cooking methods.",
+      "forms": [
+       "inventory"
+      ]
+     },
+     {
+      "w": "nomination",
+      "pos": "noun",
+      "def": "a formal proposal that something or someone should be chosen or recognised",
+      "ex": "China submitted its nomination with hundreds of supporting documents.",
+      "forms": [
+       "nomination"
+      ]
+     },
+     {
+      "w": "culinary",
+      "pos": "adjective",
+      "def": "relating to cooking and food",
+      "ex": "The city is famous for its culinary history.",
+      "forms": [
+       "culinary"
+      ]
+     },
+     {
+      "w": "prestige",
+      "pos": "noun",
+      "def": "the respect and admiration that comes with being considered important",
+      "ex": "Winning the award brought great prestige to the region.",
+      "forms": [
+       "prestige"
+      ]
+     },
+     {
+      "w": "cumulative",
+      "pos": "adjective",
+      "def": "growing or building up gradually over time",
+      "ex": "The cumulative effect of small changes can be significant.",
+      "forms": [
+       "cumulative"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How long did China try to get UNESCO recognition for its food before it succeeded?",
+     "Is any food or cooking tradition from your country on a UNESCO heritage list? Does it deserve to be?",
+     "Do you think it matters whether a food tradition gets official international recognition?"
+    ],
+    "high": [
+     "The article says China hosted the UNESCO meeting at which its own nomination was approved. What questions might this raise?",
+     "Has your country ever sought international recognition for something — food, music, sport — and how did people feel about it?",
+     "Is UNESCO's intangible heritage list a genuinely useful way to protect culture, or has it become more about national pride than preservation?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Chinese cuisine gains Unesco cultural heritage status",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Food",
+    "p1": [
+     "Do you enjoy cooking at home?",
+     "What kind of food do you usually eat on a typical day?",
+     "Have you ever tried food from another country?"
+    ],
+    "p2": {
+     "task": "Describe a meal or dish that is special to you or your family.",
+     "points": [
+      "What the dish is and how it is made.",
+      "When you usually eat it.",
+      "Who introduced you to it or who you eat it with."
+     ],
+     "explain": "and explain why this dish feels important or memorable to you."
+    },
+    "p3": [
+     "Why do you think traditional recipes are sometimes passed down through families rather than learned from books or videos?",
+     "Should governments do more to protect traditional food customs? Why or why not?",
+     "Some people say that as countries become more connected, local food traditions are disappearing. Do you agree?",
+     "To what extent do you think a country's food culture reflects its national identity, and is it fair for one country to claim ownership of a dish?"
+    ]
+   }
+  },
+  {
+   "id": "spain-election",
+   "order": 44,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "politics",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Spain votes right after eight years of left-wing rule",
+    "high": "Spain's election accelerates Europe's leftward retreat"
+   },
+   "teaser": {
+    "low": "The right won in Spain. Now most of Europe has right-wing governments.",
+    "high": "Spain's shift to the right leaves the left holding power in just three EU states."
+   },
+   "why": "Whether voters turned right because the left failed them, or because far-right parties are simply better at winning over angry voters.",
+   "exam": "To what extent do you think economic pressures, such as housing costs and inflation, explain the decline of left-wing governments across Europe?",
+   "hook": {
+    "low": "Would you change your vote if your rent went up 230%?",
+    "high": "How far do you think a housing crisis, rather than ideology, can explain a country's shift to the right?"
+   },
+   "text": {
+    "a2": "Spain had a left-wing government for eight years. Then, in a recent election, the center-right People's Party and the far-right Vox party won enough seats to form a new government together. Many people were angry before the vote. Rents had risen sharply, a train crash killed 69 people, and large numbers of migrants had crossed into Spanish territory.\n\nThe left is now losing power across Europe, not just in Spain. Only three EU countries still have center-left governments. In Italy, Germany, and the Netherlands, right-wing and far-right parties have grown much stronger in recent years.",
+    "b1": "After eight years under Prime Minister Pedro Sánchez, Spain voted for change. The center-right People's Party and the far-right Vox won enough seats to govern together. Several problems hurt the left before the vote. Rents rose by as much as 230 percent in some cases, and when an elderly woman died shortly after being evicted from her Madrid flat, public anger grew into nationwide protests. A train crash that killed 69 people also raised questions about the government's handling of public services.\n\nCorruption scandals involving people close to Sánchez damaged his party's reputation. His party had built its appeal partly on promises to clean up politics. Now Spain joins a wider European pattern. Only three of the EU's 27 countries have clearly center-left governments, as voters across the continent have moved steadily to the right.",
+    "b2": "Spain's recent election ended eight years of left-wing rule under Prime Minister Pedro Sánchez. The center-right People's Party and the far-right Vox together won a parliamentary majority, though they have not yet formally announced a coalition. Sánchez's government faced a series of damaging crises. A severe housing shortage pushed rents up sharply, and the eviction and subsequent death of an 87-year-old woman after a 230 percent rent increase became a symbol of public frustration, triggering widespread protests. A train crash in October that killed 69 people deepened doubts about the government's ability to manage essential infrastructure.\n\nCorruption scandals surrounding people close to Sánchez also eroded trust, particularly painful for a party that had promised to clean up Spanish politics. Spain's result fits a broader European picture. Far-right parties have made major gains in Italy, Germany, and the Netherlands. One political scientist noted that inflation was rising while wages were not keeping pace, and that the left had spent its final campaign defending the very issues that once defined it. Only three EU member states now have clearly center-left governments.",
+    "c1": "Spain's election has confirmed a pattern that now defines European politics. After eight years under Pedro Sánchez, voters handed a parliamentary majority to the center-right People's Party and the far-right Vox, reducing the EU's center-left governments to just three. The result was not purely ideological. Sánchez's government was ground down by a convergence of crises: a housing shortage that drove rents up dramatically, symbolised by the death of an elderly woman shortly after her eviction following a 230 percent rent increase; a train crash in October that killed 69 people and exposed doubts about infrastructure management; and an episode in which more than 70,000 migrants crossed into the Spanish exclave of Ceuta within 48 hours, allowing Vox to sharpen its hardline position on immigration.\n\nCorruption scandals involving figures close to Sánchez compounded the damage, stripping his party of the moral authority it had once used as a core electoral argument. What makes Spain's shift particularly significant is its European timing. Far-right parties now share government power in Italy, have made major legislative gains in Germany, and emerged as the largest bloc in the Netherlands. One analyst notes, however, that Spain's traditional conservative PP has historically moderated its more radical partners once in office, suggesting the country may follow a different path from Italy's more pronounced rightward turn. Whether that restraint holds will be watched closely by the remnants of European social democracy."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "two or more parties that agree to govern together",
+      "ex": "The two parties formed a coalition after neither won alone.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "evict",
+      "pos": "verb",
+      "def": "to legally force someone to leave a home they are renting",
+      "ex": "The landlord tried to evict the family when they could not pay.",
+      "forms": [
+       "evicted"
+      ]
+     },
+     {
+      "w": "rent",
+      "pos": "noun",
+      "def": "money paid regularly to live in a place you do not own",
+      "ex": "Rent in the city centre has risen every year for a decade.",
+      "forms": [
+       "rents",
+       "rent"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of the total number of votes or seats",
+      "ex": "The party needed a majority to pass the new law.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "migration",
+      "pos": "noun",
+      "def": "the movement of people from one country or place to another",
+      "ex": "Migration has become one of the most debated issues in European politics.",
+      "forms": [
+       "migrants"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country needs, such as roads, railways, and water",
+      "ex": "The bridge collapse revealed serious problems with the country's infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "erode",
+      "pos": "verb",
+      "def": "to slowly weaken or destroy something over time",
+      "ex": "Years of broken promises had eroded trust in the government.",
+      "forms": [
+       "eroded"
+      ]
+     },
+     {
+      "w": "converge",
+      "pos": "verb",
+      "def": "to come together from different directions into one point or outcome",
+      "ex": "Several crises converged at once, leaving the government with no good options.",
+      "forms": [
+       "convergence"
+      ]
+     },
+     {
+      "w": "populist",
+      "pos": "adjective",
+      "def": "claiming to represent ordinary people against a powerful elite",
+      "ex": "The populist candidate promised to end corruption and lower taxes.",
+      "forms": [
+       "populist"
+      ]
+     },
+     {
+      "w": "exclave",
+      "pos": "noun",
+      "def": "a part of a country that is surrounded by foreign territory",
+      "ex": "The small exclave was difficult to defend because it had no land border with the main country.",
+      "forms": [
+       "exclave"
+      ]
+     },
+     {
+      "w": "moderate",
+      "pos": "verb",
+      "def": "to make something less extreme or severe",
+      "ex": "The senior minister worked to moderate the party's more radical proposals.",
+      "forms": [
+       "moderated"
+      ]
+     },
+     {
+      "w": "fragmented",
+      "pos": "adjective",
+      "def": "broken into many separate parts that do not form a united whole",
+      "ex": "The election left a fragmented parliament, making it hard to form any government.",
+      "forms": [
+       "fragmented"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "a country's full authority and control over its own territory",
+      "ex": "Both countries claimed sovereignty over the disputed island.",
+      "forms": [
+       "sovereignty"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What event made many people in Spain very angry about housing?",
+     "Has the cost of renting a home risen a lot in your country recently?",
+     "Do you think a government should call an early election if it cannot pass important laws?"
+    ],
+    "high": [
+     "What does the fact that Sánchez's party had to defend its record on corruption tell us about how political reputations are built and lost?",
+     "Have you ever changed your political opinion because of a specific event, such as a crisis or scandal?",
+     "Is it possible for a mainstream conservative party to stay in power without giving ground to more extreme allies?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "CNN",
+     "headline": "Spain’s election delivers another blow to Europe’s shrinking left. Who’s still standing?",
+     "url": "https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow the news about politics in your country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do people in your family talk about politics at home?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt strongly about a problem in your community or country.",
+     "points": [
+      "What the problem was.",
+      "When you became aware of it.",
+      "Who was affected by it."
+     ],
+     "explain": "and explain what you think should be done to fix it."
+    },
+    "p3": [
+     "Why do you think some people lose trust in a government over time?",
+     "How important is it for politicians to keep the promises they make before an election?",
+     "Some people say that when voters feel ignored, they turn to more extreme political parties. Do you think this is true?",
+     "Is it more important for a government to manage the economy well or to be honest and transparent, and can it always do both?"
+    ]
+   }
+  },
+  {
+   "id": "gaia-telescope",
+   "order": 45,
+   "place": "Paris, France",
+   "country": "France",
+   "region": "europe",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Europe's space telescope maps billions of stars",
+    "high": "Gaia's final data release rewrites our map of the Milky Way"
+   },
+   "teaser": {
+    "low": "A European telescope has found black holes and new planets in our galaxy.",
+    "high": "Four hundred terabytes of star data are now open to the world — and scientists say the biggest discoveries are still ahead."
+   },
+   "why": "Whether enormous spending on deep-space science is justified when so many urgent problems remain on Earth.",
+   "exam": "To what extent should governments fund long-term scientific projects whose benefits may not be felt for decades?",
+   "hook": {
+    "low": "Would you want to know if there is a black hole near Earth?",
+    "high": "Does the discovery of a black hole just 650 light years away change how you feel about space exploration?"
+   },
+   "text": {
+    "a2": "A European telescope called Gaia has been watching the stars for over ten years. It studied about 2.8 billion stars and found many new things in our galaxy, the Milky Way. Scientists shared over 400 terabytes of data with researchers around the world.\n\nOne of the most important finds is a black hole just 650 light years from Earth. Scientists also found around 500 confirmed new planets outside our solar system. Researchers believe many more discoveries are still hidden inside the data.",
+    "b1": "The European Space Agency's Gaia telescope spent more than ten years mapping the Milky Way before it was retired in 2025. It studied 2.8 billion stars and collected over 400 terabytes of data, which scientists released this week. Researchers say it will take decades to study all of it.\n\nAmong the early discoveries are 23 dormant black holes — ones that are not actively pulling in material, which makes them very hard to find. The nearest is just 650 light years away. Gaia also confirmed around 500 new planets beyond our solar system. Scientists believe the data contains many more surprises that have not been found yet.",
+    "b2": "The European Space Agency's Gaia telescope was retired in 2025 after more than a decade mapping the Milky Way. This week, scientists released over 400 terabytes of its observations — the most detailed survey of our galaxy ever made. Around 13,000 to 14,000 research papers have already drawn on Gaia's earlier data, and experts say the new release will keep researchers occupied for decades.\n\nA key highlight is the first full catalogue of dormant black holes in the Milky Way: 23 objects discovered by detecting a slight wobble in the motion of nearby stars. The closest sits just 650 light years from Earth. Gaia also identified roughly 500 confirmed planets outside the solar system. One unusual finding was a black hole orbiting a white dwarf star — a pairing that had never been confirmed before. Scientists say the wide orbits of these black hole and star pairs were not predicted, and studying them will deepen understanding of how binary star systems form.",
+    "c1": "When the European Space Agency's Gaia telescope was retired in 2025, it left behind something extraordinary: more than 400 terabytes of observations covering 2.8 billion stars. The latest data release, described by one scientist as \"arguably the most successful astrophysics mission ever launched,\" offers the most precise and comprehensive picture of the Milky Way yet assembled. Around 13,000 research papers have already drawn on earlier Gaia datasets, and the scientific community expects this release to generate decades more work.\n\nThe headline findings include the first systematic catalogue of dormant black holes in the galaxy — objects that emit no radiation because they are not consuming nearby material, making them nearly impossible to detect by conventional means. Gaia found them indirectly, by measuring the gravitational wobble they induced in companion stars. The 23 newly catalogued black holes include the most massive dormant one ever found, at 37 solar masses, and the nearest, at 650 light years — the latter orbiting with a white dwarf, a pairing never previously confirmed. Scientists also identified around 500 well-evidenced exoplanets and new detail on the three-dimensional structure of neighbouring dwarf galaxies. A final data release, covering Gaia's last five years of operation, is expected in 2030 and will double the current total. The mission, conceived more than 30 years ago, has delivered precisely what its architects imagined — and then considerably more."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "galaxy",
+      "pos": "noun",
+      "def": "a very large group of stars and planets in space",
+      "ex": "Our galaxy, the Milky Way, contains billions of stars.",
+      "forms": [
+       "galaxy"
+      ]
+     },
+     {
+      "w": "telescope",
+      "pos": "noun",
+      "def": "a tool scientists use to see objects far away in space",
+      "ex": "The telescope took pictures of distant stars for ten years.",
+      "forms": [
+       "telescope"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "information collected for study",
+      "ex": "Scientists shared the data with researchers all over the world.",
+      "forms": [
+       "data"
+      ]
+     },
+     {
+      "w": "planet",
+      "pos": "noun",
+      "def": "a large object in space that moves around a star",
+      "ex": "Earth is a planet that moves around the sun.",
+      "forms": [
+       "planet",
+       "planets"
+      ]
+     },
+     {
+      "w": "black hole",
+      "pos": "noun",
+      "def": "an object in space with gravity so strong that nothing can escape it",
+      "ex": "A black hole was found very close to our solar system.",
+      "forms": [
+       "black hole",
+       "black holes"
+      ]
+     },
+     {
+      "w": "dormant",
+      "pos": "adjective",
+      "def": "not currently active",
+      "ex": "A dormant black hole does not pull in material, so it is hard to see.",
+      "forms": [
+       "dormant"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "catalogue",
+      "pos": "noun",
+      "def": "a complete, organised list of things",
+      "ex": "Scientists published the first full catalogue of dormant black holes in the Milky Way.",
+      "forms": [
+       "catalogue"
+      ]
+     },
+     {
+      "w": "exoplanet",
+      "pos": "noun",
+      "def": "a planet that orbits a star outside our solar system",
+      "ex": "Gaia confirmed around 500 exoplanets in its latest data release.",
+      "forms": [
+       "exoplanets"
+      ]
+     },
+     {
+      "w": "binary system",
+      "pos": "noun",
+      "def": "two stars or objects held together by gravity and orbiting each other",
+      "ex": "The black hole and the white dwarf form a binary system.",
+      "forms": [
+       "binary system"
+      ]
+     },
+     {
+      "w": "gravitational wobble",
+      "pos": "noun",
+      "def": "a slight irregular movement in a star caused by the gravity of a nearby object",
+      "ex": "Scientists found hidden black holes by measuring the gravitational wobble of companion stars.",
+      "forms": [
+       "wobble"
+      ]
+     },
+     {
+      "w": "comprehensive",
+      "pos": "adjective",
+      "def": "covering everything thoroughly, with nothing left out",
+      "ex": "The survey is the most comprehensive map of the Milky Way ever made.",
+      "forms": [
+       "comprehensive"
+      ]
+     },
+     {
+      "w": "tranche",
+      "pos": "noun",
+      "def": "one part of a larger amount released at a particular time",
+      "ex": "The final tranche of data will be released around 2030.",
+      "forms": [
+       "tranche"
+      ]
+     },
+     {
+      "w": "luminosity",
+      "pos": "noun",
+      "def": "the total amount of light an object in space gives out",
+      "ex": "Scientists measured each star's luminosity, colour, and chemical composition.",
+      "forms": [
+       "luminosity"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the name of the European telescope in this story, and when was it retired?",
+     "Are there scientists or space agencies in your country that study the stars? What do you know about them?",
+     "Do you think it is worth spending billions of euros to study distant stars? Why or why not?"
+    ],
+    "high": [
+     "The article says the black holes were discovered by detecting a \"wobble\" in nearby stars. What does this tell us about how scientists find objects they cannot directly see?",
+     "Has a major scientific discovery ever changed the way you think about the world or about your place in it?",
+     "Some people argue that money spent on deep-space missions would be better used solving problems on Earth. How far do you agree?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+     "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+     "date": "2026-12-02"
+    },
+    {
+     "outlet": "CNA",
+     "headline": "Gaia telescope data offers most extensive survey yet of the Milky Way",
+     "url": "https://www.channelnewsasia.com/business/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-6598961",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Did you enjoy science lessons at school?",
+     "Are you interested in space or astronomy at all?",
+     "Do you ever watch science documentaries or read about scientific discoveries?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something that really surprised or amazed you.",
+     "points": [
+      "What you learned and where you found out about it.",
+      "When this happened.",
+      "Who you were with or who you told about it."
+     ],
+     "explain": "and explain why it had such a strong effect on you."
+    },
+    "p3": [
+     "Why do you think some people find it hard to get excited about scientific discoveries that have no obvious everyday use?",
+     "Should governments spend large amounts of money on space research? What are the arguments on both sides?",
+     "Some scientists say that exploring space helps solve problems on Earth. How convincing do you find this argument?",
+     "How should societies decide which areas of scientific research deserve the most funding, and who should make that decision?"
+    ]
+   }
+  },
+  {
+   "id": "uk-cancer-blood-test",
+   "order": 46,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "England offers a new blood test for hard-to-find cancers",
+    "high": "NHS launches world-first blood test programme for cancers of unknown origin"
+   },
+   "teaser": {
+    "low": "A blood test can now find where a mystery cancer started.",
+    "high": "England becomes the first country to offer a national genomic blood test for cancers that scans cannot locate."
+   },
+   "why": "Whether resources should go to rare cancers that affect relatively few patients, and how quickly new medical technology should become standard care.",
+   "exam": "To what extent should national health systems prioritise funding for rare conditions when the same money could benefit far larger numbers of patients?",
+   "hook": {
+    "low": "Would you want to know exactly what illness you have, even if the news is bad?",
+    "high": "Should a national health service fast-track expensive new tests for rare conditions, or focus funding where it helps the most people?"
+   },
+   "text": {
+    "a2": "Some people get cancer, but doctors cannot find where it started. This is called cancer of unknown primary. It is hard to treat because doctors do not know which part of the body is sick. About 8,000 people in the UK get this kind of cancer every year.\n\nEngland's NHS now offers these patients a blood test. The test looks for tiny pieces of cancer DNA in the blood. These pieces help doctors understand where the cancer began. This means doctors can choose the right treatment more quickly. England is the first country to offer this test to everyone who needs it.",
+    "b1": "Some cancers spread through the body before doctors can find where they started. This is called cancer of unknown primary, or CUP. Scans and older tests often cannot solve the problem, which makes it very difficult to choose the right treatment. Around 8,000 people in the UK are diagnosed with CUP each year.\n\nEngland's NHS has now introduced a blood test for about 4,000 CUP patients a year. The test finds small fragments of cancer DNA that float in the bloodstream. These fragments work a little like a fingerprint — they can point to the original tissue where the cancer started. With this information, doctors can match patients to the right treatment or a clinical trial much sooner. England is said to be the first country to run this as a national programme.",
+    "b2": "When cancer spreads through the body before its starting point can be identified, it is called cancer of unknown primary, or CUP. Ordinary scans and biopsies often fail to locate the origin, leaving doctors without the information they need to choose effective treatment. CUP is thought to cause around 2–5% of all cancers worldwide and is one of the leading causes of cancer death.\n\nEngland's NHS has now launched what it describes as the world's first nationally run programme of genomic liquid biopsy testing, offering the blood test to roughly 4,000 CUP patients a year. The test detects tiny fragments of tumour DNA that cancer cells shed into the bloodstream. The pattern of these fragments acts like a fingerprint, pointing doctors towards the tissue where the cancer originally developed. Researchers found that blood testing identified more cancers successfully than traditional tissue testing. Doctors say the result is faster access to targeted therapies — treatments designed for a specific cancer type — which are generally more effective than older, untargeted approaches.",
+    "c1": "Cancer of unknown primary, or CUP, presents an unusual clinical problem: the disease has already spread, yet standard investigations — scans, biopsies, conventional tests — cannot establish where it originated. Without that information, oncologists are largely unable to prescribe targeted therapies, which are designed for specific cancer types and tend to outperform older, broader treatments. CUP accounts for an estimated 2–5% of cancers globally and ranks among the top four causes of cancer-related death, affecting around 8,000 people in the UK each year.\n\nEngland's NHS has now become the first health system in the world to offer genomic liquid biopsy testing as a nationally commissioned programme, making it available to approximately 4,000 CUP patients annually. The test analyses circulating tumour DNA — minute fragments shed by cancer cells into the bloodstream — whose patterns can indicate the tissue of origin much as a fingerprint identifies a person. UK research suggested the technique identified primary cancers in more patients than tissue biopsy alone. Clinicians argue this gives them the crucial missing piece: a likely diagnosis that unlocks access to targeted treatment or relevant clinical trials far sooner. Researchers are careful to note, however, that more work is needed to understand how CUP develops and whether earlier detection is possible, meaning the blood test, for now, addresses the consequences of the problem rather than its cause."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cancer",
+      "pos": "noun",
+      "def": "a serious illness where cells in the body grow in a way they should not",
+      "ex": "The doctor told her the blood test had found cancer.",
+      "forms": [
+       "cancer",
+       "cancers"
+      ]
+     },
+     {
+      "w": "primary",
+      "pos": "adjective",
+      "def": "first or most important; here, the place where a disease started",
+      "ex": "The primary cause of the fire was a faulty wire.",
+      "forms": [
+       "primary"
+      ]
+     },
+     {
+      "w": "treatment",
+      "pos": "noun",
+      "def": "the medical care given to someone who is ill",
+      "ex": "He finished his treatment at the hospital last month.",
+      "forms": [
+       "treatment"
+      ]
+     },
+     {
+      "w": "DNA",
+      "pos": "noun",
+      "def": "the chemical inside cells that carries information about a living thing",
+      "ex": "Scientists used DNA to identify the criminal.",
+      "forms": [
+       "DNA"
+      ]
+     },
+     {
+      "w": "bloodstream",
+      "pos": "noun",
+      "def": "the blood as it moves around the inside of the body",
+      "ex": "The medicine travels through the bloodstream to reach the heart.",
+      "forms": [
+       "bloodstream"
+      ]
+     },
+     {
+      "w": "diagnose",
+      "pos": "verb",
+      "def": "to find out officially what illness someone has",
+      "ex": "The doctor diagnosed her with flu after a short examination.",
+      "forms": [
+       "diagnosed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "genomic",
+      "pos": "adjective",
+      "def": "relating to the complete set of genetic information in a living thing",
+      "ex": "Genomic research has changed how doctors treat some cancers.",
+      "forms": [
+       "genomic"
+      ]
+     },
+     {
+      "w": "liquid biopsy",
+      "pos": "noun",
+      "def": "a test that looks for signs of disease in a blood sample rather than body tissue",
+      "ex": "The liquid biopsy detected tumour DNA in the patient's blood.",
+      "forms": [
+       "liquid biopsy"
+      ]
+     },
+     {
+      "w": "circulating",
+      "pos": "adjective",
+      "def": "moving continuously through a system",
+      "ex": "Circulating warm air kept the whole room comfortable.",
+      "forms": [
+       "circulating"
+      ]
+     },
+     {
+      "w": "targeted therapy",
+      "pos": "noun",
+      "def": "a medical treatment designed to attack a specific type of disease cell",
+      "ex": "Targeted therapy works better when doctors know exactly what kind of cancer it is.",
+      "forms": [
+       "targeted therapy",
+       "targeted therapies"
+      ]
+     },
+     {
+      "w": "oncologist",
+      "pos": "noun",
+      "def": "a doctor who specialises in treating cancer",
+      "ex": "The oncologist explained the results of the scan to the family.",
+      "forms": [
+       "oncologists"
+      ]
+     },
+     {
+      "w": "commission",
+      "pos": "verb",
+      "def": "to officially arrange for something to be provided or done",
+      "ex": "The government commissioned a report into hospital waiting times.",
+      "forms": [
+       "commissioned"
+      ]
+     },
+     {
+      "w": "fingerprint",
+      "pos": "noun",
+      "def": "a unique mark or pattern that identifies something or someone",
+      "ex": "Every person's fingerprint is different from everyone else's.",
+      "forms": [
+       "fingerprint"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the new blood test help doctors find out?",
+     "Do hospitals in your country use new technology quickly, or does it take a long time?",
+     "Do you think governments should spend more money on cancer research? Why?"
+    ],
+    "high": [
+     "Why were doctors unable to treat CUP patients effectively before this test existed?",
+     "Have you or someone you know ever had to wait a long time for a medical diagnosis? How did that feel?",
+     "Is it fair that patients in some countries get access to new medical tests years before patients in others?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+     "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health day to day?",
+     "Do you go for regular check-ups with a doctor?",
+     "Has a health scare — your own or someone close to you — ever made you think differently about your lifestyle?"
+    ],
+    "p2": {
+     "task": "Describe a time when medical care made an important difference to you or someone you know.",
+     "points": [
+      "What the health problem was.",
+      "When it happened.",
+      "Who was involved — patient, doctors, family."
+     ],
+     "explain": "and explain what you felt about the medical care that was provided."
+    },
+    "p3": [
+     "Why do you think early detection of serious illness is so important for a patient's chances of recovery?",
+     "Should healthcare systems prioritise common, widespread illnesses over rarer conditions that affect fewer people?",
+     "Some people argue that new and expensive medical technology should only become standard care once it has been tested for many years. Do you agree?",
+     "How should a government balance the cost of introducing new treatments with its responsibility to give every patient the best possible chance of survival?"
+    ]
+   }
+  },
+  {
+   "id": "energy-bills-uk",
+   "order": 47,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "UK energy bills will rise sharply in January",
+    "high": "Surging wholesale prices force UK households to rethink energy tariffs"
+   },
+   "teaser": {
+    "low": "Bills are going up 26% — here is what you can do about it.",
+    "high": "A war-driven price spike is pushing millions of households to weigh fixed deals against an uncertain market."
+   },
+   "why": "Whether governments should protect households from energy price shocks, and how much responsibility falls on individuals to cut their own use.",
+   "exam": "To what extent should governments intervene in energy markets to protect consumers from price volatility?",
+   "hook": {
+    "low": "Do you try to use less energy at home to save money?",
+    "high": "How much should ordinary households be expected to change their habits when energy prices are beyond their control?"
+   },
+   "text": {
+    "a2": "UK energy bills will go up by 26% in January. This is because of a war in Iran, which has pushed up the price of gas and electricity. The government will give £100 to millions of homes to help pay for winter energy costs.\n\nPeople can try to keep their bills lower. They can fix their energy price for one or two years so it does not change. They can also use less energy — for example, by turning down the heating a little or washing clothes at a lower temperature.",
+    "b1": "UK energy bills are set to rise by 26% in January after the war in Iran drove up wholesale gas and electricity prices. The government will pay £100 to millions of homes to help with winter costs, and people on low incomes will receive an extra £150 off their electricity bill.\n\nOne way to manage the increase is to switch to a fixed energy tariff, which locks in a price per unit for one or two years. However, if energy prices fall later, a fixed deal could end up costing more than a standard variable tariff. Experts advise checking exit fees carefully before signing up, and comparing deals from several suppliers, not just your own.",
+    "b2": "UK energy bills are expected to rise by 26% from January, driven by higher wholesale prices linked to the war in Iran. The government has announced a £100 payment for homes in lower council tax bands to help with winter costs, and households on means-tested benefits will receive £150 off their electricity bills automatically.\n\nFor consumers trying to limit the damage, one option is a fixed-rate tariff, which sets the price per unit of energy for a year or two. The appeal is predictability, but there is a real risk: if wholesale prices fall, those on fixed deals may end up paying more than those on variable tariffs. Consumer groups recommend checking exit fees closely, since breaking a fixed deal early can be expensive. Alongside tariff choices, experts point to small behavioural changes — lowering the boiler flow temperature, reducing the thermostat by one degree, washing clothes at 30°C — which can meaningfully cut consumption without large sacrifices.",
+    "c1": "UK energy bills are forecast to rise by 26% in January, a direct consequence of wholesale gas price increases driven by the war in Iran. The government has responded with a £100 payment to households in lower council tax bands and an automatic £150 discount on electricity bills for those receiving means-tested benefits — measures that offer partial relief but fall well short of covering the full increase for most families.\n\nThe central dilemma facing consumers is whether to fix their energy tariff. A fixed deal locks in the unit price of gas and electricity for one to two years, offering protection if prices continue to climb. But energy markets are volatile, and a prolonged fall in wholesale prices would leave households on fixed deals paying above the going rate with potentially heavy exit fees if they try to leave early. Consumer organisations advise comparing deals across all suppliers — not simply accepting what an existing supplier offers — and scrutinising the terms carefully. Beyond tariff strategy, experts argue that sustained reductions in consumption remain the most reliable hedge: small adjustments such as lowering boiler flow temperatures, reducing thermostat settings and changing laundry habits can compound into significant savings. The harder question is whether the burden of adaptation should fall primarily on individuals or whether the state has an obligation to insulate households more fully from price shocks originating in geopolitical events entirely outside their control."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "bill",
+      "pos": "noun",
+      "def": "money you must pay for a service you have used",
+      "ex": "My electricity bill was very high last month.",
+      "forms": [
+       "bill",
+       "bills"
+      ]
+     },
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "the price a company charges for a unit of energy",
+      "ex": "We changed to a cheaper tariff and saved money.",
+      "forms": [
+       "tariff"
+      ]
+     },
+     {
+      "w": "fix",
+      "pos": "verb",
+      "def": "to set a price so it does not change",
+      "ex": "They decided to fix their energy price for one year.",
+      "forms": [
+       "fix",
+       "fixed"
+      ]
+     },
+     {
+      "w": "unit",
+      "pos": "noun",
+      "def": "a standard amount used to measure energy use",
+      "ex": "Each unit of electricity costs about 25p.",
+      "forms": [
+       "unit",
+       "units"
+      ]
+     },
+     {
+      "w": "direct debit",
+      "pos": "noun",
+      "def": "a regular automatic payment taken from your bank",
+      "ex": "I pay my gas bill by direct debit every month.",
+      "forms": [
+       "direct debit"
+      ]
+     },
+     {
+      "w": "wholesale",
+      "pos": "adjective",
+      "def": "relating to the large-scale price before it reaches consumers",
+      "ex": "Wholesale gas prices went up after the conflict began.",
+      "forms": [
+       "wholesale"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "volatile",
+      "pos": "adjective",
+      "def": "changing quickly and unpredictably",
+      "ex": "Energy markets have been volatile since the conflict started.",
+      "forms": [
+       "volatile"
+      ]
+     },
+     {
+      "w": "predictability",
+      "pos": "noun",
+      "def": "the quality of being easy to forecast or expect",
+      "ex": "One reason people fix their tariff is for predictability.",
+      "forms": [
+       "predictability"
+      ]
+     },
+     {
+      "w": "means-tested",
+      "pos": "adjective",
+      "def": "available only to people whose income falls below a set level",
+      "ex": "The discount was means-tested, so not everyone qualified.",
+      "forms": [
+       "means-tested"
+      ]
+     },
+     {
+      "w": "consumption",
+      "pos": "noun",
+      "def": "the amount of something used over a period of time",
+      "ex": "Reducing consumption is the surest way to cut costs.",
+      "forms": [
+       "consumption"
+      ]
+     },
+     {
+      "w": "hedge",
+      "pos": "noun",
+      "def": "something done to reduce the risk of a loss",
+      "ex": "Fixing your rate can act as a hedge against rising prices.",
+      "forms": [
+       "hedge"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "verb",
+      "def": "to increase by adding to something repeatedly over time",
+      "ex": "Small daily savings can compound into a large annual reduction.",
+      "forms": [
+       "compound"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to how geography and politics shape world events",
+      "ex": "The price rise had a geopolitical cause, not a local one.",
+      "forms": [
+       "geopolitical"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What percentage will UK energy bills rise in January, and what caused this increase?",
+     "Do energy prices in your country change often, and does the government ever help people pay their bills?",
+     "Do you think it is fair that people have to change their habits at home because of a war in another country?"
+    ],
+    "high": [
+     "Why might a fixed-rate energy tariff end up costing a household more money than a variable tariff, even though it was chosen to save money?",
+     "In your country, how much responsibility do ordinary people feel for reducing their own energy use — and do you think that is the right attitude?",
+     "To what extent should governments protect households from energy price rises that are caused by events abroad, rather than by domestic policy?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Should I fix my energy bill? Four things to consider as prices soar",
+     "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you think much about how much money you spend on everyday things like electricity or heating?",
+     "Have you ever changed a habit at home to save money?",
+     "Do you talk about household costs with your family?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or your family had to manage money carefully because of a sudden unexpected cost.",
+     "points": [
+      "What the unexpected cost was.",
+      "When it happened.",
+      "Who in your family was most affected."
+     ],
+     "explain": "and explain how you or your family dealt with the situation."
+    },
+    "p3": [
+     "Why do sudden rises in the cost of everyday essentials like energy affect some households much more than others?",
+     "How much responsibility do you think ordinary people have to reduce their own energy use, compared with governments and large companies?",
+     "Some people argue that governments should fix energy prices to protect households, while others say this distorts the market. What do you think?",
+     "To what extent should a country's energy policy be driven by protecting consumers from short-term price shocks versus planning for long-term sustainability?"
+    ]
+   }
+  },
+  {
+   "id": "milan-la-scala-blackface",
+   "order": 48,
+   "place": "Milan, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 45.4654,
+   "lon": 9.1859,
+   "topic": "culture",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "follow": "Italy",
+   "title": {
+    "low": "Milan's most famous opera house stops using blackface",
+    "high": "La Scala breaks with tradition on blackface in Otello"
+   },
+   "teaser": {
+    "low": "For the first time, the singer playing Otello will not wear dark makeup.",
+    "high": "A landmark decision at La Scala reopens a debate Italy has been slow to close."
+   },
+   "why": "Whether removing blackface from opera is a matter of racial justice or an unwanted change to artistic tradition.",
+   "exam": "To what extent should performing arts institutions change historical practices when those practices are now considered offensive?",
+   "hook": {
+    "low": "Should theatres change old traditions when some people find them offensive?",
+    "high": "When does preserving artistic tradition become an excuse for ignoring the harm a practice causes?"
+   },
+   "text": {
+    "a2": "Milan's La Scala is one of the most famous opera houses in the world. This December, it will perform Verdi's opera Otello for the first time without blackface — the practice of a white actor painting their face dark to play a Black character. The opera first appeared at La Scala in 1887, and white singers have always worn dark makeup for the title role.\n\nMost major opera houses in London, New York and Paris stopped using blackface years ago. Some people in Italy still defend the practice as part of opera tradition. One singer in the new production said opera \"knows no racism.\" Others say that blackface has always been used to mock Black people and must stop.",
+    "b1": "Milan's La Scala opera house has decided to perform Verdi's Otello this December without blackface for the first time in the opera's history at that theatre. The character of Otello is described as a Moor — a term once used for people from North Africa — and white singers have traditionally darkened their faces for the role since the opera first appeared at La Scala in 1887.\n\nOpera houses in London, New York and Paris dropped the practice years ago. Italy has been slower to do so, and the decision has opened up a debate. The soprano playing Desdemona argued that blackface in opera carries no offensive intent and has different origins from the racist American tradition. Others point out that the two cannot so easily be separated, and that no other major theatre in the world still uses the practice.",
+    "b2": "Milan's La Scala has announced that its December production of Verdi's Otello will be staged without blackface — the first time in the opera's history at the theatre, which dates back to the work's debut there in 1887. Most major western opera houses abandoned the practice years ago, with New York's Metropolitan Opera dropping it in 2015. Italy has been an exception, and the announcement has reignited argument.\n\nOne soprano in the production defended historical stage makeup, arguing that blackface in opera carries no racist intent and that its origins are distinct from the American minstrel tradition, in which white performers used dark makeup to caricature enslaved Black people for audiences in the 19th century. La Scala's press office noted that Italy is the only country where this debate is still alive. Critics of the defence point out that the harm caused by an image does not depend on the intention behind it, and that the two traditions are difficult to keep apart once the same visual language is shared.",
+    "c1": "Milan's La Scala has broken with more than a century of institutional practice by staging its December production of Verdi's Otello without blackface. Since the opera's La Scala debut in 1887, white singers playing the title role have darkened their faces. The decision brings the theatre into line with most major western opera houses, which retired the practice by 2015 at the latest.\n\nThe announcement has exposed a fault line in Italian cultural life. The soprano playing Desdemona argued publicly that blackface in opera is a purely theatrical convention, free of offensive connotation, and that its origins are separate from American minstrelsy — the 19th-century entertainment form in which white performers used dark makeup to degrade and caricature enslaved Black people. La Scala's press office was blunter, observing that Italy stands alone among major opera nations in still treating this as an open question. The harder argument, which the soprano's defence sidesteps, is that the harm a visual image inflicts is not cancelled by the intentions of the person producing it. Audiences carry their own histories into a theatre. The image of a white face painted black has accrued a specific, documented meaning across two centuries, and separating opera from that history requires more than a claim that \"a voice has no colour.\" The decision at La Scala may settle the institutional question; it has plainly not settled the cultural one."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tradition",
+      "pos": "noun",
+      "def": "the way something has always been done, passed down over time",
+      "ex": "The school has a tradition of putting on a play every December.",
+      "forms": [
+       "tradition",
+       "traditional"
+      ]
+     },
+     {
+      "w": "blackface",
+      "pos": "noun",
+      "def": "dark makeup worn by a non-Black performer to play a Black character",
+      "ex": "The theatre decided to stop using blackface in its productions.",
+      "forms": [
+       "blackface"
+      ]
+     },
+     {
+      "w": "opera",
+      "pos": "noun",
+      "def": "a type of theatre where the story is sung, usually with an orchestra",
+      "ex": "She had never been to an opera before, but she loved it.",
+      "forms": [
+       "opera"
+      ]
+     },
+     {
+      "w": "offensive",
+      "pos": "adjective",
+      "def": "upsetting or insulting to people",
+      "ex": "He apologised after realising his comment was offensive.",
+      "forms": [
+       "offensive"
+      ]
+     },
+     {
+      "w": "practice",
+      "pos": "noun",
+      "def": "something done regularly, often as part of a tradition or job",
+      "ex": "Wearing a uniform is standard practice at that school.",
+      "forms": [
+       "practice",
+       "practice"
+      ]
+     },
+     {
+      "w": "defend",
+      "pos": "verb",
+      "def": "to say that something is acceptable or correct when others criticise it",
+      "ex": "She defended her decision to leave early.",
+      "forms": [
+       "defended",
+       "defend"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "minstrelsy",
+      "pos": "noun",
+      "def": "a 19th-century form of entertainment in which white performers mocked Black people using dark makeup",
+      "ex": "Minstrelsy shaped deeply harmful ideas about Black people that lasted for generations.",
+      "forms": [
+       "minstrelsy"
+      ]
+     },
+     {
+      "w": "convention",
+      "pos": "noun",
+      "def": "an accepted way of doing something in a particular art form or field",
+      "ex": "Breaking with theatrical convention can be powerful, but it can also confuse audiences.",
+      "forms": [
+       "convention",
+       "theatrical convention"
+      ]
+     },
+     {
+      "w": "connotation",
+      "pos": "noun",
+      "def": "an idea or feeling that a word or image suggests, beyond its basic meaning",
+      "ex": "The colour red has strong connotations of danger in many cultures.",
+      "forms": [
+       "connotation",
+       "offensive connotation"
+      ]
+     },
+     {
+      "w": "retire (a practice)",
+      "pos": "verb phrase",
+      "def": "to stop using something permanently, especially a tradition",
+      "ex": "The company retired several old policies after reviewing them.",
+      "forms": [
+       "retired"
+      ]
+     },
+     {
+      "w": "caricature",
+      "pos": "noun",
+      "def": "an exaggerated, mocking image or imitation of a person or group",
+      "ex": "The cartoon was not funny — it was a crude caricature.",
+      "forms": [
+       "caricature"
+      ]
+     },
+     {
+      "w": "accrued",
+      "pos": "verb",
+      "def": "built up gradually over time",
+      "ex": "The word had accrued meanings that its original users never intended.",
+      "forms": [
+       "accrued"
+      ]
+     },
+     {
+      "w": "intent",
+      "pos": "noun",
+      "def": "what a person means or wants to achieve by doing something",
+      "ex": "Good intent does not always prevent harm.",
+      "forms": [
+       "intent",
+       "intentions"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is new about La Scala's December production of Otello?",
+     "Is there a tradition in your country that some people want to keep and others want to change? What is it?",
+     "Do you think theatres should change old traditions if those traditions upset people? Why or why not?"
+    ],
+    "high": [
+     "The soprano argues that blackface in opera and blackface in American minstrelsy are separate traditions. What does the article suggest is wrong with that argument?",
+     "Have you ever seen a cultural tradition defended on the grounds of \"artistic intent\"? Did you find that defence convincing?",
+     "Who should decide when a performing arts tradition causes enough harm to be stopped — the artists, the audience, or society more broadly?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+     "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "italy-red-sea-warships",
+   "order": 49,
+   "place": "Rome, Italy",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 41.9028,
+   "lon": 12.4964,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "23 Nov",
+   "follow": "Italy",
+   "title": {
+    "low": "Italy wants to send warships to protect its ships in the Red Sea",
+    "high": "Italy threatens solo naval mission as EU allies fail to act on Red Sea threat"
+   },
+   "teaser": {
+    "low": "Italy may send its own warships because Europe is moving too slowly.",
+    "high": "Rome's patience with European inaction over Houthi attacks has run out."
+   },
+   "why": "When a country feels let down by its allies, should it act alone or keep waiting?",
+   "exam": "To what extent should individual countries take independent military action when international organisations fail to respond quickly enough?",
+   "hook": {
+    "low": "Should a country act alone if its allies will not help?",
+    "high": "When an alliance repeatedly fails to act, is a country right to go it alone?"
+   },
+   "text": {
+    "a2": "Italy wants to send warships to the Red Sea to protect its cargo ships. The Defence Minister says other European countries are not doing enough to help. Yemen's Houthi fighters have been attacking ships in the area, and the route is very important for Italian trade.\n\nAround 40 per cent of Italy's international trade passes through this area. When ships cannot use this route, they must travel around Africa instead. This takes much longer and costs a lot more money for Italian companies.",
+    "b1": "Italy's Defence Minister has warned that Italy is ready to send warships to the Red Sea without waiting for the European Union to agree. He says other European countries have not made real commitments to Operation Aspides, the EU mission set up in 2024 to protect ships from Houthi attacks. Italy already provides around a third of Europe's contribution to the mission, while some larger countries are doing far less.\n\nThe Red Sea route matters enormously to Italy. About 40 per cent of its international trade passes through the Suez Canal. When shipping companies avoid the route because of missile threats, their ships must travel around Africa instead. That means higher fuel costs, slower deliveries and higher prices — all of which hurt Italian businesses and their customers.",
+    "b2": "Italy's Defence Minister has told military officials to prepare for a possible independent naval mission to protect Italian cargo ships in the Red Sea, warning that European bureaucracy is becoming part of the problem rather than the solution. His frustration centres on Operation Aspides, the EU mission established in 2024 to protect commercial vessels from attacks by Yemen's Houthi movement. Italy already contributes around a third of the mission's operational strength, but other, larger European countries have made very few concrete commitments, despite calls from EU foreign policy chief Kaja Kallas for more warships.\n\nThe stakes are high for Italy. Around 40 per cent of its international trade travels through the Suez Canal, which connects the Mediterranean to the Red Sea. When companies judge the route too dangerous, their ships divert around the Cape of Good Hope instead — adding fuel costs, delays and higher insurance premiums. Italy has not announced a formal new military deployment, and any such decision would require approval from Parliament, but Rome has made its intentions clear: it will not wait indefinitely for its partners to act.",
+    "c1": "Italy's Defence Minister has instructed military planners to prepare for an independent naval operation to escort Italian merchant ships through the Red Sea, openly blaming European partners for failing to translate expressions of concern into concrete action. The frustration is directed at Operation Aspides, the EU protective mission launched in 2024, which Italy says it supports disproportionately — providing roughly a third of the operational contribution while considerably larger member states do substantially less. EU foreign policy chief Kaja Kallas has acknowledged that the mission needs more than ten warships to be effective, yet firm commitments remain absent.\n\nItaly's impatience has a clear economic basis. Approximately 40 per cent of its international trade moves through the Suez Canal. Houthi missile attacks off the Yemeni coast have already pushed many shipping companies to divert their vessels around the Cape of Good Hope, adding significant fuel costs, transit time, insurance premiums and logistical complexity. The knock-on effects reach Italian manufacturers and importers who rely on tightly scheduled supply chains. Italy has not formally announced a separate deployment — any such move requires parliamentary approval — but the warning carries weight. Rome is making the argument, with some force, that recognising a crisis and actually addressing it are two very different things, and that the gap between them has grown too wide to ignore."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "warship",
+      "pos": "noun",
+      "def": "a military ship used in war",
+      "ex": "The government sent a warship to protect the area.",
+      "forms": [
+       "warships"
+      ]
+     },
+     {
+      "w": "escort",
+      "pos": "verb",
+      "def": "to travel with someone or something to keep them safe",
+      "ex": "Police escorted the president through the city.",
+      "forms": [
+       "escort"
+      ]
+     },
+     {
+      "w": "route",
+      "pos": "noun",
+      "def": "the path taken to get from one place to another",
+      "ex": "The ship took a long route around Africa.",
+      "forms": [
+       "route"
+      ]
+     },
+     {
+      "w": "cargo",
+      "pos": "noun",
+      "def": "goods carried by a ship, plane or vehicle",
+      "ex": "The cargo ship was carrying machinery and clothing.",
+      "forms": [
+       "cargo"
+      ]
+     },
+     {
+      "w": "mission",
+      "pos": "noun",
+      "def": "an important task or job, especially a military one",
+      "ex": "The soldiers were sent on a rescue mission.",
+      "forms": [
+       "mission"
+      ]
+     },
+     {
+      "w": "trade",
+      "pos": "noun",
+      "def": "the buying and selling of goods between countries",
+      "ex": "Italy's trade with Asia depends on this shipping route.",
+      "forms": [
+       "trade"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "inaction",
+      "pos": "noun",
+      "def": "failure to do anything about a problem",
+      "ex": "The minister criticised the EU's inaction over the attacks.",
+      "forms": [
+       "inaction"
+      ]
+     },
+     {
+      "w": "disproportionate",
+      "pos": "adjective",
+      "def": "larger or smaller than what is fair or expected",
+      "ex": "Italy's contribution to the mission was disproportionate to its size.",
+      "forms": [
+       "disproportionately"
+      ]
+     },
+     {
+      "w": "commitment",
+      "pos": "noun",
+      "def": "a firm promise to do something",
+      "ex": "Several countries failed to make any real commitment.",
+      "forms": [
+       "commitments"
+      ]
+     },
+     {
+      "w": "logistics",
+      "pos": "noun",
+      "def": "the practical organisation of a complex operation",
+      "ex": "The diversion around Africa added enormous logistical complexity.",
+      "forms": [
+       "logistical"
+      ]
+     },
+     {
+      "w": "premium",
+      "pos": "noun",
+      "def": "an extra amount paid, especially for insurance",
+      "ex": "Higher insurance premiums made the route even more expensive.",
+      "forms": [
+       "premiums"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send military forces to a place for a specific purpose",
+      "ex": "The government decided to deploy two warships to the region.",
+      "forms": [
+       "deployment"
+      ]
+     },
+     {
+      "w": "operational",
+      "pos": "adjective",
+      "def": "ready to be used or already in active use",
+      "ex": "Only a few ships were fully operational.",
+      "forms": [
+       "operational",
+       "operationally"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why does Italy want to send warships to the Red Sea?",
+     "Does your country ever act alone when it disagrees with its allies?",
+     "Is it fair for a smaller country to do more work than a larger one in a shared mission?"
+    ],
+    "high": [
+     "What does Italy's complaint about Operation Aspides suggest about how the EU works in a crisis?",
+     "Has your country ever been in a situation where it felt let down by an international organisation?",
+     "Is it ever right for a country to break ranks with its allies over a security issue?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Euroweeklynews",
+     "headline": "Italy runs out of patience with Europe and prepares to send in warships",
+     "url": "https://euroweeklynews.com/2026/11/23/italy-runs-out-of-patience-with-europe-and-prepares-to-send-in-warships/",
+     "date": "2026-11-23"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is important for countries to work together to solve problems?",
+     "Have you ever had to do something alone because others did not help you?",
+     "Do you follow news about international events, or do you prefer local news?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to take action because you felt let down by other people",
+     "points": [
+      "What the situation was and what you needed help with",
+      "When this happened and how long you waited for others to act",
+      "Who else was involved and why they did not help as much as you expected"
+     ],
+     "explain": "and explain how you felt about having to act on your own and what the result was"
+    },
+    "p3": [
+     "In general, do you think countries benefit more from working together or from acting independently?",
+     "Why do you think some countries are willing to share responsibilities while others hold back?",
+     "When one member of a group does most of the work, what problems can that cause for the group in the long run?",
+     "Some people argue that international organisations like the EU make decision-making too slow to deal with urgent threats. How far do you agree with that view?"
+    ]
+   }
+  },
+  {
+   "id": "italy-population-loss",
+   "order": 50,
+   "place": "Washington D.C., USA",
+   "country": "Italy",
+   "region": "europe",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "follow": "Italy",
+   "title": {
+    "low": "The USA may lose people for the first time ever",
+    "high": "US population set to fall for the first time in recorded history"
+   },
+   "teaser": {
+    "low": "A new study says fewer immigrants means fewer people in the country.",
+    "high": "Trump's immigration crackdown may have ended two and a half centuries of American population growth."
+   },
+   "why": "Whether strict immigration limits help or hurt a country's workers and economy is something people strongly disagree about.",
+   "exam": "To what extent should governments use immigration policy to manage population and economic growth?",
+   "hook": {
+    "low": "Does your country need more people or fewer?",
+    "high": "Should a government encourage immigration to prevent population decline, even if voters oppose it?"
+   },
+   "text": {
+    "a2": "For the first time since 1790, the number of people living in the USA may fall in 2026. A study from the Brookings Institution says President Trump's immigration policies are the main reason. Fewer people are coming to the country, and many have been deported.\n\nThe USA also has record low birth rates, so experts say the population could keep falling. Countries like Italy, China and Japan already have this problem. One researcher said fewer people means slower economic growth and fewer students in schools.",
+    "b1": "For the first time since records began in 1790, the US population looks likely to fall in 2026. A study by the Brookings Institution says Trump's tough immigration policies are the main cause. Up to 890,000 fewer immigrants could be living in the country by the end of the year, due to deportations and fewer people choosing to come.\n\nBecause US birth rates are already at record lows, researchers say population losses could continue for years. One author of the study said this would mean fewer consumers and slower economic growth. The White House argues the policies are working as planned, saying deportations are pushing down rents and raising wages — but many economists disagree with that claim.",
+    "b2": "For the first time since the US census began in 1790, the country's population is expected to fall in 2026. A Brookings Institution study points to President Trump's immigration crackdown as the main driver. Up to 890,000 fewer immigrants could be in the country by year's end, the result of large-scale deportations, the removal of legal status from refugees, and fewer migrants choosing to come at all.\n\nWith birth rates already at historic lows, the study projects annual losses could reach 700,000 by 2027 and 2028. Researcher Tara Watson said this means \"fewer consumers, fewer people inventing new things,\" and slower overall economic growth. The White House counters that the policies are working as intended, with lower rents and higher wages for American workers. Most economists challenge that view: a 2024 Congressional Budget Office report found high immigration had boosted GDP and reduced the federal deficit. School enrolment has already dropped in several states, and five states have begun losing population outright.",
+    "c1": "For the first time in the 236 years since census records began, the United States appears set to lose population in 2026 — a historic break from a national identity built on growth and expansion. A Brookings Institution study attributes the shift primarily to the Trump administration's immigration crackdown, which has combined mass deportations, the stripping of legal status from refugees, and a broader deterrent effect that has reduced voluntary migration. The result, the study projects, could be as many as 890,000 fewer immigrants by year's end, with annual losses potentially climbing to 700,000 in subsequent years.\n\nThe debate that follows is sharpest where the economics are concerned. The White House frames the decline as a policy success — reduced competition for housing and jobs, with lower rents and rising wages for American workers. But that account sits uneasily with independent research. Both the Congressional Budget Office and the Cato Institute have found that immigration-driven population growth has historically strengthened the economy and reduced the deficit. Researcher Tara Watson of Brookings warned that the US may have damaged its longstanding reputation as the world's preferred destination for workers and entrepreneurs, an advantage she described as \"eroded to a significant extent.\" With birth rates at record lows, she argued the country faces a structural problem that immigration policy alone cannot solve — but that reversing course on that policy may be the only lever available."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "deport",
+      "pos": "verb",
+      "def": "to officially force someone to leave a country",
+      "ex": "Several families were deported last year.",
+      "forms": [
+       "deported",
+       "deportations"
+      ]
+     },
+     {
+      "w": "population",
+      "pos": "noun",
+      "def": "the total number of people living in a place",
+      "ex": "The city's population grew quickly.",
+      "forms": [
+       "population"
+      ]
+     },
+     {
+      "w": "birth rate",
+      "pos": "noun",
+      "def": "how often babies are born compared to the total number of people",
+      "ex": "The birth rate has fallen every year.",
+      "forms": [
+       "birth rates"
+      ]
+     },
+     {
+      "w": "census",
+      "pos": "noun",
+      "def": "an official count of all the people in a country",
+      "ex": "The government carries out a census every ten years.",
+      "forms": [
+       "census"
+      ]
+     },
+     {
+      "w": "economic growth",
+      "pos": "noun",
+      "def": "when a country's economy gets bigger and produces more",
+      "ex": "Low birth rates can slow economic growth.",
+      "forms": [
+       "economic growth"
+      ]
+     },
+     {
+      "w": "researcher",
+      "pos": "noun",
+      "def": "a person who studies something carefully to find facts",
+      "ex": "The researcher published her findings last week.",
+      "forms": [
+       "researcher",
+       "researchers"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "crackdown",
+      "pos": "noun",
+      "def": "strong action taken to stop or reduce something",
+      "ex": "The government's crackdown on smuggling began in January.",
+      "forms": [
+       "crackdown"
+      ]
+     },
+     {
+      "w": "deterrent",
+      "pos": "noun",
+      "def": "something that makes people less likely to do something",
+      "ex": "Long sentences are used as a deterrent to crime.",
+      "forms": [
+       "deterrent effect"
+      ]
+     },
+     {
+      "w": "attribute",
+      "pos": "verb",
+      "def": "to say something is caused by a particular thing or person",
+      "ex": "She attributed the company's success to hard work.",
+      "forms": [
+       "attributes",
+       "attributed"
+      ]
+     },
+     {
+      "w": "deficit",
+      "pos": "noun",
+      "def": "the amount by which spending is greater than income",
+      "ex": "The federal deficit grew during the recession.",
+      "forms": [
+       "deficit"
+      ]
+     },
+     {
+      "w": "demographic",
+      "pos": "adjective",
+      "def": "relating to the study of population and how it changes",
+      "ex": "Demographic challenges affect many wealthy countries.",
+      "forms": [
+       "demographic"
+      ]
+     },
+     {
+      "w": "erode",
+      "pos": "verb",
+      "def": "to slowly reduce or weaken something over time",
+      "ex": "Years of scandal eroded public trust in the government.",
+      "forms": [
+       "eroded"
+      ]
+     },
+     {
+      "w": "projection",
+      "pos": "noun",
+      "def": "a calculation of what is likely to happen in the future",
+      "ex": "The projection showed rising costs over five years.",
+      "forms": [
+       "projections",
+       "projected"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why might the US population fall in 2026, according to the study?",
+     "Has the population in your country been growing or falling in recent years?",
+     "Do you think strict immigration rules are good or bad for a country?"
+    ],
+    "high": [
+     "What does Watson mean when she says the US has \"eroded\" its reputation, and why might that be hard to reverse?",
+     "Has your country ever used immigration policy to respond to a falling population? What happened?",
+     "Is it possible for a country to have both strict immigration controls and a healthy economy? What would need to be true?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NPR",
+     "headline": "U.S. faces likely population loss for first time in nation's history",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "special-ed-teacher-vacancies",
+   "order": 51,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "education",
+   "mood": "serious",
+   "dateText": "30 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "Virginia cannot find enough special education teachers",
+    "high": "Virginia's special education staffing crisis deepens as vacancies reach 755"
+   },
+   "teaser": {
+    "low": "Nearly 800 teaching posts for disabled students are empty in Virginia.",
+    "high": "A state report warns that 188,000 students with disabilities may not get the qualified teachers they are entitled to."
+   },
+   "why": "Who is responsible when a state repeatedly fails to staff schools for its most vulnerable students — the government, the schools, or society?",
+   "exam": "To what extent should governments use financial incentives to solve public-sector staffing shortages?",
+   "hook": {
+    "low": "Should teachers who work in harder jobs earn more money?",
+    "high": "Is higher pay alone enough to attract and keep teachers in the most demanding roles?"
+   },
+   "text": {
+    "a2": "Virginia has 755 empty posts for special education teachers. These teachers work with students who have disabilities. Without them, students may not get the help they need. The state government published a report about this problem in December 2026.\n\nThe number of qualified special education teachers has fallen a lot since 2012. Some schools are trying new ways to keep teachers in their jobs. One pilot programme kept more than 95% of teachers working for over two years. The state now wants more money, better training, and stronger support for these teachers.",
+    "b1": "A Virginia state report published in December 2026 found 755 empty teaching posts in special education — the biggest staffing problem in the whole school system. Virginia currently serves around 188,000 students with disabilities, which is 8,000 more than the previous year. In poorer and more remote areas, the shortage is even harder to manage.\n\nThe number of trained special education teachers dropped from around 13,500 in 2012 to under 9,000 in 2024. However, one retention programme showed real promise: more than 95% of participating teachers stayed in their jobs for over two years. The state is now recommending better pay, stronger mentoring, and clearer career pathways to bring more people into the profession and persuade them to stay.",
+    "b2": "A report from Virginia's Department of Education, published in December 2026, confirmed that special education remains the state's most serious teacher shortage, with 755 vacancies. The state educates roughly 188,000 students with disabilities — a figure that has grown by 8,000 in a single year. Rural and coastal regions face the greatest difficulties, though the report named no individual school district.\n\nThe pipeline of qualified teachers has shrunk sharply, falling by nearly a third between 2012 and 2024. Changes in student needs and staffing ratios are adding further pressure. On the positive side, a retention pilot reported that over 95% of participants remained employed for more than two years, suggesting that mentoring, administrative support, and decent working conditions matter as much as salary. The state is urging lawmakers to raise financial incentives, broaden the routes into the profession, and improve the data collected on why teachers leave — so that future policy is built on evidence rather than guesswork.",
+    "c1": "Virginia's Department of Education reported in December 2026 that 755 special education teaching posts remain unfilled, making this the most persistent and critical staffing shortage in the state's school system. With roughly 188,000 students with disabilities currently enrolled — up 8,000 on the previous year — the gap between need and provision is widening. Hard-to-staff rural and coastal communities bear a disproportionate share of the problem, though the report stopped short of naming individual districts outside a handful of targeted initiatives.\n\nThe qualified-teacher pipeline has contracted by roughly a third since 2012, a decline the report attributes partly to growing complexity in student needs and shifting staffing ratios. Yet the findings are not entirely bleak. A retention pilot achieved a retention rate above 95% over two years, pointing to a conclusion that salary alone does not determine whether teachers stay: mentoring, manageable workloads, and genuine administrative support appear equally decisive. The state is now pressing lawmakers to increase financial incentives, widen alternative licensure routes, and — crucially — collect far better data on vacancies, turnover, and the reasons teachers leave. Without that evidence base, the report implies, well-intentioned policy risks repeating the same cycle of short-term fixes and long-term decline. Proposed legislation would also align Virginia's law more closely with the federal Individuals with Disabilities Education Act, reinforcing the right of disabled students to a free and appropriate public education."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "vacancy",
+      "pos": "noun",
+      "def": "a job that nobody is doing yet",
+      "ex": "The school advertised a vacancy for a maths teacher.",
+      "forms": [
+       "vacancies"
+      ]
+     },
+     {
+      "w": "disability",
+      "pos": "noun",
+      "def": "a condition that makes some part of daily life harder for a person",
+      "ex": "She has a physical disability but plays sport at a high level.",
+      "forms": [
+       "disabilities"
+      ]
+     },
+     {
+      "w": "shortage",
+      "pos": "noun",
+      "def": "a situation where there is not enough of something needed",
+      "ex": "There is a serious shortage of nurses in the region.",
+      "forms": [
+       "shortage"
+      ]
+     },
+     {
+      "w": "qualified",
+      "pos": "adjective",
+      "def": "having the training and certificates needed to do a job",
+      "ex": "Only qualified electricians should work on the wiring.",
+      "forms": [
+       "qualified"
+      ]
+     },
+     {
+      "w": "retention",
+      "pos": "noun",
+      "def": "keeping people in a job once they have started",
+      "ex": "Good retention means fewer staff leave each year.",
+      "forms": [
+       "retention"
+      ]
+     },
+     {
+      "w": "pilot",
+      "pos": "noun",
+      "def": "a small test of something before it is used more widely",
+      "ex": "The company ran a pilot of the new system in one office.",
+      "forms": [
+       "pilot"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "pipeline",
+      "pos": "noun",
+      "def": "the supply of new people coming into a profession",
+      "ex": "The army is worried about a shrinking pipeline of recruits.",
+      "forms": [
+       "pipeline"
+      ]
+     },
+     {
+      "w": "disproportionate",
+      "pos": "adjective",
+      "def": "larger or smaller than would be fair or expected",
+      "ex": "Poor areas carry a disproportionate share of the tax burden.",
+      "forms": [
+       "disproportionate"
+      ]
+     },
+     {
+      "w": "licensure",
+      "pos": "noun",
+      "def": "the official process of giving someone a licence to work in a profession",
+      "ex": "New licensure rules made it easier to become a nurse.",
+      "forms": [
+       "licensure"
+      ]
+     },
+     {
+      "w": "provision",
+      "pos": "noun",
+      "def": "the act of supplying something that people need",
+      "ex": "Provision of childcare in rural areas is very limited.",
+      "forms": [
+       "provision"
+      ]
+     },
+     {
+      "w": "incentive",
+      "pos": "noun",
+      "def": "something, often money, that encourages a person to do something",
+      "ex": "The government offered a financial incentive to businesses that hired young workers.",
+      "forms": [
+       "incentives"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact of being responsible for decisions and having to explain them",
+      "ex": "There is little accountability when public money is wasted.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "entitlement",
+      "pos": "noun",
+      "def": "an official right to receive something",
+      "ex": "Every child has a legal entitlement to education.",
+      "forms": [
+       "entitled"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many special education teacher posts are empty in Virginia?",
+     "Is there a shortage of teachers in a subject or area where you live?",
+     "What do you think is the best way to persuade good teachers to stay in their jobs?"
+    ],
+    "high": [
+     "What does the report suggest about why money alone may not solve the teacher shortage?",
+     "Have you ever worked in, or known someone in, a job where people leave quickly? What made it hard to stay?",
+     "Who do you think should be held responsible when students with disabilities do not receive the support they are legally entitled to?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Wydaily",
+     "headline": "Virginia reports 755 special education teacher vacancies as staffing shortage persists",
+     "url": "https://wydaily.com/latest/education/2026/12/01/virginia-reports-755-special-education-teacher-vacancies-as-staffing-shortage-persists/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "measles-death-virginia",
+   "order": 52,
+   "place": "Richmond, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.5407,
+   "lon": -77.436,
+   "topic": "health",
+   "mood": "serious",
+   "dateText": "21 Nov",
+   "follow": "Virginia",
+   "title": {
+    "low": "A child in Virginia dies from measles",
+    "high": "Virginia measles death signals a national crisis"
+   },
+   "teaser": {
+    "low": "A young child has died from measles in Virginia — the first such death there since 1978.",
+    "high": "Virginia's first measles death in nearly 50 years comes as the US loses its long-held elimination status."
+   },
+   "why": "Whether governments should make childhood vaccinations compulsory, and who is responsible when outbreaks spread.",
+   "exam": "To what extent should individual freedom be limited when personal health choices affect public safety?",
+   "hook": {
+    "low": "Should children have to be vaccinated before they can go to school?",
+    "high": "When a parent refuses to vaccinate their child, should the state have the right to intervene?"
+   },
+   "text": {
+    "a2": "A child in Virginia, USA, has died from measles. The child was four years old or younger. It is the first measles death in Virginia since 1978. The state has had 220 measles cases this year. Most of the sick children were not vaccinated.\n\nThe outbreak is not only in Virginia. Pennsylvania has had the most cases in the country, with over 1,600 people infected and eight deaths. The US has now lost its status as a country that had stopped measles. Doctors say the situation is getting worse.",
+    "b1": "A young child in Virginia has died from measles, making it the state's first measles death since 1978. The child was aged four or younger. Health officials did not give further details about the child, including whether they had been vaccinated. Virginia has recorded 220 measles cases this year, and the majority — 179 cases — involved people who were unvaccinated.\n\nThe death is part of a larger national outbreak. Pennsylvania has reported over 1,600 cases and eight deaths, the highest numbers in the country. The US has recently lost its \"measles elimination\" status, which it had held for 26 years. An immunologist described measles as \"gaining a foothold\" in the country, calling the situation alarming.",
+    "b2": "Virginia has recorded its first measles-related death since 1978. The child who died was four years old or younger, and the state's health department declined to release further details, including vaccination status, citing the family's privacy. Of Virginia's 220 measles cases this year, 179 involved unvaccinated individuals, with outbreaks concentrated mainly in Buckingham and Charlotte counties in the central part of the state.\n\nThe death comes as the US faces a serious national outbreak. Pennsylvania alone has reported more than 1,600 cases and eight deaths, while New York and Wisconsin have also recorded fatalities. The outbreak has been severe enough to strip the US of the measles elimination status it had maintained for 26 years. There is also a dispute over the death count: federal health authorities under the Trump administration began using a different data source, producing figures that do not match the numbers reported by individual states.",
+    "c1": "Virginia has reported its first measles-related death since 1978, involving a child aged four or younger. State health officials withheld further details, including vaccination status, on grounds of family privacy. The figures behind the death, however, are stark: of Virginia's 220 cases recorded so far this year, 179 involved unvaccinated individuals. The outbreak is concentrated in the state's central region, with Buckingham County alone accounting for 127 cases.\n\nThe death sits within a deepening national crisis. Pennsylvania has borne the heaviest toll, with more than 1,600 confirmed cases and eight deaths; Wisconsin and New York have also recorded fatalities. The scale of the outbreak has been sufficient to cost the US its measles elimination status, a designation it had held for 26 years. Adding a further layer of concern, a discrepancy has emerged between state-level death figures and those published by federal authorities, after the CDC — operating under a health secretary appointed by the Trump administration — switched to a different mortality data source. An immunologist warned that measles is \"gaining a foothold\" in the US, a phrase that carries weight given that the disease was considered effectively defeated a generation ago."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "measles",
+      "pos": "noun",
+      "def": "a serious infectious disease that causes a rash and fever",
+      "ex": "The doctor said measles can be very dangerous for young children.",
+      "forms": [
+       "measles"
+      ]
+     },
+     {
+      "w": "vaccinated",
+      "pos": "adjective",
+      "def": "protected against a disease by a vaccine injection",
+      "ex": "Most of the sick children had not been vaccinated.",
+      "forms": [
+       "vaccinated",
+       "unvaccinated"
+      ]
+     },
+     {
+      "w": "outbreak",
+      "pos": "noun",
+      "def": "a sudden spread of a disease affecting many people",
+      "ex": "The outbreak started in one county and spread quickly.",
+      "forms": [
+       "outbreak"
+      ]
+     },
+     {
+      "w": "infectious",
+      "pos": "adjective",
+      "def": "able to pass easily from one person to another",
+      "ex": "Measles is one of the most infectious diseases known.",
+      "forms": [
+       "infectious"
+      ]
+     },
+     {
+      "w": "elimination",
+      "pos": "noun",
+      "def": "the removal of something completely so it no longer exists",
+      "ex": "The country celebrated the elimination of the disease.",
+      "forms": [
+       "elimination"
+      ]
+     },
+     {
+      "w": "status",
+      "pos": "noun",
+      "def": "an official position or condition that is recognised by others",
+      "ex": "The US lost its special health status this year.",
+      "forms": [
+       "status"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "foothold",
+      "pos": "noun",
+      "def": "an early position from which something can grow stronger",
+      "ex": "The virus gained a foothold in communities with low vaccination rates.",
+      "forms": [
+       "foothold",
+       "gaining a foothold"
+      ]
+     },
+     {
+      "w": "fatality",
+      "pos": "noun",
+      "def": "a death caused by an accident, disease or disaster",
+      "ex": "Each new fatality increased pressure on health officials to act.",
+      "forms": [
+       "fatalities"
+      ]
+     },
+     {
+      "w": "discrepancy",
+      "pos": "noun",
+      "def": "a difference between two sets of figures or facts that should match",
+      "ex": "There was a clear discrepancy between what the state reported and what the government published.",
+      "forms": [
+       "discrepancy"
+      ]
+     },
+     {
+      "w": "designation",
+      "pos": "noun",
+      "def": "an official label or status given to something",
+      "ex": "Losing the elimination designation was seen as a serious public health failure.",
+      "forms": [
+       "designation"
+      ]
+     },
+     {
+      "w": "concentrated",
+      "pos": "adjective",
+      "def": "gathered or occurring heavily in one particular place",
+      "ex": "Cases were concentrated in a small number of rural counties.",
+      "forms": [
+       "concentrated"
+      ]
+     },
+     {
+      "w": "withheld",
+      "pos": "verb",
+      "def": "chose not to give or reveal information",
+      "ex": "The department withheld the child's details to protect the family.",
+      "forms": [
+       "withheld"
+      ]
+     },
+     {
+      "w": "toll",
+      "pos": "noun",
+      "def": "the total number of deaths or losses caused by something",
+      "ex": "The final death toll from the outbreak remained unclear.",
+      "forms": [
+       "toll"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many measles cases has Virginia reported this year, and how many of those people were not vaccinated?",
+     "Is measles vaccination common or compulsory where you live? Have attitudes to vaccination changed in recent years?",
+     "Do you think parents should be allowed to choose not to vaccinate their children? Why or why not?"
+    ],
+    "high": [
+     "What does the discrepancy between state and federal death figures suggest about how health data is being managed under the current administration?",
+     "Have you ever seen public trust in official health advice change in your country? What caused it, and what were the effects?",
+     "Some people argue that refusing vaccination is a personal right; others say it is a danger to the whole community. Where do you stand, and why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Virginia child dies in state’s first measles-associated death of 2026",
+     "url": "https://www.theguardian.com/us-news/2026/nov/21/virginia-child-dies-measles",
+     "date": "2026-11-21"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "Do you usually go to the doctor for regular check-ups, or only when you feel ill?",
+     "Did you have any vaccinations as a child that you can remember?",
+     "How do people in your country generally feel about visiting hospitals or clinics?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know was seriously ill",
+     "points": [
+      "what the illness was",
+      "when this happened",
+      "who helped during that time"
+     ],
+     "explain": "and explain how the experience affected you or your family"
+    },
+    "p3": [
+     "Why do you think some parents choose not to vaccinate their children?",
+     "Should governments have the right to make certain vaccinations compulsory for children? Why or why not?",
+     "When a disease spreads because some people are unvaccinated, who do you think should take responsibility — the government, parents, or someone else?",
+     "Some people argue that individual freedom is more important than public health rules. To what extent do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-schengen-crossings",
+   "order": 53,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "follow": "Cyprus",
+   "title": {
+    "low": "Cyprus joins Schengen but border crossings stay the same",
+    "high": "Cyprus enters Schengen zone with Green Line rules unchanged"
+   },
+   "teaser": {
+    "low": "The government says the crossing points between the two sides of Cyprus will not change.",
+    "high": "Officials confirm that joining Schengen will not harden the Green Line or restrict who can cross."
+   },
+   "why": "Whether keeping special rules for a divided island is a fair compromise, or just a way of avoiding a harder political problem.",
+   "exam": "To what extent should international agreements make exceptions for countries with unresolved territorial divisions?",
+   "hook": {
+    "low": "Have you ever crossed a border that felt strange or unfair?",
+    "high": "Should a country with an unresolved territorial division be treated differently under international border agreements?"
+   },
+   "text": {
+    "a2": "Cyprus is joining the Schengen zone. This means people can travel between most European countries without showing their passport. But Cyprus is a divided island. The northern part is controlled by Turkish Cypriots, and the two sides are separated by a line called the Green Line.\n\nThe Cypriot government says the nine crossing points on the Green Line will not change. The same checks as before will continue. Some Turkish Cypriots were worried that the crossings would become harder. The government says this will not happen.",
+    "b1": "Cyprus is set to join the Schengen zone, the group of European countries where people can move freely without passport checks at internal borders. However, Cyprus has a special situation. The island is divided, and nine crossing points along the Green Line connect the two sides.\n\nThe government spokesman said that joining Schengen will not change how these crossings work. The same rules will stay in place, including special arrangements for family members and crossings for humanitarian reasons. Turkish Cypriots had worried that the Green Line might become a harder, stricter border. For now, those fears appear to have been set aside.",
+    "b2": "Cyprus is preparing to join the Schengen zone, but its divided status makes the situation more complicated than for most countries. The island has been split since 1974, with nine crossing points along the Green Line connecting the government-controlled south to the Turkish Cypriot north.\n\nThe government spokesman confirmed that joining Schengen will not change procedures at those crossing points. The Green Line regulation, which is written into EU law, will continue to apply. This means that existing checks remain, but the stricter border systems used at Schengen's external borders will not be installed there. Turkish Cypriots had feared the crossings could become harder or that some people might be blocked entirely. Officials say existing arrangements, including those for family members and humanitarian crossings, will stay in effect unless and until the island is reunified.",
+    "c1": "Cyprus's entry into the Schengen zone raises a question that most member states never have to face: what happens to an internal division that has no agreed political resolution? The island has been split since 1974, and the nine crossing points along the Green Line occupy an ambiguous legal position — they are not recognised as external borders, yet movement across them cannot be treated as ordinary free movement either.\n\nThe government spokesman was clear that existing procedures at the crossing points will continue unchanged, and that the Green Line regulation — embedded in EU law — remains the governing framework. This matters in practical terms: it means third-country nationals will still face passport checks when travelling onward into Europe, and that biometric systems used at Schengen's external borders will not be introduced at the Green Line crossings. Turkish Cypriots had long worried that Schengen membership might effectively harden the divide, restricting movement or imposing new bureaucratic burdens. Those concerns appear, for now, to have been addressed. But the arrangement is explicitly a holding position, contingent on Cyprus remaining divided. Reunification would change everything — and that prospect remains as distant as ever."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "crossing point",
+      "pos": "noun phrase",
+      "def": "a place where you are allowed to go from one side to the other",
+      "ex": "There are nine crossing points along the Green Line.",
+      "forms": [
+       "crossing points"
+      ]
+     },
+     {
+      "w": "border",
+      "pos": "noun",
+      "def": "the line that separates two countries or areas",
+      "ex": "Soldiers guard the border day and night.",
+      "forms": [
+       "border"
+      ]
+     },
+     {
+      "w": "divided",
+      "pos": "adjective",
+      "def": "split into two separate parts",
+      "ex": "The city was divided after the war.",
+      "forms": [
+       "divided"
+      ]
+     },
+     {
+      "w": "procedure",
+      "pos": "noun",
+      "def": "the official steps you follow to do something",
+      "ex": "The crossing procedure takes about ten minutes.",
+      "forms": [
+       "procedure",
+       "procedures"
+      ]
+     },
+     {
+      "w": "arrangement",
+      "pos": "noun",
+      "def": "a plan or agreement about how something will work",
+      "ex": "There is a special arrangement for family members.",
+      "forms": [
+       "arrangement",
+       "arrangements"
+      ]
+     },
+     {
+      "w": "humanitarian",
+      "pos": "adjective",
+      "def": "done to help people who are suffering or in danger",
+      "ex": "She was allowed to cross for humanitarian reasons.",
+      "forms": [
+       "humanitarian"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "ambiguous",
+      "pos": "adjective",
+      "def": "not clear; can be understood in more than one way",
+      "ex": "The contract used ambiguous language that caused problems later.",
+      "forms": [
+       "ambiguous"
+      ]
+     },
+     {
+      "w": "embedded",
+      "pos": "adjective",
+      "def": "firmly fixed inside something larger, so it is hard to remove",
+      "ex": "The rule is embedded in the country's constitution.",
+      "forms": [
+       "embedded"
+      ]
+     },
+     {
+      "w": "contingent",
+      "pos": "adjective",
+      "def": "depending on something else happening first",
+      "ex": "The deal is contingent on both sides agreeing.",
+      "forms": [
+       "contingent"
+      ]
+     },
+     {
+      "w": "biometric",
+      "pos": "adjective",
+      "def": "relating to measurements of the body used to identify a person",
+      "ex": "The new passport includes biometric data such as fingerprints.",
+      "forms": [
+       "biometric"
+      ]
+     },
+     {
+      "w": "resolution",
+      "pos": "noun",
+      "def": "a solution to a problem, especially one that has lasted a long time",
+      "ex": "The dispute reached no resolution after years of talks.",
+      "forms": [
+       "resolution"
+      ]
+     },
+     {
+      "w": "harden",
+      "pos": "verb",
+      "def": "to make something stricter or more difficult to pass through",
+      "ex": "New laws could harden the border and slow trade.",
+      "forms": [
+       "harden",
+       "hardened"
+      ]
+     },
+     {
+      "w": "governing",
+      "pos": "adjective",
+      "def": "having the official authority to control or regulate something",
+      "ex": "The governing framework for crossings is set by EU law.",
+      "forms": [
+       "governing"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many crossing points are there on the Green Line in Cyprus?",
+     "Is there a divided region or a complicated border near where you live or grew up?",
+     "Do you think it is fair to have different border rules for different parts of the same country?"
+    ],
+    "high": [
+     "What does the article suggest would happen to the crossing point rules if Cyprus were ever reunified?",
+     "Have you ever lived in or visited a place where a political division affected everyday life? How did it feel?",
+     "Is it right for the EU to allow one member state to operate under a different set of border rules because of an unresolved conflict?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "Letymbiotis: No changes to crossing points after Cyprus joins Schengen",
+     "url": "https://cyprus-mail.com/2026/12/02/letymbiotis-no-changes-to-crossing-points-after-cyprus-joins-schengen",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think it is easy or difficult to travel to other countries from where you live?",
+     "Have you ever had to show your passport or ID at a border? What was that like?",
+     "Do you think it matters which country's passport you hold? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when rules or regulations affected your travel plans",
+     "points": [
+      "what the rules were and how you found out about them",
+      "when this happened and where you were going",
+      "who was with you or who was affected"
+     ],
+     "explain": "and explain how you felt about the rules and whether you thought they were fair"
+    },
+    "p3": [
+     "Why do you think some countries find it easier to open their borders to neighbours than others?",
+     "When a country joins a larger political group, like the EU, should it have to follow all the same rules, or should exceptions be allowed for special situations?",
+     "Some people say that keeping old political problems unresolved simply passes the burden to future generations. Do you agree?",
+     "Is it ever truly possible for a government to treat citizens equally when part of its own territory is outside its control?"
+    ]
+   }
+  },
+  {
+   "id": "cyprus-urban-development",
+   "order": 54,
+   "place": "Nicosia, Cyprus",
+   "country": "Cyprus",
+   "region": "europe",
+   "lat": 35.1856,
+   "lon": 33.3823,
+   "topic": "cities",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "follow": "Cyprus",
+   "title": {
+    "low": "What Cyprus can learn from China's cities",
+    "high": "A Cypriot official brings home lessons from China's urban planning"
+   },
+   "teaser": {
+    "low": "A local official visits China and sees ideas that could help Cyprus.",
+    "high": "A deputy mayor returns from China with a case for long-term city planning over short political cycles."
+   },
+   "why": "Should small countries copy big-nation development models, and who should decide how cities grow?",
+   "exam": "To what extent should local governments follow long-term development plans rather than the priorities of whoever is currently in power?",
+   "hook": {
+    "low": "Does your city plan well for the future, or just fix problems as they appear?",
+    "high": "How far should urban planning be protected from short-term political priorities and election cycles?"
+   },
+   "text": {
+    "a2": "A Cypriot official travelled to China in November 2026 for a seminar on how to build better cities. He visited bridges, modern roads and old industrial areas that have been turned into parks and public spaces. He also rode a high-speed train from one city to another.\n\nHe came back with ideas for Cyprus. He thinks Cyprus needs better planning that continues even when governments change. He also wants roads and water pipes to be built together so companies do not keep digging up the same streets.",
+    "b1": "In November 2026, the deputy mayor of Tseri, a district within Nicosia, attended an international seminar in Nanchang, China. The event focused on urban infrastructure and sustainable development. He visited bridges, underground utility tunnels and a riverside area where old factories had been turned into parks, cycle paths and cultural spaces.\n\nHe returned with a clear message for Cyprus: city planning must look further ahead than the next election. In China, development follows plans that last many years, regardless of which government is in power. He argued that Cyprus needs the same approach, along with better coordination between public bodies so that different companies stop digging up the same roads separately.",
+    "b2": "In November 2026, the deputy mayor of Tseri attended a seminar in Nanchang, China, organised around urban infrastructure and sustainable development. Through visits, lectures and meetings with officials from several countries, he examined how China plans and builds its cities.\n\nWhat struck him most was not the scale of Chinese projects but the principle behind them: development guided by long-term plans that survive changes in political leadership. He also saw practical solutions that he believes Cyprus could adapt. Underground utility tunnels, for example, allow water, electricity and telecommunications networks to share a single corridor, removing the need for repeated roadworks by separate providers.\n\nHe was equally impressed by Shanghai's Yangpu Riverside, where former factories have been restored as public parks, cycle paths and cultural venues. His conclusion was that modernisation does not require erasing the past. Cyprus, he argued, needs coordinated long-term strategies, investment in public space, and urban planning that treats transport, housing and green areas as parts of one connected system.",
+    "c1": "In November 2026, Michalis Xypsitis, deputy mayor of Tseri within the Municipality of Lakatameia, attended a seminar in Nanchang, China on urban infrastructure and sustainable development. The visit came shortly after Cyprus's municipal reform of 2024, giving his observations immediate political relevance.\n\nThe lesson he drew was not primarily technical. What distinguished China's approach, in his view, was institutional continuity: successive five-year plans and longer national objectives ensure that major infrastructure investments are not held hostage to electoral cycles. He contrasted this with Cyprus, where road networks, land-use planning and public facilities regularly suffer from fragmented authority and inconsistent priorities between administrations.\n\nOn the technical side, he pointed to two ideas worth considering for Cyprus. Integrated utility tunnels place water, electricity and telecommunications networks in shared underground corridors, eliminating the cycle of repeated excavation that disrupts Cypriot streets. The concept of sponge cities — using drainage infrastructure combined with natural absorption to manage rainwater — could also address water management in a country with limited resources and a dry climate.\n\nHis visit to Shanghai added a cultural dimension. The transformation of Yangpu Riverside, once a heavy industrial zone, into public promenades, cycle paths and restored historic buildings offered a model he considered directly relevant: that development can honour existing urban identity rather than replace it. His broader argument was that the measure of good local government is not the number of projects announced but the lasting benefit those projects deliver to ordinary people."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "official",
+      "pos": "noun",
+      "def": "a person who works for a government or organisation",
+      "ex": "The official travelled to China to learn about city planning.",
+      "forms": [
+       "official"
+      ]
+     },
+     {
+      "w": "seminar",
+      "pos": "noun",
+      "def": "a meeting where people learn about and discuss a topic",
+      "ex": "She attended a seminar on building better roads.",
+      "forms": [
+       "seminar"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a city needs, such as roads and water pipes",
+      "ex": "Good infrastructure makes everyday life easier.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "planning",
+      "pos": "noun",
+      "def": "the work of deciding what to build and where",
+      "ex": "Without long-term planning, cities grow in a messy way.",
+      "forms": [
+       "planning"
+      ]
+     },
+     {
+      "w": "coordination",
+      "pos": "noun",
+      "def": "making sure different groups work together properly",
+      "ex": "Poor coordination meant three companies dug up the same road.",
+      "forms": [
+       "coordination"
+      ]
+     },
+     {
+      "w": "district",
+      "pos": "noun",
+      "def": "a part of a town or region with its own name or government",
+      "ex": "Tseri is a district within a larger municipality.",
+      "forms": [
+       "district"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "continuity",
+      "pos": "noun",
+      "def": "the quality of continuing without sudden changes or breaks",
+      "ex": "Continuity in planning means projects survive changes in government.",
+      "forms": [
+       "continuity"
+      ]
+     },
+     {
+      "w": "integrated",
+      "pos": "adjective",
+      "def": "designed so that different parts work together as one system",
+      "ex": "An integrated tunnel carries water, power and internet cables together.",
+      "forms": [
+       "integrated"
+      ]
+     },
+     {
+      "w": "resilience",
+      "pos": "noun",
+      "def": "the ability to recover quickly or cope with difficult conditions",
+      "ex": "Sponge cities are built for resilience against heavy rain.",
+      "forms": [
+       "resilience"
+      ]
+     },
+     {
+      "w": "fragmented",
+      "pos": "adjective",
+      "def": "broken into separate parts that do not connect well",
+      "ex": "Fragmented authority between agencies leads to wasted public money.",
+      "forms": [
+       "fragmented"
+      ]
+     },
+     {
+      "w": "revitalise",
+      "pos": "verb",
+      "def": "to give new life and energy to something that has declined",
+      "ex": "The city plans to revitalise the old industrial riverside.",
+      "forms": [
+       "revitalising"
+      ]
+     },
+     {
+      "w": "municipal",
+      "pos": "adjective",
+      "def": "relating to a town or city and its local government",
+      "ex": "The municipal reform of 2024 changed how local councils work.",
+      "forms": [
+       "municipal"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing steadily over a long period",
+      "ex": "Sustained investment in roads is only possible with long-term plans.",
+      "forms": [
+       "sustained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What two practical ideas did the official bring back from China for Cyprus?",
+     "In your city, do different companies often dig up the same roads separately?",
+     "Do you think city planners should protect old buildings and areas, or is it better to build new ones?"
+    ],
+    "high": [
+     "Why does the writer argue that basing urban development on elected administrations is a problem, and what does the Chinese model offer instead?",
+     "Has your city ever changed direction on a major project because of a change in government? What happened?",
+     "Is it realistic for a small country like Cyprus to apply lessons from a country as large and centralised as China?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Cyprus-mail",
+     "headline": "From China to Cyprus: Building better cities",
+     "url": "https://cyprus-mail.com/2026/12/02/from-china-to-cyprus-building-better-cities",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Cities and housing",
+    "p1": [
+     "Do you live in a house or an apartment?",
+     "What do you like most about the area where you live?",
+     "Has your neighbourhood changed much since you were a child?"
+    ],
+    "p2": {
+     "task": "Describe a city or town you have visited that impressed you",
+     "points": [
+      "what the place looked like",
+      "when you went there",
+      "who you were with"
+     ],
+     "explain": "and explain why the place made such a strong impression on you"
+    },
+    "p3": [
+     "What kinds of improvements do most cities need today?",
+     "Why is it sometimes difficult for local governments to carry out long-term plans for their cities?",
+     "To what extent should smaller countries follow the development models of larger, wealthier nations?",
+     "Who do you think should have the most say in deciding how a city grows — politicians, urban planners, businesses, or ordinary residents? Why?"
+    ]
+   }
+  },
+  {
+   "id": "sap-dev-systems-breach",
+   "order": 55,
+   "place": "Walldorf, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 49.2941,
+   "lon": 8.644,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "SAP hack",
+   "title": {
+    "low": "Hackers break into SAP computer systems",
+    "high": "SAP confirms security breach on developer platform"
+   },
+   "teaser": {
+    "low": "The German software giant says it found suspicious activity on its systems.",
+    "high": "SAP detected an intrusion on its GitHub infrastructure and moved quickly to limit the damage."
+   },
+   "why": "Companies often delay telling the public about cyberattacks — is that acceptable, or should there be a legal duty to report immediately?",
+   "exam": "To what extent should large technology companies be legally required to disclose cybersecurity incidents to the public, and how quickly?",
+   "hook": {
+    "low": "Would you trust a company that had been hacked with your personal data?",
+    "high": "When a major tech company is hacked, how much information do its customers have a right to know, and how soon?"
+   },
+   "text": {
+    "a2": "SAP is a large German software company. Last month, it found suspicious activity on its development systems. The systems were on a platform called GitHub, which programmers use to build software. SAP told the press it acted quickly to protect customers.\n\nThe company changed access keys and stopped some automatic processes. It said there is no sign that customer business data was stolen. But SAP has not explained exactly what happened or when. Several other big organisations were also hit by cyberattacks around the same time.",
+    "b1": "SAP, one of Germany's biggest software companies, has confirmed a security incident on its development systems. The suspicious activity was found on GitHub, a platform that developers use to write and share code. SAP told the German Press Agency it acted immediately to protect its customers and their data.\n\nInside the company, employees were told to check their login details and change their passwords if necessary. SAP also restricted access to GitHub, stopped certain automated processes and replaced security keys. The company says there is currently no evidence that customer business data was accessed. Investigators are still working to understand exactly what happened, and several details have not yet been made public.",
+    "b2": "SAP, the German software company, has confirmed a security incident affecting its development systems on GitHub, a platform widely used by programmers to store and manage code. The company said it detected suspicious activity and immediately took steps to protect its customers. Employees were also sent a letter asking them to review their security settings and update their credentials.\n\nAccording to sources inside SAP, the company restricted access to GitHub, halted automated development processes and replaced digital signing keys — measures that suggest the breach was taken seriously. The company has given the incident the internal codename \"Project Granite.\" Some sources claim attackers may have used AI tools to carry out the intrusion. SAP states that there is no current evidence of unauthorised access to customer business data, though the full extent of the incident has not been disclosed. The attack is part of a wider pattern: several major organisations, including FIFA and multiple US agencies, have recently been targeted by similar incidents.",
+    "c1": "SAP, one of the world's leading enterprise software companies, has acknowledged a security incident affecting its GitHub-based development infrastructure. GitHub is the platform SAP uses for building and delivering software, making it a highly sensitive target. The company told the German Press Agency it responded immediately, restricting access, replacing signing keys and suspending automated processes — the kind of measures that point to a credible and potentially serious breach.\n\nInternally, the incident has been assigned the codename \"Project Granite.\" Sources within the company suggest the attackers may have leveraged agentic AI, meaning software that can act autonomously to probe and exploit systems — a development that, if confirmed, would mark a notable shift in the sophistication of such attacks. SAP has stated that there is no current indication of unauthorised access to customers' business data, though it has stopped short of providing a full account of what was accessed or when the intrusion began. This deliberate vagueness illustrates a tension companies routinely face: transparency that reassures customers risks also informing attackers about the limits of what was discovered. The incident sits within a broader pattern of high-profile breaches targeting major institutions globally, raising persistent questions about whether voluntary disclosure practices are adequate or whether stricter legal obligations are needed."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "suspicious",
+      "pos": "adjective",
+      "def": "making you think something is wrong",
+      "ex": "The bank noticed suspicious activity on her account.",
+      "forms": [
+       "suspicious"
+      ]
+     },
+     {
+      "w": "incident",
+      "pos": "noun",
+      "def": "an unexpected and usually bad event",
+      "ex": "The company reported a security incident to the police.",
+      "forms": [
+       "incident"
+      ]
+     },
+     {
+      "w": "credentials",
+      "pos": "noun",
+      "def": "a username and password used to log in",
+      "ex": "She changed her credentials after the hack.",
+      "forms": [
+       "credentials",
+       "login credentials"
+      ]
+     },
+     {
+      "w": "access",
+      "pos": "noun",
+      "def": "the ability to enter or use something",
+      "ex": "The company blocked access to the system.",
+      "forms": [
+       "access"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a website or system used to do a particular kind of work",
+      "ex": "Developers use the platform to store their code.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "evidence",
+      "pos": "noun",
+      "def": "information that shows something is true or real",
+      "ex": "There was no evidence that any data was stolen.",
+      "forms": [
+       "evidence"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems and technology a company relies on",
+      "ex": "A cyberattack can damage a country's digital infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "intrusion",
+      "pos": "noun",
+      "def": "an unauthorised entry into a system or place",
+      "ex": "The intrusion was not discovered for several days.",
+      "forms": [
+       "intrusion"
+      ]
+     },
+     {
+      "w": "autonomous",
+      "pos": "adjective",
+      "def": "able to act and make decisions without human control",
+      "ex": "The software operates in an autonomous mode.",
+      "forms": [
+       "autonomously"
+      ]
+     },
+     {
+      "w": "disclosure",
+      "pos": "noun",
+      "def": "the act of making information public that was previously hidden",
+      "ex": "Full disclosure of the breach was delayed by weeks.",
+      "forms": [
+       "disclosure"
+      ]
+     },
+     {
+      "w": "sophisticated",
+      "pos": "adjective",
+      "def": "highly developed and using advanced methods",
+      "ex": "The attack was more sophisticated than anything seen before.",
+      "forms": [
+       "sophistication"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "verb",
+      "def": "to use something to gain an advantage",
+      "ex": "Criminals leverage stolen passwords to access other accounts.",
+      "forms": [
+       "leveraged"
+      ]
+     },
+     {
+      "w": "vagueness",
+      "pos": "noun",
+      "def": "the quality of being unclear or not giving enough detail",
+      "ex": "His vagueness about the timeline frustrated the investigators.",
+      "forms": [
+       "vagueness"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did SAP tell its employees to do after it found the suspicious activity?",
+     "Have you ever had to change a password because a website or app was hacked?",
+     "Do you think companies always tell the truth when they say customer data is safe?"
+    ],
+    "high": [
+     "What does the codename \"Project Granite\" suggest about how SAP wanted to handle this incident internally?",
+     "Has a data breach ever affected a company or service you use? How did you find out?",
+     "Should governments force companies to publish full details of cyberattacks within a set time, or does that create more risks than it solves?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Heise",
+     "headline": "SAP IT incident affects development systems",
+     "url": "https://www.heise.de/en/news/SAP-IT-incident-affects-development-systems-11540040.html",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "china-poland-trade-ties",
+   "order": 56,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "26 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "China and Poland want to do more business together",
+    "high": "China and Poland eye deeper trade and investment ties"
+   },
+   "teaser": {
+    "low": "Business leaders from both countries met to talk about working together.",
+    "high": "A Warsaw summit revealed where Chinese and Polish interests align — and what each side wants from the other."
+   },
+   "why": "Whether closer ties with China help Poland's economy or make it more dependent on a foreign power.",
+   "exam": "To what extent should European countries prioritise economic growth when deciding how closely to cooperate with China?",
+   "hook": {
+    "low": "Would you buy a Chinese car? Why or why not?",
+    "high": "When a foreign country invests heavily in your economy, does that bring opportunity or risk — or both?"
+   },
+   "text": {
+    "a2": "More than 250 business leaders and officials from China and Poland met in Warsaw last week. They talked about how the two countries can work together more closely. They discussed areas such as clean energy, farming, and the car industry.\n\nPoland wants to modernise its industries. China wants to reach European markets. Officials said Poland's location in Europe and its skilled workers make it a good partner for Chinese companies. They also said Polish consumers are already buying Chinese electric cars, which shows there is real interest on both sides.",
+    "b1": "Over 250 business leaders, government officials, and experts gathered in Warsaw for the 2026 China-Poland Business Summit. They agreed that the two countries have not yet used all the opportunities available to them. Clean energy, agriculture, food, technology, and cars were among the sectors discussed.\n\nPolish officials said their country has a strong industrial base and a large pool of qualified professionals. They also pointed to Poland's growing logistics industry, which could help Chinese companies send goods to other parts of Europe. For their part, Chinese representatives said trade between the two countries has grown steadily, and they want to expand investment further. Both sides described the relationship as beneficial to each other.",
+    "b2": "The 2026 China-Poland Business Summit brought together more than 250 participants in Warsaw to examine how the two countries could deepen their economic relationship. Delegates identified several promising sectors, including clean energy, agriculture, advanced manufacturing, and the automotive industry. The growing popularity of Chinese electric vehicles among Polish consumers was cited as a sign of genuine commercial opportunity.\n\nPolish officials highlighted their country's strengths: a skilled workforce, a solid industrial base, and a strategic position at the edge of the European Union. These factors, speakers argued, make Poland a natural gateway for Chinese goods entering European markets. China's ambassador pointed to steady growth in bilateral trade and called for joint efforts to keep global supply chains stable. Both sides presented the relationship as mutually beneficial, though the summit itself was organised with Chinese state media involvement, which is worth noting when reading its conclusions.",
+    "c1": "At the 2026 China-Poland Business Summit in Warsaw, more than 250 officials, executives, and specialists convened to map out the future of bilateral economic ties. The agenda ranged from clean energy and agriculture to advanced manufacturing, with the automotive sector attracting particular attention. Speakers noted that Chinese electric vehicles are already gaining traction among Polish consumers, pointing to a demand-side opening that could draw deeper industrial cooperation.\n\nPoland's appeal to Chinese partners rests on several pillars: a highly qualified workforce, an established industrial base, and a geographic position that makes it a credible entry point for Chinese goods into the broader European market. China's ambassador framed the relationship in terms of mutual benefit and global stability, calling for coordinated defence of multilateral trade rules. What the summit did not dwell on is the tension that closer China ties can create within the EU, where member states are under pressure to reduce strategic dependence on Beijing. The summit was reported through Xinhua, China's state news agency, so the framing is uniformly positive. Readers weighing the real picture should ask what Polish businesses and consumers stand to gain — and what leverage they may gradually cede."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "potential",
+      "pos": "noun",
+      "def": "the possibility that something good could happen in the future",
+      "ex": "The two countries see real potential for working together.",
+      "forms": [
+       "potential"
+      ]
+     },
+     {
+      "w": "bilateral",
+      "pos": "adjective",
+      "def": "involving exactly two countries or groups",
+      "ex": "They signed a bilateral agreement on trade.",
+      "forms": [
+       "bilateral"
+      ]
+     },
+     {
+      "w": "cooperation",
+      "pos": "noun",
+      "def": "working together to achieve something",
+      "ex": "Good cooperation between companies can lower costs.",
+      "forms": [
+       "cooperation"
+      ]
+     },
+     {
+      "w": "logistics",
+      "pos": "noun",
+      "def": "the work of moving and storing goods efficiently",
+      "ex": "Poland's logistics sector is growing fast.",
+      "forms": [
+       "logistics"
+      ]
+     },
+     {
+      "w": "sector",
+      "pos": "noun",
+      "def": "a part of the economy or society",
+      "ex": "The energy sector is changing quickly.",
+      "forms": [
+       "sector"
+      ]
+     },
+     {
+      "w": "workforce",
+      "pos": "noun",
+      "def": "all the people who work in a place or country",
+      "ex": "The country has a skilled workforce.",
+      "forms": [
+       "workforce"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "bilateral",
+      "pos": "adjective",
+      "def": "involving two specific countries or parties",
+      "ex": "The two governments signed a bilateral investment deal.",
+      "forms": [
+       "bilateral"
+      ]
+     },
+     {
+      "w": "strategic",
+      "pos": "adjective",
+      "def": "chosen because it gives an important advantage",
+      "ex": "The city's strategic location makes it valuable for trade.",
+      "forms": [
+       "strategic"
+      ]
+     },
+     {
+      "w": "multilateral",
+      "pos": "adjective",
+      "def": "involving more than two countries working together",
+      "ex": "They called for a stronger multilateral trading system.",
+      "forms": [
+       "multilateral"
+      ]
+     },
+     {
+      "w": "logistics",
+      "pos": "noun",
+      "def": "the business of planning and carrying out the movement of goods",
+      "ex": "Poland's logistics industry could serve Chinese exporters.",
+      "forms": [
+       "logistics"
+      ]
+     },
+     {
+      "w": "convene",
+      "pos": "verb",
+      "def": "to come together formally for a meeting",
+      "ex": "Delegates convened in Warsaw for the annual summit.",
+      "forms": [
+       "convened"
+      ]
+     },
+     {
+      "w": "traction",
+      "pos": "noun",
+      "def": "the process of an idea or product becoming accepted or successful",
+      "ex": "Electric vehicles are gaining traction in European markets.",
+      "forms": [
+       "gaining traction"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power or influence that you can use in a negotiation",
+      "ex": "Smaller economies can lose leverage if they depend too heavily on one partner.",
+      "forms": [
+       "leverage"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What industries did the two sides discuss at the summit?",
+     "Are there foreign countries that invest a lot in your country? How do people generally feel about that?",
+     "Do you think it is a good idea for Poland to work more closely with China? Why?"
+    ],
+    "high": [
+     "Why might the fact that this story comes from a Chinese state news agency affect how you read it?",
+     "Has your country ever had to balance economic benefits against political pressure from a powerful trade partner? What happened?",
+     "Should European countries limit how much they depend on China economically, even if it costs them growth?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thestar",
+     "headline": "Roundup: Chinese, Polish business representatives see vast potential for closer economic ties",
+     "url": "https://www.thestar.com.my/news/world/2026/11/27/roundup-chinese-polish-business-representatives-see-vast-potential-for-closer-economic-ties",
+     "date": "2026-11-26"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you buy things that are made in other countries?",
+     "Have you ever noticed where a product was made before you bought it?",
+     "Do you think it matters where the things we buy come from?"
+    ],
+    "p2": {
+     "task": "Describe a time when you bought something made in a foreign country",
+     "points": [
+      "what the product was",
+      "when you bought it",
+      "which country it came from"
+     ],
+     "explain": "and explain how you felt about buying something from abroad"
+    },
+    "p3": [
+     "Why do you think countries choose to trade with each other rather than making everything themselves?",
+     "What are the advantages for a smaller country when it trades with a much larger and more powerful one?",
+     "Some people worry that relying heavily on one trading partner can be risky for a country. Do you agree?",
+     "How far do you think economic ties between two countries can influence their political relationship over time?"
+    ]
+   }
+  },
+  {
+   "id": "poland-lanzarote-connectivity",
+   "order": 57,
+   "place": "Lanzarote, Spain",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 29.0469,
+   "lon": -13.5899,
+   "topic": "cities",
+   "mood": "light",
+   "dateText": "1 Dec",
+   "follow": "poland",
+   "title": {
+    "low": "More Polish tourists are flying to Lanzarote this winter",
+    "high": "Poland emerges as a growing source market for Lanzarote"
+   },
+   "teaser": {
+    "low": "A new direct flight from Warsaw means more Poles can visit the island.",
+    "high": "Rising incomes and new routes are sending record numbers of Polish tourists to Lanzarote."
+   },
+   "why": "Whether tourism growth benefits an island community or puts too much pressure on it is a debate without an easy answer.",
+   "exam": "To what extent does cheaper and more frequent air travel benefit both tourists and destination communities?",
+   "hook": {
+    "low": "Have you ever chosen a holiday because a direct flight made it easy?",
+    "high": "How far does the availability of a direct flight influence where you choose to travel?"
+   },
+   "text": {
+    "a2": "Lanzarote is a Spanish island. This winter, more people from Poland can fly there directly. A new airline called Smartwings started a Saturday flight from Warsaw. Another airline, Enter Air, already flew there from two Polish cities.\n\nIn recent years, more and more Polish people have visited Lanzarote. About 34,000 came in 2025. That is far more than in 2023. Poland's economy has been growing fast, so people have more money to spend on holidays.",
+    "b1": "This winter, Lanzarote gained a new direct flight from Warsaw, operated by Smartwings every Saturday. Combined with Enter Air's existing services from Warsaw and Katowice, the island now receives three Polish flights a week instead of two. That adds nearly 190 extra seats every week.\n\nThe number of Polish visitors has grown steadily. Around 34,000 came in 2025, up from roughly 24,000 in 2023. The growth is partly explained by Poland's strong economy, which has been expanding faster than the EU average. As more Polish people have money to spend, more of them are choosing to travel abroad.",
+    "b2": "Lanzarote is adding Polish routes faster than any other European destination this winter. A new Saturday service from Warsaw, run by Smartwings, brings the total number of weekly Polish flights to three and adds around 190 seats to the existing supply. The other carrier, Enter Air, continues to operate twice a week from both Warsaw and Katowice.\n\nPassenger numbers from Poland have climbed sharply in recent years. After collapsing to just over 7,000 during 2020, they recovered to around 34,000 in 2025 — a rise of nearly 41 per cent in just two years. Poland's economy helps explain this. It has grown faster than the EU average, raising household incomes and encouraging more people to take holidays abroad. That said, the 2025 figure still falls short of the all-time peak of roughly 50,000 passengers recorded in 2017.",
+    "c1": "Among EU countries, Poland stands out this winter as the only one to have gained new direct connectivity with Lanzarote. The addition of a Smartwings Saturday service from Warsaw brings the weekly seat count from Polish airports to 591, up from 402 — a rise of nearly 47 per cent. Enter Air continues to serve the route twice weekly from both Warsaw and Katowice.\n\nThe trajectory of Polish visitor numbers tells a story of recovery and sustained growth. After the pandemic reduced arrivals to roughly 7,400 in 2020, the market rebuilt itself steadily, reaching around 34,000 in 2025. That figure represents a 41 per cent increase on 2023 alone. Behind the numbers lies a broader structural shift: Poland's economy has consistently outpaced the EU average, posting growth of 3.7 per cent in 2025, with similar forecasts for 2026. Rising purchasing power, combined with a population increasingly comfortable with foreign travel, has created conditions that airlines and destination authorities are now moving to exploit. The 2017 peak of nearly 50,000 passengers remains above the current level, leaving room to argue that the market still has further to grow."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "direct",
+      "pos": "adjective",
+      "def": "going from one place to another with no stops in between",
+      "ex": "They took a direct train from London to Edinburgh.",
+      "forms": [
+       "direct"
+      ]
+     },
+     {
+      "w": "airline",
+      "pos": "noun",
+      "def": "a company that operates passenger flights",
+      "ex": "The airline added a new route to Spain last summer.",
+      "forms": [
+       "airline",
+       "airlines"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the number of people or things a space can hold",
+      "ex": "The bus was full — it had reached its capacity.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "operated",
+      "pos": "verb",
+      "def": "ran or managed a service",
+      "ex": "The train was operated by a private company.",
+      "forms": [
+       "operated"
+      ]
+     },
+     {
+      "w": "economy",
+      "pos": "noun",
+      "def": "the system of money, work, and trade in a country",
+      "ex": "The country's economy grew faster than expected this year.",
+      "forms": [
+       "economy"
+      ]
+     },
+     {
+      "w": "recovering",
+      "pos": "verb",
+      "def": "returning to a normal or better condition after a difficult period",
+      "ex": "The industry is slowly recovering after two hard years.",
+      "forms": [
+       "recovering"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "connectivity",
+      "pos": "noun",
+      "def": "the state of being linked to other places by transport or communication",
+      "ex": "Better rail connectivity has made the town much easier to reach.",
+      "forms": [
+       "connectivity"
+      ]
+     },
+     {
+      "w": "trajectory",
+      "pos": "noun",
+      "def": "the path or direction something takes over time",
+      "ex": "The company's growth trajectory impressed investors.",
+      "forms": [
+       "trajectory"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the basic way something is organised or built",
+      "ex": "Structural changes in the job market have made many old skills less useful.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "outpaced",
+      "pos": "verb",
+      "def": "grew or moved faster than something else",
+      "ex": "Consumer demand has outpaced supply for the past six months.",
+      "forms": [
+       "outpaced"
+      ]
+     },
+     {
+      "w": "purchasing power",
+      "pos": "noun phrase",
+      "def": "the ability to buy things, measured by how far money goes",
+      "ex": "Higher wages have increased the purchasing power of ordinary families.",
+      "forms": [
+       "purchasing power"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing steadily over a long period",
+      "ex": "The team produced a sustained effort to win the championship.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "make full use of an opportunity or resource",
+      "ex": "The company was quick to exploit the gap in the market.",
+      "forms": [
+       "exploit"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the name of the new airline that started flying from Warsaw to Lanzarote?",
+     "Do more people from your country travel abroad now than they did ten years ago?",
+     "Do you think more direct flights are always a good thing for a holiday island? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason Polish tourist numbers have grown so strongly in recent years?",
+     "Has rising income in your country changed where or how often people travel?",
+     "Is it fair to say that an island should actively encourage more tourism, even if it brings problems as well as money?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Lavozdelanzarote",
+     "headline": "Poland, the only EU country to gain connectivity with Lanzarote this winter",
+     "url": "https://www.lavozdelanzarote.com/en/ekonomus/tourism/poland-the-only-eu-country-to-gain-connectivity-with-lanzarote-this-winter_247707_102.html",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you enjoy going on holiday abroad, or do you prefer to stay in your own country?",
+     "How often do you go on holiday each year?",
+     "What do you usually do to relax on holiday?"
+    ],
+    "p2": {
+     "task": "Describe a holiday or trip you took that you really enjoyed.",
+     "points": [
+      "What the place was like",
+      "When you went and how long you stayed",
+      "Who you travelled with"
+     ],
+     "explain": "and explain why this trip was so memorable for you."
+    },
+    "p3": [
+     "Do you think it is important for people to take holidays? Why?",
+     "How has the way people choose their holiday destinations changed in recent years?",
+     "What are the advantages and disadvantages of a place becoming very popular with tourists?",
+     "Some people argue that governments should limit the number of tourists allowed into certain destinations. Do you think this is a fair approach?"
+    ]
+   }
+  },
+  {
+   "id": "putin-attack-exercise",
+   "order": 58,
+   "place": "Warsaw, Poland",
+   "country": "Poland",
+   "region": "europe",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "20 Nov",
+   "follow": "poland",
+   "title": {
+    "low": "Russia fires weapons into Poland during a British military exercise nearby",
+    "high": "Russian strike on Polish territory coincides with Coalition of the Willing exercises"
+   },
+   "teaser": {
+    "low": "Missiles and a drone hit south-east Poland while hundreds of British troops were training just 30 to 60 miles away.",
+    "high": "A Russian aerial assault reached Polish soil on the same day Britain's defence secretary attended a major multinational exercise in the country."
+   },
+   "why": "Whether Russia deliberately timed the attack to send a message to NATO and its allies — or whether the timing was coincidental — is something governments and citizens are actively debating.",
+   "exam": "To what extent should European countries increase their military presence in Eastern Europe in response to Russian aggression?",
+   "hook": {
+    "low": "Should countries always respond when a neighbour's weapons cross the border?",
+    "high": "When a foreign missile lands on your country's soil, what response is both justified and proportionate?"
+   },
+   "text": {
+    "a2": "Russia fired missiles and a drone into south-east Poland on 20 November 2026. The weapons hit three towns. At the same time, British troops were training about 30 to 60 miles away as part of a large military exercise with soldiers from eleven countries.\n\nBritain's defence secretary, Wes Streeting, was at the exercise. He said Russia's attack showed that Putin does not really want peace. He said that every time Russia tries to divide Europe, European countries become closer and stronger together.",
+    "b1": "On 20 November 2026, Russia fired a cruise missile and a powerful drone into south-east Poland, hitting the towns of Nowy Lipowiec, Mołodycz and Rudnik nad Sanem. The strikes happened while hundreds of British soldiers were taking part in a military exercise called Exercise Koalicja, only 30 to 60 miles away.\n\nBritain's defence secretary, Wes Streeting, was attending the exercise when the attack happened. He said Putin claims to want peace but then acts in ways that contradict that. He added that Russia's provocations only make European countries more united. Poland's deputy prime minister said the attack on Polish airspace was not a coincidence.",
+    "b2": "On 20 November 2026, Russian weapons — including a Kh-101 cruise missile and a high-powered drone — struck three locations in south-east Poland during a large-scale Russian aerial assault on Ukraine. The impact sites were between 30 and 60 miles from Nowa Dęba, where Exercise Koalicja was taking place. That exercise brought together around 2,800 troops from eleven countries, including 300 from Britain, under the banner of the multinational force known as the Coalition of the Willing.\n\nBritain's defence secretary, Wes Streeting, was present at the exercise. He said Putin's words about wanting peace with Europe were \"utterly hollow\" given his actions. Poland's deputy prime minister stated publicly that the timing of the attack was not coincidental. The Coalition of the Willing — led by Britain and France, with 35 countries in total — was formed to prepare for supporting Ukraine militarily and to deter further Russian aggression after any future peace agreement.",
+    "c1": "On 20 November 2026, Russian weapons struck south-east Poland while Exercise Koalicja — a multinational training operation involving 2,800 troops from eleven nations — was under way just 30 to 60 miles away. The weapons included a Kh-101 cruise missile and formed part of a broader Russian aerial assault on Ukraine that crossed into Polish territory. Britain's defence secretary, Wes Streeting, was on the ground at Nowa Dęba when air-raid warnings sounded. Poland's deputy prime minister made clear his government did not regard the timing as a coincidence.\n\nThe incident sharpened an already fraught week in Western alliances. The Shenzhen summit had seen President Trump praised by critics for what they described as deference towards Putin and Xi Jinping, raising questions about American commitment to European security. Against that backdrop, the Coalition of the Willing — a 35-nation force led by Britain and France, explicitly designed to operate without US involvement — took on added significance. Streeting argued that every Russian provocation has historically produced greater European cohesion rather than the fractures Moscow appears to seek. Whether that unity can hold, and whether a non-NATO force carries sufficient deterrent weight, remains the central question for European defence planners."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "missile",
+      "pos": "noun",
+      "def": "a weapon that flies through the air and explodes when it hits something",
+      "ex": "The missile hit a building in the town.",
+      "forms": [
+       "missile",
+       "missiles"
+      ]
+     },
+     {
+      "w": "exercise",
+      "pos": "noun",
+      "def": "military training that soldiers do to practise for real situations",
+      "ex": "Troops from five countries took part in the exercise.",
+      "forms": [
+       "exercise"
+      ]
+     },
+     {
+      "w": "defence",
+      "pos": "noun",
+      "def": "the act of protecting a country from attack",
+      "ex": "The government spent more money on defence.",
+      "forms": [
+       "defence"
+      ]
+     },
+     {
+      "w": "troops",
+      "pos": "noun",
+      "def": "soldiers, especially in a large group",
+      "ex": "Troops from Britain and France trained together.",
+      "forms": [
+       "troops"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "a violent act against a person, place or country",
+      "ex": "The attack happened early in the morning.",
+      "forms": [
+       "attack"
+      ]
+     },
+     {
+      "w": "unity",
+      "pos": "noun",
+      "def": "the state of being joined together and working as one",
+      "ex": "The crisis brought the countries closer in unity.",
+      "forms": [
+       "unity"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "provocation",
+      "pos": "noun",
+      "def": "an action intended to make another person or country react angrily",
+      "ex": "The strike was seen as a deliberate provocation aimed at the alliance.",
+      "forms": [
+       "provocation",
+       "provocations"
+      ]
+     },
+     {
+      "w": "aerial",
+      "pos": "adjective",
+      "def": "happening in or carried out from the air",
+      "ex": "An aerial assault targeted cities across the country overnight.",
+      "forms": [
+       "aerial"
+      ]
+     },
+     {
+      "w": "deterrent",
+      "pos": "noun",
+      "def": "something that discourages an action by making it seem too costly or dangerous",
+      "ex": "A strong military presence acts as a deterrent against invasion.",
+      "forms": [
+       "deterrent"
+      ]
+     },
+     {
+      "w": "cohesion",
+      "pos": "noun",
+      "def": "the quality of forming a united whole",
+      "ex": "Political cohesion among the allies strengthened after the attack.",
+      "forms": [
+       "cohesion"
+      ]
+     },
+     {
+      "w": "deference",
+      "pos": "noun",
+      "def": "respectful submission to the views or wishes of another",
+      "ex": "Critics accused the president of showing undue deference to authoritarian leaders.",
+      "forms": [
+       "deference"
+      ]
+     },
+     {
+      "w": "fracture",
+      "pos": "verb",
+      "def": "to cause something united to break apart",
+      "ex": "Disagreements over strategy began to fracture the coalition.",
+      "forms": [
+       "fractures"
+      ]
+     },
+     {
+      "w": "contradict",
+      "pos": "verb",
+      "def": "to say or do something that is opposite to a previous claim",
+      "ex": "His actions completely contradict his stated desire for peace.",
+      "forms": [
+       "contradict",
+       "contradicts"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the Russian weapons land, and what was happening nearby at the same time?",
+     "Has your country ever felt threatened by a neighbour? How did people react?",
+     "Do you think military exercises near a conflict zone make a situation safer or more dangerous?"
+    ],
+    "high": [
+     "What does Poland's deputy prime minister's statement about timing suggest about how the Polish government interpreted Russia's intentions?",
+     "Has your country ever been caught between two more powerful nations in a dispute? What was that experience like?",
+     "Is a multinational military force without US involvement a credible deterrent to Russia, or does it send a message of weakness?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mirror",
+     "headline": "UK lashes out at Putin for reckless attack on Poland - as the Mirror reports on military exercise just 30 miles away",
+     "url": "https://www.mirror.co.uk/news/world-news/putin-attack-poland-uk-streeting-37900572",
+     "date": "2026-11-20"
+    }
+   ]
   }
+ ],
+ "follow": [
+  "Italy",
+  "Virginia",
+  "Cyprus",
+  "SAP hack",
+  "poland"
  ],
  "bigStories": [
   {
@@ -8642,12 +11750,5 @@ window.NEWS = {
    ],
    "included": "papua-bougainville-independence"
   }
- ],
- "follow": [
-  "Italy",
-  "Virginia",
-  "Cyprus",
-  "SAP hack",
-  "poland"
  ]
 };
