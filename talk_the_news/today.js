@@ -11628,6 +11628,1614 @@ window.NEWS = {
      "date": "2026-11-20"
     }
    ]
+  },
+  {
+   "id": "spain-vox-migrants",
+   "order": 59,
+   "place": "Madrid, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Migrants in Spain worry after far-right party wins seats",
+    "high": "Spain's far right gains raise fears over immigration policy"
+   },
+   "teaser": {
+    "low": "Many migrants in Spain are afraid about their future after the election.",
+    "high": "Election gains for Vox have left millions of migrants uncertain about their right to stay."
+   },
+   "why": "How far a democratic government can go in restricting immigration — and whether anti-immigrant policies protect citizens or create underclasses.",
+   "exam": "To what extent should elected governments be able to limit immigration and remove residency rights from people already living in a country?",
+   "hook": {
+    "low": "Should a country always put its own citizens first?",
+    "high": "When does a government's duty to its own citizens conflict with the rights of people already settled there?"
+   },
+   "text": {
+    "a2": "Spain had an election recently. The far-right party Vox won 52 seats. Many people think Vox will now be part of the government. Vox wants to deport people without papers and make immigration much harder.\n\nMany migrants living in Spain are afraid. Bah, a man from Senegal, could not sleep after the results came in. Meryem, a woman from Morocco who is now a Spanish citizen, worries about how people will treat her children, who were born in Spain. Other migrants are worried about whether they will be allowed to stay.",
+    "b1": "Spain held a snap election recently. The conservative People's Party came first, and the far-right Vox party won 52 seats. The two parties are expected to form a government together. Vox leader Santiago Abascal made immigration the main issue of his campaign.\n\nMillions of migrants living in Spain are now afraid. Bah, 38, from Senegal, said he could not sleep after hearing the results. Meryem, 45, originally from Morocco, became a Spanish citizen in 2020 but still worries about her children, who were born in Spain. Vox has promised to deport undocumented people, end a programme that helped long-term residents get papers, and give Spanish nationals priority over migrants when it comes to public benefits. Lawyers warn these policies could push many people into poverty and informal work.",
+    "b2": "Spain's recent snap election left millions of migrants deeply anxious. The conservative People's Party won the most seats, and the far-right Vox party came in strongly with 52 seats. Together they are expected to form a government. Vox ran its campaign almost entirely on immigration, targeting Muslim migrants in particular. At its election night celebration, some supporters chanted that Spain was Christian, not Muslim.\n\nVox has promised to deport undocumented migrants, abolish a residency programme for people with long-standing ties to Spain, and introduce a \"national priority\" system giving Spanish citizens first access to public benefits. For people like Bah, a Senegalese man who spent four years trying to reach Spain and built a life there, the results brought real fear. Meryem, a Moroccan-born Spanish citizen, is less worried about herself than about her teenage children, who were born in Spain but already face discrimination. An immigration lawyer warned that removing residency pathways would not make undocumented people leave — it would simply trap them in poverty, cut off from their legal rights.",
+    "c1": "Spain's snap election has sharply raised the political stakes for the country's ten million foreign-born residents. The far-right Vox party won 52 seats, outperforming expectations, and is widely expected to enter government alongside the conservative People's Party. Vox ran a campaign centred almost entirely on immigration, frequently singling out Muslim migrants, and its leader arrived at election night celebrations to supporters chanting that Spain was Christian rather than Muslim.\n\nThe party's stated policies are sweeping. It wants to deport undocumented people, end arraigo — a residency pathway for people who can demonstrate deep ties to Spain — and introduce a two-tier system in which Spanish nationals take priority over migrants for public benefits. For those already living legally in Spain, the uncertainty is acute. Meryem, a Moroccan-born woman who is now a Spanish citizen, says her children — born in Spain, aged 14 and 16 — already encounter casual racism and she instructs them to ignore it. Bah, a Senegalese man whose latest residency renewal was refused while under appeal, said the election results left him unable to sleep. An immigration lawyer pointed out that abolishing arraigo would not cause undocumented residents to leave; it would simply strand them in informal work, without rights or protection, deepening the very social problems the policy claims to address. Whether Spain's constitution and European Union rules can constrain a parliamentary majority determined to act remains, for now, an open question."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "election",
+      "pos": "noun",
+      "def": "the process of choosing a government by voting",
+      "ex": "There is an election in Spain this week.",
+      "forms": [
+       "election"
+      ]
+     },
+     {
+      "w": "deport",
+      "pos": "verb",
+      "def": "to officially send someone out of a country",
+      "ex": "The government wants to deport people without papers.",
+      "forms": [
+       "deport",
+       "deported"
+      ]
+     },
+     {
+      "w": "permit",
+      "pos": "noun",
+      "def": "an official document that allows you to do something",
+      "ex": "Bah had a permit that allowed him to work.",
+      "forms": [
+       "permit"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "a planned series of actions to achieve a goal, often in politics",
+      "ex": "Vox ran a campaign about immigration.",
+      "forms": [
+       "campaign"
+      ]
+     },
+     {
+      "w": "citizen",
+      "pos": "noun",
+      "def": "a person who legally belongs to a country",
+      "ex": "Meryem became a Spanish citizen in 2020.",
+      "forms": [
+       "citizen",
+       "citizens"
+      ]
+     },
+     {
+      "w": "benefit",
+      "pos": "noun",
+      "def": "money or help that the government gives to people who need it",
+      "ex": "The new policy would change who can get benefits first.",
+      "forms": [
+       "benefits"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "The two parties are likely to form a coalition.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "undocumented",
+      "pos": "adjective",
+      "def": "living in a country without the official papers required by law",
+      "ex": "Vox wants to deport undocumented migrants.",
+      "forms": [
+       "undocumented"
+      ]
+     },
+     {
+      "w": "residency",
+      "pos": "noun",
+      "def": "the legal right to live in a country",
+      "ex": "She lost her residency when her permit expired.",
+      "forms": [
+       "residency"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "language used in politics or speeches, often to persuade rather than inform",
+      "ex": "The party's rhetoric often targeted Muslim communities.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "regularisation",
+      "pos": "noun",
+      "def": "the process of giving official legal status to people who were previously undocumented",
+      "ex": "Vox wants to ban mass regularisations.",
+      "forms": [
+       "regularisation",
+       "regularisations"
+      ]
+     },
+     {
+      "w": "discrimination",
+      "pos": "noun",
+      "def": "unfair treatment of a person because of who they are",
+      "ex": "She spent years facing discrimination when applying for jobs.",
+      "forms": [
+       "discrimination"
+      ]
+     },
+     {
+      "w": "informal economy",
+      "pos": "noun",
+      "def": "work and trade that takes place outside legal regulation and official records",
+      "ex": "Removing legal pathways pushes people into the informal economy.",
+      "forms": [
+       "informal economy"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does Vox want to do about migrants living in Spain without papers?",
+     "Do politicians in your country talk about immigration in elections? What do they usually say?",
+     "Do you think a government should give its own citizens priority over migrants for jobs and benefits? Why or why not?"
+    ],
+    "high": [
+     "The immigration lawyer says abolishing arraigo would create poverty rather than reduce immigration. What is the reasoning behind that argument?",
+     "Has the political debate around immigration in your country changed in recent years? How?",
+     "Is it possible to have strict immigration rules and still treat people already living in a country fairly? Where would you draw the line?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "As Spain’s far right eyes power, millions of migrants fear for their future",
+     "url": "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you live in a city with people from many different countries?",
+     "Have you ever lived or worked somewhere away from your hometown?",
+     "Do you think your neighbourhood has changed much in the last ten years?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt like an outsider or were in an unfamiliar place",
+     "points": [
+      "What the situation was and where you were",
+      "When this happened and how long it lasted",
+      "Who was around you at the time"
+     ],
+     "explain": "and explain how you felt and what helped you to settle in or feel more comfortable"
+    },
+    "p3": [
+     "Why do you think some people feel uncomfortable living alongside people from other cultures?",
+     "Do you think governments have a responsibility to help newcomers settle into society? Why or why not?",
+     "Some people say that immigrants should fully adopt the culture of the country they move to. Others say they should be free to keep their own traditions. What do you think?",
+     "How far should a democratic government be allowed to go in limiting the number of people who can come to live in its country?"
+    ]
+   }
+  },
+  {
+   "id": "trump-eisenkot-coalition",
+   "order": 60,
+   "place": "Tel Aviv, Israel",
+   "country": "Israel",
+   "region": "northam / mideast",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Israeli opposition leader gets closer to forming new government",
+    "high": "Eisenkot closes in on power as Trump endorses coalition bid"
+   },
+   "teaser": {
+    "low": "Gadi Eisenkot may soon replace Benjamin Netanyahu as Israel's prime minister.",
+    "high": "A Trump phone call and a key coalition deal have put Eisenkot on the edge of power."
+   },
+   "why": "Whether outside endorsements like Trump's call should influence who leads another country.",
+   "exam": "To what extent should foreign leaders play a role in another country's domestic politics?",
+   "hook": {
+    "low": "Does a phone call from a powerful leader change anything?",
+    "high": "How much influence should a foreign leader have over who runs another country?"
+   },
+   "text": {
+    "a2": "Gadi Eisenkot wants to become the next prime minister of Israel. He is trying to build a coalition — a group of parties that work together. He made a deal with two other parties this week. Now he has the support of 48 members of the Israeli parliament, called the Knesset.\n\nUS President Donald Trump spoke with Eisenkot by phone. Trump said the call was \"very constructive\" and that they agreed on Iran. Benjamin Netanyahu, the current prime minister, is trying to stop Eisenkot. But Eisenkot says his bloc is united and ready.",
+    "b1": "Gadi Eisenkot, leader of the Yashar party, is close to replacing Benjamin Netanyahu as Israel's prime minister. He signed a coalition deal with former prime minister Naftali Bennett and with Yair Lapid, giving him the support of 48 members of the Knesset. He still needs either Arab-led or ultra-Orthodox parties to reach the 61 seats required for a majority.\n\nUS President Donald Trump spoke with Eisenkot and described the call as \"very constructive\". They discussed Iran, disarming Hamas, and expanding agreements with Arab countries. Netanyahu, Israel's longest-serving prime minister, tried to persuade Trump to approve strikes on Iran but was refused. Eisenkot must present a government to the Knesset by Friday or request an extension to 20 December.",
+    "b2": "Gadi Eisenkot is on the edge of forming a new Israeli government after securing a coalition deal with former prime minister Naftali Bennett and Yair Lapid. With 48 Knesset seats confirmed, he still needs either Arab-led or ultra-Orthodox parties to cross the threshold of 61 seats needed for a majority. Palestinian-led parties have offered a safety net — supporting any move to remove Netanyahu — but two senior opposition figures ruled out joining a government that depends on Arab votes.\n\nUS President Donald Trump, who had backed Netanyahu before October's elections, spoke with Eisenkot and said they were \"on the same wavelength\", particularly on Iran. Netanyahu, by contrast, reportedly asked Trump for permission to strike Iran and was refused. Netanyahu has also made claims of election fraud among Palestinian citizens of Israel — claims described as groundless. Eisenkot urged Israelis to ignore what he called the \"spin and noise\" of the coming days, saying his bloc was united and determined.",
+    "c1": "Gadi Eisenkot stands close to the Israeli premiership after a week of fast-moving coalition negotiations. Having secured deals with Naftali Bennett and Yair Lapid, he commands 48 Knesset seats and is courting an ultra-Orthodox faction to push beyond the 61-seat majority required. Palestinian-led parties have offered a political safety net, but two of the more hawkish opposition figures have ruled out any government arrangement that rests on Arab support — a position shaped partly by what analysts described as a deliberately racist election campaign.\n\nThe international dimension has sharpened the picture. Trump, who had repeatedly endorsed Netanyahu ahead of October's elections, spoke with Eisenkot and declared they shared a view on Iran — most notably that Tehran must not acquire a nuclear weapon. Yet the two men's positions are not identical: Eisenkot has said Israel should hold off on fresh strikes against Iran until a new government is in place, while Netanyahu reportedly pressed Trump for approval to strike this week and was rebuffed. Netanyahu has since claimed mass electoral fraud among Palestinian citizens, a charge without evidence. Eisenkot, whose low-key style drew criticism during the campaign, has surprised observers with the discipline and speed of his coalition-building."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of different parties that agree to govern together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "She was elected to parliament last year.",
+      "forms": [
+       "parliament",
+       "Knesset"
+      ]
+     },
+     {
+      "w": "prime minister",
+      "pos": "noun",
+      "def": "the head of government in many countries",
+      "ex": "The prime minister gave a speech on television.",
+      "forms": [
+       "prime minister"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun",
+      "def": "help or backing given to someone",
+      "ex": "She needed the support of at least three parties.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "deal",
+      "pos": "noun",
+      "def": "a formal agreement between people or groups",
+      "ex": "The two leaders signed a deal on Tuesday.",
+      "forms": [
+       "deal"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of a total number",
+      "ex": "A party needs a majority of seats to govern.",
+      "forms": [
+       "majority"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a formal alliance of parties formed to hold power",
+      "ex": "The fragile coalition collapsed after just six months.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "threshold",
+      "pos": "noun",
+      "def": "the minimum level needed for something to happen",
+      "ex": "They fell two seats short of the threshold.",
+      "forms": [
+       "threshold"
+      ]
+     },
+     {
+      "w": "rebuff",
+      "pos": "verb",
+      "def": "to refuse or reject someone's request firmly",
+      "ex": "His request for military approval was rebuffed.",
+      "forms": [
+       "rebuffed"
+      ]
+     },
+     {
+      "w": "faction",
+      "pos": "noun",
+      "def": "a smaller group inside a larger political party or movement",
+      "ex": "An ultra-Orthodox faction holds the balance of power.",
+      "forms": [
+       "faction"
+      ]
+     },
+     {
+      "w": "groundless",
+      "pos": "adjective",
+      "def": "having no evidence or basis in fact",
+      "ex": "The fraud claims were described as groundless.",
+      "forms": [
+       "groundless"
+      ]
+     },
+     {
+      "w": "endorse",
+      "pos": "verb",
+      "def": "to publicly support a person or position",
+      "ex": "Trump had endorsed Netanyahu before the election.",
+      "forms": [
+       "endorsed"
+      ]
+     },
+     {
+      "w": "hawkish",
+      "pos": "adjective",
+      "def": "favouring strong or aggressive action, especially in foreign policy",
+      "ex": "The more hawkish leaders opposed any deal with Arab parties.",
+      "forms": [
+       "hawkish"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does Eisenkot need to form a government by Friday?",
+     "In your country, do different political parties ever work together to govern? How does that work?",
+     "Do you think a phone call from a foreign president should influence who leads another country?"
+    ],
+    "high": [
+     "Why might Eisenkot have chosen not to rely on Arab-led parties even though they offered their support?",
+     "Have you ever seen a situation in your country where a foreign leader's approval affected domestic politics?",
+     "Is it right for a leader like Trump to speak publicly about supporting one side in another country's political process?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+     "date": "2026-12-01"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+     "url": "https://www.thehindu.com/news/international/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government/article71766953.ece",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you usually follow news about politics in other countries?",
+     "Have you ever changed your opinion about a leader or public figure because of something you heard from someone else?",
+     "Do famous or powerful people influence the choices you make in everyday life?"
+    ],
+    "p2": {
+     "task": "Describe a time when someone's advice or opinion influenced an important decision you made",
+     "points": [
+      "What decision you were facing at the time",
+      "When this happened and what the circumstances were",
+      "Who gave you the advice and what they said"
+     ],
+     "explain": "and explain whether following that advice turned out to be a good idea and why"
+    },
+    "p3": [
+     "Why do you think people sometimes look to foreign leaders or celebrities for opinions on their own country's politics?",
+     "Do you think it is ever acceptable for one country's leader to publicly support a political candidate in another country?",
+     "Some argue that strong international relationships matter more than a country's internal politics. How far do you agree?",
+     "In what ways can the involvement of powerful outside figures make it harder for a country to solve its own political problems?"
+    ]
+   }
+  },
+  {
+   "id": "gaza-reconstruction",
+   "order": 61,
+   "place": "New York, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "A plan to rebuild Gaza gets a price tag",
+    "high": "US-backed body sets out $2.45 billion blueprint for Gaza reconstruction"
+   },
+   "teaser": {
+    "low": "A group backed by the US has made a plan to start rebuilding Gaza.",
+    "high": "The Board of Peace has proposed a six-month, 66-project blueprint — but the conditions for it to work are not yet in place."
+   },
+   "why": "Who should pay, who should govern, and whether Hamas will ever disarm are questions nobody has answered yet.",
+   "exam": "To what extent can outside bodies bring lasting stability to a territory where the main armed group refuses to disarm?",
+   "hook": {
+    "low": "Should rich countries pay to rebuild a place damaged by someone else's war?",
+    "high": "Who bears the moral and financial responsibility for rebuilding a territory destroyed in a conflict between other parties?"
+   },
+   "text": {
+    "a2": "A group called the Board of Peace, backed by the United States, has made a plan to start rebuilding Gaza. The plan costs $2.45 billion and covers 66 projects in areas like housing, health and education. The group presented the plan at a meeting in New York in September 2026.\n\nThe ceasefire in Gaza began in October 2026, but progress has been slow. Israel still controls around 60% of Gaza. Hamas has not given up its weapons. Most Palestinians are still living in tents or damaged buildings, and rebuilding has not started.",
+    "b1": "The US-backed Board of Peace has proposed a $2.45 billion plan to begin rebuilding Gaza over six months. The plan includes 66 projects covering infrastructure, health and education, and was presented at a meeting in New York in September 2026. The board said that full reconstruction would eventually cost over $100 billion.\n\nHowever, the plan faces serious obstacles. A ceasefire has been in place since October 2026, but Israel now controls around 60% of Gaza. Hamas has refused to give up its weapons. An international peacekeeping force and a new Palestinian government have still not entered the territory. The majority of Palestinians remain in tents or ruins while they wait for rebuilding to begin.",
+    "b2": "The US-backed Board of Peace has laid out a $2.45 billion, six-month blueprint to begin rebuilding Gaza. Presented at a meeting in New York in September 2026, the plan covers 66 projects in infrastructure, health and education. The board acknowledged that full reconstruction would cost roughly $35 billion in the medium term, and over $71 billion across the next decade. The plan is largely directed at potential donors who would be expected to fund the work.\n\nThe ceasefire that took effect in October 2026 was meant to clear the path for reconstruction, but progress has largely stalled. Israel has expanded its military presence and now occupies around 60% of Gaza. Hamas has refused to disarm, which the board's high representative described as the central obstacle. An international stabilisation force and a new Palestinian governing body have not yet entered the territory. The vast majority of Palestinians continue to live in temporary camps or the ruins of their homes, and no rebuilding has begun.",
+    "c1": "The US-backed Board of Peace has proposed a $2.45 billion, six-month plan to begin reconstruction in Gaza, presenting a 66-project blueprint at a meeting on the sidelines of the UN General Assembly in New York in September 2026. The board was candid about the scale of the challenge: full reconstruction of Gaza's physical damage is estimated at $35.2 billion over the medium term, with a further $71.4 billion needed in the following decade. The plan is aimed primarily at persuading international donors to commit funds, though the conditions that would allow that money to be spent remain largely absent.\n\nThe ceasefire that took effect in October 2026 has halted the worst of the fighting and produced some improvement in humanitarian conditions, but the broader political architecture has not followed. Israel has expanded rather than reduced its military footprint, now controlling around 60% of the territory. Hamas has refused to disarm — a step the board's high representative, Nikolay Mladenov, identified as the essential prerequisite for progress — while also pressing Israel to scale back its operations. An international stabilisation force, led by US General Jasper Jeffers, has outlined a phased approach beginning with troops from Kosovo and Morocco, but it has not yet deployed. A new Palestinian governing authority remains a concept rather than a reality. The result is a detailed and costly blueprint with no clear mechanism to implement it."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "reconstruct",
+      "pos": "verb",
+      "def": "to build something again after it has been destroyed",
+      "ex": "The city took years to reconstruct after the earthquake.",
+      "forms": [
+       "reconstruction",
+       "rebuilding"
+      ]
+     },
+     {
+      "w": "ceasefire",
+      "pos": "noun",
+      "def": "an agreement to stop fighting",
+      "ex": "Both sides agreed to a ceasefire after months of war.",
+      "forms": [
+       "ceasefire"
+      ]
+     },
+     {
+      "w": "blueprint",
+      "pos": "noun",
+      "def": "a detailed plan for how to do something",
+      "ex": "The government published a blueprint for reducing poverty.",
+      "forms": [
+       "blueprint"
+      ]
+     },
+     {
+      "w": "obstacle",
+      "pos": "noun",
+      "def": "something that makes progress difficult",
+      "ex": "Lack of money was the biggest obstacle to the project.",
+      "forms": [
+       "obstacles"
+      ]
+     },
+     {
+      "w": "territory",
+      "pos": "noun",
+      "def": "an area of land controlled by a particular group or government",
+      "ex": "The army moved into the disputed territory.",
+      "forms": [
+       "territory"
+      ]
+     },
+     {
+      "w": "donor",
+      "pos": "noun",
+      "def": "a person or country that gives money to help others",
+      "ex": "Several European donors promised funding for the relief effort.",
+      "forms": [
+       "donors"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "stabilisation",
+      "pos": "noun",
+      "def": "the process of making a dangerous or unstable situation safer and more controlled",
+      "ex": "The peacekeeping force was sent in to help with stabilisation of the region.",
+      "forms": [
+       "stabilisation",
+       "stabilization"
+      ]
+     },
+     {
+      "w": "prerequisite",
+      "pos": "noun",
+      "def": "something that must exist or happen before something else is possible",
+      "ex": "Disarmament was described as a prerequisite for reconstruction to begin.",
+      "forms": [
+       "prerequisite"
+      ]
+     },
+     {
+      "w": "phased",
+      "pos": "adjective",
+      "def": "done in separate stages over a period of time",
+      "ex": "The withdrawal of troops was carried out in a phased manner.",
+      "forms": [
+       "phased"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send soldiers or equipment to a place where they are needed",
+      "ex": "The government decided to deploy additional forces along the border.",
+      "forms": [
+       "deploy",
+       "deployed",
+       "deployment"
+      ]
+     },
+     {
+      "w": "footprint",
+      "pos": "noun (figurative)",
+      "def": "the extent of a group's physical presence or control in an area",
+      "ex": "The army increased its footprint across the northern part of the country.",
+      "forms": [
+       "footprint"
+      ]
+     },
+     {
+      "w": "candid",
+      "pos": "adjective",
+      "def": "honest and direct, even about difficult things",
+      "ex": "The report was candid about the failures of the aid programme.",
+      "forms": [
+       "candid"
+      ]
+     },
+     {
+      "w": "prerequisite",
+      "pos": "noun",
+      "def": "something that must exist before something else can happen",
+      "ex": "A stable government is a prerequisite for economic recovery.",
+      "forms": [
+       "prerequisite"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What does the Board of Peace plan to do with $2.45 billion?",
+     "Is it common in your country for the government to accept money from other countries for rebuilding or development?",
+     "Do you think other countries should pay to rebuild Gaza? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason reconstruction has not yet started, despite the ceasefire?",
+     "Have you ever seen a situation in your own country where a plan existed on paper but could not be carried out in reality? What happened?",
+     "Is it reasonable to make disarmament a condition for reconstruction, knowing that people are living in ruins while the debate continues?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "headline": "Trump's Board of Peace proposes $2.45 billion blueprint to begin Gaza reconstruction",
+     "url": "https://www.thehindu.com/news/international/trumps-board-of-peace-proposes-245-billion-blueprint-to-begin-gaza-reconstruction/article71501269.ece",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever helped to rebuild or improve something in your community?",
+     "Do you think ordinary people have a responsibility to help others in difficult situations?",
+     "Have you ever donated money or time to a cause that was important to you?"
+    ],
+    "p2": {
+     "task": "Describe a time when you saw a place or community recover from serious damage or difficulty",
+     "points": [
+      "What had happened to the place or community",
+      "When you saw or learned about this and over what period it happened",
+      "Who was involved in trying to improve the situation"
+     ],
+     "explain": "and explain what you felt about the way people responded and whether you think the recovery was successful"
+    },
+    "p3": [
+     "Why is it often so difficult to rebuild a community or city after a conflict?",
+     "Who do you think should be responsible for paying to rebuild areas destroyed by war — the countries involved, the international community, or someone else?",
+     "Some people say that lasting peace is impossible unless the root causes of a conflict are dealt with first. How far do you agree?",
+     "To what extent do you think ordinary citizens in wealthy countries have a moral duty to support reconstruction efforts in countries they have no direct connection to?"
+    ]
+   }
+  },
+  {
+   "id": "ev-outsell-petrol-eu",
+   "order": 62,
+   "place": "Brussels, Belgium",
+   "country": "Belgium",
+   "region": "europe",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Electric cars outsell petrol cars in Europe",
+    "high": "EVs outsell petrol cars across the EU for the first time in a full year"
+   },
+   "teaser": {
+    "low": "For the first time, more electric cars were sold than petrol cars in Europe over a whole year.",
+    "high": "A new milestone in the EU marks the moment electric vehicles moved ahead of petrol cars — but the shift is uneven and the politics are messy."
+   },
+   "why": "Governments are under pressure from car makers to weaken clean-vehicle targets, but climate advisers say backing down will hurt consumers and the environment.",
+   "exam": "To what extent should governments use law and policy to push consumers toward electric vehicles, rather than leaving the market to decide?",
+   "hook": {
+    "low": "Would you buy an electric car if it cost the same as a petrol one?",
+    "high": "At what point, if ever, should a government force consumers to switch to cleaner technology?"
+   },
+   "text": {
+    "a2": "For the first time, electric cars outsold petrol cars in the European Union over a full year. Between November 2025 and October 2026, electric cars made up 23% of new car sales in the EU. Petrol cars fell to 22%.\n\nAnalysts say this is an important moment for the world. Electric cars do not burn fuel, so they create less pollution. But petrol cars are still much more popular in some countries. In Poland, petrol cars sell five times more than electric ones.",
+    "b1": "Electric cars have outsold petrol cars across the European Union over a full year for the first time. Data from the energy research group Ember shows that electric vehicles made up 23% of new car registrations in the EU in the twelve months to October 2026, while petrol cars dropped to 22%.\n\nAnalysts call it a significant moment, not just for Europe but for the world — record shares of electric vehicle sales were recorded in 49 countries. However, the picture is not the same everywhere. In Poland, petrol cars still sell five times more than electric ones, and in Italy and Spain petrol remains more than twice as popular. Some governments are also considering weakening their clean-vehicle targets under pressure from car makers.",
+    "b2": "Electric vehicles have outsold petrol cars across the European Union over a full year for the first time, reaching 23% of new car registrations in the twelve months to October 2026, against 22% for petrol. The energy research group Ember, which published the data, describes it as a milestone in a global shift — record electric vehicle market shares were recorded in 49 out of 56 countries tracked.\n\nThe shift carries real financial consequences. The EU's electric car fleet avoided $3.1 billion in oil imports between March and August 2026, a period when fuel prices rose sharply. Despite the overall trend, the picture across Europe remains uneven: electric cars outsold petrol in only 12 of the EU's 27 member states, while in Poland petrol cars sell five times more. Political pressure from the car industry has already led the EU to consider softening its 2035 deadline to end new petrol and diesel sales, and in the UK, official climate advisers recently warned the government that weakening its clean-vehicle targets would harm consumers and damage long-term competitiveness.",
+    "c1": "For the first time over a full calendar year, electric vehicles have outsold petrol cars across the European Union. Figures from the energy think tank Ember show battery electric vehicles reaching 23% of new car registrations in the twelve months to October 2026, edging ahead of petrol at 22%. Ember's analysts describe this as a genuine milestone, noting that record electric vehicle market shares were recorded in 49 of 56 countries tracked globally — a sign that the transition is not a European anomaly but a worldwide shift in momentum.\n\nThe commercial and political context, however, is complicated. The EU's electric fleet avoided an estimated $3.1 billion in oil import costs between March and August, a period when the conflict involving the US and Israel in Iran sent fuel prices surging — a concrete illustration of the energy-security argument for electrification. Yet the transition remains deeply uneven: electric cars outsold petrol in just 12 of the EU's 27 member states, and in Poland petrol cars still outsell electric ones by a factor of five. Meanwhile, the car industry's lobbying has already prompted the EU to explore softening its 2035 ban on new petrol and diesel sales. In the UK, government climate advisers have warned explicitly that diluting zero-emission vehicle targets would leave consumers worse off and weaken industrial competitiveness. As one analyst put it, the direction of travel is no longer in doubt — but the speed, and who will be in a position to profit from it, depends entirely on the policy choices made now."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "outsell",
+      "pos": "verb",
+      "def": "to sell more than something else",
+      "ex": "Electric cars now outsell petrol cars in the EU.",
+      "forms": [
+       "outsell",
+       "outsold",
+       "outsells"
+      ]
+     },
+     {
+      "w": "registration",
+      "pos": "noun",
+      "def": "the official recording of something, such as a new car sale",
+      "ex": "New car registrations rose last month.",
+      "forms": [
+       "registrations"
+      ]
+     },
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "an important moment that shows how far something has come",
+      "ex": "Reaching 23% market share was a milestone for electric vehicles.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "pollution",
+      "pos": "noun",
+      "def": "harmful substances released into the air, water or land",
+      "ex": "Burning petrol creates pollution that damages people's health.",
+      "forms": [
+       "pollution"
+      ]
+     },
+     {
+      "w": "target",
+      "pos": "noun",
+      "def": "a goal that a government or organisation sets and tries to reach",
+      "ex": "The government set a target to end petrol car sales by 2035.",
+      "forms": [
+       "target"
+      ]
+     },
+     {
+      "w": "trend",
+      "pos": "noun",
+      "def": "a general direction in which something is changing over time",
+      "ex": "The trend towards electric cars is clear across the world.",
+      "forms": [
+       "trend"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "a point that marks a major stage in a process",
+      "ex": "Analysts called the figures a milestone in the global energy transition.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "transition",
+      "pos": "noun",
+      "def": "the process of changing from one state or system to another",
+      "ex": "The transition away from fossil-fuel vehicles is accelerating.",
+      "forms": [
+       "transition"
+      ]
+     },
+     {
+      "w": "mandate",
+      "pos": "noun",
+      "def": "an official order or rule requiring something to be done",
+      "ex": "The government introduced a zero-emissions vehicle mandate.",
+      "forms": [
+       "mandate"
+      ]
+     },
+     {
+      "w": "competitiveness",
+      "pos": "noun",
+      "def": "the ability of a business or country to succeed against rivals",
+      "ex": "Weakening the targets could damage long-term industrial competitiveness.",
+      "forms": [
+       "competitiveness"
+      ]
+     },
+     {
+      "w": "dilute",
+      "pos": "verb",
+      "def": "to make something weaker or less effective, especially a rule or policy",
+      "ex": "Lobbyists pushed the government to dilute its 2035 deadline.",
+      "forms": [
+       "diluting",
+       "diluted"
+      ]
+     },
+     {
+      "w": "anomaly",
+      "pos": "noun",
+      "def": "something that does not fit the normal pattern",
+      "ex": "The shift to EVs is not a European anomaly — it is global.",
+      "forms": [
+       "anomaly"
+      ]
+     },
+     {
+      "w": "lobbying",
+      "pos": "noun",
+      "def": "the activity of trying to persuade a government to change policy",
+      "ex": "Car industry lobbying led the EU to reconsider its own rules.",
+      "forms": [
+       "lobbying"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What percentage of new car sales in the EU were electric in the twelve months to October 2026?",
+     "In your country, do people mostly drive petrol, diesel, or electric cars? Is that changing?",
+     "Do you think governments should tell people what kind of car they can buy? Why or why not?"
+    ],
+    "high": [
+     "The article says the EU has considered weakening its 2035 rules. What does this suggest about the relationship between political pressure and long-term climate policy?",
+     "Have you ever considered buying an electric car, or do you know someone who has? What were the main reasons for or against?",
+     "Is it fair that richer countries and cities move to electric vehicles faster, while poorer regions are left behind? Who should be responsible for closing that gap?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "EVs outsell petrol cars in EU over a full year for the first time",
+     "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Transport",
+    "p1": [
+     "How do you usually get around in your daily life?",
+     "Have you ever travelled in an electric vehicle?",
+     "Do you think about the environment when you choose how to travel somewhere?"
+    ],
+    "p2": {
+     "task": "Describe a time when you changed a habit or routine in order to be more environmentally friendly",
+     "points": [
+      "What habit or routine you changed and what you did instead",
+      "When you made this change and what prompted you to do it",
+      "Who, if anyone, encouraged you or made the change with you"
+     ],
+     "explain": "and explain how easy or difficult the change was and whether you have kept it up"
+    },
+    "p3": [
+     "Why do you think some people are still reluctant to switch from petrol cars to electric ones?",
+     "Do you think governments should offer financial rewards to people who buy electric vehicles, or is that unfair to people who cannot afford them?",
+     "Some countries are moving toward electric transport much faster than others. What do you think explains these differences?",
+     "How far should governments be willing to place restrictions on people's personal choices — such as what kind of car they drive — in order to protect the environment?"
+    ]
+   }
+  },
+  {
+   "id": "tasmania-dark-sky",
+   "order": 63,
+   "place": "Ross, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -41.9035,
+   "lon": 147.4857,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "30 Nov",
+   "title": {
+    "low": "Small town turns off its lights to attract star-gazers",
+    "high": "Tasmanian village pursues dark sky accreditation to boost astrotourism"
+   },
+   "teaser": {
+    "low": "A town of 400 people hopes fewer lights will bring more visitors.",
+    "high": "Ross is limiting its outdoor lighting to earn rare international recognition for its night sky."
+   },
+   "why": "Should towns change how they look and work in order to attract tourists?",
+   "exam": "To what extent should local communities be allowed to restrict lighting in public spaces for environmental or tourism purposes?",
+   "hook": {
+    "low": "When did you last see a truly dark sky?",
+    "high": "Does your country do enough to protect natural landscapes from the effects of development and urban growth?"
+   },
+   "text": {
+    "a2": "Ross is a very small town in Tasmania, Australia. It has about 400 people. The sky there is very dark at night, so you can see millions of stars. The town wants to become an official \"dark sky community\".\n\nTo do this, Ross is changing its lighting rules. Street lights must point down, not up. Signs cannot be too bright. The town hopes these changes will bring visitors who come to look at the night sky.",
+    "b1": "Ross is a small town in the middle of Tasmania with around 400 residents. Because it has very little light pollution, the night sky there is exceptionally clear. The town is now applying for official \"dark sky\" status from DarkSky International, an organisation that certifies places committed to protecting natural darkness.\n\nNew lighting rules have already been approved. Street lights must be fully shielded, signs are limited in brightness, and warmer light colours are required. The project has taken two years to develop and has strong support from both the local council and the community. If approved, Ross would become only the third place in Australia to receive this recognition.",
+    "b2": "Ross, a Tasmanian town of around 400 people, is working toward becoming an internationally recognised dark sky community. The organisation DarkSky International certifies places that actively protect natural darkness through responsible lighting and public education. If successful, Ross will be only the third location in Australia to hold this status.\n\nNew outdoor lighting rules, approved by the Tasmanian planning commission, are already coming into force. Street lights must be fully shielded to stop light spreading upward, signs are restricted in brightness and operating hours, and warmer light colours are required throughout the town. The project has been driven by local committee chair Nigel Davies, who first raised the idea in late 2024. He argues the accreditation will lengthen the tourist season, drawing visitors in winter months when numbers are usually lower, and will appeal specifically to those interested in astrotourism and ecotourism.",
+    "c1": "Ross, a Tasmanian town of around 400 people, is pursuing international accreditation as a dark sky community — a certification awarded by DarkSky International to places that protect natural darkness through lighting controls and public education. There are fewer than 300 such designated places worldwide. If approved, Ross would be only the third in Australia, and the first in Tasmania.\n\nThe case for accreditation rests on a combination of environmental protection and economic calculation. New lighting rules, formally approved by the Tasmanian planning commission, require fully shielded street lights, restrictions on illuminated signage, and the use of warmer-toned light to minimise sky glow. The project's driving force, local committee chair Nigel Davies, argues that formal recognition will attract a particular kind of visitor — those drawn by astrotourism and ecotourism — and will help fill the gap in winter, when tourist numbers typically fall. The local council voted unanimously in favour, and community support has been broad. Davies has already submitted an application to DarkSky International and hopes for a decision before the end of the year. He also wants Ross to serve as a model for other Tasmanian municipalities, though he acknowledges that larger, more densely lit cities could never realistically follow the same path."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "dark sky",
+      "pos": "noun phrase",
+      "def": "a night sky with very little artificial light",
+      "ex": "The town is working to protect its dark sky.",
+      "forms": [
+       "dark sky"
+      ]
+     },
+     {
+      "w": "lighting",
+      "pos": "noun",
+      "def": "the system of lights used in a place",
+      "ex": "The new lighting rules limit how bright signs can be.",
+      "forms": [
+       "lighting"
+      ]
+     },
+     {
+      "w": "restrict",
+      "pos": "verb",
+      "def": "to put limits on something",
+      "ex": "The council decided to restrict how bright outdoor lights can be.",
+      "forms": [
+       "restrictions"
+      ]
+     },
+     {
+      "w": "shield",
+      "pos": "verb",
+      "def": "to cover or block something so it cannot spread",
+      "ex": "Street lights must be shielded so light does not go upward.",
+      "forms": [
+       "shielded"
+      ]
+     },
+     {
+      "w": "accreditation",
+      "pos": "noun",
+      "def": "official recognition that something meets a set standard",
+      "ex": "The town is applying for accreditation from an international organisation.",
+      "forms": [
+       "accreditation",
+       "accredited"
+      ]
+     },
+     {
+      "w": "tourism",
+      "pos": "noun",
+      "def": "the business of people travelling to visit places",
+      "ex": "The town hopes dark sky status will help its tourism.",
+      "forms": [
+       "astrotourism",
+       "ecotourism"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "certify",
+      "pos": "verb",
+      "def": "to officially confirm that something meets required standards",
+      "ex": "DarkSky International certifies places that protect natural darkness.",
+      "forms": [
+       "certifies",
+       "certification"
+      ]
+     },
+     {
+      "w": "designated",
+      "pos": "adjective",
+      "def": "officially chosen or named for a particular purpose",
+      "ex": "There are fewer than 300 designated dark sky places in the world.",
+      "forms": [
+       "designated"
+      ]
+     },
+     {
+      "w": "illuminate",
+      "pos": "verb",
+      "def": "to light something up",
+      "ex": "Signs must follow strict rules on how long they can remain illuminated.",
+      "forms": [
+       "illuminated"
+      ]
+     },
+     {
+      "w": "upward spill",
+      "pos": "noun phrase",
+      "def": "light that escapes above the fitting and spreads into the sky",
+      "ex": "Fully shielded lights prevent upward spill.",
+      "forms": [
+       "upward light spill"
+      ]
+     },
+     {
+      "w": "municipality",
+      "pos": "noun",
+      "def": "a town or city with its own local government",
+      "ex": "Davies hopes other municipalities in Tasmania will follow Ross's example.",
+      "forms": [
+       "municipalities"
+      ]
+     },
+     {
+      "w": "densely",
+      "pos": "adverb",
+      "def": "with many things packed closely together",
+      "ex": "Cities that are densely lit could not realistically follow the same path.",
+      "forms": [
+       "densely lit"
+      ]
+     },
+     {
+      "w": "sky glow",
+      "pos": "noun phrase",
+      "def": "the orange or white haze above a town or city caused by artificial light",
+      "ex": "Warmer-toned lights help to minimise sky glow.",
+      "forms": [
+       "sky glow"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Can you name two of the new lighting rules that Ross has introduced?",
+     "Is light pollution a problem in the town or city where you live?",
+     "Do you think turning off lights is a good way to attract tourists? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason winter is important to the economic argument for dark sky accreditation?",
+     "Have you ever travelled somewhere specifically because of a natural feature — a landscape, a sky, a coastline? What made it worth the trip?",
+     "Is it fair to place restrictions on a whole community's lighting in order to benefit tourism? Who should have the final say?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "‘You can see a million stars’: a tiny Tasmanian town’s bid to become one of Australia’s only ‘dark sky’ communities",
+     "url": "https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities",
+     "date": "2026-11-30"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Do you enjoy spending time outdoors at night?",
+     "Have you ever visited a small town or rural area on holiday?",
+     "Is there a place near where you live that tourists like to visit?"
+    ],
+    "p2": {
+     "task": "Describe a memorable experience you had in nature or the outdoors",
+     "points": [
+      "What you saw or did and where you were",
+      "When this experience took place and how long you were there",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain why this experience stayed with you and how it made you feel about the natural world"
+    },
+    "p3": [
+     "Why do you think more and more tourists are looking for quiet, natural destinations rather than busy cities?",
+     "Do you think small communities should change the way they look or operate in order to attract more visitors? What are the advantages and disadvantages?",
+     "Tourism can bring money to a place but also cause damage to it. How should local authorities try to balance these two things?",
+     "To what extent do you think protecting natural environments — such as dark skies or clean rivers — should be treated as seriously as economic development?"
+    ]
+   }
+  },
+  {
+   "id": "delhi-pollution-crisis",
+   "order": 64,
+   "place": "Delhi, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 28.6139,
+   "lon": 77.209,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Delhi's air is dangerous every year. Why does nothing change?",
+    "high": "Delhi's toxic air season: a crisis normalised, never solved"
+   },
+   "teaser": {
+    "low": "Every year Delhi fills with dirty air. Every year the government does very little.",
+    "high": "Delhi's annual smog emergency has become routine — and that acceptance may be the biggest obstacle to fixing it."
+   },
+   "why": "Whether governments should act now on a known public health emergency even when the benefits are years away, and who carries the real cost when the wealthy can simply buy their way out.",
+   "exam": "To what extent should individual citizens be responsible for protecting themselves from poor air quality, and when does that responsibility shift entirely to the state?",
+   "hook": {
+    "low": "Can money protect you from a problem that affects everyone?",
+    "high": "When the wealthy can simply buy clean air at home, do they lose the will to demand it for everyone?"
+   },
+   "text": {
+    "a2": "Every year, just before the festival of Diwali, the air in Delhi becomes very dirty and dangerous. The government closes building sites and bans some fires, and schools move online. People who have enough money leave the city or buy air purifiers for their homes. But most people have no choice. They stay and breathe the bad air.\n\nMore than two million people in India died because of air pollution in 2023. That is about one in four of all pollution deaths in the world. The government spends very little money on fixing the problem. Many experts say that emergency rules are not enough. The air needs to get better every day of the year, not only during the worst weeks.",
+    "b1": "Every year, just before Diwali, a thick, poisonous haze settles over Delhi. The government brings in emergency rules: construction stops, certain fires are banned, schools go online. Wealthier residents leave or use air purifiers at home. For the city's poorer majority, there is no escape.\n\nThe human cost is enormous. More than two million deaths in India in 2023 were linked to air pollution — roughly a quarter of the global total. Economists put the financial loss at around £394 billion, equal to 13.5 percent of India's entire economy. Yet government spending on the problem stays low. Environmentalists say that emergency rules, brought in each winter and then dropped, are not a real plan. Fixing Delhi's air would take years of steady work across many areas of government, and so far that work has not begun in any serious way.",
+    "b2": "Every year, just before Diwali, a thick, poisonous haze settles over Delhi. Emergency rules come in: construction halts, certain fires are banned, schools go online. Richer residents leave the city or install air purifiers. For most of Delhi's 23 million people, there is simply no alternative but to endure it.\n\nThe human and economic costs are staggering. More than two million deaths in India in 2023 were connected to air pollution — about a quarter of the world's total. The economic loss from those early deaths was estimated at roughly £394 billion, or 13.5 percent of GDP. By comparison, Beijing invested heavily in tackling its air crisis, and fine particle pollution there fell by 35 percent in just four years. India's national clean air programme spread only £1.42 billion across 130 cities over seven years, and cities spent less than three-quarters of even that modest amount. Campaigners argue that wealthier citizens, who contribute more to the problem through car use, also insulate themselves from its worst effects through private solutions — leaving poorer people to bear the full burden.",
+    "c1": "Every year, just before Diwali, a thick, poisonous haze descends on Delhi with grim predictability. Emergency measures are activated: construction halts, certain fuel sources are restricted, schools switch online. Those with the means to do so either leave or retreat behind air purifiers and filtered apartments. For the remaining majority of Delhi's 23 million residents, endurance is the only option — and that forced endurance, campaigners argue, has become the core of the problem.\n\nThe scale of harm is difficult to overstate. More than two million deaths in India in 2023 were attributed to air pollution, roughly a quarter of the global figure, with an estimated economic loss of £394 billion. Yet India's national clean air programme committed only £1.42 billion across 130 cities over seven years, and much of it was directed at road dust rather than the leading sources. The contrast with Beijing is instructive: sustained, heavily funded intervention there cut fine particle pollution by 35 percent within four years. What Delhi has instead are reactive winter measures that environmentalists describe not as policy but as crisis management. Citizen advocates point to a structural reason for this paralysis: wealthier households, who contribute disproportionately to emissions through vehicle use, can purchase private protection and therefore feel little urgency to demand systemic change. As one campaigner put it, \"We can't have a private solution to a public problem.\" Until air quality becomes a year-round political priority rather than a seasonal spectacle, that observation is likely to remain as sharp — and as ignored — as ever."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "pollution",
+      "pos": "noun",
+      "def": "harmful substances in the air, water or land",
+      "ex": "Pollution from cars makes the air in many cities dangerous to breathe.",
+      "forms": [
+       "pollution"
+      ]
+     },
+     {
+      "w": "haze",
+      "pos": "noun",
+      "def": "a thick, unclear air that is hard to see through",
+      "ex": "A grey haze covered the city every morning that winter.",
+      "forms": [
+       "haze"
+      ]
+     },
+     {
+      "w": "emergency",
+      "pos": "noun",
+      "def": "a sudden, dangerous situation that needs fast action",
+      "ex": "The hospital declared an emergency when too many patients arrived at once.",
+      "forms": [
+       "emergency"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say something is not allowed",
+      "ex": "The school banned mobile phones in classrooms.",
+      "forms": [
+       "banned"
+      ]
+     },
+     {
+      "w": "purifier",
+      "pos": "noun",
+      "def": "a machine that removes dirt or harmful things from air or water",
+      "ex": "They bought an air purifier to help with allergies at home.",
+      "forms": [
+       "purifiers"
+      ]
+     },
+     {
+      "w": "campaign",
+      "pos": "verb/noun",
+      "def": "to work in public to change something",
+      "ex": "She campaigned for better street lighting in her neighbourhood.",
+      "forms": [
+       "campaigners"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "normalise",
+      "pos": "verb",
+      "def": "to make something unusual seem acceptable or ordinary",
+      "ex": "Years of delays had normalised the idea that the trains would always be late.",
+      "forms": [
+       "normalised"
+      ]
+     },
+     {
+      "w": "attributable",
+      "pos": "adjective",
+      "def": "caused by or connected to something specific",
+      "ex": "Several deaths were attributable to the extreme heat that summer.",
+      "forms": [
+       "attributable"
+      ]
+     },
+     {
+      "w": "disproportionately",
+      "pos": "adverb",
+      "def": "by more or less than would be fair or expected",
+      "ex": "Poorer communities are disproportionately affected by flooding.",
+      "forms": [
+       "disproportionately"
+      ]
+     },
+     {
+      "w": "systemic",
+      "pos": "adjective",
+      "def": "relating to a whole system rather than one part of it",
+      "ex": "The report called for systemic reform of the housing sector.",
+      "forms": [
+       "systemic"
+      ]
+     },
+     {
+      "w": "reactive",
+      "pos": "adjective",
+      "def": "responding to problems only after they happen, not preventing them",
+      "ex": "Critics called the government's approach reactive rather than planned.",
+      "forms": [
+       "reactive"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing steadily over a long period",
+      "ex": "Only sustained investment in education produces lasting results.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "intervene",
+      "pos": "verb",
+      "def": "to become involved in a situation to change what is happening",
+      "ex": "The government chose not to intervene in the dispute between the two companies.",
+      "forms": [
+       "intervention",
+       "interventions"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do richer people in Delhi do to protect themselves from the bad air?",
+     "Is air pollution a serious problem in your city or country? What do people do about it?",
+     "Do you think it is fair that people with money can protect themselves when others cannot? Why or why not?"
+    ],
+    "high": [
+     "What does the comparison with Beijing suggest about why Delhi's air quality has not improved?",
+     "Have you ever lived somewhere with serious pollution, or changed your behaviour because of it? What did you do?",
+     "Is it reasonable to expect governments to fix pollution when it would take many years and cost a great deal, with no quick results to show?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+     "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How important is clean air and a clean environment to you in your daily life?",
+     "Have you ever lived in or visited a place where the air quality was poor?",
+     "Do you do anything to protect your health from pollution or other environmental risks?"
+    ],
+    "p2": {
+     "task": "Describe a time when your health or daily life was affected by the environment around you",
+     "points": [
+      "What the environmental problem was and where it happened",
+      "When this occurred and for how long it affected you",
+      "Who else around you was affected by the same problem"
+     ],
+     "explain": "and explain how you coped with the situation and what you think should have been done to prevent it"
+    },
+    "p3": [
+     "Why do you think some governments are slow to act on pollution problems even when the dangers are well known?",
+     "Wealthier people are often able to protect themselves from pollution more easily than poorer people. How serious a problem do you think this is?",
+     "Some argue that tackling air pollution should be treated as an emergency, in the same way as a natural disaster. How far do you agree?",
+     "When the benefits of solving a public health problem may not be seen for many years, how should governments persuade citizens and businesses to accept the costs and changes needed today?"
+    ]
+   }
+  },
+  {
+   "id": "netflix-pakistan-drama",
+   "order": 65,
+   "place": "Karachi, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 24.8607,
+   "lon": 67.0011,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Pakistan's first Netflix show mixes family and politics",
+    "high": "Netflix's debut Pakistani drama turns family saga into diplomatic flashpoint"
+   },
+   "teaser": {
+    "low": "A new Pakistani drama on Netflix follows three generations of love and marriage.",
+    "high": "A sweeping family story set across three generations has drawn both critical attention and an Indian government ban request."
+   },
+   "why": "Whether permission, tradition and family expectations make love stronger or weaker — and who gets to decide.",
+   "exam": "To what extent do family traditions and social expectations shape the choices people make in relationships?",
+   "hook": {
+    "low": "Does your family have rules about who you can marry?",
+    "high": "How much should a family's expectations influence who you marry or how you live?"
+   },
+   "text": {
+    "a2": "Netflix has made its first drama series from Pakistan. It is called All the Love Our Hearts Carry. The story follows two families across three generations. It looks at love, marriage and the rules families pass down to their children.\n\nThe show has three famous Pakistani actors: Fawad Khan, Mahira Khan and Sanam Saeed. Some of the story happens in Pakistan and some in Italy. The Indian government has asked Netflix to block the show. That has made the series even more talked about around the world.",
+    "b1": "Netflix has made its first original drama from Pakistan. All the Love Our Hearts Carry follows two families across three generations, looking at the expectations people carry into marriage and pass on to their children. The show is based on a Pakistani novel from 2013 and is set partly in Pakistan and partly in Rome.\n\nThe cast is well known to Pakistani audiences. Fawad Khan and Sanam Saeed play a couple raising children between Pakistan and Italy, while Mahira Khan plays a bride in 1977 who is chosen to make up for her husband's weaknesses. The story moves back and forth in time and touches on questions of permission, identity and what people are allowed to want from love. The Indian government has asked Netflix to remove the series, turning a family drama into an international talking point.",
+    "b2": "Netflix's first Pakistani original series, All the Love Our Hearts Carry, follows two families across three generations. Adapted from Farhat Ishtiaq's 2013 novel, it examines the patterns people inherit from their parents — the rules around love, marriage and permission — and what happens when those patterns meet the wider world.\n\nThe director has reunited three actors who built careers on iconic Pakistani television dramas. Fawad Khan and Sanam Saeed play a couple raising children between Pakistan and Italy, while Mahira Khan plays a 1977 bride selected to compensate for her husband's shortcomings. A younger storyline in present-day Rome follows an artist drawn to a troubled man carrying secrets from his past. The series moves between time periods and locations, which can disorient viewers at first. Critics have noted it is more intellectually interesting than emotionally powerful, though its examination of what generations are taught love should cost them gives it real substance. The Indian government's request that Netflix pull the series has added a sharp political edge to its already layered story of inherited identity.",
+    "c1": "Netflix's first Pakistani original series, All the Love Our Hearts Carry, is an ambitious multi-generational drama adapted from Farhat Ishtiaq's 2013 novel. It traces two families across roughly fifty years, asking what love looks like when it is shaped by expectation, permission and the weight of family position — and what it costs the people who refuse to perform it on those terms.\n\nThe director has deliberately reassembled actors whose earlier pairings became part of Pakistani television's cultural memory. That choice is not merely nostalgic: it asks audiences to watch familiar faces carry unfamiliar burdens, which creates a productive tension between the actors' public identities and the flawed characters they play. The standout example is Mahira Khan's 1977 bride, whose rebellion against her family's demands for a certain kind of wife is persuasive right up to the moment she begins imposing the same demands on her husband. It is in precisely those contradictions — intelligent people reproducing the behaviour they resented in others — that the series finds its sharpest material. Critics have argued the show is more intellectually engaging than emotionally gripping, and there are structural stumbles in its time-shifting narrative. Yet the Indian government's request that Netflix block the series has inadvertently underlined its central argument: that questions of identity, inheritance and permission are rarely settled within the family alone."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "generation",
+      "pos": "noun",
+      "def": "a group of people born and living at around the same time",
+      "ex": "Each generation in the family had different rules about marriage.",
+      "forms": [
+       "generation",
+       "generations"
+      ]
+     },
+     {
+      "w": "expectations",
+      "pos": "noun",
+      "def": "beliefs about what should happen or how someone should behave",
+      "ex": "The parents had high expectations for their children's marriages.",
+      "forms": [
+       "expectations"
+      ]
+     },
+     {
+      "w": "permission",
+      "pos": "noun",
+      "def": "when someone is allowed to do something by another person",
+      "ex": "She needed permission from her husband to visit her mother.",
+      "forms": [
+       "permission"
+      ]
+     },
+     {
+      "w": "adapted",
+      "pos": "verb",
+      "def": "changed from one form for use in another",
+      "ex": "The series was adapted from a novel written in 2013.",
+      "forms": [
+       "adapted"
+      ]
+     },
+     {
+      "w": "identity",
+      "pos": "noun",
+      "def": "who a person is, including their culture and background",
+      "ex": "Living abroad made him question his identity.",
+      "forms": [
+       "identity"
+      ]
+     },
+     {
+      "w": "block",
+      "pos": "verb",
+      "def": "to stop something from being seen or used",
+      "ex": "The government asked Netflix to block the new show.",
+      "forms": [
+       "block"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "inherited",
+      "pos": "adjective",
+      "def": "received or passed down from those who came before",
+      "ex": "The characters struggle against inherited ideas about what a wife should be.",
+      "forms": [
+       "inherited"
+      ]
+     },
+     {
+      "w": "diplomatic",
+      "pos": "adjective",
+      "def": "relating to relations between governments",
+      "ex": "The ban request turned the show into a diplomatic incident.",
+      "forms": [
+       "diplomatic"
+      ]
+     },
+     {
+      "w": "multi-generational",
+      "pos": "adjective",
+      "def": "involving or spanning several generations of a family",
+      "ex": "The multi-generational story covers nearly fifty years.",
+      "forms": [
+       "multi-generational"
+      ]
+     },
+     {
+      "w": "tension",
+      "pos": "noun",
+      "def": "a feeling of conflict between two things that do not easily fit together",
+      "ex": "There is real tension between the characters' desires and their families' rules.",
+      "forms": [
+       "tension"
+      ]
+     },
+     {
+      "w": "nuance",
+      "pos": "noun",
+      "def": "a small but important difference in meaning, feeling or situation",
+      "ex": "The script handles the nuance of marriage and permission carefully.",
+      "forms": [
+       "nuance"
+      ]
+     },
+     {
+      "w": "narrative",
+      "pos": "noun",
+      "def": "the way a story is told and ordered",
+      "ex": "The time-shifting narrative can confuse viewers at first.",
+      "forms": [
+       "narrative"
+      ]
+     },
+     {
+      "w": "shortcomings",
+      "pos": "noun",
+      "def": "faults or weaknesses in a person",
+      "ex": "She was chosen as a bride to make up for her husband's shortcomings.",
+      "forms": [
+       "shortcomings"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What three famous actors appear in the show?",
+     "Do families in your country have strong expectations about marriage?",
+     "Do you think family rules about love are helpful or harmful?"
+    ],
+    "high": [
+     "Why might the Indian government want Netflix to remove a Pakistani family drama?",
+     "Have you ever felt that family expectations conflicted with what you personally wanted?",
+     "Is it possible to break free from the patterns your family taught you, or do people always repeat them in some form?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga",
+     "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy watching TV series or do you prefer films?",
+     "Have you ever watched a series that was set in a different country from your own?",
+     "Do people in your family like to watch the same things, or do you all have different tastes?"
+    ],
+    "p2": {
+     "task": "Describe a time when you watched or read a story about a family",
+     "points": [
+      "what the story was about",
+      "when and where you watched or read it",
+      "who you shared the experience with, if anyone"
+     ],
+     "explain": "and explain what it made you think or feel about family life"
+    },
+    "p3": [
+     "Why do you think stories about families are so popular all over the world?",
+     "How important is it for people to see their own culture represented in films and TV series?",
+     "Some people say streaming platforms like Netflix make it easier for different cultures to understand each other. Do you agree?",
+     "To what extent do the stories a society tells about itself — in films, books and drama — shape the way people actually behave in real life?"
+    ]
+   }
+  },
+  {
+   "id": "algeria-dawn-prayer-children",
+   "order": 66,
+   "place": "Algiers, Algeria",
+   "country": "Algeria",
+   "region": "africa",
+   "lat": 36.7372,
+   "lon": 3.0865,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Algeria argues over children going to mosque before sunrise",
+    "high": "Algeria's dawn prayer campaign tests the limits of religious criticism"
+   },
+   "teaser": {
+    "low": "A journalist may go to prison for questioning a campaign that wakes children before sunrise to pray.",
+    "high": "A journalist's prosecution has turned a children's prayer campaign into a battle over religion, rights and free speech."
+   },
+   "why": "People can disagree about whether encouraging children to wake before sunrise for religious activities is good parenting and education, or a risk to their health, safety and freedom of thought.",
+   "exam": "To what extent should governments and legal systems be able to restrict criticism of religious practices?",
+   "hook": {
+    "low": "Should children have to follow religious rules set by adults?",
+    "high": "At what point does encouraging children to practise religion become pressure they cannot refuse?"
+   },
+   "text": {
+    "a2": "A campaign called \"Men of Dawn\" encourages boys to go to the mosque very early in the morning, before school, to pray. It started in Algeria in 2022 and has now spread to other countries. Some people say it is good because it helps children learn about their religion.\n\nA journalist named Hadda Hazem said the campaign could be dangerous for children. She worried about their sleep, their safety travelling in the dark, and their wellbeing. Now she faces two years in prison for insulting religious leaders. Many people in Algeria are arguing about whether her criticism was fair.",
+    "b1": "A campaign called \"Men of Dawn\" asks boys to wake before sunrise and walk to a mosque to pray. It began in Algeria in 2022 and has spread to countries including Syria, Jordan and Morocco. Supporters say it strengthens children's faith and teaches discipline. Some preachers have offered children prizes for attending.\n\nA newspaper editor named Hadda Hazem publicly criticised the campaign. She raised concerns about children's safety travelling in the dark, the effect of lost sleep on schoolwork, and the risk of sexual violence in mosques. She also called the campaign \"disguised recruitment.\" Prosecutors are now seeking two years in prison and a large fine. Her case has reopened a long-running argument in Algeria about religion, secularism, and what citizens are allowed to say in public.",
+    "b2": "A campaign encouraging boys to attend dawn prayers at mosques has divided Algeria and spread across the wider Muslim world. Called \"Men of Dawn,\" it began in the province of Setif in 2022 and has since reached Syria, Jordan, Morocco and beyond. Supporters argue it builds a strong religious identity in young people and teaches moral discipline. The International Union of Muslim Scholars praised it as a \"blessed initiative.\" Some Algerian preachers have offered prizes to children who participate.\n\nThe campaign has also attracted serious criticism. Journalist Hadda Hazem warned publicly that the practice could expose children to sexual violence, harm their sleep and school performance, and amount to \"disguised recruitment.\" Prosecutors responded by charging her with insulting imams, seeking two years in prison and a fine. Critics of the prosecution argue it silences legitimate concern about child welfare. Some commentators have also raised fears that extremist organisations could use the campaign to influence young people, though no evidence has been presented connecting the movement to such groups. Jordan's education ministry has banned schools from participating, and several religious scholars in Gulf countries have issued rulings calling the campaign an unauthorised religious innovation.",
+    "c1": "A campaign encouraging boys to attend pre-dawn mosque prayers has ignited a wide and uncomfortable argument across the Muslim world about the intersection of religious practice, child welfare and free expression. Known as \"Men of Dawn,\" the initiative began in northern Algeria in 2022 and has spread rapidly to Syria, Jordan, Morocco and beyond, amplified by social media. Its supporters, including the Qatar-based International Union of Muslim Scholars, describe it as a healthy way to deepen young people's connection to their faith. Some local preachers have reinforced attendance with prizes, framing early prayer as an act of devotion and discipline.\n\nThe prosecution of journalist Hadda Hazem, however, has shifted the debate onto harder ground. Hazem raised concerns about children travelling alone in darkness, disrupted sleep and its effect on education, and the risk of sexual abuse. She also described the campaign as \"disguised recruitment,\" a phrase that carries particular weight in Algeria, where memories of the 1990s civil conflict between the state and Islamist armed groups remain raw. Prosecutors charged her with insulting imams, seeking a two-year sentence and a substantial fine. Her supporters argue the case demonstrates that Algeria's blasphemy laws are being used to shut down reasonable discussion about children's safety. The lack of any evidence linking the campaign to organised extremist groups complicates the picture further. What began as a question about morning prayers has become a test of how much dissent a religious society will tolerate when the subject is faith itself."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "campaign",
+      "pos": "noun",
+      "def": "an organised effort to get people to do something",
+      "ex": "The campaign asked boys to go to the mosque early every morning.",
+      "forms": [
+       "campaign"
+      ]
+     },
+     {
+      "w": "dawn",
+      "pos": "noun",
+      "def": "the time early in the morning when light first appears",
+      "ex": "The children had to wake up before dawn to reach the mosque in time.",
+      "forms": [
+       "dawn"
+      ]
+     },
+     {
+      "w": "imam",
+      "pos": "noun",
+      "def": "a person who leads prayers in a mosque",
+      "ex": "The imam welcomed the boys who came to pray each morning.",
+      "forms": [
+       "imams"
+      ]
+     },
+     {
+      "w": "criticism",
+      "pos": "noun",
+      "def": "a statement saying that something is wrong or bad",
+      "ex": "Her criticism of the campaign made many people angry.",
+      "forms": [
+       "criticism",
+       "criticised"
+      ]
+     },
+     {
+      "w": "safety",
+      "pos": "noun",
+      "def": "the state of not being in danger",
+      "ex": "Parents worried about their children's safety when walking in the dark.",
+      "forms": [
+       "safety"
+      ]
+     },
+     {
+      "w": "discipline",
+      "pos": "noun",
+      "def": "the ability to control your behaviour and follow rules",
+      "ex": "Supporters said the prayers would teach children discipline.",
+      "forms": [
+       "discipline"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "prosecution",
+      "pos": "noun",
+      "def": "the legal process of charging someone with a crime in court",
+      "ex": "The prosecution of the journalist shocked press freedom groups.",
+      "forms": [
+       "prosecution",
+       "prosecutors"
+      ]
+     },
+     {
+      "w": "initiative",
+      "pos": "noun",
+      "def": "a new plan or action intended to achieve a particular goal",
+      "ex": "The prayer initiative spread quickly across the region.",
+      "forms": [
+       "initiative"
+      ]
+     },
+     {
+      "w": "secular",
+      "pos": "adjective",
+      "def": "not connected to or controlled by religion",
+      "ex": "Algeria has laws that try to balance religious and secular values.",
+      "forms": [
+       "secularism"
+      ]
+     },
+     {
+      "w": "indoctrinate",
+      "pos": "verb",
+      "def": "to repeatedly teach someone a set of beliefs so they accept them without question",
+      "ex": "She said she feared children could be indoctrinated through the campaign.",
+      "forms": [
+       "indoctrinated"
+      ]
+     },
+     {
+      "w": "precept",
+      "pos": "noun",
+      "def": "a rule or principle about how to behave",
+      "ex": "The law forbids anything that attacks the fundamental precepts of Islam.",
+      "forms": [
+       "precepts"
+      ]
+     },
+     {
+      "w": "fatwa",
+      "pos": "noun",
+      "def": "a religious ruling issued by an Islamic scholar",
+      "ex": "Several scholars issued a fatwa saying the campaign was not permitted.",
+      "forms": [
+       "fatwas"
+      ]
+     },
+     {
+      "w": "innovation",
+      "pos": "noun",
+      "def": "something new that changes an established way of doing things",
+      "ex": "Critics called the campaign a religious innovation that had no basis in tradition.",
+      "forms": [
+       "innovation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Hadda Hazem say about the campaign, and what happened to her because of it?",
+     "In your country, can people criticise religious leaders or practices without getting into trouble?",
+     "Do you think children should have to take part in religious activities if they do not want to?"
+    ],
+    "high": [
+     "What does the journalist's prosecution suggest about the limits of free speech when religion is involved?",
+     "Have you ever been in a situation where criticising something widely accepted felt risky or uncomfortable?",
+     "Is it possible to protect children's welfare and also respect religious tradition at the same time, or do they sometimes have to conflict?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Why a campaign for children to pray at dawn is dividing Algeria",
+     "url": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Family and relationships",
+    "p1": [
+     "Did you have a fixed daily routine when you were a child?",
+     "Who had the most influence on the habits and values you developed when you were young?",
+     "Do you think children today have more or less freedom than children did in the past?"
+    ],
+    "p2": {
+     "task": "Describe a habit or routine you had as a child that was chosen for you by an adult",
+     "points": [
+      "what the habit or routine was",
+      "when you started it and how long it lasted",
+      "who made the decision that you should do it"
+     ],
+     "explain": "and explain how you felt about it at the time and whether you think it was good for you"
+    },
+    "p3": [
+     "In general, how much should parents be able to decide about a child's daily life and activities?",
+     "Do you think schools and governments should have any role in protecting children's sleep and health, or is that purely a family matter?",
+     "Some people argue that publicly criticising a community's traditions causes more harm than good. What is your view?",
+     "How should a society balance an individual's freedom to raise children according to their own values with the wider duty to protect children's wellbeing?"
+    ]
+   }
   }
  ],
  "follow": [],

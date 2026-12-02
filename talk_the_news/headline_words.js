@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "eyes": {means: "is trying to get or is looking towards", ex: "\"Far right eyes control of key ministry\""},
+  "closes in on": {means: "gets very near to achieving something", ex: "OPPOSITION LEADER CLOSES IN ON HISTORIC VICTORY"},
+  "blueprint": {means: "a detailed plan", ex: "UK unveils blueprint for new housing policy"},
+  "outsell": {means: "to sell more than a rival product or competitor", ex: "SOLAR PANELS OUTSELL GAS BOILERS IN EUROPE FOR FIRST TIME"},
+  "flashpoint": {means: "a moment or situation that suddenly causes serious conflict", ex: "Netflix Drama Becomes Diplomatic Flashpoint"},
+  "dividing": {means: "causing strong disagreement among people", ex: "PLAN TO CUT SCHOOL HOURS DIVIDING PARENTS"},
   "gains": {means: "receives or achieves", ex: "FRANCE GAINS UNESCO STATUS FOR BAGUETTE TRADITION"},
   "hails": {means: "praises or welcomes enthusiastically", ex: "PRESIDENT HAILS NEW TRADE DEAL AS HISTORIC WIN"},
   "closes in": {means: "gets nearer to achieving something", ex: "OPPOSITION LEADER CLOSES IN ON POWER"},
