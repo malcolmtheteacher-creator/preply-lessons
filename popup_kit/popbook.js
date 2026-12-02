@@ -23,7 +23,7 @@ var PopBook=(function(){
   /* a piece lying flat on the page; shape's y runs away from you */
   function flat(shape,col,x,z,lift){var o=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:T,bevelEnabled:false,curveSegments:10}),typeof col==='string'?paperMat(col):col);o.rotation.x=-Math.PI/2;o.position.set(x,P.PY+(lift||0),z);o.receiveShadow=true;o.castShadow=true;scene.add(o);return o}
   function solid(w,h,d,col,x,y,z,rough){var m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({color:lin(col),roughness:rough||.8}));m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;scene.add(m);return m}
-  function words(g,w,h,x,y,layer,draw){var cv=mk(Math.round(w*320),Math.round(h*320));draw(cv.getContext('2d'),cv.width,cv.height);
+  function words(g,w,h,x,y,layer,draw,ppu){ppu=ppu||320;var cv=mk(Math.round(w*ppu),Math.round(h*ppu));draw(cv.getContext('2d'),cv.width,cv.height);
     var m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:tex(cv),transparent:true,roughness:.95,alphaTest:.02}));
     m.position.set(x,y+h/2,layer*L+T+.004);g.add(m);m.userData.cv=cv;return m}
   /* a white paper sign with a title and a small line under it */

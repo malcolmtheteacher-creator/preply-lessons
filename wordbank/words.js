@@ -4053,6 +4053,82 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "ielts_task1_band8_models",
+   "title": "Band 8 Model Answers for Every Chart Type",
+   "level": "",
+   "words": [
+    "proportion",
+    "percentage point",
+    "account for",
+    "overtake",
+    "fivefold",
+    "respectively",
+    "level off",
+    "demolish"
+   ]
+  },
+  {
+   "id": "ielts_task1_phrase_cheatsheet",
+   "title": "Task 1 Language Reference",
+   "level": "",
+   "words": [
+    "overview",
+    "trend",
+    "proportion",
+    "fluctuate",
+    "plateau",
+    "peak",
+    "respectively",
+    "percentage point",
+    "paraphrase"
+   ]
+  },
+  {
+   "id": "ielts_task_1_lesson_2_line_graphs",
+   "title": "Line Graphs",
+   "level": "",
+   "words": [
+    "trend",
+    "key feature",
+    "overview",
+    "overtake",
+    "gap",
+    "hundredfold",
+    "percentage point",
+    "level off"
+   ]
+  },
+  {
+   "id": "ielts_task_1_lesson_3_bar_pie",
+   "title": "Bar Charts, Pie Charts and Tables",
+   "level": "",
+   "words": [
+    "category",
+    "proportion",
+    "share",
+    "account for",
+    "majority",
+    "percentage point",
+    "respectively",
+    "whereas"
+   ]
+  },
+  {
+   "id": "ielts_task_1_master_lesson",
+   "title": "What a Band 8 IELTS Task 1 Looks Like",
+   "level": "",
+   "words": [
+    "overview",
+    "key feature",
+    "trend",
+    "proportion",
+    "percentage point",
+    "fluctuate",
+    "overtake",
+    "respectively"
+   ]
+  },
+  {
    "id": "lw_carlill_c1",
    "title": "The Advert That Became a Promise: Carlill v Carbolic Smoke Ball",
    "level": "",
@@ -40244,19 +40320,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "ielts_task1_phrase_cheatsheet",
-   "title": "IELTS Task 1 - Ultimate Phrase Cheat Sheet",
-   "level": "",
-   "words": [
-    "approximately",
-    "significant",
-    "majority",
-    "remain",
-    "undergo",
-    "trend"
-   ]
-  },
-  {
    "id": "ielts_task1_phrase_flip_b2",
    "title": "IELTS Task 1 — Lesson 2: Transform",
    "level": "B2",
@@ -40296,32 +40359,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "ielts_task_1_lesson_2_line_graphs",
-   "title": "IELTS Task 1 - Lesson 2: Line Graph Mastery",
-   "level": "",
-   "words": [
-    "line graph",
-    "data point",
-    "typically",
-    "leave out",
-    "region",
-    "mention"
-   ]
-  },
-  {
-   "id": "ielts_task_1_lesson_3_bar_pie",
-   "title": "IELTS Task 1 - Lesson 3: Bar Charts & Pie Charts",
-   "level": "",
-   "words": [
-    "fluctuate",
-    "sector",
-    "shift",
-    "usage",
-    "comparison",
-    "proportion"
-   ]
-  },
-  {
    "id": "ielts_task_1_lesson_4_process_maps",
    "title": "IELTS Task 1 - Lesson 4: Process Diagrams & Maps",
    "level": "",
@@ -40332,19 +40369,6 @@ window.WORDBANK={
     "shred",
     "harvest",
     "construct"
-   ]
-  },
-  {
-   "id": "ielts_task_1_master_lesson",
-   "title": "IELTS Task 1 - Complete Master Lesson",
-   "level": "",
-   "words": [
-    "mandatory",
-    "analyze",
-    "logically",
-    "segment",
-    "decrease",
-    "unit"
    ]
   },
   {
@@ -57123,14 +57147,15 @@ window.WORDBANK={
   },
   "share": {
    "w": "share",
-   "pos": "n",
+   "pos": "noun",
    "def": "One of the many equal parts that a company is divided into. People buy shares to own part of a company.",
-   "ex": "The company shared answers from the first questionnaire.",
+   "ex": "The share of renewables rose from 2% to 18% of all energy.",
    "lessons": [
     "bc_intel_foundry_a2b1",
     "bc_microsoft_a2b1",
     "bc_onlinetherapy_a2b1",
     "bc_rivian_ev_a2b1",
+    "ielts_task_1_lesson_3_bar_pie",
     "odyssey_harthacnut",
     "psyp_09_does_the_method_matter_a2b1",
     "short_history_the_first_stock_market",
@@ -59459,8 +59484,7 @@ window.WORDBANK={
     "story_b2_use_it_or_lose_it",
     "topic_free_time_b2",
     "ct_b1_30_combining_skills",
-    "lesson_20_reported_speech",
-    "ielts_task_1_lesson_3_bar_pie"
+    "lesson_20_reported_speech"
    ]
   },
   "border": {
@@ -61232,12 +61256,14 @@ window.WORDBANK={
    "lessons": [
     "bc_zara_a2b1",
     "exam_c1_ielts_paper_landscape",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_lesson_2_line_graphs",
+    "ielts_task_1_master_lesson",
     "say_number_c1",
     "tib_diffusion_b2",
     "su_a2_72_mobile_phones",
     "c2_01_the_way_things_are_going",
     "bc_alternative_way_c1",
-    "ielts_task1_phrase_cheatsheet",
     "su_a2_13_talking_about_fashion"
    ]
   },
@@ -67719,11 +67745,12 @@ window.WORDBANK={
   },
   "paraphrase": {
    "w": "paraphrase",
-   "pos": "v",
+   "pos": "verb",
    "def": "express the same meaning in different words",
    "ex": "Paraphrase the question rather than copying it.",
    "lessons": [
     "exam_c1_ielts_essay_house",
+    "ielts_task1_phrase_cheatsheet",
     "acad_b2_06_referencing",
     "c1_pro_04_active_listening",
     "ct_b1_29_reformulation",
@@ -67773,6 +67800,9 @@ window.WORDBANK={
    "ex": "Her overview named the two biggest changes and gave no figures.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_lesson_2_line_graphs",
+    "ielts_task_1_master_lesson",
     "IELTS Writing Quick Reference Guides",
     "ielts_task1_intro_flip_b2",
     "ielts_task1_intro_vault_b2",
@@ -67786,7 +67816,8 @@ window.WORDBANK={
    "ex": "Visitor numbers fluctuate from year to year but stay close to fifty thousand.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
-    "ielts_task_1_lesson_3_bar_pie",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_master_lesson",
     "acad_b1_10_describing_graphs"
    ]
   },
@@ -67797,6 +67828,7 @@ window.WORDBANK={
    "ex": "Sales reached a plateau in 2015 and hardly moved for five years.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_task1_phrase_cheatsheet",
     "tib_hypecycle_b2",
     "bc_trends_c1",
     "cpe_read_c1_02_feral_children",
@@ -67810,6 +67842,7 @@ window.WORDBANK={
    "ex": "House prices reached their peak in the spring and then started to fall.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_task1_phrase_cheatsheet",
     "tib_hypecycle_b2",
     "memory_arts_part1",
     "acad_b1_10_describing_graphs"
@@ -67822,6 +67855,9 @@ window.WORDBANK={
    "ex": "Online news will overtake television if the lines keep moving this way.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_task1_band8_models",
+    "ielts_task_1_lesson_2_line_graphs",
+    "ielts_task_1_master_lesson",
     "story_b2_dorando_marathon",
     "techniques_yuki_onna",
     "ielts_task_1_complete_interactive"
@@ -67843,7 +67879,11 @@ window.WORDBANK={
    "def": "in the same order as the things just named",
    "ex": "Newspapers and television stood at 62% and 70% respectively.",
    "lessons": [
-    "exam_c1_ielts_paper_landscape"
+    "exam_c1_ielts_paper_landscape",
+    "ielts_task1_band8_models",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_lesson_3_bar_pie",
+    "ielts_task_1_master_lesson"
    ]
   },
   "elaborate": {
@@ -68887,6 +68927,150 @@ window.WORDBANK={
     "thinker_b2_16_averroes",
     "rs_y7_spr1_03_04",
     "wp_25_the_house_of_wisdom"
+   ]
+  },
+  "proportion": {
+   "w": "proportion",
+   "pos": "noun",
+   "def": "a part of a whole, usually given as a percentage",
+   "ex": "The proportion of commuters who cycled rose from 4% to 29%.",
+   "lessons": [
+    "ielts_task1_band8_models",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_lesson_3_bar_pie",
+    "ielts_task_1_master_lesson",
+    "tib_pareto_b2",
+    "bc_ielts_task1_graphs_b2c1",
+    "ielts_task1_compare_flip_b2",
+    "ielts_task1_compare_vault_b2"
+   ]
+  },
+  "percentage point": {
+   "w": "percentage point",
+   "pos": "noun",
+   "def": "the difference between two percentages: 35% to 45% is a rise of ten percentage points",
+   "ex": "The share of coal fell from 45% to 30%, a fall of 15 percentage points.",
+   "lessons": [
+    "ielts_task1_band8_models",
+    "ielts_task1_phrase_cheatsheet",
+    "ielts_task_1_lesson_2_line_graphs",
+    "ielts_task_1_lesson_3_bar_pie",
+    "ielts_task_1_master_lesson"
+   ]
+  },
+  "account for": {
+   "w": "account for",
+   "pos": "phrasal verb",
+   "def": "to be a certain part of a total",
+   "ex": "Solar power accounted for only 12% of all electricity.",
+   "lessons": [
+    "ielts_task1_band8_models",
+    "ielts_task_1_lesson_3_bar_pie",
+    "c2_01_the_way_things_are_going",
+    "ielts_task1_compare_gauntlet_b2"
+   ]
+  },
+  "fivefold": {
+   "w": "fivefold",
+   "pos": "adjective",
+   "def": "five times as big",
+   "ex": "Westlake saw a more than fivefold rise in international students.",
+   "lessons": [
+    "ielts_task1_band8_models"
+   ]
+  },
+  "level off": {
+   "w": "level off",
+   "pos": "phrasal verb",
+   "def": "to stop rising or falling and stay about the same",
+   "ex": "House prices rose sharply for three years and then levelled off.",
+   "lessons": [
+    "ielts_task1_band8_models",
+    "ielts_task_1_lesson_2_line_graphs",
+    "psy_06_does_money_buy_happiness_b2c1",
+    "bc_changing_places_c1",
+    "bc_ielts_task1_graphs_b2c1"
+   ]
+  },
+  "demolish": {
+   "w": "demolish",
+   "pos": "verb",
+   "def": "to knock down a building completely",
+   "ex": "The row of small shops has been demolished.",
+   "lessons": [
+    "ielts_task1_band8_models",
+    "wp_30_the_razor"
+   ]
+  },
+  "key feature": {
+   "w": "key feature",
+   "pos": "noun",
+   "def": "one of the most important things a chart shows, such as the highest line or the biggest change",
+   "ex": "The point where two lines cross is a key feature, so give it a figure.",
+   "lessons": [
+    "ielts_task_1_lesson_2_line_graphs",
+    "ielts_task_1_master_lesson"
+   ]
+  },
+  "gap": {
+   "w": "gap",
+   "pos": "noun",
+   "def": "the difference between two lines at one point in time",
+   "ex": "The gap between the youngest and oldest groups shrank from 27 to 17 percentage points.",
+   "lessons": [
+    "ielts_task_1_lesson_2_line_graphs",
+    "acad_c1_05_conference_presentations",
+    "ielts_lesson_19_feedback_analysis",
+    "lesson-29-practice-system",
+    "acad_b2_12_literature_reviews"
+   ]
+  },
+  "hundredfold": {
+   "w": "hundredfold",
+   "pos": "adverb",
+   "def": "by a hundred times; a hundredfold rise means the end figure is 100 times the start figure",
+   "ex": "Users in Africa rose a hundredfold, from 5 million to 500 million.",
+   "lessons": [
+    "ielts_task_1_lesson_2_line_graphs"
+   ]
+  },
+  "category": {
+   "w": "category",
+   "pos": "noun",
+   "def": "one of the groups that things are sorted into",
+   "ex": "Housing, food, transport and entertainment are the four categories of spending.",
+   "lessons": [
+    "ielts_task_1_lesson_3_bar_pie",
+    "tib_venn_b2",
+    "a1p_24_the_best",
+    "ielts_task1_compare_gauntlet_b2",
+    "qf_collocation_make_do"
+   ]
+  },
+  "majority": {
+   "w": "majority",
+   "pos": "noun",
+   "def": "more than half of a group or an amount",
+   "ex": "Buddhists are the majority in Thailand, but other religions are practised too.",
+   "lessons": [
+    "ielts_task_1_lesson_3_bar_pie",
+    "pol_03_parties",
+    "pol_03_parties_a2",
+    "world_sa_background"
+   ]
+  },
+  "whereas": {
+   "w": "whereas",
+   "pos": "conjunction",
+   "def": "used to join two facts that are different from each other",
+   "ex": "Japan spent the most on housing, whereas the UK spent the most on transport.",
+   "lessons": [
+    "ielts_task_1_lesson_3_bar_pie",
+    "ts_noise_b2",
+    "su_a2_82_religious_art_and_history",
+    "cambridge_cae_lesson3_open_cloze",
+    "lv_alevel_01_two_texts_one_essay",
+    "acad_b1_12_comparing_contrasting"
    ]
   },
   "consideration": {
@@ -77672,18 +77856,6 @@ window.WORDBANK={
     "discuss_b1_french_elections"
    ]
   },
-  "majority": {
-   "w": "majority",
-   "pos": "n",
-   "def": "more than half of the votes or seats",
-   "ex": "Buddhists are the majority in Thailand, but other religions are practised too.",
-   "lessons": [
-    "pol_03_parties",
-    "pol_03_parties_a2",
-    "world_sa_background",
-    "ielts_task1_phrase_cheatsheet"
-   ]
-  },
   "proportional": {
    "w": "proportional",
    "pos": "adj",
@@ -78436,8 +78608,7 @@ window.WORDBANK={
    "def": "to stay in the same place or in the same state",
    "ex": "Passengers must remain in their seats until the plane has stopped.",
    "lessons": [
-    "psy_02_invisible_gorilla_b2c1",
-    "ielts_task1_phrase_cheatsheet"
+    "psy_02_invisible_gorilla_b2c1"
    ]
   },
   "all along": {
@@ -78928,17 +79099,6 @@ window.WORDBANK={
     "duolingo_det_practice_5"
    ]
   },
-  "level off": {
-   "w": "level off",
-   "pos": "phrasal verb",
-   "def": "to stop rising or falling and stay at about the same level",
-   "ex": "House prices rose sharply for three years and then levelled off.",
-   "lessons": [
-    "psy_06_does_money_buy_happiness_b2c1",
-    "bc_changing_places_c1",
-    "bc_ielts_task1_graphs_b2c1"
-   ]
-  },
   "lasting": {
    "w": "lasting",
    "pos": "adj",
@@ -78977,8 +79137,7 @@ window.WORDBANK={
     "psyp_07_replication_crisis_a2b1",
     "acad_b1_28_formal_vs_informal",
     "epicurean_05_why_controversial",
-    "ielts_language_accuracy_clinic_v2",
-    "ielts_task1_phrase_cheatsheet"
+    "ielts_language_accuracy_clinic_v2"
    ]
   },
   "original": {
@@ -97929,8 +98088,7 @@ window.WORDBANK={
    "def": "(draw / make a comparison; a fair comparison; in comparison with; verb compare)",
    "ex": "",
    "lessons": [
-    "tib_blooms_b2",
-    "ielts_task_1_lesson_3_bar_pie"
+    "tib_blooms_b2"
    ]
   },
   "yield": {
@@ -98783,19 +98941,6 @@ window.WORDBANK={
     "tib_pareto_b2"
    ]
   },
-  "proportion": {
-   "w": "proportion",
-   "pos": "",
-   "def": "a part of a whole, often shown as a percentage or fraction.",
-   "ex": "The proportion of students who passed rose from 60% to 75%.",
-   "lessons": [
-    "tib_pareto_b2",
-    "bc_ielts_task1_graphs_b2c1",
-    "ielts_task1_compare_flip_b2",
-    "ielts_task1_compare_vault_b2",
-    "ielts_task_1_lesson_3_bar_pie"
-   ]
-  },
   "wealth": {
    "w": "wealth",
    "pos": "",
@@ -99086,18 +99231,6 @@ window.WORDBANK={
     "rs_y8_aut2_08_02",
     "epicurean_21_hidden_currents",
     "acad_b2_07_essay_structure"
-   ]
-  },
-  "category": {
-   "w": "category",
-   "pos": "",
-   "def": "“Sort the words into three categories.” (verb categorise)",
-   "ex": "",
-   "lessons": [
-    "tib_venn_b2",
-    "a1p_24_the_best",
-    "ielts_task1_compare_gauntlet_b2",
-    "qf_collocation_make_do"
    ]
   },
   "intersection": {
@@ -100201,19 +100334,6 @@ window.WORDBANK={
    "lessons": [
     "ts_noise_b2",
     "aviation_eapt_09"
-   ]
-  },
-  "whereas": {
-   "w": "whereas",
-   "pos": "",
-   "def": "it joins two clauses. Unlike only works before a noun.",
-   "ex": "",
-   "lessons": [
-    "ts_noise_b2",
-    "su_a2_82_religious_art_and_history",
-    "cambridge_cae_lesson3_open_cloze",
-    "lv_alevel_01_two_texts_one_essay",
-    "acad_b1_12_comparing_contrasting"
    ]
   },
   "however": {
@@ -101911,8 +102031,7 @@ window.WORDBANK={
     "world_la_background",
     "world_la_background_a2",
     "bc_andy_burnham_c1",
-    "bc_black_holes_cosmology_c1",
-    "ielts_task_1_lesson_2_line_graphs"
+    "bc_black_holes_cosmology_c1"
    ]
   },
   "tidy": {
@@ -105285,18 +105404,6 @@ window.WORDBANK={
     "present_with_impact",
     "lesson-06-simple-number-systems",
     "acad_b1_19_writing_introductions"
-   ]
-  },
-  "gap": {
-   "w": "gap",
-   "pos": "n",
-   "def": "something that is missing or not yet known",
-   "ex": "There is a gap in the market for cheap healthy snacks.",
-   "lessons": [
-    "acad_c1_05_conference_presentations",
-    "ielts_lesson_19_feedback_analysis",
-    "lesson-29-practice-system",
-    "acad_b2_12_literature_reviews"
    ]
   },
   "roadmap": {
@@ -110937,7 +111044,6 @@ window.WORDBANK={
    "ex": "She arranged her arguments logically, from cause to effect.",
    "lessons": [
     "bc_presentation_structure_c1",
-    "ielts_task_1_master_lesson",
     "grammar_b1_14_prepositions_advanced",
     "acad_b1_04_writing_paragraphs"
    ]
@@ -113286,8 +113392,7 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_b2_hot_takes_identity",
     "Ielts1",
-    "ielts_interactive_lesson",
-    "ielts_task_1_master_lesson"
+    "ielts_interactive_lesson"
    ]
   },
   "restorative justice": {
@@ -120511,8 +120616,7 @@ window.WORDBANK={
    "ex": "The journey takes approximately two hours.",
    "lessons": [
     "b1_13_the_green_workplace",
-    "IELTS-Reading-Practice-Test-1",
-    "ielts_task1_phrase_cheatsheet"
+    "IELTS-Reading-Practice-Test-1"
    ]
   },
   "dreadful": {
@@ -129523,16 +129627,6 @@ window.WORDBANK={
     "c2_01_the_way_things_are_going"
    ]
   },
-  "account for": {
-   "w": "account for",
-   "pos": "phr v",
-   "def": "to explain the reason for something",
-   "ex": "Bad weather accounts for the drop in visitors.",
-   "lessons": [
-    "c2_01_the_way_things_are_going",
-    "ielts_task1_compare_gauntlet_b2"
-   ]
-  },
   "deployment": {
    "w": "deployment",
    "pos": "n",
@@ -135910,8 +136004,7 @@ window.WORDBANK={
    "def": "a particular area of business or the economy",
    "ex": "She works in the finance sector.",
    "lessons": [
-    "presenting_your_business",
-    "ielts_task_1_lesson_3_bar_pie"
+    "presenting_your_business"
    ]
   },
   "investors": {
@@ -136532,8 +136625,7 @@ window.WORDBANK={
    "def": "one part of a larger group or market",
    "ex": "Young families are our fastest growing segment.",
    "lessons": [
-    "prof_c2_08_ethical_leadership",
-    "ielts_task_1_master_lesson"
+    "prof_c2_08_ethical_leadership"
    ]
   },
   "rumor": {
@@ -138968,8 +139060,7 @@ window.WORDBANK={
    "def": "to become smaller in number or amount",
    "ex": "Sales decreased by ten percent last month.",
    "lessons": [
-    "skills_b1_numbers_deadlines_risks_meetings",
-    "ielts_task_1_master_lesson"
+    "skills_b1_numbers_deadlines_risks_meetings"
    ]
   },
   "exact": {
@@ -142234,15 +142325,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "attacking traditional beliefs or ideas",
    "ex": "The iconoclastic artist mocked the old masters.",
-   "lessons": [
-    "wp_30_the_razor"
-   ]
-  },
-  "demolish": {
-   "w": "demolish",
-   "pos": "v",
-   "def": "to destroy a building or an argument completely",
-   "ex": "The council will demolish the old cinema next year.",
    "lessons": [
     "wp_30_the_razor"
    ]
@@ -150625,7 +150707,6 @@ window.WORDBANK={
    "ex": "She mentioned that her flight was delayed.",
    "lessons": [
     "lesson_20_reported_speech",
-    "ielts_task_1_lesson_2_line_graphs",
     "ml_12_the_money_you_lent"
    ]
   },
@@ -152223,15 +152304,6 @@ window.WORDBANK={
     "ielts_task1_intro_vault_b2"
    ]
   },
-  "undergo": {
-   "w": "undergo",
-   "pos": "v",
-   "def": "to experience a process of change",
-   "ex": "The old station is undergoing major repairs.",
-   "lessons": [
-    "ielts_task1_phrase_cheatsheet"
-   ]
-  },
   "variant": {
    "w": "variant",
    "pos": "n",
@@ -152268,51 +152340,6 @@ window.WORDBANK={
     "ielts_task1_phrase_vault_b2"
    ]
   },
-  "line graph": {
-   "w": "line graph",
-   "pos": "phr",
-   "def": "a chart that uses lines to show change over time",
-   "ex": "The line graph shows temperatures across the year.",
-   "lessons": [
-    "ielts_task_1_lesson_2_line_graphs"
-   ]
-  },
-  "data point": {
-   "w": "data point",
-   "pos": "phr",
-   "def": "one single piece of information shown on a graph",
-   "ex": "Each data point represents one month of sales.",
-   "lessons": [
-    "ielts_task_1_lesson_2_line_graphs"
-   ]
-  },
-  "typically": {
-   "w": "typically",
-   "pos": "adv",
-   "def": "usually, or in a way that is normal",
-   "ex": "Flights typically cost more in August.",
-   "lessons": [
-    "ielts_task_1_lesson_2_line_graphs"
-   ]
-  },
-  "leave out": {
-   "w": "leave out",
-   "pos": "phr v",
-   "def": "to not include someone or something",
-   "ex": "Leave out small details and focus on the main points.",
-   "lessons": [
-    "ielts_task_1_lesson_2_line_graphs"
-   ]
-  },
-  "usage": {
-   "w": "usage",
-   "pos": "n",
-   "def": "the amount of something that is used",
-   "ex": "Water usage rises sharply in hot weather.",
-   "lessons": [
-    "ielts_task_1_lesson_3_bar_pie"
-   ]
-  },
   "adjacent to": {
    "w": "adjacent to",
    "pos": "prep",
@@ -152329,24 +152356,6 @@ window.WORDBANK={
    "ex": "Shred the old bank letters before throwing them away.",
    "lessons": [
     "ielts_task_1_lesson_4_process_maps"
-   ]
-  },
-  "analyze": {
-   "w": "analyze",
-   "pos": "v",
-   "def": "to study or examine something in detail",
-   "ex": "We need to analyze the results carefully.",
-   "lessons": [
-    "ielts_task_1_master_lesson"
-   ]
-  },
-  "unit": {
-   "w": "unit",
-   "pos": "n",
-   "def": "a standard measure such as a kilo or a metre",
-   "ex": "Always check the unit before you compare the numbers.",
-   "lessons": [
-    "ielts_task_1_master_lesson"
    ]
   },
   "rate": {
