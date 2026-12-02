@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="big">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="popup_kit/popbook.css">
+<style>#hover{font-size:1.15rem;padding:7px 14px;border:2px solid #22304a}</style>
 </head>
 <body>
 <div id="app">
@@ -54,39 +55,60 @@
 <script src="popup_kit/popbook.js"></script>
 <script>
 (function(){
-var XS=[-8,-4,0,4,8],YR=[2005,2010,2015,2020,2025],H=4;function Y(v){return v/100*H}
-var D=[{title:'How households in one city got their news',sub:'per cent of households · 2005 to 2025',names:['Online','Television','Newspapers'],cols:['#d9502f','#2b5d8f','#c98a1e'],vals:[[12,30,55,74,86],[70,72,65,52,40],[62,55,41,27,15]]},
-       {title:'Visitors to three attractions in one town',sub:'thousands of visitors a year · 2005 to 2025',names:['Zoo','Castle','Museum'],cols:['#2f8f83','#b9432d','#7a5aa8'],vals:[[30,48,44,66,78],[85,74,60,48,40],[50,52,49,51,50]]}];
-var SZ=[-2.5,-2.0,-1.5],PX=[-7.2,-2.4,2.4,7.2],PZ=2.3,BX=10.4;
+var YR=[2005,2010,2015,2020,2025],BW=20,BH=7.3,ZB=-3.5,Y0=1.0,PH=5.0,XL=-7,XR=7;
+function XA(year){return XL+(year-2005)/20*(XR-XL)}function Y(v){return Y0+v/100*PH}
+var D=[{title:'How households in one city got their news',sub:'per cent of households · 2005 to 2025',unit:'%',axis:'% of households',names:['Online','Television','Newspapers'],cols:['#d9502f','#2b5d8f','#b07a12'],vals:[[12,30,55,74,86],[70,72,65,52,40],[62,55,41,27,15]]},
+       {title:'Visitors to three attractions in one town',sub:'thousands of visitors a year · 2005 to 2025',unit:',000',axis:'visitors (thousands)',names:['Zoo','Castle','Museum'],cols:['#2f8f83','#b9432d','#7a5aa8'],vals:[[30,48,44,66,78],[85,74,60,48,40],[50,52,49,51,50]]}];
+var PX=[-7.2,-2.4,2.4,7.2],PZ=2.4,BX=10.4;
 var POST=[['Introduction','what the chart shows'],['Overview','the big picture, no figures'],['Body 1','the line that rose'],['Body 2','the lines that fell']];
 var PCOL=['#2f8f83','#c98a1e','#d9502f','#2b5d8f'];
-/* places a flag could go: [series, x, value, key?, why] */
-var CAND=[[0,-8,12,1,'The lowest starting point: this is where the big rise begins.'],[0,8,86,1,'The highest figure on the whole chart.'],[0,-1.44,46,1,'Online passes newspapers here, at around 2013. A crossing is always worth a flag.'],
- [0,1.25,61,1,'Online passes television, shortly after 2016: the moment the leader changes.'],[1,-4,72,1,'The peak for television, just before its long fall.'],[2,8,15,1,'The lowest figure at the end: newspapers have lost about three quarters of their readers.'],
- [1,4,52,0,'Walk past. It is one step on the way down: nothing changes direction here.'],[2,-4,55,0,'Walk past. Newspapers were falling before this point and keep falling after it.'],[0,0,55,0,'Walk past. It is halfway up a steady climb. The start, the end and the crossings tell the story better.']];
-var ser=[[],[]],leg=[[],[]],legHit=[],postHit=[],binHit,titles=[],posts=[],cover=[],pcount=[],marks=[],flags=[],bin,binLab,cur=0;
-var V={all:{x:1,y:1.8,z:-.2,w:29,v:5},chart:{x:.8,y:2.0,z:-1.2,w:27,v:4.0},posts:{x:1.4,y:1.4,z:1.2,w:29,v:3.6,ph:.98},hill:{x:.5,y:1.2,z:-.8,w:24,v:6.2,ph:.5}};
+/* places a flag could go: [series, year, value, key?, why, flag text, flag side] */
+var CAND=[[0,2005,12,1,'The lowest starting point: this is where the big rise begins.','12%',1],[0,2025,86,1,'The highest figure on the whole chart.','86%',-1],[0,2013.2,46,1,'Online passes newspapers here, in about 2013. A place where two lines cross is always worth a flag.','about 2013',-1],
+ [0,2016.6,61,1,'Online passes television here, in about 2016: the moment the leader changes.','about 2016',1],[1,2010,72,1,'The peak for television, just before its long fall.','72%',1],[2,2025,15,1,'The lowest figure at the end: newspapers have lost about three quarters of their readers.','15%',-1],
+ [1,2020,52,0,'Walk past. It is one step on the way down: nothing changes direction here.'],[2,2010,55,0,'Walk past. Newspapers were falling before this point and keep falling after it.'],[0,2015,55,0,'Walk past. It is halfway up a steady climb. The start, the end and the crossings tell the story better.']];
+var boards=[],ser=[[],[]],legHit=[[],[]],ptHit=[[],[]],postHit=[],binHit,posts=[],cover=[],pcount=[],marks=[],flags=[],bin,binLab,cur=0;
+var V={all:{x:0,y:3.1,z:-.7,w:27,v:7.2,ph:1.1},chart:{x:.4,y:4.35,z:ZB,w:21.8,v:4.35,ph:1.4},posts:{x:1.2,y:2.9,z:-.6,w:28.5,v:5.9,ph:1.12},hill:{x:0,y:3.9,z:ZB+.9,w:24,v:5.2,ph:.74}};
 
-function page(x,k,X,Z,W,Hh){x.beginPath();x.rect(X(-9.3),Z(-3.5),18.6*k,4.3*k);x.fillStyle='#efe3c6';x.fill();x.lineWidth=6;x.strokeStyle='#22304a';x.stroke();
-  x.fillStyle='#22304a';x.font='700 46px "DM Sans", sans-serif';x.textAlign='center';x.textBaseline='middle';YR.forEach(function(y,i){x.fillText(y,X(XS[i]),Z(.35))});
-  x.strokeStyle='#8f5a2e';x.lineWidth=12;x.lineCap='round';x.setLineDash([4,28]);x.beginPath();x.moveTo(X(-10.6),Z(3.6));x.lineTo(X(9.2),Z(3.6));x.stroke();x.setLineDash([])}
+function page(x,k,X,Z,W,Hh){x.strokeStyle='#8f5a2e';x.lineWidth=12;x.lineCap='round';x.setLineDash([4,28]);x.beginPath();x.moveTo(X(-10.6),Z(3.7));x.lineTo(X(9.2),Z(3.7));x.stroke();x.setLineDash([])}
 
-function build(P){var C=P.C,rr=P.rr,poly=P.poly,circ=P.circ,open=[];
-  /* back wall with the scale */
-  var w=P.popup(0,-3.3);open.push(w);rr(w.g,0,0,18.4,4.75,.15,'#f3e7cf',0,true);for(var v=0;v<=100;v+=20)rr(w.g,.3,Y(v)+.12,17.2,.035,.01,v?'#d6c298':'#22304a',1);
-  P.words(w.g,.8,4.6,-8.75,.02,1,function(c,Wd,Hd){c.fillStyle='#22304a';c.font='700 '+Wd*.34+'px "DM Sans", sans-serif';c.textAlign='center';c.textBaseline='middle';for(var v=0;v<=100;v+=20)c.fillText(v,Wd/2,Hd-(Y(v)+.12)/4.6*Hd)});
-  D.forEach(function(d,di){
-    var t=P.popup(0,3.95);t.lean=-.7;rr(t.g,0,-.03,9.9,1.02,.1,'#22304a',-.6);P.sign(t.g,0,0,9.7,.95,d.title,d.sub,C.CORAL);titles[di]=t;
-    d.vals.forEach(function(vals,i){var p=P.popup(0,SZ[i]),up=[],lo=[],upB=[],loB=[];
-      vals.forEach(function(v,k){up.push([XS[k],Y(v)+.25]);lo.unshift([XS[k],Y(v)-.01]);upB.push([XS[k]+(k?k===4?.08:0:-.08),Y(v)+.33]);loB.unshift([XS[k]+(k?k===4?.08:0:-.08),Y(v)-.09])});
-      poly(p.g,upB.concat(loB),C.WHITE,0);poly(p.g,up.concat(lo),d.cols[i],1);
-      vals.forEach(function(v,k){rr(p.g,XS[k],0,.07,Y(v),.02,d.cols[i],.5);circ(p.g,XS[k],Y(v)+.12,.2,C.WHITE,2);circ(p.g,XS[k],Y(v)+.12,.11,d.cols[i],3)});
-      p.g.position.y=.12;ser[di][i]=p;
-      var l=P.popup(BX-.3,-2.5+i*1.45);l.lean=-.3;rr(l.g,0,-.04,3.0,.84,.1,d.cols[i],-.6);P.sign(l.g,0,0,2.84,.76,d.names[i],null);leg[di][i]=l;var lh=P.hit(3.0,.84,.1,0,0,0,{k:'leg',i:i});l.g.add(lh);lh.position.set(0,.4,.05);lh.userData.d=di;legHit.push(lh)})});
-  /* flags and question marks on the first chart */
-  CAND.forEach(function(c,i){var z=SZ[c[0]],y=Y(c[2])+.24;marks[i]=P.label('?','#22304a','#ffffff',.6,true);marks[i].position.set(c[1],P.PY+y+.5,z+.15);marks[i].visible=false;
-    c.hit=P.hit(1.2,1.3,1.6,c[1],P.PY+y+.35,z,{k:'cand',i:i});c.hit.userData.off=true;
-    if(c[3]){var f=P.popup(c[1],z+.14);f.outer.position.y=P.PY+y+.12;rr(f.g,0,0,.07,1.0,.02,C.INK,0,true);poly(f.g,[[.035,.98],[.72,.76],[.035,.54]],C.CORAL,1);flags[i]=f}});
+/* one marker shape per line, so the lines can be told apart without colour */
+function marker(g,s,x,y,col){var W=g===null?null:g;if(s===0){P0.circ(W,x,y,.2,'#fbf6ea',2);P0.circ(W,x,y,.13,col,2.6)}
+  else if(s===1){P0.rr(W,x,y-.19,.38,.38,.04,'#fbf6ea',2);P0.rr(W,x,y-.13,.26,.26,.03,col,2.6)}
+  else{P0.poly(W,[[x,y-.25],[x+.25,y],[x,y+.25],[x-.25,y]],'#fbf6ea',2);var m=P0.poly(W,[[x,y-.16],[x+.16,y],[x,y+.16],[x-.16,y]],col,2.6)}}
+var P0;
+function board(P,d,di){var b=P.popup(0,ZB),g=b.g;P0=P;
+  P.rr(g,0,0,BW,BH,.16,'#f6ecd6',0,true);
+  /* the printed chart: grid, scale, years, title */
+  P.words(g,BW,BH,0,0,0,function(c,Wd,Hd){var k=Wd/BW;function cx(x){return (x+BW/2)*k}function cy(y){return Hd-y*k}
+    c.lineCap='butt';
+    for(var v=0;v<=100;v+=10){c.strokeStyle=v===0?'#22304a':v%50===0?'#c4ad7d':'#dccaa0';c.lineWidth=v===0?.06*k:v%50===0?.035*k:.022*k;c.beginPath();c.moveTo(cx(XL-.4),cy(Y(v)));c.lineTo(cx(XR+.4),cy(Y(v)));c.stroke();
+      c.fillStyle='#22304a';c.font='700 '+(.34*k)+'px "DM Sans", sans-serif';c.textAlign='right';c.textBaseline='middle';c.fillText(v,cx(XL-.6),cy(Y(v)))}
+    YR.forEach(function(y){c.strokeStyle='#dccaa0';c.lineWidth=.022*k;c.beginPath();c.moveTo(cx(XA(y)),cy(Y(0)));c.lineTo(cx(XA(y)),cy(Y(100)));c.stroke();
+      c.strokeStyle='#22304a';c.lineWidth=.05*k;c.beginPath();c.moveTo(cx(XA(y)),cy(Y(0)));c.lineTo(cx(XA(y)),cy(Y(0)-.14));c.stroke();
+      c.fillStyle='#22304a';c.font='700 '+(.4*k)+'px "DM Sans", sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(y,cx(XA(y)),cy(Y(0)-.44))});
+    c.save();c.translate(cx(-9.45),cy(Y(50)));c.rotate(-Math.PI/2);c.fillStyle='#5b6478';c.font='700 '+(.27*k)+'px "DM Sans", sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(d.axis.toUpperCase(),0,0);c.restore();
+    c.fillStyle='#22304a';c.font='400 '+(.5*k)+'px "Abril Fatface", Georgia, serif';c.textAlign='center';c.textBaseline='middle';c.fillText(d.title,0+Wd/2,cy(6.82));
+    c.fillStyle='#d9502f';c.font='700 '+(.24*k)+'px "DM Sans", sans-serif';c.fillText(d.sub.toUpperCase().split('').join(' '),Wd/2,cy(6.32))},200);
+  /* the three lines, raised paper strips on the same sheet as the scale */
+  d.vals.forEach(function(vals,s){var sg=new P.THREE.Group();g.add(sg);ser[di][s]=sg;var up=[],lo=[],upB=[],loB=[],t=.06,tb=.12;
+    vals.forEach(function(v,i){var x=XA(YR[i]),y=Y(v);up.push([x,y+t]);lo.unshift([x,y-t]);upB.push([x,y+tb]);loB.unshift([x,y-tb])});
+    P.poly(sg,upB.concat(loB),'#fbf6ea',.6+s*.5);P.poly(sg,up.concat(lo),d.cols[s],1+s*.5);
+    vals.forEach(function(v,i){marker(sg,s,XA(YR[i]),Y(v),d.cols[s])});
+    vals.forEach(function(v,i){var h=P.hit(.6,.6,.5,XA(YR[i]),P.PY+Y(v),ZB+.25,{k:'pt',d:di,s:s,i:i});ptHit[di].push(h)})});
+  /* a name tag at the end of each line, nudged apart so they never overlap */
+  var ys=d.vals.map(function(v,s){return {s:s,y:Y(v[4])}}).sort(function(a,b){return a.y-b.y});for(var j=1;j<ys.length;j++)if(ys[j].y-ys[j-1].y<.56)ys[j].y=ys[j-1].y+.56;
+  ys.forEach(function(o){var s=o.s,lx=XR+1.8;P.rr(g,lx,o.y-.25,2.3,.5,.1,d.cols[s],1.5,true);P.words(g,2.3,.5,lx,o.y-.25,1.5,function(c,Wd,Hd){c.fillStyle='#ffffff';c.font='700 '+Hd*.56+'px "DM Sans", sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(d.names[s],Wd/2,Hd/2+2)},200);
+    var lh=P.hit(2.4,.6,.5,lx,P.PY+o.y,ZB+.25,{k:'leg',i:s});legHit[di][s]=lh});
+  boards[di]=b}
+
+function build(P){var C=P.C,rr=P.rr,poly=P.poly,open=[];
+  D.forEach(function(d,di){board(P,d,di)});
+  /* flags and question marks on the first chart: the mark sits exactly on its point */
+  CAND.forEach(function(c,i){var x=XA(c[1]),y=Y(c[2]);marks[i]=P.label('?','#22304a','#ffffff',.7,true);marks[i].position.set(x,P.PY+y,ZB+.16);marks[i].visible=false;
+    c.hit=P.hit(.8,.8,.8,x,P.PY+y,ZB+.4,{k:'cand',i:i});c.hit.userData.off=true;
+    if(c[3]){var f=new P.THREE.Group(),sd=c[6],bw=c[5].length>4?2.3:1.25;boards[0].g.add(f);f.position.set(x,y,0);rr(f,0,.12,.06,1.05,.02,C.INK,4);
+      rr(f,sd*(bw/2+.03),.78,bw,.42,.06,C.CORAL,4.5,true);P.words(f,bw,.42,sd*(bw/2+.03),.78,4.5,function(cx,Wd,Hd){cx.fillStyle='#ffffff';cx.font='700 '+Hd*.6+'px "DM Sans", sans-serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(c[5],Wd/2,Hd/2+2)},200);
+      f.visible=false;flags[i]=f}});
   /* four signposts */
   PX.forEach(function(x,i){var p=P.popup(x,PZ);open.push(p);rr(p.g,0,0,.14,1.5,.04,C.WOOD2,0,true);rr(p.g,0,.82,3.84,1.1,.1,PCOL[i],.6);P.sign(p.g,0,.89,3.7,.96,POST[i][0],POST[i][1],PCOL[i],1);
     cover[i]=rr(p.g,0,.89,3.7,.96,.08,C.WHITE,2.4);var q=P.words(p.g,3.7,.96,0,.89,2.6,function(c,Wd,Hd){c.fillStyle=PCOL[i];c.font='400 '+Hd*.6+'px "Abril Fatface", Georgia, serif';c.textAlign='center';c.textBaseline='middle';c.fillText('?',Wd/2,Hd/2)});cover[i].add(q);q.position.set(0,.48,.06);cover[i].visible=false;
@@ -94,22 +116,29 @@ function build(P){var C=P.C,rr=P.rr,poly=P.poly,circ=P.circ,open=[];
   /* waste-paper basket */
   bin=P.popup(BX,PZ+.3);poly(bin.g,[[-.62,-.02],[.62,-.02],[.8,1.4],[-.8,1.4]],C.WHITE,-.5);poly(bin.g,[[-.56,.03],[.56,.03],[.73,1.34],[-.73,1.34]],C.NAVY,0);for(var j=-2;j<=2;j++){var sl=rr(bin.g,j*.24,.12,.07,1.05,.02,'#46597d',1);sl.rotation.z=-j*.055}rr(bin.g,0,1.18,1.46,.16,.04,'#1b2740',2);
   binLab=P.label('Leave out','#22304a','#fff',2.1);binLab.position.set(BX,P.PY+2.0,PZ+.3);binLab.visible=false;binHit=P.hit(1.8,1.8,1.2,BX,P.PY+.9,PZ+.3,{k:'bin'});
+  /* a line lifts off the page for a moment when it is chosen */
+  P.tick(function(now){ser.forEach(function(a){a.forEach(function(sg){var t=sg.userData.t;if(!t)return;var k=(now-t)/900;if(k>=1){sg.position.z=0;sg.userData.t=0}else sg.position.z=Math.sin(k*Math.PI)*.45})})});
   open.forEach(function(p,i){P.fold(p,true,350+i*110)});data(P,0,700);
 }
-function data(P,d,delay){cur=d;[0,1].forEach(function(k){var on=k===d;P.fold(titles[k],on,on?(delay||300):0);ser[k].forEach(function(p,i){P.fold(p,on,on?(delay||300)+i*160:0)});leg[k].forEach(function(p,i){P.fold(p,on,on?(delay||300)+i*100:0)})});
-  if(d===1)flags.forEach(function(f){if(f)P.fold(f,false)})}
-/* what to show: m = question marks, f = planted flags only, b = basket, c = counters, blank = hide signpost words */
-function dress(P,o){o=o||{};var S=P.S;S.flag=S.flag||{};
-  legHit.forEach(function(h){h.userData.off=!o.l||h.userData.d!==cur});postHit.forEach(function(h){h.userData.off=!o.p});binHit.userData.off=!o.b;
+function lift(sg){sg.userData.t=performance.now()}
+function data(P,d,delay){cur=d;boards.forEach(function(b,k){P.fold(b,k===d,k===d?(delay||300):0)});
+  ptHit.forEach(function(a,k){a.forEach(function(h){h.userData.off=k!==d})})}
+/* what to show: m = question marks, f = all six flags, b = basket, c = counters, l = name tags clickable, blank = hide signpost words */
+function dress(P,o){o=o||{};var S=P.S;S.flag=S.flag||{};P.hoverText=hov;
+  legHit.forEach(function(a,k){a.forEach(function(h){h.userData.off=!o.l||k!==cur})});postHit.forEach(function(h){h.userData.off=!o.p});binHit.userData.off=!o.b;
   CAND.forEach(function(c,i){var done=S.flag[i];marks[i].visible=!!o.m&&cur===0&&!(done&&c[3]);c.hit.userData.off=!o.m;
-    if(flags[i])P.fold(flags[i],cur===0&&!!done&&(o.m||o.f));
+    if(flags[i])flags[i].visible=cur===0&&((o.m&&!!done)||!!o.f);
     if(o.m)P.relabel(marks[i],done?'×':'?',done?'#8a8577':'#22304a','#ffffff')});
   P.fold(bin,!!o.b);binLab.visible=!!o.b;posts.forEach(function(q){P.fold(q,!!o.p)});pcount.forEach(function(l){l.visible=!!o.c});cover.forEach(function(m){m.visible=!!o.blank})}
 function lc(id,t,q){return '<div class="lc" id="'+id+'"><b>'+t+'</b>'+(q||'What is it for? Guess, then click it in the book.')+'</div>'}
 function on(id,html){var e=document.getElementById(id);if(e){e.className='lc on';e.innerHTML=html}}
 function check(k,items){return '<div class="check">'+items.map(function(t,i){return '<label><input type="checkbox" data-keep="'+k+i+'">'+t+'</label>'}).join('')+'</div>'}
 function rev(id,btn,html){return '<button class="btn small ghost" data-reveal="'+id+'">'+btn+'</button><div class="reveal" id="'+id+'">'+html+'</div>'}
-function hov(u){return u.k==='leg'?D[cur].names[u.i]:u.k==='post'?'Signpost '+(u.i+1):u.k==='bin'?'Leave out':u.k==='cand'?'A flag here?':null}
+function fig(d,v){return d===0?v+'%':v+',000 visitors'}
+function hov(u){if(u.k==='pt'){var d=D[u.d];return d.names[u.s]+' · '+YR[u.i]+' · '+fig(u.d,d.vals[u.s][u.i])}
+  if(u.k==='cand'){var c=CAND[u.i];return D[0].names[c[0]]+', about '+Math.round(c[1])+' · '+c[2]+'% · a flag here?'}
+  return u.k==='leg'?D[cur].names[u.i]:u.k==='post'?'Signpost '+(u.i+1):u.k==='bin'?'Leave out':null}
+function hovAll(u){return hov(u)}
 function table(d){return '<table class="bands"><tr><th></th>'+YR.map(function(y){return '<th>'+y+'</th>'}).join('')+'</tr>'+d.names.map(function(n,i){return '<tr><td>'+n+'</td>'+d.vals[i].map(function(v){return '<td>'+v+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
 
 var LINE=['<b>Online</b>It starts lowest and ends highest.<i class="x">rose steeply throughout</i>','<b>Television</b>It starts highest, edges up, then slides.<i class="e">peaked early, then fell steadily</i>','<b>Newspapers</b>It never goes up.<i class="t">declined throughout</i>'];
@@ -146,10 +175,11 @@ var steps=[
  enter:function(P){data(P,0);dress(P,{p:1});P.view(V.all)}},
 {stage:0,html:'<div class="intent">Today we\'re working on reading a chart the way an examiner does, so you can choose the features that matter and report them in a clear four-part answer at Band 8.</div>'+
  '<table class="bands"><tr><th></th><th>Band 6</th><th>Band 7</th><th>Band 8</th></tr>'+
- '<tr><td>Task</td><td>Has an overview; covers the key features, but some details are irrelevant or inaccurate</td><td>A clear overview of the main trends; key features are highlighted but could be developed further</td><td>Everything the task needs, and nothing it does not; key features are chosen, highlighted and illustrated with figures</td></tr>'+
- '<tr><td>Organisation</td><td>Information is arranged, but linking can be mechanical</td><td>Logically organised with clear progression</td><td>Information and ideas are sequenced so that the reader never has to work</td></tr>'+
- '<tr><td>Language</td><td>Adequate range; some errors in word choice</td><td>Some less common vocabulary; good control of grammar</td><td>Wide, precise vocabulary for change and comparison; most sentences error-free</td></tr></table>'+
- '<p>The step from 7 to 8 is <b>selection</b>. A Band 8 report says less, and chooses better.</p>',
+'<tr><td>The job</td><td>You try to give the big picture, but it is not clear. Some details are missing, extra or wrong.</td><td>A clear big picture (the overview). The main features are there, but the figures that back them up are thin.</td><td>The right features, well chosen, each shown clearly and backed by the right figures. The official words: <i>"key features are skilfully selected"</i>.</td></tr>'+
+'<tr><td>Easy to follow</td><td>Ordered, but the linking words feel added on: <i>Firstly, Secondly, Moreover</i>.</td><td>Logical order, clear paragraphs.</td><td>The reader follows it <i>"with ease"</i>: each sentence leads to the next.</td></tr>'+
+'<tr><td>Words and grammar</td><td>Enough words; some mistakes in word choice.</td><td>Some less common words; good control.</td><td>Precise words for change and comparison; most sentences have no mistakes at all.</td></tr></table>'+
+'<p>No big picture at all, just a list of numbers? Then the examiner cannot give more than Band 5 for the job.</p>'+
+'<p>The step from 7 to 8 is <b>selection</b>. A Band 8 report says less, and chooses better.</p>',
  enter:function(P){data(P,0);dress(P,{p:1});P.view(V.all)}},
 {stage:0,html:'<h2>Which opening scores higher?</h2><p>Two students start their report on the chart in the book. Read both, <b>say your reason aloud</b>, then choose.</p><div class="pair">'+
  '<button class="para" data-a="A"><span class="tag">A</span>In 2005 online news was 12%, television was 70% and newspapers were 62%. In 2010 online news was 30%, television was 72% and newspapers were 55%. In 2015 online news was 55%...</button>'+
@@ -159,8 +189,8 @@ var steps=[
   else{el.classList.add('wrong');P.say('fb','bad','After reading A, could you say in one sentence what happened to news in this city?')}}},
 /* ---------- Read the land ---------- */
 {stage:1,html:'<h2>Read the land before the numbers</h2><div class="speak"><b>SAY IT FIRST:</b> What is being measured? Where? Over what period? In what unit?</div>'+rev('r0','Check','The share of households using each source of news; one city; 2005 to 2025; per cent.')+
- '<p>Now look at the three paper lines as if they were hills. <b>Describe the shape of each in three or four words</b>, then click its name tab at the right of the chart.</p><div class="learn">'+lc('l0','Online','Its shape? Say it, then click its tab.')+lc('l1','Television','Its shape? Say it, then click its tab.')+lc('l2','Newspapers','Its shape? Say it, then click its tab.')+'</div>',
- enter:function(P){data(P,0);dress(P,{l:1});P.view(V.chart);P.hoverText=hov;P.onClick=function(u){if(u.k!=='leg')return;P.wob(leg[0][u.i]);P.wob(ser[0][u.i]);on('l'+u.i,LINE[u.i])}}},
+ '<p>Point at any dot on the chart to see its exact figure. Now look at the three paper lines as if they were hills. <b>Describe the shape of each in three or four words</b>, then click its name tab at the right of the chart.</p><div class="learn">'+lc('l0','Online','Its shape? Say it, then click its tab.')+lc('l1','Television','Its shape? Say it, then click its tab.')+lc('l2','Newspapers','Its shape? Say it, then click its tab.')+'</div>',
+ enter:function(P){data(P,0);dress(P,{l:1});P.view(V.chart);P.hoverText=hov;P.onClick=function(u){if(u.k!=='leg')return;lift(ser[0][u.i]);on('l'+u.i,LINE[u.i])}}},
 {stage:1,html:function(P){return '<h2>Six flags to plant</h2><p>There are fifteen figures on this chart. A Band 8 report uses about six of them. <b>Click each question mark</b>: does that spot deserve a flag, or do you walk past? Decide before you click. A flag goes up, or the mark turns to a grey cross.</p><div class="fb" id="fb"></div><p class="status" id="st"></p>'},
  enter:function(P){data(P,0);dress(P,{m:1});P.view(V.chart);var S=P.S;function st(){var n=0,f=0;CAND.forEach(function(c,i){if(S.flag[i]){n++;if(c[3])f++}});document.getElementById('st').textContent='Flags planted: '+f+' of 6 · Spots checked: '+n+' of 9';
     if(n===9)P.say('fb','good','Six flags: where the lines start and end at their extremes, where one peaks, and where they cross. Those six figures carry the whole report.')}st();
@@ -212,7 +242,7 @@ var steps=[
  '<textarea data-keep="rep" data-count="wc" style="min-height:150px" placeholder="The line graph..."></textarea><div class="wc" id="wc">0 words</div>'+
  check('cw',['My introduction says what the chart shows in my own words.','My overview has no figures and covers all three lines.','Every figure I used is one of my flags.','I compared the lines; I did not only describe them one by one.','There is no opinion and no reason that the chart does not show.'])+
  rev('rm','Compare with a Band 8 report','<p>The line graph compares the number of visitors to three attractions in one town each year between 2005 and 2025.</p><p>Overall, the zoo grew to become the most popular attraction, while the castle lost more than half of its visitors. The museum, by contrast, remained almost unchanged throughout.</p>'+
- '<p>In 2005, the castle was by far the most visited site, with 85,000 visitors, but this figure fell steadily to 40,000 by 2025. The zoo moved in the opposite direction. Starting at 30,000, it rose to 48,000 in 2010, dipped slightly over the next five years, and then climbed steeply to finish at 78,000. It overtook the castle shortly after 2015.</p>'+
+ '<p>In 2005, the castle was by far the most visited site, with 85,000 visitors, but this figure fell steadily to 40,000 by 2025. The zoo moved in the opposite direction. Starting at 30,000, it rose to 48,000 in 2010, dipped slightly over the next five years, and then climbed steeply to finish at 78,000. It overtook the castle in around 2017.</p>'+
  '<p>Visitor numbers at the museum fluctuated only marginally, staying close to 50,000 in every year shown. As a result, it was the second most popular attraction at both the start and the end of the period, even though the two sites around it had changed places.</p><p><b>165 words.</b> Find the introduction, the overview and the two groups. Which figures did the writer leave out?</p>')},
  enter:function(P){data(P,1);dress(P);P.view(V.chart)}},
 /* ---------- Remember ---------- */
@@ -235,6 +265,7 @@ PopBook.run({book:{w:24.6,d:10,z:.2,left:'The Paper Landscape',right:'Writing Ta
  stages:['Arrive','Read the land','Build the report','Your report','Remember'],views:[{name:'Whole page',v:V.all},{name:'The chart',v:V.chart},{name:'The signposts',v:V.posts},{name:'From the hilltop',v:V.hill}],steps:steps});
 })();
 </script>
+<script src="ielts_task1_path.js"></script>
 <script src="wordbank/hook.js"></script>
 </body>
 </html>
