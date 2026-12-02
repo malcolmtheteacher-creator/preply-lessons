@@ -11633,8 +11633,7 @@ window.NEWS = {
  "follow": [
   "Italy",
   "Virginia",
-  "Cyprus",
-  "SAP hack"
+  "Cyprus"
  ],
  "bigStories": [
   {
