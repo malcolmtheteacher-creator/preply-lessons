@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "gains": {means: "receives or achieves", ex: "FRANCE GAINS UNESCO STATUS FOR BAGUETTE TRADITION"},
+  "hails": {means: "praises or welcomes enthusiastically", ex: "PRESIDENT HAILS NEW TRADE DEAL AS HISTORIC WIN"},
+  "closes in": {means: "gets nearer to achieving something", ex: "OPPOSITION LEADER CLOSES IN ON POWER"},
+  "alarms": {means: "worries or frightens seriously", ex: "\"New virus alarms health officials worldwide\""},
+  "unwraps": {means: "reveals or explains something that was hidden", ex: "GAIA DATA UNWRAPS SECRETS OF EARLY UNIVERSE"},
+  "pioneer": {means: "used in headlines to mean someone or something that does something first", ex: "NHS pioneers blood test for mystery tumours"},
   "cowed": {means: "frightened into doing nothing, or into giving up", ex: "FLOOD VICTIMS VOW THEY WILL NOT BE COWED BY INSURERS"},
   "summons": {means: "an official order to appear or explain yourself", ex: "UK SUMMONS RUSSIAN DIPLOMAT OVER KYIV STRIKE"},
   "reckless": {means: "done with no care for the danger caused to others", ex: "PM SLAMS RUSSIA OVER RECKLESS ATTACK ON DIPLOMAT'S HOME"},
