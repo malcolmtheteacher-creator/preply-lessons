@@ -1,1826 +1,496 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Speaking Practice | Malcolm Hyndman</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --purple-deep: #4c1d95;
-            --purple-mid: #6b21a8;
-            --purple-light: #a855f7;
-            --purple-pale: #e9d5ff;
-            --cream: #faf7f2;
-            --charcoal: #1f1f1f;
-            --gold: #d4a853;
-        }
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'DM Sans', sans-serif;
-            background: var(--cream);
-            color: var(--charcoal);
-            min-height: 100vh;
-        }
-        
-        /* Mode Selection Screen */
-        .mode-select {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 40px 20px;
-            background: linear-gradient(135deg, var(--purple-deep) 0%, var(--purple-mid) 50%, var(--purple-light) 100%);
-        }
-        
-        .mode-select h1 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 3rem;
-            color: white;
-            margin-bottom: 10px;
-            text-align: center;
-        }
-        
-        .mode-select .subtitle {
-            color: var(--purple-pale);
-            font-size: 1.1rem;
-            margin-bottom: 50px;
-        }
-        
-        .mode-cards {
-            display: flex;
-            gap: 30px;
-            flex-wrap: wrap;
-            justify-content: center;
-            max-width: 900px;
-        }
-        
-        .mode-card {
-            background: white;
-            border-radius: 16px;
-            padding: 40px;
-            width: 380px;
-            cursor: pointer;
-            transition: transform 0.3s, box-shadow 0.3s;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-        }
-        
-        .mode-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-        }
-        
-        .mode-card h2 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.8rem;
-            color: var(--purple-deep);
-            margin-bottom: 15px;
-        }
-        
-        .mode-card p {
-            color: #666;
-            line-height: 1.6;
-            margin-bottom: 20px;
-        }
-        
-        .mode-card .features {
-            font-size: 0.9rem;
-            color: var(--purple-mid);
-        }
-        
-        .mode-card .features span {
-            display: inline-block;
-            background: var(--purple-pale);
-            padding: 4px 12px;
-            border-radius: 20px;
-            margin: 4px 4px 4px 0;
-        }
-        
-        /* Teleprompter Mode */
-        .teleprompter-mode {
-            display: none;
-            min-height: 100vh;
-            background: #1a1a1a;
-            color: white;
-        }
-        
-        .teleprompter-mode.active {
-            display: block;
-        }
-        
-        .teleprompter-setup {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 60px 30px;
-        }
-        
-        .teleprompter-setup h2 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 2.2rem;
-            margin-bottom: 30px;
-            color: var(--purple-light);
-        }
-        
-        .teleprompter-setup textarea {
-            width: 100%;
-            height: 300px;
-            background: #2a2a2a;
-            border: 2px solid #444;
-            border-radius: 12px;
-            padding: 20px;
-            font-family: 'DM Sans', sans-serif;
-            font-size: 1.1rem;
-            color: white;
-            resize: vertical;
-            margin-bottom: 30px;
-        }
-        
-        .teleprompter-setup textarea:focus {
-            outline: none;
-            border-color: var(--purple-light);
-        }
-        
-        .teleprompter-setup textarea::placeholder {
-            color: #666;
-        }
-        
-        .btn-row {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-        
-        .btn {
-            background: var(--purple-mid);
-            color: white;
-            border: none;
-            padding: 14px 28px;
-            font-size: 1rem;
-            font-weight: 600;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background 0.2s, transform 0.2s;
-        }
-        
-        .btn:hover {
-            background: var(--purple-light);
-            transform: translateY(-2px);
-        }
-        
-        .btn-secondary {
-            background: transparent;
-            border: 2px solid #666;
-            color: #aaa;
-        }
-        
-        .btn-secondary:hover {
-            background: #333;
-            border-color: #888;
-        }
-        
-        /* Teleprompter Running */
-        .teleprompter-running {
-            display: none;
-        }
-        
-        .teleprompter-running.active {
-            display: block;
-        }
-        
-        .tp-controls {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0,0,0,0.95);
-            padding: 15px 30px;
-            display: flex;
-            gap: 20px;
-            align-items: center;
-            z-index: 100;
-            border-bottom: 2px solid #333;
-        }
-        
-        .tp-controls button {
-            background: var(--purple-mid);
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            font-size: 1rem;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: 600;
-        }
-        
-        .tp-controls button:hover {
-            background: var(--purple-light);
-        }
-        
-        .tp-controls label {
-            color: #aaa;
-            font-size: 0.9rem;
-        }
-        
-        .tp-controls input[type="range"] {
-            width: 120px;
-            cursor: pointer;
-        }
-        
-        .speed-display {
-            color: var(--purple-light);
-            font-weight: 600;
-            min-width: 45px;
-        }
-        
-        .tp-hint {
-            color: #666;
-            font-size: 0.85rem;
-            margin-left: auto;
-        }
-        
-        .focus-zone {
-            position: fixed;
-            top: 18%;
-            left: 0;
-            right: 0;
-            height: 70px;
-            background: rgba(107, 33, 168, 0.15);
-            border-top: 3px solid var(--purple-mid);
-            border-bottom: 3px solid var(--purple-mid);
-            pointer-events: none;
-            z-index: 50;
-        }
-        
-        .focus-label {
-            position: fixed;
-            top: 18%;
-            height: 70px;
-            display: flex;
-            align-items: center;
-            color: var(--purple-light);
-            font-size: 1rem;
-            font-weight: 600;
-            z-index: 51;
-            pointer-events: none;
-        }
-        
-        .focus-label.left { left: 20px; }
-        .focus-label.right { right: 20px; }
-        
-        .tp-content {
-            padding: calc(18% + 35px) 12% 80vh 12%;
-            font-family: 'Crimson Pro', serif;
-            font-size: 2.8rem;
-            line-height: 1.7;
-            text-align: center;
-        }
-        
-        .tp-line {
-            margin-bottom: 25px;
-        }
-        
-        /* IELTS Mode */
-        .ielts-mode {
-            display: none;
-            min-height: 100vh;
-        }
-        
-        .ielts-mode.active {
-            display: block;
-        }
-        
-        /* Exam Selection */
-        .exam-select {
-            min-height: 100vh;
-            background: linear-gradient(135deg, var(--purple-deep) 0%, var(--purple-mid) 100%);
-            padding: 60px 30px;
-        }
-        
-        .exam-select h2 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 2.5rem;
-            color: white;
-            text-align: center;
-            margin-bottom: 15px;
-        }
-        
-        .exam-select .subtitle {
-            color: var(--purple-pale);
-            text-align: center;
-            margin-bottom: 50px;
-        }
-        
-        .exam-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 20px;
-            max-width: 1200px;
-            margin: 0 auto 40px;
-        }
-        
-        .exam-card {
-            background: white;
-            border-radius: 12px;
-            padding: 25px;
-            cursor: pointer;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-        
-        .exam-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
-        }
-        
-        .exam-card h3 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.3rem;
-            color: var(--purple-deep);
-            margin-bottom: 10px;
-        }
-        
-        .exam-card .topics {
-            font-size: 0.85rem;
-            color: #666;
-        }
-        
-        .random-btn {
-            display: block;
-            margin: 0 auto;
-            background: var(--gold);
-            color: var(--charcoal);
-            font-size: 1.1rem;
-            padding: 16px 40px;
-        }
-        
-        .random-btn:hover {
-            background: #e5b863;
-        }
-        
-        .back-link {
-            display: block;
-            text-align: center;
-            color: var(--purple-pale);
-            margin-top: 30px;
-            cursor: pointer;
-        }
-        
-        .back-link:hover {
-            color: white;
-        }
-        
-        /* Exam Running */
-        .exam-running {
-            display: none;
-            min-height: 100vh;
-            background: var(--cream);
-        }
-        
-        .exam-running.active {
-            display: block;
-        }
-        
-        .exam-header {
-            background: linear-gradient(135deg, var(--purple-deep), var(--purple-mid));
-            padding: 25px 30px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .exam-header h2 {
-            font-family: 'Crimson Pro', serif;
-            color: white;
-            font-size: 1.5rem;
-        }
-        
-        .exam-header .part-indicator {
-            display: flex;
-            gap: 10px;
-        }
-        
-        .part-dot {
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.3);
-        }
-        
-        .part-dot.active {
-            background: var(--gold);
-        }
-        
-        .part-dot.done {
-            background: white;
-        }
-        
-        .exam-content {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 50px 30px;
-        }
-        
-        .part-title {
-            font-family: 'Crimson Pro', serif;
-            font-size: 2rem;
-            color: var(--purple-deep);
-            margin-bottom: 10px;
-        }
-        
-        .part-subtitle {
-            color: #888;
-            margin-bottom: 40px;
-            font-size: 1.1rem;
-        }
-        
-        .question-set {
-            background: white;
-            border-radius: 12px;
-            padding: 30px;
-            margin-bottom: 25px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-        }
-        
-        .question-set h4 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.2rem;
-            color: var(--purple-mid);
-            margin-bottom: 20px;
-        }
-        
-        .question-set ul {
-            list-style: none;
-        }
-        
-        .question-set li {
-            padding: 12px 0;
-            border-bottom: 1px solid #eee;
-            font-size: 1.1rem;
-            line-height: 1.5;
-        }
-        
-        .question-set li:last-child {
-            border-bottom: none;
-        }
-        
-        .cue-card {
-            background: linear-gradient(145deg, #fff 0%, #f8f5ff 100%);
-            border: 3px solid var(--purple-mid);
-            border-radius: 16px;
-            padding: 40px;
-            margin-bottom: 30px;
-            box-shadow: 0 8px 30px rgba(107, 33, 168, 0.15);
-        }
-        
-        .cue-card h3 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 1.6rem;
-            color: var(--purple-deep);
-            margin-bottom: 25px;
-            line-height: 1.4;
-        }
-        
-        .cue-card p {
-            font-weight: 600;
-            color: var(--purple-mid);
-            margin-bottom: 15px;
-        }
-        
-        .cue-card ul {
-            list-style: none;
-            margin-left: 20px;
-        }
-        
-        .cue-card li {
-            padding: 8px 0;
-            font-size: 1.1rem;
-            position: relative;
-        }
-        
-        .cue-card li::before {
-            content: "•";
-            color: var(--purple-mid);
-            position: absolute;
-            left: -20px;
-        }
-        
-        /* Timer */
-        .timer-container {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-        
-        .timer-label {
-            font-size: 1.1rem;
-            color: var(--purple-mid);
-            margin-bottom: 10px;
-            font-weight: 600;
-        }
-        
-        .timer-display {
-            font-family: 'DM Sans', sans-serif;
-            font-size: 5rem;
-            font-weight: 600;
-            color: var(--purple-deep);
-        }
-        
-        .timer-display.warning {
-            color: #dc2626;
-        }
-        
-        .timer-display.prep {
-            color: var(--gold);
-        }
-        
-        .progress-bar {
-            width: 100%;
-            height: 8px;
-            background: #e5e5e5;
-            border-radius: 4px;
-            margin-top: 20px;
-            overflow: hidden;
-        }
-        
-        .progress-fill {
-            height: 100%;
-            background: var(--purple-mid);
-            border-radius: 4px;
-            transition: width 0.5s linear;
-        }
-        
-        .progress-fill.warning {
-            background: #dc2626;
-        }
-        
-        .follow-up {
-            background: #f0fdf4;
-            border-left: 4px solid #22c55e;
-            padding: 20px 25px;
-            margin: 30px 0;
-            border-radius: 0 8px 8px 0;
-        }
-        
-        .follow-up h4 {
-            color: #166534;
-            margin-bottom: 10px;
-        }
-        
-        .follow-up p {
-            font-size: 1.1rem;
-            color: #333;
-        }
-        
-        .nav-buttons {
-            display: flex;
-            justify-content: space-between;
-            margin-top: 50px;
-            padding-top: 30px;
-            border-top: 1px solid #ddd;
-        }
-        
-        .nav-buttons .btn {
-            min-width: 180px;
-        }
-        
-        /* Completion Screen */
-        .exam-complete {
-            display: none;
-            min-height: 100vh;
-            background: linear-gradient(135deg, var(--purple-deep), var(--purple-mid));
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 40px;
-            text-align: center;
-        }
-        
-        .exam-complete.active {
-            display: flex;
-        }
-        
-        .exam-complete h2 {
-            font-family: 'Crimson Pro', serif;
-            font-size: 3rem;
-            color: white;
-            margin-bottom: 20px;
-        }
-        
-        .exam-complete p {
-            color: var(--purple-pale);
-            font-size: 1.2rem;
-            max-width: 500px;
-            margin-bottom: 40px;
-            line-height: 1.6;
-        }
-        
-        .exam-complete .btn {
-            background: white;
-            color: var(--purple-deep);
-            margin: 10px;
-        }
-        
-        .exam-complete .btn:hover {
-            background: var(--purple-pale);
-        }
-
-        /* Footer */
-        .footer {
-            text-align: center;
-            padding: 20px;
-            color: rgba(255,255,255,0.6);
-            font-size: 0.85rem;
-        }
-        
-        .footer a {
-            color: var(--purple-pale);
-            text-decoration: none;
-        }
-        
-        @media (max-width: 600px) {
-            .mode-card {
-                width: 100%;
-            }
-            
-            .tp-content {
-                font-size: 1.8rem;
-                padding-left: 8%;
-                padding-right: 8%;
-            }
-            
-            .timer-display {
-                font-size: 3.5rem;
-            }
-            
-            .tp-controls {
-                flex-wrap: wrap;
-                gap: 10px;
-            }
-            
-            .tp-hint {
-                display: none;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Speaking Mock Test · IELTS Speaking · B2/C1 English</title>
+<meta name="description" content="A full IELTS Speaking mock test at real exam pace: Parts 1, 2 and 3, timed, with a recording to play back and a Band 8 self-check. B2/C1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#22304a;--soft:#4d5a70;--paper:#fbf7ee;--line:#e3d9c4;--coral:#d9502f;--teal:#2f8f83;--blue:#2b5d8f;--must:#b07a12;--lk:#cdeae5;--wd:#f9d3c6;--gr:#d4e2f3;--sp:#fbe6a6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:18px}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:18px 16px 80px}
+header{padding:24px 0 6px}
+.kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--coral)}
+h1{font-family:"Abril Fatface",Georgia,serif;font-weight:400;font-size:2.4rem;line-height:1.12;margin:6px 0 10px}
+h2{font-family:"Abril Fatface",Georgia,serif;font-weight:400;font-size:1.6rem;line-height:1.2;margin:0 0 10px}
+h3{font-size:1.05rem;margin:18px 0 8px}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;color:var(--soft);max-width:800px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 16px;box-shadow:0 2px 10px rgba(34,48,74,.05)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.facts > div{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:12px 14px;background:#fffdf7;font-size:.95rem}
+.facts b{display:block;font-size:1.02rem}
+.facts .ex{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.facts .ex .say{font-family:Georgia,"Times New Roman",serif;font-size:.98rem;line-height:1.6;margin:4px 0 6px}
+.facts .ex .why{font-size:.88rem;color:var(--soft)}
+.small{font-size:.88rem;color:var(--soft)}
+.btn{font:inherit;font-weight:700;font-size:.92rem;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:10px;padding:7px 14px;cursor:pointer}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.big{font-size:1.05rem;padding:11px 26px}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row.end{justify-content:flex-end;margin-top:16px}
+.sets{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:6px 0 14px}
+.sets button{font:inherit;font-weight:700;font-size:.95rem;border:2px solid var(--line);background:#fffdf7;color:var(--ink);border-radius:10px;padding:8px 4px;cursor:pointer;line-height:1.25}
+.sets button span{display:block;font-weight:500;font-size:.75rem;color:var(--soft);min-height:1em}
+.sets button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.sets button.on span{color:#dfe6f0}
+.opt{display:flex;gap:10px;align-items:flex-start;cursor:pointer;margin:4px 0 6px}
+.opt input{margin-top:6px;width:20px;height:20px;flex:0 0 auto}
+.screen{display:none}.screen.on{display:block}
+.tbar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 0;margin:6px 0 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.pills{display:flex;gap:6px}
+.pill{border:2px solid var(--line);border-radius:999px;padding:3px 12px;font-weight:700;font-size:.85rem;color:var(--soft);background:#fff}
+.pill.done{border-color:var(--ink);color:var(--ink)}
+.pill.on{border-color:var(--ink);background:var(--ink);color:#fff}
+.ttime{font-weight:700;font-size:.92rem}
+.recb{font-weight:700;font-size:.85rem;color:var(--soft);display:inline-flex;align-items:center;gap:6px}
+.recb.live{color:var(--coral)}
+.recb.live:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--coral);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tbar .leave{margin-left:auto}
+.confirm{background:#fff;border:2px solid var(--coral);border-radius:12px;padding:12px 16px;margin:0 0 16px}
+.notice{background:#fff8e6;border:1px solid #ecd9a6;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:.95rem}
+.exam{border-top:6px solid var(--c,var(--teal))}
+.who{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:var(--soft);margin-bottom:6px}
+.lead-in{font-family:Georgia,"Times New Roman",serif;font-size:1.12rem;color:var(--soft);line-height:1.6;margin:0 0 8px}
+.ask{font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;line-height:1.35;font-weight:700;margin:0 0 18px}
+.ansbox{background:#fffdf7;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.ansbox .row{margin:0 0 8px}
+.lbl{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.clock{font-weight:700;font-size:1.6rem;min-width:84px;font-variant-numeric:tabular-nums}
+.clock.warn{color:var(--must)}.clock.red{color:var(--coral)}
+.hint{color:var(--soft);font-size:.98rem}
+.hint.warn{color:var(--must);font-weight:700}
+.meter{height:14px;background:#efe8d8;border-radius:99px;position:relative;overflow:visible;margin:4px 0 2px}
+.meter .zone{position:absolute;top:0;bottom:0;background:var(--lk);border-left:2px solid var(--teal);border-right:2px solid var(--teal)}
+.meter .mark{position:absolute;top:-4px;bottom:-4px;width:5px;margin-left:-2px;background:var(--ink);border-radius:3px;left:0;transition:left .25s linear}
+.meter-l{position:relative;height:1.3em;font-size:.8rem;color:var(--soft)}
+.meter-l span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.tip{font-size:.95rem;color:var(--soft);margin:14px 0 0}
+.cue{border:2px solid var(--ink);border-radius:10px;padding:14px 18px;background:#fff;max-width:620px;font-size:1.05rem}
+.cue ul{margin:6px 0 6px 22px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}
+.bigclock{font-weight:700;font-size:3.2rem;line-height:1;font-variant-numeric:tabular-nums;margin:4px 0 6px}
+.bigclock.warn{color:var(--must)}.bigclock.red{color:var(--coral)}
+textarea{width:100%;min-height:150px;font-family:"Courier New",monospace;font-size:1rem;border:2px dashed #c9bb98;border-radius:10px;padding:10px 12px;background:#fffdf2;color:var(--ink)}
+.notes{font-family:"Courier New",monospace;background:#fffdf2;border:1px dashed #c9bb98;border-radius:8px;padding:10px 14px;white-space:pre-wrap;min-height:3em}
+.thanks{font-family:Georgia,serif;font-size:1.6rem;font-weight:700}
+audio{width:100%;max-width:520px;margin-top:6px}
+.crit{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.crit > div{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:12px 14px;background:#fffdf7}
+.crit h3{margin:0 0 2px;display:flex;justify-content:space-between;gap:8px}
+.crit h3 .n{font-size:.85rem;color:var(--soft);font-weight:700;white-space:nowrap}
+.crit .off{display:block;font-size:.82rem;color:var(--soft);margin-bottom:8px}
+.check label{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px;cursor:pointer;font-size:.97rem}
+.check input{margin-top:5px;width:18px;height:18px;flex:0 0 auto}
+.check q{display:block;font-style:italic;color:var(--soft);font-size:.82rem;quotes:"\201C" "\201D"}
+.qlist{margin:6px 0 0 22px}.qlist li{margin:0 0 5px}
+details summary{cursor:pointer;font-weight:700}
+@media (max-width:760px){html{font-size:17px}h1{font-size:1.9rem}.facts,.crit,.two{grid-template-columns:1fr}.card{padding:16px}.sets{grid-template-columns:repeat(4,1fr)}.ask{font-size:1.35rem}.bigclock{font-size:2.6rem}.tbar .leave{margin-left:0}.two .clk{order:-1}}
+</style>
 </head>
 <body>
+<div class="wrap">
 
-<!-- Mode Selection -->
-<div class="mode-select" id="modeSelect">
-    <h1>Speaking Practice</h1>
-    <p class="subtitle">Choose your practice mode</p>
-    
-    <div class="mode-cards">
-        <div class="mode-card" onclick="showTeleprompter()">
-            <h2>📜 Teleprompter</h2>
-            <p>Paste your own text and practice reading naturally. Perfect for presentations, interviews, or video scripts.</p>
-            <div class="features">
-                <span>Adjustable speed</span>
-                <span>Eye-line guide</span>
-                <span>Keyboard controls</span>
-            </div>
-        </div>
-        
-        <div class="mode-card" onclick="showIeltsSelect()">
-            <h2>🎤 IELTS Speaking</h2>
-            <p>Full exam simulation with authentic questions. Includes timed Part 2 with preparation and speaking phases.</p>
-            <div class="features">
-                <span>12 complete exams</span>
-                <span>Part 2 timer</span>
-                <span>Authentic questions</span>
-            </div>
-        </div>
-    </div>
-    
-    <p class="footer"><a href="https://malcolmhyndman.com">malcolmhyndman.com</a></p>
+<!-- ===================== START ===================== -->
+<section class="screen on" id="s-start">
+<header>
+  <div class="kicker">IELTS Speaking</div>
+  <h1>Full Speaking Mock Test</h1>
+  <p class="lead">A practice speaking test from start to finish, at the pace of the real one: about 11 to 14 minutes. Find a quiet place and answer out loud, as if the examiner were sitting opposite you.</p>
+</header>
+
+<div class="card">
+  <h2>What will happen</h2>
+  <p>In the real test you hear the examiner. Here, the examiner's words appear on the screen, one at a time. Read them, answer out loud, then press <b>Next</b>. A clock shows how long you have been talking. It is only a guide: press Next when you have finished your answer.</p>
+  <div class="facts">
+    <div style="--c:#2f8f83"><b>Part 1 · about 4 to 5 minutes</b>Short questions about you and everyday life: where you live, your work or studies, free time. Answer in two to four sentences, about 15 to 30 seconds.
+      <div class="ex"><span class="small">For example</span>
+        <p class="say"><i>Do you enjoy cooking?</i><br>"I do, yes, although I enjoy it more at weekends, when I'm not in a rush. During the week it's more of a chore, to be honest."</p>
+        <p class="why">Why it works: a direct answer first, then one extra thing (weekends against weekdays). Short and natural, not a speech.</p></div></div>
+    <div style="--c:#d9502f"><b>Part 2 · about 3 to 4 minutes</b>You get a card with a topic. You have one minute to make notes, then you talk alone for up to two minutes. The clock stops you at two minutes. Then one short question.
+      <div class="ex"><span class="small">For example, notes for "a skill that took a long time to learn"</span>
+        <p class="say" style="font-family:'Courier New',monospace;font-size:.9rem">driving · age 19 · new job<br>dad's car → arguing → instructor<br>failed test twice (nerves)<br>now: proud · freedom</p>
+        <p class="why">Why it works: single words, one line for each point on the card. Then you talk through the lines with real details, and keep going until the clock stops you.</p></div></div>
+    <div style="--c:#2b5d8f"><b>Part 3 · about 4 to 5 minutes</b>Bigger, more general questions linked to the Part 2 topic. Give your view, say why, give an example, and perhaps the other side: about 30 to 60 seconds.
+      <div class="ex"><span class="small">For example</span>
+        <p class="say"><i>Should schools teach more practical skills?</i><br>"Up to a point, yes. It seems strange that you can leave school knowing how to solve an equation but not how to read a rental contract. That said, I wouldn't want practical subjects to push out history or literature, because school is also about learning how to think."</p>
+        <p class="why">Why it works: a clear view, a real example, then the other side ("That said").</p></div></div>
+  </div>
 </div>
 
-<!-- Teleprompter Mode -->
-<div class="teleprompter-mode" id="teleprompterMode">
-    <div class="teleprompter-setup" id="tpSetup">
-        <h2>Enter Your Script</h2>
-        <textarea id="scriptInput" placeholder="Paste your script here...
-
-Each paragraph will become a separate line on the teleprompter.
-
-Use short sentences for easier reading.
-
-Tip: Position your camera just above the focus zone for natural eye contact."></textarea>
-        <div class="btn-row">
-            <button class="btn" onclick="startTeleprompter()">▶ Start Teleprompter</button>
-            <button class="btn btn-secondary" onclick="backToModes()">← Back</button>
-        </div>
-    </div>
-    
-    <div class="teleprompter-running" id="tpRunning">
-        <div class="tp-controls">
-            <button id="tpStartBtn" onclick="toggleScroll()">▶ Start</button>
-            <button onclick="resetTeleprompter()">↺ Reset</button>
-            <label>Speed:</label>
-            <input type="range" id="tpSpeed" min="1" max="5" step="0.25" value="2.5" onchange="updateSpeed(this.value)">
-            <span class="speed-display" id="tpSpeedDisplay">2.50</span>
-            <button class="btn-secondary" onclick="editScript()">✎ Edit</button>
-            <span class="tp-hint">SPACE = start/stop • ↑↓ = speed • R = reset</span>
-            <button class="btn-secondary" onclick="backToModes()" style="margin-left: 10px;">✕ Exit</button>
-        </div>
-        
-        <div class="focus-zone"></div>
-        <div class="focus-label left">▶ EYES HERE</div>
-        <div class="focus-label right">EYES HERE ◀</div>
-        
-        <div class="tp-content" id="tpContent"></div>
-    </div>
+<div class="card">
+  <h2>Good to know</h2>
+  <ul class="qlist">
+    <li>There is no right answer. The examiner marks your English, not your ideas.</li>
+    <li>If you don't understand a question in the real test, you can ask: "Sorry, could you repeat the question?"</li>
+    <li>If you don't know much about a topic, say so, then talk about what you do know.</li>
+    <li>Don't learn answers by heart. Examiners notice, and a memorised answer doesn't show your real level.</li>
+  </ul>
 </div>
 
-<!-- IELTS Mode -->
-<div class="ielts-mode" id="ieltsMode">
-    <!-- Exam Selection -->
-    <div class="exam-select" id="examSelect">
-        <h2>Choose Your Mock Exam</h2>
-        <p class="subtitle">Each exam includes Parts 1, 2, and 3 with authentic questions</p>
-        
-        <div class="exam-grid" id="examGrid"></div>
-        
-        <button class="btn random-btn" onclick="startRandomExam()">🎲 Random Exam</button>
-        <p class="back-link" onclick="backToModes()">← Back to mode selection</p>
-    </div>
-    
-    <!-- Exam Running -->
-    <div class="exam-running" id="examRunning">
-        <div class="exam-header">
-            <h2 id="examTitle">IELTS Speaking Mock Exam</h2>
-            <div class="part-indicator">
-                <div class="part-dot" id="dot1"></div>
-                <div class="part-dot" id="dot2"></div>
-                <div class="part-dot" id="dot3"></div>
-            </div>
-            <button class="btn btn-secondary" onclick="exitExam()" style="padding: 8px 16px; font-size: 0.9rem;">✕ Exit</button>
-        </div>
-        
-        <div class="exam-content" id="examContent"></div>
-    </div>
-    
-    <!-- Exam Complete -->
-    <div class="exam-complete" id="examComplete">
-        <h2>Well Done!</h2>
-        <p>You've completed the full IELTS Speaking mock exam. Remember, consistent practice builds confidence.</p>
-        <div>
-            <button class="btn" onclick="showIeltsSelect()">Try Another Exam</button>
-            <button class="btn" onclick="backToModes()">Back to Menu</button>
-        </div>
-    </div>
+<div class="card" style="border-top:6px solid var(--ink)">
+  <h2>Start your test</h2>
+  <p>Choose a test. Each one has different questions. You won't see the Part 2 topic until the examiner gives you the card.</p>
+  <div class="sets" id="sets"></div>
+  <label class="opt" id="recopt"><input type="checkbox" id="recon"><span><b>Record the whole test</b>, so I can listen back at the end.<br><span class="small" id="recnote">The recording stays on this device. Nothing is sent anywhere. Your browser will ask to use the microphone.</span></span></label>
+  <div class="row end"><button class="btn dark big" id="go">Start the test</button></div>
+</div>
+</section>
+
+<!-- ===================== TEST ===================== -->
+<section class="screen" id="s-test">
+  <div class="tbar">
+    <div class="pills"><span class="pill" id="pl1">Part 1</span><span class="pill" id="pl2">Part 2</span><span class="pill" id="pl3">Part 3</span></div>
+    <span class="ttime">Test time <span id="tt">0:00</span></span>
+    <span class="recb" id="recb">Not recording</span>
+    <button class="btn leave" id="leave">Leave the test</button>
+  </div>
+  <div class="confirm" id="confirm" hidden>
+    <p><b>Leave the test?</b> The test stops and the recording is not kept.</p>
+    <div class="row"><button class="btn dark" id="stay">Keep going</button><button class="btn" id="quit">Yes, leave</button></div>
+  </div>
+  <div class="notice" id="notice" hidden></div>
+  <div id="stage"></div>
+</section>
+
+<!-- ===================== END ===================== -->
+<section class="screen" id="s-end">
+  <header>
+    <div class="kicker">IELTS Speaking · Mock test</div>
+    <h1>That's the end of the test.</h1>
+    <p class="lead">Well done for doing the whole thing out loud. Now look at your times, listen to yourself, and tick what is true.</p>
+  </header>
+  <div class="card">
+    <h2>Your times</h2>
+    <p id="e-total"></p>
+    <div class="facts" id="e-parts"></div>
+    <p id="e-talk" style="margin-top:12px"></p>
+  </div>
+  <div class="card" id="e-rec"></div>
+  <div class="card">
+    <h2>Check yourself against Band 8</h2>
+    <p>The examiner listens for four things, and each one counts for a quarter of your band. Below, each sentence describes Band 8 in plain words. Listen to your recording, then tick only the sentences that are really true about you.</p>
+    <div class="crit check" id="e-check"></div>
+    <p style="margin-top:14px">A box where you could tick all three is a strength. Any sentence you could not tick shows what to practise next. Your accent is not marked: being easy to understand is what counts.</p>
+  </div>
+  <div class="card">
+    <details><summary>The questions you were asked</summary><div id="e-qs" style="margin-top:10px"></div></details>
+  </div>
+  <div class="row"><button class="btn dark big" id="another">Try another set</button><button class="btn" id="again">Do this set again</button></div>
+</section>
 </div>
 
 <script>
-// ==================== EXAM DATA ====================
-const exams = [
-    {
-        id: 1,
-        title: "Special Occasion at Home",
-        part1: [
-            {
-                topic: "Let's talk about where you live",
-                questions: [
-                    "Do you live in a large or small town at the moment?",
-                    "How long have you lived there?",
-                    "Is it an exciting place to live?",
-                    "What town would you most like to live in?"
-                ]
-            },
-            {
-                topic: "Let's talk about the weather",
-                questions: [
-                    "Are you enjoying today's weather?",
-                    "Do you have a favourite kind of weather?",
-                    "Recently, has it been hotter or colder than usual?",
-                    "Would you travel somewhere because you like the weather?"
-                ]
-            },
-            {
-                topic: "Now let's talk about shopping",
-                questions: [
-                    "Do you have a favourite shop?",
-                    "What was the last thing you went shopping for?",
-                    "Do you buy more things online or in shops?",
-                    "Will you go shopping this weekend?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a special occasion when people visited your home.",
-            points: [
-                "who came to your home",
-                "why they came to your home",
-                "what you did together"
-            ],
-            explain: "and explain why the occasion was so special.",
-            followUp: "Do you ever talk about this special occasion with your friends or family?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about special occasions in our lives",
-                questions: [
-                    "What moments in our lives should we celebrate?",
-                    "Why is it important to celebrate things?",
-                    "Why do special occasions often involve eating?"
-                ]
-            },
-            {
-                topic: "Let's talk about national celebrations",
-                questions: [
-                    "Why do countries hold national celebrations?",
-                    "Are there any national celebrations which you think are unnecessary?",
-                    "Should governments spend more or less on national celebrations?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 2,
-        title: "A Talent You'd Like",
-        part1: [
-            {
-                topic: "Let's talk about your home",
-                questions: [
-                    "Do you like your home?",
-                    "How many bedrooms do you have in your home?",
-                    "Do you plan on moving to a new home soon?"
-                ]
-            },
-            {
-                topic: "Let's talk about computers",
-                questions: [
-                    "Did you own a computer when you were a child?",
-                    "Is it important to have your own computer?",
-                    "What do you consider before buying a new computer?",
-                    "Should you reduce your own computer use?"
-                ]
-            },
-            {
-                topic: "Let's talk about living in cities",
-                questions: [
-                    "Do you think that life in a city is better than in the countryside?",
-                    "What do you like most about city life?",
-                    "What are the disadvantages of living in a city?",
-                    "Is there a city in your country that you would like to move to in the future?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a talent you'd like to have.",
-            points: [
-                "what the talent is",
-                "when you've seen other people using this talent",
-                "how difficult it seems"
-            ],
-            explain: "and explain why you'd like to have it.",
-            followUp: "Do you think you might develop this talent one day?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about natural talents",
-                questions: [
-                    "Do you believe everyone has a talent?",
-                    "Do you think men and women usually have different talents?",
-                    "Which talents are most respected in your culture?"
-                ]
-            },
-            {
-                topic: "Let's talk about developing talents",
-                questions: [
-                    "How can schools encourage children to find hidden talents?",
-                    "Should governments spend more money on training talented people?",
-                    "Is it easier for children or adults to develop talents?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 3,
-        title: "Something Important You Own",
-        part1: [
-            {
-                topic: "Let's talk about your home town or village",
-                questions: [
-                    "What kind of place is it?",
-                    "What's the most interesting part of your town/village?",
-                    "What kind of jobs do the people in your town/village do?",
-                    "Would you say it's a good place to live?"
-                ]
-            },
-            {
-                topic: "Let's talk about laughter",
-                questions: [
-                    "What kinds of things often make people laugh?",
-                    "Is it polite to laugh in public in your culture?",
-                    "How do you feel when you see other people laughing?",
-                    "Do you think laughter is good for a person's health?"
-                ]
-            },
-            {
-                topic: "Now I'd like to talk about sport",
-                questions: [
-                    "Do you like sports?",
-                    "What kind of sports did you do when you were a child?",
-                    "What's the most popular sport in your country?",
-                    "Do you like to watch sports live or on TV?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe something you own which is very important to you.",
-            points: [
-                "where you got it from",
-                "how long you have had it",
-                "what you use it for"
-            ],
-            explain: "and explain why it is important to you.",
-            followUp: "Would it be easy to replace?"
-        },
-        part3: [
-            {
-                topic: "Let's consider how people's values have changed",
-                questions: [
-                    "What kind of things give status to people in your country?",
-                    "Have things changed since your parents' time?",
-                    "Why do you think modern society is often called 'materialistic'?"
-                ]
-            },
-            {
-                topic: "Let's talk about the role of advertising",
-                questions: [
-                    "In what ways do you think advertising influences what people buy?",
-                    "Do you think some types of advertising should be banned?",
-                    "How do you think the Internet will affect what we buy in the future?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 4,
-        title: "A Special Event or Festival",
-        part1: [
-            {
-                topic: "Let's talk about your work or studies",
-                questions: [
-                    "Are you a student or do you work?",
-                    "What is your place of study/work like?",
-                    "What do you like about your study/job?",
-                    "Is there anything you don't like about your study/job?"
-                ]
-            },
-            {
-                topic: "Let's talk about free time",
-                questions: [
-                    "Do you have a lot of free time?",
-                    "Do you spend your free time outside?",
-                    "What sort of things do you like doing outside?",
-                    "Is there a free time activity you would like to try in the future?"
-                ]
-            },
-            {
-                topic: "Let's talk about animals now",
-                questions: [
-                    "Do you like animals?",
-                    "Do you have any animals in your home as a pet?",
-                    "Did you have a pet when you were a child?",
-                    "Would you like to have a pet in the future?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a special event or festival that you liked.",
-            points: [
-                "what the event was",
-                "where it was",
-                "what happened"
-            ],
-            explain: "and explain why you liked it.",
-            followUp: "Did other people also enjoy this event?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about celebrations",
-                questions: [
-                    "Why do you think celebrations are important in society?",
-                    "Do you think celebrations are experienced differently by different generations?",
-                    "Are there any celebrations that you think will die out in future?"
-                ]
-            },
-            {
-                topic: "Let's now discuss international events",
-                questions: [
-                    "Do international events help to promote cooperation and collaboration between countries?",
-                    "Are these events more popular with the older or younger generations?",
-                    "Do you think we will see changes in the future to international events? And if so, what sort of changes might we see?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 5,
-        title: "A Television Programme",
-        part1: [
-            {
-                topic: "Let's talk about your work or studies",
-                questions: [
-                    "Are you a student or do you work?",
-                    "Do you enjoy your study/job?",
-                    "What equipment do you use for your study/job?",
-                    "Is there anything you would change about your study/job?"
-                ]
-            },
-            {
-                topic: "Let's talk about sport",
-                questions: [
-                    "Do you play a lot of sport?",
-                    "Do you prefer watching or playing sport?",
-                    "What sports are the most popular in your country?",
-                    "Is there a sport you would like to try in the future?"
-                ]
-            },
-            {
-                topic: "Now let's talk about shopping",
-                questions: [
-                    "Do you like shopping?",
-                    "What is your favourite shop?",
-                    "Do you prefer going to shops or shopping online?",
-                    "Would you like to buy anything this week?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a television programme that you like.",
-            points: [
-                "what the television programme is",
-                "what type of television programme it is",
-                "what the programme is about"
-            ],
-            explain: "and say why you like it.",
-            followUp: "How often do you watch this programme?"
-        },
-        part3: [
-            {
-                topic: "Let's first consider television",
-                questions: [
-                    "Why do you think television is so popular?",
-                    "Do you think television should be regulated by governments?",
-                    "How do you see television changing in the future?"
-                ]
-            },
-            {
-                topic: "Let's talk about television and education now",
-                questions: [
-                    "Do you think television can be used for education?",
-                    "Should television be used regularly in schools?",
-                    "Do you think television companies have a responsibility to produce educational programmes?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 6,
-        title: "A Course You Have Taken",
-        part1: [
-            {
-                topic: "Let's talk about your home town",
-                questions: [
-                    "What kind of place is it?",
-                    "What's your favourite place in your home town?",
-                    "Is there anything you don't like about your home town?",
-                    "Was your home town different when you were younger?"
-                ]
-            },
-            {
-                topic: "Let's talk about lunch",
-                questions: [
-                    "What do you usually eat for lunch?",
-                    "What time do you usually have lunch?",
-                    "Do you ever skip lunch?",
-                    "What types of food are most commonly eaten for lunch in your country?"
-                ]
-            },
-            {
-                topic: "Now let's talk about the seasons",
-                questions: [
-                    "What is your favourite season?",
-                    "How many seasons are there in your country?",
-                    "What activities do you like doing in summer?",
-                    "Would you like to live in a country that is always hot?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a course that you have taken.",
-            points: [
-                "what the course was",
-                "why you took the course",
-                "what you learned from the course"
-            ],
-            explain: "and say if you liked it.",
-            followUp: "Would you recommend this course?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about work and study",
-                questions: [
-                    "Which do you think is more important: experience or education?",
-                    "Should all courses prepare people for work?",
-                    "Is it important for people to continuously study during their working life?"
-                ]
-            },
-            {
-                topic: "Let's talk now about education and accessibility",
-                questions: [
-                    "How can education be difficult to access for some people?",
-                    "Do you think all education should be free?",
-                    "What do educational institutions need to do to make their courses more accessible?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 7,
-        title: "Being Late for an Appointment",
-        part1: [
-            {
-                topic: "Let's talk about your home",
-                questions: [
-                    "Do you like your home?",
-                    "How many bedrooms do you have in your home?",
-                    "Do you plan on moving to a new home soon?"
-                ]
-            },
-            {
-                topic: "Let's talk about computers",
-                questions: [
-                    "Did you own a computer when you were a child?",
-                    "Is it important to have your own computer?",
-                    "What do you consider before buying a new computer?",
-                    "Should you reduce your own computer use?"
-                ]
-            },
-            {
-                topic: "Let's talk about living in cities",
-                questions: [
-                    "Do you think that life in a city is better than in the countryside?",
-                    "What do you like most about city life?",
-                    "What are the disadvantages of living in a city?",
-                    "Is there a city in your country that you would like to move to in the future?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a time when you were late for an appointment.",
-            points: [
-                "what you were late for",
-                "who was waiting for you",
-                "why you were late"
-            ],
-            explain: "and explain how you felt about the situation.",
-            followUp: "Are you usually good at being on time?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about being on time",
-                questions: [
-                    "How important is being on time in your culture?",
-                    "Why is it important for students to be taught the value of being on time?",
-                    "Does technology always help us manage our time better?"
-                ]
-            },
-            {
-                topic: "Let's now talk about being punctual at work",
-                questions: [
-                    "What are some reasons why people might arrive late for work?",
-                    "How can companies encourage their workers to be punctual?",
-                    "Will punctuality be as important for workers in the future?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 8,
-        title: "A Childhood Film",
-        part1: [
-            {
-                topic: "Let's talk about your home",
-                questions: [
-                    "Do you have a large home?",
-                    "What is your favourite room in your home?",
-                    "Would you like to change anything inside your home?"
-                ]
-            },
-            {
-                topic: "Let's talk about bags",
-                questions: [
-                    "Do you own a lot of different bags?",
-                    "Have you ever bought an expensive bag?",
-                    "What kinds of things do you carry in your bags?",
-                    "Were the designs of bags in the past better than those of today?"
-                ]
-            },
-            {
-                topic: "Let's talk about breakfast",
-                questions: [
-                    "Do you usually drink tea or coffee with your breakfast?",
-                    "What do you usually eat for breakfast?",
-                    "Is it important to always eat breakfast in the morning?",
-                    "Would you rather cook or buy food for breakfast?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a film that you enjoyed watching as a child.",
-            points: [
-                "what the title of the film was",
-                "when you watched it",
-                "what the story was about"
-            ],
-            explain: "and explain why you enjoyed it.",
-            followUp: "Do you like watching old movies?"
-        },
-        part3: [
-            {
-                topic: "Let's discuss films for children",
-                questions: [
-                    "What types of films are popular with young children in your country?",
-                    "Why should governments review films for children?",
-                    "How do you think film stars influence children?"
-                ]
-            },
-            {
-                topic: "Let's now look at the film industry",
-                questions: [
-                    "How successful do you think the film industry in your country is?",
-                    "Why do countries often have a film festival every year?",
-                    "Are big budget films always better than low budget ones?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 9,
-        title: "A Photograph You Took",
-        part1: [
-            {
-                topic: "Let's talk about your home",
-                questions: [
-                    "Do you live with your family?",
-                    "Have you lived in many different homes in your life?",
-                    "Is it better to live with a family member or a friend?"
-                ]
-            },
-            {
-                topic: "Let's talk about chatting online",
-                questions: [
-                    "How often do you chat online with your friends?",
-                    "Is it better to chat online than to meet face-to-face?",
-                    "What is the best website in your country for chatting online?",
-                    "Do you think you will chat online even more in the future?"
-                ]
-            },
-            {
-                topic: "Let's talk about swimming",
-                questions: [
-                    "Did you learn to swim when you were a child?",
-                    "Are there many places to go swimming near where you live?",
-                    "How dangerous is it to go swimming in the ocean?",
-                    "Is it important for every person to learn how to swim?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a photograph you have taken of other people.",
-            points: [
-                "who was in the photograph",
-                "when and where you took this photograph",
-                "whether the people in the photograph liked it"
-            ],
-            explain: "and explain how you felt about the photograph you took.",
-            followUp: "Do you enjoy taking photographs?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about selfies",
-                questions: [
-                    "Do both young and old people in your country like taking selfies?",
-                    "Is the quality of a selfie as good as having a photo taken by another person?",
-                    "What role does social media play in the popularity of taking selfies?"
-                ]
-            },
-            {
-                topic: "Let's now discuss social media and privacy",
-                questions: [
-                    "How can social media have a negative effect on people's privacy?",
-                    "What can individuals do to protect their privacy while enjoying social media?",
-                    "Why should governments make sure that people's privacy is protected?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 10,
-        title: "Losing a Competition",
-        part1: [
-            {
-                topic: "Are you working or studying?",
-                questions: [
-                    "Do you enjoy your work/study?",
-                    "Are you friends with the other people at your work/school?",
-                    "What would you like to change about your job/study?"
-                ]
-            },
-            {
-                topic: "Let's talk about jewellery",
-                questions: [
-                    "Do you have a favourite piece of jewellery?",
-                    "How often do you wear jewellery?",
-                    "Are there any special occasions when people might give jewellery as a gift?",
-                    "Is it a good idea to buy gold jewellery?"
-                ]
-            },
-            {
-                topic: "Let's talk about traveling",
-                questions: [
-                    "Have you ever been to a foreign country on a holiday?",
-                    "Which foreign countries do you think are most popular with young travellers?",
-                    "Would you rather travel to a nearby city or to a foreign country?",
-                    "Do you hope to travel to many foreign countries in the future?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a time when you lost in a competition.",
-            points: [
-                "what the competition was",
-                "when and where it happened",
-                "why you didn't win"
-            ],
-            explain: "and explain how you felt about losing the competition.",
-            followUp: "Do your friends like taking part in competitions?"
-        },
-        part3: [
-            {
-                topic: "Let's first talk about competitions online",
-                questions: [
-                    "What kinds of competitions are there online?",
-                    "Why is the online gaming industry so popular nowadays?",
-                    "Should parents let their young children compete in e-sports?"
-                ]
-            },
-            {
-                topic: "Let's look at global competitiveness",
-                questions: [
-                    "In what ways can schools and colleges train students to become globally competitive?",
-                    "How can governments support their citizens to become globally competitive?",
-                    "Are there any reasons why global competition could be bad for a country's culture?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 11,
-        title: "Offering to Help Someone",
-        part1: [
-            {
-                topic: "Let's talk about your primary school",
-                questions: [
-                    "Did you go to a primary school near your home?",
-                    "What were your favourite subjects when you were a child?",
-                    "Have you remained friends with any of your classmates in primary school?"
-                ]
-            },
-            {
-                topic: "Let's talk about gardening",
-                questions: [
-                    "How popular is gardening in your country?",
-                    "Have you ever grown any plants?",
-                    "Is it better to plant vegetables or plant flowers in a garden?",
-                    "Would you like to work as a gardener?"
-                ]
-            },
-            {
-                topic: "Let's talk about celebrating birthdays",
-                questions: [
-                    "Did you enjoy your birthdays when you were a child?",
-                    "Has the way people celebrate birthdays changed in your country?",
-                    "How did you celebrate your last birthday?",
-                    "Why do some people prefer not to celebrate their birthday?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe a time when you offered to help someone.",
-            points: [
-                "who you wanted to help",
-                "what help you offered to give",
-                "whether the person accepted the offer"
-            ],
-            explain: "and explain how you felt about the situation.",
-            followUp: "Do you like helping your friends?"
-        },
-        part3: [
-            {
-                topic: "Let's chat about helping family and friends",
-                questions: [
-                    "What are the most common types of help that people give to their families and friends?",
-                    "What are the differences between helping a friend and helping a family member?",
-                    "Should people expect their family and friends to help them all the time?"
-                ]
-            },
-            {
-                topic: "Let's talk about supporting a charity",
-                questions: [
-                    "What roles do charities play in your country?",
-                    "How can celebrities help raise money for charities?",
-                    "Should people support local charities before they support international ones?"
-                ]
-            }
-        ]
-    },
-    {
-        id: 12,
-        title: "An Interesting House",
-        part1: [
-            {
-                topic: "Let's talk about your hometown",
-                questions: [
-                    "Do you come from a town or a city?",
-                    "Is your town/city a great place to live for young people?",
-                    "What changes would you like to see in your town/city?"
-                ]
-            },
-            {
-                topic: "Let's talk about learning to cook",
-                questions: [
-                    "Are cooking classes popular in your country?",
-                    "Did your parents teach you how to cook?",
-                    "Is it possible to learn to cook by watching videos on the Internet?",
-                    "Should every child learn how to cook?"
-                ]
-            },
-            {
-                topic: "Let's talk about using mobile phones",
-                questions: [
-                    "How often do you use your mobile phone?",
-                    "Do parents in your country usually let their young children use a mobile phone?",
-                    "Should you reduce the amount of time you spend on your phone?",
-                    "Will mobile phones be more important to people in the future?"
-                ]
-            }
-        ],
-        part2: {
-            task: "Describe an interesting house that you have been to.",
-            points: [
-                "who owns this house",
-                "where it is",
-                "why you were there"
-            ],
-            explain: "and explain what makes this house interesting.",
-            followUp: "Would you like to own a house like this in the future?"
-        },
-        part3: [
-            {
-                topic: "Let's talk about buying a home",
-                questions: [
-                    "What factors do people usually consider when buying a house or an apartment?",
-                    "Why do many people prefer to buy a house in a city rather than in a small town?",
-                    "How can a government make it easier for people to own a home?"
-                ]
-            },
-            {
-                topic: "Let's now discuss the design of homes",
-                questions: [
-                    "Has the design of homes changed in recent years?",
-                    "Why do many people spend a lot of money on decorating the insides of their homes?",
-                    "What kinds of changes might there be in the design of homes in the future?"
-                ]
-            }
-        ]
-    }
+(function(){
+/* Twelve exam-style tests. p1: [topic, 4 questions] x3 · p2: card · p3: [topic, 3 questions] x2, linked to the card */
+var SETS=[
+{p1:[["where you live",["Do you live in a city, a town or a village?","How long have you lived there?","Is it an exciting place to live?","Which town or city would you most like to live in?"]],
+ ["the weather",["Are you enjoying today's weather?","Do you have a favourite kind of weather?","Has it been hotter or colder than usual recently?","Would you ever choose where to travel because of the weather?"]],
+ ["shopping",["Do you have a favourite shop?","What was the last thing you went shopping for?","Do you buy more things online or in shops?","Are you planning to go shopping this weekend?"]]],
+ p2:{t:"Describe a special occasion when people visited your home.",say:["who came to your home","why they came","what you did together"],ex:"and explain why the occasion was so special.",fu:"Do you ever talk about this occasion with your friends or family?",about:"a special occasion at home"},
+ p3:[["special occasions in our lives",["What moments in our lives should we celebrate?","Why is it important to celebrate things?","Why do special occasions so often involve food?"]],
+ ["national celebrations",["Why do countries hold national celebrations?","Are there any national celebrations that you think are unnecessary?","Should governments spend more or less money on national celebrations?"]]]},
+{p1:[["your home",["Do you live in a house or a flat?","What do you like most about your home?","Which room do you spend the most time in?","Are you planning to move to a new home soon?"]],
+ ["computers",["Did you have a computer when you were a child?","How important is it for you to have your own computer?","What do you think about before you buy a new computer?","Do you think you should spend less time on a computer?"]],
+ ["music",["How often do you listen to music?","What kind of music do you enjoy most?","Did you learn to play a musical instrument as a child?","Do you prefer listening to music alone or with other people?"]]],
+ p2:{t:"Describe a talent you would like to have.",say:["what the talent is","where you have seen other people use it","how difficult you think it would be to learn"],ex:"and explain why you would like to have this talent.",fu:"Do you think you will try to develop this talent one day?",about:"a talent you would like to have"},
+ p3:[["natural talents",["Do you think everyone has a natural talent for something?","Is talent something you are born with, or something you develop?","Which talents are most respected in your country?"]],
+ ["developing talents",["How can schools help children discover talents they didn't know they had?","Should governments spend money helping talented young people, for example in sport or music?","Is it easier for children or adults to develop a new talent?"]]]},
+{p1:[["your home town",["What kind of place is your home town?","What's the most interesting part of it?","What kinds of jobs do people there do?","Would you say it's a good place to live?"]],
+ ["laughter",["What kinds of things make you laugh?","Are there times when it's not polite to laugh in your culture?","How do you feel when you see other people laughing?","Do you think laughing is good for people's health?"]],
+ ["sport",["Do you like sport?","What sports did you do when you were a child?","What's the most popular sport in your country?","Do you prefer to watch sport live or on TV?"]]],
+ p2:{t:"Describe something you own which is very important to you.",say:["what it is","how you got it","how long you have had it"],ex:"and explain why it is so important to you.",fu:"Would it be easy to replace?",about:"something important that you own"},
+ p3:[["what people value",["What kinds of things give people status in your country?","Has this changed since your parents' time?","Some people say that people today care too much about owning things. Do you agree?"]],
+ ["advertising",["How does advertising influence what people buy?","Do you think some kinds of advertising should be banned?","How do you think the internet will change the way people shop in the future?"]]]},
+{p1:[["what you do",["Do you work or are you a student?","What is the place where you work or study like?","What do you enjoy most about your work or your studies?","Is there anything you don't like about it?"]],
+ ["free time",["Do you have much free time?","Do you spend your free time indoors or outside?","What do you like doing outside?","Is there a free-time activity you would like to try in the future?"]],
+ ["animals",["Do you like animals?","Do you have a pet?","Did you have a pet when you were a child?","Would you like to have a pet in the future?"]]],
+ p2:{t:"Describe a special event or festival that you enjoyed.",say:["what the event was","where and when it took place","what happened"],ex:"and explain why you enjoyed it.",fu:"Did the people you were with enjoy it too?",about:"an event or festival you enjoyed"},
+ p3:[["celebrations",["Why do you think celebrations are important in society?","Do older and younger people experience celebrations differently?","Are there any celebrations that you think will disappear in the future?"]],
+ ["international events",["Do big international events, like the Olympic Games, help countries to work together?","Are these events more popular with older or younger people?","How might international events change in the future?"]]]},
+{p1:[["what you do",["Do you work or are you a student?","Why did you choose that job, or that subject?","What does a typical day look like for you?","Is there anything you would like to change about it?"]],
+ ["sport",["Do you play much sport?","Do you prefer watching sport or playing it?","Which sports are the most popular in your country?","Is there a sport you would like to try in the future?"]],
+ ["reading",["Do you read much in your free time?","What kinds of things do you like to read?","Do you prefer reading on paper or on a screen?","Did you read a lot when you were a child?"]]],
+ p2:{t:"Describe a television programme that you enjoy.",say:["what the programme is called","what kind of programme it is","what it is about"],ex:"and explain why you enjoy it.",fu:"How often do you watch it?",about:"a television programme you enjoy"},
+ p3:[["television",["Why do you think television is so popular?","Should governments control what is shown on television?","How do you think television will change in the future?"]],
+ ["television and education",["Can television be a good way to learn?","Should schools use television programmes in lessons?","Do television companies have a duty to make educational programmes?"]]]},
+{p1:[["your home town",["What kind of place is your home town?","What's your favourite place there?","Is there anything you don't like about it?","Was it different when you were younger?"]],
+ ["lunch",["What do you usually eat for lunch?","What time do you usually have lunch?","Do you ever skip lunch?","What do people in your country usually eat for lunch?"]],
+ ["the seasons",["What's your favourite season?","How many seasons are there in your country?","What do you like doing in summer?","Would you like to live in a country that is hot all year round?"]]],
+ p2:{t:"Describe a course that you have taken.",say:["what the course was","why you took it","what you learned from it"],ex:"and explain whether it was useful to you.",fu:"Would you recommend this course to other people?",about:"a course you have taken"},
+ p3:[["work and study",["Which do you think is more important: experience or education?","Should every course prepare people for work?","Is it important for people to keep studying throughout their working lives?"]],
+ ["who can get an education",["Why is it difficult for some people to get an education?","Do you think all education should be free?","What could colleges and universities do to make their courses open to more people?"]]]},
+{p1:[["what you do",["Do you work or are you a student?","What do you enjoy most about it?","What's the hardest part of it?","What would you like to be doing in five years' time?"]],
+ ["colours",["What's your favourite colour?","Are there any colours you would never wear?","Do colours change the way you feel?","What colours would you choose for the walls of a new home?"]],
+ ["friends",["Do you have a lot of friends, or a few close ones?","How often do you see your friends?","What do you usually do together?","Is it easy to make new friends as an adult?"]]],
+ p2:{t:"Describe a time when you were late for an appointment.",say:["what the appointment was","who was waiting for you","why you were late"],ex:"and explain how you felt about it.",fu:"Are you usually good at being on time?",about:"being late"},
+ p3:[["being on time",["How important is being on time in your culture?","Why should children be taught to be on time?","Does technology always help us to manage our time better?"]],
+ ["being on time at work",["What are some reasons why people arrive late for work?","How can companies encourage their staff to arrive on time?","Will being on time be as important for workers in the future?"]]]},
+{p1:[["your home",["Is your home large or quite small?","How long have you lived there?","What's your favourite room in your home?","Is there anything you would like to change about it?"]],
+ ["bags",["Do you own a lot of different bags?","Have you ever bought an expensive bag?","What do you usually carry in your bag?","Do you think bags were better made in the past?"]],
+ ["breakfast",["What do you usually eat for breakfast?","Do you have tea or coffee with your breakfast?","Do you think it's important to eat breakfast every day?","Would you rather make your own breakfast or buy it?"]]],
+ p2:{t:"Describe a film that you enjoyed watching as a child.",say:["what the film was","when you watched it","what the story was about"],ex:"and explain why you enjoyed it.",fu:"Do you still enjoy watching old films?",about:"a film you enjoyed as a child"},
+ p3:[["films for children",["What kinds of films are popular with young children in your country?","Should governments check films before children are allowed to see them?","How do film stars influence children?"]],
+ ["the film industry",["How successful is the film industry in your country?","Why do so many countries hold a film festival every year?","Are big-budget films always better than low-budget ones?"]]]},
+{p1:[["your home",["Do you live with your family?","Have you lived in many different homes?","What do you like about the place where you live now?","Is it better to live with a family member or with a friend?"]],
+ ["chatting online",["How often do you chat online with your friends?","Is chatting online better than meeting face to face?","Which apps do people in your country use most for chatting?","Do you think you will chat online even more in the future?"]],
+ ["swimming",["Did you learn to swim when you were a child?","Are there many places to swim near where you live?","How dangerous is it to swim in the sea?","Should everyone learn how to swim?"]]],
+ p2:{t:"Describe a photograph you took of other people.",say:["who was in the photograph","when and where you took it","whether the people in it liked it"],ex:"and explain how you feel about this photograph.",fu:"Do you enjoy taking photographs?",about:"a photograph you took"},
+ p3:[["selfies",["Do both young and old people in your country like taking selfies?","Is a selfie as good as a photo taken by another person?","How has social media made selfies more popular?"]],
+ ["social media and privacy",["How can social media harm people's privacy?","What can people do to protect their privacy while still enjoying social media?","Why should governments make sure people's privacy is protected?"]]]},
+{p1:[["what you do",["Do you work or are you a student?","Do you enjoy it?","Are you friends with the people you work or study with?","What would you like to change about your work or your studies?"]],
+ ["jewellery",["Do you have a favourite piece of jewellery?","How often do you wear jewellery?","On what special occasions do people in your country give jewellery as a gift?","Do you think buying gold jewellery is a good idea?"]],
+ ["travelling",["Have you ever been on holiday to another country?","Which countries are most popular with young travellers from your country?","Would you rather visit a nearby city or a foreign country?","Do you hope to visit many countries in the future?"]]],
+ p2:{t:"Describe a time when you lost a competition.",say:["what the competition was","when and where it took place","why you didn't win"],ex:"and explain how you felt about losing.",fu:"Do you enjoy taking part in competitions?",about:"losing a competition"},
+ p3:[["competitions online",["What kinds of competitions are there online?","Why are online games so popular nowadays?","Should parents let young children take part in online gaming competitions?"]],
+ ["competing with the world",["How can schools and colleges prepare students to compete for jobs with people from all over the world?","How can governments help their people to compete with other countries?","Can competition between countries ever be bad for a country's culture?"]]]},
+{p1:[["your primary school",["Did you go to a primary school near your home?","What was your primary school like?","What were your favourite subjects?","Are you still friends with anyone from your primary school?"]],
+ ["gardening",["How popular is gardening in your country?","Have you ever grown any plants?","Is it better to grow vegetables or flowers in a garden?","Would you like to work as a gardener?"]],
+ ["birthdays",["Did you enjoy your birthdays when you were a child?","How did you celebrate your last birthday?","Has the way people celebrate birthdays in your country changed?","Why do some people prefer not to celebrate their birthday?"]]],
+ p2:{t:"Describe a time when you offered to help someone.",say:["who you offered to help","what help you offered","whether the person accepted your offer"],ex:"and explain how you felt about the situation.",fu:"Do you like helping your friends?",about:"offering to help someone"},
+ p3:[["helping family and friends",["What are the most common kinds of help people give their family and friends?","Is helping a friend different from helping a family member?","Should people expect their family and friends to help them all the time?"]],
+ ["charities",["What part do charities play in your country?","How can famous people help charities raise money?","Should people support local charities before international ones?"]]]},
+{p1:[["your home town",["Do you come from a town or a city?","Is it a good place for young people to live?","What do you like most about it?","What changes would you like to see there?"]],
+ ["learning to cook",["Are cooking classes popular in your country?","Did your parents teach you how to cook?","Can you really learn to cook by watching videos online?","Should every child learn how to cook?"]],
+ ["mobile phones",["How often do you use your mobile phone?","Do parents in your country usually let young children use a mobile phone?","Do you think you should spend less time on your phone?","Will mobile phones become even more important in the future?"]]],
+ p2:{t:"Describe an interesting house that you have visited.",say:["where it is","who owns it","why you were there"],ex:"and explain what makes this house interesting.",fu:"Would you like to own a house like this one day?",about:"an interesting house"},
+ p3:[["buying a home",["What do people think about when they buy a house or a flat?","Why do many people prefer to buy a home in a city rather than in a small town?","How can governments make it easier for people to buy a home?"]],
+ ["the design of homes",["Has the design of homes changed in recent years?","Why do many people spend a lot of money on decorating their homes?","How might the design of homes change in the future?"]]]}
 ];
 
-// ==================== STATE ====================
-let currentExam = null;
-let currentPart = 1;
-let timerInterval = null;
-let scrollInterval = null;
-let scrolling = false;
-let scrollSpeed = 2.5;
+/* Band 8 in plain words, from the public band descriptors */
+var CHECK=[
+ {name:"Keep going",off:"Official name: Fluency and Coherence",c:"#2f8f83",items:[
+  ["I hardly ever repeated myself or went back to correct myself.","Fluent with only very occasional repetition or self-correction."],
+  ["When I paused, it was to think about what to say, not to search for a word or the grammar.","Hesitation may occasionally be used to find words or grammar, but most will be content related."],
+  ["Every answer stayed on the question and was easy to follow from start to finish.","Topic development is coherent, appropriate and relevant."]]},
+ {name:"Your words",off:"Official name: Lexical Resource",c:"#d9502f",items:[
+  ["On every topic, even the harder Part 3 ones, I found words that said exactly what I meant.","Wide resource, readily and flexibly used to discuss all topics and convey precise meaning."],
+  ["I used some less common words and natural phrases, and they fitted (a small slip now and then is fine).","Skilful use of less common and idiomatic items despite occasional inaccuracies in word choice and collocation."],
+  ["When I didn't know a word, I said it another way and kept going.","Effective use of paraphrase as required."]]},
+ {name:"Your grammar",off:"Official name: Grammatical Range and Accuracy",c:"#2b5d8f",items:[
+  ["I used many kinds of sentences (short and long, different tenses, sentences with if, which or who) without having to stop and think.","Wide range of structures, flexibly used."],
+  ["Most of my sentences had no mistakes at all.","The majority of sentences are error free."],
+  ["My few mistakes were small and different each time, not the same mistake again and again.","Occasional inappropriacies and non-systematic errors occur."]]},
+ {name:"Easy to understand",off:"Official name: Pronunciation",c:"#c79a12",items:[
+  ["Someone listening could understand every word, all the way through.","Can be easily understood throughout."],
+  ["My voice went up and down, and I stressed the important words, so my meaning was clear even in long answers.","Flexible use of stress and intonation across long utterances, despite occasional lapses."],
+  ["I spoke with a steady, natural rhythm: not rushed, and not word by word.","Can sustain appropriate rhythm."]]}
+];
 
-// ==================== MODE SWITCHING ====================
-function showTeleprompter() {
-    document.getElementById('modeSelect').style.display = 'none';
-    document.getElementById('teleprompterMode').classList.add('active');
-    document.getElementById('tpSetup').style.display = 'block';
-    document.getElementById('tpRunning').classList.remove('active');
+var $=function(id){return document.getElementById(id)};
+function fmt(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
+function now(){return performance.now()/1000}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function show(id){['s-start','s-test','s-end'].forEach(function(s){$(s).classList.toggle('on',s===id)});window.scrollTo(0,0)}
+
+/* ---------- start screen ---------- */
+var done={};try{done=JSON.parse(localStorage.getItem('spmock_done')||'{}')||{}}catch(e){}
+var pick=0;for(var k=0;k<SETS.length;k++){if(!done[k]){pick=k;break}}
+function drawSets(){$('sets').innerHTML=SETS.map(function(s,i){return '<button data-set="'+i+'" class="'+(i===pick?'on':'')+'">Test '+(i+1)+'<span>'+(done[i]?'done':'')+'</span></button>'}).join('')}
+drawSets();
+$('sets').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pick=+b.getAttribute('data-set');drawSets()});
+var canRec=!!(navigator.mediaDevices&&navigator.mediaDevices.getUserMedia&&window.MediaRecorder);
+if(!canRec){$('recon').disabled=true;$('recnote').textContent='Recording is not available in this browser. You can still do the whole test, or record yourself on your phone at the same time.'}
+
+/* ---------- recording (stays on this device; nothing is uploaded) ---------- */
+var rec={status:'off',mr:null,stream:null,chunks:[],mime:'',url:null};
+function recBadge(){var b=$('recb');b.className='recb'+(rec.status==='on'?' live':'');b.textContent=rec.status==='on'?'Recording':rec.status==='asking'?'Waiting for the microphone':'Not recording'}
+function stopTracks(){if(rec.stream){rec.stream.getTracks().forEach(function(t){try{t.stop()}catch(e){}});rec.stream=null}}
+function startRec(){
+  rec={status:'asking',mr:null,stream:null,chunks:[],mime:'',url:null};recBadge();
+  var mine=rec;
+  try{
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(s){
+      if(rec!==mine||!T||T.over){s.getTracks().forEach(function(t){t.stop()});return}
+      mine.stream=s;var opts={};
+      try{['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg'].some(function(m){if(MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(m)){opts.mimeType=m;return true}})}catch(e){}
+      try{mine.mr=new MediaRecorder(s,opts)}catch(e){mine.mr=new MediaRecorder(s)}
+      mine.mr.ondataavailable=function(ev){if(ev.data&&ev.data.size)mine.chunks.push(ev.data)};
+      mine.mr.start(1000);mine.mime=mine.mr.mimeType||opts.mimeType||'audio/webm';mine.status='on';recBadge();
+    }).catch(function(){if(rec!==mine)return;mine.status='refused';recBadge();note('The microphone was not allowed, so this test is not being recorded. You can still do the whole test.')});
+  }catch(e){rec.status='failed';recBadge();note('Recording could not start in this browser, so this test is not being recorded. You can still do the whole test.')}
 }
-
-function showIeltsSelect() {
-    document.getElementById('modeSelect').style.display = 'none';
-    document.getElementById('ieltsMode').classList.add('active');
-    document.getElementById('examSelect').style.display = 'block';
-    document.getElementById('examRunning').classList.remove('active');
-    document.getElementById('examComplete').classList.remove('active');
-    renderExamGrid();
+function stopRec(cb){
+  var r=rec;
+  if(r.mr&&r.mr.state!=='inactive'){
+    r.mr.onstop=function(){stopTracks();cb()};
+    try{r.mr.stop()}catch(e){stopTracks();cb()}
+  }else{stopTracks();cb()}
 }
+function note(msg){var n=$('notice');n.textContent=msg;n.hidden=false}
 
-function backToModes() {
-    document.getElementById('modeSelect').style.display = 'flex';
-    document.getElementById('teleprompterMode').classList.remove('active');
-    document.getElementById('ieltsMode').classList.remove('active');
-    stopTimer();
-    stopScrolling();
+/* ---------- the test ---------- */
+var T=null,tick=null;
+function build(S){
+  var st=[],h=new Date().getHours(),g=h<12?'Good morning.':h<18?'Good afternoon.':'Good evening.';
+  st.push({part:1,kind:'name',lead:g,q:'Can you tell me your full name, please?'});
+  S.p1.forEach(function(t,ti){t[1].forEach(function(q,qi){st.push({part:1,kind:'q',newTopic:qi===0&&ti>0,
+    lead:qi?'':ti===0?"Thank you. In this first part, I'd like to ask you some questions about yourself. Let's talk about "+t[0]+'.':"Now, let's talk about "+t[0]+'.',q:q})})});
+  st.push({part:2,kind:'p2'});
+  st.push({part:2,kind:'fu',lead:'Thank you.',q:S.p2.fu});
+  S.p3.forEach(function(t,ti){t[1].forEach(function(q,qi){st.push({part:3,kind:'q',newTopic:qi===0&&ti>0,
+    lead:qi?'':ti===0?"We've been talking about "+S.p2.about+", and I'd like to discuss with you one or two more general questions related to this. Let's consider first "+t[0]+'.':"Now let's talk about "+t[0]+'.',q:q})})});
+  return st;
 }
-
-// ==================== TELEPROMPTER ====================
-function startTeleprompter() {
-    const text = document.getElementById('scriptInput').value.trim();
-    if (!text) {
-        alert('Please enter some text first.');
-        return;
+function startTest(){
+  var S=SETS[pick];
+  T={n:pick,S:S,steps:build(S),i:-1,t0:now(),ps:{},pe:{},ss:0,p2:{phase:'intro',end:0,ts:0},notes:'',talk:0,stopped:false,asked:[],over:false};
+  $('notice').hidden=true;$('confirm').hidden=true;
+  rec={status:'off',mr:null,stream:null,chunks:[],mime:'',url:null};
+  if(canRec&&$('recon').checked)startRec();
+  recBadge();show('s-test');
+  clearInterval(tick);tick=setInterval(update,250);
+  go(0);
+}
+function pills(p){[1,2,3].forEach(function(n){$('pl'+n).className='pill'+(n===p?' on':n<p?' done':'')})}
+function go(j){
+  var prev=T.steps[T.i];
+  if(j>=T.steps.length)return finish();
+  var s=T.steps[j];
+  if(!prev||prev.part!==s.part){if(prev)T.pe[prev.part]=now();T.ps[s.part]=now()}
+  T.i=j;T.ss=now();pills(s.part);
+  if(s.kind!=='p2')T.asked.push([s.part,s.q]);
+  if(s.kind==='p2'){T.p2.phase='intro';drawP2()}else drawQ(s);
+  if(j>0)$('notice').hidden=true;
+  window.scrollTo(0,0);
+}
+function nextQ(){
+  var s=T.steps[T.i],j=T.i+1,n=T.steps[j];
+  if(s.part===1||s.part===3){
+    var el=now()-T.ps[s.part];
+    /* the examiner moves on after about five minutes, or at the end of a topic after four and a half */
+    if(n&&n.part===s.part&&(el>=300||(el>=270&&n.newTopic))){while(T.steps[j]&&T.steps[j].part===s.part)j++}
+  }
+  go(j);
+}
+var GUIDE={
+  1:{max:60,lo:15,hi:30,tip:'Answer in two to four sentences: a direct answer, then a reason, an example or a detail.',
+     say:function(t){return t<12?['Answer, then add one thing: a reason, an example or a detail.','']:t<=35?['Good length. Finish your idea, then press Next.','']:["That's plenty for Part 1. Finish your sentence and press Next.",'warn']}},
+  3:{max:90,lo:30,hi:60,tip:'Give your view, say why, give an example, and perhaps the other side.',
+     say:function(t){return t<28?['Give your view, say why, and give an example.','']:t<=65?['Good length. Finish your point, then press Next.','']:["That's a full answer. Bring it to a close and press Next.",'warn']}},
+  fu:{max:40,lo:5,hi:20,tip:'',say:function(t){return t<=25?['A short answer is fine: one or two sentences.','']:["That's enough here. Press Next.",'warn']}},
+  name:{max:0,tip:'',say:function(){return ['Just say your name. This is only a check.','']}}
+};
+function guideFor(s){return s.kind==='name'?GUIDE.name:s.kind==='fu'?GUIDE.fu:GUIDE[s.part]}
+function drawQ(s){
+  var G=guideFor(s),col=s.part===1?'#2f8f83':s.part===2?'#d9502f':'#2b5d8f';
+  var m='';
+  if(G.max){var a=G.lo/G.max*100,b=G.hi/G.max*100;
+    m='<div class="meter"><div class="zone" style="left:'+a+'%;width:'+(b-a)+'%"></div><div class="mark" id="am"></div></div>'+
+      '<div class="meter-l"><span style="left:'+a+'%">'+fmt(G.lo)+'</span><span style="left:'+b+'%">'+fmt(G.hi)+'</span></div>'+
+      '<p class="small" style="margin:0">Aim for '+fmt(G.lo)+' to '+fmt(G.hi)+'. The shaded part shows the usual length.</p>'}
+  $('stage').innerHTML='<div class="card exam" style="--c:'+col+'"><div class="who">Examiner</div>'+
+    (s.lead?'<p class="lead-in">'+esc(s.lead)+'</p>':'')+'<p class="ask">'+esc(s.q)+'</p>'+
+    '<div class="ansbox"><div class="row"><span class="lbl">Your answer</span><span class="clock" id="ac">0:00</span><span class="hint" id="ah"></span></div>'+m+'</div>'+
+    (G.tip?'<p class="tip">'+G.tip+'</p>':'')+
+    '<div class="row end"><button class="btn dark big" id="next">Next</button></div></div>';
+  $('next').onclick=nextQ;update();
+}
+function cueHTML(){var p=T.S.p2;return '<div class="cue"><b>'+esc(p.t)+'</b><br>You should say:<ul>'+p.say.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+esc(p.ex)+'</div>'}
+function drawP2(){
+  var P=T.p2,h='<div class="card exam" style="--c:#d9502f"><div class="who">Examiner</div>';
+  if(P.phase==='intro'){
+    h+="<p class=\"ask\" style=\"font-size:1.3rem;font-weight:400\">Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. Before you talk, you'll have one minute to think about what you're going to say. You can make some notes if you wish. Here's your topic.</p>"+
+      '<p class="tip" style="margin-top:0">When you press the button, the card appears and your one minute to make notes starts straight away.</p>'+
+      '<div class="row end"><button class="btn dark big" id="p2go">Show me the card</button></div>';
+  }else if(P.phase==='prep'){
+    h+='<div class="two"><div>'+cueHTML()+'</div><div><span class="lbl">Time to make notes</span><div class="bigclock" id="bc">1:00</div>'+
+      '<textarea id="nts" placeholder="Single words, not sentences. One line for each point on the card."></textarea>'+
+      '<p class="small" style="margin-top:6px">For example: <i>driving · age 19 · new job</i></p></div></div>';
+  }else if(P.phase==='ready'){
+    h+="<p class=\"ask\" style=\"font-size:1.3rem;font-weight:400\">All right? Remember, you have one to two minutes for this, so don't worry if I stop you. I'll tell you when the time is up. Can you start speaking now, please?</p>"+
+      '<div class="two"><div>'+cueHTML()+'</div><div><span class="lbl">Your notes</span><div class="notes">'+(esc(T.notes)||'<span class="small">(no notes)</span>')+'</div></div></div>'+
+      '<p class="tip">Keep going until the clock stops you at two minutes. Follow your notes, one point after another.</p>'+
+      '<div class="row end"><button class="btn dark big" id="talkgo">Start talking</button></div>';
+  }else if(P.phase==='talk'){
+    h+='<div class="two"><div>'+cueHTML()+'<span class="lbl" style="display:block;margin-top:12px">Your notes</span><div class="notes">'+(esc(T.notes)||'<span class="small">(no notes)</span>')+'</div></div>'+
+      '<div class="clk"><span class="lbl">Time left</span><div class="bigclock" id="bc">2:00</div><p class="hint" id="th">Talk about every point on the card. Keep going: the examiner will stop you.</p>'+
+      '<div class="row"><button class="btn" id="talkend">I\'ve finished</button></div></div></div>';
+  }
+  $('stage').innerHTML=h+'</div>';
+  window.scrollTo(0,0);
+  if(P.phase==='intro')$('p2go').onclick=function(){P.phase='prep';P.end=now()+60;drawP2()};
+  if(P.phase==='prep'){var ta=$('nts');ta.value=T.notes;ta.oninput=function(){T.notes=ta.value};}
+  if(P.phase==='ready')$('talkgo').onclick=function(){P.phase='talk';P.ts=now();P.end=now()+120;drawP2()};
+  if(P.phase==='talk')$('talkend').onclick=function(){endTalk(false)};
+  update();
+}
+function endTalk(byClock){T.talk=byClock?120:now()-T.p2.ts;T.stopped=byClock;go(T.i+1)}
+function update(){
+  if(!T||T.over)return;
+  $('tt').textContent=fmt(now()-T.t0);
+  var s=T.steps[T.i];if(!s)return;
+  if(s.kind==='p2'){
+    var P=T.p2,bc=$('bc');
+    if(P.phase==='prep'||P.phase==='talk'){
+      var left=P.end-now();
+      if(left<=0){if(P.phase==='prep'){T.notes=($('nts')||{}).value||T.notes;P.phase='ready';drawP2()}else endTalk(true);return}
+      if(bc){bc.textContent=fmt(Math.ceil(left));bc.className='bigclock'+(left<=10?' warn':'')}
+      if(P.phase==='talk'){var th=$('th'),sp=now()-P.ts;if(th)th.textContent=sp<60?'Talk about every point on the card. Keep going: the examiner will stop you.':'Good: you have passed one minute. Keep going until the clock stops you.'}
     }
-    
-    const lines = text.split('\n').filter(line => line.trim());
-    const content = document.getElementById('tpContent');
-    content.innerHTML = lines.map(line => `<div class="tp-line">${line}</div>`).join('');
-    
-    document.getElementById('tpSetup').style.display = 'none';
-    document.getElementById('tpRunning').classList.add('active');
-    window.scrollTo(0, 0);
+    return;
+  }
+  var t=now()-T.ss,G=guideFor(s),ac=$('ac'),ah=$('ah'),am=$('am');
+  if(ac)ac.textContent=fmt(t);
+  var g=G.say(t);if(ah){ah.textContent=g[0];ah.className='hint'+(g[1]?' warn':'')}
+  if(ac)ac.className='clock'+(g[1]?' warn':'');
+  if(am&&G.max)am.style.left=Math.min(100,t/G.max*100)+'%';
 }
-
-function editScript() {
-    stopScrolling();
-    document.getElementById('tpRunning').classList.remove('active');
-    document.getElementById('tpSetup').style.display = 'block';
-}
-
-function toggleScroll() {
-    if (scrolling) {
-        stopScrolling();
-    } else {
-        startScrolling();
+function finish(){
+  T.pe[3]=now();T.over=true;clearInterval(tick);
+  var total=T.pe[3]-T.t0;
+  try{done[T.n]=1;localStorage.setItem('spmock_done',JSON.stringify(done))}catch(e){}
+  /* times */
+  var m=total/60;
+  $('e-total').innerHTML='The whole test took <b>'+fmt(total)+'</b>. '+(m<11?'The real test takes 11 to 14 minutes. Yours was shorter, which usually means the answers were short: in Part 1, add a reason or an example; in Part 3, add an example and the other side.':m<=14?'That is the length of the real test: 11 to 14 minutes.':'That is a little longer than the real test (11 to 14 minutes). In the real test the examiner keeps things moving.');
+  var parts=[[1,'#2f8f83','about 4 to 5 minutes'],[2,'#d9502f','about 3 to 4 minutes'],[3,'#2b5d8f','about 4 to 5 minutes']];
+  $('e-parts').innerHTML=parts.map(function(p){var d=(T.pe[p[0]]||0)-(T.ps[p[0]]||0);return '<div style="--c:'+p[1]+'"><b>Part '+p[0]+' · '+fmt(d)+'</b>In the real test: '+p[2]+'.</div>'}).join('');
+  $('e-talk').innerHTML='<b>Your Part 2 talk:</b> '+(T.stopped?'you kept going until the clock stopped you at two minutes. That is exactly what you want.':
+    'you spoke for '+fmt(T.talk)+'. '+(T.talk<60?'In the test, try to talk for at least a minute, and ideally keep going until the examiner stops you at two minutes. Telling a small story with real details makes this much easier.':'Good. Next time, try to keep going until the examiner stops you at two minutes.'));
+  /* questions asked */
+  var h='';
+  [1,2,3].forEach(function(p){var qs=T.asked.filter(function(a){return a[0]===p});if(!qs.length)return;
+    h+='<h3>Part '+p+'</h3>'+(p===2?cueHTML()+'<p class="small" style="margin-top:8px">Then:</p>':'')+'<ol class="qlist">'+qs.map(function(a){return '<li>'+esc(a[1])+'</li>'}).join('')+'</ol>'});
+  $('e-qs').innerHTML=h;
+  /* self-check */
+  $('e-check').innerHTML=CHECK.map(function(c,ci){return '<div style="--c:'+c.c+'" data-g="'+ci+'"><h3><span>'+c.name+'</span><span class="n">0 of 3</span></h3><span class="off">'+c.off+'</span>'+
+    c.items.map(function(it){return '<label><input type="checkbox"><span>'+it[0]+'<q>Band 8: '+it[1]+'</q></span></label>'}).join('')+'</div>'}).join('');
+  /* recording */
+  $('e-rec').innerHTML='<h2>Listen to yourself</h2><p class="small">Getting your recording ready...</p>';
+  show('s-end');
+  stopRec(function(){
+    var box=$('e-rec'),r=rec;
+    if(r.chunks.length){
+      var blob=new Blob(r.chunks,{type:r.mime||'audio/webm'}),ext=/mp4/.test(r.mime)?'m4a':/ogg/.test(r.mime)?'ogg':'webm';
+      if(r.url)URL.revokeObjectURL(r.url);r.url=URL.createObjectURL(blob);
+      box.innerHTML='<h2>Listen to yourself</h2><p>Here is your whole test. Listen to one part at a time and pause often. Notice where you stopped to search for a word, and which answers felt too short.</p>'+
+        '<audio controls src="'+r.url+'"></audio><div class="row"><a class="btn" id="dl" href="'+r.url+'" download="speaking-mock-test-'+(T.n+1)+'.'+ext+'">Save the recording</a>'+
+        '<span class="small">It is saved on this device only. Nothing has been sent anywhere.</span></div>';
+    }else if(r.status==='refused'||r.status==='failed'){
+      box.innerHTML='<h2>Listen to yourself</h2><p>The microphone was not allowed, so there is no recording this time. Next time, allow the microphone when your browser asks, or record on your phone at the same time. Listening back is the best way to hear your own speaking.</p>';
+    }else{
+      box.innerHTML='<h2>Listen to yourself</h2><p>You didn\'t record this test. Next time, tick <b>Record the whole test</b> on the first screen. Listening back is the best way to hear your own speaking, and it makes the self-check below much easier.</p>';
     }
+  });
 }
-
-function startScrolling() {
-    scrolling = true;
-    document.getElementById('tpStartBtn').textContent = '⏸ Pause';
-    scrollInterval = setInterval(() => {
-        window.scrollBy(0, scrollSpeed * 0.5);
-    }, 16);
-}
-
-function stopScrolling() {
-    scrolling = false;
-    document.getElementById('tpStartBtn').textContent = '▶ Start';
-    clearInterval(scrollInterval);
-}
-
-function resetTeleprompter() {
-    stopScrolling();
-    window.scrollTo(0, 0);
-}
-
-function updateSpeed(val) {
-    scrollSpeed = parseFloat(val);
-    document.getElementById('tpSpeedDisplay').textContent = scrollSpeed.toFixed(2);
-}
-
-// Keyboard controls for teleprompter
-document.addEventListener('keydown', (e) => {
-    if (!document.getElementById('tpRunning').classList.contains('active')) return;
-    
-    if (e.code === 'Space') {
-        e.preventDefault();
-        toggleScroll();
-    } else if (e.code === 'ArrowUp') {
-        e.preventDefault();
-        const newSpeed = Math.min(5, scrollSpeed + 0.25);
-        document.getElementById('tpSpeed').value = newSpeed;
-        updateSpeed(newSpeed);
-    } else if (e.code === 'ArrowDown') {
-        e.preventDefault();
-        const newSpeed = Math.max(1, scrollSpeed - 0.25);
-        document.getElementById('tpSpeed').value = newSpeed;
-        updateSpeed(newSpeed);
-    } else if (e.code === 'KeyR') {
-        resetTeleprompter();
-    }
-});
-
-// ==================== IELTS EXAM ====================
-function renderExamGrid() {
-    const grid = document.getElementById('examGrid');
-    grid.innerHTML = exams.map(exam => `
-        <div class="exam-card" onclick="startExam(${exam.id})">
-            <h3>${exam.id}. ${exam.title}</h3>
-            <p class="topics">${exam.part1.map(s => s.topic.replace("Let's talk about ", "").replace("Now let's talk about ", "").replace("Let's talk about your ", "")).slice(0,2).join(" • ")}</p>
-        </div>
-    `).join('');
-}
-
-function startExam(id) {
-    currentExam = exams.find(e => e.id === id);
-    currentPart = 1;
-    document.getElementById('examSelect').style.display = 'none';
-    document.getElementById('examRunning').classList.add('active');
-    renderPart();
-}
-
-function startRandomExam() {
-    const randomId = Math.floor(Math.random() * exams.length) + 1;
-    startExam(randomId);
-}
-
-function exitExam() {
-    stopTimer();
-    document.getElementById('examRunning').classList.remove('active');
-    document.getElementById('examSelect').style.display = 'block';
-}
-
-function renderPart() {
-    updateDots();
-    const content = document.getElementById('examContent');
-    
-    if (currentPart === 1) {
-        renderPart1(content);
-    } else if (currentPart === 2) {
-        renderPart2(content);
-    } else if (currentPart === 3) {
-        renderPart3(content);
-    }
-}
-
-function updateDots() {
-    for (let i = 1; i <= 3; i++) {
-        const dot = document.getElementById(`dot${i}`);
-        dot.className = 'part-dot';
-        if (i < currentPart) dot.classList.add('done');
-        if (i === currentPart) dot.classList.add('active');
-    }
-}
-
-function renderPart1(container) {
-    const exam = currentExam;
-    container.innerHTML = `
-        <h3 class="part-title">Part 1: Introduction & Interview</h3>
-        <p class="part-subtitle">4-5 minutes • Answer naturally, no timer</p>
-        
-        ${exam.part1.map((set, i) => `
-            <div class="question-set">
-                <h4>${set.topic}</h4>
-                <ul>
-                    ${set.questions.map(q => `<li>${q}</li>`).join('')}
-                </ul>
-            </div>
-        `).join('')}
-        
-        <div class="nav-buttons">
-            <div></div>
-            <button class="btn" onclick="goToPart(2)">Continue to Part 2 →</button>
-        </div>
-    `;
-}
-
-function renderPart2(container) {
-    const exam = currentExam;
-    container.innerHTML = `
-        <h3 class="part-title">Part 2: Long Turn</h3>
-        <p class="part-subtitle">1 minute preparation + 2 minutes speaking</p>
-        
-        <div class="cue-card">
-            <h3>${exam.part2.task}</h3>
-            <p>You should say:</p>
-            <ul>
-                ${exam.part2.points.map(p => `<li>${p}</li>`).join('')}
-            </ul>
-            <p style="margin-top: 15px; font-style: italic;">${exam.part2.explain}</p>
-        </div>
-        
-        <div class="timer-container" id="timerContainer">
-            <div class="timer-label" id="timerLabel">Preparation Time</div>
-            <div class="timer-display prep" id="timerDisplay">1:00</div>
-            <div class="progress-bar">
-                <div class="progress-fill" id="progressFill" style="width: 100%;"></div>
-            </div>
-        </div>
-        
-        <div class="btn-row" style="justify-content: center; margin-bottom: 30px;">
-            <button class="btn" id="timerBtn" onclick="startPrepTimer()">▶ Start Preparation (1 min)</button>
-        </div>
-        
-        <div class="follow-up" id="followUp" style="display: none;">
-            <h4>Follow-up Question</h4>
-            <p>${exam.part2.followUp}</p>
-        </div>
-        
-        <div class="nav-buttons">
-            <button class="btn btn-secondary" onclick="goToPart(1)">← Back to Part 1</button>
-            <button class="btn" onclick="goToPart(3)">Continue to Part 3 →</button>
-        </div>
-    `;
-}
-
-let prepTime = 60;
-let speakTime = 120;
-
-function startPrepTimer() {
-    prepTime = 60;
-    document.getElementById('timerBtn').style.display = 'none';
-    document.getElementById('timerLabel').textContent = 'Preparation Time';
-    document.getElementById('timerDisplay').className = 'timer-display prep';
-    document.getElementById('progressFill').className = 'progress-fill';
-    
-    timerInterval = setInterval(() => {
-        prepTime--;
-        updateTimerDisplay(prepTime, 60);
-        
-        if (prepTime <= 0) {
-            clearInterval(timerInterval);
-            startSpeakTimer();
-        }
-    }, 1000);
-}
-
-function startSpeakTimer() {
-    speakTime = 120;
-    document.getElementById('timerLabel').textContent = 'Speaking Time';
-    document.getElementById('timerDisplay').className = 'timer-display';
-    
-    timerInterval = setInterval(() => {
-        speakTime--;
-        updateTimerDisplay(speakTime, 120);
-        
-        if (speakTime <= 30) {
-            document.getElementById('timerDisplay').classList.add('warning');
-            document.getElementById('progressFill').classList.add('warning');
-        }
-        
-        if (speakTime <= 0) {
-            clearInterval(timerInterval);
-            document.getElementById('timerLabel').textContent = 'Time\'s up!';
-            document.getElementById('followUp').style.display = 'block';
-        }
-    }, 1000);
-}
-
-function updateTimerDisplay(seconds, total) {
-    const mins = Math.floor(seconds / 60);
-    const secs = seconds % 60;
-    document.getElementById('timerDisplay').textContent = `${mins}:${secs.toString().padStart(2, '0')}`;
-    document.getElementById('progressFill').style.width = `${(seconds / total) * 100}%`;
-}
-
-function stopTimer() {
-    clearInterval(timerInterval);
-}
-
-function renderPart3(container) {
-    const exam = currentExam;
-    container.innerHTML = `
-        <h3 class="part-title">Part 3: Discussion</h3>
-        <p class="part-subtitle">4-5 minutes • Develop your answers fully</p>
-        
-        ${exam.part3.map((set, i) => `
-            <div class="question-set">
-                <h4>${set.topic}</h4>
-                <ul>
-                    ${set.questions.map(q => `<li>${q}</li>`).join('')}
-                </ul>
-            </div>
-        `).join('')}
-        
-        <div class="nav-buttons">
-            <button class="btn btn-secondary" onclick="goToPart(2)">← Back to Part 2</button>
-            <button class="btn" onclick="completeExam()">Finish Exam ✓</button>
-        </div>
-    `;
-}
-
-function goToPart(part) {
-    stopTimer();
-    currentPart = part;
-    renderPart();
-    window.scrollTo(0, 0);
-}
-
-function completeExam() {
-    document.getElementById('examRunning').classList.remove('active');
-    document.getElementById('examComplete').classList.add('active');
-}
-
-// Initialize
-renderExamGrid();
+$('e-check').addEventListener('change',function(e){var g=e.target.closest('[data-g]');if(!g)return;g.querySelector('.n').textContent=g.querySelectorAll('input:checked').length+' of 3'});
+function quit(){if(T){T.over=true}clearInterval(tick);stopRec(function(){});rec.chunks=[];show('s-start');drawSets()}
+$('go').onclick=startTest;
+$('leave').onclick=function(){$('confirm').hidden=false};
+$('stay').onclick=function(){$('confirm').hidden=true};
+$('quit').onclick=quit;
+$('another').onclick=function(){pick=(T?T.n+1:pick+1)%SETS.length;drawSets();show('s-start')};
+$('again').onclick=function(){pick=T?T.n:pick;drawSets();show('s-start')};
+})();
 </script>
-
+<script src="../ielts_speaking_path.js"></script>
+<script src="../wordbank/hook.js"></script>
 </body>
 </html>
