@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "defect": {means: "to leave a group, often to join the opposing side", ex: "Six MPs defect from ruling party ahead of key vote"},
+  "viral": {means: "spread very quickly to a large number of people online", ex: "Video of the remarks goes viral"},
+  "pegged back": {means: "forced back to a draw after leading", ex: "Arsenal pegged back by late Brentford strike"},
+  "projects": {means: "predicts or expects", ex: "WEF projects 50 million new green jobs by 2030"},
+  "disruption": {means: "big, sudden change that causes problems", ex: "Tech disruption hits retail jobs across Europe"},
+  "gaps": {means: "missing pieces of information or knowledge", ex: "Scientists warn of data gaps in climate research"},
   "breach": {means: "to go past or over a limit", ex: "FLOODS BREACH CITY DEFENCES FOR FIRST TIME"},
   "pledged": {means: "promised formally", ex: "PRESIDENT PLEDGES NEW JOBS BY NEXT YEAR"},
   "dilapidated": {means: "old and in very bad condition", ex: "DILAPIDATED SCHOOLS LEFT WITHOUT REPAIR FOR DECADE"},

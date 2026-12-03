@@ -5,7 +5,7 @@ window.NEWS = {
  "stories": [
   {
    "id": "aids-eastern-europe",
-   "order": 2,
+   "order": 1,
    "place": "Brussels, Belgium",
    "country": "Belgium",
    "region": "europe",
@@ -206,7 +206,7 @@ window.NEWS = {
   },
   {
    "id": "ukraine-embassy-attack",
-   "order": 3,
+   "order": 2,
    "place": "Kyiv, Ukraine",
    "country": "Ukraine",
    "region": "europe",
@@ -412,7 +412,7 @@ window.NEWS = {
   },
   {
    "id": "kim-jong-un-china",
-   "order": 4,
+   "order": 3,
    "place": "Beijing, China",
    "country": "China",
    "region": "eastasia",
@@ -620,7 +620,7 @@ window.NEWS = {
   },
   {
    "id": "gaza-storm-floods",
-   "order": 5,
+   "order": 4,
    "place": "Gaza City, Palestine",
    "country": "Palestine",
    "region": "mideast",
@@ -821,7 +821,7 @@ window.NEWS = {
   },
   {
    "id": "ukraine-nato-spread",
-   "order": 6,
+   "order": 5,
    "place": "Brussels, Belgium",
    "country": "Belgium",
    "region": "europe",
@@ -1033,7 +1033,7 @@ window.NEWS = {
   },
   {
    "id": "china-space-weapon",
-   "order": 7,
+   "order": 6,
    "place": "Beijing, China",
    "country": "China",
    "region": "eastasia",
@@ -1236,7 +1236,7 @@ window.NEWS = {
   },
   {
    "id": "iran-strait-hormuz",
-   "order": 8,
+   "order": 7,
    "place": "Strait of Hormuz, Iran",
    "country": "Iran",
    "region": "mideast",
@@ -1439,7 +1439,7 @@ window.NEWS = {
   },
   {
    "id": "west-bank-church-fire",
-   "order": 9,
+   "order": 8,
    "place": "Bethlehem, Palestine",
    "country": "Palestine",
    "region": "mideast",
@@ -1645,7 +1645,7 @@ window.NEWS = {
   },
   {
    "id": "trump-saudi-nuclear",
-   "order": 10,
+   "order": 9,
    "place": "Washington DC, USA",
    "country": "USA",
    "region": "northam",
@@ -1844,7 +1844,7 @@ window.NEWS = {
   },
   {
    "id": "chinese-cuisine-unesco",
-   "order": 11,
+   "order": 10,
    "place": "Xiamen, China",
    "country": "China",
    "region": "eastasia",
@@ -2051,7 +2051,7 @@ window.NEWS = {
   },
   {
    "id": "chile-geoglyph-runners",
-   "order": 12,
+   "order": 11,
    "place": "Atacama Desert, Chile",
    "country": "Chile",
    "region": "latam",
@@ -2250,7 +2250,7 @@ window.NEWS = {
   },
   {
    "id": "warren-buffett-dies",
-   "order": 13,
+   "order": 12,
    "place": "Omaha, USA",
    "country": "USA",
    "region": "northam",
@@ -2456,7 +2456,7 @@ window.NEWS = {
   },
   {
    "id": "gaia-milky-way-map",
-   "order": 14,
+   "order": 13,
    "place": "Paris, France",
    "country": "France",
    "region": "multiple",
@@ -2656,7 +2656,7 @@ window.NEWS = {
   },
   {
    "id": "ford-germany-closure",
-   "order": 15,
+   "order": 14,
    "place": "Cologne, Germany",
    "country": "Germany",
    "region": "europe",
@@ -2865,7 +2865,7 @@ window.NEWS = {
   },
   {
    "id": "wegovy-liver-disease",
-   "order": 16,
+   "order": 15,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -3067,7 +3067,7 @@ window.NEWS = {
   },
   {
    "id": "us-rifle-ban-court",
-   "order": 17,
+   "order": 16,
    "place": "Washington DC, USA",
    "country": "USA",
    "region": "northam",
@@ -3278,7 +3278,7 @@ window.NEWS = {
   },
   {
    "id": "openai-cyber-test",
-   "order": 18,
+   "order": 17,
    "place": "London, UK",
    "country": "UK",
    "region": "europe",
@@ -3479,7 +3479,7 @@ window.NEWS = {
   },
   {
    "id": "malawi-womens-football",
-   "order": 19,
+   "order": 18,
    "place": "Lilongwe, Malawi",
    "country": "Malawi",
    "region": "africa",
@@ -3678,7 +3678,7 @@ window.NEWS = {
   },
   {
    "id": "google-gemini-schools",
-   "order": 20,
+   "order": 19,
    "place": "Texas, United States",
    "country": "United States",
    "region": "northam",
@@ -3886,7 +3886,7 @@ window.NEWS = {
   },
   {
    "id": "kamille-eurovision",
-   "order": 21,
+   "order": 20,
    "place": "London, UK",
    "country": "UK",
    "region": "europe",
@@ -4096,7 +4096,7 @@ window.NEWS = {
   },
   {
    "id": "mauritania-boat-tragedy",
-   "order": 22,
+   "order": 21,
    "place": "Dakar, Senegal",
    "country": "Senegal",
    "region": "africa",
@@ -4298,8 +4298,1652 @@ window.NEWS = {
      "To what extent do you think wealthier nations are responsible for the conditions that cause people to leave their home countries in the first place?"
     ]
    }
+  },
+  {
+   "id": "israel-mps-defect",
+   "order": 22,
+   "place": "Jerusalem, Israel",
+   "country": "Israel",
+   "region": "mideast",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Six MPs leave Bennett's party to support Eisenkot",
+    "high": "Bennett abandoned as six MPs defect to back Eisenkot coalition bid"
+   },
+   "teaser": {
+    "low": "Six Israeli politicians left their leader's party to help build a new government.",
+    "high": "Bennett's bloc collapses after all six of his MPs break ranks to pursue a deal with Eisenkot."
+   },
+   "why": "Whether politicians should be allowed to leave their party and join talks with the opposition — and whether a government can survive without a clear majority.",
+   "exam": "To what extent should elected politicians be bound by their party's position, rather than acting on their own judgment?",
+   "hook": {
+    "low": "Should a politician follow their party or their own opinion?",
+    "high": "When, if ever, is it right for an elected politician to break with their own party leader?"
+   },
+   "text": {
+    "a2": "Gadi Eisenkot is trying to form a new government in Israel. He wants to replace Benjamin Netanyahu, who has led the country for many years. But another politician, Naftali Bennett, said he would not support Eisenkot's plan.\n\nBennett did not want Arab parties to help his government survive. After Bennett said this, all six members of his parliamentary group left him. They said they would talk to Eisenkot on their own. Now Eisenkot has a better chance of winning a vote in parliament and becoming the next leader.",
+    "b1": "After Israel's election on 27 October, former military chief Gadi Eisenkot was given the task of forming a new government. His goal is to end Benjamin Netanyahu's long time in power. He has been trying to build a broad coalition, but the process has been difficult.\n\nNaftali Bennett, a right-wing politician, refused to back any government that depended on support from the Joint List, an Arab-led alliance. After Bennett announced this, all six members of his parliamentary group walked away from him. They said they would continue talks with Eisenkot independently. This leaves Eisenkot closer to winning a confidence vote in parliament, though the shape of the final government is still not settled.",
+    "b2": "Following Israel's inconclusive election on 27 October, President Isaac Herzog tasked former military chief Gadi Eisenkot with forming a government. Eisenkot leads a bloc of 48 seats in the 120-seat parliament and has been working to build a coalition wide enough to defeat Netanyahu's bloc of 46.\n\nThe process hit a serious obstacle when Naftali Bennett declared he would not support any government reliant on outside backing from the Joint List, an Arab-led alliance holding 11 seats. Bennett's refusal was seen by critics as a deliberate attempt to block Eisenkot's path. The response was swift: all six of his parliamentary allies abandoned him and announced they would negotiate with Eisenkot directly. Israeli markets reacted positively to the news, with the Tel Aviv 35 index rising more than two percent. Eisenkot's deadline to form a government falls on Sunday, after which he may receive a two-week extension.",
+    "c1": "Israel's post-election politics took a sharp turn on Thursday when all six members of Naftali Bennett's parliamentary group broke with their leader and entered independent talks with coalition-builder Gadi Eisenkot. The defections leave Bennett isolated and significantly improve Eisenkot's prospects of ending Benjamin Netanyahu's tenure through a parliamentary confidence vote.\n\nThe immediate cause was Bennett's categorical refusal to support a government that relied, even indirectly, on the Joint List — the Arab-led alliance that surged to a record 11 seats in the October election, partly on the back of deep anger over Netanyahu's conduct of the war in Gaza and the expansion of settlements in the West Bank. Critics accused Bennett of trying to torpedo a viable alternative government rather than accept Arab parties as a legitimate part of Israeli political life. His former allies stated publicly that they remained \"committed to change,\" echoing the mandate on which they were elected. Eisenkot, who has called for \"patience and composure\" throughout, now controls a potential path to a majority if Arab parties abstain rather than vote against him. His initial mandate expires Sunday. The episode raises a harder question that runs beneath the parliamentary arithmetic: whether Arab citizens' political representatives can ever be accepted as normal partners in an Israeli government."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "defect",
+      "pos": "verb",
+      "def": "to leave a group and join the other side",
+      "ex": "Three MPs defected from the ruling party last week.",
+      "forms": [
+       "defect",
+       "defected"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government made up of two or more parties working together",
+      "ex": "The two parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "The new law was voted on in parliament.",
+      "forms": [
+       "parliament",
+       "parliamentary"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of a total number",
+      "ex": "They needed a majority to win the vote.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "alliance",
+      "pos": "noun",
+      "def": "an agreement between groups to work together",
+      "ex": "The two parties formed an alliance before the election.",
+      "forms": [
+       "alliance"
+      ]
+     },
+     {
+      "w": "deadline",
+      "pos": "noun",
+      "def": "a date by which something must be done",
+      "ex": "The deadline for forming a government is Sunday.",
+      "forms": [
+       "deadline"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "inconclusive",
+      "pos": "adjective",
+      "def": "not producing a clear result or winner",
+      "ex": "The vote was inconclusive, so talks continued for weeks.",
+      "forms": [
+       "inconclusive"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period of time someone holds an important position",
+      "ex": "His long tenure as prime minister was finally ending.",
+      "forms": [
+       "tenure"
+      ]
+     },
+     {
+      "w": "reliant",
+      "pos": "adjective",
+      "def": "depending on something or someone for support",
+      "ex": "The government was reliant on a small party to survive votes.",
+      "forms": [
+       "reliant"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of parties or countries that act together",
+      "ex": "The left-wing bloc won enough seats to form a government.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "abstain",
+      "pos": "verb",
+      "def": "to deliberately not vote for or against something",
+      "ex": "Several MPs chose to abstain rather than vote against the bill.",
+      "forms": [
+       "abstaining"
+      ]
+     },
+     {
+      "w": "mandate",
+      "pos": "noun",
+      "def": "the authority given to a person or group to do a specific job",
+      "ex": "The president gave him a mandate to form a new government.",
+      "forms": [
+       "mandate",
+       "mandates"
+      ]
+     },
+     {
+      "w": "torpedo",
+      "pos": "verb",
+      "def": "to deliberately destroy or ruin a plan",
+      "ex": "She accused him of trying to torpedo the peace talks.",
+      "forms": [
+       "torpedo"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who left Naftali Bennett's party, and why did they leave?",
+     "In your country, can politicians change parties after an election? Is this common?",
+     "Do you think politicians should be allowed to leave their party and vote differently? Why or why not?"
+    ],
+    "high": [
+     "What does Bennett's refusal to accept Arab party support tell us about attitudes toward Arab citizens in Israeli politics?",
+     "Have you ever seen a politician in your country break with their own party? What happened?",
+     "Is it ever acceptable for a government to hold power by relying on parties that formally oppose it?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
+     "date": "2026-12-03"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Gadi Eisenkot moves closer to forming Israeli coalition after 6 lawmakers from Naftali Bennett's party revolt",
+     "url": "https://www.hindustantimes.com/world-news/gadi-eisenkot-moves-closer-to-forming-israeli-coalition-after-6-lawmakers-from-naftali-bennetts-party-revolt-101796291014964.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you follow the news about politics in your country?",
+     "Have you ever changed your mind about something important after hearing a different point of view?",
+     "Do you think it is important for young people to learn about how governments work?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know had to make a difficult decision about loyalty or changing sides",
+     "points": [
+      "What the situation was and what choice had to be made",
+      "When this happened and how long you thought about it",
+      "Who was involved and how they felt about the decision"
+     ],
+     "explain": "and explain whether you think the right decision was made in the end"
+    },
+    "p3": [
+     "Why do you think some people find it hard to trust politicians?",
+     "Should politicians be free to change which party or group they support, or should they always stay loyal to the one they were elected with?",
+     "When a government cannot get a majority, what problems can this cause for ordinary people?",
+     "Some people argue that coalition governments are always weak. Do you agree, or can working together across parties sometimes lead to better decisions?"
+    ]
+   }
+  },
+  {
+   "id": "nepal-flood-deaths",
+   "order": 23,
+   "place": "Kathmandu, Nepal",
+   "country": "Nepal",
+   "region": "southasia",
+   "lat": 27.7172,
+   "lon": 85.324,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Nepal counts nearly 4,000 more flood dead",
+    "high": "Nepal declares thousands missing since August presumed dead"
+   },
+   "teaser": {
+    "low": "Nepal says nearly 4,000 people who went missing in the August floods are now confirmed dead.",
+    "high": "A legal declaration of death ends four months of limbo for families, but some relatives say they were not consulted."
+   },
+   "why": "Governments sometimes declare the missing dead to help families move on legally and financially — but some families feel it closes the search too soon.",
+   "exam": "To what extent should governments balance the practical needs of bereaved families against the wishes of relatives who still believe their loved ones may be found?",
+   "hook": {
+    "low": "Should a government decide when a missing person is dead?",
+    "high": "At what point, if ever, is it right for a government to declare a missing person legally dead against their family's wishes?"
+   },
+   "text": {
+    "a2": "In August, huge floods killed many people in Nepal near the border with China. A collapse of rock and ice on a mountain caused a wall of water and mud to destroy homes, bridges, and roads. More than 5,000 people died.\n\nFor months, families could not get death certificates because the law said a person must be missing for 12 years before they could be declared dead. Nepal changed this law. Now, nearly 4,000 missing people have been officially declared dead. This means their families can get documents and financial help from the government.",
+    "b1": "In August, a collapse of rock and glacier ice near a mountain on the Nepal-China border sent a massive wave of mud and water into the communities below. Over 5,000 people died, making it one of Nepal's deadliest disasters in recent memory.\n\nFor months after the floods, families struggled to get death certificates because Nepali law previously required a person to be missing for 12 years before they could be declared dead. The government changed this rule, cutting the waiting period to six weeks. Nepal's disaster authority has now officially declared nearly 4,000 missing people dead. This includes 623 foreign nationals from 19 countries. Families can now access government support and begin settling legal matters such as property and inheritance.",
+    "b2": "On August 26, a collapse of rock and glacier ice near Langtang Lirung in the Himalayas sent a torrent of mud and water through communities on both sides of the Nepal-China border. The death toll in Nepal has now reached 5,366, placing this among the country's worst natural disasters since the 2015 earthquake. China reported a further 43 dead and 519 still missing.\n\nFor months, families found themselves in legal limbo. Under the old law, a missing person could not be declared dead for 12 years, blocking access to death certificates, inheritance, and government payments. Nepal cut this period to six weeks and has now officially declared 3,915 missing people dead, including 623 foreigners from 19 countries. Not all families welcomed the news. One relative of an Australian family caught in the floods told the ABC he was disappointed that authorities had declared people dead without, in his view, completing a proper search. Rebuilding the country is estimated to cost around five billion US dollars — roughly one tenth of Nepal's entire economy.",
+    "c1": "On August 26, the collapse of a rock wall and glacier ice near Langtang Lirung in the Himalayas sent a catastrophic wave of mud and water through communities straddling the Nepal-China border. Nepal's total death toll has now reached 5,366, with a further 43 confirmed dead and 519 still missing on the Chinese side. The scale makes this Nepal's deadliest natural disaster in over a decade. Scientists point to accelerating glacial melt driven by climate change as a factor compounding the already volatile environment of the high Himalayas.\n\nThe legal dimension of the disaster proved almost as fraught as the physical one. Under previous Nepali law, a missing person could not be formally declared dead for 12 years, leaving families unable to claim death certificates, transfer property, settle inheritances, or access bereavement payments. Nepal slashed that waiting period to six weeks and has now declared 3,915 missing people dead following verification with families, local authorities, and diplomatic missions. For many, the declaration brings practical relief. For others, it feels premature. A relative of one Australian family told the ABC he had received no official communication and felt authorities had simply \"counted days\" rather than conducted a thorough search. Reconstruction is estimated at close to five billion US dollars — approaching a tenth of Nepal's GDP — and the government is pushing for grants rather than further loans, an argument its prime minister brought directly to the UN General Assembly in September."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "flood",
+      "pos": "noun",
+      "def": "a large amount of water that covers land that is normally dry",
+      "ex": "The flood destroyed hundreds of homes in the valley.",
+      "forms": [
+       "flood",
+       "floods"
+      ]
+     },
+     {
+      "w": "glacier",
+      "pos": "noun",
+      "def": "a large, slow-moving mass of ice on a mountain",
+      "ex": "A glacier on the mountain began to melt rapidly.",
+      "forms": [
+       "glacier"
+      ]
+     },
+     {
+      "w": "collapse",
+      "pos": "noun",
+      "def": "a sudden fall or breaking apart of something",
+      "ex": "The collapse of the bridge trapped several cars.",
+      "forms": [
+       "collapse"
+      ]
+     },
+     {
+      "w": "certificate",
+      "pos": "noun",
+      "def": "an official document that proves something is true",
+      "ex": "She needed a certificate to prove she owned the land.",
+      "forms": [
+       "certificate",
+       "certificates"
+      ]
+     },
+     {
+      "w": "declare",
+      "pos": "verb",
+      "def": "to say something officially and in public",
+      "ex": "The government declared a state of emergency.",
+      "forms": [
+       "declared"
+      ]
+     },
+     {
+      "w": "missing",
+      "pos": "adjective",
+      "def": "not found and not known to be alive or dead",
+      "ex": "Rescue teams searched for the missing hikers.",
+      "forms": [
+       "missing"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "torrent",
+      "pos": "noun",
+      "def": "a fast and violent flow of water",
+      "ex": "A torrent of floodwater swept through the town overnight.",
+      "forms": [
+       "torrent"
+      ]
+     },
+     {
+      "w": "limbo",
+      "pos": "noun",
+      "def": "a situation where nothing can move forward because things are unresolved",
+      "ex": "Families were left in limbo while the investigation continued.",
+      "forms": [
+       "limbo"
+      ]
+     },
+     {
+      "w": "inheritance",
+      "pos": "noun",
+      "def": "money or property received from someone after they die",
+      "ex": "A death certificate is usually needed to claim an inheritance.",
+      "forms": [
+       "inheritance",
+       "inheritances"
+      ]
+     },
+     {
+      "w": "verify",
+      "pos": "verb",
+      "def": "to check that something is true or correct",
+      "ex": "Officials had to verify each missing person's details before acting.",
+      "forms": [
+       "verification"
+      ]
+     },
+     {
+      "w": "volatile",
+      "pos": "adjective",
+      "def": "likely to change suddenly or dangerously",
+      "ex": "The region's volatile geology makes earthquakes common.",
+      "forms": [
+       "volatile"
+      ]
+     },
+     {
+      "w": "fraught",
+      "pos": "adjective",
+      "def": "full of difficulty, worry, or tension",
+      "ex": "The legal process was fraught with delays.",
+      "forms": [
+       "fraught"
+      ]
+     },
+     {
+      "w": "GDP",
+      "pos": "noun",
+      "def": "the total value of everything a country produces in a year",
+      "ex": "Reconstruction costs were close to a tenth of Nepal's GDP.",
+      "forms": [
+       "GDP"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people are now confirmed dead from the August floods in Nepal?",
+     "Does your government have a law about when a missing person can be declared dead? Do you know how long the waiting period is?",
+     "Do you think six weeks is long enough to wait before declaring a missing person dead? Why or why not?"
+    ],
+    "high": [
+     "Why did some families feel disappointed by Nepal's decision to declare the missing dead, even though it gave others access to financial help?",
+     "Have you or anyone you know ever had to deal with a complicated legal process after a family member died or disappeared? What was it like?",
+     "Nepal's prime minister argued at the UN that his country needs grants, not loans, to rebuild. Do you think wealthy countries have a responsibility to give grants rather than loans to disaster-hit nations? Why?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Nepal confirms thousands more deaths from August floods",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-03"
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "headline": "Nepal declares dead 'thousands' missing since August floods",
+     "url": "https://www.abc.net.au/news/2026-12-03/nepal-declares-dead-thousands-missing-since-august-floods/107459216",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Have you ever experienced a storm, flood, or other extreme weather event?",
+     "Do you think people in your country are well prepared for natural disasters?",
+     "How do you usually find out about serious news events happening in other countries?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or your family had to deal with an unexpected and difficult situation",
+     "points": [
+      "What happened and why it was difficult",
+      "When it happened and how long the difficult period lasted",
+      "Who helped you or your family get through it"
+     ],
+     "explain": "and explain how the experience changed the way you think about being prepared for hard times"
+    },
+    "p3": [
+     "Why do you think some parts of the world suffer more from natural disasters than others?",
+     "How can governments best support families who have lost someone and are waiting for news?",
+     "Do wealthier countries have a responsibility to help poorer countries recover from natural disasters? Why or why not?",
+     "Some argue that climate change is making floods and landslides more likely. To what extent do you think governments are doing enough to address this?"
+    ]
+   }
+  },
+  {
+   "id": "bangladesh-conversion-pressure",
+   "order": 24,
+   "place": "Dhaka, Bangladesh",
+   "country": "Bangladesh",
+   "region": "southasia",
+   "lat": 23.8103,
+   "lon": 90.4125,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Bangladesh MP sorry after pushing Hindu man to change religion",
+    "high": "Bangladeshi lawmaker apologises after threatening Hindu man over conversion"
+   },
+   "teaser": {
+    "low": "A Muslim politician said he fed a Hindu man beef and filmed it to force him to become a Muslim.",
+    "high": "An MP's recorded threats to expose a Hindu man unless he converted have drawn calls for his removal from parliament."
+   },
+   "why": "Whether an apology is enough when a lawmaker uses threats and food taboos to pressure someone over their religion.",
+   "exam": "To what extent should elected officials be held to a higher standard than ordinary citizens when it comes to religious tolerance?",
+   "hook": {
+    "low": "Should a politician lose their job for saying something offensive?",
+    "high": "When a public official uses their position to pressure someone over religion, is an apology ever a sufficient response?"
+   },
+   "text": {
+    "a2": "A politician in Bangladesh is in trouble. His name is Amir Hamza and he is a member of parliament for the Jamaat-e-Islami party. At a large public event in November, he said he was trying to make a Hindu man become a Muslim. He said he fed the man beef — which Hindus do not eat — and filmed it. He then said he would put the video online if the man did not convert.\n\nAfter a video of his speech went viral, many people were very angry. Political parties and minority rights groups said he should leave parliament. Hamza said sorry and claimed he had made the story bigger than it really was. Many organisations did not accept this and still want action taken against him.",
+    "b1": "Amir Hamza, a member of parliament for the Jamaat-e-Islami party in Bangladesh, has apologised after a video of his speech at a religious gathering spread widely online. At the event, held on 27 November in Rajshahi district, he described trying to persuade a Hindu man to convert to Islam. He said he had fed the man beef on two occasions and had the meals recorded. He then claimed he threatened to post the footage online if the man did not follow through on what Hamza said was a promise to convert after his mother's death.\n\nThe video caused a strong public reaction. Political parties and minority rights groups called for Hamza to resign and be removed from parliament. The Bangladesh Hindu Buddhist Christian Unity Council accused him of using intimidation to push someone to abandon their faith. Hamza apologised and said he had exaggerated the story, but many groups were not satisfied and continued to demand consequences.",
+    "b2": "On 27 November, Jamaat-e-Islami MP Amir Hamza addressed a religious gathering of around ten thousand people in Rajshahi district, Bangladesh. In his speech, he described how he had been trying to convince a Hindu man to convert to Islam. He said he had fed the man beef — a food that practising Hindus avoid — on two occasions and had the meals filmed. He then claimed he had warned the man that he would upload the footage to social media if he did not keep what Hamza described as a promise to convert after his mother died.\n\nA recording of the speech circulated online and drew immediate condemnation. Minority rights organisations, including the Bangladesh Hindu Buddhist Christian Unity Council, accused Hamza of promoting religious hatred and using coercion against an individual over their personal beliefs. Several political parties also called for his resignation and removal from parliament. Hamza subsequently apologised, saying he had exaggerated while retelling a private conversation. Critics argued that an apology was not an adequate response to what they described as deliberate intimidation by an elected official.",
+    "c1": "On 27 November, Jamaat-e-Islami MP Amir Hamza addressed a religious gathering of around ten thousand people at a madrasa in Rajshahi district. In his speech, he described a sustained effort to persuade a Hindu man — whom he addressed with the familiar term \"dada\" — to convert to Islam. He claimed he had fed the man beef on two occasions, knowing it violates Hindu religious practice, and had arranged for the meals to be filmed. He said he then used that footage as leverage, threatening to post it online if the man did not follow through on what Hamza described as a promise to convert after his mother's death.\n\nThe speech was recorded and spread rapidly on social media, triggering calls for his resignation from political parties across the spectrum and from minority rights groups. The Bangladesh Hindu Buddhist Christian Unity Council accused him of actively promoting religious hatred through threats and manipulation rather than persuasion. Hamza apologised and claimed he had embellished a private exchange, but his explanation satisfied few. The case sits at the intersection of several sensitive questions: the treatment of religious minorities in Bangladesh, the accountability of elected officials, and whether using social pressure and the threat of public exposure to coerce a religious decision crosses a line that an apology alone cannot undo."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "convert",
+      "pos": "verb",
+      "def": "to change from one religion to another",
+      "ex": "She did not want to convert to a different religion.",
+      "forms": [
+       "convert",
+       "converting"
+      ]
+     },
+     {
+      "w": "politician",
+      "pos": "noun",
+      "def": "a person who is elected to work in government",
+      "ex": "The politician gave a long speech at the event.",
+      "forms": [
+       "politician"
+      ]
+     },
+     {
+      "w": "force",
+      "pos": "verb",
+      "def": "to make someone do something they do not want to do",
+      "ex": "He tried to force her to sign the document.",
+      "forms": [
+       "forced"
+      ]
+     },
+     {
+      "w": "apology",
+      "pos": "noun",
+      "def": "words you say when you admit you have done something wrong",
+      "ex": "He gave a public apology after the video was shared.",
+      "forms": [
+       "apology",
+       "sorry"
+      ]
+     },
+     {
+      "w": "resign",
+      "pos": "verb",
+      "def": "to leave a job, especially an important one",
+      "ex": "Many people said the minister should resign immediately.",
+      "forms": [
+       "resign",
+       "resignation"
+      ]
+     },
+     {
+      "w": "minority",
+      "pos": "noun",
+      "def": "a group that is smaller than the main group in a country or society",
+      "ex": "Religious minorities in the country face many difficulties.",
+      "forms": [
+       "minority",
+       "minorities"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "coercion",
+      "pos": "noun",
+      "def": "making someone do something by using threats or force",
+      "ex": "The court found evidence of coercion in the case.",
+      "forms": [
+       "coercion",
+       "coerce"
+      ]
+     },
+     {
+      "w": "condemnation",
+      "pos": "noun",
+      "def": "very strong public criticism of something",
+      "ex": "The speech drew immediate condemnation from rights groups.",
+      "forms": [
+       "condemnation",
+       "condemned"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power or influence used to make someone do what you want",
+      "ex": "He used the footage as leverage to get what he wanted.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the fact that someone must answer for their actions and decisions",
+      "ex": "There are serious questions about accountability in this case.",
+      "forms": [
+       "accountability",
+       "accountable"
+      ]
+     },
+     {
+      "w": "manipulation",
+      "pos": "noun",
+      "def": "controlling someone in a clever and unfair way",
+      "ex": "Critics described his behaviour as manipulation of a vulnerable individual.",
+      "forms": [
+       "manipulation",
+       "manipulate"
+      ]
+     },
+     {
+      "w": "embellish",
+      "pos": "verb",
+      "def": "to add details to a story that are not entirely true",
+      "ex": "He admitted he had embellished the account of the conversation.",
+      "forms": [
+       "embellish",
+       "embellished"
+      ]
+     },
+     {
+      "w": "intimidation",
+      "pos": "noun",
+      "def": "behaviour that is meant to frighten or threaten someone into doing something",
+      "ex": "The organisation accused him of using intimidation against a private citizen.",
+      "forms": [
+       "intimidation",
+       "intimidate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Hamza say he would do with the video he had recorded?",
+     "Is it common in your country for politicians to face public pressure after saying something offensive?",
+     "Do you think Hamza's apology was enough? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that the gathering had around ten thousand people suggest about the potential impact of Hamza's remarks?",
+     "Has a public figure in your country ever faced calls to resign over something they said? What happened?",
+     "Should the law treat religious coercion by an elected official differently from the same behaviour by a private citizen?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Daijiworld",
+     "headline": "Bangladesh MP faces backlash over alleged pressure on Hindu man to convert",
+     "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1336949",
+     "date": "2026-12-03"
+    },
+    {
+     "outlet": "Rediff",
+     "headline": "Bangladesh MP pressurises Hindu man to convert to Islam",
+     "url": "https://m.rediff.com/news/commentary/2026/dec/03/bangladesh-mp-pressurises-hindu-man-to-convert-to-islam/0a5656b377934b4b53ddddd94385f0c2",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are there many different cultures or backgrounds represented in the town or city where you live?",
+     "Have you ever had to stand up for something you believed in, even when it was uncomfortable?",
+     "Do you think public figures like politicians should be held to a higher standard of behaviour than ordinary people?"
+    ],
+    "p2": {
+     "task": "Describe a time when you witnessed or heard about someone being treated unfairly because of who they are or what they believe",
+     "points": [
+      "What happened and why it seemed unfair",
+      "When and where this took place",
+      "Who was affected and how they responded"
+     ],
+     "explain": "and explain what you think should have been done differently"
+    },
+    "p3": [
+     "Why is it important for a country's laws to protect people from being pressured over their personal beliefs?",
+     "Do you think a public apology is usually enough when a person in authority has done something seriously wrong?",
+     "How can societies with many different religions and cultures build trust between communities?",
+     "Some people argue that protecting minority groups is the real test of how democratic a country is. Do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "netflix-michelangelo-fine",
+   "order": 25,
+   "place": "Florence, Italy",
+   "country": "Italy",
+   "region": "northam",
+   "lat": 43.7767,
+   "lon": 11.2588,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "1 Dec",
+   "title": {
+    "low": "Netflix fined for joking about Michelangelo's David",
+    "high": "Italian court orders Netflix to pay €420,000 over David statue jibe"
+   },
+   "teaser": {
+    "low": "A joke in a film cost Netflix nearly half a million euros.",
+    "high": "A 25-second car-chase scene has become a landmark test of Italy's cultural heritage laws."
+   },
+   "why": "Whether a country should be able to fine a foreign company for making a joke about a piece of art.",
+   "exam": "To what extent should governments have the power to protect national cultural symbols from criticism or satire in foreign media?",
+   "hook": {
+    "low": "Should a joke about a famous statue be against the law?",
+    "high": "Where should the law draw the line between protecting cultural heritage and allowing free expression?"
+   },
+   "text": {
+    "a2": "Netflix has been fined €420,000 by a court in Florence, Italy. The fine is because a scene in the 2019 action film 6 Underground made a joke about the penis of the famous statue David, made by Michelangelo.\n\nIn the scene, two characters in a car chase stop in front of the statue. One character asks if David is \"the one with the really small...\" and the camera points at the statue's body. Italian law says that reproductions of state-owned art cannot damage its \"artistic value and dignity.\" Netflix plans to appeal the decision.",
+    "b1": "A court in Florence has ordered Netflix to pay €420,000 after a scene in the 2019 Michael Bay film 6 Underground made a joke about the genitals of Michelangelo's statue David. The original fine was €1.2 million, but an appeal court reduced it.\n\nThe scene lasts around 25 seconds. During a car chase, the characters stop in front of the statue in Florence's Galleria dell'Accademia. One character asks if David is \"the one with the really small...\" while the camera films the statue from below. Italian law protects state-owned cultural assets from reproductions that damage their dignity. The production companies also failed to get permission to film the statue. Netflix and both production companies say they have a right to use satire and plan to appeal. The scene has since been removed from Italian Netflix.",
+    "b2": "A Florence appeal court has ordered Netflix and two production companies to pay €420,000 after a scene in the 2019 Michael Bay action film 6 Underground made a joke about the genitals of Michelangelo's Renaissance statue David. The court reduced the original penalty of €1.2 million, but upheld the original 2024 ruling.\n\nThe scene in question lasts about 25 seconds. During a car chase that ends inside Florence's Galleria dell'Accademia, one character looks up at the statue and asks if David is \"the one with the really small...\" while the camera films from a low angle directed at the statue's body. Italian law requires permission to reproduce images of state-owned cultural assets and also states that such reproductions cannot damage the asset's \"artistic value and dignity.\" The court found the scene broke both rules. Netflix and the production companies argue they were exercising a right to satire and plan to appeal. The scene has been removed from Italian Netflix, with instructions to remove it in other countries too.",
+    "c1": "A Florence appeal court has ordered Netflix and two production companies, Panorama Films and Eagle Pictures, to pay €420,000 after a scene in Michael Bay's 2019 action film 6 Underground made a joke about the genitals of Michelangelo's statue David. The court upheld a 2024 ruling but reduced the original penalty from €1.2 million, citing a law that governs the reproduction of state-owned cultural assets.\n\nThe case turns on two distinct legal points. First, the production companies did not obtain the required authorisation to film the statue at Florence's Galleria dell'Accademia. Second, and more contentiously, Italian law holds that reproductions of such assets \"cannot conflict with the asset's artistic value and dignity.\" The 25-second scene, in which a character looks up and questions the statue's proportions while a low-angle camera lingers on its body, was found to violate both. Netflix and the other companies intend to appeal on the grounds of a right to satire. The case raises a genuine tension: Italy has a strong legal interest in defending its cultural patrimony from commercial exploitation, but critics argue that criminalising a crude joke in a Hollywood comedy sets a troubling precedent for artistic freedom. The statue itself is no stranger to controversy over its anatomy, having provoked public debate from the moment it was unveiled in the sixteenth century."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "fine",
+      "pos": "noun",
+      "def": "money you must pay as a punishment",
+      "ex": "The company received a large fine for breaking the law.",
+      "forms": [
+       "fine",
+       "fined"
+      ]
+     },
+     {
+      "w": "statue",
+      "pos": "noun",
+      "def": "a large figure of a person or animal made from stone or metal",
+      "ex": "There is a famous statue in the centre of the city.",
+      "forms": [
+       "statue"
+      ]
+     },
+     {
+      "w": "scene",
+      "pos": "noun",
+      "def": "a short part of a film or play",
+      "ex": "The most famous scene in the film lasts only one minute.",
+      "forms": [
+       "scene"
+      ]
+     },
+     {
+      "w": "court",
+      "pos": "noun",
+      "def": "a place where a judge decides if someone has broken the law",
+      "ex": "The court ordered the company to pay €420,000.",
+      "forms": [
+       "court"
+      ]
+     },
+     {
+      "w": "dignity",
+      "pos": "noun",
+      "def": "the quality of being worthy of respect",
+      "ex": "The law protects the dignity of important works of art.",
+      "forms": [
+       "dignity"
+      ]
+     },
+     {
+      "w": "appeal",
+      "pos": "verb",
+      "def": "to ask a higher court to change a legal decision",
+      "ex": "The company said it would appeal the decision.",
+      "forms": [
+       "appeal",
+       "plans to appeal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "satire",
+      "pos": "noun",
+      "def": "using humour or exaggeration to criticise something",
+      "ex": "The film-makers argued that the scene was protected as satire.",
+      "forms": [
+       "satire"
+      ]
+     },
+     {
+      "w": "authorisation",
+      "pos": "noun",
+      "def": "official permission to do something",
+      "ex": "The companies did not have authorisation to film inside the gallery.",
+      "forms": [
+       "authorisation"
+      ]
+     },
+     {
+      "w": "reproduction",
+      "pos": "noun",
+      "def": "a copy of something, or the act of representing it in another medium",
+      "ex": "Italian law controls the reproduction of state-owned artworks.",
+      "forms": [
+       "reproductions"
+      ]
+     },
+     {
+      "w": "patrimony",
+      "pos": "noun",
+      "def": "the cultural or historical inheritance of a country or group",
+      "ex": "The government argued it was defending Italy's artistic patrimony.",
+      "forms": [
+       "patrimony"
+      ]
+     },
+     {
+      "w": "contentious",
+      "pos": "adjective",
+      "def": "likely to cause disagreement or argument",
+      "ex": "The second part of the ruling was the more contentious of the two.",
+      "forms": [
+       "contently"
+      ]
+     },
+     {
+      "w": "precedent",
+      "pos": "noun",
+      "def": "an earlier decision or action that guides future ones",
+      "ex": "A ruling like this could set a troubling precedent for comedy writers.",
+      "forms": [
+       "precedent"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a punishment, especially a financial one, given by a court",
+      "ex": "The appeal court reduced the original penalty by more than half.",
+      "forms": [
+       "penalty"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How much did the Florence court order Netflix to pay?",
+     "Is there a law in your country that protects famous cultural monuments or artworks?",
+     "Do you think a court should be able to fine a film company for making a joke about a famous statue?"
+    ],
+    "high": [
+     "What does the fact that the camera was deliberately angled from below suggest about how the court judged the film-makers' intentions?",
+     "Has your country ever used the law to defend a national symbol or cultural site from foreign criticism? How did people react?",
+     "Do you think there is a meaningful legal difference between satire that criticises a cultural institution and a joke that simply mocks a physical feature of an artwork?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Netflix just got fined for saying Michelangelo’s David has a tiny penis. Personally, I think it’s an absolute beast",
+     "url": "https://www.theguardian.com/film/2026/dec/01/netflix-penis-michelangelo-david-michael-bay",
+     "date": "2026-12-01"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "No laughing matter: Italian court fines Netflix over penis jibe about Michelangelo's David",
+     "url": "https://www.euronews.com/2026/12/01/no-laughing-matter-italian-court-fines-netflix-over-penis-jibe-about-michelangelos-david",
+     "date": "2026-12-01"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy visiting museums or galleries, or do you prefer to see art and culture online?",
+     "Have you ever seen a film or TV show that was set in a city or country you have visited or would like to visit?",
+     "Do you think humour is a good way to get people interested in art and history?"
+    ],
+    "p2": {
+     "task": "Describe a famous work of art, a building, or a cultural landmark that made a strong impression on you",
+     "points": [
+      "What it was and where you saw it",
+      "When you visited or first came across it",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain why it stayed in your memory"
+    },
+    "p3": [
+     "Why do you think some countries feel very strongly about protecting their cultural heritage?",
+     "Should companies from other countries have to follow local cultural rules when they make films or shows in that country?",
+     "Do you think there is a clear line between a harmless joke about a famous artwork and something that goes too far? How would you decide where that line is?",
+     "Some argue that art and cultural heritage belong to all of humanity, not just the country where they were created. What are the advantages and disadvantages of that idea?"
+    ]
+   }
+  },
+  {
+   "id": "brazil-amazon-guardians",
+   "order": 26,
+   "place": "Manaus, Brazil",
+   "country": "Brazil",
+   "region": "latam",
+   "lat": -3.119,
+   "lon": -60.0217,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Indigenous people risk their lives to protect the Amazon",
+    "high": "Amazon guardians hold the line against illegal destruction"
+   },
+   "teaser": {
+    "low": "A group of forest guardians patrol their land even though it can get them killed.",
+    "high": "For the Guajajara people, defending the Amazon is not a choice — it is survival."
+   },
+   "why": "Whether the world has a responsibility to protect people who risk their lives defending forests that benefit everyone.",
+   "exam": "To what extent should governments and international bodies take on the burden of protecting indigenous land defenders?",
+   "hook": {
+    "low": "Would you risk your life to protect your home?",
+    "high": "At what point does protecting the environment become a personal responsibility rather than a government one?"
+   },
+   "text": {
+    "a2": "In Brazil's Amazon rainforest, a group of Indigenous people called the Guardians of the Forest patrol their land every day. They are protecting it from illegal loggers and ranchers who want to take the land. It is very dangerous work. At least six guardians have already been killed.\n\nThe guardians are from the Guajajara people. They live in a territory called Arariboia. They are protecting not only their own community but also another group, the Awa people, who live deep in the forest. For the guardians, stopping is not possible. The forest is their home, their history, and their future.",
+    "b1": "Deep in the Brazilian Amazon, a group of Indigenous people called the Guardians of the Forest patrol their land to protect it from illegal loggers, land grabbers, and cattle ranchers. These outsiders are moving closer to the Arariboia Indigenous Territory, where the Guajajara people have lived for generations. The work is extremely dangerous. At least six guardians have been killed, and every patrol could bring a violent response.\n\nOne guardian, Olimpio Guajajara, patrols alongside his family. They are defending not just their land but also their culture and a more isolated group, the Awa people. For the Guajajara, giving up is not an option. They also argue that their fight matters to the whole world. The Amazon rainforest plays a central role in slowing climate change, and without people willing to protect it, much of it could be lost.",
+    "b2": "In the Arariboia Indigenous Territory of Brazil's Amazon, a group known as the Guardians of the Forest put their lives at risk every time they go on patrol. Illegal loggers, land grabbers, and cattle ranchers are pushing deeper into their land, and the guardians — led in part by Olimpio Guajajara and his family — are the main force standing against them. At least six members of the group have been killed. Each patrol risks a deadly reprisal, yet they continue.\n\nThe guardians say they are protecting several things at once: their community, their culture, their ancestral land, and the Awa, a more isolated Indigenous group living nearby. They argue that quitting would mean losing everything. Beyond their own territory, the broader argument is that the Amazon is critical to the global fight against climate change. The forest's survival, they say, depends on people who are prepared to guard it regardless of the personal cost — people who receive very little outside protection in return.",
+    "c1": "In Brazil's Arariboia Indigenous Territory, the Guardians of the Forest occupy a position that few others would accept. Facing illegal loggers, land grabbers, and cattle ranchers who continue to push further into the Amazon, Olimpio Guajajara and his family lead patrols that carry a real risk of death. At least six guardians have been killed, and violent reprisals remain a constant threat. The Brazilian state offers limited protection, leaving these communities to defend themselves with almost no institutional support.\n\nWhat makes the situation more complicated is the scale of what is at stake. The guardians are not only protecting their own ancestral land and the Awa — a more isolated Indigenous group living within the territory — they are also, in effect, maintaining one of the planet's most important carbon stores. The Amazon is widely regarded as essential to any serious effort to limit global warming, yet the people on the front line of its defence pay the highest price. This raises a question that is difficult to avoid: if the world benefits from the Amazon's survival, who bears the responsibility for protecting those who are dying to keep it intact?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "guardian",
+      "pos": "noun",
+      "def": "someone who protects a person or place",
+      "ex": "The guardians walk through the forest every night to keep it safe.",
+      "forms": [
+       "guardians",
+       "guardian"
+      ]
+     },
+     {
+      "w": "patrol",
+      "pos": "verb",
+      "def": "to walk around an area regularly to protect it",
+      "ex": "The soldiers patrol the border twice a day.",
+      "forms": [
+       "patrol",
+       "patrolling"
+      ]
+     },
+     {
+      "w": "illegal",
+      "pos": "adjective",
+      "def": "not allowed by law",
+      "ex": "It is illegal to cut down trees in that protected area.",
+      "forms": [
+       "illegal"
+      ]
+     },
+     {
+      "w": "territory",
+      "pos": "noun",
+      "def": "an area of land that belongs to or is controlled by a group",
+      "ex": "The tribe has lived in this territory for hundreds of years.",
+      "forms": [
+       "territory"
+      ]
+     },
+     {
+      "w": "rancher",
+      "pos": "noun",
+      "def": "a person who owns or works on a large farm for cattle",
+      "ex": "The rancher wanted more land to graze his animals.",
+      "forms": [
+       "ranchers"
+      ]
+     },
+     {
+      "w": "reprisal",
+      "pos": "noun",
+      "def": "a violent act done as revenge or punishment",
+      "ex": "The villagers feared a reprisal after they reported the loggers.",
+      "forms": [
+       "reprisal"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "ancestral",
+      "pos": "adjective",
+      "def": "belonging to or inherited from people who lived long before",
+      "ex": "She returned to her ancestral village for the first time in twenty years.",
+      "forms": [
+       "ancestral"
+      ]
+     },
+     {
+      "w": "land grabber",
+      "pos": "noun",
+      "def": "a person who takes land illegally or by force",
+      "ex": "Land grabbers moved onto the farm while the family was away.",
+      "forms": [
+       "land grabbers"
+      ]
+     },
+     {
+      "w": "isolated",
+      "pos": "adjective",
+      "def": "far from other people or places, with little contact",
+      "ex": "The isolated community had no road connecting it to the nearest town.",
+      "forms": [
+       "isolated"
+      ]
+     },
+     {
+      "w": "reprisal",
+      "pos": "noun",
+      "def": "a violent act carried out in revenge",
+      "ex": "Aid workers stayed away from the area after threats of reprisal.",
+      "forms": [
+       "reprisal"
+      ]
+     },
+     {
+      "w": "institutional",
+      "pos": "adjective",
+      "def": "coming from or provided by governments, laws, or official organisations",
+      "ex": "The refugees had almost no institutional support when they arrived.",
+      "forms": [
+       "institutional"
+      ]
+     },
+     {
+      "w": "carbon store",
+      "pos": "noun phrase",
+      "def": "a natural place, such as a forest, that holds large amounts of carbon and keeps it out of the atmosphere",
+      "ex": "Peatlands are one of the most effective carbon stores on Earth.",
+      "forms": [
+       "carbon store"
+      ]
+     },
+     {
+      "w": "intact",
+      "pos": "adjective",
+      "def": "not damaged or destroyed; still complete",
+      "ex": "After the flood, very few buildings remained intact.",
+      "forms": [
+       "intact"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who are the Guardians of the Forest, and what are they protecting their land from?",
+     "Are there people in your country who risk their lives to protect land or nature? What do you know about them?",
+     "Do you think the guardians are right to keep patrolling even though it is so dangerous? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest about the level of support the guardians receive from the Brazilian government?",
+     "Have you ever felt that you were protecting something important that other people did not seem to care about? What was it?",
+     "If the Amazon benefits the whole world, do wealthier countries have a duty to protect the people who are defending it? Where should that responsibility end?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Inside the Deadly Fight to Save Brazil’s Amazon | Al Jazeera Originals",
+     "url": "https://www.aljazeera.com/video/al-jazeera-originals/2026/12/3/inside-the-deadly-fight-to-save-brazils-amazon-al-jazeera-originals?traffic_source=rss",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "Do you spend much time in nature, such as parks, forests, or the countryside?",
+     "Have you noticed any changes in the environment around where you live over the years?",
+     "Do you think individuals can make a real difference when it comes to protecting the environment?"
+    ],
+    "p2": {
+     "task": "Describe a person you know of or have read about who does something brave or important to help their community or the natural world",
+     "points": [
+      "Who this person is and what they do",
+      "When you first heard or read about them",
+      "What difficulties or risks they face"
+     ],
+     "explain": "and explain why you find their work admirable"
+    },
+    "p3": [
+     "Why do you think illegal deforestation continues even when it is against the law?",
+     "Should people who live in and protect forests be given more legal rights over that land? What are the arguments for and against?",
+     "To what extent do you think people living in wealthy countries share responsibility for protecting forests in places like the Amazon?",
+     "Some argue that economic development will always come into conflict with environmental protection. Do you think it is possible to have both, or is a trade-off unavoidable?"
+    ]
+   }
+  },
+  {
+   "id": "haaland-100-goals",
+   "order": 27,
+   "place": "Manchester, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 53.4831,
+   "lon": -2.2004,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Haaland scores his 100th home goal for Manchester City",
+    "high": "Haaland's home century lifts City as Arsenal drop points at Brentford"
+   },
+   "teaser": {
+    "low": "The Norwegian striker reached a big milestone in a 2-0 win over Leeds.",
+    "high": "A landmark night for Haaland coincided with Arsenal being pegged back late to keep the title race alive."
+   },
+   "why": "Whether one player's records matter more than a team's overall form, and what makes a true leader on the pitch.",
+   "exam": "To what extent does a team's success depend on one outstanding individual rather than collective effort?",
+   "hook": {
+    "low": "Who is the best striker in the world right now?",
+    "high": "Does one exceptional player make or break a team, or is collective effort always more important?"
+   },
+   "text": {
+    "a2": "Erling Haaland scored his 100th home goal for Manchester City on Wednesday. City beat Leeds United 2-0. It was City's first win in six league games. Haaland is now second on City's all-time scoring list, behind only Sergio Aguero.\n\nArsenal are still top of the Premier League, but their lead got smaller. They were winning at Brentford, but Brentford scored in the 88th minute to make it 1-1. Arsenal's manager Mikel Arteta was very disappointed. Liverpool beat Sunderland 2-1 with a late goal, and Chelsea also won 2-1 against Crystal Palace with two stoppage-time goals.",
+    "b1": "Erling Haaland reached 100 home goals for Manchester City on Wednesday, scoring in a comfortable 2-0 Premier League win over Leeds United. It was City's first league victory in five games. With 178 goals in total for the club, Haaland now sits second on City's all-time scoring list, behind Sergio Aguero's 260.\n\nArsenal remained top of the league but could only draw 1-1 at Brentford after conceding a late equaliser in the 88th minute, cutting their lead to four points. Liverpool beat Sunderland 2-1 thanks to a stoppage-time goal from substitute Bradley Barcola. Chelsea came from behind to beat bottom club Crystal Palace 2-1 at home, with two goals in the final minutes saving them from a fourth straight league defeat.",
+    "b2": "Erling Haaland marked another personal milestone on Wednesday, scoring his 100th home goal for Manchester City in a 2-0 Premier League win over Leeds United. The victory ended a run of five league games without a win for City. Enzo Fernandez opened the scoring after a flowing move, and Haaland added a second before half-time, running onto a pass by Iliman Ndiaye to beat former City keeper James Trafford. City manager Enzo Maresca praised Haaland not only for his goals but for the leadership he shows to his teammates.\n\nThe result put pressure on Arsenal, who were held to a 1-1 draw at Brentford. Arsenal had been leading through an Eberechi Eze goal but Dango Ouattara equalised in the 88th minute, cutting Arsenal's lead at the top to four points. Manager Mikel Arteta, watching from the stands due to a touchline ban, could not hide his frustration. Elsewhere, Liverpool beat Sunderland 2-1 through a late Barcola goal, and Chelsea survived a difficult night to beat Crystal Palace 2-1 with two stoppage-time strikes.",
+    "c1": "Wednesday's Premier League action offered a stark contrast in fortunes at the top of the table. Erling Haaland's 100th home goal for Manchester City came in a controlled 2-0 victory over Leeds United, ending a five-game winless run in the league. His 178th goal overall for the club puts him second only to Sergio Aguero on City's all-time list. Manager Enzo Maresca was at pains to point out that Haaland's value extends beyond goals: his influence as a leader and reference point for teammates has become central to City's approach. Leeds improved after the break but could not trouble a City side that also kept their first clean sheet in 12 games across all competitions.\n\nFor Arsenal, the evening was far less satisfying. Having navigated back-to-back draws, a trip to an in-form Brentford side carried obvious risk. For much of the match they appeared to be managing that risk, protecting a lead given to them by Eberechi Eze. But Dango Ouattara's driven equaliser in the 88th minute, against the run of play from Arsenal's perspective though arguably deserved given Brentford's sustained pressure, reduced their advantage at the summit to four points. Arteta, banned from the touchline, admitted his side had lost two points. The title race, briefly looking one-sided, remains genuinely open."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "an important moment or achievement",
+      "ex": "Scoring 100 goals is a big milestone for any player.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "scoring list",
+      "pos": "noun phrase",
+      "def": "a record of how many goals a player has scored for a club",
+      "ex": "He is second on the scoring list.",
+      "forms": [
+       "scoring list"
+      ]
+     },
+     {
+      "w": "equaliser",
+      "pos": "noun",
+      "def": "a goal that makes the score level again",
+      "ex": "Brentford scored an equaliser in the 88th minute.",
+      "forms": [
+       "equaliser"
+      ]
+     },
+     {
+      "w": "stoppage time",
+      "pos": "noun phrase",
+      "def": "extra minutes played at the end of a half",
+      "ex": "Barcola scored in stoppage time.",
+      "forms": [
+       "stoppage time"
+      ]
+     },
+     {
+      "w": "lead",
+      "pos": "noun",
+      "def": "the number of points a team is ahead of another",
+      "ex": "Arsenal's lead at the top got smaller.",
+      "forms": [
+       "lead"
+      ]
+     },
+     {
+      "w": "clean sheet",
+      "pos": "noun phrase",
+      "def": "a game in which a team does not let the other side score",
+      "ex": "City kept their first clean sheet in 12 games.",
+      "forms": [
+       "clean sheet"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "milestone",
+      "pos": "noun",
+      "def": "a significant achievement marking a stage in progress",
+      "ex": "The 100th home goal was a remarkable milestone in his career.",
+      "forms": [
+       "milestone"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "continuing for a long time without stopping",
+      "ex": "Brentford's sustained pressure deserved a goal.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "concede",
+      "pos": "verb",
+      "def": "to allow the other team to score",
+      "ex": "Arsenal conceded a late equaliser at Brentford.",
+      "forms": [
+       "conceding"
+      ]
+     },
+     {
+      "w": "touchline ban",
+      "pos": "noun phrase",
+      "def": "a punishment that stops a manager from standing near the pitch",
+      "ex": "Arteta watched from the stands due to a touchline ban.",
+      "forms": [
+       "touchline ban"
+      ]
+     },
+     {
+      "w": "summit",
+      "pos": "noun",
+      "def": "the top position in a league or competition",
+      "ex": "Arsenal remained at the summit but their lead narrowed.",
+      "forms": [
+       "summit"
+      ]
+     },
+     {
+      "w": "winless",
+      "pos": "adjective",
+      "def": "having won no games during a particular period",
+      "ex": "City ended a five-game winless run.",
+      "forms": [
+       "winless"
+      ]
+     },
+     {
+      "w": "converge",
+      "pos": "verb",
+      "def": "to come together toward the same point",
+      "ex": "The results meant the top of the table began to converge.",
+      "forms": [
+       "converge"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many goals has Haaland scored in total for Manchester City?",
+     "Does one footballer ever become very famous in your country for breaking a scoring record?",
+     "Do you think individual records like this matter as much as winning the league title?"
+    ],
+    "high": [
+     "What does Maresca's comment about leadership suggest he values in Haaland beyond his goal-scoring?",
+     "Have you ever watched a game where a late goal completely changed how you felt about the result?",
+     "To what extent do you think Arsenal's dropped points at Brentford were a failure of tactics rather than bad luck?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Erling Haaland reaches 100 home goals as Man City cut Arsenal's lead in Premier League",
+     "url": "https://www.thenationalnews.com/sport/2026/12/03/erling-haaland-reaches-100-home-goals-as-man-city-cut-arsenals-lead-in-premier-league/",
+     "date": "2026-12-03"
+    },
+    {
+     "outlet": "Arab News",
+     "headline": "Haaland reaches 100 home goals as Manchester City return to winning ways",
+     "url": "https://www.arabnews.com/football/haaland-reaches-100-home-goals-as-manchester-city-return-to-winning-ways-3014996",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing any sports in your free time?",
+     "Did you play any team sports when you were at school?",
+     "Do you think it is more exciting to watch a sport live at a stadium or on television at home?"
+    ],
+    "p2": {
+     "task": "Describe a sporting achievement that you are proud of or that really impressed you when you witnessed it",
+     "points": [
+      "What the achievement was and what sport it involved",
+      "When it happened and where you were at the time",
+      "Who was involved, whether a person you know or a professional athlete"
+     ],
+     "explain": "and explain why this achievement meant so much to you or to others around you"
+    },
+    "p3": [
+     "Why do you think so many people around the world follow professional football or other team sports so closely?",
+     "Some people say that one brilliant individual can carry a whole team. Do you think this is a good thing for sport, or does it create too much pressure on a single player?",
+     "How important is it for professional athletes to act as role models outside of sport, for example in how they behave in public?",
+     "Professional footballers can earn enormous salaries compared to people in other jobs. Do you think this reflects the true value they bring to society, or is it a sign of something unbalanced in how we reward people?"
+    ]
+   }
+  },
+  {
+   "id": "ai-jobs-wef",
+   "order": 28,
+   "place": "Geneva, Switzerland",
+   "country": "Switzerland",
+   "region": "europe",
+   "lat": 46.2044,
+   "lon": 6.1432,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "AI will create millions of jobs — but millions will also disappear",
+    "high": "AI's net job impact close to zero, WEF report finds"
+   },
+   "teaser": {
+    "low": "A new report says the world will have more jobs by 2032, but many people will need to change what they do.",
+    "high": "Large employers expect a net gain of 89 million jobs by 2032, yet AI alone will barely move the needle."
+   },
+   "why": "Whether governments and companies should do more to help workers whose jobs are being replaced by AI.",
+   "exam": "To what extent should employers and governments be responsible for retraining workers who lose their jobs to automation?",
+   "hook": {
+    "low": "Do you worry that a machine could do your job one day?",
+    "high": "How far should governments go to protect workers whose roles are being replaced by artificial intelligence?"
+   },
+   "text": {
+    "a2": "A new report from the World Economic Forum says that big companies expect 89 million more jobs to be created than lost by 2032. That is good news for workers around the world.\n\nBut the report also says that many jobs will disappear. Cashiers will be hit hardest, with around 11 million jobs lost. AI will create about 19 million jobs and destroy about 18 million — almost the same number. The jobs expected to grow most are in farming, building, and nursing.",
+    "b1": "The World Economic Forum surveyed more than 1,500 large companies across 55 countries and published its findings this week. The companies expect 217 million jobs to be created and 128 million to disappear by 2032, leaving a net gain of 89 million.\n\nAI is the biggest single factor, but its effect on total job numbers is nearly zero — about 19 million created against 18 million lost. The largest job losses will fall on cashiers, office clerks, and administrative assistants. Meanwhile, farming, construction, and nursing are expected to grow the most. For workers in jobs that are shrinking, the report warns that their next move may well lead into another role that is also shrinking.",
+    "b2": "The World Economic Forum's Future of Jobs Report 2027, based on a survey of more than 1,500 companies employing over 24 million people, projects a net gain of 89 million jobs worldwide by 2032. Employers expect 217 million new positions to be created and 128 million to be lost.\n\nDespite dominating headlines, AI's net effect on employment is almost nothing — roughly 19 million jobs created against 18 million displaced. The real growth is happening elsewhere: farming is expected to add 12 million jobs, construction 10 million, and nursing 8 million. Job losses are concentrated in customer-facing and office roles, with cashiers losing around 11 million positions. For roughly a third of jobs at risk — including recruiters, accountants, and data-entry clerks — employers point to generative AI as a leading cause. The report notes that workers leaving shrinking roles often move into other roles that are also shrinking, which raises serious questions about what comes next for them.",
+    "c1": "The World Economic Forum's Future of Jobs Report 2027 draws on a survey of more than 1,500 large companies across 55 economies and supplementary data covering roughly 48% of global employment. Its headline finding — a net gain of 89 million jobs by 2032 — sounds reassuring, but the detail is more unsettling.\n\nAI, the trend cited by 60% of employers as most likely to affect their business, produces a net addition of only around 400,000 jobs once precise figures are used: 19 million created, 18 million lost. That near-zero balance conceals considerable disruption. Cashiers face the steepest absolute losses at 11 million, while recruiters, accountants, and data-entry workers each see roughly a third of their projected losses attributed directly to generative AI. Web developer and software tester roles are also expected to contract sharply. The largest genuine growth, meanwhile, comes not from technology but from labour-intensive, in-person work: agriculture, construction, and nursing. The report's most sobering observation is structural — many workers leaving declining roles are likely to move into other declining roles, suggesting that retraining pathways are either absent or inadequate. The report presents these figures as employer expectations rather than firm predictions, and excludes small firms and informal work entirely, so the real picture for the most vulnerable workers may be considerably darker."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "create",
+      "pos": "verb",
+      "def": "to make something new that did not exist before",
+      "ex": "AI is expected to create millions of new jobs.",
+      "forms": [
+       "create",
+       "created"
+      ]
+     },
+     {
+      "w": "disappear",
+      "pos": "verb",
+      "def": "to stop existing or to no longer be there",
+      "ex": "Many jobs will disappear because of new technology.",
+      "forms": [
+       "disappear",
+       "disappear"
+      ]
+     },
+     {
+      "w": "cashier",
+      "pos": "noun",
+      "def": "a person whose job is to take payments in a shop or bank",
+      "ex": "The cashier scanned every item and took the customer's money.",
+      "forms": [
+       "cashiers"
+      ]
+     },
+     {
+      "w": "farming",
+      "pos": "noun",
+      "def": "the work of growing crops or keeping animals for food",
+      "ex": "Farming is one of the jobs expected to grow most by 2032.",
+      "forms": [
+       "farming"
+      ]
+     },
+     {
+      "w": "net",
+      "pos": "adjective",
+      "def": "remaining after gains and losses are counted together",
+      "ex": "The net number of new jobs is 89 million.",
+      "forms": [
+       "net"
+      ]
+     },
+     {
+      "w": "report",
+      "pos": "noun",
+      "def": "an official document that gives information about a topic",
+      "ex": "The World Economic Forum published a report about jobs.",
+      "forms": [
+       "report"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "displace",
+      "pos": "verb",
+      "def": "to take the place of someone or something, forcing them out",
+      "ex": "New machines are expected to displace thousands of office workers.",
+      "forms": [
+       "displace",
+       "displaced",
+       "displacing"
+      ]
+     },
+     {
+      "w": "net effect",
+      "pos": "noun phrase",
+      "def": "the final result after all gains and losses are added together",
+      "ex": "The net effect of AI on jobs is almost zero.",
+      "forms": [
+       "net effect"
+      ]
+     },
+     {
+      "w": "attribute",
+      "pos": "verb",
+      "def": "to say that something is caused by a particular thing or person",
+      "ex": "Employers attribute a third of the job losses to AI.",
+      "forms": [
+       "attribute",
+       "attributed"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the way something is organised or built, at a deep level",
+      "ex": "The problem is structural — it will not be fixed easily.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "generative AI",
+      "pos": "noun phrase",
+      "def": "AI that can produce text, images, or other content by itself",
+      "ex": "Generative AI is already replacing data-entry and writing jobs.",
+      "forms": [
+       "generative AI"
+      ]
+     },
+     {
+      "w": "contract",
+      "pos": "verb",
+      "def": "to become smaller in size or number",
+      "ex": "Software testing roles are expected to contract sharply over the next few years.",
+      "forms": [
+       "contract",
+       "contract"
+      ]
+     },
+     {
+      "w": "retraining",
+      "pos": "noun",
+      "def": "learning new skills so you can do a different job",
+      "ex": "The government offered free retraining to workers who lost their factory jobs.",
+      "forms": [
+       "retraining"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Which type of job is expected to lose the most positions by 2032?",
+     "Are the jobs growing most in your country similar to or different from those in this report?",
+     "Do you think people should start learning new skills now, before their job disappears?"
+    ],
+    "high": [
+     "The report says workers leaving shrinking roles often move into other shrinking roles. What does that suggest about the value of retraining programmes?",
+     "Has the kind of work people do in your country changed noticeably in the last ten years — and do you think AI is behind any of that change?",
+     "The net job gain looks positive, but do you think the disruption along the way will be manageable for most workers, or not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "headline": "World Economic Forum projects 89 million more jobs by 2032 despite AI disruption",
+     "url": "https://www.euronews.com/2026/12/03/world-economic-forum-projects-89-million-more-jobs-by-2032-despite-ai-disruption",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you enjoy the work or studies you do at the moment?",
+     "Have you ever done a job that felt very repetitive or boring?",
+     "Do you think technology has changed the way people work in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned a new skill for work or study.",
+     "points": [
+      "What the skill was",
+      "When and how you learned it",
+      "Who helped you or encouraged you"
+     ],
+     "explain": "and explain why you felt it was important to learn that skill at that time."
+    },
+    "p3": [
+     "Do you think most workers in your country are worried about losing their jobs to technology?",
+     "What can companies do to help employees whose roles are disappearing?",
+     "Some people say governments should pay workers to retrain for new careers. Do you think that is a good use of public money?",
+     "Is it possible for a society to manage large-scale changes in the job market without serious harm to ordinary people? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "south-africa-insects",
+   "order": 29,
+   "place": "Cape Town, South Africa",
+   "country": "South Africa",
+   "region": "africa",
+   "lat": -33.9249,
+   "lon": 18.4241,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "South Africa's insects may be disappearing — but no one is sure",
+    "high": "South Africa's insect crisis: what scientists know, and what they don't"
+   },
+   "teaser": {
+    "low": "Scientists know insects are in danger, but they don't have enough information to be certain.",
+    "high": "A major review of insect research exposes critical data gaps that could leave South Africa unable to protect its biodiversity."
+   },
+   "why": "Should governments spend money on monitoring insects when there are so many other urgent problems?",
+   "exam": "To what extent should governments fund long-term environmental monitoring programmes, even when results may take decades to appear?",
+   "hook": {
+    "low": "Have you ever noticed fewer insects than when you were young?",
+    "high": "Do you think most people understand how much human life depends on insects?"
+   },
+   "text": {
+    "a2": "Insects are very important for life on Earth. Bees and flies help plants grow by moving pollen between flowers. Beetles and wasps kill harmful pests. Many birds, reptiles and mammals eat insects every day.\n\nScientists in South Africa think insects there may be disappearing. But they are not sure, because there is not enough data. A group of scientists looked at more than 300 studies published between 2000 and 2024. They found that research has not covered the whole country equally, and that very little information is shared publicly.",
+    "b1": "Insects do far more than most people realise. They pollinate crops like coffee, mangoes and cocoa. They break down dead leaves and return nutrients to the soil. Around 73% of land and freshwater animals with known diets eat invertebrates, and for many of them insects are the main food source.\n\nSouth African scientists recently reviewed over 300 studies on insect conservation published between 2000 and 2024. They found that research had grown significantly, but serious gaps remain. Studies focused heavily on butterflies and beetles, while flies and termites were largely ignored. Fewer than 2% of studies made their data public. Most importantly, there is still no clear answer to the key question: are South Africa's insects actually declining?",
+    "b2": "Insects are essential to life on land. They pollinate food crops, control pests, recycle dead matter into nutrients, and feed a huge proportion of the world's land animals. Some animals even use insects for shelter and medicine — chimpanzees, for example, apply insects directly to wounds.\n\nA team of South African entomologists reviewed more than 300 peer-reviewed studies on insect conservation published between 2000 and 2024. Their findings reveal a troubling picture. Research has grown substantially over the period, but it is spread unevenly across the country and focuses too narrowly on well-known species. Groups like flies and termites have been largely overlooked. Fewer than 2% of studies shared their data openly, making it almost impossible to track changes over time.\n\nThe main threats identified were habitat loss, pesticide use and invasive species — problems that climate change is likely to make worse. Without long-term monitoring programmes, South Africa cannot reliably say whether its insect populations are stable, recovering or in serious decline.",
+    "c1": "Insects underpin much of life on land. They pollinate the crops that feed billions of people, regulate pest populations, cycle nutrients through the soil, and form the base of food chains that support birds, reptiles and mammals alike. Some animals go further: certain frogs acquire their toxins from the invertebrates they eat, and chimpanzees are known to apply insects to open wounds.\n\nDespite South Africa's exceptional biodiversity, a team of entomologists reviewing over 300 peer-reviewed studies found that the conservation status of the country's insects remains largely unknown. Research has expanded sharply since 2000, but it is geographically patchy and taxonomically narrow — concentrating on charismatic groups such as butterflies and dragonflies while neglecting flies and termites. Fewer than 2% of studies made their data publicly available, and long-term monitoring programmes are almost entirely absent.\n\nThis matters because without sustained, comparable data collected over decades, it is impossible to determine whether insect populations are declining, stabilising or responding to conservation efforts. The researchers proposed national monitoring networks, open data standards, and new technologies — including environmental DNA analysis, automated camera traps and AI-assisted identification — to close the gap. They also called for longer funding cycles, since current two-to-three-year grants are structurally incompatible with the timescales on which ecological change operates."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "pollinate",
+      "pos": "verb",
+      "def": "to carry pollen from one plant to another so the plant can produce fruit or seeds",
+      "ex": "Bees pollinate many of the crops we eat.",
+      "forms": [
+       "pollinate",
+       "pollination"
+      ]
+     },
+     {
+      "w": "nutrient",
+      "pos": "noun",
+      "def": "a substance in food or soil that helps living things grow",
+      "ex": "Dead leaves break down and release nutrients into the soil.",
+      "forms": [
+       "nutrients"
+      ]
+     },
+     {
+      "w": "pest",
+      "pos": "noun",
+      "def": "an insect or animal that damages crops or spreads disease",
+      "ex": "Some beetles eat other insects that are harmful pests.",
+      "forms": [
+       "pests"
+      ]
+     },
+     {
+      "w": "data",
+      "pos": "noun",
+      "def": "facts and numbers collected for study or research",
+      "ex": "The scientists said there was not enough data to be sure.",
+      "forms": [
+       "data"
+      ]
+     },
+     {
+      "w": "decline",
+      "pos": "verb / noun",
+      "def": "to become smaller or fewer in number over time",
+      "ex": "Researchers are worried about a decline in insect numbers.",
+      "forms": [
+       "declining",
+       "decline"
+      ]
+     },
+     {
+      "w": "conservation",
+      "pos": "noun",
+      "def": "the work of protecting animals, plants and natural places",
+      "ex": "There is more money needed for insect conservation in South Africa.",
+      "forms": [
+       "conservation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "entomologist",
+      "pos": "noun",
+      "def": "a scientist who studies insects",
+      "ex": "A team of entomologists spent two years reviewing published research.",
+      "forms": [
+       "entomologists"
+      ]
+     },
+     {
+      "w": "taxonomically",
+      "pos": "adverb",
+      "def": "in a way that relates to how living things are classified into groups",
+      "ex": "The research was taxonomically narrow, covering only a few insect groups.",
+      "forms": [
+       "taxonomically"
+      ]
+     },
+     {
+      "w": "monitoring",
+      "pos": "noun",
+      "def": "the regular checking of something over a long period to track changes",
+      "ex": "Long-term monitoring is the only way to know if insect numbers are falling.",
+      "forms": [
+       "monitoring",
+       "long-term monitoring"
+      ]
+     },
+     {
+      "w": "peer-reviewed",
+      "pos": "adjective",
+      "def": "checked and approved by other experts before publication",
+      "ex": "Only peer-reviewed studies were included in the analysis.",
+      "forms": [
+       "peer-reviewed"
+      ]
+     },
+     {
+      "w": "invasive species",
+      "pos": "noun phrase",
+      "def": "plants or animals that have spread into an area where they did not originally live and cause harm",
+      "ex": "Invasive species are one of the biggest threats to native insects.",
+      "forms": [
+       "invasive species"
+      ]
+     },
+     {
+      "w": "fragmentation",
+      "pos": "noun",
+      "def": "the breaking up of a large natural area into smaller, separate pieces",
+      "ex": "Habitat fragmentation leaves insects with fewer places to live and breed.",
+      "forms": [
+       "fragmentation"
+      ]
+     },
+     {
+      "w": "sustained",
+      "pos": "adjective",
+      "def": "kept up consistently over a long period without stopping",
+      "ex": "Sustained data collection over decades is essential for reliable conclusions.",
+      "forms": [
+       "sustained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do bees and flies do for food crops like coffee and mangoes?",
+     "Do people in your country talk much about protecting insects? Why do you think that is?",
+     "Should the government spend money on counting insects? Why or why not?"
+    ],
+    "high": [
+     "Why do the researchers say that short studies of two or three years are not enough to understand what is happening to insect populations?",
+     "Is environmental research well funded in your country? Do you think ordinary people care about it?",
+     "Some people argue that conservation funding should focus on large, well-known animals rather than insects. How far do you agree?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "AllAfrica",
+     "headline": "South Africa: South Africa's Insects Are Under Threat, but Conservation Is Being Held Back By Knowledge Gaps",
+     "url": "https://allafrica.com/stories/202612030023.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you spend much time outdoors in nature?",
+     "Have you ever noticed a change in the number of insects or animals near where you live?",
+     "Did you learn about nature or animals at school when you were young?"
+    ],
+    "p2": {
+     "task": "Describe a time when you noticed something interesting or surprising about nature.",
+     "points": [
+      "What you noticed",
+      "When and where it happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain why the experience stayed in your memory."
+    },
+    "p3": [
+     "Do people in your country generally care about protecting wildlife and insects?",
+     "Should governments spend money on studying insects when there are bigger problems like poverty and healthcare to deal with?",
+     "Some scientists say that losing insect populations could be more dangerous than losing larger animals. Why do you think people find it harder to care about insects than, say, tigers or elephants?",
+     "How far do you think economic development and the protection of nature can really go hand in hand?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
