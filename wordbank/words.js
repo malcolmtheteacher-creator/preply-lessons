@@ -863,6 +863,20 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "b1_26_ielts_speaking_practice",
+   "title": "Speaking Under Pressure",
+   "level": "",
+   "words": [
+    "linking word",
+    "extend",
+    "possession",
+    "attached",
+    "second-hand",
+    "hoard",
+    "reminder"
+   ]
+  },
+  {
    "id": "b2_robotaxi_revolution",
    "title": "The Robotaxi Revolution — B1/B2",
    "level": "",
@@ -4050,6 +4064,85 @@ window.WORDBANK={
     "menace",
     "inversion",
     "commentary"
+   ]
+  },
+  {
+   "id": "ielts_speaking_band8_models",
+   "title": "Band 8 Speaking Answers for Parts 1, 2 and 3",
+   "level": "",
+   "words": [
+    "fluency",
+    "coherent",
+    "paraphrase",
+    "chore",
+    "in hindsight",
+    "come down to",
+    "up to a point",
+    "stick at"
+   ]
+  },
+  {
+   "id": "ielts_speaking_fluency",
+   "title": "Keep Going: Fluency and Paraphrase",
+   "level": "",
+   "words": [
+    "fluency",
+    "hesitate",
+    "paraphrase",
+    "self-correction",
+    "rehearsed",
+    "filler",
+    "having said that",
+    "tricky",
+    "stingy"
+   ]
+  },
+  {
+   "id": "ielts_speaking_grammar_toolkit",
+   "title": "Grammar That Sounds Natural",
+   "level": "",
+   "words": [
+    "speculate",
+    "hypothetical",
+    "regret",
+    "emphasis",
+    "range",
+    "accuracy",
+    "commute"
+   ]
+  },
+  {
+   "id": "ielts_speaking_part1_lesson2_topics",
+   "title": "Part 1 Everyday Topics",
+   "level": "",
+   "words": [
+    "cramped",
+    "spring up",
+    "rewarding",
+    "steep learning curve",
+    "unwind",
+    "batch-cook",
+    "cut back on",
+    "commute",
+    "crisp",
+    "drift apart"
+   ]
+  },
+  {
+   "id": "ielts_speaking_pronunciation",
+   "title": "Easy to Understand: Pronunciation for IELTS Speaking",
+   "level": "",
+   "words": [
+    "accent",
+    "syllable",
+    "stress",
+    "chunk",
+    "rhythm",
+    "intonation",
+    "schwa",
+    "emphasise",
+    "contrast",
+    "pace"
    ]
   },
   {
@@ -39579,19 +39672,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "b1_26_ielts_speaking_practice",
-   "title": "Speaking Under Pressure — B1 Interactive Lesson",
-   "level": "B1",
-   "words": [
-    "discourse marker",
-    "extend",
-    "authenticity",
-    "possession",
-    "journal",
-    "angle"
-   ]
-  },
-  {
    "id": "b2_91_ielts_spelling_mnemonics",
    "title": "Never Misspell It Again",
    "level": "B2/C1",
@@ -40112,19 +40192,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "ielts_speaking_grammar_toolkit",
-   "title": "IELTS Speaking Grammar Toolkit - Band 7+ Structures",
-   "level": "",
-   "words": [
-    "abundance",
-    "flexibility",
-    "participle clause",
-    "conditional",
-    "liveable",
-    "resident"
-   ]
-  },
-  {
    "id": "ielts_speaking_part1",
    "title": "IELTS Speaking Part 1 - Your First Step",
    "level": "",
@@ -40148,19 +40215,6 @@ window.WORDBANK={
     "straight away",
     "at most",
     "mostly"
-   ]
-  },
-  {
-   "id": "ielts_speaking_part1_lesson2_topics",
-   "title": "IELTS Speaking Part 1 - Lesson 2: Topics Deep Dive",
-   "level": "",
-   "words": [
-    "refresh",
-    "confident",
-    "random",
-    "challenge",
-    "cover",
-    "reason"
    ]
   },
   {
@@ -40347,7 +40401,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task_1_complete_interactive",
-   "title": "Ielts Task 1 Complete Interactive",
+   "title": "ielts_task_1_complete_interactive",
    "level": "",
    "words": [
     "consumption",
@@ -40373,7 +40427,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task_1_teacher_answers",
-   "title": "Teacher Answers - Task 1",
+   "title": "ielts_task_1_teacher_answers",
    "level": "",
    "words": [
     "consistently",
@@ -51537,8 +51591,7 @@ window.WORDBANK={
     "discuss_a2_frankl_meaning",
     "rs_y8_sum1_11_03",
     "b2_83_changing_jobs",
-    "a1p_32_phone_calls",
-    "ielts_speaking_part1_lesson2_topics"
+    "a1p_32_phone_calls"
    ]
   },
   "club": {
@@ -53193,6 +53246,75 @@ window.WORDBANK={
     "amst_04_the_constitution",
     "pol_01_power",
     "world_eu_swiss"
+   ]
+  },
+  "linking word": {
+   "w": "linking word",
+   "pos": "noun",
+   "def": "a word or phrase that shows how two ideas are connected",
+   "ex": "'On the other hand' is a linking word for the opposite side.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice"
+   ]
+  },
+  "extend": {
+   "w": "extend",
+   "pos": "verb",
+   "def": "to make something longer",
+   "ex": "Add a reason to extend your answer.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice",
+    "odyssey_william_iv"
+   ]
+  },
+  "possession": {
+   "w": "possession",
+   "pos": "noun",
+   "def": "something that you own",
+   "ex": "When they moved abroad, they sold most of their possessions and took only two suitcases.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice",
+    "thinker_b2_08_diogenes",
+    "qf_pronunciation_homophones"
+   ]
+  },
+  "attached": {
+   "w": "attached",
+   "pos": "adjective",
+   "def": "loving something and not wanting to lose it",
+   "ex": "I'm very attached to my old guitar.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice"
+   ]
+  },
+  "second-hand": {
+   "w": "second-hand",
+   "pos": "adjective",
+   "def": "owned by someone else before you",
+   "ex": "I bought a second-hand bike for fifty euros.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice",
+    "wk_32_the_repair_counter"
+   ]
+  },
+  "hoard": {
+   "w": "hoard",
+   "pos": "verb",
+   "def": "to keep large amounts of things you don't need because you can't throw them away",
+   "ex": "He hoards old newspapers; his flat is full of them.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice"
+   ]
+  },
+  "reminder": {
+   "w": "reminder",
+   "pos": "noun",
+   "def": "something that makes you remember a person or a time",
+   "ex": "I set an alarm on my phone as a reminder to call my mother on Sunday.",
+   "lessons": [
+    "b1_26_ielts_speaking_practice",
+    "thinker_b2_11_marcus",
+    "wk_22_the_unpaid_invoice"
    ]
   },
   "robotaxi": {
@@ -55918,6 +56040,7 @@ window.WORDBANK={
    "lessons": [
     "bc_connecting_the_dots_b2",
     "grammar_c1_17_counterfactual_conditionals",
+    "ielts_speaking_grammar_toolkit",
     "second_arrow_a2b1",
     "second_arrow_b2c1",
     "thinker_b2_31_kierkegaard",
@@ -56268,7 +56391,6 @@ window.WORDBANK={
     "talk_influencers_b2c1",
     "c2_pro_10_public_speaking",
     "wp_47_condemned_to_be_free",
-    "b1_26_ielts_speaking_practice",
     "sp_prep_c1_73"
    ]
   },
@@ -60970,8 +61092,7 @@ window.WORDBANK={
    "lessons": [
     "bc_vw_dieselgate_c1",
     "topic_human_nature_b2",
-    "world_sa_temples_a2",
-    "ielts_speaking_part1_lesson2_topics"
+    "world_sa_temples_a2"
    ]
   },
   "landlord": {
@@ -66068,10 +66189,11 @@ window.WORDBANK={
    "w": "speculate",
    "pos": "verb",
    "def": "to speculate about the future / about what happened. The noun is speculation. We practise this in the Grammar tab.",
-   "ex": "The examiner asked him to speculate about cities in fifty years' time.",
+   "ex": "We can only speculate about what schools will look like in fifty years.",
    "lessons": [
     "discuss_b2c1_golden_record",
     "exam_c1_ielts_speaking_journey",
+    "ielts_speaking_grammar_toolkit",
     "odyssey_george_i",
     "short_history_the_first_stock_market",
     "thinker_b2_01_thales",
@@ -66140,11 +66262,12 @@ window.WORDBANK={
   },
   "in hindsight": {
    "w": "in hindsight",
-   "pos": "",
+   "pos": "phrase",
    "def": "understanding a situation only after it has happened. Hindsight is a wonderful thing.",
-   "ex": "",
+   "ex": "In hindsight, learning with my dad was a mistake.",
    "lessons": [
     "discuss_b2c1_hinge_moments",
+    "ielts_speaking_band8_models",
     "acad_c2_02_grant_proposals"
    ]
   },
@@ -66381,7 +66504,6 @@ window.WORDBANK={
    "lessons": [
     "discuss_c1_future_fixed",
     "st_pro_11_thought_leadership",
-    "ielts_speaking_part1_lesson2_topics",
     "lesson-28-competitions"
    ]
   },
@@ -67429,6 +67551,7 @@ window.WORDBANK={
    "ex": "A beginner who starts too fast usually can't keep the same pace for the whole race.",
    "lessons": [
     "end_beat_c1",
+    "ielts_speaking_pronunciation",
     "story_a2b1_dorando_marathon",
     "story_b2_dorando_marathon",
     "skills_c1_trade_fair_presentations",
@@ -67663,9 +67786,11 @@ window.WORDBANK={
    "w": "fluency",
    "pos": "noun",
    "def": "speaking smoothly, without long stops or repeated starts",
-   "ex": "Short pauses to think do not damage your fluency.",
+   "ex": "Her fluency improved once she stopped translating in her head.",
    "lessons": [
     "exam_b2_duolingo_test_journey",
+    "ielts_speaking_band8_models",
+    "ielts_speaking_fluency",
     "gr_warmup_b2_hot_takes_language",
     "explore_b1_need_for_speed",
     "b2_11_right_or_left_brain",
@@ -67747,9 +67872,11 @@ window.WORDBANK={
    "w": "paraphrase",
    "pos": "verb",
    "def": "express the same meaning in different words",
-   "ex": "Paraphrase the question rather than copying it.",
+   "ex": "When she forgot the word 'reservoir', she paraphrased: a big lake that stores water.",
    "lessons": [
     "exam_c1_ielts_essay_house",
+    "ielts_speaking_band8_models",
+    "ielts_speaking_fluency",
     "ielts_task1_phrase_cheatsheet",
     "acad_b2_06_referencing",
     "c1_pro_04_active_listening",
@@ -67944,9 +68071,10 @@ window.WORDBANK={
    "w": "filler",
    "pos": "noun",
    "def": "a small word or sound used while you think",
-   "ex": "'Well' and 'I suppose' are more natural than a silent filler like 'erm'.",
+   "ex": "'Well' and 'I suppose' sound more natural than a long 'erm' every time you need to think.",
    "lessons": [
     "exam_c1_ielts_speaking_journey",
+    "ielts_speaking_fluency",
     "speaking_naturally_04_small_talk_fillers",
     "prof_c1_03_executive_presence",
     "a1p_49_connected_speech",
@@ -68929,6 +69057,429 @@ window.WORDBANK={
     "wp_25_the_house_of_wisdom"
    ]
   },
+  "coherent": {
+   "w": "coherent",
+   "pos": "adjective",
+   "def": "clearly organised, so each part follows from the one before",
+   "ex": "His Part 2 talk was coherent because it followed the card.",
+   "lessons": [
+    "ielts_speaking_band8_models",
+    "lesson_49_advanced_fluency_challenge",
+    "sp_c1_05_cohesion_flow",
+    "sp_prep_b1_36",
+    "ib_lesson_04_pacer_framework"
+   ]
+  },
+  "chore": {
+   "w": "chore",
+   "pos": "noun",
+   "def": "a job you have to do regularly and do not enjoy",
+   "ex": "Cooking on a weekday feels like a chore.",
+   "lessons": [
+    "ielts_speaking_band8_models",
+    "b1_04_technology_friend_or_foe",
+    "lf_33_the_washing_up",
+    "grammar_b1_17_quantifiers_distributive"
+   ]
+  },
+  "come down to": {
+   "w": "come down to",
+   "pos": "phrasal verb",
+   "def": "to depend mainly on one thing",
+   "ex": "Learning fast comes down to attitude more than talent.",
+   "lessons": [
+    "ielts_speaking_band8_models"
+   ]
+  },
+  "up to a point": {
+   "w": "up to a point",
+   "pos": "phrase",
+   "def": "partly, but not completely",
+   "ex": "I agree up to a point, but not entirely.",
+   "lessons": [
+    "ielts_speaking_band8_models"
+   ]
+  },
+  "stick at": {
+   "w": "stick at",
+   "pos": "phrasal verb",
+   "def": "to keep trying to do something difficult",
+   "ex": "If you stick at the piano, it gets easier.",
+   "lessons": [
+    "ielts_speaking_band8_models"
+   ]
+  },
+  "hesitate": {
+   "w": "hesitate",
+   "pos": "verb",
+   "def": "to stop for a moment before you say or do something, because you are unsure",
+   "ex": "He hesitated before answering the question about politics.",
+   "lessons": [
+    "ielts_speaking_fluency",
+    "short_history_great_fire_of_london",
+    "thinker_b2_31_kierkegaard",
+    "su_a2_50_getting_in_touch",
+    "wk_27_breaking_the_news",
+    "bc_confident_meetings_c1",
+    "cambridge_cae_writing_reviews_letters",
+    "ielts_writing_opinion_essay",
+    "sp_prep_a2_16",
+    "duolingo_det_practice_6"
+   ]
+  },
+  "self-correction": {
+   "w": "self-correction",
+   "pos": "noun",
+   "def": "fixing your own mistake as you speak",
+   "ex": "A quick self-correction, like 'come — came', hardly interrupts the story.",
+   "lessons": [
+    "ielts_speaking_fluency",
+    "acad_b1_15_learning_from_mistakes",
+    "lesson_49_advanced_fluency_challenge",
+    "sp_a2_09_self_correction",
+    "sp_b2_59_self_monitoring"
+   ]
+  },
+  "rehearsed": {
+   "w": "rehearsed",
+   "pos": "adjective",
+   "def": "practised so many times that it sounds prepared, not natural",
+   "ex": "Starting every answer with the same phrase sounds rehearsed.",
+   "lessons": [
+    "ielts_speaking_fluency",
+    "lf_11_the_first_date",
+    "rp_11_a_job_interview",
+    "wk_06_the_interview",
+    "sp_c1_74_impromptu_speaking",
+    "aviation_english_icao_exam_5"
+   ]
+  },
+  "having said that": {
+   "w": "having said that",
+   "pos": "phrase",
+   "def": "used to turn to the other side after making a point",
+   "ex": "It's noisy round here. Having said that, I'd never move.",
+   "lessons": [
+    "ielts_speaking_fluency"
+   ]
+  },
+  "tricky": {
+   "w": "tricky",
+   "pos": "adjective",
+   "def": "difficult to answer or deal with, needing care",
+   "ex": "That's a tricky question: both sides have a point.",
+   "lessons": [
+    "ielts_speaking_fluency",
+    "ml_24_the_frozen_interview"
+   ]
+  },
+  "stingy": {
+   "w": "stingy",
+   "pos": "adjective",
+   "def": "not willing to spend or share money; the opposite of generous",
+   "ex": "My uncle is so stingy that he never buys a round of drinks.",
+   "lessons": [
+    "ielts_speaking_fluency",
+    "grammar_c2_10_evaluative_language"
+   ]
+  },
+  "hypothetical": {
+   "w": "hypothetical",
+   "pos": "adjective",
+   "def": "imagined, not real",
+   "ex": "Nobody is ever going to fill the Solar System with soup. The question is entirely hypothetical — and that is exactly the point of asking it.",
+   "lessons": [
+    "ielts_speaking_grammar_toolkit",
+    "thinker_b2_15_avicenna",
+    "topic_what_if_b2",
+    "acad_b1_21_asking_good_questions",
+    "a1p_39_could_would",
+    "lesson_15_second_conditional",
+    "sp_a2_14_expressing_preferences",
+    "sp_prep_b1_38",
+    "grammar_c1_04_inverted_formal_conditionals"
+   ]
+  },
+  "emphasis": {
+   "w": "emphasis",
+   "pos": "noun",
+   "def": "extra importance you give to one part of what you say",
+   "ex": "Put the emphasis on the word that matters most.",
+   "lessons": [
+    "ielts_speaking_grammar_toolkit",
+    "bc_global_branding_c1",
+    "lesson_32_inversion",
+    "rs_y11_sum2_30_06"
+   ]
+  },
+  "range": {
+   "w": "range",
+   "pos": "noun",
+   "def": "how many different kinds of something you can use",
+   "ex": "She uses a wide range of sentence types when she speaks.",
+   "lessons": [
+    "ielts_speaking_grammar_toolkit"
+   ]
+  },
+  "accuracy": {
+   "w": "accuracy",
+   "pos": "noun",
+   "def": "being correct, without mistakes",
+   "ex": "Speed is good, but accuracy matters too.",
+   "lessons": [
+    "ielts_speaking_grammar_toolkit",
+    "acad_b1_16_finding_information",
+    "ielts_lesson_1_FIXED",
+    "qf_vocab_historic_historical",
+    "lesson-21-speed-memorization"
+   ]
+  },
+  "commute": {
+   "w": "commute",
+   "pos": "noun",
+   "def": "the journey you make to work or school every day",
+   "ex": "Millions of people commute by train every day.",
+   "lessons": [
+    "ielts_speaking_grammar_toolkit",
+    "ielts_speaking_part1_lesson2_topics",
+    "lw_dudley_stephens_c1",
+    "topic_strangers_b2",
+    "world_sa_cities",
+    "b1_13_the_green_workplace",
+    "talk_cars_in_cities_b2c1",
+    "talk_working_from_home_b2c1",
+    "sp_b1_28_advantages_disadvantages",
+    "talk_working_from_home_a2b1",
+    "acad_b1_24_giving_examples",
+    "grammar_b1_13_adjectives_adverbs_intermediate",
+    "grammar_b2_02_future_tenses_advanced"
+   ]
+  },
+  "cramped": {
+   "w": "cramped",
+   "pos": "adj",
+   "def": "too small for the people or things in it",
+   "ex": "Our kitchen is a bit cramped, so only one of us can cook at a time.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "acad_b1_12_comparing_contrasting",
+    "grammar_c1_11_sophisticated_modification"
+   ]
+  },
+  "spring up": {
+   "w": "spring up",
+   "pos": "phrasal verb",
+   "def": "to appear quickly, often in large numbers",
+   "ex": "New cafés have sprung up all over my area.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics"
+   ]
+  },
+  "rewarding": {
+   "w": "rewarding",
+   "pos": "adj",
+   "def": "giving you the feeling that you have done something useful",
+   "ex": "Teaching is hard work, but it’s very rewarding.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "su_a2_53_qualifications_required"
+   ]
+  },
+  "steep learning curve": {
+   "w": "steep learning curve",
+   "pos": "phrase",
+   "def": "a lot to learn in a short time, usually at the start",
+   "ex": "He had run an aircraft manufacturer, not a car company. He did not know the models, the suppliers, the dealers or the union agreements, and he had roughly eight weeks to learn them. It was, by any measure, a steep learning curve.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "work_story_first_person_to_say_red",
+    "Learning Experiences",
+    "learning_review_sheet"
+   ]
+  },
+  "unwind": {
+   "w": "unwind",
+   "pos": "verb",
+   "def": "to relax after work or after a stressful time",
+   "ex": "I unwind by going for a long walk.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "hobbies_free_time_a2"
+   ]
+  },
+  "batch-cook": {
+   "w": "batch-cook",
+   "pos": "verb",
+   "def": "to cook a lot of food at once and eat it over several days",
+   "ex": "I batch-cook soup on Sundays and eat it all week.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics"
+   ]
+  },
+  "cut back on": {
+   "w": "cut back on",
+   "pos": "phrasal verb",
+   "def": "to do or use less of something",
+   "ex": "I’m trying to cut back on social media.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "talk_eating_less_meat_b2c1"
+   ]
+  },
+  "crisp": {
+   "w": "crisp",
+   "pos": "adj",
+   "def": "(of weather) cold, dry and fresh",
+   "ex": "I love crisp winter mornings.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics"
+   ]
+  },
+  "drift apart": {
+   "w": "drift apart",
+   "pos": "phrasal verb",
+   "def": "to slowly become less close to someone",
+   "ex": "We drifted apart after we left school.",
+   "lessons": [
+    "ielts_speaking_part1_lesson2_topics",
+    "gr_warmup_b2_hot_takes_relationships",
+    "talk_adult_friendships_b2c1",
+    "ml_04_back_in_touch"
+   ]
+  },
+  "accent": {
+   "w": "accent",
+   "pos": "noun",
+   "def": "the way people from a particular place or country pronounce a language",
+   "ex": "She has a strong Scottish accent, but she's very easy to understand.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "topic_english_language_b2",
+    "world_la_language",
+    "world_la_language_a2",
+    "world_mena_languages",
+    "world_na_english",
+    "world_na_english_a2",
+    "world_oce_slang",
+    "gr_warmup_b2_hot_takes_language",
+    "everyone_has_an_accent_b1b2",
+    "b2_55_telephone_skills",
+    "talk_ai_and_language_learning_a2b1",
+    "qf_collocation_strong_opinion"
+   ]
+  },
+  "syllable": {
+   "w": "syllable",
+   "pos": "noun",
+   "def": "one beat of a word; \"banana\" has three",
+   "ex": "In 'photographer', the second beat is the strong one.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "limerick_laboratory",
+    "cla_alevel_02_the_sound_system",
+    "ielts-spelling-gym",
+    "pron_c1_01_rhythm_engine",
+    "qf_pronunciation_ed_adjectives",
+    "qf_pronunciation_final_ed",
+    "lesson-03-body-pegs",
+    "lesson-23-ben-system",
+    "grammar_b1_13_adjectives_adverbs_intermediate"
+   ]
+  },
+  "stress": {
+   "w": "stress",
+   "pos": "noun",
+   "def": "saying a syllable or word longer, louder and a little higher than the others",
+   "ex": "Put the stress on the second beat: deVELopment.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "world_ea_exams_a2",
+    "gr_warmup_a2_hot_takes_health",
+    "su_a2_46_body_language",
+    "qf_pronunciation_noun_verb_stress",
+    "qf_pronunciation_word_stress"
+   ]
+  },
+  "chunk": {
+   "w": "chunk",
+   "pos": "noun",
+   "def": "a small group of words said together, with a tiny pause before the next group",
+   "ex": "Read the sentence in three short groups: one chunk at a time.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "Effective-Pronunciation-Lesson"
+   ]
+  },
+  "rhythm": {
+   "w": "rhythm",
+   "pos": "noun",
+   "def": "the regular beat of strong and weak sounds in speech or music",
+   "ex": "When she slowed down, the rhythm of her English became much clearer.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "meet_the_family",
+    "world_la_party",
+    "world_la_party_a2",
+    "world_ssa_music",
+    "skills_c1_analysing_poetry",
+    "c1_the_british_pub",
+    "a1p_49_connected_speech",
+    "b2_91_ielts_spelling_mnemonics",
+    "pron_c1_01_rhythm_engine"
+   ]
+  },
+  "intonation": {
+   "w": "intonation",
+   "pos": "noun",
+   "def": "the way your voice goes up and down as you speak",
+   "ex": "Falling intonation at the end tells the listener you have finished.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "b1_41_giving_presentation",
+    "sp_a2_06_active_listening",
+    "sp_c1_73_native_expression",
+    "grammar_c1_07_questions_for_effect",
+    "pron_c1_05_intonation_attitude",
+    "Effective-Pronunciation-Lesson"
+   ]
+  },
+  "schwa": {
+   "w": "schwa",
+   "pos": "noun",
+   "def": "the short, relaxed \"uh\" sound, as at the start of \"about\"",
+   "ex": "In 'a cup of tea', both 'a' and 'of' use a weak 'uh' sound.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "Effective-Pronunciation-Lesson"
+   ]
+  },
+  "emphasise": {
+   "w": "emphasise",
+   "pos": "verb",
+   "def": "to make a word or idea stand out so people notice it",
+   "ex": "He emphasised 'really' to show how hard the test was.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "su_a2_06_memorable_meals",
+    "ielts_spelling_results_day",
+    "acad_b1_29_reading_for_detail",
+    "Effective-Pronunciation-Lesson"
+   ]
+  },
+  "contrast": {
+   "w": "contrast",
+   "pos": "noun",
+   "def": "a clear difference between two things placed side by side",
+   "ex": "Stressing 'black' shows a contrast with white coffee.",
+   "lessons": [
+    "ielts_speaking_pronunciation",
+    "bc_memorable_language_c1",
+    "su_a2_78_choosing_a_restaurant",
+    "short_history_vincent_van_gogh_a2b1",
+    "ielts_task1_intro_gauntlet_b2",
+    "acad_b1_12_comparing_contrasting"
+   ]
+  },
   "proportion": {
    "w": "proportion",
    "pos": "noun",
@@ -69237,25 +69788,6 @@ window.WORDBANK={
     "lw_dudley_stephens_c1",
     "odyssey_james_ii",
     "discuss_b2c1_animal_trials"
-   ]
-  },
-  "commute": {
-   "w": "commute",
-   "pos": "v",
-   "def": "the sentence was commuted to six months' imprisonment. Noun commutation. Distinguish a pardon (which cancels the conviction or its effect) and a reprieve (which postpones). The distinction matters here: commutation left the conviction — and therefore the rule — untouched.",
-   "ex": "Millions of people commute by train every day.",
-   "lessons": [
-    "lw_dudley_stephens_c1",
-    "topic_strangers_b2",
-    "world_sa_cities",
-    "b1_13_the_green_workplace",
-    "talk_cars_in_cities_b2c1",
-    "talk_working_from_home_b2c1",
-    "sp_b1_28_advantages_disadvantages",
-    "talk_working_from_home_a2b1",
-    "acad_b1_24_giving_examples",
-    "grammar_b1_13_adjectives_adverbs_intermediate",
-    "grammar_b2_02_future_tenses_advanced"
    ]
   },
   "culpability": {
@@ -69635,23 +70167,6 @@ window.WORDBANK={
    "ex": "It has such a simple melody that children can sing it.",
    "lessons": [
     "meet_the_family"
-   ]
-  },
-  "rhythm": {
-   "w": "rhythm",
-   "pos": "noun",
-   "def": "a regular pattern of beats",
-   "ex": "A complex rhythm underlies the song.",
-   "lessons": [
-    "meet_the_family",
-    "world_la_party",
-    "world_la_party_a2",
-    "world_ssa_music",
-    "skills_c1_analysing_poetry",
-    "c1_the_british_pub",
-    "a1p_49_connected_speech",
-    "b2_91_ielts_spelling_mnemonics",
-    "pron_c1_01_rhythm_engine"
    ]
   },
   "sing in harmony": {
@@ -76254,16 +76769,6 @@ window.WORDBANK={
     "odyssey_william_iv"
    ]
   },
-  "extend": {
-   "w": "extend",
-   "pos": "v",
-   "def": "to make larger.",
-   "ex": "",
-   "lessons": [
-    "odyssey_william_iv",
-    "b1_26_ielts_speaking_practice"
-   ]
-  },
   "abolish": {
    "w": "abolish",
    "pos": "v",
@@ -77464,7 +77969,6 @@ window.WORDBANK={
     "piranesi_bc_house",
     "psyp_07_replication_crisis_a2b1",
     "editor_dilemmas_game",
-    "b1_26_ielts_speaking_practice",
     "ielts_reading_lesson_1_test_overview"
    ]
   },
@@ -82146,23 +82650,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_great_fire_of_london"
-   ]
-  },
-  "hesitate": {
-   "w": "hesitate",
-   "pos": "v",
-   "def": "to pause or delay because you are uncertain about what to do.",
-   "ex": "He hesitated for a moment before answering the question.",
-   "lessons": [
-    "short_history_great_fire_of_london",
-    "thinker_b2_31_kierkegaard",
-    "su_a2_50_getting_in_touch",
-    "wk_27_breaking_the_news",
-    "bc_confident_meetings_c1",
-    "cambridge_cae_writing_reviews_letters",
-    "ielts_writing_opinion_essay",
-    "sp_prep_a2_16",
-    "duolingo_det_practice_6"
    ]
   },
   "ruins": {
@@ -88263,8 +88750,7 @@ window.WORDBANK={
     "skills_c1_leading_a_discussion",
     "b1_15_teamwork",
     "b2_41_celebrity_debate",
-    "lesson_10_a2_review_fluency_challenge",
-    "ielts_speaking_part1_lesson2_topics"
+    "lesson_10_a2_review_fluency_challenge"
    ]
   },
   "what if": {
@@ -97062,17 +97548,6 @@ window.WORDBANK={
     "b2_106_status_games"
    ]
   },
-  "possession": {
-   "w": "possession",
-   "pos": "n",
-   "def": "something that you own",
-   "ex": "When they moved abroad, they sold most of their possessions and took only two suitcases.",
-   "lessons": [
-    "thinker_b2_08_diogenes",
-    "b1_26_ielts_speaking_practice",
-    "qf_pronunciation_homophones"
-   ]
-  },
   "self-sufficient": {
    "w": "self-sufficient",
    "pos": "adj",
@@ -97128,16 +97603,6 @@ window.WORDBANK={
    "ex": "Try not to dwell on one bad exam result; there will be other chances.",
    "lessons": [
     "thinker_b2_10_zeno"
-   ]
-  },
-  "reminder": {
-   "w": "reminder",
-   "pos": "n",
-   "def": "something that helps you remember a thing, or makes you think about it again",
-   "ex": "I set an alarm on my phone as a reminder to call my mother on Sunday.",
-   "lessons": [
-    "thinker_b2_11_marcus",
-    "wk_22_the_unpaid_invoice"
    ]
   },
   "judgement": {
@@ -97237,22 +97702,6 @@ window.WORDBANK={
     "rs_y7_aut2_02_05",
     "rs_y9_aut1_13_01",
     "epicurean_07_the_swerve"
-   ]
-  },
-  "hypothetical": {
-   "w": "hypothetical",
-   "pos": "adj",
-   "def": "imagined as possible, but not real or not yet happened",
-   "ex": "Nobody is ever going to fill the Solar System with soup. The question is entirely hypothetical — and that is exactly the point of asking it.",
-   "lessons": [
-    "thinker_b2_15_avicenna",
-    "topic_what_if_b2",
-    "acad_b1_21_asking_good_questions",
-    "a1p_39_could_would",
-    "lesson_15_second_conditional",
-    "sp_a2_14_expressing_preferences",
-    "sp_prep_b1_38",
-    "grammar_c1_04_inverted_formal_conditionals"
    ]
   },
   "deprive": {
@@ -99388,26 +99837,6 @@ window.WORDBANK={
     "talk_ai_and_language_learning_a2b1"
    ]
   },
-  "accent": {
-   "w": "accent",
-   "pos": "n",
-   "def": "everyone has one, including every native speaker. The story will ask who decided which accents count as \"good\".",
-   "ex": "I could hear a Cairo accent as soon as he spoke.",
-   "lessons": [
-    "topic_english_language_b2",
-    "world_la_language",
-    "world_la_language_a2",
-    "world_mena_languages",
-    "world_na_english",
-    "world_na_english_a2",
-    "world_oce_slang",
-    "gr_warmup_b2_hot_takes_language",
-    "everyone_has_an_accent_b1b2",
-    "b2_55_telephone_skills",
-    "talk_ai_and_language_learning_a2b1",
-    "qf_collocation_strong_opinion"
-   ]
-  },
   "global": {
    "w": "global",
    "pos": "",
@@ -100913,17 +101342,6 @@ window.WORDBANK={
     "word_thieves"
    ]
   },
-  "steep learning curve": {
-   "w": "steep learning curve",
-   "pos": "n",
-   "def": "a situation where you have to learn a great deal very quickly. \"It's been a steep learning curve.\" Note: in everyday use steep means hard, even though a steep curve technically means fast progress. Nobody minds. Related: to be thrown in at the deep end.",
-   "ex": "He had run an aircraft manufacturer, not a car company. He did not know the models, the suppliers, the dealers or the union agreements, and he had roughly eight weeks to learn them. It was, by any measure, a steep learning curve.",
-   "lessons": [
-    "work_story_first_person_to_say_red",
-    "Learning Experiences",
-    "learning_review_sheet"
-   ]
-  },
   "flag": {
    "w": "flag",
    "pos": "v",
@@ -101118,19 +101536,6 @@ window.WORDBANK={
    "ex": "Seoul introduced a curfew for private classes at ten o'clock.",
    "lessons": [
     "world_ea_exams"
-   ]
-  },
-  "stress": {
-   "w": "stress",
-   "pos": "n",
-   "def": "a feeling of worry and pressure",
-   "ex": "Too much stress is bad for students.",
-   "lessons": [
-    "world_ea_exams_a2",
-    "gr_warmup_a2_hot_takes_health",
-    "su_a2_46_body_language",
-    "qf_pronunciation_noun_verb_stress",
-    "qf_pronunciation_word_stress"
    ]
   },
   "cuisine": {
@@ -110307,19 +110712,6 @@ window.WORDBANK={
     "acad_b1_03_reading_textbooks"
    ]
   },
-  "contrast": {
-   "w": "contrast",
-   "pos": "n",
-   "def": "a clear difference between two things placed side by side",
-   "ex": "The contrast between the old office and the new one surprised everyone.",
-   "lessons": [
-    "bc_memorable_language_c1",
-    "su_a2_78_choosing_a_restaurant",
-    "short_history_vincent_van_gogh_a2b1",
-    "ielts_task1_intro_gauntlet_b2",
-    "acad_b1_12_comparing_contrasting"
-   ]
-  },
   "incontrovertible": {
    "w": "incontrovertible",
    "pos": "adj",
@@ -112993,8 +113385,7 @@ window.WORDBANK={
    "def": "pleasant and easy to live in",
    "ex": "Vienna is often named one of the most liveable cities.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_cities",
-    "ielts_speaking_grammar_toolkit"
+    "gr_warmup_b2_hot_takes_cities"
    ]
   },
   "15-minute city": {
@@ -113689,17 +114080,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_relationships",
     "speaking_naturally_03_why_we_stay",
     "general_lesson_38_work_career_interactive"
-   ]
-  },
-  "drift apart": {
-   "w": "drift apart",
-   "pos": "phr v",
-   "def": "to slowly become less close to someone",
-   "ex": "We drifted apart after she moved to another country.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_relationships",
-    "talk_adult_friendships_b2c1",
-    "ml_04_back_in_touch"
    ]
   },
   "hit it off": {
@@ -115018,7 +115398,6 @@ window.WORDBANK={
     "rp_01_at_the_museum",
     "talk_working_from_home_b2c1",
     "lesson_33_cleft_sentences",
-    "ielts_speaking_grammar_toolkit",
     "rs_y11_sum2_30_06"
    ]
   },
@@ -119396,18 +119775,6 @@ window.WORDBANK={
     "sp_b1_33_justifying_examples"
    ]
   },
-  "self-correction": {
-   "w": "self-correction",
-   "pos": "n",
-   "def": "finding and fixing your own errors",
-   "ex": "Reading your work aloud helps with self-correction.",
-   "lessons": [
-    "acad_b1_15_learning_from_mistakes",
-    "lesson_49_advanced_fluency_challenge",
-    "sp_a2_09_self_correction",
-    "sp_b2_59_self_monitoring"
-   ]
-  },
   "peer-reviewed": {
    "w": "peer-reviewed",
    "pos": "adj",
@@ -119415,18 +119782,6 @@ window.WORDBANK={
    "ex": "Only use peer-reviewed articles for your research paper.",
    "lessons": [
     "acad_b1_16_finding_information"
-   ]
-  },
-  "accuracy": {
-   "w": "accuracy",
-   "pos": "n",
-   "def": "the quality of being correct and free from mistakes",
-   "ex": "Please check the accuracy of these numbers before printing.",
-   "lessons": [
-    "acad_b1_16_finding_information",
-    "ielts_lesson_1_FIXED",
-    "qf_vocab_historic_historical",
-    "lesson-21-speed-memorization"
    ]
   },
   "up-to-date": {
@@ -120120,7 +120475,6 @@ window.WORDBANK={
     "ct_b1_30_combining_skills",
     "kuba_lesson_1_professional_presence",
     "bc_asteroids_c1",
-    "b1_26_ielts_speaking_practice",
     "sp_prep_c1_65"
    ]
   },
@@ -120324,17 +120678,6 @@ window.WORDBANK={
    "lessons": [
     "b1_04_technology_friend_or_foe",
     "grammar_b1_18_complex_structure_word_formation"
-   ]
-  },
-  "chore": {
-   "w": "chore",
-   "pos": "n",
-   "def": "a boring job that you have to do regularly at home",
-   "ex": "Washing the dishes is my least favourite chore.",
-   "lessons": [
-    "b1_04_technology_friend_or_foe",
-    "lf_33_the_washing_up",
-    "grammar_b1_17_quantifiers_distributive"
    ]
   },
   "efficient": {
@@ -120659,7 +121002,6 @@ window.WORDBANK={
     "skills_a2_trade_fair_first_contact",
     "discuss_b2c1_dealing_with_uncertainty",
     "a1p_20_review_unit2_complete",
-    "ielts_speaking_part1_lesson2_topics",
     "lesson-20-learning-review"
    ]
   },
@@ -120851,7 +121193,6 @@ window.WORDBANK={
     "prof_c1_02_negotiation_tactics",
     "bc_aliens_probability_b2c1",
     "lesson_14_zero_first_conditional",
-    "ielts_speaking_grammar_toolkit",
     "sp_b1_38_hypotheticals"
    ]
   },
@@ -122367,18 +122708,6 @@ window.WORDBANK={
    "lessons": [
     "su_a2_05_comparing_cultures",
     "acad_b1_27_cause_and_effect"
-   ]
-  },
-  "emphasise": {
-   "w": "emphasise",
-   "pos": "v",
-   "def": "to show that something is very important or strong",
-   "ex": "Use so and such to emphasise your feelings.",
-   "lessons": [
-    "su_a2_06_memorable_meals",
-    "ielts_spelling_results_day",
-    "acad_b1_29_reading_for_detail",
-    "Effective-Pronunciation-Lesson"
    ]
   },
   "active listening": {
@@ -124101,15 +124430,6 @@ window.WORDBANK={
     "su_a2_53_qualifications_required"
    ]
   },
-  "rewarding": {
-   "w": "rewarding",
-   "pos": "adj",
-   "def": "making you feel happy and satisfied",
-   "ex": "Helping children read is a rewarding job.",
-   "lessons": [
-    "su_a2_53_qualifications_required"
-   ]
-  },
   "skilled": {
    "w": "skilled",
    "pos": "adj",
@@ -124858,20 +125178,6 @@ window.WORDBANK={
    "lessons": [
     "b1_41_giving_presentation",
     "c1_pro_24_marketing_campaigns"
-   ]
-  },
-  "intonation": {
-   "w": "intonation",
-   "pos": "n",
-   "def": "the way your voice rises and falls when you speak",
-   "ex": "Your intonation shows whether you are asking a question.",
-   "lessons": [
-    "b1_41_giving_presentation",
-    "sp_a2_06_active_listening",
-    "sp_c1_73_native_expression",
-    "grammar_c1_07_questions_for_effect",
-    "pron_c1_05_intonation_attitude",
-    "Effective-Pronunciation-Lesson"
    ]
   },
   "emphasize": {
@@ -126313,15 +126619,6 @@ window.WORDBANK={
     "lesson-15-applications-review",
     "duolingo_det_practice_3",
     "grammar_b2_05_third_mixed_conditionals"
-   ]
-  },
-  "unwind": {
-   "w": "unwind",
-   "pos": "v",
-   "def": "to relax after work or a busy time",
-   "ex": "I unwind by listening to music in the bath.",
-   "lessons": [
-    "hobbies_free_time_a2"
    ]
   },
   "crafts": {
@@ -128851,15 +129148,6 @@ window.WORDBANK={
     "talk_eating_less_meat_b2c1"
    ]
   },
-  "cut back on": {
-   "w": "cut back on",
-   "pos": "phr v",
-   "def": "to reduce the amount of something you use or do",
-   "ex": "I'm trying to cut back on sugar this month.",
-   "lessons": [
-    "talk_eating_less_meat_b2c1"
-   ]
-  },
   "dietary requirement": {
    "w": "dietary requirement",
    "pos": "n",
@@ -130904,8 +131192,7 @@ window.WORDBANK={
    "def": "a particular way of looking at a situation",
    "ex": "Let's look at the problem from a different angle.",
    "lessons": [
-    "ct_b1_21_complex_questions",
-    "b1_26_ielts_speaking_practice"
+    "ct_b1_21_complex_questions"
    ]
   },
   "depth": {
@@ -133636,19 +133923,6 @@ window.WORDBANK={
     "lf_11_the_first_date"
    ]
   },
-  "rehearsed": {
-   "w": "rehearsed",
-   "pos": "adj",
-   "def": "practised many times before, so not natural",
-   "ex": "His jokes on the date sounded rehearsed.",
-   "lessons": [
-    "lf_11_the_first_date",
-    "rp_11_a_job_interview",
-    "wk_06_the_interview",
-    "sp_c1_74_impromptu_speaking",
-    "aviation_english_icao_exam_5"
-   ]
-  },
   "nerve": {
    "w": "nerve",
    "pos": "n",
@@ -134002,23 +134276,6 @@ window.WORDBANK={
    "ex": "My nephew wrote a silly limerick about a cat.",
    "lessons": [
     "limerick_laboratory"
-   ]
-  },
-  "syllable": {
-   "w": "syllable",
-   "pos": "n",
-   "def": "a single unit of sound in a word",
-   "ex": "The word banana has three syllables.",
-   "lessons": [
-    "limerick_laboratory",
-    "cla_alevel_02_the_sound_system",
-    "ielts-spelling-gym",
-    "pron_c1_01_rhythm_engine",
-    "qf_pronunciation_ed_adjectives",
-    "qf_pronunciation_final_ed",
-    "lesson-03-body-pegs",
-    "lesson-23-ben-system",
-    "grammar_b1_13_adjectives_adverbs_intermediate"
    ]
   },
   "punchline": {
@@ -141222,15 +141479,6 @@ window.WORDBANK={
     "wk_32_the_repair_counter"
    ]
   },
-  "second-hand": {
-   "w": "second-hand",
-   "pos": "adj",
-   "def": "already used or owned by someone else",
-   "ex": "We bought a second-hand sofa online.",
-   "lessons": [
-    "wk_32_the_repair_counter"
-   ]
-  },
   "tradesman": {
    "w": "tradesman",
    "pos": "n",
@@ -145939,17 +146187,6 @@ window.WORDBANK={
    "lessons": [
     "bc_global_branding_c1",
     "IELTS-Reading-Practice-Test-8"
-   ]
-  },
-  "emphasis": {
-   "w": "emphasis",
-   "pos": "n",
-   "def": "special importance given to something",
-   "ex": "The course puts emphasis on speaking skills.",
-   "lessons": [
-    "bc_global_branding_c1",
-    "lesson_32_inversion",
-    "rs_y11_sum2_30_06"
    ]
   },
   "brand image": {
@@ -151080,18 +151317,6 @@ window.WORDBANK={
     "lesson_48_art_gallery"
    ]
   },
-  "coherent": {
-   "w": "coherent",
-   "pos": "adj",
-   "def": "clear, logical and easy to follow",
-   "ex": "Give a coherent answer in two minutes.",
-   "lessons": [
-    "lesson_49_advanced_fluency_challenge",
-    "sp_c1_05_cohesion_flow",
-    "sp_prep_b1_36",
-    "ib_lesson_04_pacer_framework"
-   ]
-  },
   "at length": {
    "w": "at length",
    "pos": "phr",
@@ -152040,33 +152265,6 @@ window.WORDBANK={
     "ielts_reading_lesson_2_reading_skills"
    ]
   },
-  "abundance": {
-   "w": "abundance",
-   "pos": "n",
-   "def": "a very large amount of something",
-   "ex": "The region has an abundance of fresh fruit.",
-   "lessons": [
-    "ielts_speaking_grammar_toolkit"
-   ]
-  },
-  "participle clause": {
-   "w": "participle clause",
-   "pos": "phr",
-   "def": "a short clause using an -ing or -ed verb form",
-   "ex": "Walking home, I saw an old friend uses a participle clause.",
-   "lessons": [
-    "ielts_speaking_grammar_toolkit"
-   ]
-  },
-  "resident": {
-   "w": "resident",
-   "pos": "n",
-   "def": "a person who lives in a particular place",
-   "ex": "Local residents complained about the noise.",
-   "lessons": [
-    "ielts_speaking_grammar_toolkit"
-   ]
-  },
   "warm-up": {
    "w": "warm-up",
    "pos": "n",
@@ -152119,15 +152317,6 @@ window.WORDBANK={
    "ex": "The guests were mostly family and old friends.",
    "lessons": [
     "ielts_speaking_part1_band7"
-   ]
-  },
-  "refresh": {
-   "w": "refresh",
-   "pos": "v",
-   "def": "to help someone remember something again",
-   "ex": "Let me refresh your memory about the plan.",
-   "lessons": [
-    "ielts_speaking_part1_lesson2_topics"
    ]
   },
   "dry up": {
@@ -153425,15 +153614,6 @@ window.WORDBANK={
    "pos": "adv",
    "def": "in the middle of asking a question",
    "ex": "The video call dropped mid-question, just as it got interesting.",
-   "lessons": [
-    "ml_24_the_frozen_interview"
-   ]
-  },
-  "tricky": {
-   "w": "tricky",
-   "pos": "adj",
-   "def": "difficult and needing skill or care to deal with",
-   "ex": "That's a tricky question to answer.",
    "lessons": [
     "ml_24_the_frozen_interview"
    ]
@@ -158248,16 +158428,6 @@ window.WORDBANK={
     "acad_b1_12_comparing_contrasting"
    ]
   },
-  "cramped": {
-   "w": "cramped",
-   "pos": "adj",
-   "def": "too small for the people or things inside",
-   "ex": "We slept in a cramped tent for three nights.",
-   "lessons": [
-    "acad_b1_12_comparing_contrasting",
-    "grammar_c1_11_sophisticated_modification"
-   ]
-  },
   "coastline": {
    "w": "coastline",
    "pos": "n",
@@ -160909,15 +161079,6 @@ window.WORDBANK={
     "grammar_c2_09_negation_cohesion_discourse"
    ]
   },
-  "stingy": {
-   "w": "stingy",
-   "pos": "adj",
-   "def": "unwilling to spend or give money",
-   "ex": "He is too stingy to buy anyone a drink.",
-   "lessons": [
-    "grammar_c2_10_evaluative_language"
-   ]
-  },
   "patronizing": {
    "w": "patronizing",
    "pos": "adj",
@@ -161510,24 +161671,6 @@ window.WORDBANK={
    "ex": "They announced that they're expecting a baby in May.",
    "lessons": [
     "qf_falsefriend_spanish_embarazada"
-   ]
-  },
-  "schwa": {
-   "w": "schwa",
-   "pos": "n",
-   "def": "the weak, short vowel sound heard in many unstressed syllables",
-   "ex": "The first sound in about is a schwa.",
-   "lessons": [
-    "Effective-Pronunciation-Lesson"
-   ]
-  },
-  "chunk": {
-   "w": "chunk",
-   "pos": "n",
-   "def": "a short group of words said together without a break",
-   "ex": "Say each chunk smoothly, then pause briefly.",
-   "lessons": [
-    "Effective-Pronunciation-Lesson"
    ]
   },
   "gobsmacked": {
