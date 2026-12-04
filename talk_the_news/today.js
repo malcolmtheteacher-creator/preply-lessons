@@ -4506,8 +4506,1231 @@ window.NEWS = {
      "Some scientists argue that understanding the universe, even if it has no immediate use, makes human beings wiser and more humble as a species. To what extent do you agree with this view?"
     ]
    }
+  },
+  {
+   "id": "hong-kong-influencer-murder-conviction",
+   "order": 23,
+   "place": "Hong Kong, China",
+   "country": "China",
+   "region": "eastasia",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "4 Dec",
+   "title": {
+    "low": "Ex-husband and his family found guilty of killing influencer Abby Choi",
+    "high": "Hong Kong jury convicts three men over the murder and dismemberment of Abby Choi"
+   },
+   "teaser": {
+    "low": "A court found three men guilty of killing a famous Hong Kong woman in 2023.",
+    "high": "A Hong Kong jury has convicted an ex-husband and his father and brother of a premeditated killing that shocked the city."
+   },
+   "why": "The case raises questions about money, family loyalty, and how far courts should trust the accounts of defendants who blame each other.",
+   "exam": "To what extent do high-profile criminal cases change public attitudes toward violent crime in societies where such crime is rare?",
+   "hook": {
+    "low": "Can you ever really trust the people you used to be close to?",
+    "high": "When a family dispute turns violent, how much does each member share the blame?"
+   },
+   "text": {
+    "a2": "Abby Choi was a 28-year-old woman in Hong Kong. She was well known on social media. In February 2023, she went missing. Police later found her body in a rented flat.\n\nOn 4 December 2026, a court found three men guilty of her murder. They were her ex-husband Alex Kwong, his brother Anthony, and their father. All three will spend the rest of their lives in prison. The judge said the crime was not just a murder — it was far worse than that.",
+    "b1": "Abby Choi was a Hong Kong influencer known for sharing her life on social media. In February 2023, she was reported missing. Police found her remains in a flat on the edge of the city. She was 28 years old.\n\nThree members of her ex-husband's family were convicted of her murder on 4 December 2026. Alex Kwong, his brother Anthony, and their father Kwong Kau all received life sentences. The court heard that the killing was planned in advance. It was connected to a dispute over a luxury apartment worth around $7.6 million. The judge said the crime had destroyed a family and left four children without a mother.",
+    "b2": "Abby Choi was a Hong Kong influencer who regularly shared her life on social media. In February 2023, she went missing. Police found her dismembered remains in a rented flat. She was 28.\n\nOn 4 December 2026, a Hong Kong court convicted three members of her former husband's family of her murder. Alex Kwong, her ex-husband, his brother Anthony, and their father Kwong Kau were each sentenced to life in prison. The case centred on a dispute over a luxury apartment that Choi had bought in her father-in-law's name. When she decided to sell it, tensions within the family turned violent. Prosecutors argued the killing was planned, pointing to tools and equipment bought by the men before her death. All three had previously admitted to preventing the lawful burial of her body. During the trial, the defendants blamed each other for the killing itself, but the jury found all three guilty.",
+    "c1": "Abby Choi was a 28-year-old Hong Kong influencer who disappeared in February 2023. Police found her dismembered remains in a rented flat on the outskirts of the city. On 4 December 2026, a jury convicted her ex-husband Alex Kwong, his brother Anthony, and their father Kwong Kau of her murder. All three received life sentences.\n\nAt the heart of the case was a financial dispute over a luxury apartment in one of Hong Kong's most affluent districts. Choi had purchased the property under her former father-in-law's name to avoid additional taxes, while never intending to transfer ownership to him. She had, by most accounts, remained on good terms with the family after her divorce, supporting them financially and allowing them to live in the flat. When she decided to sell it in mid-2022, the relationship collapsed. Prosecutors argued the murder was premeditated, citing tools the men had bought in advance. The defence countered that there was no clear motive and that the killing, if anything, was impulsive. The defendants themselves gave conflicting accounts, each placing responsibility on another. The judge rejected that confusion as a defence, describing the treatment of Choi's body as \"abominable.\" The case attracted enormous attention in Hong Kong, a city where violent crime remains uncommon, and left four children without their mother."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "missing",
+      "pos": "adjective",
+      "def": "not able to be found",
+      "ex": "The police searched for the missing child for three days.",
+      "forms": [
+       "missing"
+      ]
+     },
+     {
+      "w": "remains",
+      "pos": "noun",
+      "def": "the body of a person after death",
+      "ex": "Workers found human remains near the river.",
+      "forms": [
+       "remains"
+      ]
+     },
+     {
+      "w": "convicted",
+      "pos": "verb",
+      "def": "officially found guilty of a crime by a court",
+      "ex": "He was convicted of theft and sent to prison.",
+      "forms": [
+       "convicted",
+       "conviction"
+      ]
+     },
+     {
+      "w": "murder",
+      "pos": "noun",
+      "def": "the crime of killing a person deliberately",
+      "ex": "She was charged with the murder of her neighbour.",
+      "forms": [
+       "murder",
+       "murdered"
+      ]
+     },
+     {
+      "w": "sentence",
+      "pos": "noun",
+      "def": "the punishment given by a judge",
+      "ex": "The judge gave him a ten-year sentence.",
+      "forms": [
+       "sentenced",
+       "sentences"
+      ]
+     },
+     {
+      "w": "dispute",
+      "pos": "noun",
+      "def": "a serious disagreement, often about money or rights",
+      "ex": "The two families had a long dispute over the land.",
+      "forms": [
+       "dispute"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "premeditated",
+      "pos": "adjective",
+      "def": "planned before it happens, not done in the moment",
+      "ex": "The prosecution argued that the attack was premeditated, not impulsive.",
+      "forms": [
+       "premeditated"
+      ]
+     },
+     {
+      "w": "dismembered",
+      "pos": "verb",
+      "def": "cut a body into separate parts",
+      "ex": "The court heard that the body had been dismembered after death.",
+      "forms": [
+       "dismembered",
+       "dismemberment"
+      ]
+     },
+     {
+      "w": "affluent",
+      "pos": "adjective",
+      "def": "wealthy, having a lot of money",
+      "ex": "They moved to a more affluent part of the city.",
+      "forms": [
+       "affluent"
+      ]
+     },
+     {
+      "w": "concocted",
+      "pos": "verb",
+      "def": "invented or made up, especially a false story or plan",
+      "ex": "The defence argued that the evidence had been concocted.",
+      "forms": [
+       "concocted"
+      ]
+     },
+     {
+      "w": "motive",
+      "pos": "noun",
+      "def": "the reason a person has for doing something, especially a crime",
+      "ex": "Police could find no clear motive for the attack.",
+      "forms": [
+       "motive",
+       "motives"
+      ]
+     },
+     {
+      "w": "verdict",
+      "pos": "noun",
+      "def": "the official decision made by a jury at the end of a trial",
+      "ex": "The jury returned a guilty verdict after two days of discussion.",
+      "forms": [
+       "verdict"
+      ]
+     },
+     {
+      "w": "abominable",
+      "pos": "adjective",
+      "def": "deeply shocking and morally wrong",
+      "ex": "The judge described the treatment of the victim as abominable.",
+      "forms": [
+       "abominable"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When did police find Abby Choi, and where?",
+     "In your country, do murder trials get a lot of attention in the news? Why do you think that is?",
+     "Do you think people who plan a crime together should all receive the same punishment, even if only one of them carried it out?"
+    ],
+    "high": [
+     "The defendants each blamed the others for the killing. What does the jury's unanimous verdict on two of the three men suggest about how the court viewed those claims?",
+     "Cases like this sometimes change how people think about those they are close to. Has a news story ever made you think differently about trust in your own life?",
+     "The defence argued the killing was impulsive rather than planned. How much do you think intent should affect the severity of a sentence for murder?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+     "date": "2026-12-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you usually follow news about crime or court cases?",
+     "Do you think people share too much personal information on social media?",
+     "Have you ever watched a TV drama or film about a court case? Did you enjoy it?"
+    ],
+    "p2": {
+     "task": "Describe a time when you heard about a crime or legal case that surprised you.",
+     "points": [
+      "What the case was about",
+      "When and how you heard about it",
+      "Who told you or where you read about it"
+     ],
+     "explain": "and explain why it surprised or affected you."
+    },
+    "p3": [
+     "Do you think courts in your country treat all people fairly, regardless of their background?",
+     "Some people say that financial disputes within families can turn very dangerous. Do you agree?",
+     "How much do you think social media fame changes the way a court case is reported or understood by the public?",
+     "When several people are accused of the same crime and each one blames the others, how should a court decide who is responsible?"
+    ]
+   }
+  },
+  {
+   "id": "nsa-ai-security-warning",
+   "order": 24,
+   "place": "Washington, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.9072,
+   "lon": -77.0369,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "US security agency warns that AI could break Bitcoin's safety",
+    "high": "NSA cryptography warning sends Bitcoin to a 28-month low"
+   },
+   "teaser": {
+    "low": "Bitcoin lost more than 14% of its value after warnings about AI and encryption",
+    "high": "A joint statement from US authorities and major tech firms raised fears that AI advances could undermine the cryptography protecting digital assets"
+   },
+   "why": "Whether governments and companies are right to panic now, or whether the threat is still too distant to justify the market reaction",
+   "exam": "To what extent should financial regulators act on potential technological threats before those threats become real?",
+   "hook": {
+    "low": "Would you trust a bank that told you it might not be safe in a few years?",
+    "high": "At what point should uncertainty about future technology be enough to change how we invest or save today?"
+   },
+   "text": {
+    "a2": "Bitcoin lost more than 14% of its value this week. The price fell to its lowest point in over two years. The reason was fear about the safety of the system that protects Bitcoin.\n\nThe US National Security Agency warned that artificial intelligence is developing fast. It said this could one day threaten the encryption that keeps digital money safe. Experts say Bitcoin is not broken today, but they are worried about the future.",
+    "b1": "Bitcoin fell sharply this week, dropping more than 14% to around $50,700. The price reached its lowest point since August 2024. The fall came after the US National Security Agency and several large technology companies warned that advances in artificial intelligence could one day threaten encryption — the system that keeps digital assets and sensitive data secure.\n\nEncryption is at the heart of how Bitcoin and other cryptocurrencies work. If AI becomes powerful enough to break it, the entire crypto industry could be at risk. Experts say there is no immediate danger, but the warnings were enough to shake confidence in the market. Shares in crypto companies such as Coinbase also fell sharply.",
+    "b2": "Bitcoin fell more than 14% this week to around $50,700, hitting its lowest price since August 2024. The drop followed a joint statement from major technology companies urging organisations to update their encryption systems as soon as possible. The US National Security Agency also issued a warning, saying that AI developments could affect the security of systems that depend on cryptography.\n\nCryptography — the technology used to secure data — underpins Bitcoin and the broader financial system. The NSA said the threat is not immediate but called for urgent upgrades to digital infrastructure. Analysts noted that concerns about quantum computing had already been building, and the new AI warnings added to that anxiety. Some investors remain calm: developers, they say, are already preparing upgrades for a post-quantum world. Others argue that the uncertainty alone is enough reason to stay out of the market until the picture becomes clearer.",
+    "c1": "Bitcoin fell more than 14% this week, reaching around $50,700 — a 28-month low — after a convergence of warnings from the US National Security Agency and several major technology companies. Their joint message was pointed: organisations should update their encryption systems as soon as possible, because advances in artificial intelligence are moving faster than expected and could, in time, undermine the cryptography on which digital assets depend.\n\nThe reaction was sharp but not, analysts suggest, entirely rational. Experts were clear that Bitcoin is not broken today and that no immediate threat exists. Nevertheless, confidence cracked. Part of the anxiety is cumulative: the crypto industry had already been bracing for the long-term threat posed by quantum computing, and the new AI warnings compressed that timeline in investors' minds. One analyst described the shift as the difference between a hurricane arriving in a week and arriving in a few days. Some voices argue the sell-off reflects deeper fragilities: a broader deleveraging across financial markets, political pressure in Washington, and the fact that Bitcoin has already lost roughly half its value since the start of the year. The question the market is now asking is not whether the cryptographic foundations of Bitcoin can be rebuilt — developers say they can — but whether investor confidence can survive the wait."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "encryption",
+      "pos": "noun",
+      "def": "a system that scrambles information so only the right person can read it",
+      "ex": "Banks use encryption to keep your account details safe.",
+      "forms": [
+       "encryption"
+      ]
+     },
+     {
+      "w": "cryptocurrency",
+      "pos": "noun",
+      "def": "digital money that exists only online and uses code to stay secure",
+      "ex": "She bought some cryptocurrency last year as an investment.",
+      "forms": [
+       "cryptocurrency",
+       "cryptocurrencies"
+      ]
+     },
+     {
+      "w": "security",
+      "pos": "noun",
+      "def": "the state of being protected from danger or attack",
+      "ex": "Good security means no one can steal your data.",
+      "forms": [
+       "security"
+      ]
+     },
+     {
+      "w": "warning",
+      "pos": "noun",
+      "def": "a statement that tells people to be careful about a danger",
+      "ex": "The government issued a warning about the new software.",
+      "forms": [
+       "warning",
+       "warnings"
+      ]
+     },
+     {
+      "w": "value",
+      "pos": "noun",
+      "def": "the amount of money something is worth",
+      "ex": "The value of his savings fell overnight.",
+      "forms": [
+       "value"
+      ]
+     },
+     {
+      "w": "digital",
+      "pos": "adjective",
+      "def": "existing in the form of computer data",
+      "ex": "We now keep almost everything in digital form.",
+      "forms": [
+       "digital"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "cryptography",
+      "pos": "noun",
+      "def": "the science of writing and breaking codes to protect information",
+      "ex": "Modern banking relies on cryptography to keep transactions private.",
+      "forms": [
+       "cryptography"
+      ]
+     },
+     {
+      "w": "undermine",
+      "pos": "verb",
+      "def": "to slowly weaken or damage something",
+      "ex": "Repeated scandals began to undermine trust in the institution.",
+      "forms": [
+       "undermine",
+       "undermining"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic systems a country or organisation needs to function",
+      "ex": "The government promised to invest in digital infrastructure.",
+      "forms": [
+       "infrastructure"
+      ]
+     },
+     {
+      "w": "imminent",
+      "pos": "adjective",
+      "def": "about to happen very soon",
+      "ex": "Officials said the threat was serious but not imminent.",
+      "forms": [
+       "imminent"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily damaged or broken, especially under pressure",
+      "ex": "Confidence in the market proved more fragile than expected.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "deleveraging",
+      "pos": "noun",
+      "def": "the process of reducing borrowed money from investments",
+      "ex": "Widespread deleveraging caused share prices to fall across the board.",
+      "forms": [
+       "deleveraging"
+      ]
+     },
+     {
+      "w": "durability",
+      "pos": "noun",
+      "def": "the ability to last or continue working over time",
+      "ex": "Investors questioned the durability of the recent recovery.",
+      "forms": [
+       "durability"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What made the price of Bitcoin fall this week?",
+     "Is it common in your country for people to invest in cryptocurrency?",
+     "Do you think governments should warn the public about financial risks, even when the danger is not certain?"
+    ],
+    "high": [
+     "What does the article suggest about the relationship between investor confidence and actual risk?",
+     "Has a warning about future danger ever changed a decision you made — financial or otherwise?",
+     "Should markets be allowed to react freely to uncertain threats, or should there be some form of intervention to prevent panic?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Saudigazette",
+     "headline": "Bitcoin tumbles after AI encryption warnings intensify crypto security fears",
+     "url": "https://saudigazette.com.sa/article/666732/world/bitcoin-tumbles-after-ai-encryption-warnings-intensify-crypto-security-fears",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "Do you use any apps or websites that require a password? How do you keep your passwords safe?",
+     "Have you ever worried that your personal data online might not be secure?",
+     "Do you follow news about technology, or do you find it too complicated?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt worried about your personal information being unsafe online.",
+     "points": [
+      "What the situation was",
+      "When it happened",
+      "What you did about it"
+     ],
+     "explain": "and explain how it changed the way you use technology."
+    },
+    "p3": [
+     "In general, do ordinary people understand enough about online security to protect themselves?",
+     "Should governments be responsible for protecting citizens' digital information, or is that the job of private companies?",
+     "Some experts say new technology always creates new dangers. Do you think the benefits of advances like AI outweigh the risks?",
+     "If a powerful new technology threatens the entire financial system, who should decide how quickly countries must respond, and how should that decision be made?"
+    ]
+   }
+  },
+  {
+   "id": "russian-nuclear-centre-incident",
+   "order": 25,
+   "place": "Sarov, Russia",
+   "country": "Russia",
+   "region": "europe",
+   "lat": 54.9167,
+   "lon": 43.3167,
+   "topic": "science",
+   "mood": "serious",
+   "dateText": "4 Dec",
+   "title": {
+    "low": "Five people die at Russian nuclear centre",
+    "high": "Fatal accident at secretive Russian nuclear weapons facility"
+   },
+   "teaser": {
+    "low": "Five workers died in an accident at a nuclear research site in Russia.",
+    "high": "An accident at Russia's main nuclear weapons research centre has killed five people, though officials say there is no radiation risk."
+   },
+   "why": "When an accident happens at a closed, secretive weapons facility, it is hard for the public to know whether official reassurances can be trusted.",
+   "exam": "To what extent should governments be required to give full public information about accidents at military or nuclear sites?",
+   "hook": {
+    "low": "Do you trust what your government tells you after an accident?",
+    "high": "When a government says \"everything is fine\" after a serious incident, how do you decide whether to believe it?"
+   },
+   "text": {
+    "a2": "Five people died in an accident at a nuclear research centre in Sarov, a city in Russia. The accident happened during planned maintenance work at one of the site's buildings. Officials say the building did not contain nuclear materials.\n\nThe city of Sarov is closed, which means ordinary people cannot go there freely. Russian officials said there was no danger to the public and that radiation levels were normal. The cause of the accident is still being investigated.",
+    "b1": "Five people were killed in an accident at a major nuclear research centre in Sarov, a closed city in Russia about 370 kilometres south-east of Moscow. The accident took place during scheduled maintenance work at one of the site's production buildings. Officials said the building was not used for nuclear materials.\n\nRussia's emergencies ministry confirmed the deaths and said radiation levels remained within normal limits. The city of Sarov is restricted — only people who work or live there are allowed in. Because of this, there was no independent check of what officials were saying. Authorities described the situation as under control and said there was no risk to the public or the surrounding environment.",
+    "b2": "Five people died in an accident at the Russian Federal Nuclear Centre in Sarov, a closed city roughly 370 kilometres south-east of Moscow. The incident happened during planned work at one of the centre's production sites, which officials said handled non-nuclear operations. Russia's emergencies ministry confirmed the deaths and stated that radiation levels were consistent with normal background values.\n\nSarov, formerly known as Arzamas-16, is the country's principal centre for nuclear weapons research. Access to the city is restricted, so there was no independent confirmation of the official account. The centre said the site had been contained and that there was no possibility of the incident spreading. Authorities were quick to reassure the public, but the combination of secrecy, a weapons research setting, and vague early statements left many questions unanswered.",
+    "c1": "Five people were killed in an accident at the Russian Federal Nuclear Centre near Sarov, a restricted city that has served as the heart of Russia's nuclear weapons programme since the Soviet era. The incident took place on Thursday evening during scheduled maintenance at one of the facility's production sites. Officials were careful to specify that the site did not handle fissile materials, and Russia's emergencies ministry reported that radiation monitoring showed levels within normal background ranges.\n\nWhat gives the story its edge is the near-total absence of independent verification. Sarov is a closed city; journalists and outside observers cannot simply enter. The centre's initial statement referred to \"serious consequences\" before subsequent communications shifted to firm reassurances. This pattern — an alarming phrase followed by rapid official calm — is familiar from past incidents at sensitive sites, and it raises a genuine question about whether the public account is complete. The cause of the accident was still under investigation at the time of reporting, and five families were left with no detailed explanation of how their relatives died."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "accident",
+      "pos": "noun",
+      "def": "something bad that happens that was not planned",
+      "ex": "Five people died in an accident at the facility.",
+      "forms": [
+       "accident"
+      ]
+     },
+     {
+      "w": "maintenance",
+      "pos": "noun",
+      "def": "work done to keep a building or machine in good condition",
+      "ex": "The accident happened during maintenance work.",
+      "forms": [
+       "maintenance"
+      ]
+     },
+     {
+      "w": "radiation",
+      "pos": "noun",
+      "def": "energy sent out from a nuclear material, which can be dangerous",
+      "ex": "Officials said radiation levels were normal.",
+      "forms": [
+       "radiation"
+      ]
+     },
+     {
+      "w": "restricted",
+      "pos": "adjective",
+      "def": "not open to everyone; controlled",
+      "ex": "Sarov is a restricted city.",
+      "forms": [
+       "restricted",
+       "restricted"
+      ]
+     },
+     {
+      "w": "confirm",
+      "pos": "verb",
+      "def": "to say officially that something is true",
+      "ex": "The ministry confirmed the deaths.",
+      "forms": [
+       "confirmed"
+      ]
+     },
+     {
+      "w": "investigation",
+      "pos": "noun",
+      "def": "an official process to find out what happened",
+      "ex": "The cause is still under investigation.",
+      "forms": [
+       "investigation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "fissile",
+      "pos": "adjective",
+      "def": "able to be split to release nuclear energy, used in weapons or reactors",
+      "ex": "Officials said the site did not handle fissile materials.",
+      "forms": [
+       "fissile"
+      ]
+     },
+     {
+      "w": "verification",
+      "pos": "noun",
+      "def": "the process of checking that something is true using independent evidence",
+      "ex": "There was no independent verification of the official account.",
+      "forms": [
+       "verification"
+      ]
+     },
+     {
+      "w": "reassurance",
+      "pos": "noun",
+      "def": "something said to make people feel less worried",
+      "ex": "Authorities were quick to offer reassurance after the accident.",
+      "forms": [
+       "reassurances"
+      ]
+     },
+     {
+      "w": "secretive",
+      "pos": "adjective",
+      "def": "deliberately keeping information hidden from others",
+      "ex": "Sarov is a secretive closed city.",
+      "forms": [
+       "secretive"
+      ]
+     },
+     {
+      "w": "recurrence",
+      "pos": "noun",
+      "def": "the happening of something bad a second time",
+      "ex": "The centre said there was no possibility of a recurrence.",
+      "forms": [
+       "recurrence"
+      ]
+     },
+     {
+      "w": "account",
+      "pos": "noun",
+      "def": "a description of events, especially an official one",
+      "ex": "The official account could not be checked independently.",
+      "forms": [
+       "account",
+       "official account"
+      ]
+     },
+     {
+      "w": "contain",
+      "pos": "verb",
+      "def": "to prevent something harmful from spreading",
+      "ex": "Emergency teams contained the site quickly.",
+      "forms": [
+       "contained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the accident happen, and what were the workers doing at the time?",
+     "Is there a place near where you live that the public is not allowed to enter? Why is it restricted?",
+     "If the government told you there was no danger after an accident, would you believe them? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that Sarov is a closed city suggest about how much the public can actually know about this incident?",
+     "Have you ever been in a situation where official information and your own instincts told you different things? What did you do?",
+     "Is it ever acceptable for a government to withhold details about an accident at a military facility, even when people have died?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Five dead in serious incident at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Five killed in fire at Russian nuclear research centre",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "date": "2026-12-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you generally trust the information that your government gives to the public?",
+     "Have you ever been in a situation where you felt you were not being told the whole truth about something important?",
+     "Do you think it is important for citizens to ask questions when officials make announcements?"
+    ],
+    "p2": {
+     "task": "Describe a time when you found it difficult to trust official information about an event.",
+     "points": [
+      "What the event or situation was",
+      "When and where it happened",
+      "What information you were given"
+     ],
+     "explain": "and explain what made you doubt it and how you found out more."
+    },
+    "p3": [
+     "Why do you think governments sometimes choose not to share full details about accidents or emergencies?",
+     "How can ordinary citizens check whether official statements about safety are accurate?",
+     "Some people argue that keeping certain facilities secret is necessary for national security. Do you think secrecy and public safety can go together?",
+     "When a government controls information about a dangerous event, what responsibilities do journalists and international organisations have?"
+    ]
+   }
+  },
+  {
+   "id": "russell-brand-appeal",
+   "order": 26,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Russell Brand appeals against his prison sentence",
+    "high": "Brand lodges appeal after rape and sexual assault convictions"
+   },
+   "teaser": {
+    "low": "The convicted entertainer wants a court to look at his case again.",
+    "high": "Brand has submitted a formal appeal against both his conviction and his ten-year sentence."
+   },
+   "why": "Whether celebrities can use fame and money to avoid justice, and whether social media companies should remove content that may harm victims.",
+   "exam": "To what extent do you think public figures receive different treatment from the justice system compared with ordinary people?",
+   "hook": {
+    "low": "Should YouTube remove a video if the government asks?",
+    "high": "When a government asks a private platform to remove content, should that platform be legally required to comply?"
+   },
+   "text": {
+    "a2": "Russell Brand is a British entertainer. Last month, a court found him guilty of rape and three counts of sexual assault. He was sent to prison for ten and a half years.\n\nBrand has now asked another court to look at his case again. This is called an appeal. A judge will read the request and decide if there should be a full hearing. Brand's wife also read a message from him on YouTube in which he said he was innocent. The British government asked YouTube to remove the video, but YouTube refused.",
+    "b1": "Russell Brand, a British comedian and TV personality, was convicted last month of raping one woman and sexually assaulting three others. A court sentenced him to ten and a half years in prison. He is currently held at HMP Littlehey, a prison in England mainly for male sex offenders.\n\nBrand has now submitted an appeal against both his conviction and his sentence. A judge will review the application and decide whether it deserves a full hearing. That process can take several months. Meanwhile, Brand's wife recorded herself reading a message from him on YouTube in which he denied his guilt. The British government asked the platform to remove the video, arguing it could cause distress to his victims, but YouTube declined.",
+    "b2": "Russell Brand, a British comedian and former TV presenter who later built a following as a conservative commentator online, was convicted last month of one count of rape and three counts of sexual assault. The judge at Southwark Crown Court described him as a \"sexual predator\" who had used his status and arrogance to abuse women. He received a sentence of ten and a half years.\n\nBrand has since submitted a formal application to the Court of Appeal, challenging both his conviction and his sentence. A judge will now assess whether the application is strong enough to proceed to a full hearing before two or three judges, a process that may take months. His appeal fell within the permitted 28-day window following sentencing. Since his conviction, London police have opened further investigations after at least two more women alleged misconduct. A separate controversy arose when Brand's wife posted a YouTube video in which she read out a statement from him denying his guilt. UK authorities sought to have the video removed on the grounds that it risked distressing his victims, but YouTube's parent company Google refused, stating the video did not violate its own rules.",
+    "c1": "Russell Brand, the British entertainer who reinvented himself in recent years as a conservative online commentator, was convicted last month at Southwark Crown Court of raping one woman and sexually assaulting three others. During sentencing, Justice Bennathan described Brand as a man who had used fame and \"staggering arrogance\" to prey on women. He was sentenced to ten and a half years, and is now held at HMP Littlehey in Cambridgeshire, a facility primarily for male sex offenders.\n\nBrand has submitted a formal appeal against both his conviction and sentence, within the 28-day window the law allows. A single judge will first determine whether the application has sufficient merit to proceed to a full hearing before a panel of two or three judges. The case has opened wider questions that reach beyond Brand himself. At least two further women have reported alleged misconduct to London police since the verdict, and some commentators have called for consent laws to be revisited. A separate dispute has also emerged over a YouTube video in which Brand's wife read out a statement on his behalf denying guilt — a recording Brand reportedly made from inside prison. UK authorities argued the video breached rules prohibiting prisoners from making public statements likely to distress their victims and sought its removal, but Google declined, saying the content did not break the platform's own policies. The standoff has sharpened a long-running debate about the limits of platform self-regulation when that regulation conflicts directly with the interests of victims."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "convicted",
+      "pos": "adjective",
+      "def": "officially found guilty of a crime by a court",
+      "ex": "The court found him convicted of three offences.",
+      "forms": [
+       "convicted"
+      ]
+     },
+     {
+      "w": "appeal",
+      "pos": "noun",
+      "def": "a formal request for a higher court to review a decision",
+      "ex": "She won her appeal and was released.",
+      "forms": [
+       "appeal"
+      ]
+     },
+     {
+      "w": "sentence",
+      "pos": "noun",
+      "def": "the punishment a judge gives after someone is found guilty",
+      "ex": "The judge gave him a long sentence.",
+      "forms": [
+       "sentence",
+       "sentenced"
+      ]
+     },
+     {
+      "w": "assault",
+      "pos": "noun",
+      "def": "the crime of attacking someone physically or sexually",
+      "ex": "He was charged with assault.",
+      "forms": [
+       "assault"
+      ]
+     },
+     {
+      "w": "guilty",
+      "pos": "adjective",
+      "def": "having done something that is against the law",
+      "ex": "The jury said he was guilty.",
+      "forms": [
+       "guilty"
+      ]
+     },
+     {
+      "w": "victim",
+      "pos": "noun",
+      "def": "a person who has been harmed by someone else's actions",
+      "ex": "The victim spoke in court.",
+      "forms": [
+       "victims"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "conviction",
+      "pos": "noun",
+      "def": "the official result when a court finds someone guilty",
+      "ex": "His conviction was reported around the world.",
+      "forms": [
+       "conviction"
+      ]
+     },
+     {
+      "w": "merit",
+      "pos": "noun",
+      "def": "the quality of being good enough to deserve serious attention",
+      "ex": "The judge decided the case had merit.",
+      "forms": [
+       "merits"
+      ]
+     },
+     {
+      "w": "predator",
+      "pos": "noun",
+      "def": "a person who repeatedly harms or exploits others for their own gain",
+      "ex": "The judge called him a serial predator.",
+      "forms": [
+       "predator"
+      ]
+     },
+     {
+      "w": "distress",
+      "pos": "noun",
+      "def": "a state of serious worry, pain, or suffering",
+      "ex": "The video caused great distress to those involved.",
+      "forms": [
+       "distress"
+      ]
+     },
+     {
+      "w": "self-regulation",
+      "pos": "noun",
+      "def": "the practice of an industry or company setting and enforcing its own rules",
+      "ex": "Critics say social media self-regulation is not enough.",
+      "forms": [
+       "self-regulation"
+      ]
+     },
+     {
+      "w": "alleged",
+      "pos": "adjective",
+      "def": "said to be true but not yet officially proved",
+      "ex": "Several alleged victims came forward after the trial.",
+      "forms": [
+       "alleged"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "an online service that hosts and distributes content created by others",
+      "ex": "The platform refused to remove the video.",
+      "forms": [
+       "platform",
+       "platform's"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What crime was Russell Brand found guilty of, and how long is his prison sentence?",
+     "In your country, can people usually ask a higher court to look at their case again after they are convicted?",
+     "Do you think social media companies should remove content when a government asks them to? Why or why not?"
+    ],
+    "high": [
+     "What does the judge's description of Brand as having used \"staggering arrogance\" suggest about how the court viewed his behaviour beyond the specific charges?",
+     "Have you ever seen a situation — in the news or in your own experience — where someone's fame or social status seemed to affect how seriously people took an accusation against them?",
+     "To what extent should a private technology company be required to follow government requests that are not backed by law?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Russell Brand lodges appeal after rape and sexual assault convictions",
+     "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-03"
+    },
+    {
+     "outlet": "DW",
+     "headline": "UK: Russell Brand to appeal rape, sexual assault convictions",
+     "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you think being famous changes the way people treat you in everyday life?",
+     "Have you ever changed your opinion of a public figure after learning something new about them?",
+     "Do you think it is important for well-known people to be good role models?"
+    ],
+    "p2": {
+     "task": "Describe a time when your opinion of a famous or well-known person changed significantly.",
+     "points": [
+      "Who the person was",
+      "When and how your opinion changed",
+      "What you heard or read that changed your view"
+     ],
+     "explain": "and explain how it made you think about fame and trust differently."
+    },
+    "p3": [
+     "Do you think famous or wealthy people are able to get better treatment in the legal system than ordinary people?",
+     "Should social media platforms remove content posted by someone who has been convicted of a serious crime? Why or why not?",
+     "Some argue that the legal process for appeals is too slow and allows guilty people to remain free for too long. Do you agree?",
+     "How should society balance the right of a convicted person to appeal their sentence against the need to protect those who have been harmed?"
+    ]
+   }
+  },
+  {
+   "id": "israeli-coalition-politics",
+   "order": 27,
+   "place": "Jerusalem, Israel",
+   "country": "Israel",
+   "region": "mideast",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "2 Dec",
+   "title": {
+    "low": "Israel may get a new government by Sunday",
+    "high": "Eisenkot races to form coalition before deadline expires"
+   },
+   "teaser": {
+    "low": "A new leader is trying to build a government in Israel before this Sunday.",
+    "high": "With 13 seats still to find and a deadline looming, Eisenkot's bid to replace Netanyahu hangs in the balance."
+   },
+   "why": "Whether a government without a full majority should be allowed to take power, and what it means for peace and security in the region.",
+   "exam": "To what extent should a political leader be permitted to form a government before securing a parliamentary majority?",
+   "hook": {
+    "low": "Should a leader be allowed to govern without a majority vote?",
+    "high": "Is it ever democratic to let a leader take power before they have secured majority support?"
+   },
+   "text": {
+    "a2": "Gadi Eisenkot is trying to form a new government in Israel. He has until Sunday 6 December to do it. At the moment, he has 48 seats in parliament, but he needs 61 to have a majority.\n\nSeveral important jobs in the new government are already planned. Avigdor Lieberman may become defence minister. Naftali Bennett, a former prime minister, may take charge of the country's finances. If Eisenkot fails to form a government, the job may go back to Benjamin Netanyahu.",
+    "b1": "Gadi Eisenkot is working quickly to form Israel's next government before a deadline of 6 December. He currently has the support of 48 members of parliament, but needs 61 for a majority. Despite this, coalition deals with his main partners are already in place, and key cabinet roles are taking shape.\n\nAvigdor Lieberman, a right-wing politician who wants to end military exemptions for ultra-Orthodox men, is expected to become defence minister. Naftali Bennett, a former prime minister, looks likely to take the finance post. His most urgent tasks would be passing a budget and managing rising defence costs. If Eisenkot cannot put a government together in time, the mandate could return to Benjamin Netanyahu.",
+    "b2": "Gadi Eisenkot is trying to build a government before a 6 December deadline set by Israel's president. He has signed coalition deals with all members of the so-called \"change bloc,\" but still holds only 48 of the 61 parliamentary seats needed for a majority. Even so, the shape of his cabinet is becoming clearer.\n\nAvigdor Lieberman, leader of the right-wing Yisrael Beiteinu party and a former defence minister, is expected to return to that role. He has pushed strongly for ultra-Orthodox men to lose their long-standing exemption from military service. Naftali Bennett, once prime minister and a settler leader, is set to take the finance portfolio, where he will face pressure to pass the 2027 budget and fund sharply rising military spending. Yair Golan, a former general, is expected to lead the National Security ministry, replacing Itamar Ben-Gvir, who was convicted of criminal offences and whose time in office coincided with a surge in settler violence. If Eisenkot falls short, Netanyahu could regain the mandate to govern.",
+    "c1": "Gadi Eisenkot is in a race against a 6 December deadline to form Israel's 38th government, having secured coalition agreements across the \"change bloc\" but still commanding only 48 of the 61 seats required for a parliamentary majority. His stated intention is to present the coalition before the deadline expires, even without a guaranteed majority in hand — a move that would be constitutionally possible but politically precarious.\n\nThe emerging cabinet reflects both continuity and sharp departures. Avigdor Lieberman, a security hawk and long-standing opponent of Netanyahu, is expected to return to the defence ministry he held from 2016 to 2018. His firm commitment to conscripting ultra-Orthodox men sets him against a religious constituency that has enjoyed statutory exemptions for decades. Naftali Bennett, whose 2021 government drew criticism from the right for including an Arab party, is set to take the finance portfolio amid urgent pressure to fund soaring military expenditure and pass a delayed budget. Yair Golan, a former general, would replace Itamar Ben-Gvir at the National Security ministry — a figure whose tenure became internationally associated with unchecked settler violence against Palestinians. Should Eisenkot fail to present a government in time, the mandate reverts to Netanyahu, giving the coalition an incentive to move fast even at the cost of governing without a secure majority."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of a total number",
+      "ex": "The party needed a majority of votes to win the election.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "deadline",
+      "pos": "noun",
+      "def": "the last day or time when something must be done",
+      "ex": "The students had a deadline of Friday to hand in their essays.",
+      "forms": [
+       "deadline"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of different parties that agree to work together",
+      "ex": "The two parties formed a coalition to run the city.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "cabinet",
+      "pos": "noun",
+      "def": "the group of senior ministers who run a government",
+      "ex": "The prime minister met with her cabinet every Monday morning.",
+      "forms": [
+       "cabinet"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of elected people who make a country's laws",
+      "ex": "The new law was voted on in parliament last week.",
+      "forms": [
+       "parliament"
+      ]
+     },
+     {
+      "w": "finance",
+      "pos": "noun",
+      "def": "the management of a country's or organisation's money",
+      "ex": "He studied finance before becoming a government minister.",
+      "forms": [
+       "finance",
+       "finances"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "mandate",
+      "pos": "noun",
+      "def": "the authority given to a leader to govern, usually after an election",
+      "ex": "If the talks fail, the president will withdraw the mandate.",
+      "forms": [
+       "mandate"
+      ]
+     },
+     {
+      "w": "precarious",
+      "pos": "adjective",
+      "def": "uncertain and likely to become worse or fall apart",
+      "ex": "The government's position became precarious after three members resigned.",
+      "forms": [
+       "precarious"
+      ]
+     },
+     {
+      "w": "constituency",
+      "pos": "noun",
+      "def": "a group of voters that a politician represents or depends on",
+      "ex": "Tax cuts were popular with his core constituency.",
+      "forms": [
+       "constituency"
+      ]
+     },
+     {
+      "w": "exemption",
+      "pos": "noun",
+      "def": "official permission to avoid a rule or duty that others must follow",
+      "ex": "Religious groups had long argued for an exemption from the new law.",
+      "forms": [
+       "exemption",
+       "exemptions"
+      ]
+     },
+     {
+      "w": "expenditure",
+      "pos": "noun",
+      "def": "the total amount of money a government or organisation spends",
+      "ex": "Defence expenditure rose sharply during the conflict.",
+      "forms": [
+       "expenditure"
+      ]
+     },
+     {
+      "w": "statutory",
+      "pos": "adjective",
+      "def": "required or controlled by law",
+      "ex": "Employees have a statutory right to paid holidays.",
+      "forms": [
+       "statutory"
+      ]
+     },
+     {
+      "w": "surge",
+      "pos": "noun",
+      "def": "a sudden and large increase in something",
+      "ex": "There was a surge in applications after the announcement.",
+      "forms": [
+       "surge"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the deadline for Eisenkot to form a government?",
+     "In your country, is it common for parties to form coalitions? How does it usually work?",
+     "Do you think a leader should be allowed to govern without a majority? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest would happen to Netanyahu if Eisenkot successfully forms a government before the deadline?",
+     "Have you ever lived through a period of political uncertainty in your own country? How did it affect daily life?",
+     "Is a coalition government ever as effective as a single-party majority government? What are the trade-offs?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Israeli government: Eisenkot lines up key cabinet posts amid speculation he will stake claim without majority",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/",
+     "date": "2026-12-02"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in politics in your country? Do you follow the news about it?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think it matters who leads a country? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when a political event in your country or another country made a strong impression on you.",
+     "points": [
+      "What the event was",
+      "When it happened and how you heard about it",
+      "What the result or outcome was"
+     ],
+     "explain": "and explain why it stayed in your memory."
+    },
+    "p3": [
+     "Do you think a government that does not have a full majority in parliament can still work effectively?",
+     "Some countries have very strict rules about who can serve in the military. Do you think those rules should apply equally to everyone?",
+     "How important is it for a country to pass a national budget on time, and what can go wrong if it does not?",
+     "In your view, should a politician who has been convicted of a criminal offence be allowed to continue working in government?"
+    ]
+   }
+  },
+  {
+   "id": "woolworths-fake-discounts",
+   "order": 28,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "topic": "money",
+   "mood": "serious",
+   "dateText": "4 Dec",
+   "title": {
+    "low": "Australia's biggest supermarket cheated customers with fake sales",
+    "high": "Woolworths found guilty of disguising price rises as discounts"
+   },
+   "teaser": {
+    "low": "A court says Woolworths raised prices first, then called them discounted.",
+    "high": "A federal judge rules Woolworths' \"Price Dropped\" promotions were not genuine savings."
+   },
+   "why": "Whether supermarkets should face heavy fines, and whether two companies controlling most of a country's food supply is a problem.",
+   "exam": "To what extent should governments regulate how supermarkets advertise prices to consumers?",
+   "hook": {
+    "low": "Have you ever felt tricked by a sale price in a shop?",
+    "high": "How much responsibility do consumers have to check whether advertised discounts are real?"
+   },
+   "text": {
+    "a2": "Australia's biggest supermarket, Woolworths, ran a promotion called \"Price Dropped.\" The company said prices on hundreds of products were lower. But a court has decided this was not true. The judge said the discounts were not genuine.\n\nWoolworths had raised prices on items like biscuits and washing powder before showing them as reduced. Customers were sometimes paying more than they had a month earlier. The company must now face a penalty. Australia's other large supermarket, Coles, lost a nearly identical case earlier this year.",
+    "b1": "An Australian court has ruled that Woolworths, one of the country's two dominant supermarkets, misled customers with its \"Price Dropped\" promotions. A federal judge found that the company raised prices on 260 products before advertising them as discounted. The savings were not genuine, the judge said, because the higher prices had not been in place long enough to count as the normal price.\n\nWoolworths argued that its price rises were caused by inflation and increased supplier costs, and that it passed on discounts to customers as quickly as it could. The court did not accept this defence. The supermarket now faces a financial penalty, as does Coles, which lost a near-identical case earlier in 2026. Together the two chains control around two-thirds of Australia's grocery market.",
+    "b2": "Australia's Federal Court has ruled that supermarket giant Woolworths broke consumer law by running misleading discount promotions. The company's \"Price Dropped\" campaign advertised savings on 260 products, but the court found that Woolworths had raised those prices shortly before the promotions began. The judge ruled that the higher prices had not been in place for a reasonable period, so the claimed discounts were not genuine. In several cases, customers were paying more than they had the previous month.\n\nWoolworths argued that the price increases were commercially justified, driven by post-pandemic inflation and rising supplier costs, and that it had moved quickly to offer customers relief. The court rejected that reasoning. Both Woolworths and its main rival Coles, which lost a nearly identical case in May, now face penalties that have not yet been set. The two supermarkets together hold about two-thirds of the Australian grocery market, and both have faced growing public and government pressure over pricing practices in recent years.",
+    "c1": "Australia's Federal Court has found that Woolworths, one half of the country's supermarket duopoly, misled consumers through its \"Price Dropped\" promotional campaign. Justice Michael O'Bryan ruled that the company raised prices on 260 products for a period too short to establish them as the genuine regular price, then presented the subsequent reductions as real savings. In a number of cases, the so-called discounted price was still higher than what customers had been paying a month before the promotion began.\n\nWoolworths mounted a defence grounded in economic circumstance, arguing that post-pandemic inflation and sharp increases in supplier costs had made the price rises commercially necessary, and that offering discounts quickly was itself a form of consumer support. The court found this insufficient to establish that the savings were genuine in any meaningful sense. The ruling follows a near-identical judgment against Coles in May, leaving both companies facing penalties yet to be determined. The cases have sharpened a wider debate in Australia about the consequences of allowing two retailers to control roughly two-thirds of the national grocery market, with critics arguing that the structure itself removes the competitive pressure that normally keeps pricing honest."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "mislead",
+      "pos": "verb",
+      "def": "to make someone believe something that is not true",
+      "ex": "The advertisement misled customers about the real price.",
+      "forms": [
+       "misled"
+      ]
+     },
+     {
+      "w": "discount",
+      "pos": "noun",
+      "def": "a reduction in the usual price of something",
+      "ex": "She got a discount on the washing powder.",
+      "forms": [
+       "discount",
+       "discounts"
+      ]
+     },
+     {
+      "w": "genuine",
+      "pos": "adjective",
+      "def": "real and exactly what it appears to be",
+      "ex": "The sale was not genuine — prices had gone up first.",
+      "forms": [
+       "genuine"
+      ]
+     },
+     {
+      "w": "promotion",
+      "pos": "noun",
+      "def": "a special offer to encourage people to buy something",
+      "ex": "The supermarket ran a promotion on biscuits.",
+      "forms": [
+       "promotion",
+       "promotions"
+      ]
+     },
+     {
+      "w": "penalty",
+      "pos": "noun",
+      "def": "a punishment, usually a fine, for breaking a rule or law",
+      "ex": "The company faces a large penalty for breaking the law.",
+      "forms": [
+       "penalty"
+      ]
+     },
+     {
+      "w": "ruling",
+      "pos": "noun",
+      "def": "an official decision made by a judge or court",
+      "ex": "The ruling said the discounts were not real.",
+      "forms": [
+       "ruling"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "duopoly",
+      "pos": "noun",
+      "def": "a market controlled by exactly two companies",
+      "ex": "The two supermarkets form a duopoly in Australia.",
+      "forms": [
+       "duopoly"
+      ]
+     },
+     {
+      "w": "scrutiny",
+      "pos": "noun",
+      "def": "very careful and critical attention or examination",
+      "ex": "The company came under scrutiny over its pricing.",
+      "forms": [
+       "scrutiny"
+      ]
+     },
+     {
+      "w": "commercially justified",
+      "pos": "phrase",
+      "def": "done for a valid business reason, not to deceive",
+      "ex": "The firm said the price rises were commercially justified.",
+      "forms": [
+       "commercially justified"
+      ]
+     },
+     {
+      "w": "alleged",
+      "pos": "adjective",
+      "def": "claimed but not yet proven",
+      "ex": "There were alleged breaches of consumer law.",
+      "forms": [
+       "alleged"
+      ]
+     },
+     {
+      "w": "anti-competitive",
+      "pos": "adjective",
+      "def": "designed to prevent fair competition between businesses",
+      "ex": "The regulator investigated anti-competitive practices.",
+      "forms": [
+       "anti-competitive"
+      ]
+     },
+     {
+      "w": "price gouging",
+      "pos": "noun",
+      "def": "charging unfairly high prices, especially when people have few alternatives",
+      "ex": "Shoppers accused the supermarket of price gouging.",
+      "forms": [
+       "price gouging"
+      ]
+     },
+     {
+      "w": "watchdog",
+      "pos": "noun",
+      "def": "an organisation that checks whether companies are following the rules",
+      "ex": "The consumer watchdog took the company to court.",
+      "forms": [
+       "watchdog"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Woolworths do before it advertised its \"Price Dropped\" discounts?",
+     "Do supermarkets in your country ever run promotions that seem misleading?",
+     "Should Woolworths be made to pay a large fine, or is a court ruling enough?"
+    ],
+    "high": [
+     "What reasoning did Woolworths use to defend itself, and why did the court reject it?",
+     "Have you ever looked closely at whether a sale price in a shop was genuinely lower than before?",
+     "Is it possible for consumers to protect themselves against this kind of misleading pricing, or does the responsibility lie entirely with regulators?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you enjoy shopping for food, or do you find it a chore?",
+     "Do you usually look for discounts or special offers when you go shopping?",
+     "Have you ever felt that a price in a shop was not fair or honest?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt you had been misled or treated unfairly as a customer.",
+     "points": [
+      "What you bought or tried to buy",
+      "When and where it happened",
+      "What made you feel something was wrong"
+     ],
+     "explain": "and explain what you did about it and how it made you feel."
+    },
+    "p3": [
+     "Do you think supermarkets in your country are honest about the prices they charge customers?",
+     "Should the government do more to protect shoppers from misleading advertising? What could it do?",
+     "In many countries, just two or three large supermarkets control most of the food supply. What problems can this cause for consumers?",
+     "Some economists argue that heavy fines alone are not enough to stop large companies from breaking consumer law. What other measures could be effective?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
