@@ -1,5 +1,15 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "convicts": {means: "finds officially guilty in a court", ex: "\"Court convicts man of fraud after three-week trial\""},
+  "gruesome": {means: "extremely unpleasant and involving violence or death", ex: "\"Gruesome details emerge in city-centre attack case\""},
+  "tumbles": {means: "falls quickly and sharply in price or value", ex: "TECH SHARES TUMBLE AS RATE FEARS GROW"},
+  "lodges": {means: "formally submits or registers an official document", ex: "BRAND LODGES APPEAL AFTER CONVICTION"},
+  "stakes a claim": {means: "tries to take something before it is officially decided", ex: "OPPOSITION LEADER STAKES CLAIM TO PM ROLE AFTER ELECTION COLLAPSE"},
+  "bloc": {means: "a group of countries or parties that act together", ex: "CHANGE BLOC SIGNS DEAL WITH EISENKOT TEAM"},
+  "misled": {means: "deceived or given a false impression", ex: "Airline misled passengers over refund policy, watchdog says"},
+  "ruling": {means: "an official decision from a court", ex: "Court ruling forces bank to repay customers millions"},
+  "watchdog": {means: "an organisation that monitors and enforces rules in an industry", ex: "Food watchdog launches probe into labelling claims"},
+  "race": {means: "a competition to be the first to do something", ex: "MOON RACE: US AND CHINA BOTH AIM FOR 2028 LANDING"},
   "tripped up": {means: "caused someone to make a mistake", ex: "MINISTER TRIPPED UP BY BASIC GEOGRAPHY QUESTION ON LIVE TV"},
   "bruising": {means: "describes an experience that is damaging and very hard to get through", ex: "BRUISING TALKS LEAVE TRADE DEAL IN DOUBT"},
   "grilling": {means: "an occasion when someone is questioned in a very tough and direct way", ex: "CEO FACES GRILLING OVER DATA LEAK"},
