@@ -1,5 +1,16 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "envoys": {means: "officials sent to represent a government in talks or abroad", ex: "Trump envoys arrive in Kyiv for peace talks"},
+  "downed": {means: "shot down or made to crash", ex: "Drone downed over disputed border zone"},
+  "tapped": {means: "chosen or selected for a role", ex: "TRUMP TAPS GENERAL FOR DEFENCE SECRETARY POST"},
+  "ousts": {means: "forces someone out of a position", ex: "PRESIDENT OUSTS ADVISER AFTER SECURITY BREACH"},
+  "wrapped": {means: "finished and presented as a package; here used as the name of Spotify's annual review feature", ex: "Spotify Wrapped: Your year in music, delivered"},
+  "stats": {means: "short for statistics; numbers that show facts", ex: "Wrapped stats show listeners prefer old hits"},
+  "flops": {means: "films that failed badly with audiences and critics", ex: "CAINE LAUGHS OFF LIFETIME OF FLOPS IN FINAL INTERVIEW"},
+  "ousted": {means: "removed from power by force or pressure", ex: "LONGTIME LEADER OUSTED AFTER DISPUTED VOTE"},
+  "flop": {means: "a product or performance that fails badly", ex: "STREAMING NUMBERS CANNOT SAVE LABEL'S NEW ALBUM FROM BEING A FLOP"},
+  "renames": {means: "gives a new name to", ex: "President renames landmark in honour of actor."},
+  "posthumously": {means: "after a person has died", ex: "QUEEN POSTHUMOUSLY AWARDED NATIONAL HONOUR"},
   "convicts": {means: "finds officially guilty in a court", ex: "\"Court convicts man of fraud after three-week trial\""},
   "gruesome": {means: "extremely unpleasant and involving violence or death", ex: "\"Gruesome details emerge in city-centre attack case\""},
   "tumbles": {means: "falls quickly and sharply in price or value", ex: "TECH SHARES TUMBLE AS RATE FEARS GROW"},
