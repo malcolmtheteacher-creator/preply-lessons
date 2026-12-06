@@ -1,5 +1,10 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "winning": {means: "gaining", ex: "\"Pakistani stars winning fans across the border\""},
+  "berth": {means: "a place in a competition", ex: "\"Italy clinch berth in Brazil with second-leg win\""},
+  "rout": {means: "a very heavy defeat", ex: "\"Norway's 7-0 rout ends Wales' qualification hopes\""},
+  "divides": {means: "splits opinion between two groups", ex: "GOVERNMENT'S NEW TAX PLAN DIVIDES VOTERS"},
+  "marks": {means: "means to officially remember a date or event", ex: "\"City marks 10 years since the flood\""},
   "envoys": {means: "officials sent to represent a government in talks or abroad", ex: "Trump envoys arrive in Kyiv for peace talks"},
   "downed": {means: "shot down or made to crash", ex: "Drone downed over disputed border zone"},
   "tapped": {means: "chosen or selected for a role", ex: "TRUMP TAPS GENERAL FOR DEFENCE SECRETARY POST"},
