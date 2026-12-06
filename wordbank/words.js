@@ -3192,6 +3192,23 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "booker_prize_2026_c1",
+   "title": "The Booker Prize 2026: Read Like a Critic",
+   "level": "",
+   "words": [
+    "shortlist",
+    "genre",
+    "premise",
+    "prose",
+    "drag",
+    "uneven",
+    "baffling",
+    "ambitious",
+    "verdict",
+    "blurb"
+   ]
+  },
+  {
    "id": "bq_02_same_ship_c1",
    "title": "Is It Still the Same Ship?",
    "level": "",
@@ -4402,6 +4419,23 @@ window.WORDBANK={
     "confirm",
     "credibility",
     "bias"
+   ]
+  },
+  {
+   "id": "nobel_prize_2026_anne_carson_c1",
+   "title": "Anne Carson and the 2026 Nobel Prize in Literature",
+   "level": "",
+   "words": [
+    "oeuvre",
+    "classical",
+    "verse",
+    "genre-bending",
+    "myth",
+    "retelling",
+    "fragment",
+    "estranged",
+    "elegy",
+    "learned"
    ]
   },
   {
@@ -40193,8 +40227,8 @@ window.WORDBANK={
   },
   {
    "id": "ielts_speaking_part1",
-   "title": "IELTS Speaking Part 1 - Your First Step",
-   "level": "",
+   "title": "IELTS Speaking Part 1: Your First Answers",
+   "level": "B2",
    "words": [
     "extended",
     "warm-up",
@@ -40206,7 +40240,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_speaking_part1_band7",
-   "title": "IELTS Speaking Part 1 - Sounding Natural (Band 7)",
+   "title": "IELTS Speaking Part 1: Sounding Natural",
    "level": "B2",
    "words": [
     "downside",
@@ -40219,8 +40253,8 @@ window.WORDBANK={
   },
   {
    "id": "ielts_speaking_part2",
-   "title": "IELTS Speaking Part 2 - The Long Turn",
-   "level": "B1",
+   "title": "IELTS Speaking Part 2: The Long Turn",
+   "level": "B2",
    "words": [
     "dry up",
     "preparation",
@@ -40232,7 +40266,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_speaking_part3",
-   "title": "IELTS Speaking Part 3 - The Discussion",
+   "title": "IELTS Speaking Part 3: The Discussion",
    "level": "B2",
    "words": [
     "shrink",
@@ -52857,12 +52891,13 @@ window.WORDBANK={
   },
   "myth": {
    "w": "myth",
-   "pos": "n",
+   "pos": "noun",
    "def": "a widely held story or belief that expresses a group’s values, whether or not it is literally true.",
    "ex": "A nation’s myth need not be false; it is simply a story that a people tells itself to explain who it is.",
    "lessons": [
     "amst_01_what_is_american_studies",
     "behind_the_screen_2001_a_space_odyssey",
+    "nobel_prize_2026_anne_carson_c1",
     "odyssey_ire_dynasties",
     "short_history_christopher_columbus",
     "short_history_the_great_wall_of_china",
@@ -62586,12 +62621,13 @@ window.WORDBANK={
   },
   "estranged": {
    "w": "estranged",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "no longer close to or in contact with someone, usually because of a serious falling-out.",
    "ex": "She hadn't spoken to her estranged brother in over a decade; an old argument had split the family, and neither side had ever tried to make peace.",
    "lessons": [
     "behind_the_screen_everything_everywhere_all_at_once",
-    "behind_the_screen_her"
+    "behind_the_screen_her",
+    "nobel_prize_2026_anne_carson_c1"
    ]
   },
   "burden": {
@@ -64948,6 +64984,138 @@ window.WORDBANK={
     "book_jury_c1"
    ]
   },
+  "shortlist": {
+   "w": "shortlist",
+   "pos": "noun",
+   "def": "the small group chosen from a longer list, from which the winner is picked",
+   "ex": "Six novels made the shortlist this year.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "htp_b2_01_the_hiring_panel"
+   ]
+  },
+  "genre": {
+   "w": "genre",
+   "pos": "noun",
+   "def": "a type of book, film or music with familiar features, such as crime or science fiction",
+   "ex": "Jazz is my favourite genre, but I listen to almost anything.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "meet_the_family",
+    "world_ea_popculture",
+    "world_ssa_music",
+    "althist_history_c1_part1",
+    "su_a2_07_the_silver_screen",
+    "b1_51_music_and_identity",
+    "horror_history_c1_part1",
+    "crime_history_c1_part2",
+    "fantasy_history_c1_part1",
+    "lesson_gaming_world_interactive"
+   ]
+  },
+  "premise": {
+   "w": "premise",
+   "pos": "noun",
+   "def": "the basic situation or idea a story starts from",
+   "ex": "The whole plan rests on the premise that customers want cheaper tickets.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "discuss_c1_time_travellers_argument",
+    "thinker_b2_03_parmenides",
+    "sp_b2_52_difficult_questions",
+    "sp_prep_b2_47",
+    "sp_prep_c1_02"
+   ]
+  },
+  "prose": {
+   "w": "prose",
+   "pos": "noun",
+   "def": "ordinary written language, not poetry; the way a writer’s sentences sound",
+   "ex": "Her prose is so clear that you forget you are reading.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "scifi_history_c1_part2",
+    "bc_books_or_films_c1"
+   ]
+  },
+  "drag": {
+   "w": "drag",
+   "pos": "verb",
+   "def": "to seem slow and boring, so time passes slowly",
+   "ex": "The film drags in the second hour.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "curious_conversations_11_time_perception"
+   ]
+  },
+  "uneven": {
+   "w": "uneven",
+   "pos": "adjective",
+   "def": "good in some parts and weak in others",
+   "ex": "The game was not equal: one team scored nine goals and the other scored none. The result was very uneven.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "tib_pareto_a2b1",
+    "acad_c2_15_supervision_language"
+   ]
+  },
+  "baffling": {
+   "w": "baffling",
+   "pos": "adjective",
+   "def": "impossible to understand or explain",
+   "ex": "There was no blood, no sign of a fight, no note — the disappearance was completely baffling, and no one could offer a convincing explanation.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "short_history_stonehenge",
+    "short_history_the_mary_celeste"
+   ]
+  },
+  "ambitious": {
+   "w": "ambitious",
+   "pos": "adjective",
+   "def": "trying to do something big, difficult or new",
+   "ex": "It’s an ambitious novel that covers three hundred years.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "odyssey_gruffydd_ap_llywelyn",
+    "gr_c1_the_negotiator",
+    "su_a2_47_making_decisions",
+    "short_history_emperor_nero_a2b1",
+    "ml_06_the_collab"
+   ]
+  },
+  "verdict": {
+   "w": "verdict",
+   "pos": "noun",
+   "def": "a final opinion or decision after thinking about something carefully",
+   "ex": "My verdict: worth reading, but not on holiday.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "short_history_nelson_mandela",
+    "techniques_in_a_grove",
+    "gr_b2_the_courtroom",
+    "gr_b2_the_dilemma",
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "lf_01_the_car_keys",
+    "bc_conspiracy_theories_b2c1",
+    "bc_ethics_of_ai_c1",
+    "discuss_b2c1_animal_trials",
+    "cae_essay_practice_1",
+    "ielts_writing_two_part_essay",
+    "ml_20_the_group_admin",
+    "grammar_c2_10_evaluative_language"
+   ]
+  },
+  "blurb": {
+   "w": "blurb",
+   "pos": "noun",
+   "def": "a short piece of praise or description printed on the cover of a book",
+   "ex": "The blurb promised a thriller, but it was a love story.",
+   "lessons": [
+    "booker_prize_2026_c1",
+    "bc_books_or_films_c1"
+   ]
+  },
   "piecemeal": {
    "w": "piecemeal",
    "pos": "adv/adj",
@@ -66946,19 +67114,6 @@ window.WORDBANK={
     "discuss_c1_ai_future_humanity"
    ]
   },
-  "premise": {
-   "w": "premise",
-   "pos": "n",
-   "def": "a statement that an argument starts from",
-   "ex": "The whole plan rests on the premise that customers want cheaper tickets.",
-   "lessons": [
-    "discuss_c1_time_travellers_argument",
-    "thinker_b2_03_parmenides",
-    "sp_b2_52_difficult_questions",
-    "sp_prep_b2_47",
-    "sp_prep_c1_02"
-   ]
-  },
   "absolute": {
    "w": "absolute",
    "pos": "adj",
@@ -68421,15 +68576,6 @@ window.WORDBANK={
     "htp_b1_07_lost_luggage"
    ]
   },
-  "shortlist": {
-   "w": "shortlist",
-   "pos": "verb",
-   "def": "choose a small group from everyone who applied",
-   "ex": "We shortlisted four people out of sixty.",
-   "lessons": [
-    "htp_b2_01_the_hiring_panel"
-   ]
-  },
   "reference": {
    "w": "reference",
    "pos": "noun",
@@ -68830,9 +68976,10 @@ window.WORDBANK={
    "w": "elegy",
    "pos": "noun",
    "def": "a poem of mourning for the dead",
-   "ex": "The poem is an elegy for soldiers.",
+   "ex": "She wrote an elegy for her grandmother.",
    "lessons": [
-    "ib_poetry_03_sound_and_rhythm"
+    "ib_poetry_03_sound_and_rhythm",
+    "nobel_prize_2026_anne_carson_c1"
    ]
   },
   "imitate": {
@@ -70132,24 +70279,6 @@ window.WORDBANK={
     "the_invisible_hand"
    ]
   },
-  "genre": {
-   "w": "genre",
-   "pos": "noun",
-   "def": "a style or type of music, film or writing",
-   "ex": "Jazz is my favourite genre, but I listen to almost anything.",
-   "lessons": [
-    "meet_the_family",
-    "world_ea_popculture",
-    "world_ssa_music",
-    "althist_history_c1_part1",
-    "su_a2_07_the_silver_screen",
-    "b1_51_music_and_identity",
-    "horror_history_c1_part1",
-    "crime_history_c1_part2",
-    "fantasy_history_c1_part1",
-    "lesson_gaming_world_interactive"
-   ]
-  },
   "lyrics": {
    "w": "lyrics",
    "pos": "noun",
@@ -70439,6 +70568,73 @@ window.WORDBANK={
     "sb_02_giving_a_quote_a2b1",
     "a1_asking_for_directions_interactive",
     "sp_prep_b1_24"
+   ]
+  },
+  "oeuvre": {
+   "w": "oeuvre",
+   "pos": "noun",
+   "def": "all the works of a writer or artist, seen together",
+   "ex": "Her oeuvre includes poems, essays and plays.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1"
+   ]
+  },
+  "classical": {
+   "w": "classical",
+   "pos": "adjective",
+   "def": "connected with ancient Greece and Rome, their languages and their writers",
+   "ex": "He studied classical literature at university.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1",
+    "epicurean_22_rediscovery"
+   ]
+  },
+  "verse": {
+   "w": "verse",
+   "pos": "noun",
+   "def": "writing arranged in lines with rhythm; poetry rather than prose",
+   "ex": "The whole play is written in verse.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1"
+   ]
+  },
+  "genre-bending": {
+   "w": "genre-bending",
+   "pos": "adjective",
+   "def": "mixing different types of writing, art or music, so it doesn’t fit one category",
+   "ex": "It’s a genre-bending album: part jazz, part hip-hop.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1"
+   ]
+  },
+  "retelling": {
+   "w": "retelling",
+   "pos": "noun",
+   "def": "a new version of a well-known story, often told in a different way or by a different character",
+   "ex": "It’s a modern retelling of Cinderella, set in an office.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1"
+   ]
+  },
+  "fragment": {
+   "w": "fragment",
+   "pos": "noun",
+   "def": "a small piece of something that has been broken or lost",
+   "ex": "Only a fragment of the letter survived the fire.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1",
+    "short_history_alexander_the_great",
+    "wp_25_the_house_of_wisdom"
+   ]
+  },
+  "learned": {
+   "w": "learned",
+   "pos": "",
+   "def": "(adjective, said “LER-nid”) — having or showing a lot of knowledge from long study",
+   "ex": "It’s a learned book, full of references to Latin poets.",
+   "lessons": [
+    "nobel_prize_2026_anne_carson_c1",
+    "qf_pronunciation_ed_adjectives"
    ]
   },
   "pilot": {
@@ -74102,19 +74298,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_boredom",
     "komorebi_03_the_power_of_boredom",
     "aviation_eapt_11"
-   ]
-  },
-  "ambitious": {
-   "w": "ambitious",
-   "pos": "adj",
-   "def": "wanting success and power.",
-   "ex": "He became ambitious.",
-   "lessons": [
-    "odyssey_gruffydd_ap_llywelyn",
-    "gr_c1_the_negotiator",
-    "su_a2_47_making_decisions",
-    "short_history_emperor_nero_a2b1",
-    "ml_06_the_collab"
    ]
   },
   "unify": {
@@ -81196,16 +81379,6 @@ window.WORDBANK={
     "short_history_the_mary_celeste"
    ]
   },
-  "fragment": {
-   "w": "fragment",
-   "pos": "v",
-   "def": "to break apart into many separate, smaller pieces.",
-   "ex": "",
-   "lessons": [
-    "short_history_alexander_the_great",
-    "wp_25_the_house_of_wisdom"
-   ]
-  },
   "prosperous": {
    "w": "prosperous",
    "pos": "adj",
@@ -84060,27 +84233,6 @@ window.WORDBANK={
     "rs_y8_spr2_10_05"
    ]
   },
-  "verdict": {
-   "w": "verdict",
-   "pos": "n",
-   "def": "the official decision reached at the end of a trial about whether someone is guilty.",
-   "ex": "",
-   "lessons": [
-    "short_history_nelson_mandela",
-    "techniques_in_a_grove",
-    "gr_b2_the_courtroom",
-    "gr_b2_the_dilemma",
-    "Business-Bootcamp-Lesson3-The-Project-Manager",
-    "lf_01_the_car_keys",
-    "bc_conspiracy_theories_b2c1",
-    "bc_ethics_of_ai_c1",
-    "discuss_b2c1_animal_trials",
-    "cae_essay_practice_1",
-    "ielts_writing_two_part_essay",
-    "ml_20_the_group_admin",
-    "grammar_c2_10_evaluative_language"
-   ]
-  },
   "incarceration": {
    "w": "incarceration",
    "pos": "n",
@@ -84727,16 +84879,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_stonehenge"
-   ]
-  },
-  "baffling": {
-   "w": "baffling",
-   "pos": "adj",
-   "def": "impossible to understand or explain; deeply puzzling.",
-   "ex": "There was no blood, no sign of a fight, no note — the disappearance was completely baffling, and no one could offer a convincing explanation.",
-   "lessons": [
-    "short_history_stonehenge",
-    "short_history_the_mary_celeste"
    ]
   },
   "bombardment": {
@@ -99308,16 +99450,6 @@ window.WORDBANK={
    "lessons": [
     "tib_ooda_b2",
     "c1_pro_19_agile_scrum"
-   ]
-  },
-  "uneven": {
-   "w": "uneven",
-   "pos": "",
-   "def": "not the same on both sides; not equal.",
-   "ex": "The game was not equal: one team scored nine goals and the other scored none. The result was very uneven.",
-   "lessons": [
-    "tib_pareto_a2b1",
-    "acad_c2_15_supervision_language"
    ]
   },
   "few": {
@@ -131928,15 +132060,6 @@ window.WORDBANK={
     "epicurean_22_rediscovery"
    ]
   },
-  "classical": {
-   "w": "classical",
-   "pos": "adj",
-   "def": "connected with ancient Greek or Roman culture",
-   "ex": "She studied classical languages at university.",
-   "lessons": [
-    "epicurean_22_rediscovery"
-   ]
-  },
   "survival": {
    "w": "survival",
    "pos": "n",
@@ -138315,16 +138438,6 @@ window.WORDBANK={
    "ex": "The story is set in a crowded megacity of the future.",
    "lessons": [
     "scifi_history_c1_part2"
-   ]
-  },
-  "prose": {
-   "w": "prose",
-   "pos": "n",
-   "def": "ordinary written language, not poetry",
-   "ex": "Her prose is sharp, cool and precise.",
-   "lessons": [
-    "scifi_history_c1_part2",
-    "bc_books_or_films_c1"
    ]
   },
   "masterstroke": {
@@ -146958,15 +147071,6 @@ window.WORDBANK={
     "bc_being_green_c1"
    ]
   },
-  "blurb": {
-   "w": "blurb",
-   "pos": "n",
-   "def": "a short description on the back of a book",
-   "ex": "The blurb made me want to read the whole book.",
-   "lessons": [
-    "bc_books_or_films_c1"
-   ]
-  },
   "cast": {
    "w": "cast",
    "pos": "n",
@@ -150488,15 +150592,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a very quick closing and opening of the eyes",
    "ex": "The summer was over in the blink of an eye.",
-   "lessons": [
-    "curious_conversations_11_time_perception"
-   ]
-  },
-  "drag": {
-   "w": "drag",
-   "pos": "v",
-   "def": "to seem to pass very slowly",
-   "ex": "The last hour of work always drags.",
    "lessons": [
     "curious_conversations_11_time_perception"
    ]
@@ -154156,15 +154251,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "rough, rocky and wild in appearance",
    "ex": "We drove along the rugged coast for most of the afternoon.",
-   "lessons": [
-    "qf_pronunciation_ed_adjectives"
-   ]
-  },
-  "learned": {
-   "w": "learned",
-   "pos": "adj",
-   "def": "having a lot of knowledge from long study",
-   "ex": "The professor was a learned man who had read thousands of books.",
    "lessons": [
     "qf_pronunciation_ed_adjectives"
    ]
