@@ -2060,7 +2060,7 @@ window.NEWS = {
   },
   {
    "id": "nasa-moon-rover-wheel",
-   "order": 12,
+   "order": 11,
    "place": "Houston, USA",
    "country": "USA",
    "region": "northam",
@@ -2268,7 +2268,7 @@ window.NEWS = {
   },
   {
    "id": "michael-caine-muppet-christmas",
-   "order": 13,
+   "order": 12,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -2487,7 +2487,7 @@ window.NEWS = {
   },
   {
    "id": "warren-buffett-money-advice",
-   "order": 14,
+   "order": 13,
    "place": "Omaha, Nebraska, USA",
    "country": "USA",
    "region": "northam",
@@ -2689,7 +2689,7 @@ window.NEWS = {
   },
   {
    "id": "ai-heart-attack-prediction",
-   "order": 15,
+   "order": 14,
    "place": "London, United Kingdom",
    "country": "United Kingdom",
    "region": "europe",
@@ -2891,7 +2891,7 @@ window.NEWS = {
   },
   {
    "id": "gambia-marble-voting",
-   "order": 16,
+   "order": 15,
    "place": "Banjul, Gambia",
    "country": "Gambia",
    "region": "africa",
@@ -3095,7 +3095,7 @@ window.NEWS = {
   },
   {
    "id": "mario-kart-national-park-quiz",
-   "order": 17,
+   "order": 16,
    "place": "Washington D.C., USA",
    "country": "USA",
    "region": "global",
@@ -3297,7 +3297,7 @@ window.NEWS = {
   },
   {
    "id": "christmas-album-ze-records",
-   "order": 18,
+   "order": 17,
    "place": "New York, USA",
    "country": "USA",
    "region": "northam",
@@ -3497,7 +3497,7 @@ window.NEWS = {
   },
   {
    "id": "trump-john-wayne-forest",
-   "order": 19,
+   "order": 18,
    "place": "San Bernardino, California, USA",
    "country": "USA",
    "region": "northam",
@@ -3703,7 +3703,7 @@ window.NEWS = {
   },
   {
    "id": "greek-cheesemaking-unesco",
-   "order": 20,
+   "order": 19,
    "place": "Cyclades, Greece",
    "country": "Greece",
    "region": "europe",
@@ -3912,7 +3912,7 @@ window.NEWS = {
   },
   {
    "id": "trump-billie-holiday-pardon",
-   "order": 21,
+   "order": 20,
    "place": "Washington, D.C., USA",
    "country": "USA",
    "region": "northam",
@@ -4121,7 +4121,7 @@ window.NEWS = {
   },
   {
    "id": "france-indigenous-human-zoo",
-   "order": 22,
+   "order": 21,
    "place": "Paris, France",
    "country": "France",
    "region": "europe",
@@ -4318,8 +4318,1234 @@ window.NEWS = {
      "What do you think a country needs to do — beyond an apology — to genuinely repair the harm caused by its colonial history? Is full repair even possible?"
     ]
    }
+  },
+  {
+   "id": "celine-dion-comeback",
+   "order": 22,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "4 Dec",
+   "title": {
+    "low": "Céline Dion returns to London after eight years away",
+    "high": "Céline Dion's London comeback caps a remarkable return from illness"
+   },
+   "teaser": {
+    "low": "The famous singer is coming back to London after a serious illness kept her off stage.",
+    "high": "After years fighting a rare nerve condition, Céline Dion brings her comeback to Hyde Park."
+   },
+   "why": "Whether serious illness should change how we see a performer — and what it means to \"fight back\" publicly.",
+   "exam": "To what extent do celebrities have a responsibility to speak openly about serious illness?",
+   "hook": {
+    "low": "Have you ever come back to something after a long time away?",
+    "high": "When someone returns after a major setback, do we admire the person or just the performance?"
+   },
+   "text": {
+    "a2": "Céline Dion is going to perform in London next summer. She will play two concerts at Hyde Park on 8 and 9 July 2027. It will be her first time performing in the UK since 2019.\n\nDion stopped performing because she has a rare illness called stiff person syndrome. It causes painful cramps and stiffness in the body. She trained very hard for years to return to the stage, and her Paris shows this year were a big success.",
+    "b1": "Céline Dion has announced two concerts at Hyde Park in London on 8 and 9 July 2027. It will be her first time performing in the UK in eight years. She last played at the same venue in 2019.\n\nDion took a long break from performing after she was diagnosed with stiff person syndrome in 2022. The rare condition causes severe cramps and stiffness and has no cure. She described the feeling as being strangled. To prepare for her return, she trained like an athlete, doing ballet, pilates and voice therapy several times a week. Her comeback shows in Paris this year sold out, and they were widely praised. She described her path back as \"rockier than expected\" but said she held on to hope throughout.",
+    "b2": "Céline Dion has confirmed two headline shows at the British Summer Time festival in Hyde Park, London, on 8 and 9 July 2027. It will mark her first UK performances in eight years, following a lengthy absence caused by a debilitating neurological disorder.\n\nDion was diagnosed with stiff person syndrome in 2022, a rare and incurable condition that causes extreme muscle stiffness and cramps. She has described the sensation as feeling strangled. Her return to the stage was not straightforward — she spent years preparing with the discipline of a professional athlete, combining ballet, pilates and regular voice therapy. Her residency in Paris in autumn 2026 was met with enormous demand, drawing fans from across the world. Critics praised the shows, and reports noted that former US first lady Michelle Obama was among the audience. Dion, now 58, has sold around 260 million albums over four decades and is known globally for her song from the 1997 film Titanic. The London announcement was preceded by teaser billboards and social media speculation before she confirmed it herself.",
+    "c1": "Céline Dion has announced two headline performances at London's British Summer Time festival in Hyde Park on 8 and 9 July 2027, her first UK concerts since 2019. The announcement ends years of speculation about whether she would ever perform in Britain again following her diagnosis with stiff person syndrome in 2022.\n\nThe condition — rare, incurable, and poorly understood by most of the public — causes severe muscle rigidity and cramps so intense that Dion has compared the sensation to being strangled. Her return to performing was not a simple recovery story. She has spoken candidly about the uncertainty involved, describing a path \"rockier than expected\" while training with the structured intensity of a competitive athlete: ballet, pilates and voice therapy repeated several times each week over years. That honesty has shaped public response to her comeback. When she performed a sell-out Paris residency in autumn 2026, the reception went well beyond nostalgia for a beloved catalogue of hits — it carried the weight of something harder to define, closer to collective relief. Former US first lady Michelle Obama was among those reported to have attended. For a singer who has built a career across four decades, selling around 260 million albums in two languages, the London shows represent something beyond a tour date. They are a continuation of a very public test of what the body can be made to do, and what performance costs."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "perform",
+      "pos": "verb",
+      "def": "to sing or play music in front of an audience",
+      "ex": "She will perform two nights in London.",
+      "forms": [
+       "perform",
+       "performed",
+       "performing"
+      ]
+     },
+     {
+      "w": "rare",
+      "pos": "adjective",
+      "def": "not common; not seen or heard often",
+      "ex": "Stiff person syndrome is a rare illness.",
+      "forms": [
+       "rare"
+      ]
+     },
+     {
+      "w": "condition",
+      "pos": "noun",
+      "def": "an illness that affects someone for a long time",
+      "ex": "The condition causes painful cramps.",
+      "forms": [
+       "condition"
+      ]
+     },
+     {
+      "w": "cramp",
+      "pos": "noun",
+      "def": "a sudden tight pain in a muscle",
+      "ex": "She suffered from intense cramps during her illness.",
+      "forms": [
+       "cramps"
+      ]
+     },
+     {
+      "w": "cure",
+      "pos": "noun",
+      "def": "a treatment that makes an illness go away completely",
+      "ex": "There is no cure for stiff person syndrome.",
+      "forms": [
+       "cure"
+      ]
+     },
+     {
+      "w": "stage",
+      "pos": "noun",
+      "def": "the raised platform where performers sing or act",
+      "ex": "She returned to the stage after years away.",
+      "forms": [
+       "stage"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "debilitating",
+      "pos": "adjective",
+      "def": "making someone very weak and unable to function normally",
+      "ex": "The debilitating condition kept her off stage for years.",
+      "forms": [
+       "debilitating"
+      ]
+     },
+     {
+      "w": "residency",
+      "pos": "noun",
+      "def": "a series of concerts all held at the same venue",
+      "ex": "Her Paris residency sold out within hours.",
+      "forms": [
+       "residency"
+      ]
+     },
+     {
+      "w": "rigidity",
+      "pos": "noun",
+      "def": "a state of being stiff and impossible to move freely",
+      "ex": "Muscle rigidity is one of the main symptoms of her illness.",
+      "forms": [
+       "rigidity"
+      ]
+     },
+     {
+      "w": "candidly",
+      "pos": "adverb",
+      "def": "in an open and honest way, without hiding difficult truths",
+      "ex": "She spoke candidly about her fear of never performing again.",
+      "forms": [
+       "candidly"
+      ]
+     },
+     {
+      "w": "speculation",
+      "pos": "noun",
+      "def": "guessing or discussing something when the facts are not yet known",
+      "ex": "There was widespread speculation before the announcement was made.",
+      "forms": [
+       "speculation"
+      ]
+     },
+     {
+      "w": "nostalgia",
+      "pos": "noun",
+      "def": "a warm feeling for something from the past",
+      "ex": "The concert was more than nostalgia for old hits.",
+      "forms": [
+       "nostalgia"
+      ]
+     },
+     {
+      "w": "structured",
+      "pos": "adjective",
+      "def": "organised carefully and followed in a regular, planned way",
+      "ex": "Her recovery involved structured daily training.",
+      "forms": [
+       "structured"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where will Céline Dion perform in July 2027, and when did she last play there?",
+     "Is it common in your country for people to talk openly about serious illness in public?",
+     "Do you think performers who have been ill deserve more respect when they return to the stage?"
+    ],
+    "high": [
+     "What does the article suggest about why the Paris shows meant more to audiences than a typical comeback concert?",
+     "Has illness or difficulty ever changed the way you see someone you admire — a performer, a sportsperson, or anyone else?",
+     "Do public figures have a duty to speak honestly about their health, or is that always a private matter?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Céline Dion to perform first UK concerts in eight years",
+     "url": "https://www.theguardian.com/music/2026/dec/04/celine-dion-to-perform-british-summer-time-london",
+     "date": "2026-12-04"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "Celine Dion announces first UK concerts in eight years",
+     "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy listening to live music, or do you prefer recorded music?",
+     "Have you ever been to a concert or a live performance of any kind?",
+     "Is there a singer or musician you have followed for a long time?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt inspired by someone who overcame a difficulty",
+     "points": [
+      "What the difficulty was that this person faced",
+      "When you found out about their story",
+      "Who this person was — a public figure, someone you know, or someone else"
+     ],
+     "explain": "and explain why their story stayed with you"
+    },
+    "p3": [
+     "Why do you think people find it moving when a performer or public figure returns after a serious illness?",
+     "Do you think celebrities have a responsibility to share their health struggles publicly, or is that a private matter?",
+     "Some people say that knowing about an artist's personal suffering changes the way you experience their work. Do you agree?",
+     "To what extent do you think modern society places too much pressure on people — including those who are ill — to appear strong and keep going?"
+    ]
+   }
+  },
+  {
+   "id": "pakistani-dramas-india",
+   "order": 23,
+   "place": "Mumbai, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 19.076,
+   "lon": 72.8777,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "5 Dec",
+   "title": {
+    "low": "Why Indians Are Watching Pakistani TV Shows",
+    "high": "The Pakistani Dramas Finding a Loyal Audience Across the Border"
+   },
+   "teaser": {
+    "low": "More and more Indian viewers are choosing Pakistani dramas over their own TV shows.",
+    "high": "At a time of growing political tension, Pakistani dramas are quietly building a devoted following in India."
+   },
+   "why": "Whether shared culture can survive political division, and whether storytelling quality actually matters more than national loyalty.",
+   "exam": "To what extent can popular culture cross political borders, and what does this tell us about the limits of government policy on national identity?",
+   "hook": {
+    "low": "Have you ever loved a show from another country?",
+    "high": "Can a TV drama do more to connect two countries than their governments can?"
+   },
+   "text": {
+    "a2": "Pakistani TV dramas are becoming very popular in India. Many Indian viewers say the stories feel real and the characters are kind and normal. One show, Dar-e-Nijaat, has become a favourite. People watch it together and talk about it online.\n\nIndian viewers say Pakistani shows are different from Indian soaps. Indian soaps often repeat the same stories for many years. Pakistani shows have a clear ending. Many viewers say this is why they prefer them.",
+    "b1": "A Pakistani drama called Dar-e-Nijaat has attracted a large following in India this year. The show tells the story of a family dealing with betrayal, grief and forgiveness. Indian viewers say the male lead is unusually gentle and caring, which feels different from the dominant male characters they are used to seeing on Indian television.\n\nPeople who study the television industry say Indian audiences have been turning to Pakistani dramas for years. Pakistani shows tend to have a fixed number of episodes and a clear ending. Indian soaps, by contrast, can run for years and are often stretched to suit ratings. Many viewers say they find the Pakistani approach more honest and satisfying.",
+    "b2": "A Pakistani family drama called Dar-e-Nijaat has quietly won a devoted following in India this year. The show deals with betrayal, grief, faith and forgiveness. Its male lead — gentle, empathetic and guided by faith rather than ego — has struck a chord with Indian viewers accustomed to more domineering male characters. Fans organise weekly watch parties and discuss episodes online, often across national lines.\n\nTelevision professionals say the appeal goes deeper than one show. Pakistani dramas tend to draw on real experience and are written without interference from audience data or the demands of a star system. They also carry a fixed episode count, which means the story ends when it should. Indian soaps, shaped by ratings and commercial pressures, have often stretched stories well past their natural life. For many viewers, something that simply tells a story and stops has become genuinely rare.",
+    "c1": "A Pakistani family drama, Dar-e-Nijaat, has built a quietly devoted following in India this year, its audience crossing lines of age, gender and the kind of viewer who would not normally watch domestic melodrama at all. The show centres on betrayal, grief and forgiveness within a family, and its male lead — guided by faith, inclined towards listening rather than lecturing — has been praised by Indian viewers who find such a portrayal strikingly different from the domineering male characters that dominate Indian television.\n\nThose who know the industry say the appeal is structural as much as it is cultural. Pakistani dramas are written from lived experience, without an algorithm dictating what audiences want or a star's demands reshaping a character mid-run. They carry a fixed episode count and a defined ending. Indian soaps, by contrast, have long been stretched by ratings pressure until the story barely exists beneath the commercial machinery. One former creative director put it plainly: the real gap is not talent but trust — Indian television stopped trusting its own stories, and viewers noticed. That nearly 80 years of political tension between the two countries has not stopped this audience from forming says something that neither government is likely to find comfortable."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "drama",
+      "pos": "noun",
+      "def": "a TV or stage story about people's lives",
+      "ex": "She watched every episode of the drama in one weekend.",
+      "forms": [
+       "drama",
+       "dramas"
+      ]
+     },
+     {
+      "w": "betrayal",
+      "pos": "noun",
+      "def": "the act of hurting someone who trusted you",
+      "ex": "The story begins with a betrayal that breaks the family apart.",
+      "forms": [
+       "betrayal"
+      ]
+     },
+     {
+      "w": "grief",
+      "pos": "noun",
+      "def": "deep sadness, especially after a loss",
+      "ex": "His grief after his father's death lasted for years.",
+      "forms": [
+       "grief"
+      ]
+     },
+     {
+      "w": "refreshing",
+      "pos": "adjective",
+      "def": "pleasantly different from what you expected",
+      "ex": "It was refreshing to see a male character who actually listened.",
+      "forms": [
+       "refreshing"
+      ]
+     },
+     {
+      "w": "ritual",
+      "pos": "noun",
+      "def": "something you do regularly, in the same way each time",
+      "ex": "Their Sunday morning walk had become a ritual.",
+      "forms": [
+       "ritual"
+      ]
+     },
+     {
+      "w": "tension",
+      "pos": "noun",
+      "def": "a feeling of anger or difficulty between people or groups",
+      "ex": "There has been political tension between the two countries for decades.",
+      "forms": [
+       "tension"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "empathy",
+      "pos": "noun",
+      "def": "the ability to understand and share another person's feelings",
+      "ex": "Good leaders show empathy before they give orders.",
+      "forms": [
+       "empathy"
+      ]
+     },
+     {
+      "w": "domineering",
+      "pos": "adjective",
+      "def": "always trying to control other people",
+      "ex": "The domineering father refused to let anyone disagree with him.",
+      "forms": [
+       "domineering"
+      ]
+     },
+     {
+      "w": "melodrama",
+      "pos": "noun",
+      "def": "a story that uses very strong emotions, sometimes too much",
+      "ex": "Critics dismissed the film as pure melodrama.",
+      "forms": [
+       "melodrama"
+      ]
+     },
+     {
+      "w": "saturate",
+      "pos": "verb",
+      "def": "to fill something so completely that no more can fit",
+      "ex": "Years of similar plots have saturated the market.",
+      "forms": [
+       "saturated"
+      ]
+     },
+     {
+      "w": "algorithm",
+      "pos": "noun",
+      "def": "a set of rules a computer uses to decide what to show you",
+      "ex": "The platform's algorithm pushed the most popular content to the top.",
+      "forms": [
+       "algorithm"
+      ]
+     },
+     {
+      "w": "nuance",
+      "pos": "noun",
+      "def": "a small but important difference in meaning or feeling",
+      "ex": "A good actor can express nuance with just a look.",
+      "forms": [
+       "nuance"
+      ]
+     },
+     {
+      "w": "enduring",
+      "pos": "adjective",
+      "def": "lasting for a long time without fading",
+      "ex": "The film's enduring popularity surprised even its director.",
+      "forms": [
+       "enduring"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is different about the male character in Dar-e-Nijaat compared to characters on Indian TV?",
+     "Do people in your country watch TV shows from other countries? Which ones are popular?",
+     "Do you think it matters where a TV show comes from, or is a good story a good story?"
+    ],
+    "high": [
+     "What does the article suggest is the main reason Indian television lost the trust of its audience?",
+     "Have you ever felt more connected to a foreign culture through its films or TV than you expected?",
+     "Is it possible for popular culture to do something that diplomacy cannot — genuinely bring divided people closer together?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "The Pakistani dramas winning fans in India – despite the divide",
+     "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-05"
+    }
+   ],
+   "ielts": {
+    "topic": "Media and news",
+    "p1": [
+     "Do you watch TV series or dramas in your free time?",
+     "Have you ever watched a show from another country, perhaps with subtitles?",
+     "Do you prefer short series that end neatly, or long-running shows that go on for many seasons?"
+    ],
+    "p2": {
+     "task": "Describe a TV show, film, or story that you found genuinely moving or memorable",
+     "points": [
+      "What the show or story was about",
+      "When you first watched or read it",
+      "Who recommended it to you, or how you came across it"
+     ],
+     "explain": "and explain what made it stay in your mind"
+    },
+    "p3": [
+     "Why do you think people sometimes enjoy stories and entertainment from other countries more than content from their own?",
+     "Do you think the quality of a story matters more to audiences than the country it comes from?",
+     "Some people argue that sharing art and entertainment across borders helps people from different countries understand each other better. How far do you agree?",
+     "To what extent can popular culture — such as TV dramas or music — help reduce tension between countries that have a difficult political relationship?"
+    ]
+   }
+  },
+  {
+   "id": "womens-world-cup-england",
+   "order": 24,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.556,
+   "lon": -0.2795,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "England and Iceland qualify for the Women's World Cup",
+    "high": "England and Iceland among European nations to seal World Cup places"
+   },
+   "teaser": {
+    "low": "England beat Ukraine at Wembley and will play at their seventh Women's World Cup.",
+    "high": "A dominant England and a historic Iceland headline a busy night of Women's World Cup qualifying."
+   },
+   "why": "Whether women's football is growing fast enough — in support, money, and media attention — is still debated.",
+   "exam": "To what extent do you think investment in women's sport has changed public attitudes in your country?",
+   "hook": {
+    "low": "Does women's football get enough attention in your country?",
+    "high": "Do you think women's football receives the same respect and media coverage as men's football where you live?"
+   },
+   "text": {
+    "a2": "England are going to the Women's World Cup in Brazil. They beat Ukraine 3-0 at Wembley on Saturday. In total, they won 7-0 over both games. It will be England's seventh Women's World Cup.\n\nIceland also qualified for the first time. They beat Portugal 3-1. Sweden, Ireland, the Netherlands, Norway, and Italy all qualified too. The tournament will be in Brazil from 24 June to 25 July 2027.",
+    "b1": "England qualified for their seventh Women's World Cup by beating Ukraine 3-0 at Wembley. They had already won the first game 4-0, so the total score over both legs was 7-0. Coach Sarina Wiegman said the team were delighted to finally be able to talk about Brazil.\n\nIceland made history by qualifying for their first Women's World Cup, beating Portugal 3-1. Their captain said it was the greatest moment of her career. Sweden, Ireland, the Netherlands, Norway, and Italy also secured places. Norway were especially impressive, winning their second game 7-0 against Wales.",
+    "b2": "England confirmed their place at a seventh Women's World Cup with a 3-0 win over Ukraine at Wembley, completing a 7-0 aggregate victory. Alessia Russo scored early before Beth Mead and Georgia Stanway added goals late on. Coach Sarina Wiegman was careful not to sound complacent, saying the team never take qualification for granted, even when they are strong favourites.\n\nIceland's qualification was the story of the night. Playing their first-ever Women's World Cup, they beat Portugal 3-1 to go through 5-2 on aggregate. Their captain described it as the peak of her career. Ireland, Sweden, Norway, the Netherlands, and Italy also qualified. Norway's 7-0 win over Wales was the most one-sided result of the round. Austria still have a chance through the intercontinental playoffs in February.",
+    "c1": "England's 3-0 win over Ukraine at Wembley was comfortable rather than spectacular, completing a 7-0 aggregate that left little doubt about their class. Coach Sarina Wiegman struck a measured tone after the game, acknowledging that expectations were high but insisting the team do not treat any opponent lightly. With the World Cup draw scheduled for Rio de Janeiro, England's strong qualification record means they should enter it from a favourable seeding position.\n\nThe evening's most significant moment came from Iceland, who reached a Women's World Cup for the first time by beating Portugal 3-1. Their captain called it the pinnacle of her career — a phrase that reflects how much qualification alone means to smaller football nations. Norway's 7-0 destruction of Wales showed the gap that can still exist between established programmes and developing ones. Austria remain in contention through the intercontinental playoffs, a reminder that for some nations, qualification is never a formality. The tournament itself, held in Brazil from late June, will be the sport's biggest showcase until the next cycle begins."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "qualify",
+      "pos": "verb",
+      "def": "to earn the right to take part in a competition",
+      "ex": "Several teams qualified for the World Cup last weekend.",
+      "forms": [
+       "qualified",
+       "qualify"
+      ]
+     },
+     {
+      "w": "aggregate",
+      "pos": "noun",
+      "def": "the total score from more than one game",
+      "ex": "England won 7-0 on aggregate over the two legs.",
+      "forms": [
+       "aggregate"
+      ]
+     },
+     {
+      "w": "leg",
+      "pos": "noun",
+      "def": "one of two matches played between the same two teams",
+      "ex": "They lost the first leg but won the second.",
+      "forms": [
+       "leg",
+       "legs"
+      ]
+     },
+     {
+      "w": "secure",
+      "pos": "verb",
+      "def": "to make something certain so it cannot be lost",
+      "ex": "Ireland secured their place with a win on Saturday.",
+      "forms": [
+       "secured",
+       "secure"
+      ]
+     },
+     {
+      "w": "debut",
+      "pos": "noun",
+      "def": "the first time someone or a team takes part in something",
+      "ex": "It will be Iceland's debut at the Women's World Cup.",
+      "forms": [
+       "debut"
+      ]
+     },
+     {
+      "w": "tournament",
+      "pos": "noun",
+      "def": "a competition with several teams playing until one wins",
+      "ex": "The tournament will be held in Brazil next summer.",
+      "forms": [
+       "tournament"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "complacent",
+      "pos": "adjective",
+      "def": "too relaxed and confident, in a way that could cause problems",
+      "ex": "The coach warned the team not to become complacent before the game.",
+      "forms": [
+       "complacent"
+      ]
+     },
+     {
+      "w": "formality",
+      "pos": "noun",
+      "def": "something that must be done but whose result is already certain",
+      "ex": "Winning the second game was largely a formality after the 4-0 first leg.",
+      "forms": [
+       "formality",
+       "formalities"
+      ]
+     },
+     {
+      "w": "aggregate",
+      "pos": "noun",
+      "def": "the combined total score from two matches in a tie",
+      "ex": "Norway went through 9-1 on aggregate after their second-leg rout.",
+      "forms": [
+       "aggregate"
+      ]
+     },
+     {
+      "w": "clinch",
+      "pos": "verb",
+      "def": "to finally win or secure something after effort or competition",
+      "ex": "Sweden clinched a berth despite losing their last home game.",
+      "forms": [
+       "clinched",
+       "clinch"
+      ]
+     },
+     {
+      "w": "seeding",
+      "pos": "noun",
+      "def": "a ranking that decides which group or opponent a team faces in a draw",
+      "ex": "A strong seeding would give England an easier path in Brazil.",
+      "forms": [
+       "seeding"
+      ]
+     },
+     {
+      "w": "intercontinental",
+      "pos": "adjective",
+      "def": "involving nations from different continents",
+      "ex": "Austria will compete in the intercontinental playoffs to try to qualify.",
+      "forms": [
+       "intercontinental"
+      ]
+     },
+     {
+      "w": "pinnacle",
+      "pos": "noun",
+      "def": "the highest or most successful point of something",
+      "ex": "She said qualifying for the World Cup was the pinnacle of her career.",
+      "forms": [
+       "pinnacle"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many goals did England score over both games against Ukraine?",
+     "Do teams from your country ever qualify for major international tournaments? How do people feel about it?",
+     "Iceland are qualifying for a World Cup for the first time. Do you think smaller nations should get more chances to compete in big tournaments?"
+    ],
+    "high": [
+     "Sarina Wiegman said England \"don't take anything for granted.\" What does this suggest about the pressure on a team that is expected to win easily?",
+     "Has your country ever had a sporting moment that felt historic in the way Iceland's qualification did? How was it covered in the media?",
+     "Norway beat Wales 7-0. Is a result like that good for the sport, or does it show that some countries need more support to stay competitive?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "headline": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+     "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "Arab News",
+     "headline": "England seal Women’s World Cup berth, Iceland reach finals for first time",
+     "url": "https://www.arabnews.com/football/england-seal-womens-world-cup-berth-iceland-reach-finals-for-first-time-3015376",
+     "date": "2026-12-05"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching football, or do you prefer a different sport?",
+     "Did you play any team sports when you were younger?",
+     "Do you think it is important for young people to follow a national sports team?"
+    ],
+    "p2": {
+     "task": "Describe a sporting event you watched or took part in that you found exciting or memorable",
+     "points": [
+      "What the event was and which sport it involved",
+      "When and where it took place",
+      "Who you watched or played it with"
+     ],
+     "explain": "and explain why it was memorable for you"
+    },
+    "p3": [
+     "In your country, do you think women's sport receives as much attention from the media as men's sport?",
+     "What do you think are the main reasons why some sports are more popular than others in your country?",
+     "Some people say that governments should invest more public money in women's sport. Do you agree?",
+     "How important do you think it is for a country to perform well in international sport, and what effects can it have on society when a national team does well?"
+    ]
+   }
+  },
+  {
+   "id": "pride-prejudice-adaptation",
+   "order": 25,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Netflix makes a new Pride and Prejudice — and not everyone is happy",
+    "high": "Netflix's Pride and Prejudice divides fans and critics"
+   },
+   "teaser": {
+    "low": "A new TV series of a famous old novel is getting very different reactions.",
+    "high": "Dolly Alderton's feminist rewrite of Austen pleases some and frustrates others."
+   },
+   "why": "When a beloved classic is updated for modern values, how much change is too much?",
+   "exam": "To what extent should adaptations of classic literature reflect the values of the time they were made, rather than the time they were set?",
+   "hook": {
+    "low": "Have you ever seen a film and thought the book was better?",
+    "high": "When a classic story is retold for modern audiences, how far should it be updated before it loses what made it great?"
+   },
+   "text": {
+    "a2": "Netflix has made a new six-part series of Pride and Prejudice, the famous novel by Jane Austen. Writer Dolly Alderton wrote the scripts, and the cast includes Emma Corrin as Elizabeth Bennet and Jack Lowden as Mr Darcy. Some fans and critics liked it. Others were not happy.\n\nSome people say the new series gives the female characters more space and treats them more fairly. Others think it tries too hard to look modern and loses what made the original story special. The central love story between Elizabeth and Darcy felt weaker than in older versions, according to many fans.",
+    "b1": "Netflix has released a new six-part adaptation of Jane Austen's Pride and Prejudice, written by Dolly Alderton, known for writing honestly about relationships and modern womanhood. Emma Corrin plays Elizabeth Bennet and Jack Lowden plays a shy, red-haired Mr Darcy. The series was filmed in Hertfordshire, where the original novel is set.\n\nThe adaptation has divided opinion. Some critics praised the warmer, more sympathetic treatment of Mrs Bennet, played by Olivia Colman. Others felt Alderton changed too much to suit a modern audience, weakening the romance at the heart of the story. Many fans were disappointed that Elizabeth and Darcy had less chemistry on screen than in earlier versions. Classic novels are being adapted regularly at the moment, suggesting strong and continuing public interest in Jane Austen.",
+    "b2": "Netflix's new six-part Pride and Prejudice, written by Dolly Alderton, has attracted strong and conflicting reactions. Emma Corrin plays Elizabeth Bennet and Jack Lowden a noticeably shy Mr Darcy, with the series filmed on location in Hertfordshire. Alderton stays close to Austen's original language and expands on the domestic world of the Bennet family, including a suggestion that Mary Bennet is neurodivergent.\n\nCritics are split on whether this approach works. The Guardian praised the new series for drawing out qualities already present in Austen's text, particularly in Olivia Colman's more sympathetic Mrs Bennet. The New Yorker was sharper in its criticism, arguing that the series reveals an unhealthy habit of bending older stories to fit present-day attitudes. Many fans agreed, feeling the central romance had been weakened by the expansion of subplots and a lack of real tension between the leads. Despite the debate, Jane Austen adaptations show no signs of stopping.",
+    "c1": "Netflix's six-part Pride and Prejudice, scripted by Dolly Alderton, arrives with considerable cultural weight behind it, given the fierce loyalty many readers hold towards either the 1995 BBC series or the 2005 film. Alderton stays faithful to Austen's language on the advice of Emma Thompson, films in Hertfordshire, and uses the natural landscape in place of a heavy musical score. She also broadens the story's social and domestic canvas, spending more time on the Bennet family's internal dynamics and what marriage meant materially for women in the Regency period.\n\nCritical reception has been openly divided. The Guardian found that Alderton had drawn out things already latent in Austen's text, particularly through Olivia Colman's unusually human Mrs Bennet. The New Yorker took a harsher view, describing the series as an \"unflattering mirror\" of an era in which even enduring stories must prove their relevance to audiences fed content by algorithm, and old narratives are bent to \"the pieties of the present.\" For many fans, the central problem is simpler: Corrin's warmer Elizabeth and Lowden's introverted Darcy generate little of the charged tension the story depends on. The question the series raises is not unique to Austen — it confronts every adaptation: how much should a classic change to stay alive, and how much must it stay the same to remain itself?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "adaptation",
+      "pos": "noun",
+      "def": "a new version of a story made for TV or film",
+      "ex": "The new adaptation of the novel was filmed in England.",
+      "forms": [
+       "adaptation",
+       "adaptations"
+      ]
+     },
+     {
+      "w": "script",
+      "pos": "noun",
+      "def": "the written words that actors say in a TV series or film",
+      "ex": "She wrote the script for the new series.",
+      "forms": [
+       "scripts"
+      ]
+     },
+     {
+      "w": "central",
+      "pos": "adjective",
+      "def": "most important, at the heart of something",
+      "ex": "The central story is about love and marriage.",
+      "forms": [
+       "central"
+      ]
+     },
+     {
+      "w": "sympathetic",
+      "pos": "adjective",
+      "def": "kind and understanding towards someone",
+      "ex": "The new version shows a more sympathetic Mrs Bennet.",
+      "forms": [
+       "sympathetic"
+      ]
+     },
+     {
+      "w": "domestic",
+      "pos": "adjective",
+      "def": "relating to home and family life",
+      "ex": "The series spends more time on the domestic side of the story.",
+      "forms": [
+       "domestic"
+      ]
+     },
+     {
+      "w": "chemistry",
+      "pos": "noun",
+      "def": "a natural connection and energy between two people",
+      "ex": "Fans felt there was not much chemistry between the two leads.",
+      "forms": [
+       "chemistry"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "faithful",
+      "pos": "adjective",
+      "def": "keeping closely to an original source without changing it",
+      "ex": "The scriptwriter stayed faithful to Austen's language throughout.",
+      "forms": [
+       "faithful"
+      ]
+     },
+     {
+      "w": "latent",
+      "pos": "adjective",
+      "def": "present but not obvious or developed yet",
+      "ex": "Good critics find qualities latent in a text that others miss.",
+      "forms": [
+       "latent"
+      ]
+     },
+     {
+      "w": "canvas",
+      "pos": "noun",
+      "def": "the range of characters and situations a story covers",
+      "ex": "The new version broadens the social canvas of the original novel.",
+      "forms": [
+       "canvas"
+      ]
+     },
+     {
+      "w": "neurodivergent",
+      "pos": "adjective",
+      "def": "having a brain that works differently from what is considered typical",
+      "ex": "The character is portrayed as neurodivergent in this version.",
+      "forms": [
+       "neurodivergent"
+      ]
+     },
+     {
+      "w": "introverted",
+      "pos": "adjective",
+      "def": "quiet, preferring inner thought to outward expression",
+      "ex": "His introverted Darcy was a deliberate departure from earlier portrayals.",
+      "forms": [
+       "introverted"
+      ]
+     },
+     {
+      "w": "algorithm",
+      "pos": "noun",
+      "def": "a set of computer rules that decides what content to show each user",
+      "ex": "Audiences now expect stories chosen for them by algorithm.",
+      "forms": [
+       "algorithm"
+      ]
+     },
+     {
+      "w": "piety",
+      "pos": "noun",
+      "def": "a fixed belief held without question, often imposed on others",
+      "ex": "The critic accused the series of bending to the pieties of the present.",
+      "forms": [
+       "pieties"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do many fans think about the romance between Elizabeth and Darcy in the new series?",
+     "Is it common in your country to watch TV or film adaptations of old novels?",
+     "Do you think it is a good idea to update old stories to reflect modern values?"
+    ],
+    "high": [
+     "What does the New Yorker critic suggest about the relationship between modern audiences and classic stories?",
+     "Have you ever felt that a film or series changed a book you loved in a way that felt wrong?",
+     "How much should an adapter of a classic novel be free to change about the original story?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "ABC News (Australia)",
+     "headline": "What fans and critics are saying about the cosy new Pride and Prejudice",
+     "url": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064",
+     "date": "2026-12-06"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy reading novels, or do you prefer watching films and series?",
+     "Have you ever read a classic book — something written a long time ago — and enjoyed it?",
+     "Do you like it when old stories are turned into new films or TV shows?"
+    ],
+    "p2": {
+     "task": "Describe a book, film, or TV series that you have strong feelings about — positive or negative",
+     "points": [
+      "What the book, film, or series was",
+      "When you read or watched it",
+      "Who you discussed it with, or whether you experienced it alone"
+     ],
+     "explain": "and explain why it produced such a strong reaction in you"
+    },
+    "p3": [
+     "Why do you think people often feel strongly when a well-known story is retold in a new way?",
+     "Do you think writers and directors should feel free to change classic stories to reflect modern values, or should they stay close to the original?",
+     "Some critics argue that constantly updating old stories to fit present-day attitudes shows a lack of confidence in new, original ideas. What is your view?",
+     "To what extent do the stories a society tells — in books, films, and TV — reflect the values and anxieties of that society at a particular moment in time?"
+    ]
+   }
+  },
+  {
+   "id": "monet-japan-art",
+   "order": 26,
+   "place": "Paris, France",
+   "country": "France",
+   "region": "europe",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "3 Dec",
+   "title": {
+    "low": "Why people still love Monet's paintings 100 years after his death",
+    "high": "A century on, Monet's obsession with the passing moment feels more urgent than ever"
+   },
+   "teaser": {
+    "low": "Monet painted light and water to show how quickly things change.",
+    "high": "In an age of screens and AI, Monet's quiet attention to the moment carries unexpected weight."
+   },
+   "why": "Whether art can genuinely change how we live, or whether that idea is just romantic.",
+   "exam": "To what extent can art from the past offer meaningful guidance for how we live today?",
+   "hook": {
+    "low": "When did you last stop and really look at something beautiful?",
+    "high": "Do you think the pace of modern life makes it harder to notice the world around you?"
+   },
+   "text": {
+    "a2": "Claude Monet was a French painter who was born in 1840 and died in 1926. He painted gardens, rivers, and water lilies. He wanted to show light and atmosphere, not just objects. His painting style was different from other artists of his time, and people called his movement Impressionism.\n\nMonet lived in a small village called Giverny. He had a garden with a pond there, and he painted it hundreds of times. Each painting looked different because the light and weather always changed. A century after his death, people all over the world still love his work.",
+    "b1": "Claude Monet was born in Paris in 1840. He studied painting but quickly rejected the strict rules of the art schools. He wanted to paint the atmosphere around objects — the light, the air, the changing weather — not just the objects themselves. In 1872, one of his paintings of a harbor at sunrise gave the name \"Impressionism\" to an entire art movement.\n\nIn 1883, Monet moved to the village of Giverny in Normandy and built a famous water lily garden. He painted it repeatedly until his death in 1926. He believed the same scene always looked different depending on the time of day or the weather. He also left his brushstrokes visible, which was unusual at the time. A hundred years on, his paintings are still widely loved, and his message — to slow down and notice the world around you — feels just as relevant today.",
+    "b2": "Claude Monet was born in Paris in 1840. As a young student, he rejected the rigid rules of the French art academies and chose instead to paint something far harder to capture: atmosphere. He was not interested in reproducing a scene exactly. He wanted to show the light, the air, and the feeling of a particular moment. A painting he made in 1872 of a harbor at sunrise, titled \"Impression, Sunrise,\" accidentally gave the Impressionist movement its name.\n\nIn 1883, Monet settled in the village of Giverny and created a water lily garden that became his life's work. He painted the same pond hundreds of times, convinced that every change in light or weather made it a different subject. He also deliberately left his brushstrokes visible, sharing his own perception of a scene rather than a perfect copy of it. Monet lived through rapid industrialization, railways, and the pressures of modern time — just as we now live through screens and artificial intelligence. One author argues that his paintings show a sharp awareness of time's pressure. A century after his death, that awareness is what makes his work feel so current.",
+    "c1": "Claude Monet was born in Paris in 1840 and, from an early age, chose to follow painting over the rigid conventions of the French academies. His subject was not the world as it looked in photographs or classical paintings, but the world as it felt in a single moment — the atmosphere between painter and subject, always shifting. In 1872, a harbor painting titled \"Impression, Sunrise\" gave the Impressionist movement its name, almost by accident.\n\nFrom 1883, Monet lived in Giverny, where he built a water lily garden that occupied him until his death in 1926. He painted the same pond obsessively, arguing that no two viewings were ever identical. He left his brushstrokes deliberately visible, rejecting the idea that a painter's job was to disappear behind a perfect reproduction. What he offered instead was personal perception. Yet Monet was no unworldly recluse: his 3,200 surviving letters reveal an anxious professional managing deadlines and finances alongside his art. The tension between that busy, pressured life and the quiet contemplation in his canvases is precisely what makes him interesting. He lived through industrialization and the standardization of time just as we now live through digital distraction and accelerating technology. One writer argues that his paintings carry a pointed awareness of modern time's demands. That a painter who died in 1926 should still provoke that reflection says something either about the timelessness of his vision, or about how little the underlying human problem has changed."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "atmosphere",
+      "pos": "noun",
+      "def": "the air and feeling around a place or moment",
+      "ex": "The photograph didn't capture the atmosphere of the market.",
+      "forms": [
+       "atmosphere",
+       "atmosphere"
+      ]
+     },
+     {
+      "w": "pond",
+      "pos": "noun",
+      "def": "a small area of still water, smaller than a lake",
+      "ex": "There were fish swimming in the garden pond.",
+      "forms": [
+       "pond",
+       "pond"
+      ]
+     },
+     {
+      "w": "capture",
+      "pos": "verb",
+      "def": "to record or show something exactly as it is",
+      "ex": "The writer tried to capture the feeling of that summer.",
+      "forms": [
+       "capture",
+       "capturing",
+       "captured"
+      ]
+     },
+     {
+      "w": "visible",
+      "pos": "adjective",
+      "def": "easy to see, not hidden",
+      "ex": "The stitches on the bag were clearly visible.",
+      "forms": [
+       "visible"
+      ]
+     },
+     {
+      "w": "reject",
+      "pos": "verb",
+      "def": "to refuse to accept or use something",
+      "ex": "She rejected the job offer because the pay was too low.",
+      "forms": [
+       "rejected",
+       "reject"
+      ]
+     },
+     {
+      "w": "movement",
+      "pos": "noun",
+      "def": "a group of artists, politicians, or others who share ideas",
+      "ex": "The band became part of a wider musical movement.",
+      "forms": [
+       "movement",
+       "movement"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "ephemeral",
+      "pos": "adjective",
+      "def": "lasting only a very short time",
+      "ex": "Fame can be ephemeral — here today, forgotten tomorrow.",
+      "forms": [
+       "ephemeral"
+      ]
+     },
+     {
+      "w": "perception",
+      "pos": "noun",
+      "def": "the way a person sees or understands something",
+      "ex": "Her perception of the event was completely different from mine.",
+      "forms": [
+       "perception"
+      ]
+     },
+     {
+      "w": "industrialization",
+      "pos": "noun",
+      "def": "the process by which a country develops factories and industry on a large scale",
+      "ex": "Industrialization changed rural life across Europe in the 1800s.",
+      "forms": [
+       "industrialization"
+      ]
+     },
+     {
+      "w": "recluse",
+      "pos": "noun",
+      "def": "a person who lives alone and avoids other people",
+      "ex": "He became a recluse after leaving public life.",
+      "forms": [
+       "recluse"
+      ]
+     },
+     {
+      "w": "retrospective",
+      "pos": "noun",
+      "def": "an exhibition or review covering an artist's whole career",
+      "ex": "The museum is staging a major retrospective of her work.",
+      "forms": [
+       "retrospectives"
+      ]
+     },
+     {
+      "w": "contemplative",
+      "pos": "adjective",
+      "def": "involving quiet, careful thought",
+      "ex": "She spent a contemplative hour by the river.",
+      "forms": [
+       "contemplative"
+      ]
+     },
+     {
+      "w": "precursor",
+      "pos": "noun",
+      "def": "something that came before and helped lead to something else",
+      "ex": "The steam engine was a precursor to modern transport.",
+      "forms": [
+       "precursor"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What is the name of the village where Monet built his famous garden?",
+     "Is there a painter or artist from your country whose work is still popular today? Who is it?",
+     "Do you think it is important to slow down and notice small things in daily life? Why?"
+    ],
+    "high": [
+     "The article says Monet's letters show \"an anxious businessman.\" How does that sit with the image of him as a calm, contemplative artist?",
+     "Has any piece of art — a painting, a song, a film — ever genuinely changed the way you think or behave?",
+     "Do you think art has a responsibility to respond to the pressures of its time, or should it be a refuge from them?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "DW",
+     "headline": "How Monet invites us to slow down and enjoy the moment",
+     "url": "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-03"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy visiting art galleries or museums?",
+     "Have you ever tried painting, drawing, or another creative activity?",
+     "Is there a particular type of art — painting, sculpture, photography — that you find appealing?"
+    ],
+    "p2": {
+     "task": "Describe a piece of art, a photograph, or a beautiful place that made a strong impression on you",
+     "points": [
+      "What it was and what it looked like",
+      "When and where you first saw or experienced it",
+      "Who you were with at the time, or whether you were alone"
+     ],
+     "explain": "and explain what it made you think or feel"
+    },
+    "p3": [
+     "Do you think it is important for children to learn about art and artists at school? Why, or why not?",
+     "Some people say that art is a luxury and that governments should spend money on more practical things. How would you respond to that view?",
+     "Do you think experiencing art — whether a painting, a piece of music, or a film — can genuinely change the way a person thinks or behaves in everyday life?",
+     "To what extent do you think the value we place on a work of art is influenced by its reputation and price rather than the experience it actually gives us?"
+    ]
+   }
+  },
+  {
+   "id": "bondi-shooting-anniversary",
+   "order": 27,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8908,
+   "lon": 151.2743,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Sydney holds a ceremony at Bondi Beach one year after a mass shooting",
+    "high": "Bondi Beach marks one year since Australia's deadliest mass shooting in a generation"
+   },
+   "teaser": {
+    "low": "Thousands came together at Bondi Beach to remember the people killed at a Hanukkah celebration last year.",
+    "high": "A year after gunmen killed 16 people at a Jewish festival, Sydney's community returned to Bondi Beach with music, speeches, and donuts."
+   },
+   "why": "How communities respond to terror — with public ceremony, security, or private grief — is something people see very differently.",
+   "exam": "To what extent do large public memorials help communities recover from acts of terrorism, and what risks might they carry?",
+   "hook": {
+    "low": "Have you ever been to a public event to remember something painful?",
+    "high": "When a community suffers a violent attack, is a large public gathering the right way to begin healing?"
+   },
+   "text": {
+    "a2": "One year ago, two men started shooting at Jewish families on Bondi Beach in Sydney, Australia. They were celebrating Hanukkah, a Jewish festival. Sixteen people died, including a ten-year-old girl. Police called it a terrorist attack.\n\nThis week, thousands of people came back to the same place for a ceremony called We Are One. There was music, speeches, and food. Australia's Prime Minister was also there. He spoke about the strength of the Jewish community. Police arrested one man before the event and put extra officers on the beach to keep people safe.",
+    "b1": "On 14 December 2025, two men opened fire on Jewish families gathered at Bondi Beach in Sydney to celebrate the first night of Hanukkah. Sixteen people died, including a ten-year-old girl. Police later ruled it a terrorist attack targeting the Jewish community. The attackers were a father and his son. The father died at the scene. The son now faces charges of murder, attempted murder, and terrorism.\n\nOne year on, thousands returned to Bondi Beach for a remembrance event called We Are One. Australia's Prime Minister attended and praised the Jewish community's courage. A rabbi who helped organise the event said the question was never whether to hold it, but how large to make it. Police deployed around 2,000 officers and arrested one man in the area before the event began.",
+    "b2": "On 14 December 2025, a father and son opened fire on Jewish families celebrating Hanukkah at Bondi Beach in Sydney. Sixteen people died, including a ten-year-old girl, and dozens more were wounded. Authorities declared it a terrorist attack inspired by the jihadist group Islamic State. The father was shot dead at the scene. His son now faces 78 charges, among them 15 counts of murder and one count of committing a terrorist act. The attack was the worst mass shooting in Australia in nearly three decades and led to tighter gun laws and new restrictions on hate speech.\n\nThis week, the community returned to Bondi Beach for a ceremony called We Are One, timed to coincide with the start of this year's Hanukkah. Several thousand people gathered on the lawn overlooking the beach. There were performances, speeches, and trays of traditional Hanukkah donuts. One rabbi who organised the event said the answer to darkness had always been more light. Police deployed around 2,000 officers, arrested one man near the beach before proceedings began, and confirmed they had no specific intelligence of a threat but wanted to show a clear presence.",
+    "c1": "On the first night of Hanukkah in December 2025, a father and son inspired by Islamic State opened fire on Jewish families gathered at Bondi Beach in Sydney to mark the festival. Sixteen people were killed, among them a ten-year-old girl, and dozens more were injured. Police declared it a terrorist attack aimed specifically at the Jewish community — the deadliest mass shooting Australia had seen in almost thirty years. The father died in the attack. His son faces 78 charges including 15 counts of murder, 40 of attempted murder, and one count of terrorism. In the aftermath, Australia tightened its gun laws and moved to restrict hate speech.\n\nA year later, the community staged a deliberate act of return. The ceremony, called We Are One, drew several thousand people to the lawn above the beach where the killings happened. Prime Minister Anthony Albanese spoke of loss \"beyond measure\" and praised a community that had shown the country what courage looked like. One of the event's organisers, a rabbi, said recovery would take far longer than a year, but that going ahead — and going big — was itself the point. Police deployed around 2,000 officers, established an exclusion zone after arresting a man near the site, and confirmed there was no specific threat, only the deliberate projection of deterrence. The tension between open public grief and the security it demands was visible throughout."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ceremony",
+      "pos": "noun",
+      "def": "a formal public event to mark something important",
+      "ex": "The town held a ceremony to remember those who died.",
+      "forms": [
+       "ceremony"
+      ]
+     },
+     {
+      "w": "terrorist",
+      "pos": "noun",
+      "def": "a person who uses violence to frighten people for political reasons",
+      "ex": "The court heard evidence against the terrorist.",
+      "forms": [
+       "terrorist",
+       "terrorist attack"
+      ]
+     },
+     {
+      "w": "celebrate",
+      "pos": "verb",
+      "def": "to do something enjoyable for a special occasion or day",
+      "ex": "Families gathered to celebrate the festival together.",
+      "forms": [
+       "celebrating",
+       "celebrated"
+      ]
+     },
+     {
+      "w": "community",
+      "pos": "noun",
+      "def": "a group of people who share something, such as a place or religion",
+      "ex": "The local community came together after the tragedy.",
+      "forms": [
+       "community"
+      ]
+     },
+     {
+      "w": "charges",
+      "pos": "noun",
+      "def": "official accusations made against someone by police or a court",
+      "ex": "He is in court facing charges of murder.",
+      "forms": [
+       "charges"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send people, especially police or soldiers, to a place for a purpose",
+      "ex": "The city decided to deploy extra officers for the event.",
+      "forms": [
+       "deployed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "commemorate",
+      "pos": "verb",
+      "def": "to do something in public memory of an event or person",
+      "ex": "The city commemorated the victims with a candlelit march.",
+      "forms": [
+       "commemorate",
+       "commemorating"
+      ]
+     },
+     {
+      "w": "deterrence",
+      "pos": "noun",
+      "def": "the use of a strong visible force to stop people from doing something dangerous",
+      "ex": "Police said their aim was deterrence, not response.",
+      "forms": [
+       "deterrence"
+      ]
+     },
+     {
+      "w": "resilience",
+      "pos": "noun",
+      "def": "the ability to recover after something terrible happens",
+      "ex": "The speech praised the community's resilience in the face of grief.",
+      "forms": [
+       "resilience",
+       "resilient"
+      ]
+     },
+     {
+      "w": "exclusion zone",
+      "pos": "noun phrase",
+      "def": "an area where the public are not allowed, usually for safety",
+      "ex": "An exclusion zone was set up around the venue.",
+      "forms": [
+       "exclusion zone"
+      ]
+     },
+     {
+      "w": "jihadist",
+      "pos": "noun",
+      "def": "a person who uses violence in the name of a strict political form of Islam",
+      "ex": "Authorities said the attackers had been influenced by a jihadist group.",
+      "forms": [
+       "jihadist"
+      ]
+     },
+     {
+      "w": "orchestrate",
+      "pos": "verb",
+      "def": "to plan and organise a complex event or action carefully",
+      "ex": "The organisers had spent months working to orchestrate the memorial.",
+      "forms": [
+       "orchestrated"
+      ]
+     },
+     {
+      "w": "testimony",
+      "pos": "noun",
+      "def": "a spoken or written statement about what someone experienced",
+      "ex": "Her testimony in court described the moment the shooting began.",
+      "forms": [
+       "testimony"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened at Bondi Beach one year ago?",
+     "Do people in your country hold public ceremonies to remember terrible events?",
+     "Do you think it is a good idea to go back to a place where something terrible happened, or is it better to remember somewhere else?"
+    ],
+    "high": [
+     "What does the rabbi's statement — \"the answer to darkness has always been more light\" — suggest about why the community chose to hold a large public event rather than a private one?",
+     "Have you ever witnessed or taken part in a public act of remembrance? What did it feel like?",
+     "Some people argue that large public memorials after terrorist attacks send a powerful message; others say they create a security risk and may be used for political purposes. Which view do you find more convincing?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
+     "url": "https://www.hindustantimes.com/world-news/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police-101796537133195.html",
+     "date": "2026-12-06"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think public ceremonies and memorials are an important part of community life?",
+     "Have you ever attended a public event that brought a large group of people together?",
+     "Do you feel that the place where you live has a strong sense of community?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt a strong sense of community or togetherness with people around you",
+     "points": [
+      "What the occasion or situation was",
+      "When and where it happened",
+      "Who was there with you"
+     ],
+     "explain": "and explain why that sense of togetherness felt meaningful to you"
+    },
+    "p3": [
+     "Why do you think communities choose to mark tragic events publicly, rather than simply allowing people to grieve privately?",
+     "After a serious act of violence, some people call for stricter laws while others focus on healing the community. Which approach do you think is more important in the short term?",
+     "Some argue that public memorials and ceremonies help a society move forward after a tragedy, while others feel they can keep wounds open. What is your view?",
+     "To what extent do you think governments are able to protect citizens from acts of violence while still maintaining an open and free society?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "US military executes Fort Hood attacker by firing squad",
