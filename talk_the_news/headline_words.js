@@ -1,5 +1,11 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "brazenness": {means: "(not a typical headline word \u2014 no entry needed)", ex: ""},
+  "pathway": {means: "a route or way to reach something", ex: "AfD sees pathway to first state win"},
+  "smash": {means: "a crash or collision", ex: "PLANE SMASH: Three lost as aircraft hits sea off Spain"},
+  "finale": {means: "the last event in a series", ex: "McLaren Seek Glory in Season Finale"},
+  "comeback": {means: "a return to winning after a poor spell", ex: "Veteran Makes Stunning Comeback to Claim Title"},
+  "engulfs": {means: "completely surrounds or covers something in a dangerous way", ex: "Wildfire engulfs village in southern Spain"},
   "last-ditch": {means: "a final attempt after everything else has failed", ex: "LAST-DITCH BID TO SAVE FLOODING TOWN AS BARRIERS FAIL"},
   "resumes": {means: "starts again after a pause", ex: "PEACE TALKS RESUME AS CEASEFIRE HOLDS"},
   "vanished": {means: "disappeared suddenly with no explanation", ex: "HIKER VANISHED THREE DAYS AGO; SEARCH CONTINUES"},

@@ -4285,8 +4285,1447 @@ window.NEWS = {
      "As technology becomes more advanced, do you think it will ever be possible to make personal data truly secure, or is some level of risk unavoidable?"
     ]
    }
+  },
+  {
+   "id": "iran-women-motorcycles",
+   "order": 22,
+   "place": "Tehran, Iran",
+   "country": "Iran",
+   "region": "mideast",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "topic": "society",
+   "mood": "light",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Iran lets women get a motorbike licence — but only with a hijab",
+    "high": "Iran opens motorcycle licensing to women under strict conditions"
+   },
+   "teaser": {
+    "low": "For the first time, women in Iran can legally get a motorbike licence.",
+    "high": "A new scheme gives women motorcycle rights, but ties them to hijab compliance and engine limits."
+   },
+   "why": "Whether partial rights granted under conditions are progress or a form of control is genuinely debatable.",
+   "exam": "To what extent should governments be able to attach conditions to legal rights based on religious or cultural rules?",
+   "hook": {
+    "low": "Should you have to follow a dress rule to get a driving licence?",
+    "high": "Is a right that comes with religious or political conditions really a right at all?"
+   },
+   "text": {
+    "a2": "Iran has started a programme that lets women get a motorbike licence for the first time. Before this, only men could get one. But there are conditions. Women must wear a hijab when they ride, and they can only ride smaller motorbikes.\n\nThe change comes after many women in Iran have been riding motorbikes for years, even though it was not fully legal. Some women are happy about the new licence. Others say the right should have been theirs all along, with no conditions attached.",
+    "b1": "Iran has officially announced that women can now apply for a motorbike licence for the first time. Until now, the law only allowed men to hold one. The police chief confirmed that wearing a hijab and following engine-size limits will be required. Women will mostly be limited to bikes with an engine no bigger than 70cc, which is smaller than many bikes already on the road.\n\nMany women have been riding motorbikes in Iran for years despite the legal situation being unclear. Some ignored hijab rules while doing so. One young woman told the BBC the authorities had \"finally given in\" after women simply kept riding. Licences will begin to be issued on 22 December.",
+    "b2": "Iran has launched a programme allowing women to obtain a motorcycle licence for the first time. Under the new scheme, women must wear a hijab and are largely restricted to motorbikes with an engine capacity of no more than 70cc — smaller than many models widely available in the country. The police chief described hijab compliance and safety rules as \"key conditions\" of the programme.\n\nWomen in Iran have faced significant legal restrictions since the 1979 Islamic Revolution. In recent years, however, defiance of these rules has grown. Many women were already riding motorbikes despite it being technically illegal, and some did so without wearing a hijab. The 2022 death of Mahsa Amini in morality police custody sparked nationwide protests that drew wider attention to these restrictions. Some women welcomed the licence scheme. Others were more reluctant, saying the state was \"begrudgingly\" granting a right that should never have been withheld.",
+    "c1": "Iran has officially opened motorcycle licensing to women, a change approved by the cabinet earlier this year. From 22 December, women may apply for a licence — provided they wear a hijab and, in most cases, ride only lower-powered bikes of up to 70cc. The police chief framed these as safety and compliance conditions, though the cabinet's original resolution made no mention of an engine restriction, raising questions about where the additional limits came from.\n\nThe backdrop matters. Women have been riding motorbikes in Iran for years in a legal grey area, with enforcement applied inconsistently. Some rode without hijabs. The death of Mahsa Amini in 2022, while in morality police custody over alleged hijab violations, triggered the largest protests Iran had seen in decades. It is in that context that the new licence scheme arrives. Reactions among women are divided. One described feeling \"empowered\" after passing her practical test. Another told the BBC she was reluctant to apply because the state was only \"begrudgingly\" conceding a right that was always theirs. That tension — between accepting a partial gain and refusing to treat state permission as a gift — sits at the heart of how women in Iran are navigating legal change."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "licence",
+      "pos": "noun",
+      "def": "an official document allowing you to do something",
+      "ex": "She passed her test and got her driving licence.",
+      "forms": [
+       "licence",
+       "licences"
+      ]
+     },
+     {
+      "w": "condition",
+      "pos": "noun",
+      "def": "a rule you must follow before something is allowed",
+      "ex": "The job offer came with one condition: you must live nearby.",
+      "forms": [
+       "condition",
+       "conditions"
+      ]
+     },
+     {
+      "w": "legal",
+      "pos": "adjective",
+      "def": "allowed by the law",
+      "ex": "It is legal to park here after six in the evening.",
+      "forms": [
+       "legal",
+       "legally"
+      ]
+     },
+     {
+      "w": "hijab",
+      "pos": "noun",
+      "def": "a headscarf worn by some Muslim women",
+      "ex": "She wore a hijab every day as part of her faith.",
+      "forms": [
+       "hijab"
+      ]
+     },
+     {
+      "w": "restrict",
+      "pos": "verb",
+      "def": "to limit what someone is allowed to do",
+      "ex": "The school restricts phone use during lessons.",
+      "forms": [
+       "restricted",
+       "restricts"
+      ]
+     },
+     {
+      "w": "defiance",
+      "pos": "noun",
+      "def": "the act of refusing to follow a rule",
+      "ex": "Her defiance of the dress code caused a long argument.",
+      "forms": [
+       "defiance"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "the act of following a rule or law",
+      "ex": "Staff training ensures compliance with health and safety rules.",
+      "forms": [
+       "compliance"
+      ]
+     },
+     {
+      "w": "stipulate",
+      "pos": "verb",
+      "def": "to state something as a required condition",
+      "ex": "The contract stipulates that payment must be made within 30 days.",
+      "forms": [
+       "stipulated",
+       "stipulates"
+      ]
+     },
+     {
+      "w": "discretionary",
+      "pos": "adjective",
+      "def": "left to someone's personal judgement rather than fixed rules",
+      "ex": "Police have discretionary power to issue a warning instead of a fine.",
+      "forms": [
+       "discretionary"
+      ]
+     },
+     {
+      "w": "inconsistent",
+      "pos": "adjective",
+      "def": "not following the same standard each time",
+      "ex": "The referee's decisions were inconsistent and frustrated both teams.",
+      "forms": [
+       "inconsistent",
+       "inconsistently"
+      ]
+     },
+     {
+      "w": "concede",
+      "pos": "verb",
+      "def": "to admit or give something up, often unwillingly",
+      "ex": "After months of pressure, the company conceded the pay rise.",
+      "forms": [
+       "conceding",
+       "conceded"
+      ]
+     },
+     {
+      "w": "reluctant",
+      "pos": "adjective",
+      "def": "not willing to do something; hesitant",
+      "ex": "He was reluctant to speak in public without more preparation.",
+      "forms": [
+       "reluctant",
+       "reluctantly"
+      ]
+     },
+     {
+      "w": "withheld",
+      "pos": "verb (past)",
+      "def": "kept something back; refused to give it",
+      "ex": "The landlord withheld the deposit without giving a reason.",
+      "forms": [
+       "withheld",
+       "withhold"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What must women do to get a motorbike licence in Iran?",
+     "In your country, are there different driving rules for men and women?",
+     "Do you think it is fair to attach conditions like a dress rule to a driving licence?"
+    ],
+    "high": [
+     "What does the woman's comment about rights being \"begrudgingly granted\" suggest about how she views the government's decision?",
+     "Have you ever felt that a right or opportunity came with unfair conditions attached? What did you do?",
+     "Is gradual, conditional change better than no change at all, or does accepting conditions make it harder to achieve full equality?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
+     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-06"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you know how to ride a bicycle or motorbike?",
+     "How do you usually get around in your city or town?",
+     "Do you think it is easy or difficult to get a driving licence in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt you were treated unfairly because of a rule or law",
+     "points": [
+      "What the rule or situation was",
+      "When this happened and where you were",
+      "Who else was involved or affected"
+     ],
+     "explain": "and explain how you felt about it and what you did"
+    },
+    "p3": [
+     "In general, do you think governments should have the right to set rules about what people wear in public?",
+     "Some people say that small changes to unfair laws are still progress, even if the changes are limited. Do you agree?",
+     "How much influence do you think ordinary people have when they want to change a law they disagree with?",
+     "To what extent do you think international pressure from other countries can bring about improvements in human rights?"
+    ]
+   }
+  },
+  {
+   "id": "pakistan-mine-attack",
+   "order": 23,
+   "place": "Balochistan, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 29.0,
+   "lon": 65.0,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Militants attack mine in Pakistan and kill eight workers",
+    "high": "Separatist attack on Pakistan copper mine leaves eight dead and dozens held hostage"
+   },
+   "teaser": {
+    "low": "Armed militants attacked a large mine in Pakistan and killed eight workers, including foreigners.",
+    "high": "A separatist group stormed one of the world's largest undeveloped copper deposits, killing three foreign nationals and taking dozens hostage."
+   },
+   "why": "Whether foreign mining companies should operate in regions with active separatist insurgencies — and who benefits when they do.",
+   "exam": "To what extent do governments have a duty to protect foreign workers in politically unstable regions, and how should multinational companies weigh profit against safety?",
+   "hook": {
+    "low": "Should companies send workers to dangerous countries for well-paid jobs?",
+    "high": "When a company knows a region is dangerous, how much responsibility does it bear for workers who are killed there?"
+   },
+   "text": {
+    "a2": "Eight people were killed when militants attacked a large mine in Balochistan, Pakistan. Three of them were foreigners — one Australian and two South Africans. The mine is one of the biggest copper and gold sites in the world. The company that runs it stopped all work after the attack.\n\nA group called the Balochistan Liberation Front said it carried out the attack. The group wants Balochistan to be independent from Pakistan. Soldiers rescued most of the people taken hostage. Pakistan blamed India for supporting the attack. India said this was not true.",
+    "b1": "Eight people were killed when separatist militants attacked the Reko Diq copper and gold mine in Balochistan, Pakistan. Among the dead were one Australian, two South Africans, and five Pakistanis. The attack began with an explosion at the entrance gate. Around 46 people were taken hostage. Seven militants and one Pakistani soldier also died during the rescue operation.\n\nThe Balochistan Liberation Front claimed responsibility. The group has been fighting for independence from Pakistan for decades. People in Balochistan say the government takes money from the region's resources but does little for local people. Pakistan accused India of being behind the attack. India denied this. The mining company, Barrick, suspended all operations and said it was helping the families of those killed.",
+    "b2": "Eight civilians were killed when separatist militants stormed the Reko Diq mine in Balochistan, south-western Pakistan. Among them were one Australian, two South Africans, and five Pakistanis. The attackers used explosives to break through the entrance gate and took around 46 people hostage. South African authorities said the two South Africans were separated from the other hostages and killed before their bodies were recovered by Pakistani special forces. Seven attackers and one soldier died during the rescue operation, which ended about 24 hours after the attack began.\n\nThe Balochistan Liberation Front claimed responsibility. It is one of several armed groups that have waged a long insurgency seeking independence from Pakistan. A central grievance is that Balochistan's considerable natural resources — copper, gold, gas — generate wealth that largely flows elsewhere, while the region itself remains underdeveloped. Pakistan accused India of sponsoring those behind the attack; India rejected the claim as baseless. Barrick Mining, which co-owns the mine with the Pakistani government, suspended all operations and said it was working to support the families of those killed.",
+    "c1": "Eight civilians died when separatist fighters attacked the Reko Diq copper and gold mine in Balochistan, Pakistan — one of the largest undeveloped mineral deposits in the world. One Australian, two South Africans, and five Pakistanis were killed. South African authorities said their two nationals were deliberately separated from other hostages and executed before Pakistani special forces recovered their bodies — acts the South African government described as violations of international law. Around 46 people were taken hostage in total. Seven attackers and one Pakistani soldier died during a rescue operation that lasted roughly 24 hours.\n\nThe Balochistan Liberation Front claimed the attack. Balochistan has seen decades of armed insurgency rooted, in part, in a genuine and long-standing grievance: the region holds enormous mineral wealth, yet locals argue they have seen little of the resulting revenue while development has lagged far behind the rest of Pakistan. That economic resentment has helped sustain groups willing to use violence. Pakistan, for its part, accused India of financing the network behind the assault — a claim Delhi flatly denied. The attack raises uncomfortable questions about foreign investment in conflict-affected regions: who ultimately profits, what risks workers and communities absorb, and how far a government's duty of protection extends when profit and danger occupy the same ground."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "militant",
+      "pos": "noun",
+      "def": "a person who uses violence for a political cause",
+      "ex": "The militants attacked the mine at night.",
+      "forms": [
+       "militants",
+       "militant"
+      ]
+     },
+     {
+      "w": "hostage",
+      "pos": "noun",
+      "def": "a person held by force until demands are met",
+      "ex": "The soldiers worked to free the hostages.",
+      "forms": [
+       "hostage",
+       "hostages"
+      ]
+     },
+     {
+      "w": "mine",
+      "pos": "noun",
+      "def": "a place underground where people dig for metals or other materials",
+      "ex": "The mine produces copper and gold.",
+      "forms": [
+       "mine",
+       "mining"
+      ]
+     },
+     {
+      "w": "rescue",
+      "pos": "noun/verb",
+      "def": "an action to save people from danger",
+      "ex": "The rescue operation lasted 24 hours.",
+      "forms": [
+       "rescue",
+       "rescued"
+      ]
+     },
+     {
+      "w": "separatist",
+      "pos": "noun/adjective",
+      "def": "a person or group that wants their region to become independent",
+      "ex": "Separatist groups have fought for decades in the area.",
+      "forms": [
+       "separatist",
+       "separatists"
+      ]
+     },
+     {
+      "w": "suspend",
+      "pos": "verb",
+      "def": "to stop something for a period of time",
+      "ex": "The company decided to suspend all work at the site.",
+      "forms": [
+       "suspended"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "insurgency",
+      "pos": "noun",
+      "def": "an armed uprising against a government or authority",
+      "ex": "The region has seen a low-level insurgency for many years.",
+      "forms": [
+       "insurgency",
+       "insurgent"
+      ]
+     },
+     {
+      "w": "grievance",
+      "pos": "noun",
+      "def": "a feeling that you have been treated unfairly",
+      "ex": "Long-standing grievances about resource wealth fuelled the conflict.",
+      "forms": [
+       "grievance",
+       "grievances"
+      ]
+     },
+     {
+      "w": "execute",
+      "pos": "verb",
+      "def": "to kill someone deliberately, especially as an act of power",
+      "ex": "The hostages were executed before help arrived.",
+      "forms": [
+       "executed",
+       "execution"
+      ]
+     },
+     {
+      "w": "undeveloped",
+      "pos": "adjective",
+      "def": "not yet used or built on, often despite having potential",
+      "ex": "Reko Diq is one of the largest undeveloped mineral sites in the world.",
+      "forms": [
+       "undeveloped"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "noun",
+      "def": "an enclosed area containing buildings, used by a company or military",
+      "ex": "Workers lived inside the mining compound.",
+      "forms": [
+       "compound"
+      ]
+     },
+     {
+      "w": "condemn",
+      "pos": "verb",
+      "def": "to say publicly and strongly that something is wrong",
+      "ex": "Several governments condemned the attack.",
+      "forms": [
+       "condemned"
+      ]
+     },
+     {
+      "w": "sponsor",
+      "pos": "verb",
+      "def": "to give money or support to a person or group, here for a harmful purpose",
+      "ex": "Pakistan accused India of sponsoring the attackers.",
+      "forms": [
+       "sponsoring",
+       "sponsored"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people were killed in the attack, and where were they from?",
+     "Are there parts of your country where the government warns people not to travel? Do you know why?",
+     "Do you think foreign companies should stop working in dangerous regions, or is the work too important to stop?"
+    ],
+    "high": [
+     "What does the fact that the two South Africans were separated and killed separately suggest about the attackers' intentions?",
+     "Have you ever worked, or known someone who has worked, in a country or region that felt unsafe? How did that feel?",
+     "Who do you think bears the greatest responsibility when foreign workers are killed in a conflict zone — the company, the government of that country, or the workers' own governments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "The National",
+     "headline": "Three foreigners among eight civilians killed in Pakistan mine attack",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/",
+     "date": "2026-12-05"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever visited a place that felt unsafe or made you feel nervous?",
+     "Do you think the area where you live is generally safe?",
+     "Would you ever consider working abroad in a country you were unfamiliar with?"
+    ],
+    "p2": {
+     "task": "Describe a news event that shocked or upset you",
+     "points": [
+      "What the event was and where it happened",
+      "When you heard about it and how",
+      "Who you talked to about it afterwards"
+     ],
+     "explain": "and explain why it had such a strong effect on you"
+    },
+    "p3": [
+     "Why do you think some regions of a country feel that the central government does not treat them fairly?",
+     "Should large international companies be responsible for the safety of local workers in the areas where they operate? Why or why not?",
+     "How should governments balance economic development — such as mining — with the rights and wishes of local communities?",
+     "To what extent do you think violence can ever be justified as a way to draw attention to political or economic grievances?"
+    ]
+   }
+  },
+  {
+   "id": "afd-saxony-anhalt",
+   "order": 24,
+   "place": "Magdeburg, Germany",
+   "country": "Germany",
+   "region": "europe",
+   "lat": 52.1205,
+   "lon": 11.6276,
+   "topic": "politics",
+   "mood": "serious",
+   "dateText": "5 Dec",
+   "title": {
+    "low": "Far-right party tries to take power in a German state",
+    "high": "AfD moves to install its first state premier in Saxony-Anhalt"
+   },
+   "teaser": {
+    "low": "A far-right politician could become the head of a German state for the first time.",
+    "high": "A ballot this week may hand the AfD its first regional government, exposing cracks across the mainstream."
+   },
+   "why": "Whether other parties should work with a far-right party — even informally — to keep government running.",
+   "exam": "To what extent should mainstream political parties cooperate with far-right movements in order to prevent government paralysis?",
+   "hook": {
+    "low": "Should parties ever work with politicians they strongly disagree with?",
+    "high": "When, if ever, is it right for mainstream parties to cooperate with far-right politicians in government?"
+   },
+   "text": {
+    "a2": "In the German state of Saxony-Anhalt, a far-right party called the AfD won the most seats in elections in September. Now its candidate, Ulrich Siegmund, wants to become the state's leader. Other parties are trying to stop him. The SPD, the Greens, and the Left party all say they will vote against him.\n\nTo win, Siegmund needs votes from at least one other party. The CDU, the second-largest party, plans to leave the room before the vote so they cannot be blamed. One smaller party, the BSW, plans to stay but not vote at all. This could help Siegmund win in a third round of voting.",
+    "b1": "In September, the far-right Alternative for Germany party — the AfD — won the most seats in state elections in Saxony-Anhalt. Its candidate, Ulrich Siegmund, is now trying to become state premier. To win in the first two rounds, he needs at least three votes from other parties. So far, the SPD, the Greens, and the Left party all say they will vote against him.\n\nThe CDU, which came second, plans to walk out of the chamber before the vote so no one can accuse them of helping the AfD into power. A smaller party, the BSW, plans to abstain. In the third round, abstentions are not counted against a candidate, which could give Siegmund enough votes to win. If he does, he would lead a minority government — meaning he would need to find support from other parties every time he wanted to pass a law.",
+    "b2": "After winning 39 of 83 seats in September's state elections, the AfD in Saxony-Anhalt is attempting to put its candidate, Ulrich Siegmund, into the role of state premier. The left-of-centre parties — the SPD, the Greens, and the Left — have declared they will vote against him unanimously. The CDU, stung by losing 25 seats and reduced to just 15, plans to leave the chamber before the vote to avoid any suggestion of cooperation with the far right.\n\nA small party called the BSW plans to abstain. Under voting rules, abstentions in the third round do not count as opposition, which could allow Siegmund to win on a simple majority. Political scientist Aiko Wagner believes Siegmund is likely to succeed, though probably not in the first round. If he does take power, he would face serious constraints. Some of his party's proposed policies — including a cash payment for families that excludes parents who are not German citizens — have been called straightforwardly racist by Wagner, who says no German court would uphold them.",
+    "c1": "Three months after the AfD became the largest party in Saxony-Anhalt's state legislature, its candidate Ulrich Siegmund is attempting to become Germany's first far-right state premier. With 39 of 83 seats, the AfD falls short of a majority and needs at least three votes from outside its ranks in the first two rounds of voting. The SPD, the Greens, and the Left party have committed to voting against him as a bloc. The CDU — reduced from 40 seats to 15 — intends to leave the chamber entirely before the vote, a move designed to insulate the party from accusations of facilitating the far right, though at least one CDU member has broken ranks.\n\nThe critical variable is the BSW, a party that combines left-wing economic positions with hard-line anti-immigration rhetoric. It plans to abstain. Under Saxony-Anhalt's rules, abstentions in a third round are not counted against a candidate, meaning Siegmund could win on a simple plurality. Wagner, a political scientist at Berlin's Free University, considers this likely, while warning that governing would be a different matter. A minority AfD government would need ad-hoc support on every vote. Some common ground with the BSW exists — both parties want to cut funding for a public broadcaster — but the AfD's proposal to pay cash bonuses to families only where at least one parent holds German citizenship has been described by Wagner as \"clearly racism\" that no court would sustain. That Saxony-Anhalt's own intelligence agency classifies the AfD as confirmed far-right extremist adds a further dimension: a premier from such a party would create direct political difficulties for Chancellor Friedrich Merz, who leads the CDU nationally and has consistently ruled out any formal cooperation with the AfD."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "premier",
+      "pos": "noun",
+      "def": "the leader of a regional or national government",
+      "ex": "Siegmund wants to become state premier.",
+      "forms": [
+       "premier"
+      ]
+     },
+     {
+      "w": "abstain",
+      "pos": "verb",
+      "def": "to choose not to vote for or against something",
+      "ex": "The BSW decided to abstain in the vote.",
+      "forms": [
+       "abstain",
+       "abstentions"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of a total number",
+      "ex": "A party needs a majority to win the vote.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "legislature",
+      "pos": "noun",
+      "def": "the group of elected people who make laws in a region or country",
+      "ex": "The AfD holds 39 seats in the state legislature.",
+      "forms": [
+       "legislature"
+      ]
+     },
+     {
+      "w": "candidate",
+      "pos": "noun",
+      "def": "a person who is trying to be chosen for a job or position",
+      "ex": "Siegmund is the AfD's candidate for premier.",
+      "forms": [
+       "candidate"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a government formed by two or more parties working together",
+      "ex": "No other party wants to form a coalition with the AfD.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "plurality",
+      "pos": "noun",
+      "def": "more votes than any other single candidate, but not more than half",
+      "ex": "Siegmund could win on a simple plurality in the third round.",
+      "forms": [
+       "plurality"
+      ]
+     },
+     {
+      "w": "facilitate",
+      "pos": "verb",
+      "def": "to make something easier or possible",
+      "ex": "The CDU did not want to be seen facilitating a far-right win.",
+      "forms": [
+       "facilitating"
+      ]
+     },
+     {
+      "w": "rhetoric",
+      "pos": "noun",
+      "def": "language used to persuade, often stronger than the reality behind it",
+      "ex": "The BSW uses strong anti-immigration rhetoric.",
+      "forms": [
+       "rhetoric"
+      ]
+     },
+     {
+      "w": "insulate",
+      "pos": "verb",
+      "def": "to protect something or someone from an unwanted effect",
+      "ex": "The CDU's walkout was meant to insulate the party from criticism.",
+      "forms": [
+       "insulate"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going, or to uphold something in law",
+      "ex": "Wagner said no court would sustain the AfD's citizenship payment policy.",
+      "forms": [
+       "sustain"
+      ]
+     },
+     {
+      "w": "ad-hoc",
+      "pos": "adjective",
+      "def": "arranged for a particular purpose each time, not planned in advance",
+      "ex": "A minority government must build ad-hoc support on every vote.",
+      "forms": [
+       "ad-hoc"
+      ]
+     },
+     {
+      "w": "classify",
+      "pos": "verb",
+      "def": "to put something into an official category",
+      "ex": "The state intelligence agency classifies the AfD as far-right extremist.",
+      "forms": [
+       "classifies"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What do the SPD, the Greens, and the Left party plan to do when the vote happens?",
+     "In your country, do far-right parties have seats in parliament? How do other parties usually respond to them?",
+     "Do you think it is right for the CDU to leave the room rather than vote? Is that honest, or just a way to avoid responsibility?"
+    ],
+    "high": [
+     "What does the CDU's decision to walk out suggest about how it sees its own voters and its own principles?",
+     "Has your country ever had a situation where a party won elections but other parties refused to work with them? What happened?",
+     "Wagner says the AfD's cash payment policy is \"clearly racism.\" Do you agree that a policy can be racist even if no individual is directly attacked?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "DW",
+     "headline": "The far-right AfD has a pathway to power in Saxony-Anhalt",
+     "url": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-05"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in politics? Why or why not?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you talk about political topics with your family or friends?"
+    ],
+    "p2": {
+     "task": "Describe a decision you once had to make that felt uncomfortable or difficult",
+     "points": [
+      "What the decision was about",
+      "When you had to make it and what your choices were",
+      "Who, if anyone, helped you think it through"
+     ],
+     "explain": "and explain why it felt difficult and whether you think you made the right choice"
+    },
+    "p3": [
+     "Why do you think some voters choose parties with very strong or extreme views?",
+     "Should mainstream political parties ever work with parties they strongly disagree with in order to keep government running?",
+     "How can a democracy protect itself from parties that want to change the rules of the system itself?",
+     "Some people argue that if an extreme party wins votes fairly, it has the right to govern. Others say certain parties should be kept out of power regardless. Where do you stand, and why?"
+    ]
+   }
+  },
+  {
+   "id": "spain-plane-crash",
+   "order": 25,
+   "place": "Galicia, Spain",
+   "country": "Spain",
+   "region": "europe",
+   "lat": 41.9794,
+   "lon": -8.8794,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Small plane crashes into the sea off Spain — three people missing",
+    "high": "Search suspended overnight after plane sinks off Galician coast"
+   },
+   "teaser": {
+    "low": "A small plane fell into the sea near Spain. Three people are still missing.",
+    "high": "Rescuers found wreckage but no survivors after a Portuguese flight school aircraft went down off Galicia."
+   },
+   "why": "When a search is called off because of darkness, should authorities be required to continue with artificial lighting or more resources?",
+   "exam": "To what extent should governments invest in round-the-clock maritime search and rescue capability, even when the cost is very high?",
+   "hook": {
+    "low": "Have you ever been on a small plane? Would you feel safe?",
+    "high": "How much risk should people accept when they travel by light aircraft for leisure?"
+   },
+   "text": {
+    "a2": "A small plane with three people on board fell into the sea off the north coast of Spain on Sunday. The plane belonged to a Portuguese flying school called Nortavia. It left from near Porto in Portugal and was flying to Vigo in Spain. On the way back, contact was lost near a town called Oia.\n\nPeople on a nearby beach saw the plane fall into the water and called the emergency services. Rescue teams searched the area and found a small piece of wreckage about five miles from the coast. The three people on board were all Portuguese. By the evening, no survivors had been found, and the search was stopped because it was dark.",
+    "b1": "A small twin-engine plane carrying three Portuguese nationals disappeared into the sea off the Galician coast of northern Spain on Sunday afternoon. The aircraft, operated by Portuguese flight school Nortavia, had set off from an airfield near Porto on a round trip to Vigo. It disappeared from contact on the return leg, as it flew near the town of Oia.\n\nWitnesses on a beach saw the plane drop suddenly and hit the water. Emergency services arrived shortly before 1pm and a large search operation began, involving helicopters, drones, the coastguard, police, and fire crews. Rescuers found a small piece of wreckage about five miles offshore, but no sign of the three people on board. The search was suspended overnight due to poor light and was due to restart the following morning.",
+    "b2": "A small twin-engine aircraft carrying three Portuguese nationals went down in the sea off the Galician coast of northern Spain on Sunday, triggering a major search and rescue operation that was eventually suspended overnight. The plane, a Tecnam P2006T operated by Portuguese flight school Nortavia, had departed from an airfield near Porto on what was described as a private recreational round trip to Vigo. It was on the return leg, passing near the town of Oia in the province of Pontevedra, when all contact was lost.\n\nWitnesses on the beach at Area das Besadas saw the aircraft fall sharply into the sea and alerted the emergency services. A large operation involving coastguard vessels, two rescue helicopters, drones, the Civil Guard, regional police, and fire crews searched an area roughly five miles offshore. A piece of wreckage was recovered and confirmed as belonging to the aircraft, but none of the three people on board were located. Nortavia said the plane was carrying one crew member and two passengers. Portugal's foreign ministry confirmed all three were Portuguese nationals and said it was in close contact with Spanish authorities. The search was halted when darkness made the operation unsafe to continue.",
+    "c1": "A Tecnam P2006T twin-engine aircraft operated by Portuguese flight school Nortavia went down in the Atlantic off the Galician coast of northern Spain on Sunday afternoon, prompting a large-scale search and rescue operation that yielded wreckage but no survivors. The plane had left an airfield near Porto on a private recreational round trip to Vigo, and contact was lost on the return journey as it passed near Oia in the province of Pontevedra. Flight tracking data showed it had been travelling at around 160mph at roughly 4,350 feet when its final signal was received.\n\nThe alarm was raised by witnesses on the beach at Area das Besadas, who reported seeing the aircraft fall steeply before hitting the water. A coordinated response involving the Spanish coastguard, Civil Guard, regional police, fire services, air rescue units, and drones scoured an area some five miles offshore. A fragment of wreckage was identified and confirmed, but the three Portuguese nationals on board — one crew member and two passengers — were not found. The operation was suspended once darkness made further searching unsafe, with plans to resume at first light. Portugal's foreign ministry confirmed it was monitoring developments closely and working with Spanish civil protection authorities. The incident raises difficult questions about how flight school aircraft on recreational routes are tracked and what response capacity exists for maritime emergencies in coastal regions where conditions can deteriorate rapidly."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "wreckage",
+      "pos": "noun",
+      "def": "broken pieces left after a crash or accident",
+      "ex": "Rescue teams spotted a piece of wreckage floating in the sea.",
+      "forms": [
+       "wreckage"
+      ]
+     },
+     {
+      "w": "coast",
+      "pos": "noun",
+      "def": "the land along the edge of the sea",
+      "ex": "The plane went down near the northern coast of Spain.",
+      "forms": [
+       "coast",
+       "coastal"
+      ]
+     },
+     {
+      "w": "emergency services",
+      "pos": "noun phrase",
+      "def": "the organisations that respond to accidents, such as police, fire, and ambulance",
+      "ex": "The emergency services arrived within minutes of the alarm being raised.",
+      "forms": [
+       "emergency services"
+      ]
+     },
+     {
+      "w": "nationals",
+      "pos": "noun",
+      "def": "people who are citizens of a particular country",
+      "ex": "All three people on board were Portuguese nationals.",
+      "forms": [
+       "nationals"
+      ]
+     },
+     {
+      "w": "recreational",
+      "pos": "adjective",
+      "def": "done for pleasure, not for work",
+      "ex": "It was a private recreational flight, not a commercial one.",
+      "forms": [
+       "recreational"
+      ]
+     },
+     {
+      "w": "survive",
+      "pos": "verb",
+      "def": "to stay alive after a dangerous event",
+      "ex": "Rescue teams searched for anyone who might have survived the crash.",
+      "forms": [
+       "survivors",
+       "survivor"
+      ]
+     },
+     {
+      "w": "suspend",
+      "pos": "verb",
+      "def": "to stop something for a period of time",
+      "ex": "The search was suspended when it got dark.",
+      "forms": [
+       "suspended"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "trigger",
+      "pos": "verb",
+      "def": "to cause something to start, especially a reaction or process",
+      "ex": "The crash triggered a large search and rescue operation.",
+      "forms": [
+       "triggering",
+       "triggered"
+      ]
+     },
+     {
+      "w": "yield",
+      "pos": "verb",
+      "def": "to produce a result or outcome",
+      "ex": "Hours of searching yielded only a small piece of wreckage.",
+      "forms": [
+       "yielded"
+      ]
+     },
+     {
+      "w": "coordinate",
+      "pos": "verb",
+      "def": "to organise different people or groups so they work together effectively",
+      "ex": "The operation was coordinated by regional emergency services.",
+      "forms": [
+       "coordinated"
+      ]
+     },
+     {
+      "w": "deteriorate",
+      "pos": "verb",
+      "def": "to become worse, especially conditions or a situation",
+      "ex": "Search teams had to withdraw as conditions deteriorated after dark.",
+      "forms": [
+       "deteriorate"
+      ]
+     },
+     {
+      "w": "fragment",
+      "pos": "noun",
+      "def": "a small broken-off piece of something larger",
+      "ex": "A fragment of the aircraft was recovered from the sea.",
+      "forms": [
+       "fragment"
+      ]
+     },
+     {
+      "w": "capacity",
+      "pos": "noun",
+      "def": "the ability or resources to do something",
+      "ex": "The incident raises questions about maritime rescue capacity in the region.",
+      "forms": [
+       "capacity"
+      ]
+     },
+     {
+      "w": "recreational",
+      "pos": "adjective",
+      "def": "relating to leisure activities done for enjoyment",
+      "ex": "The flight was a private recreational trip, not a commercial service.",
+      "forms": [
+       "recreational"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the plane take off from, and where was it going?",
+     "Have you ever seen or heard about a search and rescue operation in your country? What happened?",
+     "Do you think it was the right decision to stop the search when it got dark? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that the search was suspended overnight suggest about the limitations of current rescue operations?",
+     "Have you ever been in a situation where bad conditions forced a difficult decision to stop or continue something risky?",
+     "To what extent do you think private recreational flights should be subject to tighter safety monitoring and tracking?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Thesun",
+     "headline": "Three missing after small plane crashes and sinks into water off Spanish coast – as major search underway",
+     "url": "https://www.thesun.co.uk/news/41291220/plane-crash-spain-three-missing/",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "Mirror",
+     "headline": "Plane crashes into sea off Spain as urgent search launched for three missing",
+     "url": "https://www.mirror.co.uk/news/world-news/plane-crash-vigo-galicia-spain-37951305",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Travel",
+    "p1": [
+     "Have you ever travelled by plane? How did it make you feel?",
+     "Do you think flying is a safe way to travel compared with other forms of transport?",
+     "Have you ever been in a situation where you felt worried about your safety while travelling?"
+    ],
+    "p2": {
+     "task": "Describe a journey that did not go as planned",
+     "points": [
+      "Where you were going and how you were travelling",
+      "What went wrong and when it happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain how you dealt with the situation and how you felt afterwards"
+    },
+    "p3": [
+     "In general, do you think governments do enough to keep travellers safe?",
+     "Should emergency search and rescue operations always continue through the night, even when conditions are dangerous for the rescue teams themselves?",
+     "How do you think advances in technology, such as drones and satellite tracking, have changed the way rescue operations are carried out?",
+     "Who do you think should bear responsibility — and cost — when a privately operated aircraft is involved in an accident at sea?"
+    ]
+   }
+  },
+  {
+   "id": "verstappen-abu-dhabi",
+   "order": 26,
+   "place": "Abu Dhabi, UAE",
+   "country": "UAE",
+   "region": "mideast",
+   "lat": 24.4672,
+   "lon": 54.6031,
+   "topic": "sport",
+   "mood": "light",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Max Verstappen wins the last F1 race of the year",
+    "high": "Verstappen delivers emotional comeback victory to close the 2026 season"
+   },
+   "teaser": {
+    "low": "He was nearly going to stop the race — then he won it.",
+    "high": "A car that was \"falling apart\" and a week of grief: Verstappen won anyway."
+   },
+   "why": "Whether a penalty decided by stewards hours after a race is a fair way to settle a championship.",
+   "exam": "To what extent should sporting results be decided by post-race investigations rather than on-track competition?",
+   "hook": {
+    "low": "Have you ever kept going when you wanted to give up?",
+    "high": "When is quitting the right choice, and what makes someone push through instead?"
+   },
+   "text": {
+    "a2": "Max Verstappen won the last Formula One race of 2026 in Abu Dhabi. It was a difficult race for him. His car had problems and he fell back to fifth place. He thought about stopping the race, but he stayed and kept fighting.\n\nIn the end he passed Oscar Piastri one lap before the finish and won. It was an emotional win for Verstappen. His uncle died the week before the race, and he had promised his family he would win for him. After the race, he cried.",
+    "b1": "Max Verstappen won the Abu Dhabi Grand Prix, the final race of the 2026 Formula One season. It was not an easy victory. His car had serious problems during the race — his steering was unstable and his tyres gave him little grip. He dropped to fifth place and told his team the car was \"falling apart.\" He even considered retiring from the race.\n\nHe stayed, switched to soft tyres late in the race, and fought his way back to the front. He passed Piastri one lap from the end to win. The victory was deeply personal: Verstappen's uncle had died days earlier, and he had promised the family he would win for them. He also said goodbye to his long-time race engineer Gianpiero Lambiase, who is leaving for McLaren next year.",
+    "b2": "Max Verstappen won the Abu Dhabi Grand Prix in one of the most dramatic finishes to an F1 season in recent years. For much of the race the victory looked impossible. His car had a flexing steering column, poor grip on medium tyres and he dropped to fifth place, telling his team it was \"falling apart.\" He seriously considered retiring from the race altogether.\n\nHe remained in the race, took on soft tyres in the final third and found the pace he needed. He passed George Russell, then Kimi Antonelli, then Lando Norris, and finally Oscar Piastri with one lap to go — a decisive move through turn nine that sealed his sixth Abu Dhabi win in seven years.\n\nThe victory carried extra weight. Verstappen's uncle Johan had died the previous week, and Verstappen had made a personal promise to the family. It was also his last race alongside engineer Gianpiero Lambiase, with whom he has worked since 2016. Verstappen said he was in tears on the slowing-down lap.",
+    "c1": "Max Verstappen's victory at the 2026 Abu Dhabi Grand Prix was not just a race win — it was the kind of performance that defines a driver's reputation. At one stage Verstappen was running fifth in a car he described as \"falling apart,\" troubled by a flexing steering column and severe oversteer on medium compound tyres. He openly suggested to his team that retirement might be the sensible option.\n\nThat he did not retire, and instead mounted a measured fightback to pass Piastri on the penultimate lap, was a reminder of what distinguishes elite competitors from the rest. His final stint on soft tyres showed Red Bull's underlying pace, suggesting the team could be a serious championship threat in 2027.\n\nThe result also reshaped the constructors' standings in Red Bull's favour. McLaren's Lando Norris was handed a five-second penalty more than two hours after the finish — the stewards ruled he had cut a corner and held a \"lasting advantage\" over Russell — dropping him from fourth to fifth. That single place cost McLaren third in the constructors' championship and an estimated nine million dollars in prize money, with McLaren indicating they may appeal.\n\nFor Verstappen personally, the race carried grief and finality in equal measure. His uncle had died days before, and his race engineer of a decade, Gianpiero Lambiase, was leaving for McLaren. He said the week had been \"a little bit too much\" — which, from a driver rarely given to public emotion, said a great deal."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "victory",
+      "pos": "noun",
+      "def": "the act of winning a competition",
+      "ex": "Winning the final race gave him his sixth Abu Dhabi victory.",
+      "forms": [
+       "victory"
+      ]
+     },
+     {
+      "w": "lap",
+      "pos": "noun",
+      "def": "one full journey around a racing circuit",
+      "ex": "He passed Piastri with one lap left in the race.",
+      "forms": [
+       "lap",
+       "laps"
+      ]
+     },
+     {
+      "w": "grip",
+      "pos": "noun",
+      "def": "the ability of a tyre to hold the road surface",
+      "ex": "The tyres had very little grip and the car kept sliding.",
+      "forms": [
+       "grip"
+      ]
+     },
+     {
+      "w": "retire",
+      "pos": "verb",
+      "def": "to stop competing during a race before it finishes",
+      "ex": "He thought about retiring from the race when his car broke.",
+      "forms": [
+       "retire",
+       "retiring"
+      ]
+     },
+     {
+      "w": "promise",
+      "pos": "verb",
+      "def": "to tell someone you will definitely do something",
+      "ex": "He promised his family he would win the race for them.",
+      "forms": [
+       "promised"
+      ]
+     },
+     {
+      "w": "emotional",
+      "pos": "adjective",
+      "def": "showing or causing strong feelings",
+      "ex": "It was an emotional win because his uncle had just died.",
+      "forms": [
+       "emotional"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "fightback",
+      "pos": "noun",
+      "def": "a determined effort to recover after falling behind",
+      "ex": "His fightback from fifth place impressed even his rivals.",
+      "forms": [
+       "fightback"
+      ]
+     },
+     {
+      "w": "penultimate",
+      "pos": "adjective",
+      "def": "coming immediately before the last",
+      "ex": "He made the decisive overtake on the penultimate lap.",
+      "forms": [
+       "penultimate"
+      ]
+     },
+     {
+      "w": "stewards",
+      "pos": "noun",
+      "def": "the officials who investigate and rule on incidents in a race",
+      "ex": "The stewards examined the incident for over two hours.",
+      "forms": [
+       "stewards"
+      ]
+     },
+     {
+      "w": "oversteer",
+      "pos": "noun",
+      "def": "a handling problem where the rear of a car slides wide in corners",
+      "ex": "Oversteer on the medium tyres made the car very hard to control.",
+      "forms": [
+       "oversteer"
+      ]
+     },
+     {
+      "w": "adjudge",
+      "pos": "verb",
+      "def": "to make an official ruling or judgment",
+      "ex": "The stewards adjudged that he had gained a lasting advantage.",
+      "forms": [
+       "adjudged"
+      ]
+     },
+     {
+      "w": "compound",
+      "pos": "noun",
+      "def": "a specific type or grade of tyre material",
+      "ex": "Switching to a softer compound transformed his race pace.",
+      "forms": [
+       "compound"
+      ]
+     },
+     {
+      "w": "finality",
+      "pos": "noun",
+      "def": "the quality of being conclusive or of marking an ending",
+      "ex": "The race had a sense of finality as his engineer's last day.",
+      "forms": [
+       "finality"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What problem did Verstappen have during the race?",
+     "Do drivers in your country ever become national heroes because of sport? Who?",
+     "Was it right for Verstappen to keep racing when his car had problems, or should he have stopped?"
+    ],
+    "high": [
+     "What does Verstappen's decision to stay in the race, despite suggesting he might retire, tell us about him as a competitor?",
+     "Has a sporting result in your country ever been changed by an official decision after the event? How did people react?",
+     "Is it reasonable for a team to lose millions of dollars and a championship position because of a penalty applied hours after the race ended?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Abu Dhabi GP: Max Verstappen wins season finale at Yas Marina after stunning comeback",
+     "url": "https://www.thenationalnews.com/sport/f1/2026/12/06/abu-dhabi-gp-max-verstappen-wins-incredible-finale-at-yas-marina-after-stunning-comeback/",
+     "date": "2026-12-06"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of F1 season",
+     "url": "https://www.theguardian.com/sport/2026/dec/06/max-verstappen-wins-abu-dhabi-f1-grand-prix-oscar-piastri-kimi-antonelli",
+     "date": "2026-12-06"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you enjoy watching or playing any sports?",
+     "Have you ever watched a live sporting event? What was it like?",
+     "Do you think it matters who wins in sport, or is taking part more important?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know did not give up even though things were going badly",
+     "points": [
+      "What the situation was and why it looked unlikely to succeed",
+      "When this happened and what was at stake",
+      "Who was involved"
+     ],
+     "explain": "and explain what made you or that person carry on and what the outcome was"
+    },
+    "p3": [
+     "Why do you think so many people around the world are passionate fans of motor racing or other fast-paced sports?",
+     "In sport, decisions made by officials or judges are sometimes changed long after a competition has finished. Do you think this is fair to the athletes involved?",
+     "Some sports stars earn extraordinarily large sums of money. Do you think this is justified?",
+     "To what extent do you think personal events in an athlete's private life — such as a bereavement — should be considered when we judge their performance?"
+    ]
+   }
+  },
+  {
+   "id": "amazon-fires",
+   "order": 27,
+   "place": "Manaus, Brazil",
+   "country": "Brazil",
+   "region": "latam",
+   "lat": -3.119,
+   "lon": -60.0217,
+   "topic": "environment",
+   "mood": "serious",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Amazon fires force school closures as smoke chokes cities",
+    "high": "Amazon records worst November fire season in two decades as criminal burning drives health crisis"
+   },
+   "teaser": {
+    "low": "Smoke from record fires is making people ill in Brazil's Amazon cities.",
+    "high": "Satellite data and criminal charges point to deliberate burning behind the Amazon's worst November fire season since 2004."
+   },
+   "why": "Who is responsible — illegal land-grabbers, a warming climate, or governments that fail to enforce the law?",
+   "exam": "To what extent should governments prioritise economic development in regions where it comes at an environmental and public health cost?",
+   "hook": {
+    "low": "Have you ever had to stay inside because of bad air?",
+    "high": "Should individuals, companies, or governments bear the greatest responsibility for stopping illegal deforestation?"
+   },
+   "text": {
+    "a2": "In November 2024, fires in the Brazilian Amazon were the worst in twenty years. Satellites counted more than 21,000 heat signals across the region. The smoke was so thick that authorities closed schools in at least 25 towns in Amazonas state. The mayor of Manaus, the state capital, said children were arriving at clinics with breathing problems.\n\nThe air quality in some places was dangerously bad. The World Health Organization says daily air pollution should stay below 15 micrograms per cubic metre, but one town recorded nearly 450 — thirty times that limit. Prosecutors said most of the fires were criminal and linked to illegal land clearing for farming and cattle.",
+    "b1": "Satellite data published in December 2024 showed that November was the worst month for fires in the Brazilian Amazon in twenty years. More than 21,000 heat signals were recorded across the region, with roughly two-thirds of them in Pará state in the east. Schools in at least 25 towns were closed because of dangerous smoke, and health centres in one town recorded over 170 cases of smoke inhalation in a single month.\n\nAir pollution in some areas reached levels far above what the World Health Organization considers safe. The mayor of Manaus said children were falling ill, and prosecutors filed a lawsuit arguing that the vast majority of fires were criminal acts connected to illegal land clearing. An ongoing El Niño weather event has also made conditions hotter and drier, making fires easier to start and harder to control.",
+    "b2": "Satellite data released in December 2024 confirmed that November was the worst month for fires in the Brazilian Amazon since 2004. More than 21,000 heat signals were detected across the region, with Pará state alone accounting for around two-thirds of them. Authorities closed schools in at least 25 municipalities in Amazonas state as thick smoke made the air dangerous to breathe. Health officials in one municipality recorded over 170 cases of smoke inhalation in under a month.\n\nAir pollution levels in some places were extreme. The World Health Organization recommends a daily limit of 15 micrograms of fine particles per cubic metre, yet one riverside town recorded nearly 450 on a single day. Federal prosecutors argued in a lawsuit that most of the fires were deliberate and directly linked to illegal land clearing for agriculture and cattle ranching on the expanding economic frontier. An unusually strong El Niño — which scientists say is roughly six and a half times more likely because of climate change — has made conditions drier and hotter, creating ideal conditions for fire.",
+    "c1": "Satellite data published in early December 2024 confirmed that November was the worst month for fires in the Brazilian Amazon in two decades, with more than 21,000 heat signals recorded region-wide. Pará state, in the eastern Amazon, accounted for roughly two-thirds of those signals, while Amazonas state, though less affected by fire numbers, suffered severe health consequences. Schools were closed in at least 25 municipalities, and air pollution in some towns reached levels that were thirty times the World Health Organization's recommended daily limit for fine particles.\n\nThe scale of the crisis reflects two overlapping forces. Federal prosecutors filed suit arguing that the overwhelming majority of fires in Pará were criminal acts — deliberate burning to clear land for beef production and commodity agriculture, driven by illegal land-grabbing on the region's expanding economic frontier. At the same time, an exceptionally strong El Niño event has made the Amazon hotter and drier than usual, lowering the threshold at which fires ignite and spread. Scientists note that climate change has made such strong El Niño events roughly six and a half times more likely, and that what once occurred roughly every fifteen years has now happened three times in a single decade. The two causes reinforce each other: criminal burning exploits climate-driven drought, and a warming climate turns what might have been contained fires into a regional health emergency affecting children most of all."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "hotspot",
+      "pos": "noun",
+      "def": "a point where heat is detected, often by satellite",
+      "ex": "Satellites recorded thousands of hotspots across the region.",
+      "forms": [
+       "hotspots"
+      ]
+     },
+     {
+      "w": "smoke inhalation",
+      "pos": "noun phrase",
+      "def": "breathing in harmful smoke",
+      "ex": "Doctors treated over 170 cases of smoke inhalation.",
+      "forms": [
+       "smoke inhalation"
+      ]
+     },
+     {
+      "w": "authorities",
+      "pos": "noun",
+      "def": "people or organisations with official power",
+      "ex": "Authorities decided to close the schools.",
+      "forms": [
+       "authorities"
+      ]
+     },
+     {
+      "w": "prosecutor",
+      "pos": "noun",
+      "def": "a lawyer who brings criminal charges against someone",
+      "ex": "Prosecutors filed a lawsuit over the fires.",
+      "forms": [
+       "prosecutors"
+      ]
+     },
+     {
+      "w": "deforestation",
+      "pos": "noun",
+      "def": "cutting down or clearing large areas of forest",
+      "ex": "Illegal deforestation was linked to the fires.",
+      "forms": [
+       "deforestation"
+      ]
+     },
+     {
+      "w": "El Niño",
+      "pos": "noun",
+      "def": "a weather pattern that brings hotter, drier conditions to some regions",
+      "ex": "El Niño made the fire season worse.",
+      "forms": [
+       "El Niño"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "arson",
+      "pos": "noun",
+      "def": "the crime of deliberately setting fire to something",
+      "ex": "Eleven arson suspects were arrested in October.",
+      "forms": [
+       "arson"
+      ]
+     },
+     {
+      "w": "extractive",
+      "pos": "adjective",
+      "def": "relating to industries that remove natural resources from the land",
+      "ex": "The extractive economic frontier was expanding into the forest.",
+      "forms": [
+       "extractive"
+      ]
+     },
+     {
+      "w": "commodity",
+      "pos": "noun",
+      "def": "a raw material or agricultural product that is bought and sold",
+      "ex": "Fires were linked to commodity agriculture such as beef.",
+      "forms": [
+       "commodity"
+      ]
+     },
+     {
+      "w": "geopolitical",
+      "pos": "adjective",
+      "def": "relating to the influence of geography on politics and international power",
+      "ex": "The region has become a geopolitical focal point.",
+      "forms": [
+       "geopolitical"
+      ]
+     },
+     {
+      "w": "micrograms",
+      "pos": "noun",
+      "def": "units of mass equal to one millionth of a gram, used to measure pollution",
+      "ex": "Air pollution reached 449 micrograms per cubic metre.",
+      "forms": [
+       "micrograms"
+      ]
+     },
+     {
+      "w": "litigation",
+      "pos": "noun",
+      "def": "the process of taking legal action",
+      "ex": "Federal prosecutors used litigation to challenge the illegal burning.",
+      "forms": [
+       "litigation"
+      ]
+     },
+     {
+      "w": "exacerbate",
+      "pos": "verb",
+      "def": "to make a bad situation worse",
+      "ex": "Climate change has exacerbated the conditions that lead to fires.",
+      "forms": [
+       "exacerbated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did authorities do because of the smoke in Amazonas state?",
+     "Is air pollution from fires a problem in your country? How do people normally respond to it?",
+     "Do you think governments do enough to stop illegal deforestation? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that prosecutors filed a criminal lawsuit suggest about how the Brazilian government views the fires?",
+     "Has your country ever faced an environmental crisis that affected daily life — schools, health, work? What happened?",
+     "To what extent do you think climate change, rather than human decisions, is responsible for disasters like this one?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Mongabay",
+     "headline": "Smoke engulfs Brazilian Amazon as November fires reach two-decade high",
+     "url": "https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Environment",
+    "p1": [
+     "Have you ever been to a forest, a park or somewhere in nature that you found beautiful or memorable?",
+     "Do you think people in your country care enough about the environment?",
+     "Have you personally changed any habits to try to help the environment?"
+    ],
+    "p2": {
+     "task": "Describe a time when you noticed damage to the natural environment around you",
+     "points": [
+      "What you saw and where it was",
+      "When this was and what may have caused it",
+      "Who else was with you or was aware of it"
+     ],
+     "explain": "and explain how it made you feel and whether anything was done about it"
+    },
+    "p3": [
+     "In your opinion, who is most responsible for protecting large natural areas like forests — local communities, national governments, or the international community?",
+     "Some farmers and landowners argue they have the right to use land as they choose, even if it means clearing forest. How should governments respond to this argument?",
+     "Air pollution from wildfires can travel vast distances and harm people in other countries. Does this mean that environmental law should be decided at an international level rather than a national one?",
+     "To what extent do you think economic development and environmental protection are fundamentally in conflict with each other?"
+    ]
+   }
+  },
+  {
+   "id": "lyon-festival-lights",
+   "order": 28,
+   "place": "Lyon, France",
+   "country": "France",
+   "region": "europe",
+   "lat": 45.764,
+   "lon": 4.8357,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Lyon lights up the city for four nights",
+    "high": "Lyon's Festival of Lights returns with AI and environment at its heart"
+   },
+   "teaser": {
+    "low": "Twenty-seven light artworks fill the streets of Lyon this week.",
+    "high": "From Pac-Man to projections on ancient hills, Lyon's annual light festival asks big questions through art."
+   },
+   "why": "Whether public art funded by a city should carry a political or environmental message, or simply entertain.",
+   "exam": "To what extent should public art festivals address serious social and environmental issues, rather than focusing purely on spectacle?",
+   "hook": {
+    "low": "Has a piece of art ever surprised or moved you?",
+    "high": "When does spectacular public art cross the line from entertainment into something that genuinely changes how people think?"
+   },
+   "text": {
+    "a2": "Every year in December, the city of Lyon in France holds a Festival of Lights. This year, 27 light artworks appear on streets, squares and buildings across the city. The event is free and open to everyone.\n\nOne popular piece shows Pac-Man in giant size around a fountain. Visitors stand in the middle and lights and sounds move all around them. Some artworks this year are about the environment and artificial intelligence.",
+    "b1": "Every December, Lyon becomes an open-air gallery during its famous Festival of Lights. The 2026 edition runs until 8 December and features 27 works placed across the city — on historic buildings, in parks and along the river banks. It is free for everyone.\n\nArtists from France and other countries created the works this year. Several pieces explore themes of environmental fragility, new technology and what human creativity means in an age of artificial intelligence. One installation turns a city square into a life-size Pac-Man game, with coloured beams of light and sound surrounding the crowd on all sides. Small candles still glow in the windows of homes, keeping an older tradition alive alongside the modern spectacle.",
+    "b2": "Lyon's Festival of Lights has returned for 2026, filling the city with 27 immersive artworks until 8 December. Installations appear on squares, hillsides, riverbanks and the facades of historic buildings, turning the entire city into a stage. The event is free and draws visitors from across Europe each year.\n\nThis year's works, made by French and international artists, engage with themes that go beyond pure spectacle. Several pieces address environmental fragility, the role of new technologies, and what it means to be creative at a time when artificial intelligence can generate art itself. One installation on the Place des Jacobins places a giant Pac-Man game around the central fountain, surrounding the audience with light beams and sound from every direction. The artists behind it say they were not trying to trigger nostalgia, but to explore the meeting point of video games and light as art forms. Meanwhile, candles still flicker in private windows across the city, linking the modern festival to a much older local custom.",
+    "c1": "Lyon's annual Festival of Lights, the Fête des Lumières, returned in 2026 with 27 installations spread across the city until 8 December. The works occupy squares, riverbanks, a large park and the ancient Fourvière hill, treating the city itself as the exhibition space. As in previous years, the event is free and unrestricted, which means the audience is not self-selecting in the way that gallery visitors tend to be.\n\nWhat gives this year's programme a sharper edge is its choice of themes. Several works address environmental fragility and the growing presence of artificial intelligence — specifically the question of where human creativity stands when machines can produce images, music and text at scale. That is a genuinely contested area, and placing it in a popular, celebratory context forces a kind of casual engagement that a formal exhibition rarely achieves. The Pac-Man installation on the Place des Jacobins pulls in the opposite direction: its creators frame it not as nostalgia but as an examination of how games and light interact as artistic languages. Whether that distinction holds up under scrutiny is debatable, but the tension between the playful and the earnest running through the programme is itself worth noticing. Small candles in private windows, a custom that predates the modern festival, quietly remind visitors that the event grew from something local and human long before it became an international spectacle."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "artwork",
+      "pos": "noun",
+      "def": "a painting, sculpture or other creative object",
+      "ex": "The school bought a new artwork for the main hall.",
+      "forms": [
+       "artworks"
+      ]
+     },
+     {
+      "w": "festival",
+      "pos": "noun",
+      "def": "a public event with music, art or celebration",
+      "ex": "We went to a food festival in the city centre.",
+      "forms": [
+       "festival"
+      ]
+     },
+     {
+      "w": "installation",
+      "pos": "noun",
+      "def": "a large artwork made for a specific place",
+      "ex": "The installation filled the whole room with light.",
+      "forms": [
+       "installations",
+       "install"
+      ]
+     },
+     {
+      "w": "fountain",
+      "pos": "noun",
+      "def": "a structure that shoots water into the air",
+      "ex": "Children played near the fountain in the square.",
+      "forms": [
+       "fountain"
+      ]
+     },
+     {
+      "w": "tradition",
+      "pos": "noun",
+      "def": "something people have done for a long time",
+      "ex": "It is a tradition in our family to eat together on Sundays.",
+      "forms": [
+       "tradition"
+      ]
+     },
+     {
+      "w": "fragility",
+      "pos": "noun",
+      "def": "the state of being easily broken or harmed",
+      "ex": "The fragility of old paper means you must handle it carefully.",
+      "forms": [
+       "fragility"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "immersive",
+      "pos": "adjective",
+      "def": "surrounding you so completely that you feel part of it",
+      "ex": "The immersive theatre show placed actors right next to the audience.",
+      "forms": [
+       "immersive"
+      ]
+     },
+     {
+      "w": "spectacle",
+      "pos": "noun",
+      "def": "an impressive and striking public display",
+      "ex": "The opening ceremony was a spectacle that nobody in the stadium forgot.",
+      "forms": [
+       "spectacle"
+      ]
+     },
+     {
+      "w": "nostalgia",
+      "pos": "noun",
+      "def": "a warm feeling for things that belong to the past",
+      "ex": "The old photographs filled her with nostalgia for her childhood.",
+      "forms": [
+       "nostalgia"
+      ]
+     },
+     {
+      "w": "contested",
+      "pos": "adjective",
+      "def": "strongly argued about, with no settled answer",
+      "ex": "The cause of the disaster remains deeply contested among experts.",
+      "forms": [
+       "contested"
+      ]
+     },
+     {
+      "w": "facade",
+      "pos": "noun",
+      "def": "the front face of a building",
+      "ex": "Coloured lights were projected onto the cathedral facade.",
+      "forms": [
+       "facades"
+      ]
+     },
+     {
+      "w": "self-selecting",
+      "pos": "adjective",
+      "def": "made up of people who have actively chosen to be there",
+      "ex": "A self-selecting group of enthusiasts does not represent the general public.",
+      "forms": [
+       "self-selecting"
+      ]
+     },
+     {
+      "w": "engagement",
+      "pos": "noun",
+      "def": "active interest in and involvement with something",
+      "ex": "The campaign aimed to increase public engagement with local politics.",
+      "forms": [
+       "engagement"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What kinds of places in Lyon host the light artworks this year?",
+     "Is there a free, open-air arts event like this where you live? Would you go to one?",
+     "Do you think a festival like this — free, in the streets — is a good way to show art to people?"
+    ],
+    "high": [
+     "The article says the Pac-Man artists did not want to \"play the nostalgia card.\" What do you think they meant, and do you find that argument convincing?",
+     "Have you ever seen art in a public space — not a gallery — that made you think about something differently?",
+     "Should festivals that use public money take a position on issues like climate or artificial intelligence, or should they stay politically neutral?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "headline": "Lyon's 2026 Festival of Lights transforms the city with 27 immersive artworks",
+     "url": "https://www.euronews.com/2026/12/07/lyons-2026-festival-of-lights-transforms-the-city-with-27-immersive-artworks",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy going to art exhibitions or public art events?",
+     "Have you ever visited a festival or outdoor event in your city?",
+     "Do you think art is an important part of everyday life?"
+    ],
+    "p2": {
+     "task": "Describe a public event or arts festival you have attended or would like to attend",
+     "points": [
+      "what the event was and where it took place",
+      "when you went or why you would like to go",
+      "who you went with or who you imagine going with"
+     ],
+     "explain": "and explain what made the event special or memorable for you"
+    },
+    "p3": [
+     "Should art in public spaces be free for everyone, or is it reasonable to charge an entrance fee?",
+     "Do you think it is important for public art to carry a serious message, or should it simply be enjoyable?",
+     "How far do you think technology is changing the way artists create and the way audiences experience art?",
+     "Some people argue that if artificial intelligence can produce art, then human creativity becomes less valuable. How far do you agree?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "What hurdles remain for Eisenkot to become Israel's next PM?",
