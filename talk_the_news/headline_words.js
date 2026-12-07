@@ -1,5 +1,17 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "last-ditch": {means: "a final attempt after everything else has failed", ex: "LAST-DITCH BID TO SAVE FLOODING TOWN AS BARRIERS FAIL"},
+  "resumes": {means: "starts again after a pause", ex: "PEACE TALKS RESUME AS CEASEFIRE HOLDS"},
+  "vanished": {means: "disappeared suddenly with no explanation", ex: "HIKER VANISHED THREE DAYS AGO; SEARCH CONTINUES"},
+  "frugal": {means: "careful with money, not spending much", ex: "TECH CEO PRAISED FOR FRUGAL LIFESTYLE DESPITE RECORD PROFITS"},
+  "buzzes": {means: "flies very low and close to something in a threatening or attention-seeking way", ex: "PROTESTOR BUZZES PARLIAMENT IN DRONE STUNT"},
+  "drops": {means: "releases something from above, often suddenly", ex: "ACTIVIST DROPS BANNERS FROM BRIDGE DURING SUMMIT"},
+  "furore": {means: "a sudden explosion of public anger", ex: "FURORE OVER NEW SCHOOL PHONE BAN"},
+  "shed": {means: "lost (jobs)", ex: "Retailer Sheds 2,000 Jobs Ahead of Christmas"},
+  "embroiled": {means: "deeply involved in a difficult or damaging situation", ex: "BANK CHIEF EMBROILED IN CONFLICT-OF-INTEREST ROW"},
+  "strips": {means: "officially removes a title, name, or honour from someone", ex: "COUNCIL STRIPS ACTOR'S NAME FROM THEATRE"},
+  "chapter": {means: "a period or stage in a longer story", ex: "MACRON CLOSES DARK CHAPTER WITH HISTORIC HANDOVER"},
+  "hack": {means: "an attack that breaks into a computer system", ex: "Millions warned after supermarket hack exposes customer records"},
   "winning": {means: "gaining", ex: "\"Pakistani stars winning fans across the border\""},
   "berth": {means: "a place in a competition", ex: "\"Italy clinch berth in Brazil with second-leg win\""},
   "rout": {means: "a very heavy defeat", ex: "\"Norway's 7-0 rout ends Wales' qualification hopes\""},
