@@ -48983,6 +48983,286 @@ window.WORDBANK={
     "slippery slope",
     "withhold"
    ]
+  },
+  {
+   "id": "talk_driverless_cars_a2b1",
+   "title": "Driverless Cars",
+   "level": "A2/B1",
+   "words": [
+    "driver",
+    "accident",
+    "dangerous",
+    "passenger",
+    "control",
+    "traffic"
+   ]
+  },
+  {
+   "id": "talk_driverless_cars_b2c1",
+   "title": "Driverless Cars",
+   "level": "B2/C1",
+   "words": [
+    "autonomous",
+    "human error",
+    "liability",
+    "override",
+    "hack",
+    "displace",
+    "glitch",
+    "mobility"
+   ]
+  },
+  {
+   "id": "talk_extreme_sports_a2b1",
+   "title": "Extreme Sports",
+   "level": "A2/B1",
+   "words": [
+    "risk",
+    "brave",
+    "injury",
+    "rescue",
+    "excited",
+    "equipment"
+   ]
+  },
+  {
+   "id": "talk_extreme_sports_b2c1",
+   "title": "Extreme Sports",
+   "level": "B2/C1",
+   "words": [
+    "adrenaline",
+    "reckless",
+    "thrill-seeker",
+    "calculated risk",
+    "personal freedom",
+    "insurance",
+    "push your limits",
+    "fatality"
+   ]
+  },
+  {
+   "id": "talk_junk_food_tax_a2b1",
+   "title": "Taxing Junk Food",
+   "level": "A2/B1",
+   "words": [
+    "healthy",
+    "sugar",
+    "snack",
+    "price",
+    "diet",
+    "weight"
+   ]
+  },
+  {
+   "id": "talk_junk_food_tax_b2c1",
+   "title": "Taxing Junk Food",
+   "level": "B2/C1",
+   "words": [
+    "obesity",
+    "nanny state",
+    "regressive",
+    "reformulate",
+    "processed",
+    "moderation",
+    "willpower",
+    "public health"
+   ]
+  },
+  {
+   "id": "talk_pets_a2b1",
+   "title": "Pets: Animals or Family?",
+   "level": "A2/B1",
+   "words": [
+    "pet",
+    "owner",
+    "look after",
+    "company",
+    "vet",
+    "responsibility"
+   ]
+  },
+  {
+   "id": "talk_pets_b2c1",
+   "title": "Pets: Animals or Family?",
+   "level": "B2/C1",
+   "words": [
+    "companionship",
+    "adopt",
+    "animal welfare",
+    "breed",
+    "neglect",
+    "abandon",
+    "anthropomorphise",
+    "domesticated"
+   ]
+  },
+  {
+   "id": "talk_plastic_a2b1",
+   "title": "Plastic Everywhere",
+   "level": "A2/B1",
+   "words": [
+    "plastic",
+    "recycle",
+    "rubbish",
+    "single-use",
+    "reuse",
+    "pollution"
+   ]
+  },
+  {
+   "id": "talk_plastic_b2c1",
+   "title": "Plastic Everywhere",
+   "level": "B2/C1",
+   "words": [
+    "biodegradable",
+    "microplastics",
+    "landfill",
+    "levy",
+    "packaging",
+    "phase out",
+    "convenience",
+    "deposit scheme"
+   ]
+  },
+  {
+   "id": "talk_retirement_age_a2b1",
+   "title": "When Should We Retire?",
+   "level": "A2/B1",
+   "words": [
+    "retire",
+    "pension",
+    "elderly",
+    "hobby",
+    "physical",
+    "experience"
+   ]
+  },
+  {
+   "id": "talk_retirement_age_b2c1",
+   "title": "When Should We Retire?",
+   "level": "B2/C1",
+   "words": [
+    "life expectancy",
+    "pensioner",
+    "ageing population",
+    "phased retirement",
+    "ageism",
+    "burden",
+    "sense of purpose",
+    "intergenerational"
+   ]
+  },
+  {
+   "id": "talk_school_uniforms_a2b1",
+   "title": "School Uniforms",
+   "level": "A2/B1",
+   "words": [
+    "uniform",
+    "smart",
+    "equal",
+    "rule",
+    "comfortable",
+    "choose"
+   ]
+  },
+  {
+   "id": "talk_school_uniforms_b2c1",
+   "title": "School Uniforms",
+   "level": "B2/C1",
+   "words": [
+    "dress code",
+    "conformity",
+    "self-expression",
+    "peer pressure",
+    "sense of belonging",
+    "status symbol",
+    "stifle",
+    "egalitarian"
+   ]
+  },
+  {
+   "id": "talk_sports_stars_pay_a2b1",
+   "title": "Are Sports Stars Paid Too Much?",
+   "level": "A2/B1",
+   "words": [
+    "earn",
+    "athlete",
+    "team",
+    "fair",
+    "train",
+    "career"
+   ]
+  },
+  {
+   "id": "talk_sports_stars_pay_b2c1",
+   "title": "Are Sports Stars Paid Too Much?",
+   "level": "B2/C1",
+   "words": [
+    "sponsorship",
+    "market value",
+    "gender pay gap",
+    "role model",
+    "grassroots",
+    "excessive",
+    "broadcasting rights",
+    "short-lived"
+   ]
+  },
+  {
+   "id": "talk_tattoos_a2b1",
+   "title": "Tattoos",
+   "level": "A2/B1",
+   "words": [
+    "tattoo",
+    "skin",
+    "permanent",
+    "regret",
+    "professional",
+    "judge"
+   ]
+  },
+  {
+   "id": "talk_tattoos_b2c1",
+   "title": "Tattoos",
+   "level": "B2/C1",
+   "words": [
+    "stigma",
+    "body art",
+    "mainstream",
+    "prejudice",
+    "impulsive",
+    "removal",
+    "discriminate",
+    "rebellious"
+   ]
+  },
+  {
+   "id": "talk_voting_at_16_a2b1",
+   "title": "Voting at 16",
+   "level": "A2/B1",
+   "words": [
+    "vote",
+    "election",
+    "politics",
+    "teenager",
+    "adult",
+    "decision"
+   ]
+  },
+  {
+   "id": "talk_voting_at_16_b2c1",
+   "title": "Voting at 16",
+   "level": "B2/C1",
+   "words": [
+    "turnout",
+    "franchise",
+    "civic",
+    "maturity",
+    "disengaged",
+    "impressionable",
+    "stake",
+    "electorate"
+   ]
   }
  ],
  "words": {
@@ -49967,7 +50247,8 @@ window.WORDBANK={
    "def": "it makes food sweet",
    "ex": "",
    "lessons": [
-    "a1s_10_bake"
+    "a1s_10_bake",
+    "talk_junk_food_tax_a2b1"
    ]
   },
   "learn": {
@@ -50348,7 +50629,8 @@ window.WORDBANK={
     "techniques_hills_like_white_elephants_a2b1",
     "tib_mindmap_b2",
     "world_ea_technology_a2",
-    "behind_the_screen_the_last_samurai_a2b1"
+    "behind_the_screen_the_last_samurai_a2b1",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "wait": {
@@ -51046,7 +51328,8 @@ window.WORDBANK={
     "a1s_42_gift",
     "discuss_a2_will_to_believe",
     "pol_02_pm_president_a2",
-    "world_sa_marriage_a2"
+    "world_sa_marriage_a2",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "best": {
@@ -51305,7 +51588,8 @@ window.WORDBANK={
     "first_lesson_a2",
     "b2_28_taking_up_a_sport",
     "a1_free_time_hobbies_interactive",
-    "grammar_a1_04_conditionals_questions"
+    "grammar_a1_04_conditionals_questions",
+    "talk_retirement_age_a2b1"
    ]
   },
   "paint": {
@@ -52267,7 +52551,8 @@ window.WORDBANK={
     "short_history_catherine_the_great_a2b1",
     "short_history_queen_victoria_a2b1",
     "techniques_the_bottle_imp_a2b1",
-    "a1p_26_must_should"
+    "a1p_26_must_should",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "must": {
@@ -52395,7 +52680,8 @@ window.WORDBANK={
     "techniques_a_chameleon_a2b1",
     "tib_pareto_a2b1",
     "rp_16_reporting_something_lost_a2b1",
-    "rp_15_renting_a_flat_a2b1"
+    "rp_15_renting_a_flat_a2b1",
+    "talk_pets_a2b1"
    ]
   },
   "lady": {
@@ -52838,7 +53124,8 @@ window.WORDBANK={
     "world_oce_sport_a2",
     "rp_22_talking_about_sport_a2b1",
     "sf_a1_11_the_meeting",
-    "talk_competition_a2b1"
+    "talk_competition_a2b1",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "who": {
@@ -53410,7 +53697,8 @@ window.WORDBANK={
     "short_history_magna_carta",
     "short_history_petra",
     "short_history_the_boston_tea_party",
-    "cae_essay_practice_4"
+    "cae_essay_practice_4",
+    "talk_plastic_b2c1"
    ]
   },
   "representation": {
@@ -53782,7 +54070,8 @@ window.WORDBANK={
    "ex": "Fully autonomous vehicles can drive themselves in any weather.",
    "lessons": [
     "b2_robotaxi_revolution",
-    "cpe_read_c2_07_trolley_problem"
+    "cpe_read_c2_07_trolley_problem",
+    "talk_driverless_cars_b2c1"
    ]
   },
   "fleet": {
@@ -54420,7 +54709,8 @@ window.WORDBANK={
     "bc_translation_industry_c1",
     "thinker_b2_35_sartre",
     "rs_y8_spr1_09_05",
-    "rs_y9_spr2_16_02"
+    "rs_y9_spr2_16_02",
+    "talk_pets_a2b1"
    ]
   },
   "credibility": {
@@ -54608,7 +54898,8 @@ window.WORDBANK={
     "sf_a1_11_the_meeting",
     "short_history_the_great_depression_a2b1",
     "techniques_the_bottle_imp_a2b1",
-    "a1p_13_going_shopping"
+    "a1p_13_going_shopping",
+    "talk_junk_food_tax_a2b1"
    ]
   },
   "fall": {
@@ -54655,7 +54946,8 @@ window.WORDBANK={
     "behind_the_screen_kill_bill_a2b1",
     "news_desk_who_said_that_a2b1",
     "short_history_pablo_escobar_a2b1",
-    "qf_falsefriend_german_gift"
+    "qf_falsefriend_german_gift",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "safe": {
@@ -55088,7 +55380,8 @@ window.WORDBANK={
     "skills_b1_numbers_deadlines_risks_meetings",
     "b2_07_is_tv_bad_for_us",
     "b2_96_engineering_safety_concerns",
-    "discuss_b2c1_dealing_with_uncertainty"
+    "discuss_b2c1_dealing_with_uncertainty",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "grow": {
@@ -56511,7 +56804,8 @@ window.WORDBANK={
     "lesson_30_modals_criticism_advice",
     "qf_grammar_wish_would",
     "sp_prep_a2_09",
-    "grammar_b2_16_complex_gerund_infinitive"
+    "grammar_b2_16_complex_gerund_infinitive",
+    "talk_tattoos_a2b1"
    ]
   },
   "with hindsight": {
@@ -56845,7 +57139,8 @@ window.WORDBANK={
    "lessons": [
     "bc_forough_farrokhzad_c1",
     "speaking_naturally_teens_02_education_system",
-    "essay_practice_two_part_2"
+    "essay_practice_two_part_2",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "transgress": {
@@ -57148,7 +57443,8 @@ window.WORDBANK={
     "sp_prep_a2_13",
     "talk_volunteering_a2b1",
     "su_a2_04_describing_experiences",
-    "qf_collocation_do_have_experience"
+    "qf_collocation_do_have_experience",
+    "talk_retirement_age_a2b1"
    ]
   },
   "instinct": {
@@ -57239,7 +57535,8 @@ window.WORDBANK={
    "lessons": [
     "bc_hanjin_a2b1",
     "behind_the_screen_gattaca_a2b1",
-    "lf_55_the_car_park_scrape"
+    "lf_55_the_car_park_scrape",
+    "talk_extreme_sports_b2c1"
    ]
   },
   "delay": {
@@ -58774,7 +59071,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_sport",
     "su_a2_41_my_past_story",
     "b2_15_celebrity_opinions",
-    "bc_critical_evaluation_sources_phd"
+    "bc_critical_evaluation_sources_phd",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "series": {
@@ -58844,7 +59142,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "bc_marvel_c1",
-    "behind_the_screen_suffragette"
+    "behind_the_screen_suffragette",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "second-tier": {
@@ -58993,7 +59292,8 @@ window.WORDBANK={
    "def": "A doctor for animals.",
    "ex": "The vet said the food made the animals ill.",
    "lessons": [
-    "bc_menufoods_a2b1"
+    "bc_menufoods_a2b1",
+    "talk_pets_a2b1"
    ]
   },
   "blame": {
@@ -60749,7 +61049,8 @@ window.WORDBANK={
     "topic_attention_b2",
     "c1c2_the_ulysses_contract",
     "komorebi_08_why_we_procrastinate",
-    "lesson_47_psychology_behavior"
+    "lesson_47_psychology_behavior",
+    "talk_junk_food_tax_b2c1"
    ]
   },
   "push through": {
@@ -61109,7 +61410,8 @@ window.WORDBANK={
    "def": "To give human characteristics to something that is not human.",
    "ex": "We anthropomorphise the ocean by asking what it 'wants'.",
    "lessons": [
-    "bc_stanislaw_lem_c1"
+    "bc_stanislaw_lem_c1",
+    "talk_pets_b2c1"
    ]
   },
   "conceivable": {
@@ -61258,7 +61560,8 @@ window.WORDBANK={
     "bc_translation_industry_c1",
     "bc_tylenol_c1",
     "lw_donoghue_c1",
-    "world_na_canadians"
+    "world_na_canadians",
+    "talk_driverless_cars_b2c1"
    ]
   },
   "poison": {
@@ -62001,7 +62304,8 @@ window.WORDBANK={
     "wk_39_the_native_speaker",
     "rs_y9_spr1_15_06",
     "b2_72_role_of_media",
-    "ib_adichie_analysis_lesson"
+    "ib_adichie_analysis_lesson",
+    "talk_tattoos_b2c1"
    ]
   },
   "plausible": {
@@ -63062,7 +63366,8 @@ window.WORDBANK={
     "odyssey_david_ii",
     "Jane_Birdcage_STUDENT",
     "rs_y8_aut1_07_02",
-    "curious_conversations_nietzsche_metamorphoses"
+    "curious_conversations_nietzsche_metamorphoses",
+    "talk_retirement_age_b2c1"
    ]
   },
   "wild and disorganised": {
@@ -63724,7 +64029,8 @@ window.WORDBANK={
     "ts_forssmann_b2",
     "art_museum_heist_c1c2",
     "techniques_the_stolen_bacillus",
-    "wp_07_the_last_day"
+    "wp_07_the_last_day",
+    "talk_extreme_sports_b2c1"
    ]
   },
   "highly profitable": {
@@ -64963,7 +65269,8 @@ window.WORDBANK={
     "book_jury_a2b1",
     "pol_09_checks_a2",
     "ts_noise_b2",
-    "behind_the_screen_the_crucible_a2b1"
+    "behind_the_screen_the_crucible_a2b1",
+    "talk_tattoos_a2b1"
    ]
   },
   "give testimony": {
@@ -65183,7 +65490,8 @@ window.WORDBANK={
     "short_history_the_alamo_a2b1",
     "techniques_rikki_tikki_tavi_a2b1",
     "behind_the_screen_first_man_a2b1",
-    "short_history_amelia_earhart_a2b1"
+    "short_history_amelia_earhart_a2b1",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "without pity": {
@@ -67943,7 +68251,8 @@ window.WORDBANK={
     "discuss_c1_why_risk_it",
     "techniques_the_bet",
     "techniques_the_queen_of_spades",
-    "techniques_the_rocking_horse_winner"
+    "techniques_the_rocking_horse_winner",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "breakdown": {
@@ -76958,7 +77267,8 @@ window.WORDBANK={
    "ex": "He was elderly by medieval standards.",
    "lessons": [
     "odyssey_robert_ii",
-    "grammar_c1_09_advanced_articles_determiners"
+    "grammar_c1_09_advanced_articles_determiners",
+    "talk_retirement_age_a2b1"
    ]
   },
   "lieutenant": {
@@ -76988,7 +77298,8 @@ window.WORDBANK={
    "def": "physical harm.",
    "ex": "",
    "lessons": [
-    "odyssey_robert_iii"
+    "odyssey_robert_iii",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "custody": {
@@ -77085,7 +77396,8 @@ window.WORDBANK={
     "world_ea_technology",
     "gr_warmup_a2_hot_takes_animals",
     "prof_c1_04_influencing_without_authority",
-    "writing_lesson_01"
+    "writing_lesson_01",
+    "talk_pets_b2c1"
    ]
   },
   "forked beard": {
@@ -77307,7 +77619,8 @@ window.WORDBANK={
     "short_history_angkor_a2b1",
     "short_history_the_maya_a2b1",
     "bc_books_that_changed_the_world_c1",
-    "sp_b2_47_counterarguments"
+    "sp_b2_47_counterarguments",
+    "talk_pets_b2c1"
    ]
   },
   "convenient": {
@@ -78016,7 +78329,8 @@ window.WORDBANK={
    "def": "behaving in line with the rules or expectations of a group.",
    "ex": "In some societies, conformity is rewarded: everyone is expected to dress, speak and think in the same way.",
    "lessons": [
-    "persepolis_worlds"
+    "persepolis_worlds",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "repress": {
@@ -78884,7 +79198,8 @@ window.WORDBANK={
     "world_eu_swiss_a2",
     "behind_the_screen_suffragette_a2b1",
     "discuss_b1_french_elections",
-    "short_history_the_suffragettes_a2b1"
+    "short_history_the_suffragettes_a2b1",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "semi-presidential": {
@@ -78923,7 +79238,8 @@ window.WORDBANK={
    "ex": "A three-fifths majority in the Sejm can override a presidential veto.",
    "lessons": [
     "pol_02_pm_president",
-    "rs_y7_sum2_06_06"
+    "rs_y7_sum2_06_06",
+    "talk_driverless_cars_b2c1"
    ]
   },
   "impeach": {
@@ -78956,7 +79272,8 @@ window.WORDBANK={
     "pol_02_pm_president_a2",
     "su_a2_77_budget",
     "su_a2_37_budget",
-    "discuss_b1_french_elections"
+    "discuss_b1_french_elections",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "term": {
@@ -79041,7 +79358,8 @@ window.WORDBANK={
    "lessons": [
     "pol_04_referendum",
     "pol_05_compulsory",
-    "pol_05_compulsory_a2"
+    "pol_05_compulsory_a2",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "proposal": {
@@ -79251,7 +79569,8 @@ window.WORDBANK={
    "ex": "The company makes furniture.",
    "lessons": [
     "pol_06_nordics_a2",
-    "sf_a1_01_name_and_job"
+    "sf_a1_01_name_and_job",
+    "talk_pets_a2b1"
    ]
   },
   "debate": {
@@ -79443,7 +79762,8 @@ window.WORDBANK={
     "short_history_the_french_revolution_a2b1",
     "behind_the_screen_bridge_of_spies_a2b1",
     "talk_death_penalty_a2b1",
-    "talk_tipping_a2b1"
+    "talk_tipping_a2b1",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "advertisement": {
@@ -79877,7 +80197,8 @@ window.WORDBANK={
     "techniques_the_garden_party_a2b1",
     "techniques_the_signal_man_a2b1",
     "su_a2_51_life_stories",
-    "short_history_the_titanic_a2b1"
+    "short_history_the_titanic_a2b1",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "smash": {
@@ -80498,7 +80819,8 @@ window.WORDBANK={
     "psyp_11_judgment_or_formula_a2b1",
     "behind_the_screen_suffragette_a2b1",
     "short_history_the_french_revolution_a2b1",
-    "short_history_the_suffragettes_a2b1"
+    "short_history_the_suffragettes_a2b1",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "outcome": {
@@ -88067,7 +88389,8 @@ window.WORDBANK={
     "short_history_shackleton_a2b1",
     "short_history_the_titanic_a2b1",
     "behind_the_screen_the_martian_a2b1",
-    "short_history_amelia_earhart_a2b1"
+    "short_history_amelia_earhart_a2b1",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "scared": {
@@ -88653,7 +88976,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_clothes",
     "gr_warmup_a2_hot_takes_school",
     "lesson_12_must_have_to_should",
-    "su_a2_13_talking_about_fashion"
+    "su_a2_13_talking_about_fashion",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "unearth": {
@@ -90188,7 +90512,8 @@ window.WORDBANK={
    "def": "a feeling of disapproval or shame that society attaches to a person or action.",
    "ex": "Some fathers feared a stigma: they worried colleagues would see them as less serious about their careers.",
    "lessons": [
-    "story_b2_use_it_or_lose_it"
+    "story_b2_use_it_or_lose_it",
+    "talk_tattoos_b2c1"
    ]
   },
   "be due": {
@@ -91512,7 +91837,8 @@ window.WORDBANK={
    "def": "the outside of your body.",
    "ex": "Your skin is the outside of your body. Skin can be light or dark.",
    "lessons": [
-    "techniques_desirees_baby_a2b1"
+    "techniques_desirees_baby_a2b1",
+    "talk_tattoos_a2b1"
    ]
   },
   "slave": {
@@ -93188,7 +93514,8 @@ window.WORDBANK={
    "def": "to take care of someone; to give them what they need. Who looks after your dog when you're on holiday?",
    "ex": "",
    "lessons": [
-    "techniques_metamorphosis_2_a2b1"
+    "techniques_metamorphosis_2_a2b1",
+    "talk_pets_a2b1"
    ]
   },
   "faint": {
@@ -93231,7 +93558,8 @@ window.WORDBANK={
    "lessons": [
     "techniques_metamorphosis_3",
     "c2_pro_21_contract_negotiation",
-    "essay_practice_advantages_disadvantages_2"
+    "essay_practice_advantages_disadvantages_2",
+    "talk_pets_b2c1"
    ]
   },
   "memento": {
@@ -97879,7 +98207,8 @@ window.WORDBANK={
     "acad_b1_15_learning_from_mistakes",
     "b2_69_changes_in_workplace",
     "cambridge_cae_introduction",
-    "lesson_41_nuances_tense_aspect"
+    "lesson_41_nuances_tense_aspect",
+    "talk_tattoos_a2b1"
    ]
   },
   "opposite": {
@@ -98032,7 +98361,8 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_07_aristotle",
     "thinker_b2_09_epicurus",
-    "talk_eating_less_meat_b2c1"
+    "talk_eating_less_meat_b2c1",
+    "talk_junk_food_tax_b2c1"
    ]
   },
   "extreme": {
@@ -98982,7 +99312,8 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_music",
     "rs_y8_spr2_10_03",
     "lesson_gaming_world_interactive",
-    "curious_conversations_06_passionate_obsessions"
+    "curious_conversations_06_passionate_obsessions",
+    "talk_tattoos_b2c1"
    ]
   },
   "classify": {
@@ -99164,7 +99495,8 @@ window.WORDBANK={
     "lesson_01_past_simple_life_stories",
     "su_a2_67_effective_meetings",
     "qf_collocation_have_reason",
-    "qf_collocation_make_do"
+    "qf_collocation_make_do",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "pressing": {
@@ -99456,7 +99788,8 @@ window.WORDBANK={
    "lessons": [
     "tib_foodpyramid_b2",
     "gr_warmup_b2_hot_takes_food",
-    "talk_eating_less_meat_a2b1"
+    "talk_eating_less_meat_a2b1",
+    "talk_junk_food_tax_a2b1"
    ]
   },
   "disillusionment": {
@@ -99984,7 +100317,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_pdca_b2",
-    "behind_the_screen_the_matrix_a2b1"
+    "behind_the_screen_the_matrix_a2b1",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "scan": {
@@ -101280,7 +101614,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "ts_montessori_b2",
-    "ielts_spelling_a_place_of_her_own"
+    "ielts_spelling_a_place_of_her_own",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "sentence": {
@@ -103400,7 +103735,8 @@ window.WORDBANK={
     "world_ssa_cities_a2",
     "sf_a1_04_a_working_day",
     "talk_city_or_countryside_a2b1",
-    "qf_collocation_heavy_strong_rain"
+    "qf_collocation_heavy_strong_rain",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "keep someone waiting": {
@@ -104518,7 +104854,8 @@ window.WORDBANK={
    "lessons": [
     "world_oce_laidback",
     "rs_y11_spr1_27_03",
-    "rs_y11_spr1_27_06"
+    "rs_y11_spr1_27_06",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "fair go": {
@@ -104711,7 +105048,8 @@ window.WORDBANK={
    "ex": "Grassroots clubs give children their first chance to play.",
    "lessons": [
     "world_oce_sport",
-    "talk_volunteering_b2c1"
+    "talk_volunteering_b2c1",
+    "talk_sports_stars_pay_b2c1"
    ]
   },
   "participation": {
@@ -104947,7 +105285,8 @@ window.WORDBANK={
     "cae_essay_practice_2",
     "IELTS-Reading-Practice-Test-2",
     "talk_cars_in_cities_a2b1",
-    "talk_climate_action_a2b1"
+    "talk_climate_action_a2b1",
+    "talk_plastic_a2b1"
    ]
   },
   "air": {
@@ -107646,7 +107985,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_sleep",
     "rp_26_a_wedding_invitation_a2b1",
     "business_meetings_course_guide",
-    "a1_adjectives_describing_things_interactive"
+    "a1_adjectives_describing_things_interactive",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "silly": {
@@ -107736,7 +108076,8 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_food",
     "daily_routines_a2",
-    "pet_food_speaking_a2"
+    "pet_food_speaking_a2",
+    "talk_junk_food_tax_a2b1"
    ]
   },
   "dessert": {
@@ -109530,7 +109871,8 @@ window.WORDBANK={
    "lessons": [
     "rs_y11_spr1_27_01",
     "bc_charity_b2c1",
-    "rs_y11_sum2_30_01"
+    "rs_y11_sum2_30_01",
+    "talk_pets_b2c1"
    ]
   },
   "contraception": {
@@ -111607,7 +111949,8 @@ window.WORDBANK={
    "lessons": [
     "bc_passion_for_danger_c1",
     "b2_58_adventure_travel",
-    "aviation_english_icao_exam_5"
+    "aviation_english_icao_exam_5",
+    "talk_extreme_sports_b2c1"
    ]
   },
   "regulate": {
@@ -111917,7 +112260,8 @@ window.WORDBANK={
    "ex": "Better healthcare has raised life expectancy across the region.",
    "lessons": [
     "bc_population_change_c1",
-    "gr_warmup_b2_hot_takes_ageing"
+    "gr_warmup_b2_hot_takes_ageing",
+    "talk_retirement_age_b2c1"
    ]
   },
   "population density": {
@@ -112375,7 +112719,8 @@ window.WORDBANK={
    "def": "influence from people around you to behave like them",
    "ex": "Peer pressure persuaded many neighbours to join the recycling scheme.",
    "lessons": [
-    "bc_solar_uptake_schemes_c1"
+    "bc_solar_uptake_schemes_c1",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "nanoscale": {
@@ -113617,7 +113962,8 @@ window.WORDBANK={
    "ex": "He has a small tattoo of a bird on his arm.",
    "lessons": [
     "behind_the_screen_memento_a2b1",
-    "su_a2_13_talking_about_fashion"
+    "su_a2_13_talking_about_fashion",
+    "talk_tattoos_a2b1"
    ]
   },
   "note": {
@@ -113702,7 +114048,8 @@ window.WORDBANK={
    "def": "unfair treatment of people because of how old they are",
    "ex": "Ageism makes it hard for older workers to find jobs.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_ageing"
+    "gr_warmup_b2_hot_takes_ageing",
+    "talk_retirement_age_b2c1"
    ]
   },
   "twilight years": {
@@ -113740,7 +114087,8 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_b2_hot_takes_ai",
     "talk_tourism_b2c1",
-    "essay_practice_two_part"
+    "essay_practice_two_part",
+    "talk_driverless_cars_b2c1"
    ]
   },
   "generative ai": {
@@ -114050,7 +114398,8 @@ window.WORDBANK={
    "def": "made to be used once and then thrown away",
    "ex": "Many shops have stopped selling single-use plastic bags.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_environment"
+    "gr_warmup_b2_hot_takes_environment",
+    "talk_plastic_a2b1"
    ]
   },
   "offset": {
@@ -114162,7 +114511,8 @@ window.WORDBANK={
    "def": "changed from its natural form, often with added ingredients",
    "ex": "Doctors advise eating less processed meat.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_food"
+    "gr_warmup_b2_hot_takes_food",
+    "talk_junk_food_tax_b2c1"
    ]
   },
   "locavore": {
@@ -114266,7 +114616,8 @@ window.WORDBANK={
    "def": "the difference in average earnings between men and women",
    "ex": "The company published its gender pay gap figures.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_gender"
+    "gr_warmup_b2_hot_takes_gender",
+    "talk_sports_stars_pay_b2c1"
    ]
   },
   "challenge norms": {
@@ -114303,7 +114654,8 @@ window.WORDBANK={
    "ex": "Sports stars should remember they are role models.",
    "lessons": [
     "gr_warmup_b2_hot_takes_heroes",
-    "talk_influencers_b2c1"
+    "talk_influencers_b2c1",
+    "talk_sports_stars_pay_b2c1"
    ]
   },
   "fall from grace": {
@@ -115331,7 +115683,8 @@ window.WORDBANK={
    "def": "a chance taken after carefully weighing the odds",
    "ex": "Leaving her job was a calculated risk that paid off.",
    "lessons": [
-    "gr_warmup_c1_hot_takes_risk"
+    "gr_warmup_c1_hot_takes_risk",
+    "talk_extreme_sports_b2c1"
    ]
   },
   "temperament": {
@@ -116006,7 +116359,8 @@ window.WORDBANK={
     "behind_the_screen_titanic_a2b1",
     "sf_a1_13_flying_home",
     "short_history_the_hindenburg_a2b1",
-    "rp_21_taking_a_taxi_a2b1"
+    "rp_21_taking_a_taxi_a2b1",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "meter": {
@@ -119122,7 +119476,8 @@ window.WORDBANK={
    "ex": "You need to look smart for the interview.",
    "lessons": [
     "su_a2_70_fashion_through_the_years",
-    "b2_73_dress_for_success"
+    "b2_73_dress_for_success",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "out of date": {
@@ -121483,7 +121838,8 @@ window.WORDBANK={
     "b1_13_the_green_workplace",
     "bc_appliance_of_science_c1",
     "talk_climate_action_a2b1",
-    "grammar_b2_18_quantifiers_linking_conventions"
+    "grammar_b2_18_quantifiers_linking_conventions",
+    "talk_plastic_a2b1"
    ]
   },
   "lighting": {
@@ -121722,7 +122078,8 @@ window.WORDBANK={
    "lessons": [
     "b1_23_business_travel_socialising",
     "su_a2_52_handling_questions",
-    "qf_falsefriend_italian_camera"
+    "qf_falsefriend_italian_camera",
+    "talk_tattoos_a2b1"
    ]
   },
   "conditional": {
@@ -123813,7 +124170,8 @@ window.WORDBANK={
    "ex": "Building houses is hard physical work every day.",
    "lessons": [
     "su_a2_18_choosing_a_job",
-    "qf_falsefriend_italian_camera"
+    "qf_falsefriend_italian_camera",
+    "talk_retirement_age_a2b1"
    ]
   },
   "communication skills": {
@@ -123861,7 +124219,8 @@ window.WORDBANK={
    "ex": "The dress code for the dinner is formal.",
    "lessons": [
     "su_a2_19_a_special_occasion",
-    "b2_18_dealing_with_problems"
+    "b2_18_dealing_with_problems",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "vividly": {
@@ -125032,7 +125391,8 @@ window.WORDBANK={
    "lessons": [
     "su_a2_55_memorable_events",
     "short_history_tutankhamun_a2b1",
-    "lesson_04_used_to_would"
+    "lesson_04_used_to_would",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "dolls": {
@@ -125561,7 +125921,8 @@ window.WORDBANK={
    "def": "a large area where rubbish is buried in the ground",
    "ex": "Most of our plastic rubbish ends up in landfill.",
    "lessons": [
-    "b1_32_environmental_reading"
+    "b1_32_environmental_reading",
+    "talk_plastic_b2c1"
    ]
   },
   "amount": {
@@ -125642,7 +126003,8 @@ window.WORDBANK={
     "cae_essay_practice_4",
     "bc_ielts_conclusions_b2c1",
     "sp_b1_34_problem_solution",
-    "b1_33_cause_and_effect"
+    "b1_33_cause_and_effect",
+    "talk_junk_food_tax_b2c1"
    ]
   },
   "sedentary": {
@@ -125838,7 +126200,8 @@ window.WORDBANK={
    "ex": "Joining the choir gave her a sense of belonging.",
    "lessons": [
     "b1_46_family_traditions",
-    "talk_living_abroad_b2c1"
+    "talk_living_abroad_b2c1",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "street vendor": {
@@ -126388,7 +126751,8 @@ window.WORDBANK={
    "lessons": [
     "breaking_news_enhanced_games_jan_2026",
     "short_history_the_olympic_games_a2b1",
-    "b2_20_sporting_events"
+    "b2_20_sporting_events",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "world record": {
@@ -126655,7 +127019,8 @@ window.WORDBANK={
    "def": "an object people own to show their social position",
    "ex": "For many, a luxury watch is still a status symbol.",
    "lessons": [
-    "gr_warmup_c1_hot_takes_status"
+    "gr_warmup_c1_hot_takes_status",
+    "talk_school_uniforms_b2c1"
    ]
   },
   "lord it over": {
@@ -130026,7 +130391,8 @@ window.WORDBANK={
    "def": "not interested or involved any more",
    "ex": "Disengaged workers often take more sick days.",
    "lessons": [
-    "c1_pro_13_employee_engagement"
+    "c1_pro_13_employee_engagement",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "individually": {
@@ -130274,7 +130640,8 @@ window.WORDBANK={
    "ex": "The festival depends on sponsorship from local firms.",
    "lessons": [
     "c1_pro_29_digital_transformation",
-    "c2_pro_18_mentoring_language"
+    "c2_pro_18_mentoring_language",
+    "talk_sports_stars_pay_b2c1"
    ]
   },
   "entrepreneurship": {
@@ -131884,7 +132251,8 @@ window.WORDBANK={
     "ct_b1_29_reformulation",
     "sp_b1_29_reformulation",
     "sp_c1_66_reformulation_mastery",
-    "sp_prep_b1_29"
+    "sp_prep_b1_29",
+    "talk_junk_food_tax_b2c1"
    ]
   },
   "louder": {
@@ -132773,7 +133141,8 @@ window.WORDBANK={
    "def": "a person who is fully grown, not a child",
    "ex": "The film is popular with children and adults.",
    "lessons": [
-    "explore_a2_harry_potter"
+    "explore_a2_harry_potter",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "look like": {
@@ -132810,7 +133179,8 @@ window.WORDBANK={
    "def": "feeling very happy and eager about something",
    "ex": "The kids are excited about the trip to the zoo.",
    "lessons": [
-    "explore_all_first_lesson_intro"
+    "explore_all_first_lesson_intro",
+    "talk_extreme_sports_a2b1"
    ]
   },
   "perfection": {
@@ -135160,7 +135530,8 @@ window.WORDBANK={
    "def": "very bad at something, in British English",
    "ex": "I am rubbish at remembering birthdays.",
    "lessons": [
-    "ml_17_the_first_phone_call"
+    "ml_17_the_first_phone_call",
+    "talk_plastic_a2b1"
    ]
   },
   "out of interest": {
@@ -138910,7 +139281,8 @@ window.WORDBANK={
    "ex": "My father is a bus driver in our town.",
    "lessons": [
     "sf_a1_01_name_and_job",
-    "rp_21_taking_a_taxi_a2b1"
+    "rp_21_taking_a_taxi_a2b1",
+    "talk_driverless_cars_a2b1"
    ]
   },
   "daughter": {
@@ -139927,7 +140299,8 @@ window.WORDBANK={
    "ex": "Their packaging is fully biodegradable and cheap.",
    "lessons": [
     "skills_b1b2_trade_fair_elevator_pitch",
-    "b2_70_fair_trade"
+    "b2_70_fair_trade",
+    "talk_plastic_b2c1"
    ]
   },
   "service charge": {
@@ -143881,7 +144254,8 @@ window.WORDBANK={
    "def": "a feeling that your life has a clear aim",
    "ex": "Volunteering gave him a new sense of purpose.",
    "lessons": [
-    "b2_09_happiness"
+    "b2_09_happiness",
+    "talk_retirement_age_b2c1"
    ]
   },
   "pacing": {
@@ -145571,7 +145945,8 @@ window.WORDBANK={
    "ex": "He started his career as a junior designer.",
    "lessons": [
     "b2_83_changing_jobs",
-    "qf_vocab_possibility_opportunity"
+    "qf_vocab_possibility_opportunity",
+    "talk_sports_stars_pay_a2b1"
    ]
   },
   "good idea": {
@@ -146600,7 +146975,8 @@ window.WORDBANK={
    "def": "a clever trick that makes a task easier",
    "ex": "This kitchen hack saves me ten minutes every morning.",
    "lessons": [
-    "bc_four_day_week_c1"
+    "bc_four_day_week_c1",
+    "talk_driverless_cars_b2c1"
    ]
   },
   "remote working": {
@@ -147255,7 +147631,8 @@ window.WORDBANK={
    "ex": "People shop online for the convenience.",
    "lessons": [
     "bc_market_research_c1",
-    "b1_27_semi_formal_letters"
+    "b1_27_semi_formal_letters",
+    "talk_plastic_b2c1"
    ]
   },
   "word stress": {
@@ -147619,7 +147996,8 @@ window.WORDBANK={
    "def": "a death caused by an accident or violence",
    "ex": "There were no fatalities in the train crash.",
    "lessons": [
-    "bc_changing_places_c1"
+    "bc_changing_places_c1",
+    "talk_extreme_sports_b2c1"
    ]
   },
   "abandoned": {
@@ -150823,7 +151201,8 @@ window.WORDBANK={
    "def": "the quality of behaving in a sensible adult way",
    "ex": "He showed great maturity for a boy of fifteen.",
    "lessons": [
-    "curious_conversations_04_best_advice"
+    "curious_conversations_04_best_advice",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "harshly": {
@@ -151508,7 +151887,8 @@ window.WORDBANK={
    "ex": "My father plans to retire at sixty.",
    "lessons": [
     "lesson_28_future_perfect",
-    "su_a2_22_dream_retirement"
+    "su_a2_22_dream_retirement",
+    "talk_retirement_age_a2b1"
    ]
   },
   "reach": {
@@ -152154,7 +152534,8 @@ window.WORDBANK={
    "def": "much more than is normal or reasonable",
    "ex": "Excessive screen time can harm your sleep.",
    "lessons": [
-    "bc_ielts_advantages_disadvantages_b2c1"
+    "bc_ielts_advantages_disadvantages_b2c1",
+    "talk_sports_stars_pay_b2c1"
    ]
   },
   "coherence": {
@@ -159515,7 +159896,8 @@ window.WORDBANK={
    "def": "acting suddenly without thinking carefully first",
    "ex": "It was an impulsive decision to buy the car.",
    "lessons": [
-    "diagnostic_focus_b2_mixed_conditionals"
+    "diagnostic_focus_b2_mixed_conditionals",
+    "talk_tattoos_b2c1"
    ]
   },
   "emigration": {
@@ -161570,7 +161952,8 @@ window.WORDBANK={
    "def": "easily influenced by other people",
    "ex": "Advertisers often target impressionable teenagers with bright colours.",
    "lessons": [
-    "ib_adichie_analysis_lesson"
+    "ib_adichie_analysis_lesson",
+    "talk_voting_at_16_b2c1"
    ]
   },
   "pathos": {
@@ -161858,7 +162241,8 @@ window.WORDBANK={
    "def": "money paid regularly to someone after they stop working",
    "ex": "My grandfather lives on a small pension.",
    "lessons": [
-    "study_work_extended_responses_b2c1"
+    "study_work_extended_responses_b2c1",
+    "talk_retirement_age_a2b1"
    ]
   },
   "billboard": {
@@ -162110,7 +162494,8 @@ window.WORDBANK={
    "def": "activities connected with government and power",
    "ex": "They never talk about politics at dinner.",
    "lessons": [
-    "qf_collocation_strong_opinion"
+    "qf_collocation_strong_opinion",
+    "talk_voting_at_16_a2b1"
    ]
   },
   "screenshot": {
@@ -162454,6 +162839,321 @@ window.WORDBANK={
    "ex": "I said nothing to spare his feelings.",
    "lessons": [
     "talk_white_lies_b2c1"
+   ]
+  },
+  "human error": {
+   "w": "human error",
+   "pos": "n",
+   "def": "a mistake made by a person, not by a machine",
+   "ex": "Most road accidents are caused by human error.",
+   "lessons": [
+    "talk_driverless_cars_b2c1"
+   ]
+  },
+  "glitch": {
+   "w": "glitch",
+   "pos": "n",
+   "def": "a small, sudden fault in a machine or computer program",
+   "ex": "A software glitch made the car stop suddenly.",
+   "lessons": [
+    "talk_driverless_cars_b2c1"
+   ]
+  },
+  "mobility": {
+   "w": "mobility",
+   "pos": "n",
+   "def": "the ability to move or travel around easily",
+   "ex": "Driverless cars could improve mobility for elderly people.",
+   "lessons": [
+    "talk_driverless_cars_b2c1"
+   ]
+  },
+  "thrill-seeker": {
+   "w": "thrill-seeker",
+   "pos": "n",
+   "def": "a person who looks for exciting and dangerous experiences",
+   "ex": "Thrill-seekers are drawn to the world's highest bridges.",
+   "lessons": [
+    "talk_extreme_sports_b2c1"
+   ]
+  },
+  "personal freedom": {
+   "w": "personal freedom",
+   "pos": "n",
+   "def": "the right to make your own choices about your life",
+   "ex": "Banning extreme sports would limit personal freedom.",
+   "lessons": [
+    "talk_extreme_sports_b2c1"
+   ]
+  },
+  "push your limits": {
+   "w": "push your limits",
+   "pos": "phrase",
+   "def": "to try to do more than you have ever done before",
+   "ex": "Marathon runners love to push their limits.",
+   "lessons": [
+    "talk_extreme_sports_b2c1"
+   ]
+  },
+  "snack": {
+   "w": "snack",
+   "pos": "n",
+   "def": "a small amount of food that you eat between meals",
+   "ex": "I have a snack at eleven o'clock.",
+   "lessons": [
+    "talk_junk_food_tax_a2b1"
+   ]
+  },
+  "weight": {
+   "w": "weight",
+   "pos": "n",
+   "def": "how heavy someone is",
+   "ex": "He wants to lose weight before the summer.",
+   "lessons": [
+    "talk_junk_food_tax_a2b1"
+   ]
+  },
+  "nanny state": {
+   "w": "nanny state",
+   "pos": "n",
+   "def": "a government that tries to control too much of people's private lives",
+   "ex": "Critics called the sugar tax another example of the nanny state.",
+   "lessons": [
+    "talk_junk_food_tax_b2c1"
+   ]
+  },
+  "regressive": {
+   "w": "regressive",
+   "pos": "adj",
+   "def": "taking a bigger share of money from poor people than from rich people",
+   "ex": "Taxes on food are often regressive.",
+   "lessons": [
+    "talk_junk_food_tax_b2c1"
+   ]
+  },
+  "public health": {
+   "w": "public health",
+   "pos": "n",
+   "def": "the health of the whole population, and the work to protect it",
+   "ex": "Smoking bans improved public health.",
+   "lessons": [
+    "talk_junk_food_tax_b2c1"
+   ]
+  },
+  "pet": {
+   "w": "pet",
+   "pos": "n",
+   "def": "an animal that lives with people in their home",
+   "ex": "Our pet cat sleeps all day.",
+   "lessons": [
+    "talk_pets_a2b1"
+   ]
+  },
+  "animal welfare": {
+   "w": "animal welfare",
+   "pos": "n",
+   "def": "the health, comfort and good treatment of animals",
+   "ex": "Animal welfare laws protect pets from cruelty.",
+   "lessons": [
+    "talk_pets_b2c1"
+   ]
+  },
+  "breed": {
+   "w": "breed",
+   "pos": "n",
+   "def": "a particular type of dog, cat or other animal",
+   "ex": "Pugs are a popular breed.",
+   "lessons": [
+    "talk_pets_b2c1"
+   ]
+  },
+  "domesticated": {
+   "w": "domesticated",
+   "pos": "adj",
+   "def": "living with people and used to them; not wild",
+   "ex": "Dogs were domesticated thousands of years ago.",
+   "lessons": [
+    "talk_pets_b2c1"
+   ]
+  },
+  "plastic": {
+   "w": "plastic",
+   "pos": "n",
+   "def": "a light, strong material made in factories, used for bottles, bags and toys",
+   "ex": "This bottle is made of plastic.",
+   "lessons": [
+    "talk_plastic_a2b1"
+   ]
+  },
+  "reuse": {
+   "w": "reuse",
+   "pos": "v",
+   "def": "to use something again",
+   "ex": "I reuse my shopping bags every week.",
+   "lessons": [
+    "talk_plastic_a2b1"
+   ]
+  },
+  "biodegradable": {
+   "w": "biodegradable",
+   "pos": "adj",
+   "def": "able to break down naturally, without harming the environment",
+   "ex": "Food waste is biodegradable.",
+   "lessons": [
+    "talk_plastic_b2c1"
+   ]
+  },
+  "microplastics": {
+   "w": "microplastics",
+   "pos": "n",
+   "def": "tiny pieces of plastic, often too small to see, found in water, food and air",
+   "ex": "Microplastics have been found in human blood.",
+   "lessons": [
+    "talk_plastic_b2c1"
+   ]
+  },
+  "phase out": {
+   "w": "phase out",
+   "pos": "phr v",
+   "def": "to stop using something slowly, in stages",
+   "ex": "The country will phase out plastic cutlery by 2030.",
+   "lessons": [
+    "talk_plastic_b2c1"
+   ]
+  },
+  "deposit scheme": {
+   "w": "deposit scheme",
+   "pos": "n",
+   "def": "a system where you pay a little extra for a bottle and get the money back when you return it",
+   "ex": "Germany's deposit scheme brings back most bottles.",
+   "lessons": [
+    "talk_plastic_b2c1"
+   ]
+  },
+  "pensioner": {
+   "w": "pensioner",
+   "pos": "n",
+   "def": "a person who receives a pension, usually because they have retired",
+   "ex": "Pensioners get free bus travel.",
+   "lessons": [
+    "talk_retirement_age_b2c1"
+   ]
+  },
+  "ageing population": {
+   "w": "ageing population",
+   "pos": "n",
+   "def": "a population in which the share of older people is growing",
+   "ex": "An ageing population puts pressure on health services.",
+   "lessons": [
+    "talk_retirement_age_b2c1"
+   ]
+  },
+  "phased retirement": {
+   "w": "phased retirement",
+   "pos": "n",
+   "def": "slowly reducing your working hours before you stop work completely",
+   "ex": "Phased retirement lets people work three days a week at 63.",
+   "lessons": [
+    "talk_retirement_age_b2c1"
+   ]
+  },
+  "intergenerational": {
+   "w": "intergenerational",
+   "pos": "adj",
+   "def": "between or involving different generations, such as young and old people",
+   "ex": "The pension debate is about intergenerational fairness.",
+   "lessons": [
+    "talk_retirement_age_b2c1"
+   ]
+  },
+  "self-expression": {
+   "w": "self-expression",
+   "pos": "n",
+   "def": "showing your personality or feelings, for example through clothes, art or words",
+   "ex": "For teenagers, clothes are a form of self-expression.",
+   "lessons": [
+    "talk_school_uniforms_b2c1"
+   ]
+  },
+  "market value": {
+   "w": "market value",
+   "pos": "n",
+   "def": "the amount of money that something or someone would sell for",
+   "ex": "The player's market value has doubled.",
+   "lessons": [
+    "talk_sports_stars_pay_b2c1"
+   ]
+  },
+  "broadcasting rights": {
+   "w": "broadcasting rights",
+   "pos": "n",
+   "def": "the right to show an event on TV or online, sold for money",
+   "ex": "The league sold its broadcasting rights for billions.",
+   "lessons": [
+    "talk_sports_stars_pay_b2c1"
+   ]
+  },
+  "short-lived": {
+   "w": "short-lived",
+   "pos": "adj",
+   "def": "lasting only a short time",
+   "ex": "A professional athlete's career is often short-lived.",
+   "lessons": [
+    "talk_sports_stars_pay_b2c1"
+   ]
+  },
+  "body art": {
+   "w": "body art",
+   "pos": "n",
+   "def": "tattoos, piercings and other designs on the body, seen as a form of art",
+   "ex": "Body art is now common in every age group.",
+   "lessons": [
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "removal": {
+   "w": "removal",
+   "pos": "n",
+   "def": "the act of taking something away",
+   "ex": "Laser removal is slow and painful.",
+   "lessons": [
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "discriminate": {
+   "w": "discriminate",
+   "pos": "v",
+   "def": "to treat someone unfairly because of who they are or how they look",
+   "ex": "It is illegal to discriminate against workers because of their religion.",
+   "lessons": [
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "rebellious": {
+   "w": "rebellious",
+   "pos": "adj",
+   "def": "fighting against authority or normal rules",
+   "ex": "Tattoos used to be a rebellious statement.",
+   "lessons": [
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "civic": {
+   "w": "civic",
+   "pos": "adj",
+   "def": "connected with a town or country and the duties of its citizens",
+   "ex": "Voting is a civic duty.",
+   "lessons": [
+    "talk_voting_at_16_b2c1"
+   ]
+  },
+  "electorate": {
+   "w": "electorate",
+   "pos": "n",
+   "def": "all the people in a country who have the right to vote",
+   "ex": "Older people make up a growing share of the electorate.",
+   "lessons": [
+    "talk_voting_at_16_b2c1"
    ]
   }
  }
