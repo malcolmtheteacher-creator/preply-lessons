@@ -877,6 +877,23 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "b1_47_dream_home",
+   "title": "The Postman's Palace",
+   "level": "",
+   "words": [
+    "round",
+    "trip",
+    "collect",
+    "wheelbarrow",
+    "mock",
+    "stubborn",
+    "carve",
+    "tomb",
+    "protect",
+    "masterpiece"
+   ]
+  },
+  {
    "id": "b2_robotaxi_revolution",
    "title": "The Robotaxi Revolution — B1/B2",
    "level": "",
@@ -40241,7 +40258,7 @@ window.WORDBANK={
   {
    "id": "ielts_speaking_part1_band7",
    "title": "IELTS Speaking Part 1: Sounding Natural",
-   "level": "B2",
+   "level": "B2/C1",
    "words": [
     "downside",
     "decent",
@@ -40254,7 +40271,7 @@ window.WORDBANK={
   {
    "id": "ielts_speaking_part2",
    "title": "IELTS Speaking Part 2: The Long Turn",
-   "level": "B2",
+   "level": "B2/C1",
    "words": [
     "dry up",
     "preparation",
@@ -40267,7 +40284,7 @@ window.WORDBANK={
   {
    "id": "ielts_speaking_part3",
    "title": "IELTS Speaking Part 3: The Discussion",
-   "level": "B2",
+   "level": "B2/C1",
    "words": [
     "shrink",
     "in general",
@@ -40318,7 +40335,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_compare_flip_b2",
-   "title": "IELTS Task 1 — Lesson 5: Comparing Data (Transform)",
+   "title": "IELTS Task 1 Compare 2: Fixing Comparison Mistakes",
    "level": "B2",
    "words": [
     "proportion",
@@ -40331,7 +40348,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_compare_gauntlet_b2",
-   "title": "IELTS Task 1 — Lesson 6: Comparing Data (Write It)",
+   "title": "IELTS Task 1 Compare 3: Write a Full Bar Chart Answer",
    "level": "B2",
    "words": [
     "account for",
@@ -40344,7 +40361,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_compare_vault_b2",
-   "title": "IELTS Task 1 — Lesson 4: Comparing Data (See & Say)",
+   "title": "IELTS Task 1 Compare 1: Higher Than, the Highest, Twice as High",
    "level": "B2",
    "words": [
     "proportion",
@@ -40357,7 +40374,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_gauntlet_b2",
-   "title": "IELTS Task 1 — Lesson 3: Write It",
+   "title": "IELTS Task 1 Trends 3: Write a Full Line Graph Answer",
    "level": "B2",
    "words": [
     "sharply",
@@ -40370,7 +40387,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_intro_flip_b2",
-   "title": "IELTS Task 1 — Lesson 8: Intro & Overview (Transform)",
+   "title": "IELTS Task 1 Overview 2: Paraphrase and Overview Practice",
    "level": "B2",
    "words": [
     "overview",
@@ -40383,7 +40400,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_intro_gauntlet_b2",
-   "title": "IELTS Task 1 — Lesson 9: Intro & Overview (Write It)",
+   "title": "IELTS Task 1 Overview 3: Write a Full Task 1 Answer",
    "level": "B2",
    "words": [
     "depict",
@@ -40396,7 +40413,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_intro_vault_b2",
-   "title": "IELTS Task 1 — Lesson 7: Intro & Overview (See & Say)",
+   "title": "IELTS Task 1 Overview 1: Introduction and Overview",
    "level": "B2",
    "words": [
     "feature",
@@ -40409,7 +40426,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_phrase_flip_b2",
-   "title": "IELTS Task 1 — Lesson 2: Transform",
+   "title": "IELTS Task 1 Trends 2: Describing Changes from Memory",
    "level": "B2",
    "words": [
     "surgery",
@@ -40422,7 +40439,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task1_phrase_vault_b2",
-   "title": "IELTS Task 1 — Lesson 1: Verb + Adverb ↔ Adjective + Noun",
+   "title": "IELTS Task 1 Trends 1: Rose Sharply or a Sharp Rise",
    "level": "B2",
    "words": [
     "dramatically",
@@ -40435,7 +40452,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task_1_complete_interactive",
-   "title": "ielts_task_1_complete_interactive",
+   "title": "IELTS Writing Task 1",
    "level": "",
    "words": [
     "consumption",
@@ -40448,8 +40465,8 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task_1_lesson_4_process_maps",
-   "title": "IELTS Task 1 - Lesson 4: Process Diagrams & Maps",
-   "level": "",
+   "title": "IELTS Writing Task 1: Process Diagrams and Maps",
+   "level": "B2/C1",
    "words": [
     "adjacent to",
     "sequencing",
@@ -40461,7 +40478,7 @@ window.WORDBANK={
   },
   {
    "id": "ielts_task_1_teacher_answers",
-   "title": "ielts_task_1_teacher_answers",
+   "title": "Teacher Answers - Task 1",
    "level": "",
    "words": [
     "consistently",
@@ -45403,21 +45420,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "b1_47_dream_home",
-   "title": "B1 Lesson: My Dream Home",
-   "level": "B1",
-   "words": [
-    "minimalism",
-    "balcony",
-    "attic",
-    "eco-friendly",
-    "proximity",
-    "appliance",
-    "unconventional",
-    "prioritize"
-   ]
-  },
-  {
    "id": "b1_56_acca_exam_prep",
    "title": "B1 — Talking About Your ACCA Exams",
    "level": "B1",
@@ -48701,6 +48703,286 @@ window.WORDBANK={
     "axis",
     "gradual"
    ]
+  },
+  {
+   "id": "talk_basic_income_a2b1",
+   "title": "Basic Income for Everyone?",
+   "level": "A2/B1",
+   "words": [
+    "government",
+    "tax",
+    "poor",
+    "unemployed",
+    "afford",
+    "lazy"
+   ]
+  },
+  {
+   "id": "talk_basic_income_b2c1",
+   "title": "Basic Income for Everyone?",
+   "level": "B2/C1",
+   "words": [
+    "safety net",
+    "automation",
+    "incentive",
+    "means-tested",
+    "welfare state",
+    "bureaucracy",
+    "unconditional",
+    "dignity"
+   ]
+  },
+  {
+   "id": "talk_cash_or_card_a2b1",
+   "title": "Cash or Card?",
+   "level": "A2/B1",
+   "words": [
+    "cash",
+    "bank account",
+    "receipt",
+    "spend",
+    "safe",
+    "steal"
+   ]
+  },
+  {
+   "id": "talk_cash_or_card_b2c1",
+   "title": "Cash or Card?",
+   "level": "B2/C1",
+   "words": [
+    "contactless",
+    "the unbanked",
+    "transaction",
+    "surveillance",
+    "fraud",
+    "untraceable",
+    "financial inclusion",
+    "black market"
+   ]
+  },
+  {
+   "id": "talk_fame_and_privacy_a2b1",
+   "title": "Fame and Privacy",
+   "level": "A2/B1",
+   "words": [
+    "famous",
+    "celebrity",
+    "private",
+    "photographer",
+    "rumour",
+    "fan"
+   ]
+  },
+  {
+   "id": "talk_fame_and_privacy_b2c1",
+   "title": "Fame and Privacy",
+   "level": "B2/C1",
+   "words": [
+    "paparazzi",
+    "intrusion",
+    "public interest",
+    "tabloid",
+    "scrutiny",
+    "leak",
+    "hypocrisy",
+    "spotlight"
+   ]
+  },
+  {
+   "id": "talk_fast_fashion_a2b1",
+   "title": "Fast Fashion",
+   "level": "A2/B1",
+   "words": [
+    "fashion",
+    "second-hand",
+    "throw away",
+    "factory",
+    "wages",
+    "last"
+   ]
+  },
+  {
+   "id": "talk_fast_fashion_b2c1",
+   "title": "Fast Fashion",
+   "level": "B2/C1",
+   "words": [
+    "disposable",
+    "supply chain",
+    "sweatshop",
+    "consumerism",
+    "impulse buy",
+    "ethical",
+    "greenwashing",
+    "durable"
+   ]
+  },
+  {
+   "id": "talk_four_day_week_a2b1",
+   "title": "The Four-Day Week",
+   "level": "A2/B1",
+   "words": [
+    "day off",
+    "salary",
+    "stressed",
+    "boss",
+    "productive",
+    "balance"
+   ]
+  },
+  {
+   "id": "talk_four_day_week_b2c1",
+   "title": "The Four-Day Week",
+   "level": "B2/C1",
+   "words": [
+    "burnout",
+    "output",
+    "trial",
+    "presenteeism",
+    "wellbeing",
+    "compress",
+    "staff shortage",
+    "flexible"
+   ]
+  },
+  {
+   "id": "talk_online_dating_a2b1",
+   "title": "Love Online",
+   "level": "A2/B1",
+   "words": [
+    "profile",
+    "partner",
+    "date",
+    "swipe",
+    "honest",
+    "lonely"
+   ]
+  },
+  {
+   "id": "talk_online_dating_b2c1",
+   "title": "Love Online",
+   "level": "B2/C1",
+   "words": [
+    "algorithm",
+    "ghost",
+    "chemistry",
+    "catfish",
+    "compatible",
+    "superficial",
+    "commitment",
+    "paradox of choice"
+   ]
+  },
+  {
+   "id": "talk_phones_in_schools_a2b1",
+   "title": "Phones in Schools",
+   "level": "A2/B1",
+   "words": [
+    "ban",
+    "distract",
+    "concentrate",
+    "emergency",
+    "screen time",
+    "addicted"
+   ]
+  },
+  {
+   "id": "talk_phones_in_schools_b2c1",
+   "title": "Phones in Schools",
+   "level": "B2/C1",
+   "words": [
+    "restrict",
+    "attention span",
+    "cyberbullying",
+    "compulsive",
+    "enforce",
+    "self-discipline",
+    "digital literacy",
+    "confiscate"
+   ]
+  },
+  {
+   "id": "talk_space_travel_a2b1",
+   "title": "Space Travel",
+   "level": "A2/B1",
+   "words": [
+    "astronaut",
+    "rocket",
+    "planet",
+    "explore",
+    "waste",
+    "discover"
+   ]
+  },
+  {
+   "id": "talk_space_travel_b2c1",
+   "title": "Space Travel",
+   "level": "B2/C1",
+   "words": [
+    "frontier",
+    "spin-off",
+    "colonise",
+    "vanity project",
+    "satellite",
+    "opportunity cost",
+    "breakthrough",
+    "justify"
+   ]
+  },
+  {
+   "id": "talk_video_games_a2b1",
+   "title": "Video Games",
+   "level": "A2/B1",
+   "words": [
+    "player",
+    "level",
+    "violent",
+    "skill",
+    "relax",
+    "online"
+   ]
+  },
+  {
+   "id": "talk_video_games_b2c1",
+   "title": "Video Games",
+   "level": "B2/C1",
+   "words": [
+    "immersive",
+    "loot box",
+    "esports",
+    "escapism",
+    "hand-eye coordination",
+    "desensitise",
+    "monetise",
+    "sedentary"
+   ]
+  },
+  {
+   "id": "talk_white_lies_a2b1",
+   "title": "White Lies",
+   "level": "A2/B1",
+   "words": [
+    "lie",
+    "truth",
+    "polite",
+    "hurt",
+    "trust",
+    "excuse"
+   ]
+  },
+  {
+   "id": "talk_white_lies_b2c1",
+   "title": "White Lies",
+   "level": "B2/C1",
+   "words": [
+    "tactful",
+    "deceive",
+    "blunt",
+    "exaggerate",
+    "integrity",
+    "spare someone's feelings",
+    "slippery slope",
+    "withhold"
+   ]
   }
  ],
  "words": {
@@ -50483,7 +50765,8 @@ window.WORDBANK={
     "a1s_20_always",
     "techniques_rip_van_winkle_a2b1",
     "anansi_and_the_moss_covered_rock",
-    "qf_pronunciation_r_sounds"
+    "qf_pronunciation_r_sounds",
+    "talk_basic_income_a2b1"
    ]
   },
   "flat": {
@@ -51246,7 +51529,8 @@ window.WORDBANK={
     "lf_17_her_ex",
     "sb_01_the_first_enquiry_a2b1",
     "short_history_the_romanovs_a2b1",
-    "talk_influencers_a2b1"
+    "talk_influencers_a2b1",
+    "talk_white_lies_a2b1"
    ]
   },
   "machine": {
@@ -52772,7 +53056,8 @@ window.WORDBANK={
    "lessons": [
     "a2_lesson_tennis",
     "world_oce_sport_a2",
-    "behind_the_screen_moneyball_a2b1"
+    "behind_the_screen_moneyball_a2b1",
+    "talk_video_games_a2b1"
    ]
   },
   "match": {
@@ -52943,7 +53228,8 @@ window.WORDBANK={
     "short_history_the_wild_west",
     "techniques_the_boarded_window",
     "ois_03_roman_britain",
-    "short_history_the_wild_west_a2b1"
+    "short_history_the_wild_west_a2b1",
+    "talk_space_travel_b2c1"
    ]
   },
   "assumption": {
@@ -53329,7 +53615,8 @@ window.WORDBANK={
    "ex": "I bought a second-hand bike for fifty euros.",
    "lessons": [
     "b1_26_ielts_speaking_practice",
-    "wk_32_the_repair_counter"
+    "wk_32_the_repair_counter",
+    "talk_fast_fashion_a2b1"
    ]
   },
   "hoard": {
@@ -53350,6 +53637,133 @@ window.WORDBANK={
     "b1_26_ielts_speaking_practice",
     "thinker_b2_11_marcus",
     "wk_22_the_unpaid_invoice"
+   ]
+  },
+  "round": {
+   "w": "round",
+   "pos": "n",
+   "def": "The same journey that somebody makes every day for their work.",
+   "ex": "'The postman starts his round at six o'clock.'",
+   "lessons": [
+    "b1_47_dream_home",
+    "c1_the_british_pub",
+    "discuss_b1_french_elections"
+   ]
+  },
+  "trip": {
+   "w": "trip",
+   "pos": "v",
+   "def": "To hit something with your foot and almost fall.",
+   "ex": "'I tripped over the cat in the dark.'",
+   "lessons": [
+    "b1_47_dream_home",
+    "rp_19_planning_a_holiday_a2b1",
+    "sf_a1_13_flying_home",
+    "qf_vocab_trip_travel_journey"
+   ]
+  },
+  "collect": {
+   "w": "collect",
+   "pos": "v",
+   "def": "To find things and bring them together in one place.",
+   "ex": "'She collects old postcards.'",
+   "lessons": [
+    "b1_47_dream_home",
+    "odyssey_harthacnut"
+   ]
+  },
+  "wheelbarrow": {
+   "w": "wheelbarrow",
+   "pos": "n",
+   "def": "A small open cart with one wheel and two handles. You push it to carry heavy things in a garden.",
+   "ex": "'He filled the wheelbarrow with stones.'",
+   "lessons": [
+    "b1_47_dream_home"
+   ]
+  },
+  "mock": {
+   "w": "mock",
+   "pos": "v",
+   "def": "To laugh at somebody in an unkind way.",
+   "ex": "The comedian mocked politicians who promise everything and do nothing.",
+   "lessons": [
+    "b1_47_dream_home",
+    "techniques_the_two_labyrinths",
+    "techniques_vanka",
+    "thinker_b2_08_diogenes",
+    "thinker_b2_24_leibniz",
+    "rs_y11_sum1_29_06",
+    "b1_56_acca_exam_prep"
+   ]
+  },
+  "stubborn": {
+   "w": "stubborn",
+   "pos": "adj",
+   "def": "Not willing to stop or to change your mind, even when other people tell you to.",
+   "ex": "'She is too stubborn to ask for help.'",
+   "lessons": [
+    "b1_47_dream_home"
+   ]
+  },
+  "carve": {
+   "w": "carve",
+   "pos": "v",
+   "def": "To cut words or shapes into stone or wood.",
+   "ex": "'They carved their names into the tree.'",
+   "lessons": [
+    "b1_47_dream_home",
+    "short_history_petra_a2b1",
+    "short_history_easter_island_a2b1"
+   ]
+  },
+  "tomb": {
+   "w": "tomb",
+   "pos": "noun",
+   "def": "A place, usually made of stone, where a dead person is buried.",
+   "ex": "Tourists queue for hours to see the pharaoh's tomb.",
+   "lessons": [
+    "b1_47_dream_home",
+    "short_history_michelangelo",
+    "short_history_the_pyramids",
+    "short_history_tutankhamun",
+    "techniques_romeo_and_juliet",
+    "techniques_romeo_and_juliet_a2b1",
+    "rs_y10_aut2_20_02",
+    "short_history_the_pyramids_a2b1",
+    "short_history_the_taj_mahal_a2b1",
+    "short_history_tutankhamun_a2b1"
+   ]
+  },
+  "protect": {
+   "w": "protect",
+   "pos": "(verb)",
+   "def": "To keep something or somebody safe.",
+   "ex": "Disney promised to protect Pixar's way of working.",
+   "lessons": [
+    "b1_47_dream_home",
+    "bc_disneypixar_a2b1",
+    "book_jury_a2b1",
+    "techniques_rikki_tikki_tavi",
+    "world_oce_wildlife_a2",
+    "behind_the_screen_contagion_a2b1",
+    "talk_zoos_a2b1",
+    "techniques_rikki_tikki_tavi_a2b1"
+   ]
+  },
+  "masterpiece": {
+   "w": "masterpiece",
+   "pos": "n",
+   "def": "A work of art that is one of the best of its kind.",
+   "ex": "After thirty years of failed attempts, the painter finally produced a masterpiece, and visitors now travel across continents just to stand before it.",
+   "lessons": [
+    "b1_47_dream_home",
+    "short_history_michelangelo",
+    "short_history_the_seven_wonders",
+    "short_history_the_taj_mahal",
+    "techniques_the_last_leaf",
+    "gr_warmup_b2_hot_takes_art",
+    "wp_29_the_angelic_doctor",
+    "ml_06_the_collab"
    ]
   },
   "robotaxi": {
@@ -53402,7 +53816,8 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_technology",
     "b1_45_social_media_life",
     "bc_ethics_of_ai_c1",
-    "IELTS-Reading-Practice-Test-7"
+    "IELTS-Reading-Practice-Test-7",
+    "talk_online_dating_b2c1"
    ]
   },
   "surge pricing": {
@@ -54260,7 +54675,8 @@ window.WORDBANK={
     "business_heist_a2b1",
     "techniques_rikki_tikki_tavi_a2b1",
     "bc_advertising_defend_creative_c1",
-    "techniques_a_retrieved_reformation_a2b1"
+    "techniques_a_retrieved_reformation_a2b1",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "stop": {
@@ -54346,7 +54762,8 @@ window.WORDBANK={
     "bc_airace_c1",
     "story_b2_use_it_or_lose_it",
     "c1_pro_07_cross_functional",
-    "talk_tipping_b2c1"
+    "talk_tipping_b2c1",
+    "talk_basic_income_b2c1"
    ]
   },
   "host": {
@@ -54451,7 +54868,8 @@ window.WORDBANK={
    "lessons": [
     "bc_airbnb_a2b1",
     "lesson_24_environment_sustainability",
-    "talk_cars_in_cities_a2b1"
+    "talk_cars_in_cities_a2b1",
+    "talk_phones_in_schools_a2b1"
    ]
   },
   "lay off": {
@@ -55076,7 +55494,8 @@ window.WORDBANK={
     "bc_bicester_a2b1",
     "bc_openai_agi_a2b1",
     "techniques_idgah_a2b1",
-    "rp_19_planning_a_holiday_a2b1"
+    "rp_19_planning_a_holiday_a2b1",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "visitor": {
@@ -55767,7 +56186,8 @@ window.WORDBANK={
     "bc_zara_a2b1",
     "world_mena_oil_a2",
     "behind_the_screen_schindlers_list_a2b1",
-    "short_history_queen_victoria_a2b1"
+    "short_history_queen_victoria_a2b1",
+    "talk_fast_fashion_a2b1"
    ]
   },
   "export": {
@@ -55858,7 +56278,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "bc_china_challenge_c1",
-    "lesson_46_globalization_economics"
+    "lesson_46_globalization_economics",
+    "talk_fast_fashion_b2c1"
    ]
   },
   "export controls": {
@@ -56125,7 +56546,8 @@ window.WORDBANK={
     "bc_disneypixar_a2b1",
     "bc_rivian_ev_a2b1",
     "giving_opinions_suggestions",
-    "qf_collocation_get_married"
+    "qf_collocation_get_married",
+    "talk_online_dating_a2b1"
    ]
   },
   "studio": {
@@ -56205,21 +56627,6 @@ window.WORDBANK={
     "behind_the_screen_the_last_samurai_a2b1",
     "short_history_julius_caesar_a2b1",
     "short_history_napoleon_a2b1"
-   ]
-  },
-  "protect": {
-   "w": "protect",
-   "pos": "(verb)",
-   "def": "To keep someone or something safe.",
-   "ex": "Disney promised to protect Pixar's way of working.",
-   "lessons": [
-    "bc_disneypixar_a2b1",
-    "book_jury_a2b1",
-    "techniques_rikki_tikki_tavi",
-    "world_oce_wildlife_a2",
-    "behind_the_screen_contagion_a2b1",
-    "talk_zoos_a2b1",
-    "techniques_rikki_tikki_tavi_a2b1"
    ]
   },
   "sequel": {
@@ -56402,7 +56809,8 @@ window.WORDBANK={
     "ts_dna_fingerprint_b2",
     "prof_c2_05_advanced_negotiation",
     "b2_80_in_the_news",
-    "essay_practice_two_part_3"
+    "essay_practice_two_part_3",
+    "talk_space_travel_b2c1"
    ]
   },
   "taboo": {
@@ -57299,7 +57707,8 @@ window.WORDBANK={
     "bc_intel_foundry_a2b1",
     "behind_the_screen_the_last_samurai_a2b1",
     "b2_84_no_free_lunch",
-    "ielts_spelling_master_v2"
+    "ielts_spelling_master_v2",
+    "talk_basic_income_a2b1"
    ]
   },
   "share": {
@@ -57760,7 +58169,8 @@ window.WORDBANK={
     "bc_lego_a2b1",
     "world_ea_popculture_a2",
     "world_oce_sport_a2",
-    "behind_the_screen_moneyball_a2b1"
+    "behind_the_screen_moneyball_a2b1",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "recover": {
@@ -58125,7 +58535,8 @@ window.WORDBANK={
     "odyssey_james_i_england",
     "c2_pro_11_coaching_conversations",
     "short_history_marie_curie_a2b1",
-    "sp_prep_a2_13"
+    "sp_prep_a2_13",
+    "talk_space_travel_a2b1"
    ]
   },
   "achievement": {
@@ -58348,7 +58759,8 @@ window.WORDBANK={
     "bc_marvel_a2b1",
     "techniques_luck_a2b1",
     "world_ssa_music_a2",
-    "short_history_vincent_van_gogh_a2b1"
+    "short_history_vincent_van_gogh_a2b1",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "earn": {
@@ -58450,7 +58862,8 @@ window.WORDBANK={
    "def": "a new production based on characters from an existing one. In business, a spin-off is a new company created from a division of an existing one: “The consumer division was spun off as a separate company.”",
    "ex": "",
    "lessons": [
-    "bc_marvel_c1"
+    "bc_marvel_c1",
+    "talk_space_travel_b2c1"
    ]
   },
   "future": {
@@ -58636,7 +59049,8 @@ window.WORDBANK={
    "ex": "A new boss came.\" / \"My boss gave me a lot of work.",
    "lessons": [
     "bc_microsoft_a2b1",
-    "techniques_the_verger_a2b1"
+    "techniques_the_verger_a2b1",
+    "talk_four_day_week_a2b1"
    ]
   },
   "compete": {
@@ -59234,7 +59648,8 @@ window.WORDBANK={
    "ex": "People believed the conversations were completely private.",
    "lessons": [
     "bc_onlinetherapy_a2b1",
-    "pol_06_nordics_a2"
+    "pol_06_nordics_a2",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "data": {
@@ -59774,7 +60189,8 @@ window.WORDBANK={
     "pol_06_nordics",
     "pol_06_nordics_a2",
     "behind_the_screen_everything_everywhere_all_at_once_a2b1",
-    "short_history_the_boston_tea_party_a2b1"
+    "short_history_the_boston_tea_party_a2b1",
+    "talk_basic_income_a2b1"
    ]
   },
   "purpose": {
@@ -61085,7 +61501,8 @@ window.WORDBANK={
     "world_eu_directness_a2",
     "behind_the_screen_the_untouchables_a2b1",
     "epicurean_14_death_full_treatment",
-    "techniques_a_retrieved_reformation_a2b1"
+    "techniques_a_retrieved_reformation_a2b1",
+    "talk_online_dating_a2b1"
    ]
   },
   "defeat device": {
@@ -61233,7 +61650,8 @@ window.WORDBANK={
     "b2_15_celebrity_opinions",
     "b2_94_accounting_fee_pushback",
     "sp_b1_33_justifying_examples",
-    "sp_prep_b1_33"
+    "sp_prep_b1_33",
+    "talk_space_travel_b2c1"
    ]
   },
   "payment": {
@@ -61253,7 +61671,8 @@ window.WORDBANK={
    "lessons": [
     "bc_wirecard_a2b1",
     "imposter_syndrome_c1",
-    "c1_pro_23_customer_experience"
+    "c1_pro_23_customer_experience",
+    "talk_cash_or_card_b2c1"
    ]
   },
   "accountant": {
@@ -61446,7 +61865,8 @@ window.WORDBANK={
     "su_a2_41_my_past_story",
     "behind_the_screen_dune_a2b1",
     "ielts_lesson_5_conclusions_linking",
-    "talk_climate_action_a2b1"
+    "talk_climate_action_a2b1",
+    "talk_space_travel_a2b1"
    ]
   },
   "throw away": {
@@ -61455,7 +61875,8 @@ window.WORDBANK={
    "def": "To put something in the bin because you do not want it.",
    "ex": "Don’t throw away that bottle: we can recycle it.",
    "lessons": [
-    "bc_zara_a2b1"
+    "bc_zara_a2b1",
+    "talk_fast_fashion_a2b1"
    ]
   },
   "sage": {
@@ -62665,7 +63086,8 @@ window.WORDBANK={
     "news_desk_who_said_that",
     "short_history_the_berlin_wall",
     "Business-Bootcamp-Lesson8-The-Final-Interview",
-    "bp_c2_04_the_power_of_imprecision"
+    "bp_c2_04_the_power_of_imprecision",
+    "talk_fame_and_privacy_b2c1"
    ]
   },
   "feign": {
@@ -63709,7 +64131,8 @@ window.WORDBANK={
     "memory_arts_p1_09",
     "sp_a2_16b_the_keyword_method",
     "sp_c1_66_reformulation_mastery",
-    "gr_b2_sound_alike"
+    "gr_b2_sound_alike",
+    "talk_four_day_week_b2c1"
    ]
   },
   "distorting": {
@@ -64039,7 +64462,8 @@ window.WORDBANK={
     "acad_b2_06_referencing",
     "prof_c2_03_corporate_governance",
     "bc_ai_for_phd_research_c1",
-    "sp_b1_26_abstract_concepts"
+    "sp_b1_26_abstract_concepts",
+    "talk_white_lies_b2c1"
    ]
   },
   "painstaking": {
@@ -64424,7 +64848,8 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_privacy",
     "prof_c1_08_remote_leadership",
     "cpe_read_c2_10_panopticon",
-    "discuss_c1_ai_future_humanity"
+    "discuss_c1_ai_future_humanity",
+    "talk_cash_or_card_b2c1"
    ]
   },
   "elude": {
@@ -65553,7 +65978,8 @@ window.WORDBANK={
     "world_sa_marriage",
     "rs_y11_spr1_27_04",
     "rs_y9_aut2_14_02",
-    "epicurean_25_gassendi_life"
+    "epicurean_25_gassendi_life",
+    "talk_online_dating_b2c1"
    ]
   },
   "determinism": {
@@ -66322,7 +66748,8 @@ window.WORDBANK={
    "ex": "Most records break if you drop them. But this disc is made of metal covered in gold, so it is very durable. Scientists think it can last for a billion years.",
    "lessons": [
     "discuss_b2c1_golden_record",
-    "su_a2_15_describing_objects"
+    "su_a2_15_describing_objects",
+    "talk_fast_fashion_b2c1"
    ]
   },
   "interstellar": {
@@ -67019,7 +67446,8 @@ window.WORDBANK={
     "skills_b1b2_being_a_landlord",
     "memory_arts_p1_05",
     "sp_b1_31_managing_disagreement",
-    "grammar_c2_10_evaluative_language"
+    "grammar_c2_10_evaluative_language",
+    "talk_white_lies_b2c1"
    ]
   },
   "placate": {
@@ -68776,7 +69204,8 @@ window.WORDBANK={
     "ielts_lesson_1_FIXED",
     "rs_y11_sum1_29_02",
     "talk_working_from_home_a2b1",
-    "grammar_b1_10_relative_clauses_extended"
+    "grammar_b1_10_relative_clauses_extended",
+    "talk_four_day_week_b2c1"
    ]
   },
   "slant": {
@@ -70477,7 +70906,8 @@ window.WORDBANK={
     "ielts_spelling_finding_her_feet",
     "lesson-02-vivid-imagery",
     "lesson-11-names-faces",
-    "grammar_b2_16_complex_gerund_infinitive"
+    "grammar_b2_16_complex_gerund_infinitive",
+    "talk_white_lies_b2c1"
    ]
   },
   "hit rock bottom": {
@@ -70767,7 +71197,8 @@ window.WORDBANK={
    "ex": "Thai chefs balance sweet, sour, salty and hot flavours.",
    "lessons": [
     "nq_02_which_c1",
-    "world_sa_food"
+    "world_sa_food",
+    "talk_four_day_week_a2b1"
    ]
   },
   "triage": {
@@ -70896,7 +71327,8 @@ window.WORDBANK={
    "def": "The savings were their safety net when the business closed.",
    "ex": "",
    "lessons": [
-    "nq_04_what_if_c1"
+    "nq_04_what_if_c1",
+    "talk_basic_income_b2c1"
    ]
   },
   "worst-case scenario": {
@@ -71055,7 +71487,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "nq_06_is_it_right_c1",
-    "curious_conversations_08_procrastination"
+    "curious_conversations_08_procrastination",
+    "talk_white_lies_b2c1"
    ]
   },
   "grey area": {
@@ -71632,7 +72065,8 @@ window.WORDBANK={
     "bl_03_placebo_lie_heals",
     "short_history_anne_boleyn_a2b1",
     "short_history_joan_of_arc_a2b1",
-    "behind_the_screen_bridge_of_spies_a2b1"
+    "behind_the_screen_bridge_of_spies_a2b1",
+    "talk_four_day_week_b2c1"
    ]
   },
   "scaffold": {
@@ -74491,15 +74925,6 @@ window.WORDBANK={
     "odyssey_harold_ii"
    ]
   },
-  "collect": {
-   "w": "collect",
-   "pos": "v",
-   "def": "(collect) to gather money owed.",
-   "ex": "",
-   "lessons": [
-    "odyssey_harthacnut"
-   ]
-  },
   "riot": {
    "w": "riot",
    "pos": "v",
@@ -76404,7 +76829,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_richard_ii",
-    "techniques_a_chameleon"
+    "techniques_a_chameleon",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "starve": {
@@ -78946,7 +79372,8 @@ window.WORDBANK={
     "a1p_35_review_social_skills",
     "a1p_39_could_would",
     "sp_a2_18_agreeing_disagreeing",
-    "grammar_a1_10_can_ability"
+    "grammar_a1_10_can_ability",
+    "talk_white_lies_a2b1"
    ]
   },
   "headline": {
@@ -79085,7 +79512,8 @@ window.WORDBANK={
     "rs_y9_spr1_15_05",
     "short_history_the_roman_republic_a2b1",
     "aviation_eapt_06",
-    "qf_falsefriend_spanish_exito"
+    "qf_falsefriend_spanish_exito",
+    "talk_phones_in_schools_a2b1"
    ]
   },
   "experiment": {
@@ -79783,7 +80211,8 @@ window.WORDBANK={
     "bc_four_day_week_c1",
     "sp_b2_41_academic_structure",
     "acad_b1_20_writing_conclusions",
-    "duolingo_det_practice_5"
+    "duolingo_det_practice_5",
+    "talk_four_day_week_b2c1"
    ]
   },
   "lasting": {
@@ -79951,7 +80380,8 @@ window.WORDBANK={
     "thinker_b2_06_plato",
     "thinker_b2_20_descartes",
     "bl_02_honest_truth_lying",
-    "wp_32_i_think_therefore"
+    "wp_32_i_think_therefore",
+    "talk_white_lies_b2c1"
    ]
   },
   "distressed": {
@@ -80419,7 +80849,8 @@ window.WORDBANK={
     "techniques_god_sees_the_truth_a2b1",
     "gr_a2_two_truths",
     "behind_the_screen_ex_machina_a2b1",
-    "bc_honesty_dishonesty_b2c1"
+    "bc_honesty_dishonesty_b2c1",
+    "talk_white_lies_a2b1"
    ]
   },
   "worried": {
@@ -80660,7 +81091,8 @@ window.WORDBANK={
     "speaking_c1_the_tone_desk_home_and_school",
     "techniques_metamorphosis_2",
     "world_eu_directness",
-    "sp_prep_b2_58"
+    "sp_prep_b2_58",
+    "talk_white_lies_b2c1"
    ]
   },
   "relentless": {
@@ -80933,7 +81365,8 @@ window.WORDBANK={
    "lessons": [
     "second_arrow_a2b1",
     "techniques_the_egg_a2b1",
-    "a1p_37_health_body"
+    "a1p_37_health_body",
+    "talk_white_lies_a2b1"
    ]
   },
   "worry": {
@@ -82319,7 +82752,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_ching_shih",
-    "short_history_the_berlin_wall"
+    "short_history_the_berlin_wall",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "navigate": {
@@ -83820,21 +84254,6 @@ window.WORDBANK={
     "short_history_mary_queen_of_scots"
    ]
   },
-  "masterpiece": {
-   "w": "masterpiece",
-   "pos": "n",
-   "def": "a work of art, writing or music regarded as the finest thing its maker ever produced.",
-   "ex": "After thirty years of failed attempts, the painter finally produced a masterpiece, and visitors now travel across continents just to stand before it.",
-   "lessons": [
-    "short_history_michelangelo",
-    "short_history_the_seven_wonders",
-    "short_history_the_taj_mahal",
-    "techniques_the_last_leaf",
-    "gr_warmup_b2_hot_takes_art",
-    "wp_29_the_angelic_doctor",
-    "ml_06_the_collab"
-   ]
-  },
   "apprentice": {
    "w": "apprentice",
    "pos": "n",
@@ -83848,23 +84267,6 @@ window.WORDBANK={
     "techniques_yuki_onna",
     "wk_34_showing_the_ropes",
     "study_work_extended_responses_b2c1"
-   ]
-  },
-  "tomb": {
-   "w": "tomb",
-   "pos": "noun",
-   "def": "a large grave or monument built to hold and honour the body of a dead person.",
-   "ex": "Tourists queue for hours to see the pharaoh's tomb.",
-   "lessons": [
-    "short_history_michelangelo",
-    "short_history_the_pyramids",
-    "short_history_tutankhamun",
-    "techniques_romeo_and_juliet",
-    "techniques_romeo_and_juliet_a2b1",
-    "rs_y10_aut2_20_02",
-    "short_history_the_pyramids_a2b1",
-    "short_history_the_taj_mahal_a2b1",
-    "short_history_tutankhamun_a2b1"
    ]
   },
   "dome": {
@@ -85822,7 +86224,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_first_stock_market",
-    "short_history_the_industrial_revolution"
+    "short_history_the_industrial_revolution",
+    "talk_four_day_week_b2c1"
    ]
   },
   "mob": {
@@ -86824,7 +87227,8 @@ window.WORDBANK={
     "techniques_desirees_baby",
     "rp_29_a_leaving_party",
     "short_history_rasputin_a2b1",
-    "grammar_b2_07_impersonal_reporting_passive"
+    "grammar_b2_07_impersonal_reporting_passive",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "ascetic": {
@@ -87163,7 +87567,8 @@ window.WORDBANK={
    "ex": "Her wages were very low. She worked all week, but she could not buy enough food.",
    "lessons": [
     "short_history_the_match_girls_strike_a2b1",
-    "talk_tipping_a2b1"
+    "talk_tipping_a2b1",
+    "talk_fast_fashion_a2b1"
    ]
   },
   "article": {
@@ -87884,7 +88289,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_scramble_for_africa",
     "short_history_the_vikings",
-    "bc_life_on_mars_b2c1"
+    "bc_life_on_mars_b2c1",
+    "talk_space_travel_b2c1"
    ]
   },
   "hinterland": {
@@ -87987,7 +88393,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_space_race",
     "behind_the_screen_2001_a_space_odyssey_a2b1",
-    "short_history_the_space_race_a2b1"
+    "short_history_the_space_race_a2b1",
+    "talk_space_travel_b2c1"
    ]
   },
   "cosmonaut": {
@@ -88760,7 +89167,8 @@ window.WORDBANK={
    "lessons": [
     "skills_a2_interview_starter",
     "a1p_16_can_you_help",
-    "lesson-29-practice-system"
+    "lesson-29-practice-system",
+    "talk_video_games_a2b1"
    ]
   },
   "improve": {
@@ -89898,7 +90306,8 @@ window.WORDBANK={
    "lessons": [
     "story_c1_the_needham_question",
     "rp_34_at_the_town_hall",
-    "talk_living_abroad_b2c1"
+    "talk_living_abroad_b2c1",
+    "talk_basic_income_b2c1"
    ]
   },
   "tendency": {
@@ -90146,7 +90555,8 @@ window.WORDBANK={
     "behind_the_screen_fight_club_a2b1",
     "are_we_forgetting_how_to_be_friends",
     "short_history_queen_victoria_a2b1",
-    "talk_working_from_home_a2b1"
+    "talk_working_from_home_a2b1",
+    "talk_online_dating_a2b1"
    ]
   },
   "cage": {
@@ -91377,7 +91787,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_friends",
     "behind_the_screen_shutter_island_a2b1",
     "everyone_has_an_accent_b1b2",
-    "lesson_14_zero_first_conditional"
+    "lesson_14_zero_first_conditional",
+    "talk_white_lies_a2b1"
    ]
   },
   "beset": {
@@ -91613,7 +92024,8 @@ window.WORDBANK={
     "techniques_the_dolls_house_a2b1",
     "techniques_the_necklace_a2b1",
     "behind_the_screen_parasite_a2b1",
-    "techniques_the_happy_prince_a2b1"
+    "techniques_the_happy_prince_a2b1",
+    "talk_basic_income_a2b1"
    ]
   },
   "greedy": {
@@ -91822,7 +92234,8 @@ window.WORDBANK={
     "techniques_in_a_grove_a2b1",
     "techniques_the_open_window_a2b1",
     "techniques_the_queen_of_spades_a2b1",
-    "ib_lesson_techniques_overcoat"
+    "ib_lesson_techniques_overcoat",
+    "talk_online_dating_b2c1"
    ]
   },
   "trample": {
@@ -92372,7 +92785,8 @@ window.WORDBANK={
     "wp_40_the_moral_law",
     "cpe_read_c2_15_right_to_forget",
     "rs_y9_spr1_15_06",
-    "ib_adichie_analysis_lesson"
+    "ib_adichie_analysis_lesson",
+    "talk_basic_income_b2c1"
    ]
   },
   "slate": {
@@ -92431,7 +92845,8 @@ window.WORDBANK={
     "techniques_kong_yiji_a2b1",
     "anansi_and_the_moss_covered_rock",
     "lesson_29_modal_perfects",
-    "qf_collocation_rob_steal"
+    "qf_collocation_rob_steal",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "beans": {
@@ -93437,7 +93852,6 @@ window.WORDBANK={
     "techniques_romeo_and_juliet_a2b1",
     "sf_a1_03_my_home",
     "a1_there_is_there_are_interactive",
-    "b1_47_dream_home",
     "grammar_b1_17_quantifiers_distributive"
    ]
   },
@@ -93485,7 +93899,8 @@ window.WORDBANK={
    "def": ". hypocrite → hypocrisy → hypocritical",
    "ex": "",
    "lessons": [
-    "techniques_sweat"
+    "techniques_sweat",
+    "talk_fame_and_privacy_b2c1"
    ]
   },
   "awed": {
@@ -96352,20 +96767,6 @@ window.WORDBANK={
     "techniques_the_three_strangers_a2b1"
    ]
   },
-  "mock": {
-   "w": "mock",
-   "pos": "v",
-   "def": "To laugh at someone in a cruel or contemptuous way; to ridicule.",
-   "ex": "The comedian mocked politicians who promise everything and do nothing.",
-   "lessons": [
-    "techniques_the_two_labyrinths",
-    "techniques_vanka",
-    "thinker_b2_08_diogenes",
-    "thinker_b2_24_leibniz",
-    "rs_y11_sum1_29_06",
-    "b1_56_acca_exam_prep"
-   ]
-  },
   "humiliate": {
    "w": "humiliate",
    "pos": "v",
@@ -98378,7 +98779,8 @@ window.WORDBANK={
     "c2_pro_25_sustainability_reporting",
     "resolution_problem",
     "talk_volunteering_b2c1",
-    "su_a2_67_effective_meetings"
+    "su_a2_67_effective_meetings",
+    "talk_online_dating_b2c1"
    ]
   },
   "belief": {
@@ -98487,7 +98889,8 @@ window.WORDBANK={
     "ml_13_the_apology",
     "b2_19_awkward_situations",
     "lesson_27_past_perfect_continuous",
-    "qf_vocab_actual_current"
+    "qf_vocab_actual_current",
+    "talk_white_lies_a2b1"
    ]
   },
   "meaningless": {
@@ -99209,7 +99612,8 @@ window.WORDBANK={
    "def": "“The pyramid has five levels.”",
    "ex": "",
    "lessons": [
-    "tib_maslow_a2b1"
+    "tib_maslow_a2b1",
+    "talk_video_games_a2b1"
    ]
   },
   "respect": {
@@ -100043,7 +100447,8 @@ window.WORDBANK={
     "talk_working_from_home_b2c1",
     "b2_75_managing_stress",
     "sp_b2_44_building_on_ideas",
-    "acad_b2_07_essay_structure"
+    "acad_b2_07_essay_structure",
+    "talk_four_day_week_b2c1"
    ]
   },
   "productivity": {
@@ -100090,7 +100495,8 @@ window.WORDBANK={
    "ex": "Being seen at your desk mattered more than what the desk produced: staying late as theatre, sick at work as loyalty. Management researchers call it presenteeism.",
    "lessons": [
     "topic_free_time_c1c2",
-    "talk_working_from_home_b2c1"
+    "talk_working_from_home_b2c1",
+    "talk_four_day_week_b2c1"
    ]
   },
   "encroach": {
@@ -102066,7 +102472,8 @@ window.WORDBANK={
    "ex": "Many shops in Japan take cash.",
    "lessons": [
     "world_ea_technology_a2",
-    "gr_warmup_a2_hot_takes_money"
+    "gr_warmup_a2_hot_takes_money",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "fast": {
@@ -102294,7 +102701,8 @@ window.WORDBANK={
    "def": "on the internet",
    "ex": "You can vote online in Estonia.",
    "lessons": [
-    "world_eu_east_a2"
+    "world_eu_east_a2",
+    "talk_video_games_a2b1"
    ]
   },
   "modern": {
@@ -103158,7 +103566,8 @@ window.WORDBANK={
    "ex": "The host offers a date and coffee.",
    "lessons": [
     "world_mena_hospitality_a2",
-    "sf_a1_14_the_phone_call"
+    "sf_a1_14_the_phone_call",
+    "talk_online_dating_a2b1"
    ]
   },
   "shoes": {
@@ -103669,7 +104078,8 @@ window.WORDBANK={
     "world_na_friendly",
     "talk_adult_friendships_b2c1",
     "c2_pro_25_sustainability_reporting",
-    "sp_b2_60b_the_keyword_method"
+    "sp_b2_60b_the_keyword_method",
+    "talk_online_dating_b2c1"
    ]
   },
   "warm up": {
@@ -105000,7 +105410,8 @@ window.WORDBANK={
    "def": "an arrangement with a bank that lets you keep and use your money",
    "ex": "Many adults in the region do not have a bank account.",
    "lessons": [
-    "world_ssa_mobile"
+    "world_ssa_mobile",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "agent": {
@@ -105023,7 +105434,8 @@ window.WORDBANK={
    "lessons": [
     "world_ssa_mobile",
     "c1_pro_23_customer_experience",
-    "rp_07_at_the_bank"
+    "rp_07_at_the_bank",
+    "talk_cash_or_card_b2c1"
    ]
   },
   "leapfrog": {
@@ -108686,7 +109098,8 @@ window.WORDBANK={
     "b2_12_workplace_ethics",
     "bc_current_issues_c1",
     "IELTS-Reading-Practice-Test-8",
-    "rs_y10_sum2_24_06"
+    "rs_y10_sum2_24_06",
+    "talk_fast_fashion_b2c1"
    ]
   },
   "prostration": {
@@ -108825,7 +109238,8 @@ window.WORDBANK={
    "def": "the ability to control what you do and want",
    "ex": "Fasting helps believers build self-discipline and patience.",
    "lessons": [
-    "rs_y11_aut1_25_04"
+    "rs_y11_aut1_25_04",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "pre-dawn": {
@@ -112743,7 +113157,8 @@ window.WORDBANK={
     "short_history_apollo_11_a2b1",
     "short_history_the_space_race_a2b1",
     "bc_artemis_moon_c1",
-    "behind_the_screen_first_man_a2b1"
+    "behind_the_screen_first_man_a2b1",
+    "talk_space_travel_a2b1"
    ]
   },
   "oxygen": {
@@ -112975,7 +113390,8 @@ window.WORDBANK={
    "def": "the idea that buying more things makes life better",
    "ex": "Some people feel consumerism makes us want things we do not need.",
    "lessons": [
-    "behind_the_screen_fight_club_a2b1"
+    "behind_the_screen_fight_club_a2b1",
+    "talk_fast_fashion_b2c1"
    ]
   },
   "criticism": {
@@ -113090,7 +113506,8 @@ window.WORDBANK={
    "def": "a very large round object that moves around a star",
    "ex": "Mars is the planet next to the Earth.",
    "lessons": [
-    "behind_the_screen_interstellar_a2b1"
+    "behind_the_screen_interstellar_a2b1",
+    "talk_space_travel_a2b1"
    ]
   },
   "spaceship": {
@@ -114108,7 +114525,8 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_b2_hot_takes_parenting",
     "gr_warmup_b2_hot_takes_technology",
-    "b1_45_social_media_life"
+    "b1_45_social_media_life",
+    "talk_phones_in_schools_a2b1"
    ]
   },
   "tantrum": {
@@ -115485,17 +115903,6 @@ window.WORDBANK={
     "rp_19_planning_a_holiday_a2b1",
     "rp_04_checking_into_a_hotel_a2b1",
     "rp_15_renting_a_flat_a2b1"
-   ]
-  },
-  "trip": {
-   "w": "trip",
-   "pos": "n",
-   "def": "a short journey to a place and back",
-   "ex": "We took a trip to the mountains last weekend.",
-   "lessons": [
-    "rp_19_planning_a_holiday_a2b1",
-    "sf_a1_13_flying_home",
-    "qf_vocab_trip_travel_journey"
    ]
   },
   "librarian": {
@@ -118872,7 +119279,8 @@ window.WORDBANK={
     "b2_41_celebrity_debate",
     "cae_essay_practice_1",
     "general_lesson_38_work_career_interactive",
-    "talk_money_and_happiness_a2b1"
+    "talk_money_and_happiness_a2b1",
+    "talk_four_day_week_a2b1"
    ]
   },
   "overheads": {
@@ -119160,7 +119568,8 @@ window.WORDBANK={
    "lessons": [
     "su_a2_81_travel_plans",
     "epicurean_01_who_was_epicurus",
-    "a1p_42_describing_experiences"
+    "a1p_42_describing_experiences",
+    "talk_space_travel_a2b1"
    ]
   },
   "rail track": {
@@ -120535,7 +120944,8 @@ window.WORDBANK={
    "def": "impossible to find or follow back to its origin",
    "ex": "The call came from an untraceable number.",
    "lessons": [
-    "art_museum_heist_c1c2"
+    "art_museum_heist_c1c2",
+    "talk_cash_or_card_b2c1"
    ]
   },
   "crater": {
@@ -120966,7 +121376,8 @@ window.WORDBANK={
     "b1_09_online_bullying",
     "general_lesson_36_technology_society_interactive",
     "lesson_36_technology_society",
-    "sp_a2_08_giving_reasons"
+    "sp_a2_08_giving_reasons",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "hurtful": {
@@ -121821,8 +122232,7 @@ window.WORDBANK={
    "def": "a way of living with very few possessions",
    "ex": "Minimalism helped them save money and stress less.",
    "lessons": [
-    "speaking_naturally_05_money_happiness",
-    "b1_47_dream_home"
+    "speaking_naturally_05_money_happiness"
    ]
   },
   "financially stressed": {
@@ -121962,7 +122372,8 @@ window.WORDBANK={
     "speaking_naturally_advanced_01_ai_jobs",
     "prof_c2_10_future_of_work",
     "cambridge_cae_writing_essay",
-    "sp_b2_48_concession"
+    "sp_b2_48_concession",
+    "talk_basic_income_b2c1"
    ]
   },
   "highly likely": {
@@ -122216,7 +122627,8 @@ window.WORDBANK={
    "lessons": [
     "speaking_naturally_teens_03_climate_change",
     "talk_climate_action_b2c1",
-    "c2_pro_25_sustainability_reporting"
+    "c2_pro_25_sustainability_reporting",
+    "talk_fast_fashion_b2c1"
    ]
   },
   "systemic change": {
@@ -122907,7 +123319,8 @@ window.WORDBANK={
    "lessons": [
     "su_a2_07_the_silver_screen",
     "discuss_b2_taking_to_the_streets",
-    "short_history_the_kray_twins_a2b1"
+    "short_history_the_kray_twins_a2b1",
+    "talk_video_games_a2b1"
    ]
   },
   "romantic comedy": {
@@ -124267,7 +124680,8 @@ window.WORDBANK={
     "lesson_38_work_career",
     "sp_a2_03_simple_opinions",
     "talk_working_from_home_a2b1",
-    "grammar_b1_comparative_language"
+    "grammar_b1_comparative_language",
+    "talk_four_day_week_a2b1"
    ]
   },
   "presentation": {
@@ -125240,7 +125654,8 @@ window.WORDBANK={
     "b1_36_awareness_campaign",
     "cpe_read_c1_14_loneliness_epidemic",
     "bc_ielts_conclusions_b2c1",
-    "b1_33_cause_and_effect"
+    "b1_33_cause_and_effect",
+    "talk_video_games_b2c1"
    ]
   },
   "additive": {
@@ -125779,7 +126194,8 @@ window.WORDBANK={
    "lessons": [
     "b2_02_explaining_emotions",
     "talk_homework_a2b1",
-    "Effective-Pronunciation-Lesson"
+    "Effective-Pronunciation-Lesson",
+    "talk_four_day_week_a2b1"
    ]
   },
   "weird": {
@@ -129033,7 +129449,8 @@ window.WORDBANK={
     "su_a2_92_back_to_the_moon",
     "short_history_apollo_11_a2b1",
     "short_history_the_space_race_a2b1",
-    "behind_the_screen_first_man_a2b1"
+    "behind_the_screen_first_man_a2b1",
+    "talk_space_travel_a2b1"
    ]
   },
   "take off": {
@@ -129129,7 +129546,8 @@ window.WORDBANK={
    "def": "making you feel completely involved in an experience",
    "ex": "The novel was so immersive that I missed my stop.",
    "lessons": [
-    "talk_books_and_screens_b2c1"
+    "talk_books_and_screens_b2c1",
+    "talk_video_games_b2c1"
    ]
   },
   "attention span": {
@@ -129138,7 +129556,8 @@ window.WORDBANK={
    "def": "the length of time you can concentrate on one thing",
    "ex": "Short videos may be shortening our attention span.",
    "lessons": [
-    "talk_books_and_screens_b2c1"
+    "talk_books_and_screens_b2c1",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "congestion charge": {
@@ -129382,7 +129801,8 @@ window.WORDBANK={
    "def": "to earn money from something",
    "ex": "He found a way to monetise his cooking videos.",
    "lessons": [
-    "talk_influencers_b2c1"
+    "talk_influencers_b2c1",
+    "talk_video_games_b2c1"
    ]
   },
   "long story short": {
@@ -129926,16 +130346,6 @@ window.WORDBANK={
    "ex": "I still don't know the geography of the new office.",
    "lessons": [
     "c1_the_british_pub"
-   ]
-  },
-  "round": {
-   "w": "round",
-   "pos": "n",
-   "def": "drinks bought by one person for everyone in a group",
-   "ex": "It's my turn to buy a round of drinks.",
-   "lessons": [
-    "c1_the_british_pub",
-    "discuss_b1_french_elections"
    ]
   },
   "quarterly": {
@@ -130767,7 +131177,8 @@ window.WORDBANK={
     "c2_pro_28_risk_assessment",
     "lesson_38_work_career",
     "ielts_lesson_2_marking_criteria",
-    "talk_money_and_happiness_a2b1"
+    "talk_money_and_happiness_a2b1",
+    "talk_basic_income_a2b1"
    ]
   },
   "utility": {
@@ -130816,7 +131227,8 @@ window.WORDBANK={
     "cancel_culture_interactive",
     "b2_15_celebrity_opinions",
     "lesson_21_reported_questions_commands",
-    "su_a2_31_social_networking"
+    "su_a2_31_social_networking",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "call out": {
@@ -131534,7 +131946,8 @@ window.WORDBANK={
    "def": "a strong natural attraction between two people",
    "ex": "There was instant chemistry between them.",
    "lessons": [
-    "curious_conversations_science_of_love"
+    "curious_conversations_science_of_love",
+    "talk_online_dating_b2c1"
    ]
   },
   "akin to": {
@@ -131582,7 +131995,8 @@ window.WORDBANK={
    "def": "to move your finger across a screen to choose or reject",
    "ex": "She swiped left on every profile with sunglasses.",
    "lessons": [
-    "dating_apps_c1_vocabulary"
+    "dating_apps_c1_vocabulary",
+    "talk_online_dating_a2b1"
    ]
   },
   "profile": {
@@ -131591,7 +132005,8 @@ window.WORDBANK={
    "def": "a short description of a person on a website or app",
    "ex": "Update your profile with a recent photo.",
    "lessons": [
-    "dating_apps_c1_vocabulary"
+    "dating_apps_c1_vocabulary",
+    "talk_online_dating_a2b1"
    ]
   },
   "insane": {
@@ -132376,7 +132791,8 @@ window.WORDBANK={
    "def": "a day when you do not have to go to work",
    "ex": "On my day off, I like to sleep late.",
    "lessons": [
-    "explore_a2b1_perfect_day_off"
+    "explore_a2b1_perfect_day_off",
+    "talk_four_day_week_a2b1"
    ]
   },
   "alarm clock": {
@@ -133068,7 +133484,8 @@ window.WORDBANK={
    "ex": "The opportunity cost of a master degree is two years of salary.",
    "lessons": [
     "komorebi_06_the_paradox_of_choice",
-    "the_paradox_of_choice"
+    "the_paradox_of_choice",
+    "talk_space_travel_b2c1"
    ]
   },
   "rose-tinted": {
@@ -133566,7 +133983,8 @@ window.WORDBANK={
    "def": "organised video game competitions, often watched by large audiences",
    "ex": "Esports tournaments now fill huge arenas.",
    "lessons": [
-    "lesson_gaming_world_interactive"
+    "lesson_gaming_world_interactive",
+    "talk_video_games_b2c1"
    ]
   },
   "multiplayer": {
@@ -137786,7 +138204,8 @@ window.WORDBANK={
     "sf_a1_07_welcome_to_london",
     "rp_09_making_a_complaint_a2b1",
     "ielts_spelling_finding_her_feet",
-    "grammar_b2_03_modal_deduction"
+    "grammar_b2_03_modal_deduction",
+    "talk_cash_or_card_a2b1"
    ]
   },
   "tags": {
@@ -138248,7 +138667,8 @@ window.WORDBANK={
    "def": "not limited by any conditions",
    "ex": "Some Christians believe forgiveness should be unconditional.",
    "lessons": [
-    "rs_y9_sum2_18_04"
+    "rs_y9_sum2_18_04",
+    "talk_basic_income_b2c1"
    ]
   },
   "enquiry": {
@@ -138967,16 +139387,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_petra_a2b1",
     "ielts_task_1_teacher_answers"
-   ]
-  },
-  "carve": {
-   "w": "carve",
-   "pos": "v",
-   "def": "to cut a shape out of stone or wood",
-   "ex": "They carved huge buildings straight into the rock.",
-   "lessons": [
-    "short_history_petra_a2b1",
-    "short_history_easter_island_a2b1"
    ]
   },
   "goods": {
@@ -142440,7 +142850,8 @@ window.WORDBANK={
    "def": "to refuse to give something, such as an opinion",
    "ex": "The judge chose to withhold her decision until Monday.",
    "lessons": [
-    "wp_19_the_suspension_of_judgement"
+    "wp_19_the_suspension_of_judgement",
+    "talk_white_lies_b2c1"
    ]
   },
   "suspend judgement": {
@@ -142467,7 +142878,8 @@ window.WORDBANK={
    "def": "activities that help you forget everyday problems",
    "ex": "Fantasy novels are a form of escapism for me.",
    "lessons": [
-    "wp_19_the_suspension_of_judgement"
+    "wp_19_the_suspension_of_judgement",
+    "talk_video_games_b2c1"
    ]
   },
   "emanate": {
@@ -144262,7 +144674,8 @@ window.WORDBANK={
    "def": "done again and again because you cannot stop yourself",
    "ex": "He is a compulsive shopper who buys things he never uses.",
    "lessons": [
-    "b2_34_ethics_in_the_workplace"
+    "b2_34_ethics_in_the_workplace",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "perk": {
@@ -145041,7 +145454,6 @@ window.WORDBANK={
     "ielts_lesson_12_complex_sentences",
     "ielts_lesson_19_feedback_analysis",
     "sp_b2_53_abstract_reasoning",
-    "b1_47_dream_home",
     "acad_b2_07_essay_structure"
    ]
   },
@@ -146206,7 +146618,8 @@ window.WORDBANK={
    "def": "the ability to use computers and the internet well",
    "ex": "Digital literacy is essential for most jobs today.",
    "lessons": [
-    "bc_future_of_work_c1"
+    "bc_future_of_work_c1",
+    "talk_phones_in_schools_b2c1"
    ]
   },
   "soft skills": {
@@ -148979,7 +149392,8 @@ window.WORDBANK={
    "lessons": [
     "a1_when_do_you_do_it_part2_interactive",
     "ielts_speaking_part1",
-    "talk_books_and_screens_a2b1"
+    "talk_books_and_screens_a2b1",
+    "talk_video_games_a2b1"
    ]
   },
   "period": {
@@ -151057,8 +151471,7 @@ window.WORDBANK={
    "def": "not harmful to nature or the environment",
    "ex": "We always buy eco-friendly cleaning products now.",
    "lessons": [
-    "lesson_24_environment_sustainability",
-    "b1_47_dream_home"
+    "lesson_24_environment_sustainability"
    ]
   },
   "fast fashion": {
@@ -157088,7 +157501,8 @@ window.WORDBANK={
    "def": "to take someone's attention away from something",
    "ex": "Messages on my phone distract me when I work.",
    "lessons": [
-    "talk_books_and_screens_a2b1"
+    "talk_books_and_screens_a2b1",
+    "talk_phones_in_schools_a2b1"
    ]
   },
   "pedestrian": {
@@ -157152,7 +157566,8 @@ window.WORDBANK={
    "def": "to give all your attention to one thing",
    "ex": "It is hard to concentrate with the TV on.",
    "lessons": [
-    "talk_homework_a2b1"
+    "talk_homework_a2b1",
+    "talk_phones_in_schools_a2b1"
    ]
   },
   "foreigner": {
@@ -157985,43 +158400,6 @@ window.WORDBANK={
    "ex": "She felt self-conscious about her new haircut.",
    "lessons": [
     "b1_38_telling_effective_anecdotes"
-   ]
-  },
-  "attic": {
-   "w": "attic",
-   "pos": "n",
-   "def": "a room or space just under the roof",
-   "ex": "Old toys are stored in the attic.",
-   "lessons": [
-    "b1_47_dream_home"
-   ]
-  },
-  "proximity": {
-   "w": "proximity",
-   "pos": "n",
-   "def": "the state of being near something",
-   "ex": "The proximity to the beach is the best thing about the house.",
-   "lessons": [
-    "b1_47_dream_home"
-   ]
-  },
-  "appliance": {
-   "w": "appliance",
-   "pos": "n",
-   "def": "a machine used in the home, like a fridge",
-   "ex": "The kitchen comes with all new appliances.",
-   "lessons": [
-    "b1_47_dream_home",
-    "grammar_a2_18_word_formation_basics"
-   ]
-  },
-  "unconventional": {
-   "w": "unconventional",
-   "pos": "adj",
-   "def": "different from what is usual",
-   "ex": "They live in an unconventional home made from shipping containers.",
-   "lessons": [
-    "b1_47_dream_home"
    ]
   },
   "resit": {
@@ -160226,6 +160604,15 @@ window.WORDBANK={
     "grammar_a2_18_word_formation_basics"
    ]
   },
+  "appliance": {
+   "w": "appliance",
+   "pos": "n",
+   "def": "a machine used at home, such as a fridge",
+   "ex": "The kitchen has all the modern appliances.",
+   "lessons": [
+    "grammar_a2_18_word_formation_basics"
+   ]
+  },
   "bark": {
    "w": "bark",
    "pos": "v",
@@ -160602,7 +160989,8 @@ window.WORDBANK={
    "def": "public attention given to someone or something",
    "ex": "The new mayor is always in the spotlight.",
    "lessons": [
-    "grammar_b2_11_cleft_sentences_emphasis"
+    "grammar_b2_11_cleft_sentences_emphasis",
+    "talk_fame_and_privacy_b2c1"
    ]
   },
   "leak": {
@@ -160612,7 +161000,8 @@ window.WORDBANK={
    "ex": "The bathroom tap has been leaking for days.",
    "lessons": [
     "grammar_b2_11_cleft_sentences_emphasis",
-    "grammar_c2_05_advanced_passive_reporting"
+    "grammar_c2_05_advanced_passive_reporting",
+    "talk_fame_and_privacy_b2c1"
    ]
   },
   "praise": {
@@ -160855,7 +161244,8 @@ window.WORDBANK={
    "def": "without a paid job, though able to work",
    "ex": "He has been unemployed since the factory closed.",
    "lessons": [
-    "grammar_c1_09_advanced_articles_determiners"
+    "grammar_c1_09_advanced_articles_determiners",
+    "talk_basic_income_a2b1"
    ]
   },
   "wordy": {
@@ -161738,7 +162128,8 @@ window.WORDBANK={
    "def": "a person who takes pictures, often as a job",
    "ex": "The wedding photographer took hundreds of pictures.",
    "lessons": [
-    "qf_collocation_take_make_photo"
+    "qf_collocation_take_make_photo",
+    "talk_fame_and_privacy_a2b1"
    ]
   },
   "pregnant": {
@@ -161838,6 +162229,231 @@ window.WORDBANK={
    "ex": "The vertical axis shows the number of sales.",
    "lessons": [
     "acad_b1_10_describing_graphs"
+   ]
+  },
+  "means-tested": {
+   "w": "means-tested",
+   "pos": "adj",
+   "def": "given only to people whose income or savings are below a certain level",
+   "ex": "Most help for families is means-tested.",
+   "lessons": [
+    "talk_basic_income_b2c1"
+   ]
+  },
+  "welfare state": {
+   "w": "welfare state",
+   "pos": "n",
+   "def": "a system in which the government pays for health care, pensions and help for people in need",
+   "ex": "Many European countries built a welfare state after the Second World War.",
+   "lessons": [
+    "talk_basic_income_b2c1"
+   ]
+  },
+  "contactless": {
+   "w": "contactless",
+   "pos": "adj",
+   "def": "paying by holding a card or phone near a machine, without putting it in",
+   "ex": "Contactless payments take a second.",
+   "lessons": [
+    "talk_cash_or_card_b2c1"
+   ]
+  },
+  "the unbanked": {
+   "w": "the unbanked",
+   "pos": "n",
+   "def": "people who do not have a bank account",
+   "ex": "Going cashless would hurt the unbanked.",
+   "lessons": [
+    "talk_cash_or_card_b2c1"
+   ]
+  },
+  "financial inclusion": {
+   "w": "financial inclusion",
+   "pos": "n",
+   "def": "making sure that everyone can use banks and money services",
+   "ex": "Mobile banking has improved financial inclusion in Kenya.",
+   "lessons": [
+    "talk_cash_or_card_b2c1"
+   ]
+  },
+  "black market": {
+   "w": "black market",
+   "pos": "n",
+   "def": "the illegal buying and selling of goods, often paid for in cash",
+   "ex": "Cash keeps the black market alive.",
+   "lessons": [
+    "talk_cash_or_card_b2c1"
+   ]
+  },
+  "paparazzi": {
+   "w": "paparazzi",
+   "pos": "n",
+   "def": "photographers who follow famous people to take pictures of them, often without permission",
+   "ex": "The paparazzi chased her car.",
+   "lessons": [
+    "talk_fame_and_privacy_b2c1"
+   ]
+  },
+  "intrusion": {
+   "w": "intrusion",
+   "pos": "n",
+   "def": "entering someone's private life or space where you are not wanted",
+   "ex": "The photos were a terrible intrusion.",
+   "lessons": [
+    "talk_fame_and_privacy_b2c1"
+   ]
+  },
+  "public interest": {
+   "w": "public interest",
+   "pos": "n",
+   "def": "information that is important for people to know, not just entertaining",
+   "ex": "Reporting a politician's lies is in the public interest.",
+   "lessons": [
+    "talk_fame_and_privacy_b2c1"
+   ]
+  },
+  "tabloid": {
+   "w": "tabloid",
+   "pos": "n",
+   "def": "a popular newspaper with short, shocking stories, often about famous people",
+   "ex": "The tabloids love a scandal.",
+   "lessons": [
+    "talk_fame_and_privacy_b2c1"
+   ]
+  },
+  "fashion": {
+   "w": "fashion",
+   "pos": "n",
+   "def": "the styles of clothes that are popular at a certain time",
+   "ex": "She always follows the latest fashion.",
+   "lessons": [
+    "talk_fast_fashion_a2b1"
+   ]
+  },
+  "last": {
+   "w": "last",
+   "pos": "v",
+   "def": "to stay in good condition for a long time",
+   "ex": "Good shoes can last for years.",
+   "lessons": [
+    "talk_fast_fashion_a2b1"
+   ]
+  },
+  "disposable": {
+   "w": "disposable",
+   "pos": "adj",
+   "def": "made to be used for a short time and then thrown away",
+   "ex": "Fast fashion treats clothes as disposable.",
+   "lessons": [
+    "talk_fast_fashion_b2c1"
+   ]
+  },
+  "sweatshop": {
+   "w": "sweatshop",
+   "pos": "n",
+   "def": "a factory where people work long hours in poor conditions for very low pay",
+   "ex": "Activists campaign against sweatshops.",
+   "lessons": [
+    "talk_fast_fashion_b2c1"
+   ]
+  },
+  "impulse buy": {
+   "w": "impulse buy",
+   "pos": "n",
+   "def": "something you buy suddenly, without planning or thinking",
+   "ex": "That bright yellow coat was an impulse buy.",
+   "lessons": [
+    "talk_fast_fashion_b2c1"
+   ]
+  },
+  "staff shortage": {
+   "w": "staff shortage",
+   "pos": "n",
+   "def": "a situation where there are not enough workers",
+   "ex": "Many hospitals face a staff shortage.",
+   "lessons": [
+    "talk_four_day_week_b2c1"
+   ]
+  },
+  "catfish": {
+   "w": "catfish",
+   "pos": "v",
+   "def": "to pretend to be someone else online, using a false name and photos, to trick people",
+   "ex": "She was catfished by a man using a model's photos.",
+   "lessons": [
+    "talk_online_dating_b2c1"
+   ]
+  },
+  "paradox of choice": {
+   "w": "paradox of choice",
+   "pos": "n",
+   "def": "the idea that having too many options can make people less happy with what they choose",
+   "ex": "Dating apps are a perfect example of the paradox of choice.",
+   "lessons": [
+    "talk_online_dating_b2c1"
+   ]
+  },
+  "addicted": {
+   "w": "addicted",
+   "pos": "adj",
+   "def": "not able to stop doing something, even when you want to",
+   "ex": "He is addicted to his phone.",
+   "lessons": [
+    "talk_phones_in_schools_a2b1"
+   ]
+  },
+  "restrict": {
+   "w": "restrict",
+   "pos": "v",
+   "def": "to limit what people can do or have",
+   "ex": "The school restricts phone use to break times.",
+   "lessons": [
+    "talk_phones_in_schools_b2c1"
+   ]
+  },
+  "vanity project": {
+   "w": "vanity project",
+   "pos": "n",
+   "def": "something done mainly to make a person look important, not because it is useful",
+   "ex": "Critics called the rocket launch a billionaire's vanity project.",
+   "lessons": [
+    "talk_space_travel_b2c1"
+   ]
+  },
+  "loot box": {
+   "w": "loot box",
+   "pos": "n",
+   "def": "a prize box you pay for in a game, without knowing what is inside",
+   "ex": "Belgium has banned loot boxes.",
+   "lessons": [
+    "talk_video_games_b2c1"
+   ]
+  },
+  "hand-eye coordination": {
+   "w": "hand-eye coordination",
+   "pos": "n",
+   "def": "the ability to use your eyes and hands together quickly and well",
+   "ex": "Fast games can improve hand-eye coordination.",
+   "lessons": [
+    "talk_video_games_b2c1"
+   ]
+  },
+  "desensitise": {
+   "w": "desensitise",
+   "pos": "v",
+   "def": "to make someone feel less shocked by something because they see it often",
+   "ex": "Critics fear violent games desensitise young players.",
+   "lessons": [
+    "talk_video_games_b2c1"
+   ]
+  },
+  "spare someone's feelings": {
+   "w": "spare someone's feelings",
+   "pos": "phrase",
+   "def": "to avoid saying something that would upset someone",
+   "ex": "I said nothing to spare his feelings.",
+   "lessons": [
+    "talk_white_lies_b2c1"
    ]
   }
  }
