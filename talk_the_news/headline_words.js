@@ -1,5 +1,7 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "fired": {means: "dismissed from a job", ex: "Teachers fired after school protest over pay cuts"},
+  "hit": {means: "attacked or badly affected", ex: "HOSPITAL HIT BY SECOND CYBER-ATTACK IN A MONTH"},
   "threatens": {means: "says clearly that something bad will happen", ex: "US threatens aid cut if deal fails"},
   "lingering": {means: "continuing slowly and painfully", ex: "\"Patient Lingering After Subway Attack\""},
   "showcasing": {means: "showing something impressive to many people", ex: "CHINA SHOWCASING NEW JETS IN ZHUHAI AIRSHOW"},

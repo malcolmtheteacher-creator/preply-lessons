@@ -4514,8 +4514,1023 @@ window.NEWS = {
      "How should societies balance the need to acknowledge past injustices with the practical challenge that those who suffered are no longer alive to benefit?"
     ]
    }
+  },
+  {
+   "id": "bangladesh-garment-workers-fired",
+   "order": 23,
+   "place": "Dhaka, Bangladesh",
+   "country": "Bangladesh",
+   "region": "southasia",
+   "lat": 23.8103,
+   "lon": 90.4125,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Thousands of Bangladesh clothing workers lose jobs after pay protests",
+    "high": "Mass dismissals follow Bangladesh garment workers' wage protests"
+   },
+   "teaser": {
+    "low": "Nearly 2,500 workers were fired or suspended after striking for better pay.",
+    "high": "Factories supplying global brands sacked thousands of workers days after a wage dispute ended."
+   },
+   "why": "Whether companies have the right to dismiss workers for striking — and whether global brands bear responsibility for what their suppliers do.",
+   "exam": "To what extent should international clothing brands be held responsible for the labour practices of the factories that make their products?",
+   "hook": {
+    "low": "Would you go on strike if your pay was unfair?",
+    "high": "At what point does a worker's right to protest outweigh a company's right to discipline its staff?"
+   },
+   "text": {
+    "a2": "Nearly 2,500 garment workers in Bangladesh lost their jobs last month. They had joined protests asking for higher wages. The protests forced many factories to close for several weeks.\n\nAfter the factories reopened, many workers got text messages saying they were suspended or fired. A woman called Begum received her message less than an hour after she heard her factory was reopening. She said she had not taken part in the protests. Her salary was 15,600 taka a month. Under the new pay structure, she would have earned more — but she never got the chance.",
+    "b1": "Nearly 2,500 workers at garment factories in Bangladesh were fired or suspended last month, days after they returned from weeks of protests about low pay and poor conditions. Workers said they were told about their dismissal by text message, followed by an official notice.\n\nThe protests stopped after the government raised the minimum monthly wage by 36 percent, to 17,000 taka. Workers had asked for it to be doubled. One worker, Begum, said she received a suspension notice less than an hour after learning her factory would reopen. She said she had not been involved in the protests. She is the main earner in her family and supports her husband and teenage son. \"Even if I had stayed on the old pay,\" she said, \"my priority was keeping my job.\"",
+    "b2": "Nearly 2,500 workers at garment factories in Bangladesh were fired or suspended last month, shortly after returning from weeks of strikes over wages and working conditions. Workers said they were informed of their dismissal by text message, followed by formal notices accusing them of illegal strikes, halting production, and vandalism.\n\nThe unrest had stopped after the government approved a 36 percent rise in the minimum monthly wage — the smallest increase in decades, and well below workers' demands for it to be doubled. The factories affected supply global brands including H&M, Zara and Cotton On, though none of the retailers commented publicly. International labour groups condemned the dismissals and called on brands to pressure their suppliers to reinstate the workers. For many of those affected, the consequences are severe. A woman named Begum, who supported her husband and teenage son on her salary, said she never even had the chance to work under the new, higher wage. \"My priority,\" she said, \"was keeping my job.\"",
+    "c1": "Nearly 2,500 garment workers in Bangladesh were fired or suspended last month, within days of returning to factories after weeks of protests over wages and conditions. Workers reported being notified of dismissal by text message, then served with formal notices citing illegal strikes, production stoppages and vandalism — in some cases holding individual workers financially responsible for cancelled orders worth millions of taka.\n\nThe protests had subsided after a government wage board approved a 36 percent rise in the minimum monthly wage, bringing it to 17,000 taka. This was the smallest increase in decades and fell far short of workers' calls for their pay to be doubled. The factories supply major international brands including H&M, Zara and Cotton On, none of which commented. International labour organisations condemned the sackings as a clear violation of trade union rights and called on global brands to press their suppliers to reinstate dismissed workers. The industry body representing factory owners had itself urged members not to take arbitrary disciplinary action. Yet the dismissals went ahead regardless. The case of Begum, the main breadwinner for her family, points to the central tension: she said she had not taken part in the protests at all, yet was suspended within the hour the reopening was announced. \"Even if I had stayed on the old pay,\" she said, \"my priority was keeping my job.\" For workers in her position, the right to protest and the need to survive are in direct and painful conflict."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "protest",
+      "pos": "noun",
+      "def": "an action where people show they disagree with something",
+      "ex": "Thousands of workers joined the protest against low pay.",
+      "forms": [
+       "protest",
+       "protests"
+      ]
+     },
+     {
+      "w": "suspend",
+      "pos": "verb",
+      "def": "to stop someone from working for a period of time, usually as a punishment",
+      "ex": "The manager suspended ten workers after the incident.",
+      "forms": [
+       "suspended",
+       "suspension"
+      ]
+     },
+     {
+      "w": "wage",
+      "pos": "noun",
+      "def": "money paid regularly for work, usually weekly or monthly",
+      "ex": "The new wage was not enough to cover her rent.",
+      "forms": [
+       "wage",
+       "wages"
+      ]
+     },
+     {
+      "w": "factory",
+      "pos": "noun",
+      "def": "a building where goods are made by machines or workers",
+      "ex": "She had worked in the same factory for twelve years.",
+      "forms": [
+       "factory",
+       "factories"
+      ]
+     },
+     {
+      "w": "dismiss",
+      "pos": "verb",
+      "def": "to officially remove someone from their job",
+      "ex": "He was dismissed after the company accused him of causing trouble.",
+      "forms": [
+       "dismissed",
+       "dismissal"
+      ]
+     },
+     {
+      "w": "notice",
+      "pos": "noun",
+      "def": "a formal written message giving official information",
+      "ex": "She received a notice telling her she had seven days to respond.",
+      "forms": [
+       "notice",
+       "notices"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "reprisal",
+      "pos": "noun",
+      "def": "punishment or harm given in return for something someone did",
+      "ex": "Workers feared reprisals if they spoke to journalists.",
+      "forms": [
+       "reprisals"
+      ]
+     },
+     {
+      "w": "reinstate",
+      "pos": "verb",
+      "def": "to give someone back a job or position they lost",
+      "ex": "The union demanded that all dismissed workers be reinstated.",
+      "forms": [
+       "reinstate",
+       "reinstated"
+      ]
+     },
+     {
+      "w": "vandalism",
+      "pos": "noun",
+      "def": "the act of deliberately damaging property that belongs to others",
+      "ex": "The notice accused him of vandalism during the strike.",
+      "forms": [
+       "vandalism"
+      ]
+     },
+     {
+      "w": "arbitrary",
+      "pos": "adjective",
+      "def": "based on personal choice rather than a clear rule or reason",
+      "ex": "Workers complained about arbitrary dismissals with no proper explanation.",
+      "forms": [
+       "arbitrary"
+      ]
+     },
+     {
+      "w": "breadwinner",
+      "pos": "noun",
+      "def": "the person in a family who earns the money the family lives on",
+      "ex": "As the sole breadwinner, she could not afford to lose her job.",
+      "forms": [
+       "breadwinner"
+      ]
+     },
+     {
+      "w": "subside",
+      "pos": "verb",
+      "def": "to become less strong or intense after a period of activity",
+      "ex": "The protests subsided once the government announced the wage rise.",
+      "forms": [
+       "subsided"
+      ]
+     },
+     {
+      "w": "cite",
+      "pos": "verb",
+      "def": "to give something as an official reason or example",
+      "ex": "The company cited illegal strike action as grounds for dismissal.",
+      "forms": [
+       "citing",
+       "cited"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How did workers find out they had been suspended or fired?",
+     "Are workers in your country allowed to go on strike? What happens when they do?",
+     "Do you think the clothing brands that sold these clothes should do something to help the workers? Why?"
+    ],
+    "high": [
+     "What does Begum's case suggest about how factories decided which workers to dismiss?",
+     "Has there ever been a time when you felt you had to stay quiet about something unfair because you were afraid of the consequences?",
+     "Do you think international companies bear real responsibility for working conditions in the factories that make their products, or is that the job of local governments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Nearly 2,500 garment workers fired, suspended in Bangladesh after wage protests",
+     "url": "https://www.hindustantimes.com/world-news/garment-workers-fired-suspended-in-bangladesh-after-wage-protests-101796715926672.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you have a job at the moment, or are you a student?",
+     "What kind of job would you most like to do in the future?",
+     "Is it common for people in your country to change jobs often?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know was treated unfairly at work or at school.",
+     "points": [
+      "What happened and what made it feel unfair",
+      "When this happened and how long it lasted",
+      "Who was involved and how they reacted"
+     ],
+     "explain": "and explain how the situation was eventually resolved or how the person felt afterwards."
+    },
+    "p3": [
+     "Do you think workers should have the right to go on strike? Why or why not?",
+     "How important is it for governments to set a minimum wage for workers?",
+     "Who do you think should take responsibility when workers in one country are treated badly by a company based in another country?",
+     "Some people say that as long as consumers keep buying cheap clothes, poor working conditions in factories will never really change. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "woolworths-cyber-attack",
+   "order": 24,
+   "place": "Sydney, Australia",
+   "country": "Australia",
+   "region": "oceania",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Australia's biggest supermarket hit by hackers twice in one week",
+    "high": "Woolworths suffers second cyber-attack as stolen data appears online"
+   },
+   "teaser": {
+    "low": "Hackers attacked Woolworths and took the personal details of millions of customers.",
+    "high": "Australia's largest grocer shut down its websites after a second suspected attack, days after a breach exposed data on 14 million customers."
+   },
+   "why": "Whether large companies do enough to protect customer data, and who should be held responsible when they do not.",
+   "exam": "To what extent should governments force companies to meet strict cybersecurity standards, and what penalties should apply when they fail?",
+   "hook": {
+    "low": "Have you ever worried that a company lost your personal data?",
+    "high": "How much do you trust large retailers to keep your personal information safe, and why?"
+   },
+   "text": {
+    "a2": "Woolworths is the biggest supermarket company in Australia. This week, hackers attacked the company twice. First, they stole the personal information of 14 million customers, including names, addresses and phone numbers. Some of that stolen information then appeared on the internet.\n\nAfter the second attack, Woolworths shut down its websites and online shopping. Customers could still go to physical stores. The company said it was working with government security agencies to deal with the problem. Its share price fell by more than two and a half percent on the same day.",
+    "b1": "Woolworths, Australia's largest supermarket chain, suffered two suspected cyber-attacks in the same week. In the first incident, hackers broke into a database holding personal details — names, birth dates, addresses and phone numbers — belonging to 14 million customers. The company confirmed that some of this data later appeared on the internet.\n\nFollowing a second attack, Woolworths shut down its main website, the Big W site and its corporate site as a precaution. Physical stores remained open. The company said it was cooperating with Australian government security agencies. Its share price dropped more than two and a half percent. The attacks are part of a wider rise in serious cybercrime affecting major companies around the world.",
+    "b2": "Australia's biggest supermarket chain, Woolworths, was hit by two separate cyber-attacks within days of each other. In the first, hackers accessed a database containing personal information — including names, dates of birth, addresses and phone numbers — belonging to 14 million customers. The company confirmed that some of this stolen data had already been published online.\n\nAfter detecting a second suspected attack, Woolworths shut down its main website, the Big W retail site and its corporate site. Physical stores stayed open, but the company said it was closely monitoring the situation. It is working with Australia's national cyber security agencies. Shares fell by more than two and a half percent. The attacks follow similar incidents elsewhere: South Korea's LG Energy Solution halted all global production after a cyber-attack, and a Japanese software firm delayed its stock market launch for the same reason.",
+    "c1": "Australia's largest supermarket chain, Woolworths, faced two suspected cyber-attacks in a single week — a sequence of events that raises serious questions about how well major retailers protect the data they hold on customers. In the first incident, hackers accessed a database containing personal information belonging to 14 million people: names, dates of birth, home addresses and phone numbers. The company acknowledged that some of this data had since appeared online, meaning the damage to affected individuals could be lasting.\n\nFollowing a second detected intrusion, Woolworths shut down its websites as a precaution and said it had isolated the affected systems. The timing has drawn attention to a broader pattern. The same week, South Korea's LG Energy Solution suspended global production after a cyber-attack, and a Japanese human resources firm postponed a planned stock market listing to deal with its own breach. Critics argue that high-profile attacks coming in rapid succession suggest that even well-resourced corporations are struggling to defend themselves against cybercriminals who are exploiting increasingly powerful AI tools. Woolworths' share price fell more than two and a half percent on the day, reflecting investor unease about the financial and reputational consequences of repeated failures to secure customer data."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "noun",
+      "def": "when someone tries to damage or break into a system",
+      "ex": "The attack shut down the company's website.",
+      "forms": [
+       "attack",
+       "attacks"
+      ]
+     },
+     {
+      "w": "stolen",
+      "pos": "adjective",
+      "def": "taken by someone who had no right to take it",
+      "ex": "The stolen information included names and addresses.",
+      "forms": [
+       "stolen"
+      ]
+     },
+     {
+      "w": "database",
+      "pos": "noun",
+      "def": "a large organised collection of information stored on a computer",
+      "ex": "Hackers broke into a database with millions of records.",
+      "forms": [
+       "database"
+      ]
+     },
+     {
+      "w": "personal",
+      "pos": "adjective",
+      "def": "belonging to or about one private individual",
+      "ex": "She was worried her personal details were online.",
+      "forms": [
+       "personal"
+      ]
+     },
+     {
+      "w": "agency",
+      "pos": "noun",
+      "def": "an official organisation that does a specific job for the government",
+      "ex": "The company worked with a security agency.",
+      "forms": [
+       "agencies"
+      ]
+     },
+     {
+      "w": "share price",
+      "pos": "noun",
+      "def": "the amount of money one part of a company is worth on the market",
+      "ex": "The share price fell after the news broke.",
+      "forms": [
+       "share price"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "breach",
+      "pos": "noun",
+      "def": "an unauthorised entry into a secure system or place",
+      "ex": "The breach exposed data on millions of users.",
+      "forms": [
+       "breach",
+       "breached"
+      ]
+     },
+     {
+      "w": "precaution",
+      "pos": "noun",
+      "def": "something done in advance to prevent harm",
+      "ex": "The site was shut down as a precaution.",
+      "forms": [
+       "precaution"
+      ]
+     },
+     {
+      "w": "intrusion",
+      "pos": "noun",
+      "def": "an unwanted and unauthorised entry into a system",
+      "ex": "A second intrusion was detected on Tuesday.",
+      "forms": [
+       "intrusion"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to take advantage of a weakness for your own gain",
+      "ex": "Criminals exploit security flaws in company systems.",
+      "forms": [
+       "exploiting"
+      ]
+     },
+     {
+      "w": "reputational",
+      "pos": "adjective",
+      "def": "relating to the public opinion held of a person or organisation",
+      "ex": "The attacks caused serious reputational damage.",
+      "forms": [
+       "reputational"
+      ]
+     },
+     {
+      "w": "isolated",
+      "pos": "verb",
+      "def": "separated something from the rest of a system to stop harm spreading",
+      "ex": "Engineers isolated the affected servers immediately.",
+      "forms": [
+       "isolated"
+      ]
+     },
+     {
+      "w": "consecutive",
+      "pos": "adjective",
+      "def": "happening one after another without a break",
+      "ex": "Three consecutive attacks hit the firm in one month.",
+      "forms": [
+       "—"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What personal information did hackers take from Woolworths customers?",
+     "When a company near you is hacked, do you hear about it quickly, or does it stay quiet?",
+     "Do you think companies should have to pay customers when their data is stolen?"
+    ],
+    "high": [
+     "What does the fact that stolen data appeared online before the second attack suggest about how quickly Woolworths responded to the first breach?",
+     "Have you ever changed your behaviour — such as avoiding certain apps or services — because of a data breach?",
+     "Who bears the greater responsibility for protecting customer data: the company that holds it, or the government that sets the rules?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Retail giant Woolworths websites down after new suspected cyber-attack",
+     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Technology",
+    "p1": [
+     "How often do you shop online?",
+     "Do you ever worry about giving your personal information to websites?",
+     "What do you usually do if you think your personal data has been stolen?"
+    ],
+    "p2": {
+     "task": "Describe a time when something went wrong with your phone, computer or an online account.",
+     "points": [
+      "What the problem was and how you first noticed it",
+      "When it happened and how long it took to fix",
+      "Who helped you deal with it"
+     ],
+     "explain": "and explain how the experience changed the way you use technology."
+    },
+    "p3": [
+     "Do you think most people are careful enough about protecting their personal information online?",
+     "How much responsibility do companies have to keep their customers' data safe?",
+     "Some people think governments should force companies to pay large fines when customer data is stolen. Do you think that is a fair approach?",
+     "As more and more of daily life moves online, do you think it will ever be possible to make personal data truly secure?"
+    ]
+   }
+  },
+  {
+   "id": "china-foreign-astronaut-mission",
+   "order": 25,
+   "place": "Beijing, China",
+   "country": "China",
+   "region": "eastasia",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "China sends its first foreign astronaut into space",
+    "high": "China's space diplomacy reaches orbit with its first foreign crew member"
+   },
+   "teaser": {
+    "low": "A Pakistani astronaut flew on a Chinese spacecraft for the first time.",
+    "high": "Beijing is using its space station to build political influence among developing nations."
+   },
+   "why": "Whether space cooperation is mainly science and progress, or mainly a tool of political competition between great powers.",
+   "exam": "To what extent should countries treat space exploration as a matter of national competition rather than global cooperation?",
+   "hook": {
+    "low": "Would you trust another country to take your astronaut into space?",
+    "high": "Should a country's willingness to share its space station give it more power in setting the rules for space?"
+   },
+   "text": {
+    "a2": "In November, a Pakistani astronaut flew to China's space station for the first time. Muhammad Zeeshan Ali travelled on a Chinese spacecraft with two Chinese astronauts. He spent five days in space and did science experiments. Then he came home safely.\n\nChina said the flight showed what it can do in space. Some experts say China wants to use its space station to build friendships with countries that do not have their own space programmes. The United States also has a space station, but it may close around 2030.",
+    "b1": "In late November, Pakistani astronaut Muhammad Zeeshan Ali became the first foreign person to board China's Tiangong space station. He flew on the Shenzhou-24 spacecraft alongside two Chinese colleagues, spent five days conducting science experiments in orbit, and returned safely on 30 November.\n\nFor China, the flight was more than a technical achievement. Experts say Beijing is using its space programme as a diplomatic tool, offering developing countries access to space research they could not otherwise afford. China's space station could become even more important if the International Space Station closes around 2030, as planned, leaving Tiangong as the only crewed station in orbit for a time. The United States is working with private companies to build replacement stations, but their future is not yet certain.",
+    "b2": "On 25 November, Muhammad Zeeshan Ali of Pakistan became the first foreign astronaut to board China's Tiangong space station, flying on Shenzhou-24 alongside two Chinese crew members. After five days conducting experiments on photosynthetic bacteria, he returned to Earth on 30 November. It was a landmark moment for both countries: Pakistan gained its first person in orbit, and China demonstrated a new level of ambition in space diplomacy.\n\nExperts say Beijing is deliberately using Tiangong to court developing nations that lack the resources to run their own crewed space programmes. By offering these countries access to an orbital laboratory, China presents itself as a partner and leader for the Global South. The timing matters: the International Space Station is due to retire around 2030, and if commercial replacement stations are not ready in time, Tiangong could briefly be the only crewed station in orbit. That would considerably strengthen China's position in negotiations over how space is governed and who gets to use it.",
+    "c1": "On 25 November, Muhammad Zeeshan Ali became the first Pakistani — and the first foreign national of any kind — to board China's Tiangong space station, flying as a payload specialist on Shenzhou-24. His five days conducting experiments on photosynthetic bacteria were scientifically modest, but the political signal was substantial. Analysts say Beijing is systematically using space cooperation as a diplomatic instrument, offering developing countries something tangible — access to an orbital laboratory and crewed research — that they cannot obtain elsewhere.\n\nThe stakes are rising. The International Space Station is scheduled for retirement around 2030. NASA is working with private operators to have at least one commercial replacement ready by 2028, but those projects remain uncertain. If a gap emerges, Tiangong would stand alone as the world's only crewed station, handing Beijing considerable leverage in shaping the norms and rules governing near-Earth space. Unlike the ISS, which is operated under multilateral agreements among established space powers, Tiangong is controlled solely by China, giving Beijing full discretion over whom it invites and on what terms. One analyst quoted by CNBC noted that much will depend on how the United States responds: China's growing influence in space governance is as much a consequence of Western hesitation as of Chinese capability."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the path a spacecraft travels around the Earth",
+      "ex": "The astronaut spent five days in orbit.",
+      "forms": [
+       "orbit",
+       "orbited"
+      ]
+     },
+     {
+      "w": "spacecraft",
+      "pos": "noun",
+      "def": "a vehicle that travels in space",
+      "ex": "The spacecraft carried three people.",
+      "forms": [
+       "spacecraft"
+      ]
+     },
+     {
+      "w": "experiment",
+      "pos": "noun",
+      "def": "a test done to find out or discover something",
+      "ex": "She did experiments in the space station.",
+      "forms": [
+       "experiments"
+      ]
+     },
+     {
+      "w": "station",
+      "pos": "noun",
+      "def": "a place where people live and work in space",
+      "ex": "The space station travels around the Earth.",
+      "forms": [
+       "station"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to send a rocket or spacecraft into space",
+      "ex": "The rocket launched on a Tuesday morning.",
+      "forms": [
+       "launched"
+      ]
+     },
+     {
+      "w": "diplomat",
+      "pos": "noun",
+      "def": "a person who represents their country in another country",
+      "ex": "The diplomat attended meetings in Beijing.",
+      "forms": [
+       "diplomacy"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "diplomacy",
+      "pos": "noun",
+      "def": "the work of building relationships and influence between countries",
+      "ex": "Space cooperation has become a tool of diplomacy.",
+      "forms": [
+       "diplomacy",
+       "diplomatic"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "power or advantage you can use to influence a situation",
+      "ex": "Controlling the only space station gave them leverage.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "governance",
+      "pos": "noun",
+      "def": "the system of rules and decisions about how something is managed",
+      "ex": "Countries are arguing about the governance of outer space.",
+      "forms": [
+       "governance",
+       "governed"
+      ]
+     },
+     {
+      "w": "multilateral",
+      "pos": "adjective",
+      "def": "involving several countries or groups together",
+      "ex": "The ISS was built under a multilateral agreement.",
+      "forms": [
+       "multilateral"
+      ]
+     },
+     {
+      "w": "discretion",
+      "pos": "noun",
+      "def": "the freedom to decide what to do in a situation",
+      "ex": "Beijing has full discretion over who is invited.",
+      "forms": [
+       "discretion"
+      ]
+     },
+     {
+      "w": "ambition",
+      "pos": "noun",
+      "def": "a strong desire to achieve something important",
+      "ex": "The flight showed China's growing space ambitions.",
+      "forms": [
+       "ambition",
+       "ambitious"
+      ]
+     },
+     {
+      "w": "successor",
+      "pos": "noun",
+      "def": "something that comes after and replaces something else",
+      "ex": "No successor to the ISS has been confirmed yet.",
+      "forms": [
+       "successor"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did Muhammad Zeeshan Ali travel, and how long did he stay there?",
+     "Does your country have a space programme, or does it work with other countries on space?",
+     "Do you think it is a good idea for countries to share their space stations with other nations? Why?"
+    ],
+    "high": [
+     "Why might China's control over who is invited to Tiangong give it an advantage over the International Space Station's model of operation?",
+     "Has your country ever benefited from, or been excluded from, an international scientific or political partnership? How did that feel?",
+     "Is it possible to separate space exploration from political competition, or are the two always connected?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "headline": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+     "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Did you enjoy science lessons at school?",
+     "Have you ever visited a science museum or space centre?",
+     "Do you think space exploration is an interesting topic? Why or why not?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something that really surprised or amazed you about science or the natural world.",
+     "points": [
+      "What you learned and where you found out about it",
+      "When this was and how old you were at the time",
+      "Who told you or what made you interested in it"
+     ],
+     "explain": "and explain why it had such a strong effect on you."
+    },
+    "p3": [
+     "Why do you think some countries invest so much money in space exploration?",
+     "Do you think it is better for countries to work together on space programmes or to compete with each other?",
+     "Some smaller or poorer countries say that joining another country's space programme gives them pride and international standing. How significant do you think that is?",
+     "To what extent do you think political rivalry between powerful nations shapes the direction of scientific progress?"
+    ]
+   }
+  },
+  {
+   "id": "pakistani-drama-netflix",
+   "order": 26,
+   "place": "Karachi, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 24.8607,
+   "lon": 67.0011,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Pakistani drama becomes a hit on Netflix",
+    "high": "Pakistan's Netflix debut tops charts across five countries"
+   },
+   "teaser": {
+    "low": "A new Pakistani show reached the top of Netflix in five countries in just four days.",
+    "high": "Pakistan's first Netflix original series shot to number one in five countries within days — but it cannot be watched next door in India."
+   },
+   "why": "Whether streaming platforms should block content because of political tensions between countries.",
+   "exam": "To what extent should governments be able to influence what international streaming platforms show in their country?",
+   "hook": {
+    "low": "Have you ever watched a foreign TV show and loved it?",
+    "high": "Should political tensions between countries affect what people are allowed to watch online?"
+   },
+   "text": {
+    "a2": "A new Pakistani drama called All the Love Our Hearts Carry became very popular on Netflix. It reached number one in five countries — Pakistan, the UAE, Bahrain, Bangladesh, and Oman — only four days after it started. It also appeared in the top ten in Australia and Canada.\n\nThe show is not available in India. Indian film workers asked Netflix to ban it, and Pakistan's government asked Netflix to remove Indian shows in Pakistan. As of 8 December, Indian content was still available in Pakistan. The two countries have had difficult relations in the film world since 2016, when Pakistani artists were stopped from working in India.",
+    "b1": "Pakistan's first Netflix original drama, All the Love Our Hearts Carry, reached number one on the platform in five countries just four days after it launched. It topped the charts in Pakistan, the UAE, Bahrain, Bangladesh, and Oman, and also appeared in the top ten in Australia and Canada.\n\nThe show arrived alongside a political dispute. Indian film industry groups called for it to be banned, and Pakistan's telecommunications authority told Netflix to remove Indian content from its Pakistani service within three working days. Netflix did not respond publicly, and Indian shows remained available in Pakistan on 8 December. The two countries have had strained cultural ties since 2016, when Pakistan's artists were effectively shut out of Bollywood.",
+    "b2": "Pakistan's first Netflix original series, All the Love Our Hearts Carry, topped the streaming platform's charts in five countries within four days of its international launch. It reached number one in Pakistan, the UAE, Bahrain, Bangladesh, and Oman, and entered the top ten in markets including Australia and Canada. The show stars several well-known actors, including Fawad Khan and Mahira Khan, and is based on a 2013 novel. It follows two families across three generations, set partly in Pakistan and partly in Italy.\n\nThe series launched into an atmosphere of tension between India and Pakistan. Indian film industry associations demanded a ban on the show, and Pakistan's telecommunications regulator formally asked Netflix to suspend access to Indian content in the country. Netflix made no public statement, and Indian titles remained available in Pakistan as of 8 December. The cultural relationship between the two countries had already been under strain since 2016, when Pakistani performers were effectively excluded from the Indian film industry.",
+    "c1": "Pakistan's first Netflix original production, All the Love Our Hearts Carry, reached number one in five countries within four days of its release, topping charts in Pakistan, the UAE, Bahrain, Bangladesh, and Oman, and placing in the top ten in markets as far apart as Australia and Canada. The drama, adapted from a 2013 novel by Farhat Ishtiaq and directed by Momina Duraid, traces two families across three generations against a backdrop of Pakistan and Italy. It features some of the most recognisable names in Pakistani television, including Fawad Khan and Mahira Khan, both of whom had built careers in Bollywood before cross-border cultural exchange was curtailed in 2016.\n\nThat curtailment forms part of the wider political context in which the series launched. Indian film industry associations called for the show to be banned, while Pakistan's telecommunications authority demanded that Netflix remove all Indian content from its Pakistani platform within three working days. Netflix declined to comment publicly and, as of 8 December, made no changes. The episode illustrates a tension that streaming platforms increasingly face: their model depends on borderless access, yet governments and industry bodies are using them as leverage in political disputes. The audience figures suggest that viewers on both sides of this divide retain an appetite for each other's stories, even when their governments do not."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "chart",
+      "pos": "noun",
+      "def": "a list showing what is most popular at a particular time",
+      "ex": "The song stayed at the top of the chart for three weeks.",
+      "forms": [
+       "charts",
+       "chart"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to make something available to the public for the first time",
+      "ex": "The company will launch its new phone next month.",
+      "forms": [
+       "launched",
+       "launch"
+      ]
+     },
+     {
+      "w": "available",
+      "pos": "adjective",
+      "def": "able to be bought, used, or found",
+      "ex": "The tickets are available online.",
+      "forms": [
+       "available"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "noun",
+      "def": "an official rule that stops something from being allowed",
+      "ex": "The government announced a ban on the product.",
+      "forms": [
+       "ban",
+       "banned"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a service or system used to share or watch content online",
+      "ex": "She posts her videos on a popular platform.",
+      "forms": [
+       "platform",
+       "platforms"
+      ]
+     },
+     {
+      "w": "tension",
+      "pos": "noun",
+      "def": "a feeling of difficulty or disagreement between people or groups",
+      "ex": "There was tension between the two teams after the match.",
+      "forms": [
+       "tension",
+       "tensions"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "curtail",
+      "pos": "verb",
+      "def": "to reduce or limit something, especially a right or activity",
+      "ex": "Bad weather curtailed the outdoor event.",
+      "forms": [
+       "curtailed",
+       "curtailment"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation or make someone do something",
+      "ex": "The union used the strike as leverage in pay talks.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "dispute",
+      "pos": "noun",
+      "def": "a serious disagreement, often between organisations or countries",
+      "ex": "A trade dispute led to higher prices on both sides.",
+      "forms": [
+       "dispute",
+       "disputes"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official body that controls how an industry or service operates",
+      "ex": "The communications regulator ruled against the company.",
+      "forms": [
+       "regulator",
+       "telecommunications regulator"
+      ]
+     },
+     {
+      "w": "appetite",
+      "pos": "noun",
+      "def": "a strong desire or enthusiasm for something",
+      "ex": "There is a growing appetite for foreign drama series.",
+      "forms": [
+       "appetite"
+      ]
+     },
+     {
+      "w": "borderless",
+      "pos": "adjective",
+      "def": "not limited by or divided by national borders",
+      "ex": "The internet was once seen as a borderless space.",
+      "forms": [
+       "borderless"
+      ]
+     },
+     {
+      "w": "strained",
+      "pos": "adjective",
+      "def": "showing signs of difficulty or damage, especially in a relationship",
+      "ex": "Relations between the two governments remained strained throughout the year.",
+      "forms": [
+       "strained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What countries had All the Love Our Hearts Carry at number one on Netflix?",
+     "Do people in your country watch dramas or films from neighbouring countries?",
+     "Do you think governments should be able to ban foreign TV shows? Why or why not?"
+    ],
+    "high": [
+     "What does the fact that Indian content was still available in Pakistan on 8 December suggest about Netflix's attitude to the Pakistani government's demand?",
+     "Has a political event ever changed what films, music, or books were available where you live?",
+     "Is it reasonable for a streaming platform to operate differently in different countries because of political pressure, or should it apply the same rules everywhere?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Pakistani drama tops Netflix charts in five countries despite India exclusion",
+     "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/08/pakistan-drama-series-all-the-love-our-hearts-carry-tops-netflix-charts-india/",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "What kind of TV series or films do you enjoy watching?",
+     "Do you ever watch shows that were made in other countries?",
+     "Has a film or TV series ever made you interested in a different culture or country?"
+    ],
+    "p2": {
+     "task": "Describe a film, TV series or book that you really enjoyed.",
+     "points": [
+      "What it was about and where you first heard about it",
+      "When you watched or read it and who you shared it with",
+      "What you found most memorable about it"
+     ],
+     "explain": "and explain why you would recommend it to other people."
+    },
+    "p3": [
+     "Do you think streaming platforms like Netflix have made it easier for people to learn about other cultures?",
+     "Should streaming platforms ever remove or block content because of political tensions between countries? Why or why not?",
+     "Some people argue that when a country's films and TV shows become popular abroad, it increases that country's influence in the world. How far do you agree?",
+     "Do you think the global spread of entertainment from a small number of powerful countries is a threat to smaller cultures and languages?"
+    ]
+   }
+  },
+  {
+   "id": "shark-photographer-awards",
+   "order": 27,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "multiple",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "5 Dec",
+   "title": {
+    "low": "The best shark photos of 2026",
+    "high": "Shark photography awards highlight a species under threat"
+   },
+   "teaser": {
+    "low": "Amazing shark photos from around the world",
+    "high": "A global photography competition puts endangered sharks in the spotlight"
+   },
+   "why": "Whether protecting sharks should be a priority when so many other species and human needs compete for attention and money",
+   "exam": "To what extent can photography and competitions like this change public attitudes towards conservation?",
+   "hook": {
+    "low": "Does a beautiful photo make you care more about an animal?",
+    "high": "Can wildlife photography do more for conservation than scientific reports or government policy?"
+   },
+   "text": {
+    "a2": "Every year, photographers from around the world take pictures of sharks. In 2026, more than 400 people from 39 countries entered photos. A British photographer named Ollie Clarke won first place. He took pictures of sharks in Japan and Mexico.\n\nThe competition is organised by the Shark Trust, a UK charity. It was started in 1997. The people who run it say sharks are in danger because too many are caught by fishing boats. They want more people to care about protecting sharks.",
+    "b1": "The Shark Photographer of the Year 2026 competition received hundreds of entries from 39 countries, covering 57 different species. The winner, Ollie Clarke, spent years following sharks across the world to photograph them. He said winning meant a great deal to him because sharks are among the most endangered and heavily fished animals on the planet.\n\nThe competition is run by the Shark Trust, a UK charity founded in 1997. The organisation works with scientists and policymakers to protect sharks, rays, and chimaeras. Its supporters believe that sharing powerful images is one way to get the public to take the threat to sharks seriously.",
+    "b2": "British photographer Ollie Clarke was named Shark Photographer of the Year 2026 after submitting a portfolio of work shot across locations including Japan and Mexico. The competition, which drew entries from 39 countries and featured 57 species, is run by the Shark Trust, a UK conservation charity founded in 1997.\n\nClarke said he had followed sharks around the world for many years and that winning felt significant because sharks are among the most endangered and heavily fished species alive. The awards are designed not just to celebrate photography but to draw attention to the threats sharks face. The Shark Trust works alongside scientists, businesses, and policymakers, arguing that public awareness is essential if conservation efforts are to have any real impact on shark populations.",
+    "c1": "British photographer Ollie Clarke took the top prize at the 2026 Shark Photographer of the Year awards, presented by the UK's Shark Trust. His winning portfolio, shot across locations as far apart as Japan and Mexico, was selected from hundreds of entries representing 39 countries and 57 species — a range that itself reflects how little most people know about shark diversity, with over 400 species living in the world's oceans.\n\nClarke described his win as deeply meaningful, pointing out that sharks are among the most heavily fished and endangered animals on earth. The Shark Trust, which has run conservation work since 1997, uses competitions like this to make an argument that goes beyond aesthetics: that bringing sharks closer to a public which largely fears or ignores them is a precondition for the political and commercial changes needed to protect them. Whether striking images alone can shift that needle — given the scale of industrial fishing and the slow pace of international fisheries regulation — remains an open question."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "endangered",
+      "pos": "adjective",
+      "def": "at risk of dying out completely",
+      "ex": "Several endangered animals live in this forest.",
+      "forms": [
+       "endangered"
+      ]
+     },
+     {
+      "w": "charity",
+      "pos": "noun",
+      "def": "an organisation that helps people or animals without making money",
+      "ex": "She donates money to a wildlife charity every year.",
+      "forms": [
+       "charity"
+      ]
+     },
+     {
+      "w": "species",
+      "pos": "noun",
+      "def": "a group of animals or plants of the same kind",
+      "ex": "This species of bird only lives in cold places.",
+      "forms": [
+       "species",
+       "species"
+      ]
+     },
+     {
+      "w": "photographer",
+      "pos": "noun",
+      "def": "a person who takes photos as a job or hobby",
+      "ex": "The photographer waited hours for the perfect shot.",
+      "forms": [
+       "photographer",
+       "photographers"
+      ]
+     },
+     {
+      "w": "competition",
+      "pos": "noun",
+      "def": "an event where people try to win a prize",
+      "ex": "She entered a writing competition at school.",
+      "forms": [
+       "competition"
+      ]
+     },
+     {
+      "w": "conservation",
+      "pos": "noun",
+      "def": "the work of protecting nature and animals",
+      "ex": "Conservation is important when forests are disappearing fast.",
+      "forms": [
+       "conservation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "portfolio",
+      "pos": "noun",
+      "def": "a collection of work showing what someone can do",
+      "ex": "The designer showed her portfolio at the interview.",
+      "forms": [
+       "portfolio"
+      ]
+     },
+     {
+      "w": "policymakers",
+      "pos": "noun",
+      "def": "people in government or organisations who decide official rules",
+      "ex": "Policymakers were slow to act on the new evidence.",
+      "forms": [
+       "policymakers"
+      ]
+     },
+     {
+      "w": "precondition",
+      "pos": "noun",
+      "def": "something that must happen before something else can follow",
+      "ex": "Public trust is a precondition for real change.",
+      "forms": [
+       "precondition"
+      ]
+     },
+     {
+      "w": "aesthetics",
+      "pos": "noun",
+      "def": "ideas about beauty and what looks good",
+      "ex": "The debate went beyond aesthetics to questions of purpose.",
+      "forms": [
+       "aesthetics"
+      ]
+     },
+     {
+      "w": "diversity",
+      "pos": "noun",
+      "def": "a wide range of different things or people",
+      "ex": "The diversity of marine life here surprised the scientists.",
+      "forms": [
+       "diversity"
+      ]
+     },
+     {
+      "w": "fisheries",
+      "pos": "noun",
+      "def": "industries or areas concerned with catching fish commercially",
+      "ex": "International fisheries agreements are hard to enforce.",
+      "forms": [
+       "fisheries"
+      ]
+     },
+     {
+      "w": "regulation",
+      "pos": "noun",
+      "def": "an official rule that controls how something is done",
+      "ex": "Stronger regulation of fishing has been proposed several times.",
+      "forms": [
+       "regulation"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the winning photographer take his photos?",
+     "Are there any wildlife photography competitions in your country? Have you ever seen one?",
+     "Do you think photo competitions are a good way to help protect animals? Why or why not?"
+    ],
+    "high": [
+     "What does the range of 57 species and 39 countries suggest about how well-known shark diversity is to the general public?",
+     "Have you ever changed your opinion about an animal or environmental issue because of a photo or film? What happened?",
+     "Is raising public awareness enough to protect endangered species, or does real change have to come from governments and industry?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Popular Science",
+     "headline": "10 marvelous images from the 2026 Shark Photographer of the Year awards",
+     "url": "https://www.popsci.com/environment/shark-photographer-of-the-year-2026/",
+     "date": "2026-12-05"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you like watching programmes or reading about animals and nature?",
+     "Have you ever seen a wild animal that really impressed you?",
+     "Is wildlife conservation talked about much in your country?"
+    ],
+    "p2": {
+     "task": "Describe a time when you saw or experienced something in nature that you found beautiful or memorable.",
+     "points": [
+      "What you saw or experienced and where you were",
+      "When this happened and who you were with",
+      "What made it stand out from your everyday life"
+     ],
+     "explain": "and explain what effect it had on the way you think about the natural world."
+    },
+    "p3": [
+     "Do you think ordinary people genuinely care about protecting endangered animals, or is it mostly something they say?",
+     "How useful do you think photography and social media are for raising awareness about conservation?",
+     "Some people argue that when money is limited, it should go to human problems rather than saving animals. What is your view?",
+     "To what extent do you think individual choices, such as what people eat or buy, can make a real difference to wildlife conservation?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "Israel's Knesset to hold confidence vote on Gadi Eisenkot government within a week, says speaker",
