@@ -1,5 +1,16 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "threatens": {means: "says clearly that something bad will happen", ex: "US threatens aid cut if deal fails"},
+  "lingering": {means: "continuing slowly and painfully", ex: "\"Patient Lingering After Subway Attack\""},
+  "showcasing": {means: "showing something impressive to many people", ex: "CHINA SHOWCASING NEW JETS IN ZHUHAI AIRSHOW"},
+  "stake claim": {means: "formally says they have a right to something", ex: "\"Eisenkot stakes claim to lead Israel\""},
+  "mocks": {means: "publicly laughs at or makes fun of", ex: "IRAN MOCKS US OVER LATEST MILITARY SETBACK"},
+  "declared": {means: "officially stated to be true", ex: "Nigeria Declared Malaria-Free After Record Low Cases"},
+  "free of": {means: "no longer containing or affected by something", ex: "City Declared Free of Pollution for First Time in 30 Years"},
+  "revolutionize": {means: "to completely change the way something is done or understood", ex: "Scientists vow to revolutionize treatment of rare cancers"},
+  "rapprochement": {means: "a formal or diplomatic word for two sides becoming friendly again after hostility", ex: "KOREA-JAPAN RAPPROCHEMENT TESTS HISTORICAL FAULT LINES"},
+  "calls off": {means: "cancels something that was planned", ex: "Tesla Calls Off Merger Talks With Rival"},
+  "green light": {means: "permission to go ahead", ex: "Ministers give green light to new airport expansion"},
   "brazenness": {means: "(not a typical headline word \u2014 no entry needed)", ex: ""},
   "pathway": {means: "a route or way to reach something", ex: "AfD sees pathway to first state win"},
   "smash": {means: "a crash or collision", ex: "PLANE SMASH: Three lost as aircraft hits sea off Spain"},

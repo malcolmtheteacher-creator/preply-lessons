@@ -1,1004 +1,1191 @@
 /* Talk the News (public): written from the reporting linked in each story. */
 window.NEWS = {
- "date": "2026-12-07",
- "dateText": "Monday 7 December 2026",
+ "date": "2026-12-08",
+ "dateText": "Tuesday 8 December 2026",
  "stories": [
   {
-   "id": "mh370-search-resumes",
+   "id": "trump-ukraine-aid",
    "order": 1,
-   "place": "Kuala Lumpur, Malaysia",
-   "country": "Malaysia",
-   "region": "eastasia",
-   "lat": 3.139,
-   "lon": 101.6869,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Search for missing plane MH370 starts again after 12 years",
-    "high": "Renewed MH370 search reignites hope — and unanswered questions"
-   },
-   "teaser": {
-    "low": "A company is looking again for a plane that disappeared in 2014.",
-    "high": "Twelve years on, families still have no wreckage, no explanation, and no closure."
-   },
-   "why": "Whether governments and airlines owe families answers — and how much money is too much to spend searching for a plane that may never be found.",
-   "exam": "At what point, if ever, should authorities call off a search and redirect public resources elsewhere?",
-   "hook": {
-    "low": "Would you keep searching, or give up after 12 years?",
-    "high": "When does spending public money on a search become impossible to justify?"
-   },
-   "text": {
-    "a2": "In March 2014, a Malaysia Airlines plane called MH370 disappeared. It was flying from Kuala Lumpur to Beijing with 239 people on board. Nobody found the plane, and no one knows what happened.\n\nNow, twelve years later, a new search has started. A company called Ocean Infinity is looking in the southern Indian Ocean. The search covers a large area of sea. The families of the passengers hope the search will finally give them some answers.",
-    "b1": "Malaysia Airlines flight MH370 vanished in March 2014, less than an hour after leaving Kuala Lumpur. It was carrying 227 passengers and 12 crew on their way to Beijing. Two-thirds of the passengers were Chinese, and the rest came from many other countries. No one has ever found the plane.\n\nA new search began on Sunday, 7 December 2026 — twelve years after the disappearance. The Malaysian government has a deal with a company called Ocean Infinity. The company will only receive its £53 million fee if it actually finds the wreckage. Families of the missing passengers say they are still waiting for answers and hope this search will finally bring them some.",
-    "b2": "Malaysia Airlines flight MH370 disappeared on 8 March 2014, less than an hour after taking off from Kuala Lumpur. The Boeing 777 was carrying 239 people to Beijing when it vanished from radar. Satellite data later showed the plane had continued flying for several hours toward the southern Indian Ocean, but no wreckage was ever recovered.\n\nA new search began in December 2026, more than twelve years on. The Malaysian government has extended its contract with Ocean Infinity, a private search company, for a further two years. The deal covers roughly 6,000 square miles of ocean and pays the company £53 million — but only if it locates the wreckage. Previous searches by the same company found nothing. Families of those on board published an open letter earlier this year criticising the lack of information during past searches, and said they remain hopeful that this effort will finally bring them closer to the truth.",
-    "c1": "On 8 March 2014, Malaysia Airlines flight MH370 took off from Kuala Lumpur bound for Beijing, carrying 227 passengers and 12 crew. Less than an hour later it vanished from radar. Satellite data showed the aircraft had continued flying south for several more hours, most likely into the southern Indian Ocean, but no wreckage has ever been confirmed. It remains the most baffling disappearance in commercial aviation history.\n\nIn December 2026, a new search resumed under a renewed contract between the Malaysian government and Ocean Infinity, a private search company. The arrangement covers up to 6,000 square miles and ties the £53 million fee to success: the company is paid only if it finds the plane. Critics might question whether this model serves families well — a company with no financial incentive to report a negative result is not the same as an independent investigation. Families have already raised concerns about the lack of transparency during previous searches. For many, the absence of physical evidence has kept every theory alive — from pilot action to remote hijacking — and without wreckage, none can be properly ruled out. What they are owed, at the very least, is a credible and honest account of where the search has looked and what it has not found."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "vanish",
-      "pos": "verb",
-      "def": "to disappear suddenly and completely",
-      "ex": "The plane vanished from radar screens.",
-      "forms": [
-       "vanished",
-       "vanished"
-      ]
-     },
-     {
-      "w": "wreckage",
-      "pos": "noun",
-      "def": "the broken remains of something destroyed",
-      "ex": "Divers searched for wreckage on the seabed.",
-      "forms": [
-       "wreckage"
-      ]
-     },
-     {
-      "w": "passenger",
-      "pos": "noun",
-      "def": "a person travelling in a vehicle who is not driving it",
-      "ex": "There were over two hundred passengers on the flight.",
-      "forms": [
-       "passengers",
-       "passengers"
-      ]
-     },
-     {
-      "w": "crew",
-      "pos": "noun",
-      "def": "the people who work on a plane or ship",
-      "ex": "The crew prepared the cabin before take-off.",
-      "forms": [
-       "crew"
-      ]
-     },
-     {
-      "w": "search",
-      "pos": "noun/verb",
-      "def": "an attempt to find something or someone",
-      "ex": "Rescue teams continued the search through the night.",
-      "forms": [
-       "search",
-       "search"
-      ]
-     },
-     {
-      "w": "fee",
-      "pos": "noun",
-      "def": "money paid for a service",
-      "ex": "The lawyer charged a large fee for her work.",
-      "forms": [
-       "fee"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "contract",
-      "pos": "noun",
-      "def": "a formal written agreement between two parties",
-      "ex": "The government signed a two-year contract with the company.",
-      "forms": [
-       "contract",
-       "contract"
-      ]
-     },
-     {
-      "w": "transparent",
-      "pos": "adjective",
-      "def": "open and honest, not hiding information",
-      "ex": "The inquiry was not transparent enough for the families.",
-      "forms": [
-       "transparency"
-      ]
-     },
-     {
-      "w": "incentive",
-      "pos": "noun",
-      "def": "something that encourages a particular action",
-      "ex": "There was little incentive to report failure.",
-      "forms": [
-       "incentive"
-      ]
-     },
-     {
-      "w": "recover",
-      "pos": "verb",
-      "def": "to find and bring back something lost",
-      "ex": "No debris was ever recovered from the ocean.",
-      "forms": [
-       "recovered",
-       "recovered"
-      ]
-     },
-     {
-      "w": "aviation",
-      "pos": "noun",
-      "def": "the activity of flying or operating aircraft",
-      "ex": "It is the greatest mystery in commercial aviation history.",
-      "forms": [
-       "aviation"
-      ]
-     },
-     {
-      "w": "ruling out",
-      "pos": "verb phrase",
-      "def": "deciding that something is not possible",
-      "ex": "Without evidence, nothing can be ruled out.",
-      "forms": [
-       "ruled out"
-      ]
-     },
-     {
-      "w": "credible",
-      "pos": "adjective",
-      "def": "able to be believed or trusted",
-      "ex": "Families deserve a credible explanation of what happened.",
-      "forms": [
-       "credible"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What year did flight MH370 disappear, and where was it going?",
-     "Has your country ever had a news story that stayed in the news for many years without an answer? What was it?",
-     "Do you think the search is worth £53 million? Why or why not?"
-    ],
-    "high": [
-     "What does the payment arrangement with Ocean Infinity suggest about the Malaysian government's priorities — and its risks?",
-     "Have you ever had to wait a long time for an answer to something important? How did that uncertainty feel?",
-     "Is it fair that the families still have no official explanation after twelve years, or is this simply the reality of searching a vast ocean?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Thesun",
-     "headline": "Last-ditch £53m search for missing MH370 flight RESUMES 12 years on from plane’s mysterious disappearance",
-     "url": "https://www.thesun.co.uk/news/41285149/search-resumes-for-missing-mh370-plane/",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Travel",
-    "p1": [
-     "Do you enjoy travelling by plane?",
-     "How do you usually feel just before a flight takes off?",
-     "Have you ever had a flight delayed or cancelled? What happened?"
-    ],
-    "p2": {
-     "task": "Describe a journey or trip that did not go as you had planned.",
-     "points": [
-      "What the journey was and where you were going",
-      "When it happened and what went wrong",
-      "Who you were with at the time"
-     ],
-     "explain": "and explain how you felt about the experience afterwards."
-    },
-    "p3": [
-     "Why do you think some people are afraid of flying even though it is statistically very safe?",
-     "How important is it for governments to investigate transport accidents thoroughly?",
-     "When a search for missing people becomes very expensive and finds nothing, should it be stopped? Why or why not?",
-     "To what extent do families of accident victims have a right to full information from governments and companies?"
-    ]
-   }
-  },
-  {
-   "id": "russian-attacks-ukraine",
-   "order": 2,
-   "place": "Kyiv, Ukraine",
-   "country": "Ukraine",
-   "region": "europe",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "topic": "world",
+   "place": "Washington, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "topic": "society",
    "mood": "serious",
    "dateText": "7 Dec",
    "title": {
-    "low": "Russia kills twelve people in attacks across Ukraine",
-    "high": "Russian strikes kill twelve as dam and cities targeted across Ukraine"
+    "low": "Trump warns he will cut Ukraine help if there is no budget deal",
+    "high": "Trump threatens Ukraine aid and troop withdrawal in budget standoff"
    },
    "teaser": {
-    "low": "Missiles and drones hit cities and a major dam on the Dnipro river.",
-    "high": "A wave of Russian missiles, drones and ballistic weapons killed twelve and struck a key hydroelectric dam."
+    "low": "Trump says he may pull US troops and money from Ukraine if Congress does not agree a new budget.",
+    "high": "Trump uses the threat of a government shutdown to pressure Democrats into passing federal spending legislation."
    },
-   "why": "Whether attacking a dam and a public square counts as a war crime, and what other countries should do about it.",
-   "exam": "To what extent should other countries be legally or morally obliged to supply weapons to a nation under sustained military attack?",
+   "why": "Whether a president should be able to use foreign aid and troop deployments as bargaining chips in domestic budget fights.",
+   "exam": "To what extent should a government's foreign commitments be tied to domestic political negotiations?",
    "hook": {
-    "low": "Should other countries send weapons to help Ukraine?",
-    "high": "When a country is attacked week after week, how far should its allies go to help?"
+    "low": "Should a country ever stop giving help to an ally because of a money argument at home?",
+    "high": "Is it ever justified for a government to use military alliances and foreign aid as leverage in domestic budget disputes?"
    },
    "text": {
-    "a2": "Russia attacked Ukraine on the night of 5 December 2026. At least 12 people were killed. Missiles and drones hit the cities of Kyiv, Zaporizhzhia, Kharkiv and other places. A dam on the Dnipro river was also hit.\n\nThe Kaniv dam gives electricity and drinking water to many people. Ukraine's prime minister said the strike was terrorism because the dam has no military purpose. Ukrainian air defences shot down all 25 cruise missiles and most of the 123 drones, but some ballistic missiles got through.",
-    "b1": "Russia attacked Ukraine on the night of 5 December 2026, killing at least 12 people. Missiles and drones hit Kyiv, Zaporizhzhia, Kharkiv and other places. In Zaporizhzhia, a drone struck a crowd of people gathered around a Christmas tree in a public square, injuring five people including two children.\n\nOne of the main targets was the Kaniv hydroelectric dam on the Dnipro river. Ukraine's prime minister said the attack was terrorism because the dam supplies ordinary people with water and electricity, not the military. President Zelenskyy said air defences destroyed all 25 cruise missiles and most of the 123 drones, but that ballistic missiles remained a serious problem because Ukraine does not have enough interceptor missiles to stop them.",
-    "b2": "Russia launched a large-scale attack on Ukraine overnight on 5 December 2026, killing at least 12 people across the country. The cities of Kyiv, Zaporizhzhia and Kharkiv were among the targets. In Zaporizhzhia, a drone struck a group of people who had gathered around a Christmas tree in a public square, injuring five, two of them children. Overnight strikes on apartment buildings in the same city injured 24 more people, including four children.\n\nOne of the stated targets was the Kaniv hydroelectric dam on the Dnipro river, which also serves as the only road crossing in the area. Ukraine's prime minister called the strike terrorism, saying the dam provides civilians with basic necessities and has no military use. President Zelenskyy reported that air defences shot down all 25 cruise missiles and most of the 123 drones, but that ballistic missiles remained a critical weakness. He called on Ukraine's international partners to supply interceptor missiles for the Patriot air defence system, warning that without them, ballistic attacks on civilians could not be stopped.",
-    "c1": "Russia launched one of its heaviest recent attacks on Ukraine overnight on 5 December 2026, deploying 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles. At least 12 people were killed across Kyiv, Zaporizhzhia, Kharkiv and several smaller towns and villages. The deliberate targeting of civilians was stark in Zaporizhzhia, where a drone struck a crowd gathered around a Christmas tree in a public square, injuring five people including two children. Residential apartment buildings were also hit, injuring a further 24 people overnight.\n\nThe attack on the Kaniv hydroelectric dam on the Dnipro river drew particular condemnation. Ukraine's prime minister argued that the facility serves no military purpose, supplying instead the basic water and power needs of ordinary people, and called it an act of terrorism. The EU has said such strikes could amount to war crimes. President Zelenskyy acknowledged that Ukrainian air defences performed well against cruise missiles and drones, destroying all of the former and most of the latter, but he was direct about a deepening vulnerability: Ukraine has no interceptor missiles capable of stopping ballistic weapons. His public appeal to partners for Patriot interceptors reflects a wider tension — Western support has been substantial but consistently falls short of what Ukrainian commanders say they need to protect civilian infrastructure from the full range of weapons Russia is now using."
+    "a2": "US President Donald Trump has warned that he will stop sending money and troops to Ukraine and other places if Congress does not pass a new budget. Congress has until Friday to agree. If it does not, the government will have to close many of its services.\n\nTrump's Republican Party and the Democrats are fighting over spending. The Democrats want to stop paying for a US war with Iran. Trump does not want this. He also wants to cut money for some immigrants.",
+    "b1": "President Trump has threatened to pull US troops out of Europe and Asia, and stop aid to Ukraine, if Democrats in Congress block a new federal budget. Congress must agree a budget by Friday or face a government shutdown, which would close many government services and stop pay for federal workers.\n\nDemocrats want to use the budget talks to cut funding for a US military operation against Iran. Some Republican senators have also said they are open to this. However, neither side wants to be blamed for a shutdown, which polls show is very unpopular with the public. Trump has used shutdowns before to try to force through his priorities, and the longest in US history, lasting 43 days, happened in October 2025.",
+    "b2": "President Trump has threatened to withdraw US military forces from Europe and Asia and end aid to Ukraine if Democrats refuse to pass a new federal budget before Friday's deadline. Without a deal, the US government faces a shutdown — closing most public services and stopping pay for federal workers.\n\nDemocrats, who won a large majority in the 2026 midterm elections, want to cut funding for the US military campaign against Iran. Some Republican senators have also raised this possibility. Senator Tammy Duckworth, who co-sponsored an amendment to end Iran war funding, said the decision still rests with the current Republican majority.\n\nTrump has used government shutdowns repeatedly since returning to office in January 2025. The longest lasted 43 days and centred on healthcare spending. Two further shutdowns followed in early 2026, triggered by disputes over immigration enforcement after agents shot and killed two US citizens. It is also unclear whether Trump has the legal authority to withhold Ukraine aid without Congressional approval, since only Congress can formally authorise federal spending.",
+    "c1": "President Trump threatened to cut military support for Ukraine and withdraw US forces from Europe and Asia if Democrats block a new federal budget before this Friday's deadline. A failure to agree would trigger a government shutdown, halting most public services and leaving many federal employees unpaid.\n\nThe threat arrives at a complicated political moment. Democrats, who won a historic majority in the 2026 midterms, have made ending US military involvement in Iran a central priority for the incoming Congress. Some Republicans in the Senate have expressed openness to an amendment cutting Iran war funding. Yet both sides are reluctant to own a shutdown: polling consistently shows the public holds it against whoever appears to cause one. Senator Tammy Duckworth, a co-sponsor of the Iran amendment, was careful to stress that the Republican majority still controls the outcome.\n\nTrump's willingness to hold Ukraine aid hostage reflects a pattern. Since returning to office in 2025, he has reframed aid to Kyiv as a loan tied to mineral rights, briefly suspended it after a public dispute with President Zelenskyy, and signalled a desire for a rapid end to the Russia-Ukraine war. Critics argue that threatening to pull back from NATO and Asia would weaken deterrence against Russia and China precisely when it matters most. Whether Trump can legally act on these threats without Congress is itself contested, since the Constitution gives the legislature sole authority over federal spending."
    },
    "words": {
     "low": [
      {
-      "w": "attack",
+      "w": "budget",
       "pos": "noun",
-      "def": "a violent act against a place or people",
-      "ex": "The attack on the city happened at night.",
+      "def": "a plan for how money will be spent",
+      "ex": "The government needs to agree a budget before Friday.",
       "forms": [
-       "attack",
-       "attacks"
+       "budget"
       ]
      },
      {
-      "w": "missile",
+      "w": "shutdown",
       "pos": "noun",
-      "def": "a weapon that flies through the air and explodes",
-      "ex": "The missile destroyed part of the building.",
+      "def": "a time when the government stops most of its work because there is no money",
+      "ex": "A shutdown would close many offices.",
       "forms": [
-       "missiles"
+       "shutdown"
       ]
      },
      {
-      "w": "dam",
+      "w": "aid",
       "pos": "noun",
-      "def": "a large wall built across a river to hold back water",
-      "ex": "The dam provides electricity for the whole region.",
+      "def": "money or help given to another country",
+      "ex": "Trump threatened to stop aid to Ukraine.",
       "forms": [
-       "dam"
+       "aid"
       ]
      },
      {
-      "w": "drone",
+      "w": "troops",
       "pos": "noun",
-      "def": "an aircraft with no pilot, controlled from the ground",
-      "ex": "A drone was used to film the damage.",
+      "def": "soldiers",
+      "ex": "He said he might move troops out of Europe.",
       "forms": [
-       "drones",
-       "drone"
-      ]
-     },
-     {
-      "w": "defence",
-      "pos": "noun",
-      "def": "things done to protect a place from attack",
-      "ex": "The city's air defence shot down the missiles.",
-      "forms": [
-       "defences"
-      ]
-     },
-     {
-      "w": "target",
-      "pos": "noun",
-      "def": "a person or place that someone is trying to hit or affect",
-      "ex": "The power station was the main target.",
-      "forms": [
-       "target",
-       "targets"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "hydroelectric",
-      "pos": "adjective",
-      "def": "using the power of flowing water to make electricity",
-      "ex": "The hydroelectric dam supplies power to thousands of homes.",
-      "forms": [
-       "hydroelectric"
-      ]
-     },
-     {
-      "w": "ballistic",
-      "pos": "adjective",
-      "def": "describing a missile that travels in a high arc and falls fast",
-      "ex": "Ballistic missiles are very difficult to intercept.",
-      "forms": [
-       "ballistic"
-      ]
-     },
-     {
-      "w": "interceptor",
-      "pos": "noun",
-      "def": "a missile or aircraft designed to destroy an incoming weapon",
-      "ex": "Ukraine asked its allies for more interceptors.",
-      "forms": [
-       "interceptor",
-       "interceptors"
-      ]
-     },
-     {
-      "w": "infrastructure",
-      "pos": "noun",
-      "def": "the basic systems a society needs, such as water, power and roads",
-      "ex": "The strikes caused serious damage to civilian infrastructure.",
-      "forms": [
-       "infrastructure"
-      ]
-     },
-     {
-      "w": "condemnation",
-      "pos": "noun",
-      "def": "a strong public statement that something is wrong",
-      "ex": "The attack on the dam drew international condemnation.",
-      "forms": [
-       "condemnation"
-      ]
-     },
-     {
-      "w": "deploy",
-      "pos": "verb",
-      "def": "to send weapons, troops or equipment into action",
-      "ex": "Russia deployed drones and missiles in the attack.",
-      "forms": [
-       "deploying",
-       "deployed"
-      ]
-     },
-     {
-      "w": "vulnerability",
-      "pos": "noun",
-      "def": "a weakness that makes someone or something easy to harm",
-      "ex": "The lack of interceptors is Ukraine's most serious vulnerability.",
-      "forms": [
-       "vulnerability"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "How many people were killed in the Russian attacks on 5 December 2026?",
-     "Do you hear about events like this on the news where you live? How do people there feel about the war in Ukraine?",
-     "Do you think attacking a dam that supplies water and electricity to ordinary people is terrorism? Why or why not?"
-    ],
-    "high": [
-     "What does Zelenskyy's public appeal for Patriot interceptors tell us about the limits of Western support for Ukraine?",
-     "Has the war in Ukraine changed how people in your country talk about national security or military alliances?",
-     "Is there a point at which a country's allies become morally responsible for civilian deaths if they withhold weapons that could prevent them?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "headline": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
-     "url": "https://www.thehindu.com/news/international/twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted/article71781750.ece",
-     "date": "2026-12-07"
-    },
-    {
-     "outlet": "Euronews",
-     "headline": "Five killed and 40 injured in Russian strikes on southeastern Ukraine",
-     "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Do you follow the news regularly? How do you get your news?",
-     "Have you ever seen or experienced something that felt deeply unfair? Can you tell me a little about it?",
-     "How do people in your country generally feel about conflict in other parts of the world?"
-    ],
-    "p2": {
-     "task": "Describe a time when you felt strongly that something happening in the world was wrong.",
-     "points": [
-      "What the situation was",
-      "When you first became aware of it",
-      "Who you talked to about it"
-     ],
-     "explain": "and explain what emotions it brought up for you and why."
-    },
-    "p3": [
-     "How do ordinary people's lives change when their country is involved in a conflict?",
-     "What do you think other countries can realistically do when civilians are being harmed in a war they are not part of?",
-     "Some people say the international community never acts quickly enough in a crisis. Do you agree?",
-     "Is it ever possible to hold governments truly accountable for actions taken during wartime? Why or why not?"
-    ]
-   }
-  },
-  {
-   "id": "israeli-pm-race",
-   "order": 3,
-   "place": "Jerusalem, Israel",
-   "country": "Israel",
-   "region": "mideast",
-   "lat": 31.7683,
-   "lon": 35.2137,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "A new leader for Israel",
-    "high": "Eisenkot secures coalition to end Netanyahu era"
-   },
-   "teaser": {
-    "low": "A former general is about to become Israel's new prime minister.",
-    "high": "Gadi Eisenkot has the numbers — but governing a fractured Israel will be far harder than counting them."
-   },
-   "why": "Whether a change of leader can genuinely change a country's direction, or whether the problems run too deep for one person to fix.",
-   "exam": "To what extent can a new political leader repair a country's damaged international relationships, and what concrete steps are most likely to be effective?",
-   "hook": {
-    "low": "Can one new leader really change how a whole country is seen?",
-    "high": "When a country has a damaged reputation abroad, how much can a single change of leadership realistically achieve?"
-   },
-   "text": {
-    "a2": "Gadi Eisenkot is about to become Israel's new prime minister. He is a former military chief and leads a party called Yashar. He managed to get enough support from other parties to form a government, replacing Benjamin Netanyahu, who had been in power for a long time. Eisenkot called the president just before a midnight deadline to say he had done it.\n\nHis new government includes politicians from the centre, the right, and the left. Two Arab-led parties will also support it from outside. Eisenkot says he wants to reduce violence by settlers in the West Bank and allow more aid into Gaza.",
-    "b1": "Gadi Eisenkot, leader of the Yashar party, is set to become Israel's 15th prime minister after securing enough support to form a coalition government. He called the president just before a midnight deadline to confirm it. His party won only 21 of the 120 seats in parliament in October's election, but he assembled a broad bloc of centre and right-wing parties, with one left-wing party, to push Netanyahu out of power. Two Arab-led parties are supporting the government from outside the coalition.\n\nEisenkot, 66, is a former military chief who entered politics in 2022. He resigned from Netanyahu's war cabinet in 2024, saying political considerations had entered decisions that should have been military ones. He has since accused Netanyahu of prolonging the war in Gaza to stay in power. He says he will crack down on settler violence in the West Bank, increase humanitarian aid to Gaza, and take a less aggressive approach to Iran than his predecessor.",
-    "b2": "Gadi Eisenkot is on the verge of becoming Israel's 15th prime minister after assembling a coalition of centre and right-wing parties, with the external support of two Arab-led parliamentary groups. His party, Yashar, holds only 21 of the 120 seats in the Knesset, but he managed to block Netanyahu's camp from forming a government and then put together a workable majority. He announced his success to the president just before a midnight deadline, posting simply on X: \"I did it.\"\n\nEisenkot, 66, is a former Israeli military chief who entered politics in 2022. He joined Netanyahu's war cabinet after the Hamas attack of October 2023, but resigned in mid-2024, accusing the cabinet of letting political considerations drive military decisions. He later charged Netanyahu with prolonging the Gaza war as a tool for staying in power. During the war, Eisenkot lost his son and two nephews, all killed fighting in Gaza. His incoming government faces serious challenges: he must hold together a fragile coalition, repair a badly damaged relationship with the United States, and deal with deep divisions over Gaza, the West Bank and Iran — all while analysts warn that a change of leader alone is unlikely to reverse years of declining international support for Israel.",
-    "c1": "Gadi Eisenkot secured enough support to form a coalition government just before a midnight deadline, ending Benjamin Netanyahu's long hold on power. His party, Yashar, holds only 21 of the 120 Knesset seats, but he constructed a bloc of centre and right-wing parties, supplemented by the external backing of two Arab-led groups, to deny Netanyahu a majority and then build one of his own. It is a remarkable result for a politician who first entered the Knesset only in 2022, though his authority as a former military chief lent him credibility that purely civilian rivals lacked.\n\nThe scale of what faces him, however, is sobering. US public opinion has shifted sharply against Israel after the wars in Gaza, Lebanon and Iran, and Donald Trump has signalled an end to military aid by the close of the year. Analysts note that Eisenkot's greatest asset, for now, is simply not being Netanyahu — but that negative credential will not, on its own, rebuild the bipartisan American support Israel relied on for decades. He will need to make immediate and visible changes: curbing settler violence in the West Bank, increasing humanitarian access to Gaza, and re-engaging with the Palestinian Authority. At the same time, he has already made concessions to the ultra-Orthodox United Torah Judaism party that contradict earlier campaign promises, illustrating the central tension of coalition government — the need to hold partners together often forces compromises that undermine the very reforms a leader promised to deliver."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "coalition",
-      "pos": "noun",
-      "def": "a group of different parties that agree to govern together",
-      "ex": "The smaller parties formed a coalition to win enough seats.",
-      "forms": [
-       "coalition"
+       "troops"
       ]
      },
      {
       "w": "deadline",
       "pos": "noun",
-      "def": "the last moment by which something must be done",
-      "ex": "He called the president just before the midnight deadline.",
+      "def": "the last day or time when something must be done",
+      "ex": "Congress has a deadline of Friday.",
       "forms": [
        "deadline"
       ]
      },
      {
-      "w": "parliament",
-      "pos": "noun",
-      "def": "the group of elected people who make a country's laws",
-      "ex": "His party won 21 of the 120 seats in parliament.",
-      "forms": [
-       "parliament"
-      ]
-     },
-     {
-      "w": "settler",
-      "pos": "noun",
-      "def": "a person who moves to live in a territory that is disputed or occupied",
-      "ex": "The government promised to stop violence by settlers.",
-      "forms": [
-       "settlers",
-       "settler"
-      ]
-     },
-     {
-      "w": "predecessor",
-      "pos": "noun",
-      "def": "the person who held a job or position before the current one",
-      "ex": "He took a less aggressive approach than his predecessor.",
-      "forms": [
-       "predecessor"
-      ]
-     },
-     {
-      "w": "resign",
+      "w": "threaten",
       "pos": "verb",
-      "def": "to leave a job or position by choice",
-      "ex": "He resigned from the war cabinet in 2024.",
+      "def": "to say you will do something bad if someone does not do what you want",
+      "ex": "Trump threatened to cut support for Ukraine.",
       "forms": [
-       "resigned"
+       "threatened"
       ]
      }
     ],
     "high": [
      {
-      "w": "coalition",
+      "w": "leverage",
       "pos": "noun",
-      "def": "a government formed by parties that agree to work together",
-      "ex": "Holding the coalition together required painful compromises.",
+      "def": "power you use to make someone do what you want",
+      "ex": "Trump used the shutdown as leverage in budget talks.",
       "forms": [
-       "coalition"
+       "leverage"
       ]
      },
      {
-      "w": "bipartisan",
-      "pos": "adjective",
-      "def": "supported by both main political parties",
-      "ex": "The old bipartisan support for Israel has weakened significantly.",
-      "forms": [
-       "bipartisan"
-      ]
-     },
-     {
-      "w": "concession",
+      "w": "amendment",
       "pos": "noun",
-      "def": "something you agree to give up in order to reach a deal",
-      "ex": "He made concessions to religious parties that broke a campaign promise.",
+      "def": "a change or addition made to an official document or law",
+      "ex": "Senators proposed an amendment to cut Iran war funding.",
       "forms": [
-       "concessions"
+       "amendment"
       ]
      },
      {
-      "w": "degradation",
+      "w": "deterrent",
       "pos": "noun",
-      "def": "a gradual worsening or weakening of something",
-      "ex": "Analysts spoke of the degradation of Israel's image in the United States.",
+      "def": "something that stops people or countries from doing something dangerous",
+      "ex": "US troops in Europe act as a deterrent against Russia.",
       "forms": [
-       "degradation"
+       "deterrent"
       ]
      },
      {
-      "w": "asset",
-      "pos": "noun",
-      "def": "a quality or advantage that makes someone more effective",
-      "ex": "His military record was his strongest asset with voters.",
-      "forms": [
-       "asset"
-      ]
-     },
-     {
-      "w": "credential",
-      "pos": "noun",
-      "def": "a quality or achievement that makes someone suitable for a role",
-      "ex": "Not being Netanyahu was, for now, his main credential.",
-      "forms": [
-       "credential"
-      ]
-     },
-     {
-      "w": "fragile",
-      "pos": "adjective",
-      "def": "easily broken or likely to collapse under pressure",
-      "ex": "Israeli coalition governments are typically fragile, lasting under two years.",
-      "forms": [
-       "fragile"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Who is Gadi Eisenkot, and how did he manage to become prime minister with such a small party?",
-     "Is it common in your country for small parties to join together to form a government?",
-     "Do you think a new leader can really change how other countries see Israel, or is the problem too big for one person?"
-    ],
-    "high": [
-     "What does the article suggest is Eisenkot's most important advantage as the new prime minister, and what does it imply about the limits of that advantage?",
-     "Has your country ever had a moment when a change of leadership significantly changed its relationships with other countries?",
-     "To what extent is a leader's international reputation shaped by their own actions, and to what extent is it shaped by what their predecessors did?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "NPR",
-     "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "The Guardian",
-     "headline": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
-     "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Are you interested in politics? Why or why not?",
-     "Have you ever voted in an election? How did it feel?",
-     "Do you think one person in a leadership role can really make a big difference to a country?"
-    ],
-    "p2": {
-     "task": "Describe a leader or person in authority who impressed you.",
-     "points": [
-      "Who this person was and what their role was",
-      "When you first heard about or met them",
-      "What they did that stood out to you"
-     ],
-     "explain": "and explain why you found their actions or qualities admirable."
-    },
-    "p3": [
-     "What qualities do most people look for in a political leader?",
-     "Why do some leaders stay in power for a very long time, even when they are unpopular?",
-     "How much can a single new leader really change the direction of a country that has deep political divisions?",
-     "Do you think personal experience of hardship or loss makes someone a better or worse leader? Why?"
-    ]
-   }
-  },
-  {
-   "id": "houthi-riyadh-tower",
-   "order": 4,
-   "place": "Riyadh, Saudi Arabia",
-   "country": "Saudi Arabia",
-   "region": "mideast",
-   "lat": 24.6877,
-   "lon": 46.7219,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Houthi drone hits famous Riyadh tower",
-    "high": "Houthi drone strikes Riyadh landmark in escalating exchange"
-   },
-   "teaser": {
-    "low": "A drone hit one of Riyadh's best-known buildings on Sunday.",
-    "high": "The attack on the Faisaliah Tower signals a sharper phase in the Saudi-Houthi conflict."
-   },
-   "why": "Both sides say the other attacked first — who is responsible for the cycle of strikes on civilian areas?",
-   "exam": "To what extent should international bodies be held responsible for enforcing ceasefires when they repeatedly break down?",
-   "hook": {
-    "low": "Should a country warn civilians before it attacks a city?",
-    "high": "When both sides in a conflict target civilian buildings, can either claim the moral high ground?"
-   },
-   "text": {
-    "a2": "A drone hit the Faisaliah Tower in Riyadh, Saudi Arabia, on Sunday. The tower is one of the most famous buildings in the city. Officials said there were no injuries, but there was some damage to the building.\n\nThe Houthis, a group that controls large parts of Yemen, said they did it. They said it was a response to Saudi threats against Sanaa, the Yemeni capital. Saudi Arabia and the Houthis have been attacking each other's cities for several months.",
-    "b1": "A Houthi drone struck the Faisaliah Tower in Riyadh on Sunday, causing limited damage to one of Saudi Arabia's most recognisable buildings. Saudi officials confirmed there were no injuries. A journalist saw the drone fly low over the city before it hit the east side of the tower, which has offices, a restaurant, and a hotel.\n\nThe Houthis said the strike was a direct response to Saudi threats against Sanaa. The day before, Saudi Arabia had warned civilians to leave a fuel facility in the Yemeni capital, suggesting an attack was coming. The two sides have been striking each other's cities since fighting resumed in the summer, breaking a ceasefire that had held since 2022.",
-    "b2": "A Houthi drone struck the Faisaliah Tower in Riyadh on Sunday, causing limited structural damage. Saudi civil defence confirmed the hit but said initial assessments showed no injuries. A Reuters journalist saw the drone approach at low altitude before striking the tower's east facade. The building, Riyadh's first skyscraper, completed in 2000, contains offices, a luxury shopping mall, a restaurant, and a hotel.\n\nThe attack followed a clear sequence. On Saturday, the Saudi-led coalition had warned civilians to evacuate a fuel station in Sanaa ahead of what it described as a military response to earlier Houthi attacks. The Houthis then threatened to strike the Faisaliah Tower and the headquarters of Aramco, Saudi Arabia's state oil company, if those strikes went ahead. Both sides carried out their threats. The Gulf Cooperation Council condemned the drone strike as terrorism. This was the third attack on Riyadh's financial district since November, and the conflict has now shattered a UN-brokered truce that had largely held since 2022.",
-    "c1": "On Sunday, a Houthi drone struck the Faisaliah Tower in Riyadh, Saudi Arabia's most prominent skyscraper, causing limited damage to the east facade. Saudi civil defence confirmed the strike and stated that no injuries had been recorded. The sequence of events leading up to the attack was unusually transparent: on Saturday, the Saudi-led coalition had publicly warned civilians to evacuate a fuel facility in Sanaa in advance of a military strike, framing it as a response to prior Houthi aggression. The Houthis answered with an explicit threat to target the Faisaliah Tower and Aramco's Riyadh headquarters. Both sides then followed through.\n\nWhat makes this episode significant is less the damage itself — which was minor — than what it reveals about the state of the conflict. Fighting resumed in July after the Houthis made substantial territorial gains along Yemen's Red Sea coast, and the group has since struck repeatedly at Riyadh's financial district. A previous attack on the Public Investment Fund Tower in November wounded eleven people. The renewed hostilities have demolished the UN-brokered truce of 2022, and each exchange now appears to function as a public justification for the next. The Gulf Cooperation Council called the strike an act of terrorism. The Houthis called it self-defence. With civilian infrastructure on both sides taking hits and no negotiation in sight, the gap between those two descriptions is where the real argument lies."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "drone",
-      "pos": "noun",
-      "def": "an aircraft with no pilot that is controlled remotely",
-      "ex": "The military used a drone to watch the border.",
-      "forms": [
-       "drone",
-       "drones"
-      ]
-     },
-     {
-      "w": "damage",
-      "pos": "noun",
-      "def": "harm done to something",
-      "ex": "The fire caused serious damage to the building.",
-      "forms": [
-       "damage"
-      ]
-     },
-     {
-      "w": "strike",
+      "w": "withhold",
       "pos": "verb",
-      "def": "to hit something, usually suddenly",
-      "ex": "The car struck the wall at high speed.",
+      "def": "to refuse to give something that is expected",
+      "ex": "The president threatened to withhold aid to Ukraine.",
       "forms": [
-       "struck",
-       "strike"
+       "withhold",
+       "withheld"
       ]
      },
      {
-      "w": "response",
-      "pos": "noun",
-      "def": "something done or said because of something else",
-      "ex": "His response to the question was very short.",
-      "forms": [
-       "response"
-      ]
-     },
-     {
-      "w": "evacuate",
+      "w": "furlough",
       "pos": "verb",
-      "def": "to leave a dangerous place, or to make others leave",
-      "ex": "Police told everyone to evacuate the area.",
+      "def": "to tell a worker to stay home without pay, usually temporarily",
+      "ex": "Federal employees would be furloughed during a shutdown.",
       "forms": [
-       "evacuate",
-       "evacuating"
+       "furloughed"
       ]
      },
      {
-      "w": "ceasefire",
+      "w": "standoff",
       "pos": "noun",
-      "def": "an agreement to stop fighting for a period of time",
-      "ex": "Both sides agreed to a ceasefire after weeks of fighting.",
+      "def": "a situation where neither side will give in",
+      "ex": "The budget standoff has happened several times since 2025.",
       "forms": [
-       "ceasefire"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "facade",
-      "pos": "noun",
-      "def": "the front or outer face of a building",
-      "ex": "The old facade was damaged during the earthquake.",
-      "forms": [
-       "facade"
+       "standoff"
       ]
      },
      {
       "w": "escalate",
       "pos": "verb",
-      "def": "to become more serious or intense by stages",
-      "ex": "Protests escalated after the government announced the new law.",
+      "def": "to become more serious or intense",
+      "ex": "Each shutdown has escalated tensions between the two parties.",
       "forms": [
-       "escalating",
        "escalated"
-      ]
-     },
-     {
-      "w": "truce",
-      "pos": "noun",
-      "def": "a temporary agreement to stop fighting",
-      "ex": "The two countries signed a truce but neither fully trusted it.",
-      "forms": [
-       "truce"
-      ]
-     },
-     {
-      "w": "sovereign",
-      "pos": "adjective",
-      "def": "having full independent power over a territory",
-      "ex": "The government argued that the action violated its sovereign rights.",
-      "forms": [
-       "sovereignty"
-      ]
-     },
-     {
-      "w": "infrastructure",
-      "pos": "noun",
-      "def": "the basic systems a country needs to function, such as roads, power, and water",
-      "ex": "Attacks on civilian infrastructure can affect millions of people.",
-      "forms": [
-       "infrastructure"
-      ]
-     },
-     {
-      "w": "intercept",
-      "pos": "verb",
-      "def": "to stop or catch something before it reaches its target",
-      "ex": "Air defences intercepted the missile before it reached the city.",
-      "forms": [
-       "intercepted"
-      ]
-     },
-     {
-      "w": "accountability",
-      "pos": "noun",
-      "def": "the fact of being responsible for decisions and their consequences",
-      "ex": "The report called for greater accountability from military commanders.",
-      "forms": [
-       "accountability"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "What building was hit, and was anyone hurt?",
-     "Have you ever been in a situation where you had to leave your home or a place quickly because of danger?",
-     "Do you think countries should warn civilians before they carry out an attack?"
+     "What will happen to US government services if Congress does not agree a budget by Friday?",
+     "Does your government ever have serious arguments about the national budget? What happens?",
+     "Do you think it is right to use help for another country as a bargaining chip in a money argument?"
     ],
     "high": [
-     "What does the fact that both sides announced their intentions in advance suggest about how this conflict is being fought?",
-     "Has your country ever been involved in a conflict where outside organisations tried to broker a ceasefire? What happened?",
-     "When a ceasefire collapses repeatedly, is there any point in trying to negotiate another one?"
+     "What does Trump's threat to withdraw troops from Europe suggest about how he sees US alliances?",
+     "Have you ever seen a government in your country use a budget deadline to push through a political goal?",
+     "How far should a legislature be able to limit a president's or prime minister's military decisions?"
     ]
    },
    "sources": [
     {
      "outlet": "Al Jazeera",
-     "headline": "Houthi drone strikes iconic Riyadh tower",
-     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "The National",
-     "headline": "Office tower in Riyadh is struck by drone in new Houthi attack",
-     "url": "https://www.thenationalnews.com/news/gulf/2026/12/06/office-tower-in-riyadh-is-struck-days-after-houthi-warning/",
-     "date": "2026-12-06"
+     "headline": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+     "date": "2026-12-07"
     }
    ],
    "ielts": {
     "topic": "Government and society",
     "p1": [
-     "Do you feel safe where you live? Why do you say that?",
-     "Have you ever been somewhere and felt that the situation around you was tense or dangerous?",
-     "How do people in your city or town usually react when something unexpected and serious happens nearby?"
+     "Do you follow the news about politics in your country?",
+     "Have you ever been affected by a government decision — for example, a change in tax, transport, or public services?",
+     "Do you think ordinary people have much influence over what their government does?"
     ],
     "p2": {
-     "task": "Describe a time when you or someone you know felt unsafe in a public place.",
+     "task": "Describe a time when a decision made by someone in authority affected you or people around you",
      "points": [
-      "Where you were and what was happening around you",
-      "When this took place",
-      "Who else was there with you"
+      "What the decision was and who made it",
+      "When this happened and how you found out about it",
+      "Who was affected and in what way"
      ],
-     "explain": "and explain how you dealt with the situation and how it affected you afterwards."
+     "explain": "and explain how you felt about the way the decision was made"
     },
     "p3": [
-     "Why do you think attacks on cities and public spaces are becoming more common in some parts of the world?",
-     "When two sides in a conflict both blame the other for starting it, how can outside observers decide who is responsible?",
-     "What effect do repeated attacks on public places have on the daily lives and mental health of civilians?",
-     "Some argue that international rules about what is and is not allowed in warfare are not effective. Do you agree, and what could be done to strengthen them?"
+     "Do you think governments generally keep their promises to citizens? Why or why not?",
+     "Should leaders be allowed to use public money or services as a bargaining tool to get what they want politically?",
+     "How much should one country's government be responsible for helping people in another country?",
+     "Some people say that when a powerful country reduces its support for weaker allies, the whole world becomes less stable. How far do you agree?"
     ]
    }
   },
   {
-   "id": "friendly-fire-f16",
-   "order": 5,
-   "place": "Strait of Hormuz, Persian Gulf",
-   "country": "Persian Gulf",
-   "region": "mideast",
-   "lat": 26.5667,
-   "lon": 56.25,
-   "topic": "world",
+   "id": "notre-dame-windows",
+   "order": 2,
+   "place": "Paris, France",
+   "country": "France",
+   "region": "europe",
+   "lat": 48.853,
+   "lon": 2.3499,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Notre Dame gets new modern windows — and not everyone is happy",
+    "high": "Notre Dame's new stained glass divides opinion on restoration and power"
+   },
+   "teaser": {
+    "low": "Six bright new windows were put in the old cathedral, but some people say they do not belong there.",
+    "high": "Six contemporary windows unveiled at Notre Dame have reopened a bitter argument about who gets to decide what a historic monument should look like."
+   },
+   "why": "When a historic building is restored after damage, should it be returned exactly as it was, or is there room for something new?",
+   "exam": "To what extent should governments be able to influence the restoration of a country's cultural heritage?",
+   "hook": {
+    "low": "Should old buildings always be restored to look exactly the same?",
+    "high": "When a historic monument is restored after damage, who should decide whether modern additions are acceptable?"
+   },
+   "text": {
+    "a2": "Notre Dame Cathedral in Paris has six new stained-glass windows. They were designed by French painter Claire Tabouret and show bright colours — turquoise, yellow, pink and red. French President Emmanuel Macron visited the cathedral and said the windows looked impressive.\n\nThe windows were made as part of the repair work after the 2019 fire. But the windows they replaced were not damaged in the fire. Some heritage groups are angry about this. They want the windows changed back and have taken the matter to court, but so far they have not won.",
+    "b1": "Notre Dame Cathedral in Paris now has six new stained-glass windows. They were designed by French painter Claire Tabouret and show scenes connected to the Christian feast of Pentecost, using bright shades of turquoise, yellow, pink and red. Each window is seven metres high and four metres wide. President Macron visited the cathedral for the unveiling and said the windows looked impressive.\n\nThe windows replaced older ones that were not damaged in the 2019 fire. Heritage groups say this was wrong and have taken legal action to try to stop or reverse the change. So far, they have not succeeded. The government says the new windows can be removed in future if necessary. The whole project cost four million euros, paid for by the French state.",
+    "b2": "Notre Dame Cathedral in Paris has unveiled six new stained-glass windows, designed by contemporary French painter Claire Tabouret. The windows depict scenes from Pentecost in vivid shades of turquoise, yellow, pink and red, and each stands seven metres tall. President Macron visited the cathedral for the unveiling and praised the work warmly, calling it impressive.\n\nThe windows were installed as part of the broader restoration following the devastating 2019 fire, but crucially they replaced windows that the fire had not touched — originals from the 1864 restoration led by architect Eugène Viollet-le-Duc. Heritage groups argue this goes against international principles requiring that restoration preserve a building's exceptional character. They have filed legal challenges, including an emergency application to halt the work, which was rejected. The government insists the new windows respect a principle of reversibility — that is, they can be removed. Critics, including the Académie des Beaux-Arts, have called the decision arbitrary. The new windows cost four million euros, covered by the French state.",
+    "c1": "Notre Dame Cathedral has unveiled six new stained-glass windows designed by French painter Claire Tabouret, depicting scenes from Pentecost in striking shades of turquoise, yellow, pink and red. Each window stands seven metres tall, together covering around 120 square metres out of a total 2,500 square metres of glass in the building. President Macron, who attended the unveiling and praised the work enthusiastically, has made Notre Dame's reconstruction a centrepiece of his presidency — a point his critics have not missed.\n\nThe controversy is not simply aesthetic. The windows replaced originals from Viollet-le-Duc's nineteenth-century restoration, which were undamaged by the 2019 fire. Heritage groups argue this violates the Venice Charter, an international framework holding that restoration must \"retain an exceptional character.\" They have pursued multiple legal challenges, including an urgent application to halt the work; all have failed so far, though a fuller ruling is expected in 2027. The Élysée counters that the windows satisfy a principle of reversibility — they can be dismantled. Critics from the Académie des Beaux-Arts reject this, describing the decision as an exercise of arbitrary power. The four-million-euro cost, borne by the state rather than the private donations that funded the main reconstruction, has added another layer of objection. The dispute ultimately raises a question that goes beyond Notre Dame: who has the right to make permanent — or semi-permanent — decisions about the shared cultural inheritance of an entire country?"
+   },
+   "words": {
+    "low": [
+     {
+      "w": "cathedral",
+      "pos": "noun",
+      "def": "a large, important church",
+      "ex": "The old cathedral stands in the centre of the city.",
+      "forms": [
+       "cathedral"
+      ]
+     },
+     {
+      "w": "stained glass",
+      "pos": "noun",
+      "def": "coloured glass used to make pictures in windows",
+      "ex": "The stained glass let in a beautiful red and blue light.",
+      "forms": [
+       "stained-glass",
+       "stained glass"
+      ]
+     },
+     {
+      "w": "heritage",
+      "pos": "noun",
+      "def": "the buildings, traditions and history that a society keeps from the past",
+      "ex": "The town is proud of its heritage.",
+      "forms": [
+       "heritage"
+      ]
+     },
+     {
+      "w": "unveil",
+      "pos": "verb",
+      "def": "to show something new to the public for the first time",
+      "ex": "The mayor will unveil the new statue on Friday.",
+      "forms": [
+       "unveiled"
+      ]
+     },
+     {
+      "w": "restoration",
+      "pos": "noun",
+      "def": "the work done to return something old to its original condition",
+      "ex": "The restoration of the old bridge took two years.",
+      "forms": [
+       "restoration",
+       "restore"
+      ]
+     },
+     {
+      "w": "legal action",
+      "pos": "noun phrase",
+      "def": "the process of using the law to try to change or stop something",
+      "ex": "The group threatened legal action if the building was demolished.",
+      "forms": [
+       "legal action",
+       "legal challenges"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "reversibility",
+      "pos": "noun",
+      "def": "the quality of being able to be undone or removed",
+      "ex": "The architect insisted on reversibility so future generations could make different choices.",
+      "forms": [
+       "reversibility",
+       "reversible"
+      ]
+     },
+     {
+      "w": "arbitrary",
+      "pos": "adjective",
+      "def": "decided without clear rules or reasons, often by one person with power",
+      "ex": "The staff felt the new rules were arbitrary and unfair.",
+      "forms": [
+       "arbitrary"
+      ]
+     },
+     {
+      "w": "charter",
+      "pos": "noun",
+      "def": "a formal written statement of the rules or aims of an organisation or agreement",
+      "ex": "The charter set out how member countries should protect old buildings.",
+      "forms": [
+       "charter",
+       "Charter"
+      ]
+     },
+     {
+      "w": "aesthetic",
+      "pos": "adjective",
+      "def": "relating to beauty and the way things look",
+      "ex": "The two architects had very different aesthetic ideas about the new wing.",
+      "forms": [
+       "aesthetic"
+      ]
+     },
+     {
+      "w": "depict",
+      "pos": "verb",
+      "def": "to show or represent something in a picture or image",
+      "ex": "The mural depicts scenes from the city's industrial past.",
+      "forms": [
+       "depicting",
+       "depict"
+      ]
+     },
+     {
+      "w": "overhaul",
+      "pos": "noun",
+      "def": "a thorough programme of repair and improvement",
+      "ex": "The overhaul of the railway station took three years to complete.",
+      "forms": [
+       "overhaul"
+      ]
+     },
+     {
+      "w": "unveiling",
+      "pos": "noun",
+      "def": "a public event at which something new is shown for the first time",
+      "ex": "The unveiling attracted journalists from across Europe.",
+      "forms": [
+       "unveiling",
+       "unveiled"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why are some people angry about the new windows at Notre Dame?",
+     "In your country, do people argue about how old buildings should be restored?",
+     "Do you think it is acceptable to add modern elements to a very old building?"
+    ],
+    "high": [
+     "What does it tell us about Macron's intentions that he replaced windows which had not been damaged in the fire?",
+     "Have you ever visited a historic building where something felt out of place or surprisingly modern?",
+     "Is it ever right for a government leader to impose their personal taste on a national monument?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Notre Dame in Paris unveils controversial new stained-glass windows",
+     "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Notre-Dame unveils six new stained-glass windows, six and a half years after fire",
+     "url": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy visiting old or historic buildings?",
+     "Have you ever seen a piece of art — a painting, a sculpture, or a building — that you found really memorable?",
+     "Do you prefer traditional styles of art and design, or more modern ones?"
+    ],
+    "p2": {
+     "task": "Describe a historic or cultural place you have visited that made a strong impression on you",
+     "points": [
+      "What the place was and where it was",
+      "When you went there and who you were with",
+      "What you saw or did there"
+     ],
+     "explain": "and explain why the place stayed in your memory"
+    },
+    "p3": [
+     "Why do you think people care so strongly about preserving old buildings and monuments?",
+     "When a historic building is damaged or destroyed, do you think it is better to rebuild it exactly as it was, or to allow architects to add something new?",
+     "Who should have the final say over how a famous national building is restored — the government, heritage experts, or the general public?",
+     "Some argue that adding modern elements to ancient places helps keep culture alive and relevant, while others say it destroys something irreplaceable. Which view do you find more convincing, and why?"
+    ]
+   }
+  },
+  {
+   "id": "nyc-subway-killing",
+   "order": 3,
+   "place": "New York City, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.6501,
+   "lon": -74.0051,
+   "topic": "society",
    "mood": "serious",
    "dateText": "7 Dec",
    "title": {
-    "low": "US jet shot down by another US aircraft near Hormuz",
-    "high": "Pentagon confirms F-16 downed by friendly fire over Strait of Hormuz"
+    "low": "Chef killed on New York subway by three young people",
+    "high": "Murder charges filed after fatal subway beating of Chinese immigrant chef"
    },
    "teaser": {
-    "low": "An American pilot had to eject after his own side shot down his plane.",
-    "high": "A US F-16 was destroyed by another American aircraft in a chaotic, heavily contested airspace."
+    "low": "A 42-year-old chef was beaten to death on a New York subway platform by three teenagers.",
+    "high": "The killing of a Chinese immigrant chef on a Brooklyn subway platform has prompted protests, murder charges, and a debate about youth violence and anti-Asian hatred."
    },
-   "why": "Militaries make fatal mistakes in complex conflicts — and then argue about what to call them.",
-   "exam": "To what extent should military institutions be transparent with the public about operational errors during active conflicts?",
+   "why": "Whether young people who commit violent crimes should be tried as adults — and whether this was a hate crime — is something people strongly disagree about.",
+   "exam": "To what extent should the age of a criminal defendant affect the severity of their punishment?",
    "hook": {
-    "low": "Have you ever blamed the wrong person for something by mistake?",
-    "high": "When an institution makes a serious error, does it have a duty to be fully open about what happened?"
+    "low": "Should a 13-year-old go to jail for murder?",
+    "high": "At what age, if ever, should a young person face the same criminal penalties as an adult?"
    },
    "text": {
-    "a2": "A US F-16 fighter jet crashed near the Strait of Hormuz on a Friday. The US military says another American aircraft shot it down by mistake. The pilot ejected from the jet and a drone boat rescued him from the water. He was not seriously hurt.\n\nThe US military called this \"incorrect targeting.\" The older term is \"friendly fire,\" which means accidentally shooting your own forces. The US said there were many Iranian drone and missile threats in the area at the time. The incident happened during an ongoing conflict between the US and Iran.",
-    "b1": "A US F-16 fighter jet went down near the Strait of Hormuz after another American aircraft accidentally shot it. The pilot ejected safely and was picked up from the water by a drone boat. The US military said he was in good condition.\n\nThe US military confirmed the incident was caused by what it called \"incorrect targeting.\" A spokesman said the military would stop using the term \"friendly fire,\" saying there is nothing friendly about it. The area was described as a highly unstable operating environment, with Iran launching drones and missiles at ships and US forces nearby. The US and Iran had reached a preliminary ceasefire agreement earlier in the year, but it broke down within weeks, and fighting continued.",
-    "b2": "An American F-16 fighter jet was shot down near the Strait of Hormuz by another US aircraft in what the military described as \"incorrect targeting.\" The pilot ejected and was rescued from the water by a drone boat, and was reported to be in good condition. The US military stated that the incident took place in a highly unstable environment, with Iran firing drones and missiles at commercial ships and American forces in and around the strait.\n\nA Pentagon spokesman announced that the military would no longer use the term \"friendly fire,\" replacing it with \"incorrect targeting.\" He said the change came after consultation with President Trump and was intended to give a more precise description of what happens when forces accidentally engage their own side. Iran had already attributed the jet's loss to a missile from another US aircraft, claiming American guidance systems had malfunctioned. The conflict between the US and Iran began in late February and had already cost the US more than 80 aircraft over nine months of fighting.",
-    "c1": "An American F-16 was shot down near the Strait of Hormuz by a fellow US aircraft, the military confirmed, calling it a case of \"incorrect targeting.\" The pilot ejected and was rescued from the sea by a drone boat, emerging unharmed. The US military described the conditions as an extremely volatile operating environment, with Iran having launched repeated drone and missile attacks against commercial shipping and American forces in the strait. The incident came during a conflict that began in late February, when the US and Israel launched a joint strike against Iran. A preliminary ceasefire had been reached in June, but collapsed within weeks after attacks on shipping resumed and the US reinstated a naval blockade of Iranian ports.\n\nWhat made the episode notable beyond the operational error was the deliberate revision of language that followed. The Pentagon announced it was replacing \"friendly fire\" with \"incorrect targeting,\" with a spokesman arguing that the older phrase obscured the gravity of the mistake. Critics might read this as a semantic exercise designed to manage public perception rather than acknowledge error more plainly. Iran, for its part, claimed the incident reflected exhaustion and technical failure on the American side. With more than 80 US aircraft lost or damaged over nine months, the pressure on US forces operating in a congested and contested airspace is considerable, whatever terminology the Pentagon chooses to apply."
+    "a2": "Liang Jie Cai was a 42-year-old chef from China. He worked long hours at a restaurant in New York. On 25 November, he was going home by subway when three young people attacked him. They beat him badly on a train and then on the platform. He never recovered and died on 4 December.\n\nThe three attackers were 12, 15, and 17 years old. Police arrested all of them. The 17-year-old and the 13-year-old now face murder charges. Many people in New York were very angry. Thousands marched across the Brooklyn Bridge. Online, people raised more than five million dollars for his family.",
+    "b1": "Liang Jie Cai, a 42-year-old Chinese chef, was attacked on a Brooklyn subway platform on 25 November as he travelled home from work late at night. Three young people — aged 12, 15, and 17 — beat him severely on the train and then continued the attack on the platform. Video of the attack circulated widely on social media. Liang suffered serious brain injuries and died nine days later. His death was ruled a homicide.\n\nAll three attackers were arrested and charged. The 17-year-old and the younger boy, who turned 13 shortly after the attack, both face murder charges. Because of their ages, two of the cases are being heard in family court, where sentences are lighter than in the adult system. Thousands of people marched across the Brooklyn Bridge in protest. An online fundraiser for Liang's wife and son raised over five million dollars.",
+    "b2": "On the night of 25 November, Liang Jie Cai — a 42-year-old chef from China — was travelling home by subway in Brooklyn after an eleven-hour shift. Three young people, aged 12, 15, and 17 at the time, attacked him first on the train and then chased him onto the platform, where the assault continued. Video showed one of them stamping on his head as he lay still. Liang suffered severe brain injuries and died on 4 December after nine days on life support. The city's medical examiner ruled his death a homicide.\n\nTwo of the attackers now face murder charges: the 17-year-old, who could face life in prison, and the younger boy, who turned 13 days after the attack and whose charge was upgraded to second-degree murder. Because two of the defendants were under the legal age for adult court, their cases are being handled in family court, where maximum sentences are far shorter. The killing prompted large protests across the city, raised questions about anti-Asian violence, and drew comment from both China's government and the US president. A fundraiser for Liang's family surpassed five million dollars.",
+    "c1": "Liang Jie Cai arrived in the United States in 2022 and built a quiet life working eleven-hour days at a Cantonese restaurant in Brooklyn. On the night of 25 November he was on his way home when three young people — aged 12, 15, and 17 — attacked him on a subway train and pursued him onto the platform at Fort Hamilton Parkway, where the beating continued with particular brutality. Video that spread rapidly on social media showed one of the attackers jumping on his head as he lay motionless. Liang suffered catastrophic brain injuries and died nine days later. His mother and young son, both living in China, could not reach him before he died.\n\nThe case has exposed sharp tensions in several directions at once. Brooklyn District Attorney Eric Gonzalez upgraded charges against both male defendants to second-degree murder — the 17-year-old faces the possibility of life imprisonment — yet two of the three cases remain in family court because New York state law shields defendants who were under thirteen at the time of a felony from the adult justice system. Critics argue that the offences were too serious for the lighter sentences available in family court; others caution against treating children as adults regardless of the crime. Gonzalez has said the evidence does not yet support a hate-crime charge, a decision that has frustrated many in New York's Chinese-American community, where the attack has renewed longstanding fears about anti-Asian violence. A fundraiser for Liang's family drew more than eighty thousand donors and passed five million dollars, a figure that speaks to the depth of feeling his death has stirred."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "attack",
+      "pos": "verb",
+      "def": "to hurt someone physically on purpose",
+      "ex": "Three people attacked the man on the train.",
+      "forms": [
+       "attacked",
+       "attack"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "the area beside the tracks where people wait for a train",
+      "ex": "He was beaten on the subway platform.",
+      "forms": [
+       "platform"
+      ]
+     },
+     {
+      "w": "injuries",
+      "pos": "noun",
+      "def": "physical harm done to the body",
+      "ex": "He died because of his injuries.",
+      "forms": [
+       "injuries"
+      ]
+     },
+     {
+      "w": "recover",
+      "pos": "verb",
+      "def": "to get better after being ill or hurt",
+      "ex": "He never recovered from the beating.",
+      "forms": [
+       "recovered"
+      ]
+     },
+     {
+      "w": "charge",
+      "pos": "verb",
+      "def": "to officially accuse someone of a crime",
+      "ex": "Police charged the teenager with murder.",
+      "forms": [
+       "charged"
+      ]
+     },
+     {
+      "w": "fundraiser",
+      "pos": "noun",
+      "def": "an effort to collect money for someone who needs help",
+      "ex": "A fundraiser raised five million dollars for his family.",
+      "forms": [
+       "fundraiser"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "homicide",
+      "pos": "noun",
+      "def": "the killing of one person by another",
+      "ex": "The medical examiner ruled the death a homicide.",
+      "forms": [
+       "homicide",
+       "ruled a homicide"
+      ]
+     },
+     {
+      "w": "defendant",
+      "pos": "noun",
+      "def": "a person accused of a crime in court",
+      "ex": "The defendant faced a charge of murder.",
+      "forms": [
+       "defendant",
+       "defendants"
+      ]
+     },
+     {
+      "w": "indict",
+      "pos": "verb",
+      "def": "to formally charge someone with a serious crime after a jury decides there is enough evidence",
+      "ex": "A grand jury indicted the teenager for murder.",
+      "forms": [
+       "indicted"
+      ]
+     },
+     {
+      "w": "upgrade",
+      "pos": "verb",
+      "def": "to change something to a more serious level",
+      "ex": "The charge was upgraded from attempted murder to murder.",
+      "forms": [
+       "upgraded"
+      ]
+     },
+     {
+      "w": "accountability",
+      "pos": "noun",
+      "def": "the idea that people must accept responsibility for what they have done",
+      "ex": "The district attorney called for full accountability.",
+      "forms": [
+       "accountability"
+      ]
+     },
+     {
+      "w": "assault",
+      "pos": "noun",
+      "def": "a violent physical attack on someone",
+      "ex": "The assault was caught on video.",
+      "forms": [
+       "assault"
+      ]
+     },
+     {
+      "w": "circulate",
+      "pos": "verb",
+      "def": "to spread and be seen or shared widely",
+      "ex": "Video of the attack circulated on social media.",
+      "forms": [
+       "circulated"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where was Liang Jie Cai going when he was attacked?",
+     "Is public transport generally safe where you live?",
+     "Do you think raising five million dollars for a stranger's family shows that people are mostly good?"
+    ],
+    "high": [
+     "Why might two of the cases be handled in family court even though the charges include murder?",
+     "Have you ever changed your behaviour because you felt unsafe in a public place?",
+     "Is it fair that a person's age at the time of a crime can determine which court hears their case and what the maximum punishment can be?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "The Guardian",
+     "headline": "Two teens charged with murder over killing of chef in New York subway",
+     "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you feel safe using public transport in your city or town?",
+     "Have you ever witnessed something on public transport that made you feel uncomfortable or unsafe?",
+     "Do you think security on public transport in your country is good enough?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone you know felt unsafe in a public place",
+     "points": [
+      "What happened and where it took place",
+      "When it happened and who was involved",
+      "What you or the other person did in response"
+     ],
+     "explain": "and explain what you think could have been done to prevent the situation"
+    },
+    "p3": [
+     "Do you think crime on public transport is a serious problem in most cities? What causes it?",
+     "At what age do you think a young person should be held fully responsible for a serious crime they commit?",
+     "Some people say the law should treat young offenders differently from adults, focusing on rehabilitation rather than punishment. Do you agree?",
+     "When a violent crime is committed against a member of a minority group, it can be very difficult to prove it was motivated by hatred. How important is it for the justice system to try to do so, and what difference does it make to the outcome?"
+    ]
+   }
+  },
+  {
+   "id": "china-military-expo",
+   "order": 4,
+   "place": "Zhuhai, China",
+   "country": "China",
+   "region": "eastasia",
+   "lat": 22.271,
+   "lon": 113.5767,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "China shows its newest weapons and robots at a big air show",
+    "high": "China's Zhuhai Airshow signals a shifting military balance in Asia"
+   },
+   "teaser": {
+    "low": "China displayed fighter jets, drones, and robot soldiers at its largest air show.",
+    "high": "With US officers in the crowd, China's biggest arms showcase laid bare the rivalry reshaping Asian security."
+   },
+   "why": "Whether military expos like this reduce tension through openness or increase it by advertising firepower.",
+   "exam": "To what extent do large-scale military demonstrations serve diplomatic purposes rather than purely strategic ones?",
+   "hook": {
+    "low": "Would you feel safer knowing your country had the strongest military?",
+    "high": "Does displaying advanced weapons make a country safer, or does it simply provoke its rivals?"
+   },
+   "text": {
+    "a2": "China held its biggest air show in the southern city of Zhuhai. The country showed visitors fighter jets, drones, and robots that look like soldiers. More than 1,100 companies took part. Military officials from many countries attended, including officers from the United States Air Force.\n\nChina's air force commander said the country's military had greatly improved over the last ten years. China's state media said the show was a sign of a peaceful country. However, one analyst said the real goal of the show was to sell weapons to other countries.",
+    "b1": "China held its largest air show in Zhuhai, a city in the south of the country. Stealth fighter jets, combat drones, and humanoid robot soldiers were among the weapons on display. The event takes place every two years and attracts military representatives from around the world. This time, several US Air Force officers, including a senior general, were seen in the crowd.\n\nThe show took place against a background of growing tension between China and the United States. China's air force commander said his country had entered a \"new era\" of military strength. A Taiwanese analyst described the expo as a form of defence diplomacy — a way of using military assets to advance foreign policy goals. On the commercial side, China's state aircraft manufacturer secured orders for more than 200 planes.",
+    "b2": "China's biennial Zhuhai Airshow drew military delegations from dozens of countries, with stealth fighters, combat drones, and humanoid robot soldiers all on display. The presence of several US Air Force officers, led by a senior general who oversees foreign military sales worth close to $275 billion, was seen as a sign of cautious engagement between two rivals managing deep disagreements.\n\nChina's air force commander declared that his country had entered a new era of capability, with weapons systems able to protect its sovereignty and strategic interests. A Taiwanese analyst offered a sharper reading: the expo is primarily a vehicle for arms exports and defence diplomacy, using military hardware to pursue foreign policy objectives. Away from the military exhibits, China's state aircraft manufacturer signed deals for more than 200 commercial planes, underlining Beijing's drive to link military technology with broader industrial ambitions. State media, meanwhile, described China as a \"peace-loving major country\" — a framing that sat uneasily alongside reports that China had recently tested a weapon fired from an orbital satellite, a development that drew a sharp warning from a senior US admiral.",
+    "c1": "China's Zhuhai Airshow, held every two years in a coastal city near Macau, is both a military showcase and a diplomatic instrument, and the latest edition made both functions unusually visible. Stealth fighters, long-range combat drones, and humanoid robot soldiers drew the cameras, but the more telling detail was the presence of a US Air Force brigadier general — the Pentagon's director of regional affairs, responsible for billions of dollars in foreign military sales — mingling with delegations from Russia, Iran, Turkey, and a range of countries across Asia and Africa. His attendance was widely read as a carefully calibrated signal: the two powers remain deeply competitive, yet neither has abandoned the habit of showing up.\n\nThe strategic subtext was hard to ignore. China's air force commander framed a decade of rapid modernisation as a defensive achievement, proof of a country protecting its own sovereignty rather than threatening others. State media reinforced that line, running an editorial about the \"soaring aspirations of a peace-loving major country.\" But a Taiwanese analyst cut through the official messaging, arguing that arms exports are the expo's real purpose and that the whole event is a textbook case of defence diplomacy. The tension between those two readings — transparency as reassurance versus transparency as advertisement — sits at the heart of how China's military rise is interpreted abroad. It was sharpened further by a concurrent report that China had carried out its first test of a weapon fired from an orbiting satellite, a capability that one US admiral said represented a serious new challenge."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "display",
+      "pos": "verb",
+      "def": "to show something so people can look at it",
+      "ex": "The school put the students' work on display in the hall.",
+      "forms": [
+       "displayed",
+       "on display"
+      ]
+     },
+     {
+      "w": "drone",
+      "pos": "noun",
+      "def": "an aircraft with no pilot that is controlled from the ground",
+      "ex": "The army used drones to watch enemy movements.",
+      "forms": [
+       "drones"
+      ]
+     },
+     {
+      "w": "stealth",
+      "pos": "adjective",
+      "def": "designed to avoid being seen or detected",
+      "ex": "The stealth aircraft was hard to find on radar.",
+      "forms": [
+       "stealth"
+      ]
+     },
+     {
+      "w": "military",
+      "pos": "adjective",
+      "def": "relating to a country's armed forces",
+      "ex": "She had a long military career in the navy.",
+      "forms": [
+       "military"
+      ]
+     },
+     {
+      "w": "analyst",
+      "pos": "noun",
+      "def": "a person who studies a subject carefully and gives opinions about it",
+      "ex": "The analyst said the new trade deal would hurt farmers.",
+      "forms": [
+       "analyst"
+      ]
+     },
+     {
+      "w": "rivalry",
+      "pos": "noun",
+      "def": "a situation where two people or groups are competing with each other",
+      "ex": "There has been a long rivalry between the two cities.",
+      "forms": [
+       "rivalry"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "diplomacy",
+      "pos": "noun",
+      "def": "the work of managing relationships between countries",
+      "ex": "The two sides used quiet diplomacy to avoid open conflict.",
+      "forms": [
+       "defence diplomacy"
+      ]
+     },
+     {
+      "w": "calibrated",
+      "pos": "adjective",
+      "def": "carefully planned to produce a particular effect",
+      "ex": "His apology was calibrated to satisfy both sides.",
+      "forms": [
+       "carefully calibrated"
+      ]
+     },
+     {
+      "w": "modernisation",
+      "pos": "noun",
+      "def": "the process of making something more up to date",
+      "ex": "The army's modernisation programme took fifteen years.",
+      "forms": [
+       "rapid modernisation"
+      ]
+     },
+     {
+      "w": "sovereignty",
+      "pos": "noun",
+      "def": "a country's right to govern itself without outside interference",
+      "ex": "The treaty was seen as a threat to national sovereignty.",
+      "forms": [
+       "sovereignty"
+      ]
+     },
+     {
+      "w": "orbital",
+      "pos": "adjective",
+      "def": "relating to the path an object follows around a planet",
+      "ex": "The orbital test alarmed defence experts around the world.",
+      "forms": [
+       "orbital satellite"
+      ]
+     },
+     {
+      "w": "framing",
+      "pos": "noun",
+      "def": "the way a story or idea is presented to shape how people think about it",
+      "ex": "The government's framing of the crisis was widely criticised.",
+      "forms": [
+       "framing"
+      ]
+     },
+     {
+      "w": "prowess",
+      "pos": "noun",
+      "def": "great skill or ability, especially in a competitive field",
+      "ex": "The team's sporting prowess earned them international respect.",
+      "forms": [
+       "industrial prowess"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What kinds of weapons and technology did China show at the air show?",
+     "Does your country ever hold big military events that the public can see? What are they like?",
+     "Do you think countries should show off their weapons publicly, or does it create more fear and tension?"
+    ],
+    "high": [
+     "Why might the United States send a senior military officer to an event hosted by one of its main rivals?",
+     "Has your country ever used a large public event — a sporting contest, an expo, an air show — to send a political message? What was the effect?",
+     "Is it possible for a country to demonstrate military strength and also be genuinely committed to peace, or do the two ideas contradict each other?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "ABC News (Australia)",
+     "headline": "China shows off latest robots, jets and drones at expo",
+     "url": "https://www.abc.net.au/news/2026-12-08/airshow-china-humanoid-robot-soldier-jets-drones/107473338",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in international news and world affairs?",
+     "Have you ever attended a large public exhibition or trade show of any kind?",
+     "Do you think it is important for countries to cooperate with each other, even when they disagree on many things?"
+    ],
+    "p2": {
+     "task": "Describe a large public event or exhibition you have attended",
+     "points": [
+      "What kind of event it was and where it was held",
+      "When you went and who you went with",
+      "What you saw or experienced there"
+     ],
+     "explain": "and explain what impression the event left on you"
+    },
+    "p3": [
+     "Why do you think countries hold large military or technology exhibitions and invite other nations to attend?",
+     "Can openness between rival countries — sharing information about their military strength — help to reduce the risk of conflict, or does it make things more dangerous?",
+     "Some countries spend enormous amounts of money on their armed forces. Do you think this money could be better spent elsewhere?",
+     "As some countries grow more powerful militarily and economically, how do you think smaller or less powerful nations should respond to protect their own interests?"
+    ]
+   }
+  },
+  {
+   "id": "israel-confidence-vote",
+   "order": 5,
+   "place": "Jerusalem, Israel",
+   "country": "Israel",
+   "region": "mideast",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Israel will soon vote on a new government",
+    "high": "Israel's Knesset set to hold confidence vote on Eisenkot government"
+   },
+   "teaser": {
+    "low": "A new leader says he has built a government. Now parliament must say yes or no.",
+    "high": "Gadi Eisenkot has told the president he can form a government — but his coalition is fragile before the vote."
+   },
+   "why": "Whether a government that depends on Arab or ultra-Orthodox party support can hold together — and whether that is good for Israel.",
+   "exam": "To what extent should a government try to represent all groups in society, even when those groups strongly disagree with each other?",
+   "hook": {
+    "low": "Should a leader always try to include everyone, even people who disagree?",
+    "high": "How far should a new government go to include groups with very different values or demands?"
+   },
+   "text": {
+    "a2": "Gadi Eisenkot is trying to form a new government in Israel. He told the president he had enough support, and the parliament — called the Knesset — will now vote to accept or reject his government. The vote must happen by 14 December.\n\nEisenkot wants to end the current government and change the country's direction. He says most Israeli citizens want this change. The new government will need support from several different parties to get enough votes to win.",
+    "b1": "Gadi Eisenkot has told Israel's president that he has successfully put together a new government. The parliament, the Knesset, now has seven days to hold a confidence vote — a vote where lawmakers decide whether to accept the new government. The vote must take place no later than 14 December.\n\nEisenkot said the country needs to \"hit the emergency brake\" and change direction. However, forming the government is not straightforward. Some members of his own party oppose the idea of depending on Arab or ultra-Orthodox parties for support. They may resign their seats before the vote so that replacement candidates — who support the plan — take their places instead.",
+    "b2": "Gadi Eisenkot, leader of the Yashar party, has informed Israel's president that he has completed the process of forming a new government. Under Israeli law, once the Knesset speaker is notified, a seven-day window opens for parliament to hold a confidence vote. That vote must happen by 14 December at the latest.\n\nEisenkot has described the moment as one requiring urgent change, saying Israel must stop its current decline and shift national direction. Yet his coalition is under pressure from within. Some Yashar lawmakers object to relying on Arab or ultra-Orthodox parties for a majority. Rather than vote against the government and cause it to fail, those lawmakers may resign their Knesset seats before the vote. The next candidates on the party list would then take their seats, allowing the government to proceed. The coalition is still seeking a formal agreement with the ultra-Orthodox United Torah Judaism party before the swearing-in ceremony.",
+    "c1": "Gadi Eisenkot has formally notified Israel's president that he has completed the government formation process, triggering a statutory seven-day window in which the Knesset must hold a confidence vote — no later than 14 December. Eisenkot described the moment as a turning point, saying the country needed to reverse its current course in a direction he claimed most Israeli citizens already support.\n\nThe political situation, however, is more complicated than the announcement suggests. Eisenkot's bloc of 47 lawmakers does not on its own command a reliable majority. His proposed government would depend on outside support from Ra'am and, potentially, the Arab-majority Joint List — a arrangement that a section of his own party finds unacceptable. Rather than vote against the government and collapse it before it begins, those dissenting lawmakers are reportedly considering resigning their seats before the vote. Their places would pass to the next candidates on the party's electoral list, effectively replacing opponents with supporters without triggering a fresh election. Negotiations with the ultra-Orthodox United Torah Judaism party are also ongoing, and the swearing-in is unlikely before Thursday at the earliest. The confidence vote will reveal how solid Eisenkot's support truly is, and whether a government built on such a patchwork of compromises can function."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "government",
+      "pos": "noun",
+      "def": "the group of people who run a country",
+      "ex": "The new government will have its first meeting next week.",
+      "forms": [
+       "government"
+      ]
+     },
+     {
+      "w": "parliament",
+      "pos": "noun",
+      "def": "the group of people elected to make a country's laws",
+      "ex": "Parliament voted to approve the new law.",
+      "forms": [
+       "parliament"
+      ]
+     },
+     {
+      "w": "vote",
+      "pos": "noun/verb",
+      "def": "a formal choice made by raising hands or marking a paper",
+      "ex": "Everyone in the room had a chance to vote.",
+      "forms": [
+       "vote",
+       "voted"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "noun/verb",
+      "def": "help given to someone so they can succeed",
+      "ex": "The plan needed support from at least three parties.",
+      "forms": [
+       "support"
+      ]
+     },
+     {
+      "w": "resign",
+      "pos": "verb",
+      "def": "to officially leave a job or position",
+      "ex": "She decided to resign rather than agree to the new rules.",
+      "forms": [
+       "resign",
+       "resign"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a group of different parties that agree to work together",
+      "ex": "The coalition was difficult to hold together.",
+      "forms": [
+       "coalition"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "statutory",
+      "pos": "adjective",
+      "def": "required or set by law",
+      "ex": "There is a statutory time limit for making a complaint.",
+      "forms": [
+       "statutory"
+      ]
+     },
+     {
+      "w": "mandate",
+      "pos": "noun",
+      "def": "the authority given to a leader to act after being chosen",
+      "ex": "He received a mandate to form a government after the election.",
+      "forms": [
+       "mandate"
+      ]
+     },
+     {
+      "w": "dissenting",
+      "pos": "adjective",
+      "def": "disagreeing with an official decision or position",
+      "ex": "Dissenting voices within the party grew louder.",
+      "forms": [
+       "dissenting"
+      ]
+     },
+     {
+      "w": "bloc",
+      "pos": "noun",
+      "def": "a group of people or parties acting together for a shared purpose",
+      "ex": "The centre-left bloc won enough seats to govern.",
+      "forms": [
+       "bloc"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to fall apart",
+      "ex": "The ceasefire remained fragile after just two days.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "patchwork",
+      "pos": "noun/adjective",
+      "def": "something put together from many different parts that do not fit naturally",
+      "ex": "The agreement was a patchwork of compromises.",
+      "forms": [
+       "patchwork"
+      ]
+     },
+     {
+      "w": "swearing-in",
+      "pos": "noun",
+      "def": "a formal ceremony where a new official takes an oath of office",
+      "ex": "The swearing-in ceremony was held in the parliament building.",
+      "forms": [
+       "swearing-in"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What must happen in the Knesset before 14 December?",
+     "In your country, do people have to vote for a government in parliament, or does it work differently?",
+     "Do you think it is a good idea for a leader to include parties with very different views in one government? Why or why not?"
+    ],
+    "high": [
+     "Why might some Yashar lawmakers choose to resign their seats rather than simply vote against the government?",
+     "Have you ever seen a situation — in politics or elsewhere — where someone stepped aside to let a plan succeed? What do you think of that approach?",
+     "Is a government that depends on parties with very different values likely to be effective, or is it just delaying deeper problems?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Israel's Knesset to hold confidence vote on Gadi Eisenkot government within a week, says speaker",
+     "url": "https://www.hindustantimes.com/world-news/israels-knesset-to-hold-confidence-vote-on-gadi-eisenkot-government-within-a-week-says-speaker-101796657155947.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "How interested are you in the politics of your own country?",
+     "Have you ever voted in an election, or would you like to when you are old enough?",
+     "Do you think it is easy or difficult for political parties with very different views to work together in government?"
+    ],
+    "p2": {
+     "task": "Describe a time when a group of people with different opinions had to work together to reach a decision",
+     "points": [
+      "What the situation was and who the people involved were",
+      "When this happened and what the disagreement was about",
+      "How the group tried to find common ground"
+     ],
+     "explain": "and explain whether you think the outcome was fair or successful"
+    },
+    "p3": [
+     "What qualities do you think make someone a good political leader?",
+     "In countries where no single party wins enough votes to govern alone, coalition governments are common. What are the advantages and disadvantages of this system?",
+     "Some people argue that including minority groups in government makes a country more stable and fair. Others say it creates too much compromise and weak decision-making. What is your view?",
+     "How do deep social or cultural divisions within a country affect its ability to form a stable government, and what can be done to manage those divisions?"
+    ]
+   }
+  },
+  {
+   "id": "friendly-fire-hormuz",
+   "order": 6,
+   "place": "Strait of Hormuz, Iran",
+   "country": "Iran",
+   "region": "mideast",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "US jet shot down by another US plane near Iran",
+    "high": "US military confirms F-16 downed by friendly fire over Strait of Hormuz"
+   },
+   "teaser": {
+    "low": "An American pilot had to jump out of his jet after a mistake by his own side.",
+    "high": "The US military has admitted one of its own aircraft shot down an F-16 near one of the world's most important shipping lanes."
+   },
+   "why": "Whether the military changed its language to manage embarrassment or to be more accurate — and what the incident reveals about the risks of fighting in a contested, high-pressure environment.",
+   "exam": "To what extent do governments and armed forces use language to shape public perception of military failures?",
+   "hook": {
+    "low": "Have you ever made a big mistake at work that affected someone else?",
+    "high": "When an institution changes the words it uses to describe a failure, is that honest communication or simply damage control?"
+   },
+   "text": {
+    "a2": "A US fighter jet, an F-16, went down near the Strait of Hormuz on a Friday in December 2026. The US military later said that another American aircraft had targeted it by mistake. The pilot ejected safely and was rescued from the water by a drone boat. He was not seriously hurt.\n\nIran had already said the jet was hit by another US plane. Iranian officials then mocked the US, saying the incident showed American \"bravery.\" The US military also announced it would stop using the words \"friendly fire\" and would instead say \"incorrect targeting.\"",
+    "b1": "A US F-16 fighter jet went down near the Strait of Hormuz in December 2026 after being targeted by mistake by another American aircraft. The pilot ejected and was pulled from the water by a drone boat. US Central Command confirmed he was in good condition.\n\nIran's foreign ministry quickly mocked the US over the incident, with a spokesman saying it showed American \"bravery\" and refusing to claim any credit for it. The US military announced it would no longer use the term \"friendly fire,\" replacing it with \"incorrect targeting.\" A Pentagon spokesman said there is nothing friendly about such incidents, and that the new term was more accurate. The change came after a conversation with President Trump.",
+    "b2": "In December 2026, a US F-16 fighter jet went down near the Strait of Hormuz after being hit by what the US military called \"incorrect targeting\" — a mistake by another American aircraft. The pilot ejected and was rescued from the water by a drone boat. US Central Command said he was in good condition.\n\nIran's foreign ministry wasted no time in mocking the incident. A spokesman said the jet's downing reflected American \"bravery\" and that Iran had no intention of claiming credit for it. He also called on US forces to leave the region. Meanwhile, the Pentagon announced it would stop using the term \"friendly fire\" altogether, replacing it with \"incorrect targeting.\" A spokesman said the change came after talks with President Trump and was meant to give soldiers more accurate language. The incident took place during a wider conflict: the US and Iran had been at war since February 2026, and a ceasefire deal reached in June had already collapsed. A naval blockade of Iranian ports remained in place.",
+    "c1": "In December 2026, a US F-16 fighter jet was brought down near the Strait of Hormuz — not by Iranian fire, but by another American aircraft. US Central Command confirmed the pilot ejected safely and was recovered from the water by a drone boat. The military described the cause as \"incorrect targeting\" in what had been, until that point, referred to as a friendly fire incident.\n\nThe semantic shift was itself a story. The Pentagon announced it would retire the term \"friendly fire\" entirely, replacing it with \"incorrect targeting\" — a change made after consultation with President Trump. Officials argued the new phrase was more precise. Critics might argue it also carries less sting. Iran's foreign ministry exploited the moment with open mockery, with a spokesman attributing the jet's loss to American \"bravery\" and declining to claim any credit. He also renewed calls for US forces to withdraw from the region. The incident sits within a broader and deteriorating picture: a war that began in February 2026 when the US and Israel launched a joint strike on Iran, a ceasefire agreement that collapsed within weeks of being reached in June, and a US naval blockade that remains in force. More than 80 American aircraft have been lost or damaged across nine months of fighting. That the US shot down one of its own jets in what it describes as a \"highly dynamic operating environment\" raises serious questions about the conditions under which these operations are being conducted."
    },
    "words": {
     "low": [
      {
       "w": "eject",
       "pos": "verb",
-      "def": "to escape from an aircraft using a special seat that shoots you out",
-      "ex": "The pilot had to eject when the engine failed.",
+      "def": "to escape from an aircraft using a special seat that shoots the person out",
+      "ex": "The pilot had to eject when the engine caught fire.",
       "forms": [
-       "ejected",
-       "eject"
+       "ejected"
       ]
      },
      {
       "w": "rescue",
       "pos": "verb",
-      "def": "to save someone from danger",
-      "ex": "A boat went out to rescue the sailors.",
+      "def": "to save someone from a dangerous situation",
+      "ex": "A helicopter came to rescue the sailors.",
       "forms": [
-       "rescued",
-       "rescue"
+       "rescued"
       ]
      },
      {
       "w": "target",
       "pos": "verb",
-      "def": "to aim at or attack a specific person or thing",
-      "ex": "The aircraft accidentally targeted the wrong vehicle.",
+      "def": "to aim at or direct an attack towards something",
+      "ex": "The soldiers targeted the wrong vehicle by mistake.",
       "forms": [
        "targeted",
        "targeting"
       ]
      },
      {
-      "w": "incident",
-      "pos": "noun",
-      "def": "an event, especially one that is unusual or dangerous",
-      "ex": "The military investigated the incident near the coast.",
-      "forms": [
-       "incident"
-      ]
-     },
-     {
       "w": "blockade",
       "pos": "noun",
-      "def": "when a military force stops ships or people from entering or leaving a place",
-      "ex": "The navy put a blockade around the port.",
+      "def": "when a country or port is surrounded to stop goods or people getting in or out",
+      "ex": "The blockade stopped ships from reaching the port.",
       "forms": [
        "blockade",
        "naval blockade"
       ]
      },
      {
-      "w": "conflict",
-      "pos": "noun",
-      "def": "a war or serious armed fight between groups",
-      "ex": "The conflict had been going on for nine months.",
+      "w": "confirm",
+      "pos": "verb",
+      "def": "to say officially that something is true",
+      "ex": "The army confirmed the pilot was safe.",
       "forms": [
-       "conflict"
+       "confirmed"
+      ]
+     },
+     {
+      "w": "spokesman",
+      "pos": "noun",
+      "def": "a person whose job is to speak officially for a group or organisation",
+      "ex": "The spokesman read a statement to the press.",
+      "forms": [
+       "spokesman"
       ]
      }
     ],
     "high": [
      {
-      "w": "volatile",
-      "pos": "adjective",
-      "def": "likely to change suddenly and become dangerous",
-      "ex": "The situation in the strait remained volatile throughout the summer.",
-      "forms": [
-       "volatile",
-       "highly volatile"
-      ]
-     },
-     {
-      "w": "preliminary",
-      "pos": "adjective",
-      "def": "done or arranged before the main event or agreement",
-      "ex": "Both sides signed a preliminary agreement, but it quickly broke down.",
-      "forms": [
-       "preliminary"
-      ]
-     },
-     {
-      "w": "reinstated",
-      "pos": "verb",
-      "def": "brought back something that had been stopped",
-      "ex": "The government reinstated the blockade after attacks resumed.",
-      "forms": [
-       "reinstated",
-       "reinstate"
-      ]
-     },
-     {
-      "w": "congested",
-      "pos": "adjective",
-      "def": "too full of things moving in a limited space",
-      "ex": "The airspace above the strait was dangerously congested.",
-      "forms": [
-       "congested"
-      ]
-     },
-     {
       "w": "semantic",
       "pos": "adjective",
-      "def": "relating to the meaning of words, especially as used in argument or debate",
-      "ex": "The change from \"friendly fire\" to \"incorrect targeting\" struck many as a purely semantic move.",
+      "def": "relating to the meaning of words",
+      "ex": "The change was largely semantic — the action was the same, only the label was different.",
       "forms": [
        "semantic"
       ]
      },
      {
-      "w": "obscured",
-      "pos": "verb",
-      "def": "made something harder to see or understand clearly",
-      "ex": "The new term obscured the fact that American forces had shot down their own jet.",
+      "w": "terminology",
+      "pos": "noun",
+      "def": "the set of words used in a particular subject or field",
+      "ex": "Military terminology can obscure what actually happened.",
       "forms": [
-       "obscured",
-       "obscure"
+       "terminology"
       ]
      },
      {
-      "w": "terminology",
-      "pos": "noun",
-      "def": "the set of special words used in a particular subject or activity",
-      "ex": "The Pentagon updated its official terminology after the incident.",
+      "w": "preliminary",
+      "pos": "adjective",
+      "def": "coming before the main or final stage",
+      "ex": "They signed a preliminary agreement before the full deal was written.",
       "forms": [
-       "terminology"
+       "preliminary"
+      ]
+     },
+     {
+      "w": "blockade",
+      "pos": "noun",
+      "def": "an action that cuts off a place's access to supplies or movement",
+      "ex": "The naval blockade prevented fuel tankers from docking.",
+      "forms": [
+       "blockade",
+       "naval blockade"
+      ]
+     },
+     {
+      "w": "dynamic",
+      "pos": "adjective",
+      "def": "constantly changing and hard to predict",
+      "ex": "Pilots operate in a highly dynamic environment where decisions must be instant.",
+      "forms": [
+       "dynamic"
+      ]
+     },
+     {
+      "w": "exploit",
+      "pos": "verb",
+      "def": "to make use of a situation, often for your own advantage",
+      "ex": "The opposition exploited the government's mistake in every speech.",
+      "forms": [
+       "exploited"
+      ]
+     },
+     {
+      "w": "ceasefire",
+      "pos": "noun",
+      "def": "an agreement for both sides in a conflict to stop shooting",
+      "ex": "The ceasefire collapsed after just a few weeks.",
+      "forms": [
+       "ceasefire"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "What happened to the pilot after he ejected from the jet?",
-     "In your country, do people generally trust the military to tell the truth when something goes wrong?",
-     "Do you think it matters what word the military uses — \"friendly fire\" or \"incorrect targeting\"? Why?"
+     "What happened to the pilot of the F-16?",
+     "In your country, do people generally trust official military statements? Why or why not?",
+     "Do you think governments should always tell the public everything about military mistakes?"
     ],
     "high": [
-     "What does the decision to change the official language suggest about how the US military wants this incident to be understood?",
-     "Have you ever seen an organisation change the words it uses to describe a mistake rather than fully explain what happened?",
-     "Is it ever justified for a military to withhold or reframe information about an error during an active conflict?"
+     "Why do you think the US chose to change the term \"friendly fire\" to \"incorrect targeting\" at this particular moment?",
+     "Has your government ever changed the language it uses to describe a difficult or embarrassing event? What was the effect?",
+     "Is there a meaningful difference between changing language to be more accurate and changing it to soften the impact of bad news?"
     ]
    },
    "sources": [
@@ -1009,3580 +1196,528 @@ window.NEWS = {
      "date": "2026-12-07"
     },
     {
-     "outlet": "The National",
-     "headline": "Middle East latest: US says F-16 fighter jet hit by 'by friendly fire' in Strait of Hormuz",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/07/live-iran-war-f-16-fighter-jet-hormuz/",
+     "outlet": "Africanews",
+     "headline": "Iran mocks US after F-16 fighter jet Is downed by American friendly fire near Strait of Hormuz",
+     "url": "http://www.africanews.com/2026/12/07/iran-mocks-us-after-f-16-fighter-jet-is-downed-by-american-friendly-fire-near-strait-of-ho/",
      "date": "2026-12-07"
     }
    ],
    "ielts": {
-    "topic": "Science",
+    "topic": "Media and news",
     "p1": [
-     "Are you interested in technology, such as new machines or systems? Why or why not?",
-     "Have you ever made a mistake because of a misunderstanding or a moment of confusion? What happened?",
-     "Do you think machines and computers generally make our lives safer, or can they create new risks?"
+     "How do you usually get your news — from social media, television, newspapers, or somewhere else?",
+     "Do you think the news you read or watch always tells the full story, or do you sometimes feel something is left out?",
+     "Have you ever changed your opinion about something after reading or watching the news about it?"
     ],
     "p2": {
-     "task": "Describe a time when a mistake led to an unexpected or serious result.",
+     "task": "Describe a time when you found out that something you had been told was not entirely accurate or was misleading",
      "points": [
-      "What the mistake was and how it happened",
-      "When it occurred",
-      "Who was involved or affected"
+      "What you had originally been told or believed",
+      "When and how you discovered the truth",
+      "Who or what gave you the more accurate information"
      ],
-     "explain": "and explain what you or others learned from the experience."
+     "explain": "and explain how the experience changed the way you approach information"
     },
     "p3": [
-     "Why do you think organisations sometimes change the words they use to describe something, rather than changing what they actually do?",
-     "How important is it to be honest about mistakes, especially when powerful organisations like governments or militaries are involved?",
-     "As weapons and military technology become more automated, who should be held responsible when something goes wrong?",
-     "To what extent do you think the language we use to describe difficult events shapes the way the public thinks and feels about those events?"
+     "Why do you think governments and large organisations sometimes use careful or indirect language when reporting bad news?",
+     "Should the public always be told the full truth about military mistakes or failures, even if it could affect morale or national security?",
+     "How responsible are journalists for making sure they report military or government information accurately and without bias?",
+     "Some people argue that in times of conflict, governments need to control the flow of information to protect their citizens. Others say this is simply censorship. How do you think the right balance should be struck?"
     ]
    }
   },
   {
-   "id": "putin-ukraine-winter",
-   "order": 6,
-   "place": "Kyiv, Ukraine",
-   "country": "Ukraine",
-   "region": "europe",
-   "lat": 50.4501,
-   "lon": 30.5234,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "CIA chief says Russia will not stop fighting this winter",
-    "high": "CIA director warns Putin plans to outlast Ukraine through winter"
-   },
-   "teaser": {
-    "low": "America's top spy says Putin wants to see if Ukraine breaks before he talks peace.",
-    "high": "The CIA chief told an audience that Russia is in a strategic stalemate but Putin will not negotiate until spring at the earliest."
-   },
-   "why": "Whether sharing hard intelligence with an enemy leader helps or harms your own side.",
-   "exam": "To what extent should governments share sensitive intelligence assessments with rival nations in order to bring about peace negotiations?",
-   "hook": {
-    "low": "Would you ever tell an enemy the truth to stop a fight?",
-    "high": "Can giving an adversary an honest picture of their own failures ever be a smart diplomatic move?"
-   },
-   "text": {
-    "a2": "America's top intelligence official, John Ratcliffe, says Russia will not stop fighting Ukraine this winter. He spoke at a conference in California on 5 December 2026. He said Vladimir Putin wants to see if Ukraine falls apart before he agrees to talk peace. That will probably not happen before spring.\n\nRatcliffe visited Putin in Moscow earlier this year. He told Putin that Russia was not winning the war as well as Putin's own advisers had said. He said there is now a stalemate — neither side is winning. Ukraine's military is expected to hold its position through the winter months.",
-    "b1": "CIA director John Ratcliffe said on 5 December 2026 that Russia is unlikely to agree to any peace deal before spring. Speaking at a defence forum in California, he explained that Putin is waiting to see whether Ukraine collapses under the pressure of a heavy winter offensive before considering diplomatic talks.\n\nRatcliffe revealed that he had travelled to Moscow to meet Putin personally and correct the false picture Putin was receiving from his own advisers. He told the audience that Russia is suffering far more casualties than Ukraine, and that the war has reached a stalemate. He added that if Putin's promise — that Ukraine would fall this winter — fails to come true, even Putin may be forced to consider talking peace.",
-    "b2": "CIA director John Ratcliffe warned on 5 December 2026 that Vladimir Putin will almost certainly not consider a diplomatic end to the war in Ukraine until at least next spring. Speaking at the Reagan National Defence Forum in Simi Valley, California, Ratcliffe said Putin is holding out to see whether Ukraine breaks under a sustained winter assault before agreeing to any negotiations.\n\nRatcliffe disclosed that he had made a rare personal visit to Putin in Moscow, where he tried to correct overly optimistic assessments that Putin had been receiving from his own subordinates. He told the audience that Russia has suffered up to eight times more casualties than Ukraine, with around 700,000 Russians killed and 1.5 million wounded. Despite this, he described the conflict as a strategic stalemate. He suggested that if Ukraine survives the winter — as US intelligence expects it will — Putin may face enough internal pressure to bring him to the negotiating table.",
-    "c1": "CIA director John Ratcliffe used a public appearance at the Reagan National Defence Forum on 5 December 2026 to deliver a notably candid assessment of the war in Ukraine. His central point was stark: Putin has staked his personal credibility on breaking Ukraine this winter, and until that gamble fails, he has no incentive to negotiate. Ratcliffe does not expect any serious diplomatic opening before spring at the earliest.\n\nWhat made the speech unusual was Ratcliffe's account of his own covert diplomacy. He said he had travelled to Moscow to confront Putin directly with US intelligence data, arguing that the Russian president had been fed inflated reports of Russian success by his own advisers. Ratcliffe described a \"strategic stalemate\" in which Russia is absorbing casualties at roughly eight times the Ukrainian rate. His reasoning was that once Putin's winter offensive visibly fails — with Ukrainian long-range strikes reaching Moscow and St Petersburg — the domestic political cost of continuing the war may finally outweigh the cost of talking. This is a calculated bet: that honest pressure from an adversary can shift a leader's calculus where flattery from subordinates cannot. Whether sharing such intelligence openly, in a public forum, strengthens or undermines that pressure is a question Ratcliffe left unanswered."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "stalemate",
-      "pos": "noun",
-      "def": "a situation where neither side can win or move forward",
-      "ex": "The two teams played to a stalemate and neither scored.",
-      "forms": [
-       "stalemate"
-      ]
-     },
-     {
-      "w": "offensive",
-      "pos": "noun",
-      "def": "a large organised military attack",
-      "ex": "The army launched an offensive in the north of the country.",
-      "forms": [
-       "offensive",
-       "winter offensive"
-      ]
-     },
-     {
-      "w": "casualty",
-      "pos": "noun",
-      "def": "a person killed or seriously injured in a war or accident",
-      "ex": "The hospital treated hundreds of casualties after the battle.",
-      "forms": [
-       "casualties"
-      ]
-     },
-     {
-      "w": "intelligence",
-      "pos": "noun",
-      "def": "secret information collected about an enemy or rival country",
-      "ex": "The government used intelligence reports to plan its response.",
-      "forms": [
-       "intelligence"
-      ]
-     },
-     {
-      "w": "diplomatic",
-      "pos": "adjective",
-      "def": "relating to official talks between countries to solve problems",
-      "ex": "The two leaders met for diplomatic discussions in Paris.",
-      "forms": [
-       "diplomatic"
-      ]
-     },
-     {
-      "w": "negotiate",
-      "pos": "verb",
-      "def": "to have formal discussions in order to reach an agreement",
-      "ex": "The workers and the company agreed to negotiate a new contract.",
-      "forms": [
-       "negotiate",
-       "negotiating"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "stalemate",
-      "pos": "noun",
-      "def": "a deadlock in which neither side can gain an advantage",
-      "ex": "After months of fighting, the conflict had settled into a stalemate.",
-      "forms": [
-       "stalemate",
-       "strategic stalemate"
-      ]
-     },
-     {
-      "w": "subordinate",
-      "pos": "noun",
-      "def": "a person who works under someone else's authority",
-      "ex": "The general's subordinates gave him an overly positive report.",
-      "forms": [
-       "subordinates"
-      ]
-     },
-     {
-      "w": "assessment",
-      "pos": "noun",
-      "def": "a judgement or evaluation of a situation, based on available information",
-      "ex": "The CIA published its assessment of the threat level.",
-      "forms": [
-       "assessments",
-       "overly optimistic assessments"
-      ]
-     },
-     {
-      "w": "calculus",
-      "pos": "noun",
-      "def": "a careful weighing of costs and benefits when making a difficult decision",
-      "ex": "Sanctions are designed to shift the enemy's political calculus.",
-      "forms": [
-       "calculus"
-      ]
-     },
-     {
-      "w": "covert",
-      "pos": "adjective",
-      "def": "done in secret, especially by a government or intelligence agency",
-      "ex": "The spy agency ran a covert operation inside the country.",
-      "forms": [
-       "covert"
-      ]
-     },
-     {
-      "w": "incentive",
-      "pos": "noun",
-      "def": "a reason or motivation to do something",
-      "ex": "High prices give people an incentive to use less energy.",
-      "forms": [
-       "incentive"
-      ]
-     },
-     {
-      "w": "casualty",
-      "pos": "noun",
-      "def": "a person killed or wounded in a conflict",
-      "ex": "The official casualty figures were disputed by both sides.",
-      "forms": [
-       "casualties"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What did Ratcliffe tell Putin during his visit to Moscow?",
-     "Is there a war or serious conflict happening near where you live now, or where you grew up?",
-     "Do you think it is a good idea for enemy countries to meet and talk honestly, even during a war?"
-    ],
-    "high": [
-     "What does Ratcliffe suggest will force Putin toward negotiations, and why does he think Putin is not ready now?",
-     "Have you ever been in a situation where someone gave you an honest, unwelcome truth — and did it change how you acted?",
-     "Is it ever right for one country to publicly share intelligence about another country's military losses? What are the risks?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-     "url": "https://www.thehindu.com/news/international/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran/article71783033.ece",
-     "date": "2026-12-07"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Do you think it is important to know what is happening in other countries? Why?",
-     "Have you ever had to wait a long time for something important to be resolved? How did you cope?",
-     "Do people in your country generally trust the information their government gives them?"
-    ],
-    "p2": {
-     "task": "Describe a time when you had to be patient and wait for a difficult situation to improve.",
-     "points": [
-      "What the situation was and why it was difficult",
-      "When it happened and how long it lasted",
-      "Who supported you during that time"
-     ],
-     "explain": "and explain what helped you stay patient and what you felt when the situation finally changed."
-    },
-    "p3": [
-     "Why do you think some political leaders find it very hard to admit they are wrong or to change course?",
-     "How much should intelligence agencies share with the public about what they know? Are there risks in being too open?",
-     "When a conflict has gone on for years with no clear winner, what do you think makes negotiation possible in the end?",
-     "Some people argue that exhausting an opponent economically or militarily is just as valid a strategy as defeating them on the battlefield. What is your view?"
-    ]
-   }
-  },
-  {
-   "id": "hamas-commander-killed",
+   "id": "nvidia-huang-affair",
    "order": 7,
-   "place": "Gaza City, Palestine",
-   "country": "Palestine",
-   "region": "mideast",
-   "lat": 31.5017,
-   "lon": 34.4668,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Israel kills top Hamas military chief in Gaza",
-    "high": "Israeli strike kills fifth Hamas military wing commander since war began"
-   },
-   "teaser": {
-    "low": "An Israeli airstrike killed the head of Hamas's military wing early on Sunday morning.",
-    "high": "The killing of Nafiz Subaih — the fifth Hamas military chief since 2023 — deepens the contradiction at the heart of Gaza's ceasefire agreement."
-   },
-   "why": "Whether Israel is dismantling Hamas or making a ceasefire impossible is something reasonable people strongly disagree about.",
-   "exam": "To what extent can military action and diplomatic negotiation realistically happen at the same time?",
-   "hook": {
-    "low": "Can you trust a ceasefire if one side keeps attacking?",
-    "high": "When one party continues strikes during a ceasefire, is the agreement still meaningful?"
-   },
-   "text": {
-    "a2": "An Israeli airstrike hit an apartment building in Gaza City early on Sunday morning. It killed Nafiz Subaih, the leader of Hamas's military wing. Three other Hamas commanders and two children also died. Twelve more people were hurt.\n\nSubaih was the fifth Hamas military leader killed by Israel since the war started in 2023. Israel said he was helping Hamas rebuild its forces. Hamas called his death a \"grave tragedy.\" A ceasefire has been in place since October 2025, but Israeli strikes have continued. More than 1,700 Palestinians have been killed since the ceasefire began.",
-    "b1": "An Israeli airstrike struck a residential apartment in Gaza City before dawn on Sunday, killing Nafiz Subaih, the head of Hamas's military wing. Three other Hamas commanders and two children also died in the attack. Twelve people were wounded.\n\nSubaih was the fifth Hamas military chief to be killed by Israel since the war began in October 2023. Israel said he had been helping the group rebuild its military strength in violation of the ceasefire agreement. The ceasefire has been in force since October 2025, but Israel has continued to carry out strikes. The international envoy overseeing the peace plan said last week that ongoing strikes were slowing efforts to put the agreement into practice. More than 1,700 Palestinians have been killed since the ceasefire began.",
-    "b2": "Before dawn on Sunday, an Israeli airstrike hit a residential apartment in central Gaza City, killing Nafiz Subaih, the head of Hamas's military wing. Two children and two other Hamas commanders also died. Twelve people were wounded. Israel's prime minister and defence minister said they had ordered the strike, claiming Subaih had been involved in attacks on Israeli soldiers and civilians and had been directing Hamas's efforts to rebuild its military forces.\n\nSubaih was the fifth Hamas military commander to be killed by Israel since the war began in October 2023. His killing sharpens a core contradiction in the current ceasefire plan. The agreement, backed by the United States, calls for Hamas to disarm in stages alongside an Israeli military withdrawal from Gaza. Israel insists Hamas must disarm completely before anything else can proceed; Hamas says it is ready to disarm but accuses Israel of not meeting its own obligations. The international envoy overseeing the plan has warned publicly that continued Israeli strikes are undermining the whole process.",
-    "c1": "In the early hours of Sunday, an Israeli airstrike destroyed an apartment in central Gaza City, killing Nafiz Subaih — the head of Hamas's military wing — along with three other commanders and two children. Twelve others were wounded. Israel's prime minister and defence minister confirmed they had ordered the strike, stating that Subaih had directed attacks on Israelis and had been actively rebuilding Hamas's military capabilities, which they described as a violation of the ceasefire agreement that took effect in October 2025.\n\nSubaih was the fifth successive Hamas military chief to be killed by Israel since the war began in October 2023. Each of his predecessors — including Yahya Sinwar, widely regarded as the architect of the October 7 attack, and Mohammed Sinwar after him — was killed while holding the position. The pattern raises a question that the current peace process cannot easily absorb: Israel frames each strike as a response to continued military activity by Hamas; Hamas and international mediators frame the strikes as deliberate sabotage of a ceasefire. The U.S.-backed plan requires Hamas to disarm in phases alongside an Israeli withdrawal, but Israel insists full disarmament must come first. The international envoy Nickolay Mladenov has said publicly that strikes not responding to an immediate threat are setting the process back. More than 1,700 Palestinians have been killed since the ceasefire was declared."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "airstrike",
-      "pos": "noun",
-      "def": "an attack made by military aircraft dropping bombs",
-      "ex": "The airstrike destroyed the building in minutes.",
-      "forms": [
-       "airstrike",
-       "airstrike"
-      ]
-     },
-     {
-      "w": "ceasefire",
-      "pos": "noun",
-      "def": "an agreement for both sides in a war to stop fighting",
-      "ex": "The two countries signed a ceasefire after months of fighting.",
-      "forms": [
-       "ceasefire",
-       "ceasefire"
-      ]
-     },
-     {
-      "w": "commander",
-      "pos": "noun",
-      "def": "a senior military leader",
-      "ex": "The commander gave orders to his soldiers.",
-      "forms": [
-       "commander",
-       "commanders"
-      ]
-     },
-     {
-      "w": "military wing",
-      "pos": "noun phrase",
-      "def": "the armed fighting part of a political or religious group",
-      "ex": "The military wing was responsible for planning attacks.",
-      "forms": [
-       "military wing"
-      ]
-     },
-     {
-      "w": "wound",
-      "pos": "verb",
-      "def": "to injure someone, usually in a conflict",
-      "ex": "Several civilians were wounded in the explosion.",
-      "forms": [
-       "wounded"
-      ]
-     },
-     {
-      "w": "withdraw",
-      "pos": "verb",
-      "def": "to pull soldiers or forces out of an area",
-      "ex": "The army agreed to withdraw from the border.",
-      "forms": [
-       "withdraw",
-       "withdrawal"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "violation",
-      "pos": "noun",
-      "def": "an act of breaking a rule or agreement",
-      "ex": "Continuing to fire during a ceasefire is a clear violation of the terms.",
-      "forms": [
-       "violation"
-      ]
-     },
-     {
-      "w": "disarm",
-      "pos": "verb",
-      "def": "to give up weapons, usually as part of an agreement",
-      "ex": "The group agreed to disarm in exchange for political recognition.",
-      "forms": [
-       "disarm",
-       "disarmament",
-       "disarming"
-      ]
-     },
-     {
-      "w": "mediator",
-      "pos": "noun",
-      "def": "a person or organisation that tries to help two sides reach an agreement",
-      "ex": "The UN mediator met with both governments separately.",
-      "forms": [
-       "mediators"
-      ]
-     },
-     {
-      "w": "undermine",
-      "pos": "verb",
-      "def": "to gradually weaken or damage something",
-      "ex": "Repeated leaks undermined public trust in the government.",
-      "forms": [
-       "undermining",
-       "undermined"
-      ]
-     },
-     {
-      "w": "envoy",
-      "pos": "noun",
-      "def": "a person officially sent to represent a government or organisation",
-      "ex": "The peace envoy arrived in the capital for urgent talks.",
-      "forms": [
-       "envoy"
-      ]
-     },
-     {
-      "w": "obligation",
-      "pos": "noun",
-      "def": "something a person or group is required to do, often by an agreement",
-      "ex": "Each party must meet its obligations before the next stage begins.",
-      "forms": [
-       "obligations",
-       "obligation"
-      ]
-     },
-     {
-      "w": "phase",
-      "pos": "noun",
-      "def": "one distinct stage in a longer process",
-      "ex": "The withdrawal will happen in three phases over six months.",
-      "forms": [
-       "phases",
-       "phase"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Where did the airstrike happen, and who was killed?",
-     "Is it common in your country for news about foreign conflicts to be discussed in daily life?",
-     "Do you think a ceasefire can work if military strikes continue during it?"
-    ],
-    "high": [
-     "What does the fact that this was the fifth Hamas military chief killed in the same role suggest about how Israel sees the ceasefire?",
-     "Has a major international news event ever changed the way people around you thought about a political issue?",
-     "Who do you think carries the greater responsibility for the breakdown of the ceasefire — the side carrying out strikes, or the side accused of rearming?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "NPR",
-     "headline": "Israeli strike kills Hamas military chief in Gaza",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "The National",
-     "headline": "Hamas military wing chief Nafez Sabih killed in Israeli strike on Gaza city",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Do you usually follow the news, or do you prefer to avoid it?",
-     "Have you ever disagreed with a decision made by someone in authority — a teacher, a boss, or a local official?",
-     "Is it easy or difficult to stay neutral when people around you have strong opinions about something?"
-    ],
-    "p2": {
-     "task": "Describe a time when you had to make a difficult decision that you knew not everyone would agree with.",
-     "points": [
-      "What the decision was and what made it difficult",
-      "When you had to make it and what was happening at the time",
-      "Who was affected by your decision"
-     ],
-     "explain": "and explain how you felt about it afterwards, knowing that others might see it differently."
-    },
-    "p3": [
-     "Why do you think it can be hard for governments to reach agreements, even when both sides say they want peace?",
-     "Some people say that removing a leader from a group makes the group weaker. Others say it makes the group more determined. Which view do you think is more convincing, and why?",
-     "How much should ordinary citizens trust their government to make the right decisions in a conflict, even when those decisions cannot be fully explained to the public?",
-     "To what extent do you think international organisations, such as the United Nations, are able to resolve disputes between countries that have deep historical grievances?"
-    ]
-   }
-  },
-  {
-   "id": "lebanon-fireworks-ban",
-   "order": 8,
-   "place": "Beirut, Lebanon",
-   "country": "Lebanon",
-   "region": "mideast",
-   "lat": 33.8938,
-   "lon": 35.5018,
-   "topic": "society",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Lebanon bans fireworks after days of protests",
-    "high": "Beirut fireworks ban as Hezbollah protests enter fifth day"
-   },
-   "teaser": {
-    "low": "Protesters used fireworks in the streets, so the government banned them.",
-    "high": "A weapons-smuggling court case has put the Lebanese state on a collision course with Hezbollah."
-   },
-   "why": "Whether a government has the right to disarm a powerful armed group that claims to defend the country.",
-   "exam": "To what extent should governments tolerate armed non-state groups operating within their borders?",
-   "hook": {
-    "low": "Should the government be allowed to ban something to keep the peace?",
-    "high": "When does a government's duty to maintain order conflict with citizens' right to protest?"
-   },
-   "text": {
-    "a2": "Supporters of the Lebanese group Hezbollah have been protesting in Beirut for five days. The protests started after the government sent 13 people to court. These people were accused of smuggling weapons for Hezbollah. During the protests, some people used fireworks in the streets. At least 80 soldiers and police officers were injured. Someone threw a grenade at riot police.\n\nBecause of the violence, Lebanon's Interior Minister banned the sale of fireworks across the whole country. President Joseph Aoun asked people to stop the protests from getting worse. He said freedom of expression was a right, but it could not put Lebanon's safety at risk. Hezbollah's leader said the group would continue its political campaign against the government.",
-    "b1": "Supporters of Hezbollah have been protesting in Beirut for five days after the Lebanese government referred 13 people to a national security court. The 13 were accused of smuggling explosives for the Iran-backed group. During the demonstrations, protesters used fireworks in the streets and threw a grenade at riot police. At least 80 soldiers and security officers were injured.\n\nLebanon's Interior Minister banned the sale of fireworks nationwide, saying the situation required urgent action to protect public safety. President Joseph Aoun called on all sides to stop actions that could make the situation worse. He said the right to protest was legitimate, but could not come at the cost of the country's security. Hezbollah's leader Naim Qassem announced a political campaign against the government, which has been trying to disarm the group since coming to power nearly two years ago.",
-    "b2": "Supporters of Hezbollah have been protesting in Beirut for five days following a government decision to refer 13 people accused of smuggling explosives for the Iran-backed group to Lebanon's Judicial Council, a court that handles national security cases. Protesters confronted army and security forces, shut down key roads, and threw a grenade at riot police, injuring at least 80 soldiers and officers in total.\n\nLebanon's Interior Minister banned the nationwide sale of fireworks after demonstrators used them during the protests, citing risks to public and private property. President Joseph Aoun urged restraint, insisting that freedom of expression could not be used to provoke state institutions or put Lebanon's stability at risk. He called for dialogue rather than escalation, warning that undermining state authority would only serve Lebanon's enemies. Hezbollah leader Naim Qassem rejected that framing, announcing a political campaign against what he described as government efforts to weaken the group. The government has sought Hezbollah's disarmament since taking office, a demand that has long been a source of deep tension between the two sides.",
-    "c1": "Five days of protests by Hezbollah supporters in Beirut have brought the Lebanese state into open confrontation with the country's most powerful armed group. The trigger was the government's decision to refer 13 people accused of smuggling explosives for Hezbollah to the Judicial Council, a court reserved for national security cases. Demonstrators shut down roads, confronted soldiers and security forces, and threw a grenade at riot police. By Saturday, at least 80 security personnel had been injured. Lebanon's Interior Minister responded by banning fireworks sales nationwide after they were used as a tool of disruption during the protests.\n\nPresident Joseph Aoun's appeal for de-escalation drew a clear line: the right to protest was legitimate, but could not be used to target state institutions or jeopardise Lebanon's fragile stability. He insisted the state was not in confrontation with its citizens, but was the ultimate guarantor of their rights. Hezbollah's leader Naim Qassem showed no sign of backing down, announcing a political campaign against what he characterised as deliberate government attempts to undermine the group. The standoff reflects a deeper and unresolved struggle: the Lebanese government has sought Hezbollah's disarmament for nearly two years, a demand the group has consistently resisted. Hezbollah has argued the explosives were intended for use against Israel, whose forces continue to operate in southern Lebanon despite a US-brokered ceasefire. Washington, meanwhile, publicly welcomed the government's decision to pursue the case in court."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "protest",
-      "pos": "noun",
-      "def": "a public action by people who disagree with something",
-      "ex": "Thousands of people joined the protest in the city centre.",
-      "forms": [
-       "protests",
-       "protesting"
-      ]
-     },
-     {
-      "w": "accuse",
-      "pos": "verb",
-      "def": "to say officially that someone has done something wrong",
-      "ex": "The police accused him of stealing the car.",
-      "forms": [
-       "accused"
-      ]
-     },
-     {
-      "w": "smuggle",
-      "pos": "verb",
-      "def": "to move something illegal secretly across a border",
-      "ex": "They were caught trying to smuggle weapons into the country.",
-      "forms": [
-       "smuggling",
-       "smuggled"
-      ]
-     },
-     {
-      "w": "grenade",
-      "pos": "noun",
-      "def": "a small bomb thrown by hand",
-      "ex": "A soldier was injured when someone threw a grenade.",
-      "forms": [
-       "grenade"
-      ]
-     },
-     {
-      "w": "ban",
-      "pos": "verb",
-      "def": "to say officially that something is not allowed",
-      "ex": "The city banned cars from the old town centre.",
-      "forms": [
-       "banned",
-       "ban"
-      ]
-     },
-     {
-      "w": "riot police",
-      "pos": "noun phrase",
-      "def": "police trained to control large, violent crowds",
-      "ex": "Riot police were called in when the demonstration turned violent.",
-      "forms": [
-       "riot police"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "refer",
-      "pos": "verb",
-      "def": "to send a case officially to a court or authority",
-      "ex": "The minister referred the matter to a national security court.",
-      "forms": [
-       "referred"
-      ]
-     },
-     {
-      "w": "Judicial Council",
-      "pos": "noun phrase",
-      "def": "a court that deals with serious national security cases",
-      "ex": "The case was sent to the Judicial Council because it involved weapons.",
-      "forms": [
-       "Judicial Council"
-      ]
-     },
-     {
-      "w": "de-escalation",
-      "pos": "noun",
-      "def": "a deliberate reduction in tension or conflict",
-      "ex": "Both sides agreed that de-escalation was necessary to avoid further violence.",
-      "forms": [
-       "de-escalation"
-      ]
-     },
-     {
-      "w": "restraint",
-      "pos": "noun",
-      "def": "controlled behaviour; choosing not to act aggressively",
-      "ex": "The president called for restraint and warned against provoking the army.",
-      "forms": [
-       "restraint"
-      ]
-     },
-     {
-      "w": "disarmament",
-      "pos": "noun",
-      "def": "the process of making a group give up its weapons",
-      "ex": "The government has pushed for Hezbollah's disarmament since taking office.",
-      "forms": [
-       "disarmament"
-      ]
-     },
-     {
-      "w": "undermine",
-      "pos": "verb",
-      "def": "to gradually weaken someone's power or authority",
-      "ex": "Blocking roads was seen as an attempt to undermine the state.",
-      "forms": [
-       "undermining",
-       "undermine"
-      ]
-     },
-     {
-      "w": "ceasefire",
-      "pos": "noun",
-      "def": "a formal agreement to stop fighting, at least temporarily",
-      "ex": "A ceasefire was brokered by the United States after months of conflict.",
-      "forms": [
-       "ceasefire"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What started the protests in Beirut?",
-     "Is it common for protesters in your country to block roads or use fireworks? How does that make people feel?",
-     "Do you think banning fireworks was a good way to deal with the problem, or should the government have done something else?"
-    ],
-    "high": [
-     "What does President Aoun's statement suggest about how he sees the relationship between the state and Hezbollah?",
-     "Has your country ever faced a similar situation where an armed group and the government were in serious conflict? What happened?",
-     "Do you think it is ever acceptable for a government to pursue disarmament of a group that claims to be protecting the country?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The National",
-     "headline": "Lebanon bans sale of fireworks as Aoun urges restraint in Hezbollah protests",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/06/lebanons-aoun-urges-restraint-as-hezbollah-supporters-persist-with-protests/",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "Al-Monitor",
-     "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
-     "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Have you ever taken part in a public protest or demonstration, or watched one happen near you?",
-     "Are there rules in your country that most people follow without question, or do people often push back against them?",
-     "Do you think it is important for young people to get involved in politics? Why or why not?"
-    ],
-    "p2": {
-     "task": "Describe a time when you witnessed or were part of a situation where people strongly disagreed with an authority figure or an official rule.",
-     "points": [
-      "What the disagreement was about",
-      "When and where it happened",
-      "Who was involved and how people around you reacted"
-     ],
-     "explain": "and explain whether you thought the authority figure or the people challenging them had the stronger argument."
-    },
-    "p3": [
-     "Why do you think people sometimes feel that protest is the only way to be heard by their government?",
-     "Some governments ban certain activities during public unrest to protect safety. Do you think this kind of ban is usually fair, or does it risk going too far?",
-     "How difficult is it for a government to maintain order while also respecting people's right to express themselves freely?",
-     "In your view, is a country ever truly stable when a powerful armed group exists alongside the official military? What problems might this create in the long run?"
-    ]
-   }
-  },
-  {
-   "id": "ai-crisis-hotline",
-   "order": 9,
-   "place": "London, United Kingdom",
-   "country": "United Kingdom",
-   "region": "europe",
-   "lat": 51.5074,
-   "lon": -0.1278,
+   "place": "Santa Clara, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.3861,
+   "lon": -122.0839,
    "topic": "technology",
    "mood": "serious",
-   "dateText": "5 Dec",
+   "dateText": "7 Dec",
    "title": {
-    "low": "UK spy chief says AI is a danger — and wants a hotline with China",
-    "high": "MI6 chief calls for AI crisis line with China as self-improving models pose \"unprecedented danger\""
+    "low": "Nvidia's boss is in trouble and the company's shares keep falling",
+    "high": "Nvidia's delayed filing deepens investor alarm over Huang affair scandal"
    },
    "teaser": {
-    "low": "The head of MI6 says AI could soon be out of control, and the world needs to talk.",
-    "high": "Britain's spy chief warns that AI is already accelerating conflict and urges a direct crisis line between Western nations and China."
+    "low": "Nvidia's share price has dropped sharply after its chief executive admitted to two affairs.",
+    "high": "A delayed financial filing and questions about Chinese intelligence links are battering Nvidia's stock."
    },
-   "why": "Whether rivals like the UK and China can agree on AI safety rules — or whether such talks would just give dangerous technology more time to spread.",
-   "exam": "To what extent should governments cooperate with strategic rivals on the regulation of emerging technologies such as AI?",
+   "why": "Whether a company leader's personal life should be a business matter — and how much investors and governments have the right to know.",
+   "exam": "To what extent should the private conduct of a company's chief executive affect that company's legal obligations and its relationship with shareholders?",
    "hook": {
-    "low": "Should countries that do not trust each other still share rules about AI?",
-    "high": "Can nations that are strategic rivals realistically agree on binding limits for artificial intelligence?"
+    "low": "Should your boss have to tell the company about a personal relationship?",
+    "high": "Should companies be legally required to disclose their leaders' personal relationships if a conflict of interest is possible?"
    },
    "text": {
-    "a2": "The head of Britain's MI6 spy agency, Blaise Metreweli, says that AI is becoming very dangerous. She gave a speech in Doha and said that some AI systems may soon stop following the rules their creators gave them. She called this an \"unprecedented danger\" — meaning nothing like it has happened before.\n\nMetreweli wants the UK and other Western countries to set up a crisis hotline with China. She says that people, not AI, must always make the final decisions. She also said that every country needs to spend more money defending itself against AI attacks.",
-    "b1": "MI6 chief Blaise Metreweli warned in Doha that artificial intelligence is now one of the most serious security threats the world faces. She said AI is already being used to find weaknesses in computer systems, and that those weaknesses can be attacked before anyone has time to fix them. She also said that some countries are using AI to help develop dangerous weapons.\n\nMetreweli called for a crisis hotline between the West and China — a direct line both sides could use if AI caused an emergency. She said humans must stay in control of AI systems, especially when the consequences are serious. She pointed out that the British government spends only £80 million a year on AI safety testing, while the private sector spends over £2 trillion a year on AI globally. She said that gap needs to close.",
-    "b2": "MI6 chief Blaise Metreweli used a speech in Doha to deliver one of the clearest warnings yet about the risks of artificial intelligence. She said AI is already being used by foreign states to speed up the development of chemical, biological, and autonomous weapons, and that a period of serious, wide-ranging cyber disruption is coming. The threat, she said, is real and immediate.\n\nHer central proposal was a crisis hotline between Western governments and China — not a full agreement on every issue, but a basic shared understanding that humans, not algorithms, must remain in control. She also urged that new AI models be tested before release, not after. One of the sharpest points she made was about money: the global private sector spends over £2 trillion a year developing AI, while the UK's main safety-testing body has just £80 million. She argued that governments must urgently close that gap, build resilience in critical national infrastructure, and ensure that any AI with serious offensive capability is met with equally serious defensive investment.",
-    "c1": "In a speech at the Doha Forum, MI6 chief Blaise Metreweli set out what she described as an \"unprecedented danger\": AI systems that may soon improve themselves beyond the limits their designers intended. This process, which she called \"imminent recursive self-improvement,\" is not a distant scenario in her view, but a near-term risk that governments are failing to prepare for adequately.\n\nHer proposed response was deliberately pragmatic rather than idealistic. She did not call for a broad treaty with China, but for something narrower and more achievable: a crisis hotline, shared incident reporting, and a mutual commitment that humans — not algorithms — must sit at every critical decision point. She argued that autonomy in AI systems should be earned gradually, with oversight, and that when consequences are serious, a human being must be accountable. The financial imbalance she described underlines the structural problem: over £2 trillion a year flows into AI development globally from private sources, while Britain's AI Safety Institute receives £80 million. Beyond the institutional, she also warned of a parallel threat — Russian-led \"cognitive warfare,\" including fabricated audio of political leaders — which AI is making cheaper and more convincing by the month. The cumulative picture she painted was of a world in which offensive AI capability is running well ahead of any defensive or diplomatic response."
+    "a2": "Nvidia is a big American technology company. Its boss is Jensen Huang. Last week, Nvidia's shares fell by nearly 6%. This came after they had already fallen by almost 8% the week before.\n\nThe falls happened because Huang admitted he had affairs with two women. One of them may have had links to Chinese intelligence. The company also said it could not file an important financial report on time. This was because of problems with its internal rules. Huang had not followed the company's own code of conduct.",
+    "b1": "Nvidia, one of the world's most valuable technology companies, has seen its share price fall sharply after its chief executive Jensen Huang admitted to two affairs. One was with a woman who allegedly had connections to Chinese intelligence.\n\nNvidia told financial regulators it could not submit its quarterly financial report on time. It said this was because of \"material weaknesses\" in its internal controls — meaning its own systems for checking that rules were being followed had failed. Huang had not reported his affairs as the company's code of conduct required. The company is also re-examining some product shipments to Taiwan over possible violations of US export laws.",
+    "b2": "Nvidia's share price has dropped by nearly 14% over two trading days after the company admitted it could not file a key quarterly report with financial regulators on time. The delay followed the disclosure that chief executive Jensen Huang had affairs with two women — one of them a former executive with alleged ties to Chinese intelligence — without informing the company as its code of conduct required.\n\nNvidia told the Securities and Exchange Commission that its senior management had failed to maintain an appropriate internal culture. Congressional committees grilled Huang for hours about his affair with Alice Huang, a former executive at a Singaporean data centre firm, and about whether Nvidia chips had been smuggled into China. Huang said it had never occurred to him that she could be a spy. He is due to face a closed-door hearing with the House Intelligence Committee.",
+    "c1": "Nvidia's share price has lost nearly 14% across two consecutive trading days after the company disclosed it cannot submit its quarterly financial report to the Securities and Exchange Commission on schedule. The root cause, Nvidia told regulators, was that senior management had failed to maintain effective internal controls — specifically because Jensen Huang did not disclose his affairs as the company's own code of conduct required. When a chief executive's personal conduct directly undermines the systems meant to protect investors, it becomes a corporate governance failure, not merely a private matter.\n\nThe political dimension adds further pressure. Congressional committees subjected Huang to hours of hostile questioning about his affair with Alice Huang, a former executive at a Singaporean data centre company, who allegedly had connections to Chinese intelligence, and about Nvidia chips reportedly being smuggled into China. Huang insisted it had never crossed his mind that she might be a spy. He is set to appear before the House Intelligence Committee in a closed session. Meanwhile, Nvidia is separately investigating another former senior executive over an undisclosed relationship, and is reviewing certain shipments to Taiwan for possible violations of US export controls. Huang had briefly resigned before returning, an event that briefly recovered nearly a trillion dollars in market value — gains that have since been almost entirely wiped out."
    },
    "words": {
     "low": [
      {
-      "w": "danger",
+      "w": "shares",
       "pos": "noun",
-      "def": "something that can hurt you or cause serious harm",
-      "ex": "The spy chief said AI was a real danger to every country.",
+      "def": "units of ownership in a company that people can buy and sell",
+      "ex": "Nvidia's shares fell by 6% on Monday.",
       "forms": [
-       "danger",
-       "dangerous"
+       "shares"
       ]
      },
      {
-      "w": "attack",
+      "w": "affair",
       "pos": "noun",
-      "def": "an attempt to damage a system or hurt someone",
-      "ex": "Cyber attacks on government computers are increasing.",
+      "def": "a romantic or sexual relationship between people who are not supposed to be together",
+      "ex": "The boss admitted to an affair with a colleague.",
       "forms": [
-       "attack",
-       "attacks"
+       "affair",
+       "affairs"
       ]
      },
      {
-      "w": "control",
-      "pos": "noun",
-      "def": "the power to make something do what you want",
-      "ex": "She said humans must keep control of AI at all times.",
-      "forms": [
-       "control"
-      ]
-     },
-     {
-      "w": "defend",
+      "w": "file",
       "pos": "verb",
-      "def": "to protect something from being harmed",
-      "ex": "Countries need to spend more money to defend their computer systems.",
+      "def": "to send an official document to an authority by a deadline",
+      "ex": "The company failed to file its report on time.",
       "forms": [
-       "defend",
-       "defending",
-       "defensive"
+       "file",
+       "filed",
+       "filing"
       ]
      },
      {
-      "w": "weapon",
+      "w": "conduct",
       "pos": "noun",
-      "def": "something made to injure or destroy",
-      "ex": "AI is being used to help build new kinds of weapons.",
+      "def": "the way a person or organisation behaves, especially according to rules",
+      "ex": "The code of conduct said employees must report relationships.",
       "forms": [
-       "weapon",
-       "weapons"
+       "conduct"
       ]
      },
      {
-      "w": "agency",
-      "pos": "noun",
-      "def": "a government organisation with a special job",
-      "ex": "MI6 is Britain's foreign intelligence agency.",
+      "w": "internal",
+      "pos": "adjective",
+      "def": "happening or existing inside an organisation",
+      "ex": "The firm's internal rules had not been followed.",
       "forms": [
-       "agency"
+       "internal"
+      ]
+     },
+     {
+      "w": "admit",
+      "pos": "verb",
+      "def": "to say that something is true, especially something difficult",
+      "ex": "Huang admitted that he had not reported the relationship.",
+      "forms": [
+       "admitted"
       ]
      }
     ],
     "high": [
      {
-      "w": "recursive",
-      "pos": "adjective",
-      "def": "repeating a process on its own output, feeding back into itself",
-      "ex": "Recursive self-improvement means an AI that keeps making itself smarter without human help.",
-      "forms": [
-       "recursive"
-      ]
-     },
-     {
-      "w": "unprecedented",
-      "pos": "adjective",
-      "def": "never having happened or existed before",
-      "ex": "The MI6 chief called the threat from AI unprecedented.",
-      "forms": [
-       "unprecedented"
-      ]
-     },
-     {
-      "w": "autonomous",
-      "pos": "adjective",
-      "def": "able to act independently, without human direction",
-      "ex": "She warned about the development of autonomous weapons.",
-      "forms": [
-       "autonomous"
-      ]
-     },
-     {
-      "w": "resilience",
+      "w": "disclosure",
       "pos": "noun",
-      "def": "the ability to recover quickly from serious disruption",
-      "ex": "Governments need to build resilience into critical national infrastructure.",
+      "def": "the act of making previously hidden information known officially",
+      "ex": "The disclosure of the affairs damaged the company's reputation.",
       "forms": [
-       "resilience"
+       "disclosure",
+       "disclose"
       ]
      },
      {
-      "w": "disparity",
+      "w": "compliance",
       "pos": "noun",
-      "def": "a large and unfair difference between two things",
-      "ex": "She highlighted the staggering disparity between public and private AI spending.",
+      "def": "the act of following a law, rule or official requirement",
+      "ex": "The shipments were reviewed for compliance with US export laws.",
       "forms": [
-       "disparity"
+       "compliance"
       ]
      },
      {
-      "w": "cognitive warfare",
+      "w": "conflict of interest",
       "pos": "noun phrase",
-      "def": "attempts to manipulate how people think, using false information",
-      "ex": "Russia has increased its budget for cognitive warfare.",
+      "def": "a situation where a personal interest could improperly influence a professional decision",
+      "ex": "He did not report the relationship, which created a conflict of interest.",
       "forms": [
-       "cognitive warfare"
-      ]
-     },
-     {
-      "w": "accountability",
-      "pos": "noun",
-      "def": "the fact of being responsible and having to explain your actions",
-      "ex": "When AI causes serious harm, there must be human accountability.",
-      "forms": [
-       "accountable",
-       "accountability"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What does Metreweli want the UK and China to set up together?",
-     "Does your government talk openly about dangers like cyber attacks? How much do people know?",
-     "Do you think countries that are enemies can still agree on safety rules?"
-    ],
-    "high": [
-     "Why does Metreweli focus on the gap between private and government AI spending — what does that imbalance actually mean for safety?",
-     "Have you seen examples in your country of AI being used to spread false information? How did people respond?",
-     "Is a crisis hotline between rivals a realistic solution, or does it give a false sense of security?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Inews",
-     "headline": "West needs AI crisis hotline with China amid ‘unprecedented danger’, warns MI6 chief",
-     "url": "https://inews.co.uk/news/politics/west-ai-crisis-hotline-china-unprecedented-danger-mi6-chief-4952931?ico=more_from_this_author",
-     "date": "2026-12-05"
-    }
-   ],
-   "ielts": {
-    "topic": "Technology",
-    "p1": [
-     "How often do you use artificial intelligence tools in your daily life — for example, for writing, translating, or searching for information?",
-     "Do you think technology generally makes people's lives safer or more complicated?",
-     "Have you ever felt worried about how much personal information technology companies hold about you?"
-    ],
-    "p2": {
-     "task": "Describe a time when a piece of technology helped you solve a problem or made something much easier for you.",
-     "points": [
-      "What the technology was and what problem it helped you with",
-      "When this happened and what you were trying to do",
-      "Who showed you how to use it, or whether you worked it out yourself"
-     ],
-     "explain": "and explain whether using it changed the way you think about technology in general."
-    },
-    "p3": [
-     "Why do you think some people are excited about artificial intelligence while others are genuinely frightened by it?",
-     "Should governments have the power to slow down or stop the development of a new technology if they believe it could be dangerous? What are the risks of doing that?",
-     "How realistic do you think it is for countries that are rivals — such as the UK and China — to cooperate on something as sensitive as the safety rules for artificial intelligence?",
-     "Some argue that the people developing new technologies should be responsible for making them safe, while others say that only governments can enforce proper safeguards. Which position do you find more convincing, and why?"
-    ]
-   }
-  },
-  {
-   "id": "type-055-destroyer",
-   "order": 10,
-   "place": "Zhuhai, China",
-   "country": "China",
-   "region": "eastasia",
-   "lat": 22.271,
-   "lon": 113.5767,
-   "topic": "world",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "China opens its biggest warship to the public",
-    "high": "China puts its most powerful destroyer on public display"
-   },
-   "teaser": {
-    "low": "People can now walk on board one of China's most powerful ships.",
-    "high": "The CNS Zhuhai, a warship more powerful than the entire navy of many countries, is open to visitors for the first time."
-   },
-   "why": "Whether showing off a warship to the public is a sign of confidence or a deliberate message to other countries.",
-   "exam": "To what extent does military transparency — such as opening warships to the public — build trust between nations, or does it have the opposite effect?",
-   "hook": {
-    "low": "Would you want to visit a warship if you could?",
-    "high": "What does a country gain — or risk — by putting its most advanced military hardware on public display?"
-   },
-   "text": {
-    "a2": "China has a new warship called the CNS Zhuhai. It is a Type 055 destroyer — the biggest and most powerful type of warship China has. It is about 180 metres long and can fire many different kinds of missiles. Some experts outside China say it is more like a cruiser because it is so large.\n\nThe ship is named after the city of Zhuhai in southern China. For the first time, ordinary people can go on board and look around. Visitors with reservations can visit the ship from Monday to Friday at Gaolan Port in Zhuhai.",
-    "b1": "China has officially named its newest Type 055 guided-missile destroyer the CNS Zhuhai, after the southern city where it was unveiled. The announcement was made by a navy captain at a press conference in Zhuhai, Guangdong province. No details were given about where the ship will be based or which fleet will operate it.\n\nThe Type 055 is the largest and most advanced class of destroyer in the Chinese navy. It weighs over 12,000 metric tons and carries weapons for attacking targets in the air, at sea, underwater, and on land. It can also fire long-range cruise missiles that travel up to 1,000 kilometres. For the first time, members of the public can book a place to go on board and see the ship at Gaolan Port.",
-    "b2": "China has commissioned a new Type 055 guided-missile destroyer and named it CNS Zhuhai, after the southern coastal city where it was publicly revealed. A navy captain announced the naming at a press conference during the Zhuhai airshow, though he gave no information about which fleet would operate the vessel.\n\nThe Type 055 is the largest and most advanced destroyer class in the Chinese navy. It displaces more than 12,000 metric tons, stretches roughly 180 metres in length, and carries weapons systems designed for air defence, missile interception, anti-submarine warfare, and land attack. Its 112 vertical launch cells can fire various missiles, including cruise missiles with a range of around 1,000 kilometres. Outside China, Western analysts often classify the vessel as a cruiser rather than a destroyer because of its size and weight. Its total firepower is said to exceed the combined naval strength of many countries. This is the first time the public has been allowed on board a Type 055, with visits available by reservation at Gaolan Port.",
-    "c1": "China has commissioned a new Type 055 guided-missile destroyer, naming it CNS Zhuhai after the southern city where it made its public debut during the Zhuhai airshow. The announcement came from a navy captain at a press conference, though he declined to say which fleet would operate the ship or where it would be deployed — a notable omission given the geopolitical interest surrounding China's naval expansion.\n\nThe Type 055 represents the top of China's surface warship capability. Displacing over 12,000 metric tons and running to roughly 180 metres in length, it carries a 112-cell vertical launch system capable of firing a wide range of missiles, including cruise missiles with a reported range of around 1,000 kilometres, alongside systems for air defence, missile interception, anti-submarine warfare, and land attack. The scale of its firepower has led Western analysts to classify it as a cruiser rather than a destroyer — a distinction that matters strategically, since cruisers are typically understood as capital ships capable of independent power projection. That a vessel of this kind is now being shown to civilian visitors at Gaolan Port, by reservation, reflects a deliberate choice to present the ship not just as a military asset but as a source of national pride — which itself carries a message."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "warship",
-      "pos": "noun",
-      "def": "a large military ship built to fight at sea",
-      "ex": "The navy sent a warship to the region.",
-      "forms": [
-       "warship"
-      ]
-     },
-     {
-      "w": "destroyer",
-      "pos": "noun",
-      "def": "a fast military ship that carries missiles and guns",
-      "ex": "The destroyer fired its missiles from far out at sea.",
-      "forms": [
-       "destroyer"
-      ]
-     },
-     {
-      "w": "missile",
-      "pos": "noun",
-      "def": "a weapon that flies through the air and explodes at a target",
-      "ex": "The army tested a new missile over the ocean.",
-      "forms": [
-       "missile",
-       "missiles"
-      ]
-     },
-     {
-      "w": "cruise missile",
-      "pos": "noun phrase",
-      "def": "a missile that flies low and can travel a very long distance",
-      "ex": "The cruise missile hit a target 900 kilometres away.",
-      "forms": [
-       "cruise missiles"
-      ]
-     },
-     {
-      "w": "reservation",
-      "pos": "noun",
-      "def": "an arrangement made in advance to have or use something",
-      "ex": "You need a reservation to visit the ship.",
-      "forms": [
-       "reservations"
-      ]
-     },
-     {
-      "w": "fleet",
-      "pos": "noun",
-      "def": "a group of warships that belong to the same navy or operate together",
-      "ex": "The fleet sailed north for a training exercise.",
-      "forms": [
-       "fleet"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "commission",
-      "pos": "verb",
-      "def": "to officially put a new ship or weapon into active military service",
-      "ex": "The navy commissioned the vessel at a ceremony last month.",
-      "forms": [
-       "commissioned"
-      ]
-     },
-     {
-      "w": "displacement",
-      "pos": "noun",
-      "def": "the weight of water a ship pushes aside, used as a measure of the ship's size",
-      "ex": "A displacement of 12,000 tons makes this one of the heaviest surface warships afloat.",
-      "forms": [
-       "displaces",
-       "displacement"
-      ]
-     },
-     {
-      "w": "vertical launch system",
-      "pos": "noun phrase",
-      "def": "a set of tubes built into a ship's hull for firing missiles straight upward",
-      "ex": "The vertical launch system allows the ship to fire many different types of missile.",
-      "forms": [
-       "vertical launch cells"
-      ]
-     },
-     {
-      "w": "cruiser",
-      "pos": "noun",
-      "def": "a large, heavily armed warship, typically bigger than a destroyer",
-      "ex": "Western navies classify ships of this size as cruisers, not destroyers.",
-      "forms": [
-       "cruiser"
-      ]
-     },
-     {
-      "w": "interception",
-      "pos": "noun",
-      "def": "the act of stopping or destroying a missile or aircraft before it reaches its target",
-      "ex": "The ship's interception capability means it can shoot down incoming missiles.",
-      "forms": [
-       "missile-interception"
-      ]
-     },
-     {
-      "w": "projection",
-      "pos": "noun",
-      "def": "the ability to send military force to a distant place",
-      "ex": "Power projection is what separates a regional navy from a global one.",
-      "forms": [
-       "power projection"
-      ]
-     },
-     {
-      "w": "omission",
-      "pos": "noun",
-      "def": "something that has been left out, often deliberately",
-      "ex": "His omission of any detail about deployment was noticed by analysts.",
-      "forms": [
-       "omission"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What can visitors do at Gaolan Port from Monday to Friday?",
-     "In your country, are ordinary people ever allowed to visit military ships or bases? How do people feel about that?",
-     "Do you think it is a good idea for countries to show their most powerful weapons to the public? Why or why not?"
-    ],
-    "high": [
-     "Why do you think the captain gave no details about which fleet would operate the CNS Zhuhai?",
-     "Has your country ever used a military event or display to send a message to other nations? What happened?",
-     "Some argue that publicising advanced military hardware reassures citizens and deters rivals; others say it only raises tensions. Which view do you find more convincing?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Chinadaily",
-     "headline": "Type 055 destroyer newly named 'Zhuhai' opens to public at airshow",
-     "url": "https://global.chinadaily.com.cn/a/202612/06/WS6b14fffae4b03ebf851a0871.html",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Are you interested in military history or the armed forces, or is it something you rarely think about?",
-     "Have you ever visited a museum or seen a display connected to a country's military or naval history?",
-     "Do you think it matters to ordinary people how strong their country's military is? Why or why not?"
-    ],
-    "p2": {
-     "task": "Describe a time when you saw something impressive that was clearly meant to show power or achievement — for example, a large building, an event, a ceremony, or a machine.",
-     "points": [
-      "What it was and where you saw it",
-      "When you saw it and what the occasion was",
-      "Who else was there and how people around you reacted"
-     ],
-     "explain": "and explain what you think the people behind it were trying to communicate by putting it on display."
-    },
-    "p3": [
-     "Why do you think countries sometimes choose to show off their military equipment publicly rather than keeping it secret?",
-     "Some people say that a strong military makes a country safer. Others say it simply encourages other countries to build up their own forces. Which view do you find more persuasive?",
-     "How much influence do you think ordinary citizens in most countries have over decisions about military spending and defence policy?",
-     "To what extent do you think economic competition and military competition between major powers are connected — and does one tend to lead to the other?"
-    ]
-   }
-  },
-  {
-   "id": "warren-buffett-money",
-   "order": 11,
-   "place": "Omaha, USA",
-   "country": "USA",
-   "region": "northam",
-   "lat": 41.2565,
-   "lon": -95.9345,
-   "topic": "money",
-   "mood": "light",
-   "dateText": "5 Dec",
-   "title": {
-    "low": "Six money lessons from Warren Buffett",
-    "high": "The investing principles that made Warren Buffett a billionaire"
-   },
-   "teaser": {
-    "low": "The famous investor died at 96. Here is what he believed about money.",
-    "high": "Buffett turned plain thinking into extraordinary wealth. His rules still apply to ordinary people."
-   },
-   "why": "Whether Buffett's ideas work for people without millions to invest — or whether his advice is easier said than done.",
-   "exam": "To what extent can the financial habits of the ultra-wealthy serve as practical guidance for people on average incomes?",
-   "hook": {
-    "low": "Do you try to save money every month?",
-    "high": "Do you think ordinary people can really build wealth by following the same principles as billionaires?"
-   },
-   "text": {
-    "a2": "Warren Buffett died in 2026 at the age of 96. He was one of the richest people in the world. He was famous for investing money wisely for a very long time.\n\nBuffett had some simple rules about money. He said people should only invest in things they understand. He liked to keep investments for many years. He also lived cheaply — he stayed in the same house in Omaha from 1958 until he died, ate simple food, and drove his own car. He believed that if you spend less than you earn and save a little every year, you will slowly become wealthier.",
-    "b1": "Warren Buffett died in 2026 at 96. He ran the investment company Berkshire Hathaway for decades and became one of the wealthiest people in history. He was also known for explaining money in plain, everyday language.\n\nBuffett believed people should only invest in companies they truly understand — the same way you would study a house before buying it. He preferred to hold investments for a very long time rather than buying and selling quickly. He also warned against following the crowd: when most people are rushing to buy, he said, that is often the moment to be careful. Away from his work, he lived modestly. He kept the same house for over sixty years, ate at fast-food restaurants, and drove himself. His close friend said Buffett believed that spending less than you earn, year after year, is one of the most reliable ways to build lasting wealth.",
-    "b2": "Warren Buffett, who died in 2026 aged 96, spent decades running the investment company Berkshire Hathaway and became one of the richest people in the world. Unlike many in his field, he was admired for translating financial ideas into clear, practical language.\n\nSeveral principles shaped his approach. He invested only in businesses he understood well, spending hours each day reading company accounts. He favoured holding investments over the long term rather than trading in and out of markets. Central to this was compound interest — the way returns earned on an investment then themselves earn further returns, creating growth that accelerates over time. He also warned against following the mood of the market: \"Be fearful when others are greedy, and greedy when others are fearful.\" For less experienced investors he recommended low-cost funds that track broad market indexes. Away from finance, he lived without luxury — the same Omaha house for over sixty years, McDonald's lunches, a modest car. He argued that consistently spending less than you earn is, over a lifetime, one of the most dependable routes to building wealth.",
-    "c1": "Warren Buffett, who died in 2026 aged 96, ran Berkshire Hathaway across several decades and accumulated wealth on a scale few individuals in history have matched. What made him unusual was not just his record but his insistence on communicating financial ideas in plain terms — and a set of habits that looked, on the surface, almost disappointingly simple.\n\nHis core discipline was investing only in companies he understood thoroughly, reading financial statements for hours daily and treating a share purchase as he would the purchase of a house: something to hold with conviction, not to trade for short-term gain. He understood compound interest not as a textbook concept but as a reason to start early and stay patient — returns compounding over decades, he believed, matter as much as picking exceptional winners. He also kept a sceptical distance from market sentiment, famously arguing that the right moment to buy is often when others are selling in panic, and the right moment for caution is when optimism inflates prices beyond any reasonable basis.\n\nYet experts note the limits of drawing direct lessons for ordinary investors. Buffett's most celebrated bets — putting a third of Berkshire Hathaway into Coca-Cola in the 1980s — were made with decades of experience and capital most people will never have. For those without that foundation, he himself recommended low-cost index funds over concentrated positions. Perhaps the most transferable lesson is the least glamorous: he lived in the same Omaha house from 1958 until his death, ate simply, and argued that spending within your means every year, without exception, is the unglamorous foundation beneath everything else."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "invest",
-      "pos": "verb",
-      "def": "to put money into something to try to make more money later",
-      "ex": "He decided to invest his savings in a local business.",
-      "forms": [
-       "invest",
-       "investing",
-       "invested"
-      ]
-     },
-     {
-      "w": "savings",
-      "pos": "noun",
-      "def": "money that you keep instead of spending",
-      "ex": "She kept her savings in a bank account.",
-      "forms": [
-       "savings"
-      ]
-     },
-     {
-      "w": "patient",
-      "pos": "adjective",
-      "def": "able to wait without getting upset or rushing",
-      "ex": "Good investors need to be patient and not panic.",
-      "forms": [
-       "patient"
-      ]
-     },
-     {
-      "w": "interest",
-      "pos": "noun",
-      "def": "extra money a bank pays you, or charges you, for using money",
-      "ex": "The bank paid her interest on her savings every year.",
-      "forms": [
-       "interest"
-      ]
-     },
-     {
-      "w": "modest",
-      "pos": "adjective",
-      "def": "not large, expensive, or showy",
-      "ex": "He lived in a modest house despite being very rich.",
-      "forms": [
-       "modest"
-      ]
-     },
-     {
-      "w": "wealth",
-      "pos": "noun",
-      "def": "a large amount of money or valuable things",
-      "ex": "Building wealth takes time and careful planning.",
-      "forms": [
-       "wealth"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "compound interest",
-      "pos": "noun phrase",
-      "def": "interest calculated on both the original amount and the interest already earned",
-      "ex": "Thanks to compound interest, a small investment grew significantly over twenty years.",
-      "forms": [
-       "compound interest"
-      ]
-     },
-     {
-      "w": "conglomerate",
-      "pos": "noun",
-      "def": "a large company made up of many different businesses",
-      "ex": "The conglomerate owned companies in energy, food, and technology.",
-      "forms": [
-       "conglomerate"
-      ]
-     },
-     {
-      "w": "valuation",
-      "pos": "noun",
-      "def": "the estimated financial worth of a company or asset",
-      "ex": "Analysts warned that the company's valuation had risen far above its real value.",
-      "forms": [
-       "valuations"
-      ]
-     },
-     {
-      "w": "indiscriminate",
-      "pos": "adjective",
-      "def": "done without careful thought or judgment, affecting everything equally",
-      "ex": "Indiscriminate selling during a panic can destroy long-term returns.",
-      "forms": [
-       "indiscriminate"
-      ]
-     },
-     {
-      "w": "sentiment",
-      "pos": "noun",
-      "def": "the general mood or feeling of investors toward the market",
-      "ex": "Market sentiment turned negative after the announcement.",
-      "forms": [
-       "sentiment"
-      ]
-     },
-     {
-      "w": "frugal",
-      "pos": "adjective",
-      "def": "careful not to spend or use more than necessary",
-      "ex": "His frugal habits meant he saved a large proportion of his income.",
-      "forms": [
-       "frugal"
-      ]
-     },
-     {
-      "w": "fundamentals",
-      "pos": "noun",
-      "def": "the basic financial facts that show how healthy a company really is",
-      "ex": "Smart investors focus on fundamentals rather than short-term price movements.",
-      "forms": [
-       "fundamentals"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What kind of food did Warren Buffett usually eat, and where did he live?",
-     "Do people in your country generally talk openly about saving and investing money?",
-     "Do you think it is possible for an ordinary person to become wealthy just by saving carefully?"
-    ],
-    "high": [
-     "Why does the article suggest that Buffett's most famous investment moves may not be a reliable model for most people?",
-     "Have you ever made a financial decision by following what everyone else seemed to be doing — and did it work out?",
-     "Is it realistic to expect ordinary people to resist market panic and act against the crowd, or does that require a rare kind of temperament?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "headline": "Warren Buffett made billions - here's what you can learn from his approach to money",
-     "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-05"
-    }
-   ],
-   "ielts": {
-    "topic": "Money and shopping",
-    "p1": [
-     "Do you think about saving money regularly, or do you tend to spend what you earn without planning ahead?",
-     "Did anyone in your family teach you about money when you were growing up, or did you have to work it out yourself?",
-     "Do you prefer to buy things as soon as you want them, or do you usually wait and save up first?"
-    ],
-    "p2": {
-     "task": "Describe a time when you made a financial decision — big or small — that turned out to be a good one.",
-     "points": [
-      "What the decision was — for example, saving up for something, choosing not to buy something, or finding a better deal",
-      "When you made the decision and what your situation was at the time",
-      "Whether anyone advised you or whether it was entirely your own choice"
-     ],
-     "explain": "and explain what the experience taught you about how to handle money."
-    },
-    "p3": [
-     "Why do you think so many people find it difficult to save money regularly, even when they know it is a good idea?",
-     "Some people say that financial education should be a compulsory part of every school curriculum. Do you agree? What would be the challenges of doing this well?",
-     "Is it fair to say that the financial advice given by very wealthy people — such as 'invest for the long term' or 'live below your means' — is simply not realistic for most ordinary people? Why or why not?",
-     "To what extent do you think a society's attitude towards money and wealth — for example, whether it admires rich people or views them with suspicion — shapes the economic choices that individuals make?"
-    ]
-   }
-  },
-  {
-   "id": "canadian-pilot-cuba",
-   "order": 12,
-   "place": "Havana, Cuba",
-   "country": "Cuba",
-   "region": "latam",
-   "lat": 23.1136,
-   "lon": -82.3666,
-   "topic": "world",
-   "mood": "light",
-   "dateText": "5 Dec",
-   "title": {
-    "low": "Canadian man flies over Havana and drops leaflets",
-    "high": "Canadian pilot's unauthorised leaflet drop over Havana inflames US-Cuba tensions"
-   },
-   "teaser": {
-    "low": "A man flew his small plane over Cuba's capital and scattered papers calling for political change.",
-    "high": "A solo stunt over Havana has revived fears of a dangerous flashpoint between Washington and Havana."
-   },
-   "why": "Whether private citizens should be free to provoke foreign governments — and who bears responsibility when they do.",
-   "exam": "To what extent should governments be held responsible for the actions of private citizens who provoke foreign states?",
-   "hook": {
-    "low": "Have you ever done something brave that could also get you in trouble?",
-    "high": "When does individual protest become a dangerous act that a government must answer for?"
-   },
-   "text": {
-    "a2": "A Canadian man named Steven Mylrea flew a small seaplane from Florida to Cuba on a Friday. He flew low over Havana, the capital city, and dropped papers. The papers called for free elections and free speech. He also threw down pieces of beef jerky. His dog was with him on the plane.\n\nThe Cuban government was very angry. Cuba's president called it a provocation. A Cuban military jet flew over the city to chase Mylrea away. Mylrea returned safely to Florida, where police questioned him. Two days later, his plane crashed in a large area of wetlands in Florida called the Everglades. He went missing after the crash.",
-    "b1": "A Canadian man called Steven Mylrea flew a small seaplane from the Florida Keys to Cuba without permission. He flew low over Havana and dropped leaflets calling for political change, free elections, and free speech. He also dropped strips of dried beef. His dog was with him on the plane. Mylrea had posted his plans on Facebook before the flight, calling his mission \"Operation Meat Stick.\"\n\nCuba's president described the flight as a deliberate act of aggression. A Cuban military jet was sent up to chase the plane away. Mylrea returned to Florida, where authorities questioned him. Two days later, his plane crashed somewhere in the Everglades at night. Because he had been flying below radar, the exact crash location was unknown, and a search was launched.",
-    "b2": "A Canadian man, Steven Mylrea, flew a small single-engine seaplane from the Florida Keys to Havana without authorisation. He circled low over Cuba's capital, dropping leaflets that called for regime change, free elections, and free speech. He also scattered strips of beef jerky. His dog was on board. Mylrea had written about his plans openly on Facebook beforehand, naming the mission \"Operation Meat Stick\" and saying he had been called to act by God.\n\nCuba's president condemned the flight as a counter-revolutionary provocation and a military jet was scrambled to intercept the plane. Mylrea returned to Florida, where he was questioned but faced no immediate charges. His flight had broken several aviation laws and may have violated the US embargo on Cuba. Two days later, his plane crashed in the Everglades at night. Because he had been flying below radar, rescuers could not pinpoint the location, and Mylrea was listed as missing.",
-    "c1": "A Canadian man, Steven Mylrea, flew a small ultralight seaplane from the Florida Keys across the ninety miles of water separating the United States from Cuba, entering Cuban airspace without authorisation. He flew low over Havana, releasing leaflets demanding free elections, the right to bear arms, and round-the-clock surveillance of elected officials. He also dropped beef jerky. His dog was with him. He had publicised the entire plan on Facebook before departure, naming it \"Operation Meat Stick\" and describing it as a God-given mission.\n\nThe incident landed at an acutely dangerous moment. Relations between Washington and Havana have deteriorated sharply under the Trump administration, which has imposed a fuel blockade and economic sanctions on Cuba and signalled that regime change is a priority. Cuba's president called the flight \"a clear counter-revolutionary provocation.\" A military jet was scrambled over Havana, and Cuban airspace was closed for an hour. Experts noted that the history of such incursions is not harmless: in 1996 Cuba shot down two light aircraft that had been making similar flights, killing the occupants. One diplomat called Mylrea's stunt \"the kind of thing that can be a triggering event.\" Mylrea returned to Florida, where he was questioned but not immediately charged. Two days later his plane went down in the Everglades at night. Flying below radar, he left no location for rescuers to follow."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "leaflet",
-      "pos": "noun",
-      "def": "a small printed sheet given to people to share a message",
-      "ex": "The protesters handed out leaflets in the street.",
-      "forms": [
-       "leaflets"
-      ]
-     },
-     {
-      "w": "scatter",
-      "pos": "verb",
-      "def": "to throw things in many directions at once",
-      "ex": "She scattered breadcrumbs across the ground.",
-      "forms": [
-       "scattered"
-      ]
-     },
-     {
-      "w": "permission",
-      "pos": "noun",
-      "def": "agreement from someone in authority that you may do something",
-      "ex": "You need permission to enter the building.",
-      "forms": [
-       "permission"
-      ]
-     },
-     {
-      "w": "provocation",
-      "pos": "noun",
-      "def": "an action intended to make someone angry",
-      "ex": "The soldiers saw the march as a provocation.",
-      "forms": [
-       "provocation"
-      ]
-     },
-     {
-      "w": "capital",
-      "pos": "noun",
-      "def": "the city where a country's government is based",
-      "ex": "Paris is the capital of France.",
-      "forms": [
-       "capital"
-      ]
-     },
-     {
-      "w": "sovereignty",
-      "pos": "noun",
-      "def": "a country's full right to govern itself without outside interference",
-      "ex": "The invasion was an attack on the country's sovereignty.",
-      "forms": [
-       "sovereignty"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "authorisation",
-      "pos": "noun",
-      "def": "official approval to do something",
-      "ex": "The pilot flew without authorisation from air-traffic control.",
-      "forms": [
-       "authorisation",
-       "unauthorised"
-      ]
-     },
-     {
-      "w": "incursion",
-      "pos": "noun",
-      "def": "an entry into another country's territory without permission",
-      "ex": "The border incursion caused a diplomatic crisis.",
-      "forms": [
-       "incursions"
-      ]
-     },
-     {
-      "w": "scramble",
-      "pos": "verb",
-      "def": "to send military aircraft into the air urgently",
-      "ex": "Fighter jets were scrambled within minutes of the alert.",
-      "forms": [
-       "scrambled"
-      ]
-     },
-     {
-      "w": "embargo",
-      "pos": "noun",
-      "def": "an official ban on trade or contact with another country",
-      "ex": "The US has maintained an embargo on Cuba for decades.",
-      "forms": [
-       "embargo"
-      ]
-     },
-     {
-      "w": "escalating",
-      "pos": "adjective",
-      "def": "increasing steadily in seriousness or intensity",
-      "ex": "Both sides warned of an escalating conflict.",
-      "forms": [
-       "escalating"
-      ]
-     },
-     {
-      "w": "regime change",
-      "pos": "noun phrase",
-      "def": "the replacement of one government with another, often by outside force",
-      "ex": "Washington made clear that regime change was its goal.",
-      "forms": [
-       "regime change"
-      ]
-     },
-     {
-      "w": "triggering event",
-      "pos": "noun phrase",
-      "def": "a single incident that sets off a much larger crisis",
-      "ex": "Historians argue over what the triggering event of the war was.",
-      "forms": [
-       "triggering event"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What did Mylrea drop from his plane over Havana?",
-     "Do you think ordinary people in your country would be allowed to fly a small plane wherever they wanted? What rules exist?",
-     "Was Mylrea brave, foolish, or both? Give a reason for your answer."
-    ],
-    "high": [
-     "Why does the article describe the timing of Mylrea's flight as \"acutely dangerous\"? What specific events made the situation volatile?",
-     "Have you ever seen or heard of a private individual taking a political action that their government then had to respond to? What happened?",
-     "Who bears more responsibility for a provocation like this — the individual who carries it out, or the government of the country he came from? Why?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-     "date": "2026-12-05"
-    },
-    {
-     "outlet": "MercoPress",
-     "headline": "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades",
-     "url": "https://en.mercopress.com/2026/12/07/canadian-pilot-who-dropped-leaflets-over-havana-missing-after-crash-in-the-everglades?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "date": "2026-12-07"
-    }
-   ],
-   "ielts": {
-    "topic": "Crime and law",
-    "p1": [
-     "Have you ever done something that turned out to be against the rules, even though you did not plan to break them?",
-     "Do you think there are situations where it is acceptable to break a rule or law if you believe you are doing something good?",
-     "How do you usually react when you see someone doing something risky or unusual in public?"
-    ],
-    "p2": {
-     "task": "Describe a time when you or someone you know did something bold or unexpected that other people had strong opinions about.",
-     "points": [
-      "What the action was and what motivated it",
-      "When it happened and what the situation was at the time",
-      "Who reacted to it and what different people thought about it"
-     ],
-     "explain": "and explain whether, looking back, you think it was the right thing to do."
-    },
-    "p3": [
-     "Why do you think some people feel that individual action — doing something dramatic on their own — is more effective than working through official channels to bring about change?",
-     "When a private citizen from one country causes a diplomatic incident involving another country, who do you think should be held responsible — the individual, their government, or both?",
-     "Some argue that freedom of expression should protect almost any form of protest, including acts that provoke or offend foreign governments. Where, in your view, should the limits of that freedom be drawn?",
-     "To what extent do you think governments are justified in using laws designed for national security to deal with individuals whose actions are provocative but do not directly cause physical harm?"
-    ]
-   }
-  },
-  {
-   "id": "etsy-sellers-ai-protest",
-   "order": 13,
-   "place": "Brooklyn, USA",
-   "country": "USA",
-   "region": "northam",
-   "lat": 40.6782,
-   "lon": -73.9442,
-   "topic": "technology",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Sellers close their Etsy shops to fight new AI rules",
-    "high": "Etsy sellers abandon platform over AI training clause"
-   },
-   "teaser": {
-    "low": "Small businesses are shutting their Etsy shops just before Christmas because they do not want Etsy to use their work to train AI.",
-    "high": "Thousands of Etsy sellers are closing their shops during their most profitable season, refusing to accept terms that allow their creative work to train AI models."
-   },
-   "why": "Whether a company should be able to use the content its sellers post — without extra payment or consent — to build AI systems that could one day compete with those very sellers.",
-   "exam": "To what extent should online platforms be required to get explicit permission before using user-generated content to train artificial intelligence systems?",
-   "hook": {
-    "low": "Should a company be allowed to use your work for free?",
-    "high": "When a platform changes its rules after you have built your business there, do you have any real choice but to accept them?"
-   },
-   "text": {
-    "a2": "Etsy is a website where people sell handmade and creative things. Recently, Etsy changed its rules to say it can use sellers' photos and content to train AI. Many sellers are angry about this. Some have closed their shops, even though Christmas is the busiest and most important time of year for them.\n\nEtsy says it will use AI to help sellers, not to copy their work. But many sellers do not believe this. Some have moved to other websites. One artist said the new rules are not clear enough and she did not want to risk her career.",
-    "b1": "Etsy is an online marketplace where artists and makers sell their products. Just before Christmas, Etsy updated its terms and conditions to allow itself and partner companies to use sellers' content to train and improve AI systems. Many sellers are furious, and some have closed their shops even though they will lose important Christmas income as a result.\n\nEtsy says the AI technology will be used to help sellers advertise their products and detect fraud, not to copy original work. But many sellers say the language in the new terms is too vague. One jewellery designer said Etsy's own motto is \"keep commerce human,\" yet the company is asking sellers to allow their products to train AI for free. Several sellers have moved to smaller platforms or their own websites instead.",
-    "b2": "Just weeks before Christmas, thousands of Etsy sellers began closing their shops in protest at a change to the platform's terms and conditions. The new clause allows Etsy and its partners to use sellers' content to \"develop, train, test and improve\" AI systems. For many small creative businesses, Christmas sales are essential — sometimes the difference between a viable year and a failed one — which makes the timing feel deliberately calculated.\n\nEtsy insists the changes are designed to support sellers, pointing to uses such as improving search, advertising listings and detecting fraud. It has also stated it will not use seller content to train AI \"designed to replace your creativity.\" However, critics argue that the wording still leaves room for broader use, and that agreeing to it means handing over years of creative work for free. Several sellers have already migrated to rival platforms or independent websites, accepting a financial loss rather than accepting the new terms. One artist described the update as \"a stab in the back\" to the creative community.",
-    "c1": "Etsy's decision to introduce a new AI training clause to its terms of service, effective 16 December, has provoked an unusually public revolt from its seller community. The clause permits Etsy and third-party partners to use seller content to develop and improve AI and machine-learning technologies. What has made this particularly inflammatory is the timing: the weeks before Christmas are, for many small creative businesses, by far the most commercially significant of the year. Sellers who close their shops now face a direct financial penalty for exercising what should be a straightforward right — the right to withhold consent.\n\nEtsy's response has been carefully worded. It states that AI tools will support sellers through better advertising, fraud detection and product discovery, and that it will not train models \"designed to copy your original work.\" But sellers have seized on the conditional phrasing: a model not designed to copy work could still, in practice, do so. Underlying the dispute is a broader tension that runs through the entire platform economy: users generate the content, the platform captures the value, and the terms of service — updated unilaterally — determine who owns what. For sellers who built their businesses on Etsy's reach, leaving means accepting a real commercial loss. Staying means accepting terms they find ethically and professionally unacceptable. Several have chosen to leave anyway, describing the update as the moment Etsy revealed where its priorities truly lie."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "terms and conditions",
-      "pos": "noun phrase",
-      "def": "the rules you agree to when you use a service",
-      "ex": "She read the terms and conditions before making an account.",
-      "forms": [
-       "terms",
-       "conditions"
-      ]
-     },
-     {
-      "w": "content",
-      "pos": "noun",
-      "def": "things someone creates and puts online, such as photos or writing",
-      "ex": "The artist's content included hundreds of product photos.",
-      "forms": [
-       "content"
-      ]
-     },
-     {
-      "w": "platform",
-      "pos": "noun",
-      "def": "a website or app that lets people sell, share or communicate",
-      "ex": "She sold her paintings on an online platform.",
-      "forms": [
-       "platform"
-      ]
-     },
-     {
-      "w": "protest",
-      "pos": "noun",
-      "def": "an action that shows you disagree with something",
-      "ex": "Closing their shops was a form of protest.",
-      "forms": [
-       "protest"
-      ]
-     },
-     {
-      "w": "clause",
-      "pos": "noun",
-      "def": "one rule or section inside a legal document",
-      "ex": "There was a new clause in the contract about AI.",
-      "forms": [
-       "clause"
-      ]
-     },
-     {
-      "w": "fraud",
-      "pos": "noun",
-      "def": "dishonest behaviour to steal money or trick people",
-      "ex": "The website used AI to help detect fraud.",
-      "forms": [
-       "fraud"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "unilaterally",
-      "pos": "adverb",
-      "def": "done by one side only, without asking the other",
-      "ex": "The company updated the rules unilaterally, without consulting sellers.",
-      "forms": [
-       "unilaterally"
-      ]
-     },
-     {
-      "w": "vague",
-      "pos": "adjective",
-      "def": "not clear or precise enough to be fully understood",
-      "ex": "The legal language was too vague to trust.",
-      "forms": [
-       "vague"
-      ]
-     },
-     {
-      "w": "inflammatory",
-      "pos": "adjective",
-      "def": "likely to cause strong anger or argument",
-      "ex": "The timing of the announcement was seen as inflammatory.",
-      "forms": [
-       "inflammatory"
-      ]
-     },
-     {
-      "w": "consent",
-      "pos": "noun",
-      "def": "permission that someone gives freely and knowingly",
-      "ex": "Sellers felt their consent had not been properly asked for.",
-      "forms": [
-       "consent"
-      ]
-     },
-     {
-      "w": "conditional",
-      "pos": "adjective",
-      "def": "true or valid only under certain limited conditions",
-      "ex": "The company's promise was conditional and full of exceptions.",
-      "forms": [
-       "conditional"
-      ]
-     },
-     {
-      "w": "migrated",
-      "pos": "verb",
-      "def": "moved from one place or service to another",
-      "ex": "Several sellers have migrated to smaller, independent platforms.",
-      "forms": [
-       "migrated"
-      ]
-     },
-     {
-      "w": "viable",
-      "pos": "adjective",
-      "def": "able to work or survive successfully",
-      "ex": "Without Christmas sales, the business would not be viable.",
-      "forms": [
-       "viable"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Why are some Etsy sellers closing their shops at Christmas?",
-     "Have you ever read the terms and conditions of a website or app before agreeing to them?",
-     "Do you think companies should be allowed to use your photos and work to train AI?"
-    ],
-    "high": [
-     "What does the timing of Etsy's announcement suggest about how the company views its relationship with sellers?",
-     "Have you ever felt that a service you relied on changed its rules in a way that left you with no real choice?",
-     "Is it reasonable to expect people to leave a platform they depend on financially in order to defend a principle?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-     "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Technology",
-    "p1": [
-     "Do you enjoy shopping online or do you prefer going to a physical shop?",
-     "Have you ever bought anything handmade or from a small business? What was it?",
-     "Do you think it is important to support small businesses? Why or why not?"
-    ],
-    "p2": {
-     "task": "Describe a time when you felt that something of yours was used without your permission.",
-     "points": [
-      "What was taken or used without your permission",
-      "When and where this happened",
-      "Who was involved"
-     ],
-     "explain": "and explain how it made you feel and what, if anything, you did about it."
-    },
-    "p3": [
-     "Do you think companies should ask people's permission before using the things they create or share online? Why?",
-     "How do you think artificial intelligence is changing the way people work and earn money?",
-     "Some people say that if you post something publicly on the internet, you give up your right to control it. Do you agree?",
-     "To what extent do you think governments should regulate how large technology companies use the data and content that ordinary people produce?"
-    ]
-   }
-  },
-  {
-   "id": "shark-photographer-awards",
-   "order": 14,
-   "place": "Sydney, Australia",
-   "country": "Australia",
-   "region": "oceania",
-   "lat": -33.8688,
-   "lon": 151.2093,
-   "topic": "environment",
-   "mood": "light",
-   "dateText": "5 Dec",
-   "title": {
-    "low": "The best shark photos of 2026",
-    "high": "Shark photography awards shine a light on endangered species"
-   },
-   "teaser": {
-    "low": "A photographer who travelled the world to photograph sharks has won a big prize.",
-    "high": "A global competition celebrates the beauty of creatures that are among the most heavily fished on the planet."
-   },
-   "why": "Whether protecting sharks matters when many people fear them and fishing communities depend on catching them.",
-   "exam": "To what extent can wildlife photography change public attitudes towards species that people consider dangerous?",
-   "hook": {
-    "low": "Would a great photo of a shark make you feel differently about them?",
-    "high": "Can a striking photograph do more than a scientific report to shift how people feel about a dangerous animal?"
-   },
-   "text": {
-    "a2": "A photographer named Ollie Clarke has won the Shark Photographer of the Year 2026 award. He travelled to places like Japan and Mexico to take his pictures. He says sharks are some of the most endangered animals in the world.\n\nThe competition received hundreds of photos from photographers in 39 countries. The photos showed 57 different kinds of sharks, rays, and related fish. A UK charity called the Shark Trust organised the awards to help protect sharks around the world.",
-    "b1": "Ollie Clarke has won the top prize at the Shark Photographer of the Year 2026 awards. He spent years travelling the world — from Japan to Mexico — to photograph sharks in their natural environment. Clarke says the award means a great deal to him because sharks are among the most endangered and heavily fished animals on the planet.\n\nThe competition attracted hundreds of entries from 39 countries, with photographs showing 57 different species. The awards are run by the Shark Trust, a UK charity founded in 1997. The organisation works with scientists and policymakers to protect sharks at a time when their numbers are falling.",
-    "b2": "Ollie Clarke has taken the top prize at the 2026 Shark Photographer of the Year awards, winning for a body of work that took him across the world, from Japan to Mexico. Clarke described his obsession with sharks as something he has followed for many years, and said the win mattered to him personally because, in his words, these animals are \"some of the most endangered and heavily fished species on the planet.\"\n\nThe competition drew entries from 39 countries, with photographs representing 57 different species — a figure that reflects the remarkable diversity of a group that ranges from great white sharks to the tiny dwarf lanternshark. The awards are organised by the Shark Trust, a UK conservation charity established in 1997 that works with scientists, policymakers, and businesses to build a future for sharks. More than 400 species of shark exist worldwide, yet many remain poorly understood by the public.",
-    "c1": "Ollie Clarke has been named Shark Photographer of the Year 2026, winning for a portfolio built over years of travelling from Japan to Mexico in pursuit of his subjects. His acceptance statement carried a pointed message: sharks, he argued, are \"some of the most endangered and heavily fished species on the planet,\" a fact that sits uncomfortably alongside the fear and hostility many people still feel towards them.\n\nThe scale of the competition — hundreds of entries from 39 countries, covering 57 species — suggests that serious engagement with shark photography is growing. The awards are run by the Shark Trust, a UK charity founded in 1997, which brings together scientists, policymakers, businesses, and conservation professionals to press for stronger protections. The implicit argument behind the whole enterprise is that compelling images can shift public opinion in ways that data alone cannot. If people see sharks as diverse, extraordinary, and vulnerable rather than simply threatening, the thinking goes, political will for their protection may follow. Whether photography can bear that weight remains an open question, particularly when commercial fishing interests and livelihoods are part of the same conversation."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "award",
-      "pos": "noun",
-      "def": "a prize given for doing something well",
-      "ex": "She won an award for her photographs.",
-      "forms": [
-       "award",
-       "awards"
-      ]
-     },
-     {
-      "w": "endangered",
-      "pos": "adjective",
-      "def": "at serious risk of disappearing from the world",
-      "ex": "The tiger is an endangered animal.",
-      "forms": [
-       "endangered"
-      ]
-     },
-     {
-      "w": "species",
-      "pos": "noun",
-      "def": "a group of animals or plants of the same type",
-      "ex": "There are many species of shark.",
-      "forms": [
-       "species"
-      ]
-     },
-     {
-      "w": "charity",
-      "pos": "noun",
-      "def": "an organisation that helps people or animals without making money",
-      "ex": "The charity raises money for wildlife.",
-      "forms": [
-       "charity"
-      ]
-     },
-     {
-      "w": "competition",
-      "pos": "noun",
-      "def": "an event where people try to win a prize",
-      "ex": "He entered a photography competition.",
-      "forms": [
-       "competition"
-      ]
-     },
-     {
-      "w": "protect",
-      "pos": "verb",
-      "def": "to keep something safe from harm",
-      "ex": "We need to protect the oceans.",
-      "forms": [
-       "protect",
-       "protection"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "portfolio",
-      "pos": "noun",
-      "def": "a collection of work showing what someone has produced",
-      "ex": "The artist showed her portfolio to the judges.",
-      "forms": [
-       "portfolio"
-      ]
-     },
-     {
-      "w": "conservation",
-      "pos": "noun",
-      "def": "the work of keeping nature and wildlife safe",
-      "ex": "Conservation efforts have helped some species recover.",
-      "forms": [
-       "conservation"
-      ]
-     },
-     {
-      "w": "diversity",
-      "pos": "noun",
-      "def": "a wide range of different types within a group",
-      "ex": "The diversity of marine life surprised the researchers.",
-      "forms": [
-       "diversity"
-      ]
-     },
-     {
-      "w": "policymakers",
-      "pos": "noun",
-      "def": "people in government or organisations who decide official rules",
-      "ex": "Policymakers were slow to act on the new evidence.",
-      "forms": [
-       "policymakers"
-      ]
-     },
-     {
-      "w": "vulnerable",
-      "pos": "adjective",
-      "def": "at risk of being hurt or damaged",
-      "ex": "Young sharks are particularly vulnerable to fishing.",
-      "forms": [
-       "vulnerable"
-      ]
-     },
-     {
-      "w": "hostility",
-      "pos": "noun",
-      "def": "strong unfriendly or aggressive feeling towards something",
-      "ex": "Public hostility towards wolves has made conservation harder.",
-      "forms": [
-       "hostility"
-      ]
-     },
-     {
-      "w": "enterprise",
-      "pos": "noun",
-      "def": "a project or venture, especially one needing effort and organisation",
-      "ex": "The whole enterprise depended on the support of local communities.",
-      "forms": [
-       "enterprise"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Where did Ollie Clarke travel to take his shark photographs?",
-     "Are there any wildlife photography competitions in your country? Have you ever entered one?",
-     "Do you think photography is a good way to help protect endangered animals? Why or why not?"
-    ],
-    "high": [
-     "What does the number of countries and species in the competition suggest about how people's interest in sharks is changing?",
-     "Have you ever changed your opinion about a dangerous or frightening animal because of a photograph or film? What happened?",
-     "Is it fair to expect wildlife photography to do the work of conservation, or is that asking too much of an art form?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Popular Science",
-     "headline": "10 marvelous images from the 2026 Shark Photographer of the Year awards",
-     "url": "https://www.popsci.com/environment/shark-photographer-of-the-year-2026/",
-     "date": "2026-12-05"
-    }
-   ],
-   "ielts": {
-    "topic": "Nature and animals",
-    "p1": [
-     "Do you like looking at photographs of animals or nature? Why or why not?",
-     "Have you ever visited an aquarium or the ocean? What do you remember about it?",
-     "Is there a wild animal that you find particularly interesting or impressive? Which one and why?"
-    ],
-    "p2": {
-     "task": "Describe a time when you experienced or learned something that changed the way you felt about an animal or a type of wildlife.",
-     "points": [
-      "What the animal was and what you experienced or learned",
-      "When this happened and where you were",
-      "Who you were with, or whether you were alone"
-     ],
-     "explain": "and explain why this experience changed your attitude and whether it has affected your behaviour since."
-    },
-    "p3": [
-     "Why do you think some people are afraid of certain animals, such as sharks, even though attacks are quite rare?",
-     "How effective do you think photography and social media are at raising awareness about endangered species?",
-     "Some fishing communities depend on catching sharks for their income. How should governments balance conservation with the needs of those communities?",
-     "To what extent is it possible to protect species that people fear or dislike as much as species that people find beautiful or appealing?"
-    ]
-   }
-  },
-  {
-   "id": "us-jobs-fall",
-   "order": 15,
-   "place": "Washington DC, USA",
-   "country": "USA",
-   "region": "northam",
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "topic": "money",
-   "mood": "serious",
-   "dateText": "4 Dec",
-   "title": {
-    "low": "US loses jobs in November — a surprise for economists",
-    "high": "Unexpected US job losses cloud the picture ahead of Fed rate decision"
-   },
-   "teaser": {
-    "low": "The US economy lost jobs last month — nobody saw it coming.",
-    "high": "A surprise drop in US employment complicates the Federal Reserve's next move on interest rates."
-   },
-   "why": "Whether raising interest rates is the right response when the jobs market is already weakening.",
-   "exam": "To what extent should central banks prioritise controlling inflation when employment figures suggest the economy may already be slowing?",
-   "hook": {
-    "low": "Have you ever lost a job or worried about losing one?",
-    "high": "When prices are rising but jobs are disappearing, whose interests should a central bank protect?"
-   },
-   "text": {
-    "a2": "In November, the United States lost 6,000 jobs. This was a big surprise. Most economists thought the country would add around 90,000 jobs that month. Jobs grew in health care and manufacturing, but fell in transport and retail.\n\nThe unemployment rate went down slightly, from 4.1% to 4.0%. That sounds like good news, but experts are not sure things are going well. Wages rose 3% over the past year, but prices rose 3.7%. That means workers are not keeping up with the cost of living. The Federal Reserve will meet next week to decide whether to raise interest rates.",
-    "b1": "The United States lost 6,000 jobs in November, which surprised almost every economist. Most had expected the economy to add around 90,000. Health care and manufacturing grew, but transport, warehousing and retail all shed workers. On top of that, figures for September and October were revised downward — meaning the economy added 78,000 fewer jobs in those two months than officials had previously said.\n\nThe unemployment rate did fall slightly, to 4.0%, but experts warn this does not tell the full story. Wages grew 3% over the past year, while inflation sits at 3.7%, so workers are effectively getting poorer. The Federal Reserve meets next week and is expected to raise interest rates, but some members may now think more carefully before doing so.",
-    "b2": "The United States shed 6,000 jobs in November, a result that caught economists off guard — forecasts had pointed to a gain of roughly 90,000. Health care and manufacturing added workers, but transport, warehousing and retail all contracted. The surprise was made worse by a downward revision of earlier data: the economy actually added 78,000 fewer jobs in September and October combined than had been reported at the time.\n\nThe unemployment rate edged down to 4.0%, which looks positive on the surface, but analysts say the overall picture is more complicated. Average hourly earnings rose 3% over the past year, yet inflation is running at 3.7%, meaning real wages are falling. The Federal Reserve is widely expected to raise interest rates at its meeting next week, though the new figures give some policymakers reason to hesitate. One investment strategist noted that the economy is \"still motoring along,\" but that any rate rises would need to be handled carefully.",
-    "c1": "The United States lost 6,000 jobs in November, a result that confounded forecasters who had expected a gain of around 90,000. Gains in health care and manufacturing were outweighed by losses in transport, warehousing and retail. The shock was compounded by a significant downward revision to earlier figures: the Bureau of Labor Statistics confirmed that the economy added 78,000 fewer jobs in September and October than had previously been reported, casting doubt on the narrative of steady labour market resilience.\n\nThe headline unemployment rate fell from 4.1% to 4.0%, a figure that might ordinarily be welcomed, but analysts cautioned against reading it as evidence of underlying strength. With average hourly earnings rising just 3% against inflation of 3.7%, workers are losing ground in real terms — a detail that may temper the Federal Reserve's appetite for aggressive rate hikes. The Fed is still broadly expected to tighten at its year-end meeting, but Friday's data has introduced a note of caution. As one strategist put it, hiring is effectively frozen, yet so are mass layoffs — a kind of uneasy stasis that gives the central bank just enough cover to act, while warning it not to act too boldly."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "unemployment",
-      "pos": "noun",
-      "def": "the situation of not having a job",
-      "ex": "The unemployment rate fell slightly last month.",
-      "forms": [
-       "unemployment"
-      ]
-     },
-     {
-      "w": "economy",
-      "pos": "noun",
-      "def": "the system of money, work and business in a country",
-      "ex": "The economy lost jobs in November.",
-      "forms": [
-       "economy"
-      ]
-     },
-     {
-      "w": "inflation",
-      "pos": "noun",
-      "def": "the rise in prices over time",
-      "ex": "Inflation makes everyday things more expensive.",
-      "forms": [
-       "inflation"
-      ]
-     },
-     {
-      "w": "wages",
-      "pos": "noun",
-      "def": "money paid regularly for work",
-      "ex": "Wages did not keep up with rising prices.",
-      "forms": [
-       "wages"
-      ]
-     },
-     {
-      "w": "revision",
-      "pos": "noun",
-      "def": "a change to figures or information already given",
-      "ex": "A revision showed fewer jobs were added.",
-      "forms": [
-       "revision"
-      ]
-     },
-     {
-      "w": "manufacturing",
-      "pos": "noun",
-      "def": "the making of goods in factories",
-      "ex": "Manufacturing added jobs last month.",
-      "forms": [
-       "manufacturing"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "shed",
-      "pos": "verb",
-      "def": "to lose or get rid of something, used here for jobs",
-      "ex": "The company shed hundreds of jobs during the crisis.",
-      "forms": [
-       "shed"
-      ]
-     },
-     {
-      "w": "revision",
-      "pos": "noun",
-      "def": "a correction to previously published figures",
-      "ex": "The downward revision alarmed investors.",
-      "forms": [
-       "revision",
-       "revised"
-      ]
-     },
-     {
-      "w": "resilience",
-      "pos": "noun",
-      "def": "the ability to stay strong after difficulties",
-      "ex": "Analysts had praised the labour market's resilience.",
-      "forms": [
-       "resilience"
-      ]
-     },
-     {
-      "w": "tighten",
-      "pos": "verb",
-      "def": "to raise interest rates in order to slow the economy",
-      "ex": "The central bank decided to tighten again.",
-      "forms": [
-       "tighten",
-       "tightening"
-      ]
-     },
-     {
-      "w": "contraction",
-      "pos": "noun",
-      "def": "a shrinking or reduction in size or activity",
-      "ex": "Contraction in retail dragged the figures down.",
-      "forms": [
-       "contracted"
-      ]
-     },
-     {
-      "w": "temper",
-      "pos": "verb",
-      "def": "to make something less extreme or forceful",
-      "ex": "The weak data may temper the Fed's plans.",
-      "forms": [
-       "temper",
-       "tempered"
-      ]
-     },
-     {
-      "w": "stasis",
-      "pos": "noun",
-      "def": "a state in which nothing moves or changes",
-      "ex": "An uneasy stasis has settled over the jobs market.",
-      "forms": [
-       "stasis"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Which parts of the economy added jobs in November, and which parts lost them?",
-     "In your country, do people talk a lot about unemployment and rising prices? How does it affect daily life?",
-     "Do you think raising interest rates is a good way to deal with high prices? Why or why not?"
-    ],
-    "high": [
-     "Why might a falling unemployment rate still fail to reassure economists about the health of the labour market?",
-     "Have you personally felt the effect of inflation outpacing your income? How did you manage it?",
-     "Is it fair for a central bank to raise interest rates — which can cost people their jobs — in order to bring prices down?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-04"
-    }
-   ],
-   "ielts": {
-    "topic": "Money and shopping",
-    "p1": [
-     "Have you ever had a part-time job or done any work to earn money? What did you do?",
-     "Do you think it is easy or difficult for young people to find work in your country?",
-     "How important is job security to you personally when thinking about your future career?"
-    ],
-    "p2": {
-     "task": "Describe a time when you or someone you know was affected by a difficult financial situation.",
-     "points": [
-      "What the situation was and how it started",
-      "When it happened and how long it lasted",
-      "Who was affected"
-     ],
-     "explain": "and explain how the situation was dealt with and what you or they learned from it."
-    },
-    "p3": [
-     "Why do you think it matters to ordinary people whether the economy is doing well or badly, even if they are not economists?",
-     "How do you think rising prices affect people's daily lives and choices?",
-     "Some people argue that governments should protect jobs even if it costs a lot of money to do so. Do you agree?",
-     "To what extent do you think individuals can protect themselves from the effects of a national economic downturn, and how much responsibility should fall on governments?"
-    ]
-   }
-  },
-  {
-   "id": "jensen-huang-senate",
-   "order": 16,
-   "place": "Washington DC, USA",
-   "country": "USA",
-   "region": "northam",
-   "lat": 38.9072,
-   "lon": -77.0369,
-   "topic": "technology",
-   "mood": "serious",
-   "dateText": "5 Dec",
-   "title": {
-    "low": "Nvidia boss answers hard questions in US Senate",
-    "high": "Huang's Senate testimony lays bare chip smuggling and White House intervention"
-   },
-   "teaser": {
-    "low": "The head of the world's biggest chip company spent hours being questioned by US senators.",
-    "high": "Jensen Huang admitted chips were smuggled to China and revealed the extent of the Trump administration's involvement in saving his job."
-   },
-   "why": "Whether a billionaire tech CEO received special political treatment that others would never get.",
-   "exam": "To what extent should governments be able to intervene in the leadership decisions of private companies on national security grounds?",
-   "hook": {
-    "low": "Should a boss keep their job if they delete messages with the president?",
-    "high": "When a company's decisions affect national security, how much should the government be allowed to interfere?"
-   },
-   "text": {
-    "a2": "Jensen Huang is the head of Nvidia, a company that makes powerful computer chips. This week, he answered questions from US senators for several hours. The senators asked him about chips that were sent to China illegally. The US does not allow its most advanced chips to go to China because they could help the Chinese military. Huang said he now believes chips were smuggled there inside computers.\n\nHuang also said that Vice-President JD Vance called Nvidia's board to help him keep his job. Huang had resigned but came back eleven days later. He also gave $25 million to a Trump building project, around the time that a ban on selling some chips to China was lifted.",
-    "b1": "Jensen Huang, the head of chip company Nvidia, faced a difficult week in Washington. He was questioned for hours by US senators and also gave private testimony to a group of members of Congress. The hearings covered several serious topics, including chips that ended up in China in breach of US law.\n\nFor years, the US has banned its most advanced chips from being exported to China, worried they could strengthen the Chinese military. Huang had previously called reports of this \"fake news\", but this week he admitted he believes chips have been smuggled inside computers. He said Nvidia did not knowingly sell to anyone who would divert chips, but accepted the company cannot track them once they are sold. Huang also confirmed that Vice-President Vance personally contacted Nvidia's board to support his return as chief executive, and that President Trump had taken credit for the same.",
-    "b2": "Jensen Huang, chief executive of chip giant Nvidia, faced hours of questioning in Washington this week, both in a private hearing before members of Congress and in a public Senate session. The hearings covered national security, corporate governance, and his personal conduct.\n\nOn the question of chip smuggling, Huang reversed his earlier public position. He had previously dismissed reports of US chips reaching China as \"fake news\". This week he said he now believes computers containing Nvidia chips are being smuggled into the country, though he insisted the company never knowingly dealt with anyone diverting its products. He acknowledged it is difficult to track chips once they leave Nvidia's control. Senators also pressed him on a $25 million donation he made to a Trump construction project, which happened around the same time that a ban on selling certain Nvidia chips to China was lifted. Huang denied any connection. He also confirmed that Vice-President Vance personally called Nvidia's board to assure them his return posed no national security risk, and that he had regularly deleted text messages with the president.",
-    "c1": "Jensen Huang's week in Washington exposed the intersection of corporate power, political favour, and national security in ways that are rarely made so public. The Nvidia chief executive testified both behind closed doors to a House group and openly before the Senate Banking Committee, facing sustained questioning from both parties.\n\nThe most significant admission concerned chip smuggling. Having publicly dismissed such reports as \"fake news\" in 2024, Huang acknowledged this week that he believes computers carrying Nvidia chips are being illegally diverted to China. He maintained that Nvidia sells only to vetted customers and cannot be held responsible for what happens after the point of sale — a defence that satisfied few senators. The revelation matters because advanced chips are central to AI development, and their presence in China has direct military implications.\n\nEqually striking was the picture of White House involvement in Huang's reinstatement as chief executive. After resigning last month, he was returned to his post eleven days later following personal calls to Nvidia's board from Vice-President Vance, who vouched that the Justice Department saw no evidence of wrongdoing. Trump publicly took credit. The timing of a $25 million donation Huang made to a Trump building project, shortly before a chip export ban to China was relaxed, drew sharp scrutiny — though Huang rejected any suggestion of a connection. The hearings leave unresolved whether the most powerful figure in AI hardware received political protection that an ordinary executive simply would not have."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "chip",
-      "pos": "noun",
-      "def": "a very small piece of electronic equipment inside computers",
-      "ex": "Nvidia makes chips that are used in computers all over the world.",
-      "forms": [
-       "chip",
-       "chips"
-      ]
-     },
-     {
-      "w": "senator",
-      "pos": "noun",
-      "def": "a member of the upper part of the US parliament",
-      "ex": "The senator asked the boss of Nvidia many questions.",
-      "forms": [
-       "senator",
-       "senators"
-      ]
-     },
-     {
-      "w": "smuggle",
-      "pos": "verb",
-      "def": "to move something illegally across a border",
-      "ex": "Someone smuggled the computers into China without permission.",
-      "forms": [
-       "smuggled",
-       "smuggling"
-      ]
-     },
-     {
-      "w": "ban",
-      "pos": "noun",
-      "def": "an official rule that stops something",
-      "ex": "There is a ban on sending the most powerful chips to China.",
-      "forms": [
-       "ban"
-      ]
-     },
-     {
-      "w": "resign",
-      "pos": "verb",
-      "def": "to leave a job by choice",
-      "ex": "Huang decided to resign, but he came back eleven days later.",
-      "forms": [
-       "resigned"
-      ]
-     },
-     {
-      "w": "donation",
-      "pos": "noun",
-      "def": "money given to something, often to show support",
-      "ex": "He made a large donation to a building project.",
-      "forms": [
-       "donation"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "divert",
-      "pos": "verb",
-      "def": "to send something to a different place than intended, often illegally",
-      "ex": "The chips were diverted to China instead of their stated destination.",
-      "forms": [
-       "diverted",
-       "diverting"
+       "conflict of interest"
       ]
      },
      {
       "w": "testimony",
       "pos": "noun",
-      "def": "a formal spoken or written statement given in an official hearing",
-      "ex": "His testimony lasted several hours and covered many topics.",
+      "def": "a formal spoken statement, especially before a government body",
+      "ex": "Huang gave hours of testimony to congressional committees.",
       "forms": [
        "testimony"
       ]
      },
      {
-      "w": "export control",
-      "pos": "noun phrase",
-      "def": "official rules that restrict what a country can sell abroad",
-      "ex": "The company said it had followed all export control laws.",
+      "w": "alleged",
+      "pos": "adjective",
+      "def": "said to be true but not yet officially proved",
+      "ex": "She had alleged connections to Chinese intelligence.",
       "forms": [
-       "export controls"
+       "alleged",
+       "allegedly"
       ]
      },
      {
-      "w": "reinstatement",
-      "pos": "noun",
-      "def": "the act of being given back a position after losing it",
-      "ex": "His reinstatement as chief executive came after pressure from the White House.",
+      "w": "undermine",
+      "pos": "verb",
+      "def": "to weaken or damage something gradually, often from within",
+      "ex": "The scandal undermined investor confidence in the company.",
       "forms": [
-       "reinstatement"
+       "undermined"
       ]
      },
      {
-      "w": "corporate governance",
-      "pos": "noun phrase",
-      "def": "the rules and practices by which a company is controlled and run",
-      "ex": "Senators raised concerns about weak corporate governance at Nvidia.",
+      "w": "quarterly",
+      "pos": "adjective",
+      "def": "happening or produced four times a year, every three months",
+      "ex": "Companies must submit a quarterly financial report to regulators.",
       "forms": [
-       "corporate governance"
-      ]
-     },
-     {
-      "w": "distillation",
-      "pos": "noun",
-      "def": "in AI, the process of using an existing model's outputs to train a smaller, cheaper one",
-      "ex": "Chinese firms were accused of using distillation to copy American AI models.",
-      "forms": [
-       "distillation"
-      ]
-     },
-     {
-      "w": "indiscretion",
-      "pos": "noun",
-      "def": "behaviour, often personal, that falls below expected standards",
-      "ex": "Lawmakers questioned him about personal indiscretions that had become public.",
-      "forms": [
-       "indiscretions"
+       "quarterly"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "What did Jensen Huang say about chips being smuggled to China?",
-     "In your country, can powerful business leaders expect politicians to protect them? Does it happen?",
-     "Is it fair that a company can say \"we cannot track our products once they are sold\"?"
+     "Why did Nvidia's shares fall last week?",
+     "Do companies in your country have rules about employees reporting personal relationships?",
+     "Do you think a boss's personal life should affect how people judge the company?"
     ],
     "high": [
-     "What does the timing of Huang's donation and the lifting of the chip ban suggest, even if no direct link was proved?",
-     "Have you seen cases in your country where a person's political connections protected them from consequences that others would have faced?",
-     "Should the head of a company that affects national security be held to a higher standard of personal conduct than other executives?"
+     "What does Nvidia's failure to file its quarterly report on time suggest about how well its internal systems were actually working?",
+     "Have you ever worked somewhere with a code of conduct? Did people take it seriously?",
+     "Is it reasonable to hold a company's investors responsible for the personal behaviour of its chief executive?"
     ]
    },
    "sources": [
     {
      "outlet": "BBC News",
-     "headline": "The biggest revelations of Jensen Huang's week in Washington",
-     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-05"
+     "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you think it is important to have a good relationship with the people you work with?",
+     "Have you ever had a job where the rules were strict? What were they like?",
+     "Do you prefer working for a large company or a small one? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when someone in a position of authority made a poor decision at work or in an organisation you know about.",
+     "points": [
+      "What the decision was and what position the person held",
+      "When and where this happened",
+      "How the people around them reacted"
+     ],
+     "explain": "and explain what you think should have happened instead."
     },
+    "p3": [
+     "How important is it for company leaders to follow the same rules as everyone else in the organisation?",
+     "Do you think a leader's personal behaviour outside work should affect their professional position? Why or why not?",
+     "To what extent should investors and shareholders have the right to know about a senior executive's private life?",
+     "Some people argue that when a business leader's personal choices create a risk for national security, governments are right to get involved. How far do you agree with this view?"
+    ]
+   }
+  },
+  {
+   "id": "myanmar-ambassador-uk",
+   "order": 8,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "6 Dec",
+   "title": {
+    "low": "Myanmar's ex-ambassador stays in London home — but faces court",
+    "high": "UK prosecution of ousted Myanmar envoy draws fire after ICJ genocide ruling"
+   },
+   "teaser": {
+    "low": "A former ambassador refused to leave his London home after the military took over his country. Now he is on trial.",
+    "high": "Critics say the British government is undermining its own sanctions by prosecuting the diplomat it should be protecting."
+   },
+   "why": "Whether a government should prosecute someone for staying in a building when handing that building over would breach its own sanctions and benefit a regime it has condemned for genocide.",
+   "exam": "To what extent should governments be willing to override legal procedures when following those procedures would contradict their own foreign policy positions?",
+   "hook": {
+    "low": "Should you have to follow a law that helps people who have done terrible things?",
+    "high": "When following the law produces an outcome that directly benefits a regime accused of genocide, should governments find a way to stop the case?"
+   },
+   "text": {
+    "a2": "In 2021, the military took control of Myanmar. The country's ambassador in London, Kyaw Zwar Minn, refused to support the military. Because of this, the new leaders locked him out of the embassy and told him to leave the ambassador's home. He stayed.\n\nThe British government is now taking him to court for staying in the building without permission. But many people say this is wrong. Last month, the world's highest court said Myanmar's military committed genocide against a minority group called the Rohingya. Some people say Britain should drop the case, not help the military take back the house.",
+    "b1": "When Myanmar's military seized power in 2021, the country's London ambassador, Kyaw Zwar Minn, chose to support the removed civilian leader rather than the new regime. The military locked him out of the embassy and ordered him to leave the ambassador's residence in north-west London. He refused, and he still lives there today.\n\nBritain is now prosecuting him for trespassing — staying in a building he is not allowed to be in. Critics say this makes no sense. Last month, the International Court of Justice ruled that Myanmar had committed genocide against its Rohingya minority. The British government then announced new sanctions against the military. Human rights campaigners argue that sending the ambassador to court, which could end with the military getting the house back, directly contradicts those sanctions.",
+    "b2": "When Myanmar's military took power in February 2021, London ambassador Kyaw Zwar Minn publicly supported the country's deposed civilian leader. The military responded by locking him out of the embassy and ordering him to leave the official residence in north-west London. He refused. His family in Myanmar went into hiding. He has lived at the property ever since, and he has pleaded not guilty to trespassing.\n\nThe case has become more complicated since the International Court of Justice ruled last month that Myanmar committed genocide against its Rohingya minority during a 2017 military campaign. Britain's foreign secretary announced fresh sanctions and expelled a Myanmar military official from the country, saying the UK would not tolerate a representative of the military remaining on British soil. Human rights campaigner Chris Gunness argues that the prosecution cuts directly against that position: if the court case ends with the residence being handed to the military junta, that transfer could itself breach British sanctions law — meaning the government would be breaking its own rules.",
+    "c1": "In April 2021, shortly after Myanmar's military seized power, London ambassador Kyaw Zwar Minn declared his loyalty to the country's removed civilian government. The military locked him out of the embassy overnight, then ordered him to surrender the official ambassador's residence in north-west London. He refused, and despite receiving written instructions from both the Myanmar authorities and the British Foreign Office to leave, he has remained there. His relatives in Myanmar were driven into hiding. He is now 68, and he has pleaded not guilty to trespassing.\n\nThe case has grown politically toxic since the International Court of Justice ruled last month that Myanmar carried out genocide against its Rohingya minority in 2017. Britain's foreign secretary promptly imposed new sanctions and expelled the Myanmar defence attaché, declaring that no serving representative of the military would be tolerated on UK soil. Yet the trespassing prosecution continues. Chris Gunness of the Myanmar Accountability Project argues this is not merely inconsistent but potentially unlawful: if the case concludes with the residence being transferred to the military junta, that act could constitute a breach of the very sanctions the government has just announced — making the officials who brought the case criminally liable. He also contests the government's argument that it is simply fulfilling its obligations under the 1961 Vienna Convention on diplomatic relations, pointing out that the convention requires states to protect diplomatic premises, not to deliver them to a regime they have themselves condemned for genocide. The Foreign Office has declined to comment."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "trespassing",
+      "pos": "noun",
+      "def": "staying in a place that belongs to someone else without permission",
+      "ex": "He was charged with trespassing after he stayed in the building.",
+      "forms": [
+       "trespassing",
+       "trespassed"
+      ]
+     },
+     {
+      "w": "sanctions",
+      "pos": "noun",
+      "def": "official punishments, usually trade or money restrictions, that one country places on another",
+      "ex": "The government announced new sanctions against the military.",
+      "forms": [
+       "sanctions"
+      ]
+     },
+     {
+      "w": "residence",
+      "pos": "noun",
+      "def": "the official house or home where someone important lives",
+      "ex": "The ambassador refused to leave the official residence.",
+      "forms": [
+       "residence"
+      ]
+     },
+     {
+      "w": "prosecutor",
+      "pos": "noun",
+      "def": "a lawyer whose job is to try to prove in court that someone did something wrong",
+      "ex": "The prosecutor said the man had been told to leave.",
+      "forms": [
+       "prosecutor",
+       "prosecutors"
+      ]
+     },
+     {
+      "w": "coup",
+      "pos": "noun",
+      "def": "when a group, usually the military, takes power by force and removes the elected leaders",
+      "ex": "The military coup happened in February 2021.",
+      "forms": [
+       "coup"
+      ]
+     },
+     {
+      "w": "genocide",
+      "pos": "noun",
+      "def": "the deliberate killing of a large group of people because of their race or background",
+      "ex": "The court found the country guilty of genocide.",
+      "forms": [
+       "genocide"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "envoy",
+      "pos": "noun",
+      "def": "an official representative sent by a government to another country",
+      "ex": "The expelled envoy was told to leave within 24 hours.",
+      "forms": [
+       "envoy"
+      ]
+     },
+     {
+      "w": "junta",
+      "pos": "noun",
+      "def": "a group of military officers who have taken control of a country's government",
+      "ex": "The junta seized power after the election results were rejected.",
+      "forms": [
+       "junta"
+      ]
+     },
+     {
+      "w": "attaché",
+      "pos": "noun",
+      "def": "an official with a specific job who works at an embassy",
+      "ex": "The defence attaché was expelled from the country.",
+      "forms": [
+       "attaché"
+      ]
+     },
+     {
+      "w": "deposed",
+      "pos": "adjective",
+      "def": "removed from power by force",
+      "ex": "The deposed leader was placed under house arrest.",
+      "forms": [
+       "deposed"
+      ]
+     },
+     {
+      "w": "contradicts",
+      "pos": "verb",
+      "def": "goes directly against something, showing it cannot be true or consistent",
+      "ex": "Her actions contradicted the policy she had announced.",
+      "forms": [
+       "contradicts",
+       "contradicted"
+      ]
+     },
+     {
+      "w": "liable",
+      "pos": "adjective",
+      "def": "legally responsible for something wrong that happened",
+      "ex": "The officials could be liable for breaching their own sanctions.",
+      "forms": [
+       "liable"
+      ]
+     },
+     {
+      "w": "convention",
+      "pos": "noun",
+      "def": "a formal international agreement between countries on a specific matter",
+      "ex": "The convention sets out how diplomats must be treated.",
+      "forms": [
+       "convention"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "The British government told the ambassador to leave the residence. Did he follow that instruction?",
+     "In your country, would a diplomat in this situation be treated the same way, or differently?",
+     "Do you think the British government should drop the case? Why or why not?"
+    ],
+    "high": [
+     "What does it suggest about the British government's position that it is simultaneously sanctioning the Myanmar military and prosecuting the man who refused to hand them a property?",
+     "Have you ever been in a situation — at work or in life — where following the official rule felt deeply wrong?",
+     "Should legal procedures always be completed, even when the likely outcome directly contradicts a government's stated values?"
+    ]
+   },
+   "sources": [
     {
-     "outlet": "CNBC",
-     "headline": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-     "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-     "date": "2026-12-05"
+     "outlet": "The Guardian",
+     "headline": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+     "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
+     "date": "2026-12-06"
     }
    ],
    "ielts": {
     "topic": "Government and society",
     "p1": [
-     "Do you follow news about politics or business? Why or why not?",
-     "Have you ever felt that rules were applied differently to different people? Can you give an example?",
-     "Do you think powerful or wealthy people should be treated the same as everyone else by the law? Why?"
+     "Have you ever had to follow a rule that you thought was unfair? What did you do?",
+     "Do you think it is important for ordinary people to know what their government is doing? Why?",
+     "Have you ever taken a stand for something you believed in, even when it was difficult?"
     ],
     "p2": {
-     "task": "Describe a time when you witnessed or heard about someone being treated unfairly because of their status, money, or connections.",
+     "task": "Describe a time when you or someone you know had to make a difficult moral choice.",
      "points": [
-      "What happened and who was involved",
-      "When and where this took place",
-      "How the people around you reacted"
+      "What the situation was and what the choice involved",
+      "When this happened and who was affected",
+      "What decision was finally made"
      ],
-     "explain": "and explain why you thought it was unfair and what effect it had on you or others."
+     "explain": "and explain whether you think it was the right thing to do."
     },
     "p3": [
-     "Why do you think it is important for powerful business leaders to be held accountable in public, not just in private?",
-     "How much influence do you think large technology companies should have over government decisions?",
-     "Some people say that wealthy individuals and large corporations always find ways around the rules. How far do you agree?",
-     "To what extent do you think national security concerns should override the interests of private businesses in areas such as the sale of advanced technology to other countries?"
+     "In general, do you think governments are good at protecting people who speak out against injustice?",
+     "How should a country balance following its own laws with doing what it believes is morally right on the world stage?",
+     "Some people say that international courts and rulings have little real power. Do you agree?",
+     "To what extent do you think one country's government has a responsibility to protect people who are being treated unjustly by another country's leaders?"
     ]
    }
   },
   {
-   "id": "shark-attack-australia",
-   "order": 17,
-   "place": "Narooma, Australia",
-   "country": "Australia",
-   "region": "oceania",
-   "lat": -36.2167,
-   "lon": 150.1333,
+   "id": "australian-hostage-pakistan",
+   "order": 9,
+   "place": "Chagai District, Pakistan",
+   "country": "Pakistan",
+   "region": "southasia",
+   "lat": 29.0,
+   "lon": 64.9,
    "topic": "society",
    "mood": "serious",
    "dateText": "6 Dec",
    "title": {
-    "low": "Young surfer killed by shark in Australia",
-    "high": "Surfer killed in shark attack as Australia's death toll rises"
+    "low": "Australian killed after gunmen attack mine in Pakistan",
+    "high": "Australian security chief killed in militant attack on Pakistan copper mine"
    },
    "teaser": {
-    "low": "A 22-year-old man died after a shark attacked him at an Australian beach.",
-    "high": "The death of a young surfer raises fresh questions about why Australian waters have become more dangerous."
+    "low": "Armed men took workers hostage at a large mine in Pakistan. One Australian was killed.",
+    "high": "A former Australian soldier was shot after militants seized dozens of workers at one of the world's largest undeveloped copper deposits."
    },
-   "why": "Whether more people in the water explains the rise in attacks, or whether beaches need stricter protection.",
-   "exam": "To what extent should governments intervene to protect people from natural dangers in public spaces?",
+   "why": "Whether foreign workers should take jobs in regions with serious security warnings, and who is responsible when they are killed.",
+   "exam": "To what extent should governments and companies share responsibility for the safety of workers in high-risk regions?",
    "hook": {
-    "low": "Would you go in the sea if sharks had been seen nearby?",
-    "high": "How much risk should people accept when choosing to swim or surf in waters known to have sharks?"
+    "low": "Would you take a well-paid job in a dangerous country?",
+    "high": "How much risk should a worker accept for a high-paying job in a country with a serious security warning?"
    },
    "text": {
-    "a2": "A 22-year-old surfer named Phillip Davies died after a shark attacked him at Handkerchief Beach, near the town of Narooma in eastern Australia. He went into the water early on Sunday morning and did not come back. Emergency services found human remains and part of his surfboard.\n\nThis was not the first attack in Australia this year. There were five shark deaths in the country in 2026. Local officials closed Handkerchief Beach and several other beaches nearby. The local mayor asked people to stay out of the water and respect the closures.",
-    "b1": "A 22-year-old surfer, Phillip Davies, died after a shark attacked him at Handkerchief Beach near Narooma, about 400 kilometres south of Sydney. He entered the water early on Sunday and did not return. Emergency services were called after reports of an attack, and a search later found human remains along with part of his surfboard.\n\nThe death was the sixth from a shark attack in Australia in 2026. Police closed Handkerchief Beach and several nearby beaches. The local mayor called on people to stay out of the water. The beach is not regularly checked by drones used to detect sharks. Official figures show that shark attacks in Australia have slowly increased over the past 30 years, though experts say better data collection and more people using the ocean are partly responsible.",
-    "b2": "A 22-year-old local surfer, Phillip Davies, was killed by a shark at Handkerchief Beach near Narooma, New South Wales, early on Sunday morning. Emergency services were alerted after reports that he had not resurfaced following an attack. A search operation recovered human remains and part of his surfboard. The beach, which is not routinely monitored by shark-detection drones, was closed along with several neighbouring beaches. The local mayor urged the public to respect the closures.\n\nThe attack was the sixth shark fatality in Australia in 2026. Earlier in the year, a 12-year-old boy was killed in Sydney Harbour, and two spearfishers died in separate incidents in Queensland and Western Australia. Official data shows that the average number of shark attacks in Australia has risen from around eight to ten a year in the 1990s to around 25 a year more recently. Experts attribute this partly to a growing coastal population, more people taking up water sports, and improved incident reporting rather than a straightforward increase in shark numbers or aggression.",
-    "c1": "The death of 22-year-old Phillip Davies at Handkerchief Beach near Narooma, New South Wales, was the sixth fatal shark attack recorded in Australia in 2026, a year that has tested the country's approach to managing its coastline. Davies entered the water alone on a Sunday morning and never resurfaced. A search recovered human remains and part of his surfboard. The beach is not covered by the drone surveillance used at more popular stretches of coast, a gap in protection that will likely attract scrutiny.\n\nThe pattern of attacks across 2026 has been stark: a 12-year-old boy killed in Sydney Harbour in January, two spearfishers dead in separate incidents in Queensland and Western Australia, and a woman at Coogee Beach who lost an arm after multiple bites and spent ten days in an induced coma. Official statistics show average shark fatalities in Australia running at around 2.8 per year over the past decade, against a long-term upward trend in bite incidents. Experts are careful to point out that this trend reflects compounding human factors — a larger coastal population, greater participation in water sports, and wetsuits that allow longer time in the water — rather than sharks becoming more predatory. The harder question, which each new death sharpens, is what level of risk society is prepared to accept and how much it is willing to spend to reduce it."
+    "a2": "Armed men attacked a mining camp in Balochistan, a region in south-west Pakistan. They took about 24 workers hostage. Eight people were killed: one Australian, two South Africans, and five Pakistanis. All seven attackers were also killed when Pakistani soldiers launched a rescue operation.\n\nThe Australian who died was Shane Hudson, a former soldier. He had worked as head of security at the Reko Diq copper and gold mine since 2024. Before he was killed, he appeared in a video and asked for help. Australia's prime minister said the country strongly condemned the attack.",
+    "b1": "Gunmen attacked a camp at the Reko Diq copper and gold mine in Balochistan, south-west Pakistan, and took around 24 workers hostage. Eight people were killed: one Australian, two South Africans, and five Pakistanis. Pakistani army forces launched a rescue operation, evacuated more than a thousand workers, and killed all seven attackers.\n\nThe Australian who died was Shane Hudson, a former army warrant officer who had worked as head of security at the mine since 2024. Before he was killed, he appeared in a hostage video asking for his life and the safety of all Reko Diq workers. Australia's prime minister condemned the attack and said consular officials were supporting other Australians who had been at the site.",
+    "b2": "Militants stormed the camp of the Reko Diq copper and gold mine in Chagai district, Balochistan, taking around 24 workers hostage. Eight people were killed: one Australian, two South Africans, and five Pakistanis, including one member of the security forces. Pakistani army units launched a several-hour rescue operation, evacuated more than a thousand workers, and killed all seven attackers. The gunmen filmed propaganda videos before carrying out the killings.\n\nThe Australian killed was Shane Hudson, a former warrant officer who had served with the 1RAR regiment in Townsville and had been head of security at the mine since 2024. In a hostage video recorded after the attack, he appealed to the international community for his release and for the safety of all staff. Both Australia and Pakistan strongly condemned the attack. The Reko Diq project, not yet in production, holds one of the world's largest undeveloped copper and gold deposits, and is owned jointly by Canadian miner Barrick and Pakistani state companies. Balochistan has faced a long-running separatist insurgency, with militants claiming the central government exploits the region's resources.",
+    "c1": "Militants from the group Fitna-ul-Hindustan attacked the camp of the Reko Diq copper and gold mine in Chagai district, Balochistan, seizing roughly 24 workers and killing eight: one Australian, two South Africans, and five Pakistanis. Pakistani army units responded with a rescue operation lasting several hours, evacuating more than a thousand workers and killing all seven attackers. The gunmen recorded propaganda videos before carrying out the killings, underscoring that the attack was intended as a public act of violence as much as a tactical one.\n\nThe Australian who died, Shane Hudson, was a former warrant officer who had served with the 1RAR regiment in Townsville before becoming head of security at Reko Diq in 2024. In a video recorded after he was seized, he asked the international community to secure his release and that of his colleagues. His death raises difficult questions that neither government nor company has fully addressed. Australia's own travel advice rated Balochistan at its highest warning level, cautioning that foreign nationals may be specifically targeted — yet Hudson and others were working there. The Reko Diq project is of enormous commercial value: it sits on one of the world's largest undeveloped copper and gold deposits, with Barrick holding a 50% stake alongside Pakistani state entities. Balochistan's insurgency is rooted in longstanding grievances about who benefits from the province's mineral wealth, which means the mine itself was always a likely target. The attack forces a reckoning with how much danger companies and workers will accept in pursuit of that wealth."
    },
    "words": {
     "low": [
      {
-      "w": "attack",
+      "w": "hostage",
       "pos": "noun",
-      "def": "a sudden act of violence against someone",
-      "ex": "The shark attack happened early in the morning.",
+      "def": "a person held by force until demands are met",
+      "ex": "The gunmen took workers hostage at the camp.",
+      "forms": [
+       "hostage"
+      ]
+     },
+     {
+      "w": "attack",
+      "pos": "noun/verb",
+      "def": "a violent act against people or a place",
+      "ex": "Armed men carried out an attack on the mine.",
       "forms": [
        "attack",
        "attacked"
       ]
      },
      {
-      "w": "remains",
-      "pos": "noun",
-      "def": "parts of a person's body found after death",
-      "ex": "Emergency services found human remains on the beach.",
-      "forms": [
-       "remains"
-      ]
-     },
-     {
-      "w": "surfboard",
-      "pos": "noun",
-      "def": "a long board used for riding waves",
-      "ex": "Part of his surfboard was found in the water.",
-      "forms": [
-       "surfboard"
-      ]
-     },
-     {
-      "w": "closure",
-      "pos": "noun",
-      "def": "the act of shutting a place so people cannot enter",
-      "ex": "The closure of the beach kept swimmers safe.",
-      "forms": [
-       "closures"
-      ]
-     },
-     {
-      "w": "emergency services",
-      "pos": "noun phrase",
-      "def": "the police, fire brigade, and ambulance teams",
-      "ex": "Emergency services arrived at the beach quickly.",
-      "forms": [
-       "emergency services"
-      ]
-     },
-     {
-      "w": "detect",
-      "pos": "verb",
-      "def": "to discover or notice something",
-      "ex": "Drones are used to detect sharks near beaches.",
-      "forms": [
-       "detect"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "fatality",
-      "pos": "noun",
-      "def": "a death caused by an accident or disaster",
-      "ex": "The attack was the sixth shark fatality of the year.",
-      "forms": [
-       "fatality",
-       "fatalities"
-      ]
-     },
-     {
-      "w": "surveillance",
-      "pos": "noun",
-      "def": "close watch kept over a place or person",
-      "ex": "Drone surveillance helps warn swimmers about sharks.",
-      "forms": [
-       "surveillance"
-      ]
-     },
-     {
-      "w": "attribute",
-      "pos": "verb",
-      "def": "to say that something is caused by a particular thing",
-      "ex": "Experts attribute the rise in attacks to more people using the ocean.",
-      "forms": [
-       "attribute",
-       "attributed"
-      ]
-     },
-     {
-      "w": "induced coma",
-      "pos": "noun phrase",
-      "def": "a state of deep unconsciousness created by doctors to protect the body",
-      "ex": "She spent ten days in an induced coma after the attack.",
-      "forms": [
-       "induced coma"
-      ]
-     },
-     {
-      "w": "scrutiny",
-      "pos": "noun",
-      "def": "very careful and critical examination",
-      "ex": "The gap in beach protection will face public scrutiny.",
-      "forms": [
-       "scrutiny"
-      ]
-     },
-     {
-      "w": "compounding",
-      "pos": "adjective",
-      "def": "adding to and making something worse or more complex",
-      "ex": "Several compounding factors explain the rise in incidents.",
-      "forms": [
-       "compounding"
-      ]
-     },
-     {
-      "w": "predatory",
-      "pos": "adjective",
-      "def": "hunting and killing other animals for food, in an aggressive way",
-      "ex": "Scientists do not believe sharks are becoming more predatory toward humans.",
-      "forms": [
-       "predatory"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Where did the shark attack happen, and how old was the victim?",
-     "Are beaches in your country ever closed for safety reasons? What happens when they are?",
-     "Do you think people should still be allowed to surf on beaches where sharks have been seen?"
-    ],
-    "high": [
-     "What does the article suggest is the main reason shark attack numbers have risen, and why is this distinction important?",
-     "Have you ever visited a place that felt genuinely dangerous? Did that change how you felt about going there?",
-     "Who do you think should be responsible for protecting people at beaches — the government, local authorities, or the individuals themselves?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "headline": "Surfer dies in shark attack in eastern Australia",
-     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-06"
-    },
-    {
-     "outlet": "DW",
-     "headline": "Human remains found after shark attack on surfer in Australia",
-     "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Sport",
-    "p1": [
-     "Do you enjoy any water sports or activities, such as swimming or surfing? Why or why not?",
-     "How important is safety to you when you do sport or outdoor activities?",
-     "Have you ever done a sport or activity that felt a little risky? How did you feel about that?"
-    ],
-    "p2": {
-     "task": "Describe an outdoor activity or sport that you have done or would like to try that involves some element of risk.",
-     "points": [
-      "What the activity was",
-      "When you did it or when you would like to do it, and where",
-      "Who you were with or who you would want to be with"
-     ],
-     "explain": "and explain what attracted you to it and how you thought about the risks involved."
-    },
-    "p3": [
-     "How do you think societies should decide which public spaces, such as beaches, need safety measures and which should be left as they are?",
-     "Some people say that if you choose a risky activity, you accept the consequences. Do you think that is a fair view?",
-     "How do you think the media's coverage of dramatic events, such as shark attacks, can affect people's behaviour and attitudes out of proportion to the actual risk?",
-     "To what extent do you think it is possible to balance the needs of wildlife conservation with the safety and recreational needs of local communities?"
-    ]
-   }
-  },
-  {
-   "id": "lionesses-world-cup",
-   "order": 18,
-   "place": "London, UK",
-   "country": "UK",
-   "region": "europe",
-   "lat": 51.5074,
-   "lon": -0.1278,
-   "topic": "sport",
-   "mood": "light",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "England women prepare for the 2027 World Cup",
-    "high": "Lionesses face a generational shift before Brazil"
-   },
-   "teaser": {
-    "low": "England are going to the World Cup, but the team is changing fast.",
-    "high": "Qualifying is done — now Wiegman must rebuild without losing ground at the top."
-   },
-   "why": "Whether a team in transition can still be expected to win a major tournament, and who decides what counts as success.",
-   "exam": "To what extent should national sports teams be judged by results alone, rather than by the quality of a longer-term development process?",
-   "hook": {
-    "low": "Can a team still win when half the players are new?",
-    "high": "When a successful team rebuilds with younger players, should fans lower their expectations?"
-   },
-   "text": {
-    "a2": "England's women's football team, known as the Lionesses, have qualified for the 2027 World Cup in Brazil. They beat Ukraine 7-0 over two games. It was not easy to qualify, but they did it. Coach Sarina Wiegman will now prepare her team for next summer.\n\nThe team is changing. Older players are retiring and younger ones are coming in. Only nine players from the 2022 squad played against Ukraine. Wiegman says she is excited about this new challenge. The big question is whether England can reach the final again with so many new faces.",
-    "b1": "England qualified for the 2027 World Cup in Brazil after beating Ukraine 7-0 across two games. It was not the smooth journey fans expected — England finished second in their qualifying group and had to win two playoff rounds. But the job is done, and they enter the World Cup draw as the second-ranked team in the world.\n\nCoach Sarina Wiegman has signed a new contract and is focused on blending experienced players with a younger generation. Only nine players from England's 2022 squad featured in the Ukraine games. Several young players who came through the under-23 programme are now part of the senior setup. England have done extraordinary things in recent years, winning two major tournaments, but they are at the start of a new cycle. The question for Brazil is whether a changing team can still challenge for the trophy.",
-    "b2": "England's women qualified for the 2027 World Cup in Brazil with a 7-0 aggregate win over Ukraine, entering the draw as the world's second-ranked side. That position keeps them on the opposite side of the draw from holders Spain. Qualifying was harder than expected — England came second in their group and needed two playoff rounds — but the result is what matters.\n\nThe more interesting story now is what kind of team will travel to Brazil. Coach Sarina Wiegman has talked openly about the challenge of transition. Several long-serving players have retired, and of the 23-player squad from the 2022 home Euros, just nine featured against Ukraine. Younger players from the recently restored under-23 programme are being introduced gradually. England have also lost key backroom staff and face a busy Nations League schedule with little room for experimentation. Having won two of three recent major tournament finals, expectations remain high. But Wiegman is working with a squad at the beginning of a new cycle, and some rival nations are arguably further along in theirs.",
-    "c1": "England's women qualified for the 2027 World Cup in Brazil after a harder-than-expected route — they finished second in their qualifying group and needed two playoff wins to secure their place. They go into Friday's draw ranked second in the world, which guarantees they will be kept apart from holders Spain. The aggregate score of 7-0 against Ukraine flatters the smoothness of the journey.\n\nThe real question now is what a transitioning England side can realistically achieve in Brazil. Wiegman, who recently renewed her contract, has been candid about the scale of the rebuild. Only nine players from the 2022 Euros squad played against Ukraine, and several prominent figures — including Millie Bright, celebrated on the Wembley pitch before the game — have retired from international football. Younger players from a revived under-23 programme are being introduced gradually, but the Nations League calendar, with its competitive fixtures against Austria, Portugal and France, leaves limited space for experimentation. The investment in English women's football remains among the highest in the world, and the structural foundations are strong. But England's rivals are not standing still, and some are arguably further into their own rebuilding cycles. Whether the combination of deep investment, a coherent development pathway and Wiegman's proven tournament record is enough to keep a team mid-transition competing at the very highest level is the central question hanging over the road to Brazil."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "qualify",
-      "pos": "verb",
-      "def": "to earn the right to take part in a competition",
-      "ex": "England had to play extra games to qualify for the World Cup",
-      "forms": [
-       "qualified",
-       "qualifying"
-      ]
-     },
-     {
-      "w": "squad",
-      "pos": "noun",
-      "def": "the group of players chosen to represent a team",
-      "ex": "The coach named her squad for the tournament",
-      "forms": [
-       "squad"
-      ]
-     },
-     {
-      "w": "cycle",
-      "pos": "noun",
-      "def": "a period in which a team grows, peaks and then changes",
-      "ex": "The team is at the start of a new cycle",
-      "forms": [
-       "cycle",
-       "new cycle"
-      ]
-     },
-     {
-      "w": "transition",
-      "pos": "noun",
-      "def": "the process of changing from one state to another",
-      "ex": "The team is in transition, with older players leaving",
-      "forms": [
-       "transition",
-       "transitioning"
-      ]
-     },
-     {
-      "w": "aggregate",
-      "pos": "noun",
-      "def": "the total score from more than one game",
-      "ex": "England won 7-0 on aggregate over two matches",
-      "forms": [
-       "aggregate"
-      ]
-     },
-     {
-      "w": "retire",
-      "pos": "verb",
-      "def": "to stop playing sport at the highest level",
-      "ex": "Several experienced players retired before the new tournament",
-      "forms": [
-       "retired",
-       "retiring"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "integration",
-      "pos": "noun",
-      "def": "the process of bringing new members into an established group",
-      "ex": "The gradual integration of young players takes time",
-      "forms": [
-       "integration"
-      ]
-     },
-     {
-      "w": "generation",
-      "pos": "noun",
-      "def": "a group of people or players of roughly the same age",
-      "ex": "A new generation of players is coming through",
-      "forms": [
-       "generation",
-       "generational"
-      ]
-     },
-     {
-      "w": "experimentation",
-      "pos": "noun",
-      "def": "trying different things to see what works best",
-      "ex": "A busy schedule leaves little room for experimentation",
-      "forms": [
-       "experimentation"
-      ]
-     },
-     {
-      "w": "qualification",
-      "pos": "noun",
-      "def": "the process of earning a place in a competition",
-      "ex": "Olympic qualification depends on Nations League results",
-      "forms": [
-       "qualification"
-      ]
-     },
-     {
-      "w": "adversity",
-      "pos": "noun",
-      "def": "serious difficulty or misfortune",
-      "ex": "The team showed they could succeed despite real adversity",
-      "forms": [
-       "adversity"
-      ]
-     },
-     {
-      "w": "pathway",
-      "pos": "noun",
-      "def": "a planned route for developing skills over time",
-      "ex": "The under-23 programme forms part of a clear development pathway",
-      "forms": [
-       "pathway"
-      ]
-     },
-     {
-      "w": "contender",
-      "pos": "noun",
-      "def": "a team or person with a real chance of winning",
-      "ex": "England remain a serious contender despite the squad changes",
-      "forms": [
-       "contender"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "How did England qualify for the 2027 World Cup, and was it straightforward?",
-     "In your country, do people follow the women's national football team as closely as the men's? Why or why not?",
-     "Do you think a team that is changing a lot can still win a World Cup? Why?"
-    ],
-    "high": [
-     "What does the article suggest about the difficulty of maintaining success when a team is rebuilding?",
-     "Have you ever supported a team or organisation going through a big change? How did it feel?",
-     "Should fans and journalists lower their expectations when a successful team is in transition, or does that simply excuse underperformance?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-     "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Sport",
-    "p1": [
-     "Do you enjoy watching or playing team sports? Which ones?",
-     "Have you ever supported a sports team through a difficult period? How did that feel?",
-     "Do you think it is more exciting to watch an experienced team or a younger team full of new players? Why?"
-    ],
-    "p2": {
-     "task": "Describe a time when you or a team or group you were part of went through a period of change.",
-     "points": [
-      "What was changing and why",
-      "When this happened and how long the transition took",
-      "Who was involved and what different people's attitudes were"
-     ],
-     "explain": "and explain how you felt about the changes and whether you think they turned out well in the end."
-    },
-    "p3": [
-     "Why do you think success in sport matters so much to people, even when they are not playing themselves?",
-     "How should a sporting organisation decide what counts as success — winning trophies, developing young players, or something else?",
-     "Some people argue that women's sport still does not receive the same respect or investment as men's sport. How far do you agree with that in your country?",
-     "To what extent do you think a coach or manager is responsible for the long-term success of a team, as opposed to the individual talent of the players?"
-    ]
-   }
-  },
-  {
-   "id": "trump-renames-forest",
-   "order": 19,
-   "place": "San Bernardino, California, USA",
-   "country": "USA",
-   "region": "northam",
-   "lat": 34.1083,
-   "lon": -116.982,
-   "topic": "culture",
-   "mood": "light",
-   "dateText": "5 Dec",
-   "title": {
-    "low": "Trump gives a California forest John Wayne's name",
-    "high": "Trump renames forest and mountain peak in John Wayne dispute"
-   },
-   "teaser": {
-    "low": "After a local airport removed John Wayne's name, Trump put it on a national forest instead.",
-    "high": "Trump's executive orders escalate a dispute over a film star's racist past and who controls public naming rights."
-   },
-   "why": "When a public figure held racist views, should their name stay on public places — and who gets to decide?",
-   "exam": "To what extent should governments be able to override local decisions about how public places are named?",
-   "hook": {
-    "low": "Should a famous person's bad opinions change how we remember them?",
-    "high": "When a celebrated figure held views we now find unacceptable, should their public honours be removed?"
-   },
-   "text": {
-    "a2": "John Wayne was a famous American actor. He died in 1979. For many years, an airport in Orange County, California had his name. But in December 2026, local officials voted to remove his name from the airport. They said he made racist comments in a 1971 interview.\n\nPresident Trump was unhappy with this decision. He signed an order to rename the San Bernardino National Forest \"John Wayne National Forest.\" He also gave Wayne's name to a nearby mountain. Trump did this at an event in California with members of Wayne's family.",
-    "b1": "John Wayne was a Hollywood actor famous for cowboy and war films. He won an Oscar in 1969 and became one of America's best-known film stars. After he died in 1979, an airport in Orange County, California was named after him.\n\nIn December 2026, local officials voted to remove his name from the airport. They pointed to a 1971 interview in which Wayne expressed support for white supremacy and made insulting comments about Black people and Native Americans. President Trump disagreed with the decision. He signed executive orders renaming a national forest and a mountain peak after Wayne. Trump called the actor \"a real guy\" and \"an American icon.\" Wayne's family said they would continue to celebrate his life and legacy.",
-    "b2": "John Wayne, nicknamed \"The Duke,\" was one of Hollywood's most recognisable stars, known mainly for westerns and war films. He won an Academy Award for his role in True Grit in 1969. When he died in 1979, an airport in Orange County, California was renamed in his honour.\n\nIn December 2026, the Orange County Board of Supervisors voted to remove his name from the airport, citing renewed attention to a 1971 interview in which Wayne expressed support for white supremacy and made deeply offensive remarks about Black people and Native Americans. President Trump publicly criticised the decision and signed executive orders renaming the San Bernardino National Forest and a nearby mountain peak after Wayne. He praised Wayne as an American icon and signed the orders at an event with Wayne's family present. The move was part of a broader pattern: Trump has also renamed the Gulf of Mexico and Lake Ontario under similar executive orders.",
-    "c1": "John Wayne built one of Hollywood's most enduring careers playing soldiers and cowboys, winning an Academy Award for True Grit in 1969. After his death in 1979, Orange County named its airport after him. For decades that honour went largely unchallenged, but in December 2026 the county's Board of Supervisors voted 3-2 to remove his name, citing a 1971 interview in which Wayne stated his support for white supremacy and made contemptuous remarks about Black people and Native Americans. The board also noted that a plain regional name would better serve the airport's commercial and tourism identity — suggesting the decision was not purely symbolic.\n\nPresident Trump moved quickly. At an event in Simi Valley, he signed executive orders renaming the San Bernardino National Forest and directing the Interior Department to rename a nearby mountain peak in Wayne's honour. The Transportation Secretary separately confirmed that federal aviation charts would keep the Wayne name regardless of the county's choice. Critics will note the tension at the heart of the dispute: a federal government overriding a local democratic vote to preserve a name bound up with a figure whose recorded words remain, in plain language, indefensible. Supporters argue that Wayne's artistic legacy and his place in American cultural identity outweigh remarks made half a century ago. The question of who controls the story of a public figure — and who has the authority to settle it — remains open."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "rename",
-      "pos": "verb",
-      "def": "to give a new name to something",
-      "ex": "The city decided to rename the old stadium after a local hero.",
-      "forms": [
-       "renamed",
-       "renaming"
-      ]
-     },
-     {
-      "w": "official",
-      "pos": "noun",
-      "def": "a person with an important job in government or an organisation",
-      "ex": "Local officials met to discuss the new road.",
-      "forms": [
-       "officials"
-      ]
-     },
-     {
-      "w": "legacy",
-      "pos": "noun",
-      "def": "what someone leaves behind after they die, such as their work or reputation",
-      "ex": "The teacher's legacy was the hundreds of students she helped.",
-      "forms": [
-       "legacy"
-      ]
-     },
-     {
-      "w": "interview",
-      "pos": "noun",
-      "def": "a meeting where someone is asked questions, often recorded or printed",
-      "ex": "The actor gave a long interview to a magazine.",
-      "forms": [
-       "interview"
-      ]
-     },
-     {
-      "w": "executive order",
-      "pos": "noun",
-      "def": "an official instruction given directly by a president or leader",
-      "ex": "The president signed an executive order late on Friday.",
-      "forms": [
-       "executive order",
-       "executive orders"
-      ]
-     },
-     {
-      "w": "honour",
-      "pos": "verb",
-      "def": "to show respect for someone, often by naming something after them",
-      "ex": "The town decided to honour the soldier with a statue.",
-      "forms": [
-       "honour",
-       "named in his honour"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "escalate",
-      "pos": "verb",
-      "def": "to make a disagreement or situation become more serious",
-      "ex": "The argument escalated when both sides refused to compromise.",
-      "forms": [
-       "escalated",
-       "escalating"
-      ]
-     },
-     {
-      "w": "scrutiny",
-      "pos": "noun",
-      "def": "very careful and critical attention paid to something",
-      "ex": "The company faced scrutiny over how it treated its workers.",
-      "forms": [
-       "renewed scrutiny"
-      ]
-     },
-     {
-      "w": "supremacy",
-      "pos": "noun",
-      "def": "the belief or state of being more powerful or more important than others",
-      "ex": "The document revealed his support for racial supremacy.",
-      "forms": [
-       "white supremacy"
-      ]
-     },
-     {
-      "w": "indefensible",
-      "pos": "adjective",
-      "def": "impossible to justify or defend",
-      "ex": "His behaviour during the meeting was indefensible.",
-      "forms": [
-       "indefensible"
-      ]
-     },
-     {
-      "w": "override",
-      "pos": "verb",
-      "def": "to use authority to cancel or reverse someone else's decision",
-      "ex": "The regional court moved to override the local ruling.",
-      "forms": [
-       "overriding"
-      ]
-     },
-     {
-      "w": "contemptuous",
-      "pos": "adjective",
-      "def": "showing a strong feeling that someone or something is worthless",
-      "ex": "His contemptuous remarks shocked the audience.",
-      "forms": [
-       "contemptuous"
-      ]
-     },
-     {
-      "w": "enduring",
-      "pos": "adjective",
-      "def": "lasting for a long time without fading",
-      "ex": "She built an enduring reputation as one of the country's finest writers.",
-      "forms": [
-       "enduring"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What did the Orange County officials decide to do with John Wayne's name, and why?",
-     "Is it common in your country to name airports or public places after famous people? Can you think of an example?",
-     "Do you think a person's racist opinions should affect how we remember their achievements? Why or why not?"
-    ],
-    "high": [
-     "What does Trump's use of executive orders to rename federal land suggest about the limits of local democratic decisions in the United States?",
-     "Has your country ever had a public debate about removing a historical name from a building, street, or monument? What happened?",
-     "Is it possible to separate a public figure's artistic or historical contribution from their personal beliefs, or should the two always be judged together?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "headline": "Trump renames California forest after film star John Wayne",
-     "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-05"
-    },
-    {
-     "outlet": "The Hindu",
-     "headline": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
-     "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece",
-     "date": "2026-12-07"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Is there a famous person from your country that most people admire?",
-     "Do you think it is important to remember historical figures? Why or why not?",
-     "Have you ever visited a place that was named after a famous person?"
-    ],
-    "p2": {
-     "task": "Describe a time when you changed your opinion about a person you had admired.",
-     "points": [
-      "who the person was and why you admired them",
-      "when you found out something that changed how you felt",
-      "how you felt after learning this new information"
-     ],
-     "explain": "and explain what you did with your changed opinion — did you talk about it, keep it private, or do something else?"
-    },
-    "p3": [
-     "Do you think public places should be named after famous people? Why or why not?",
-     "What should happen when a person who has a building or street named after them is later found to have done something wrong?",
-     "Who do you think should have the power to decide whether a public name is changed — local people, the government, or someone else?",
-     "Some people say that removing a name from a building erases history, while others say it causes harm to leave it. How do you think societies can balance these two concerns?"
-    ]
-   }
-  },
-  {
-   "id": "france-indigenous-remains",
-   "order": 20,
-   "place": "Paris, France",
-   "country": "France",
-   "region": "europe",
-   "lat": 48.8566,
-   "lon": 2.3522,
-   "topic": "culture",
-   "mood": "serious",
-   "dateText": "4 Dec",
-   "title": {
-    "low": "France gives back the bones of six people shown in a Paris zoo",
-    "high": "France returns remains of Indigenous people displayed in a 19th-century human zoo"
-   },
-   "teaser": {
-    "low": "Six people from South America died in Paris 134 years ago. Their remains are finally going home.",
-    "high": "A Paris ceremony marks the return of six Indigenous remains held in museum storage for over a century."
-   },
-   "why": "Whether a formal ceremony and official words are enough — or whether much more is owed.",
-   "exam": "To what extent should governments today be held responsible for crimes committed by earlier generations?",
-   "hook": {
-    "low": "Should a country say sorry for something that happened 130 years ago?",
-    "high": "When a country apologises for historical crimes, what should that apology actually involve?"
-   },
-   "text": {
-    "a2": "In 1892, 33 people from South America were brought to Paris. They came from the Kali'na and Arawak peoples. They were told they would have a better life. Instead, people paid money to look at them in an amusement park. Eight of them died there, including six whose remains were kept in a French museum for 134 years.\n\nIn December 2026, France gave the remains back. President Macron said it was an \"act of truth\" and called what happened \"a dark chapter\" in French history. A ceremony was held in Paris. A chief from French Guiana said: \"We are waiting for you at home.\"",
-    "b1": "In 1892, a French explorer brought 33 people from South American tribes to Paris. They had been promised money and a good life. Instead, they were put on display at an amusement park, where crowds paid to watch them. They were kept semi-naked in winter conditions, and eight of them died from illnesses including pneumonia.\n\nFor 134 years, the remains of six of those people were stored in a French museum. In 2026, France returned them in a ceremony attended by President Macron, who called it an \"act of truth\". A delegation from French Guiana received the remains. A shaman led prayers, and the community's chief said the ancestors would be welcomed home.",
-    "b2": "In 1892, a French explorer brought 33 people from the Kali'na and Arawak peoples of the Amazon to Paris. They had been promised money and a better life. Instead, paying crowds came to stare at them at the Jardin d'Acclimatation amusement park. Left in winter cold with almost no clothing, eight of them died of respiratory illnesses. Their remains were then stored in museum collections for over a century.\n\nIn December 2026, France returned the remains of six of those people at a ceremony in Paris. President Macron described it as confronting \"a dark chapter in France's history.\" The handover was led in part by Corinne Toka-Devilliers, whose own ancestor had survived the original group. A historian involved in the case said the exhibitions had created \"everyday racism\" by presenting people as curiosities to be watched. A deputy mayor of Paris noted that human beings had been \"exhibited like animals\" and their remains stored \"like vulgar objects in boxes.\"",
-    "c1": "In 1892, 33 men, women and children from the Kali'na and Arawak peoples were brought from the Amazon to Paris by a French explorer. They had been told they would receive money and find better lives in France. What they encountered instead was public exhibition at the Jardin d'Acclimatation, an amusement park where fee-paying visitors came to observe them. Kept in enclosures, left in near-bare clothing through a Paris winter, eight of them died of illnesses including pneumonia and bronchitis. Their ages ranged from 18 to 25. After death, their skeletons and skulls were catalogued and stored in museum vaults, where they remained for 134 years.\n\nThe 2026 ceremony at the Musée de l'Homme was both a legal handover and a public reckoning. President Macron framed it as an \"act of truth\" acknowledging crimes committed by the state. For Corinne Toka-Devilliers, who led years of campaigning for the repatriation and whose great-great-grandmother had survived the original group, the moment was historic. A historian working on the case argued that such exhibitions had not been isolated spectacles but had actively shaped racist attitudes across French society. Critics, however, would note that official words and ceremonies have limits: around 30 similar exhibitions took place at the same park alone, involving peoples from across the globe, and the broader question of what genuine reparation looks like remains entirely unanswered."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "remains",
-      "pos": "noun",
-      "def": "a dead person's bones or body",
-      "ex": "The remains were kept in a museum for over a hundred years.",
-      "forms": [
-       "remains"
-      ]
-     },
-     {
-      "w": "amusement park",
-      "pos": "noun",
-      "def": "a place with rides and entertainments where people pay to visit",
-      "ex": "Crowds came to the amusement park to be entertained.",
-      "forms": [
-       "amusement park"
-      ]
-     },
-     {
-      "w": "display",
-      "pos": "noun",
-      "def": "a show of something for people to look at",
-      "ex": "The people were put on display against their wishes.",
-      "forms": [
-       "display",
-       "on display"
-      ]
-     },
-     {
-      "w": "ceremony",
-      "pos": "noun",
-      "def": "a formal event held to mark something important",
-      "ex": "A ceremony was held in Paris to return the bones.",
-      "forms": [
-       "ceremony"
-      ]
-     },
-     {
-      "w": "ancestor",
-      "pos": "noun",
-      "def": "a family member from long ago, before your grandparents",
-      "ex": "She said the ancestors would be welcomed home.",
-      "forms": [
-       "ancestors",
-       "ancestor"
-      ]
-     },
-     {
-      "w": "repatriate",
-      "pos": "verb",
-      "def": "to send someone or something back to their home country",
-      "ex": "The community fought to repatriate the remains.",
-      "forms": [
-       "repatriate",
-       "repatriated"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "reckoning",
-      "pos": "noun",
-      "def": "a moment when difficult truths are faced and judged",
-      "ex": "The ceremony was described as a public reckoning with history.",
-      "forms": [
-       "reckoning"
-      ]
-     },
-     {
-      "w": "enclosure",
-      "pos": "noun",
-      "def": "a fenced or walled area where someone or something is kept in",
-      "ex": "The people were forced to live in enclosures.",
-      "forms": [
-       "enclosures"
-      ]
-     },
-     {
-      "w": "catalogued",
-      "pos": "verb",
-      "def": "recorded and organised in a detailed list",
-      "ex": "Their skulls were catalogued and stored in boxes.",
-      "forms": [
-       "catalogued"
-      ]
-     },
-     {
-      "w": "repatriation",
-      "pos": "noun",
-      "def": "the act of returning someone or something to their country of origin",
-      "ex": "She had led years of campaigning for the repatriation.",
-      "forms": [
-       "repatriation"
-      ]
-     },
-     {
-      "w": "reparation",
-      "pos": "noun",
-      "def": "something done or paid to make up for a past wrong",
-      "ex": "The question of genuine reparation remains unanswered.",
-      "forms": [
-       "reparation"
-      ]
-     },
-     {
-      "w": "isolated",
-      "pos": "adjective",
-      "def": "separate from others; not part of a wider pattern",
-      "ex": "Critics argued the exhibitions were not isolated events.",
-      "forms": [
-       "isolated"
-      ]
-     },
-     {
-      "w": "confronting",
-      "pos": "verb",
-      "def": "directly facing something difficult or uncomfortable",
-      "ex": "Macron spoke of confronting a dark chapter in history.",
-      "forms": [
-       "confronting"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Where were the six people from, and how did they end up in Paris?",
-     "In your country, do people learn about events like this in school?",
-     "Do you think it was important for France to return the remains? Why or why not?"
-    ],
-    "high": [
-     "What does the article suggest about how these exhibitions shaped attitudes in French society?",
-     "Has your country ever officially acknowledged a historical injustice? What happened?",
-     "Is a ceremony and an official statement enough, or should there be something more practical?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-     "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "id": "woolworths-data-hack",
-   "order": 21,
-   "place": "Sydney, Australia",
-   "country": "Australia",
-   "region": "oceania",
-   "lat": -33.8688,
-   "lon": 151.2093,
-   "topic": "technology",
-   "mood": "serious",
-   "dateText": "7 Dec",
-   "title": {
-    "low": "Hackers steal personal data from millions of Woolworths customers",
-    "high": "Woolworths breach exposes data of ten million customers as stolen records go on sale"
-   },
-   "teaser": {
-    "low": "A hacker is selling the personal details of millions of Australian shoppers online.",
-    "high": "A hacker is offering records on a third of Australia's population for up to $200,000 on the dark web."
-   },
-   "why": "Companies collect vast amounts of personal data through loyalty programmes — customers rarely think about the risk until something goes wrong.",
-   "exam": "To what extent should companies be held legally responsible when customer data they have collected is stolen by hackers?",
-   "hook": {
-    "low": "Have you ever signed up for a supermarket loyalty card?",
-    "high": "How much personal data would you give a supermarket in exchange for discounts — and who should protect it?"
-   },
-   "text": {
-    "a2": "Woolworths is a very large supermarket in Australia. Last week, hackers broke into its computer system and took personal information from about 14 million customers. The stolen information includes names, addresses, phone numbers, email addresses, and dates of birth. No bank details or passwords were taken.\n\nA hacker called KrimCo is now trying to sell this information online. Woolworths has apologised to its customers. The company is working with security experts and government officials to deal with the problem. Experts say people should be careful if they receive unexpected calls or messages from someone claiming to work for Woolworths or a bank.",
-    "b1": "Hackers broke into Woolworths's customer database last week and took the personal details of up to 14 million people. The stolen records include names, addresses, dates of birth, email addresses, phone numbers, and loyalty card numbers. No banking details, passwords, or payment information were taken.\n\nA user called KrimCo is now advertising the data for sale on the dark web, asking for between $100,000 and $200,000. Woolworths CEO Amanda Bardwell apologised publicly, saying customers trust the company with their information every day. Security experts warned that criminals do not need passwords to scam people — a name, birthday, and shopping history can be enough to make a fake phone call sound believable.",
-    "b2": "Hackers broke into Woolworths's customer database last week, taking personal records belonging to up to 14 million people. The stolen information includes full names, dates of birth, home addresses, email addresses, phone numbers, and Everyday Rewards loyalty card numbers. Banking details, passwords, and payment records were not affected.\n\nShortly after the breach became public, a dark web user called KrimCo began advertising 10.3 million of these records for sale at between $100,000 and $200,000. A cybersecurity specialist said the listing appeared genuine, noting it followed the standard format for data sales on criminal forums. CEO Amanda Bardwell apologised, saying the company had a substantial job ahead to rebuild trust. Experts warned that personal details without passwords are still highly useful for scammers, who can use a victim's name, birthday, and shopping history to make fraudulent calls sound convincing. Customers were advised to treat any unexpected contact from a bank, supermarket, or delivery company with suspicion.",
-    "c1": "When hackers broke into Woolworths's customer database last week, they took personal records belonging to up to 14 million people — roughly half of Australia's population. The stolen data includes names, dates of birth, home addresses, phone numbers, email addresses, and Everyday Rewards loyalty card numbers. Banking details and passwords were not among the records taken, though security specialists were quick to point out that this offered limited comfort.\n\nA dark web user called KrimCo listed 10.3 million of these records for sale within days, asking between $100,000 and $200,000. A cybersecurity forensics expert described the listing as appearing legitimate by the standards of criminal marketplaces. CEO Amanda Bardwell publicly apologised and acknowledged that trust would take time to earn back. The breach has renewed a wider debate about loyalty programmes: privacy experts argue that the enormous personal datasets these schemes accumulate make them prime targets — described by Australia's Privacy Commissioner as \"honey pots for cyber criminals.\" A consumer advocacy group noted that trust in companies to handle data responsibly has fallen from 11 per cent to 6 per cent in just four years, while the proportion of people worried about data collection has risen. The incident raises an uncomfortable question: when customers feel they have little practical choice but to join loyalty schemes to access the best prices, who is truly responsible for protecting what they hand over?"
-   },
-   "words": {
-    "low": [
-     {
-      "w": "hack",
-      "pos": "verb",
-      "def": "to get into a computer system without permission",
-      "ex": "Criminals hacked into the company's database and took customer records.",
-      "forms": [
-       "hacked",
-       "hackers"
-      ]
-     },
-     {
-      "w": "database",
-      "pos": "noun",
-      "def": "a large organised collection of information stored on a computer",
-      "ex": "The supermarket kept all customer details in one database.",
-      "forms": [
-       "database"
-      ]
-     },
-     {
-      "w": "loyalty card",
-      "pos": "noun",
-      "def": "a card given by a shop that rewards customers for buying there regularly",
-      "ex": "She collected points on her loyalty card every time she shopped.",
-      "forms": [
-       "loyalty card"
-      ]
-     },
-     {
-      "w": "breach",
-      "pos": "noun",
-      "def": "a situation where security is broken and something is accessed without permission",
-      "ex": "The breach affected millions of people across the country.",
-      "forms": [
-       "breach"
-      ]
-     },
-     {
-      "w": "apologise",
-      "pos": "verb",
-      "def": "to say sorry for something that has happened",
-      "ex": "The CEO apologised to all customers affected by the attack.",
-      "forms": [
-       "apologised"
-      ]
-     },
-     {
-      "w": "suspicious",
-      "pos": "adjective",
-      "def": "feeling that something might be wrong or dishonest",
-      "ex": "Be suspicious of any unexpected call asking for personal details.",
-      "forms": [
-       "suspicious"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "dark web",
-      "pos": "noun",
-      "def": "a hidden part of the internet used for illegal activity",
-      "ex": "The stolen data was listed for sale on the dark web within hours.",
-      "forms": [
-       "dark web"
-      ]
-     },
-     {
-      "w": "fraudulent",
-      "pos": "adjective",
-      "def": "designed to trick or deceive someone dishonestly",
-      "ex": "Scammers used real personal details to make fraudulent phone calls sound genuine.",
-      "forms": [
-       "fraudulent"
-      ]
-     },
-     {
-      "w": "accumulate",
-      "pos": "verb",
-      "def": "to gather or build up a large amount of something over time",
-      "ex": "Loyalty programmes accumulate detailed records of customers' habits over years.",
-      "forms": [
-       "accumulate"
-      ]
-     },
-     {
-      "w": "forensics",
-      "pos": "noun",
-      "def": "scientific methods used to investigate crimes",
-      "ex": "A cyber forensics specialist examined the listing and said it looked real.",
-      "forms": [
-       "forensics"
-      ]
-     },
-     {
-      "w": "authenticate",
-      "pos": "verb",
-      "def": "to confirm that something is genuine",
-      "ex": "Only the buyer or the company could fully authenticate the stolen data.",
-      "forms": [
-       "authenticate"
-      ]
-     },
-     {
-      "w": "reputational",
-      "pos": "adjective",
-      "def": "relating to the damage done to how others see a person or organisation",
-      "ex": "A large data breach causes serious reputational harm to any business.",
-      "forms": [
-       "reputational"
-      ]
-     },
-     {
-      "w": "minimise",
-      "pos": "verb",
-      "def": "to reduce something to the smallest possible amount",
-      "ex": "Regulators called on companies to minimise the personal data they collect and store.",
-      "forms": [
-       "minimise"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What kind of personal information was stolen from Woolworths customers?",
-     "Does a large supermarket near you have a loyalty card scheme? Have you ever signed up for one?",
-     "Do you think companies do enough to protect the personal data they collect from customers?"
-    ],
-    "high": [
-     "Why do security experts say that stolen data without passwords or bank details is still dangerous?",
-     "Have you ever changed your behaviour — online or in a shop — because you were worried about how your data might be used?",
-     "Who bears more responsibility for a data breach: the company that stored the data, or the hackers who stole it?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "headline": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
-     "url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb",
-     "date": "2026-12-07"
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "headline": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
-     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Technology",
-    "p1": [
-     "Do you use any loyalty cards or reward programmes when you shop?",
-     "How careful are you about sharing your personal information online?",
-     "Have you ever worried about your personal data being stolen or misused?"
-    ],
-    "p2": {
-     "task": "Describe a time when you felt that your personal information or privacy was at risk.",
-     "points": [
-      "what the situation was and what personal information was involved",
-      "when it happened and what you were doing at the time",
-      "who else was involved — a company, a website, or another person"
-     ],
-     "explain": "and explain how you felt about it and what you did to protect yourself."
-    },
-    "p3": [
-     "Why do you think so many people sign up for loyalty programmes even though they give away a lot of personal information?",
-     "What do you think companies should be required to do to protect the data their customers give them?",
-     "Some people say that if you use free or discounted services online, you have already agreed to give up some privacy. Do you agree?",
-     "As technology becomes more advanced, do you think it will ever be possible to make personal data truly secure, or is some level of risk unavoidable?"
-    ]
-   }
-  },
-  {
-   "id": "iran-women-motorcycles",
-   "order": 22,
-   "place": "Tehran, Iran",
-   "country": "Iran",
-   "region": "mideast",
-   "lat": 35.6892,
-   "lon": 51.389,
-   "topic": "society",
-   "mood": "light",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Iran lets women get a motorbike licence — but only with a hijab",
-    "high": "Iran opens motorcycle licensing to women under strict conditions"
-   },
-   "teaser": {
-    "low": "For the first time, women in Iran can legally get a motorbike licence.",
-    "high": "A new scheme gives women motorcycle rights, but ties them to hijab compliance and engine limits."
-   },
-   "why": "Whether partial rights granted under conditions are progress or a form of control is genuinely debatable.",
-   "exam": "To what extent should governments be able to attach conditions to legal rights based on religious or cultural rules?",
-   "hook": {
-    "low": "Should you have to follow a dress rule to get a driving licence?",
-    "high": "Is a right that comes with religious or political conditions really a right at all?"
-   },
-   "text": {
-    "a2": "Iran has started a programme that lets women get a motorbike licence for the first time. Before this, only men could get one. But there are conditions. Women must wear a hijab when they ride, and they can only ride smaller motorbikes.\n\nThe change comes after many women in Iran have been riding motorbikes for years, even though it was not fully legal. Some women are happy about the new licence. Others say the right should have been theirs all along, with no conditions attached.",
-    "b1": "Iran has officially announced that women can now apply for a motorbike licence for the first time. Until now, the law only allowed men to hold one. The police chief confirmed that wearing a hijab and following engine-size limits will be required. Women will mostly be limited to bikes with an engine no bigger than 70cc, which is smaller than many bikes already on the road.\n\nMany women have been riding motorbikes in Iran for years despite the legal situation being unclear. Some ignored hijab rules while doing so. One young woman told the BBC the authorities had \"finally given in\" after women simply kept riding. Licences will begin to be issued on 22 December.",
-    "b2": "Iran has launched a programme allowing women to obtain a motorcycle licence for the first time. Under the new scheme, women must wear a hijab and are largely restricted to motorbikes with an engine capacity of no more than 70cc — smaller than many models widely available in the country. The police chief described hijab compliance and safety rules as \"key conditions\" of the programme.\n\nWomen in Iran have faced significant legal restrictions since the 1979 Islamic Revolution. In recent years, however, defiance of these rules has grown. Many women were already riding motorbikes despite it being technically illegal, and some did so without wearing a hijab. The 2022 death of Mahsa Amini in morality police custody sparked nationwide protests that drew wider attention to these restrictions. Some women welcomed the licence scheme. Others were more reluctant, saying the state was \"begrudgingly\" granting a right that should never have been withheld.",
-    "c1": "Iran has officially opened motorcycle licensing to women, a change approved by the cabinet earlier this year. From 22 December, women may apply for a licence — provided they wear a hijab and, in most cases, ride only lower-powered bikes of up to 70cc. The police chief framed these as safety and compliance conditions, though the cabinet's original resolution made no mention of an engine restriction, raising questions about where the additional limits came from.\n\nThe backdrop matters. Women have been riding motorbikes in Iran for years in a legal grey area, with enforcement applied inconsistently. Some rode without hijabs. The death of Mahsa Amini in 2022, while in morality police custody over alleged hijab violations, triggered the largest protests Iran had seen in decades. It is in that context that the new licence scheme arrives. Reactions among women are divided. One described feeling \"empowered\" after passing her practical test. Another told the BBC she was reluctant to apply because the state was only \"begrudgingly\" conceding a right that was always theirs. That tension — between accepting a partial gain and refusing to treat state permission as a gift — sits at the heart of how women in Iran are navigating legal change."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "licence",
-      "pos": "noun",
-      "def": "an official document allowing you to do something",
-      "ex": "She passed her test and got her driving licence.",
-      "forms": [
-       "licence",
-       "licences"
-      ]
-     },
-     {
-      "w": "condition",
-      "pos": "noun",
-      "def": "a rule you must follow before something is allowed",
-      "ex": "The job offer came with one condition: you must live nearby.",
-      "forms": [
-       "condition",
-       "conditions"
-      ]
-     },
-     {
-      "w": "legal",
-      "pos": "adjective",
-      "def": "allowed by the law",
-      "ex": "It is legal to park here after six in the evening.",
-      "forms": [
-       "legal",
-       "legally"
-      ]
-     },
-     {
-      "w": "hijab",
-      "pos": "noun",
-      "def": "a headscarf worn by some Muslim women",
-      "ex": "She wore a hijab every day as part of her faith.",
-      "forms": [
-       "hijab"
-      ]
-     },
-     {
-      "w": "restrict",
-      "pos": "verb",
-      "def": "to limit what someone is allowed to do",
-      "ex": "The school restricts phone use during lessons.",
-      "forms": [
-       "restricted",
-       "restricts"
-      ]
-     },
-     {
-      "w": "defiance",
-      "pos": "noun",
-      "def": "the act of refusing to follow a rule",
-      "ex": "Her defiance of the dress code caused a long argument.",
-      "forms": [
-       "defiance"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "compliance",
-      "pos": "noun",
-      "def": "the act of following a rule or law",
-      "ex": "Staff training ensures compliance with health and safety rules.",
-      "forms": [
-       "compliance"
-      ]
-     },
-     {
-      "w": "stipulate",
-      "pos": "verb",
-      "def": "to state something as a required condition",
-      "ex": "The contract stipulates that payment must be made within 30 days.",
-      "forms": [
-       "stipulated",
-       "stipulates"
-      ]
-     },
-     {
-      "w": "discretionary",
-      "pos": "adjective",
-      "def": "left to someone's personal judgement rather than fixed rules",
-      "ex": "Police have discretionary power to issue a warning instead of a fine.",
-      "forms": [
-       "discretionary"
-      ]
-     },
-     {
-      "w": "inconsistent",
-      "pos": "adjective",
-      "def": "not following the same standard each time",
-      "ex": "The referee's decisions were inconsistent and frustrated both teams.",
-      "forms": [
-       "inconsistent",
-       "inconsistently"
-      ]
-     },
-     {
-      "w": "concede",
-      "pos": "verb",
-      "def": "to admit or give something up, often unwillingly",
-      "ex": "After months of pressure, the company conceded the pay rise.",
-      "forms": [
-       "conceding",
-       "conceded"
-      ]
-     },
-     {
-      "w": "reluctant",
-      "pos": "adjective",
-      "def": "not willing to do something; hesitant",
-      "ex": "He was reluctant to speak in public without more preparation.",
-      "forms": [
-       "reluctant",
-       "reluctantly"
-      ]
-     },
-     {
-      "w": "withheld",
-      "pos": "verb (past)",
-      "def": "kept something back; refused to give it",
-      "ex": "The landlord withheld the deposit without giving a reason.",
-      "forms": [
-       "withheld",
-       "withhold"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What must women do to get a motorbike licence in Iran?",
-     "In your country, are there different driving rules for men and women?",
-     "Do you think it is fair to attach conditions like a dress rule to a driving licence?"
-    ],
-    "high": [
-     "What does the woman's comment about rights being \"begrudgingly granted\" suggest about how she views the government's decision?",
-     "Have you ever felt that a right or opportunity came with unfair conditions attached? What did you do?",
-     "Is gradual, conditional change better than no change at all, or does accepting conditions make it harder to achieve full equality?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
-     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Do you know how to ride a bicycle or motorbike?",
-     "How do you usually get around in your city or town?",
-     "Do you think it is easy or difficult to get a driving licence in your country?"
-    ],
-    "p2": {
-     "task": "Describe a time when you felt you were treated unfairly because of a rule or law",
-     "points": [
-      "What the rule or situation was",
-      "When this happened and where you were",
-      "Who else was involved or affected"
-     ],
-     "explain": "and explain how you felt about it and what you did"
-    },
-    "p3": [
-     "In general, do you think governments should have the right to set rules about what people wear in public?",
-     "Some people say that small changes to unfair laws are still progress, even if the changes are limited. Do you agree?",
-     "How much influence do you think ordinary people have when they want to change a law they disagree with?",
-     "To what extent do you think international pressure from other countries can bring about improvements in human rights?"
-    ]
-   }
-  },
-  {
-   "id": "pakistan-mine-attack",
-   "order": 23,
-   "place": "Balochistan, Pakistan",
-   "country": "Pakistan",
-   "region": "southasia",
-   "lat": 29.0,
-   "lon": 65.0,
-   "topic": "society",
-   "mood": "serious",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Militants attack mine in Pakistan and kill eight workers",
-    "high": "Separatist attack on Pakistan copper mine leaves eight dead and dozens held hostage"
-   },
-   "teaser": {
-    "low": "Armed militants attacked a large mine in Pakistan and killed eight workers, including foreigners.",
-    "high": "A separatist group stormed one of the world's largest undeveloped copper deposits, killing three foreign nationals and taking dozens hostage."
-   },
-   "why": "Whether foreign mining companies should operate in regions with active separatist insurgencies — and who benefits when they do.",
-   "exam": "To what extent do governments have a duty to protect foreign workers in politically unstable regions, and how should multinational companies weigh profit against safety?",
-   "hook": {
-    "low": "Should companies send workers to dangerous countries for well-paid jobs?",
-    "high": "When a company knows a region is dangerous, how much responsibility does it bear for workers who are killed there?"
-   },
-   "text": {
-    "a2": "Eight people were killed when militants attacked a large mine in Balochistan, Pakistan. Three of them were foreigners — one Australian and two South Africans. The mine is one of the biggest copper and gold sites in the world. The company that runs it stopped all work after the attack.\n\nA group called the Balochistan Liberation Front said it carried out the attack. The group wants Balochistan to be independent from Pakistan. Soldiers rescued most of the people taken hostage. Pakistan blamed India for supporting the attack. India said this was not true.",
-    "b1": "Eight people were killed when separatist militants attacked the Reko Diq copper and gold mine in Balochistan, Pakistan. Among the dead were one Australian, two South Africans, and five Pakistanis. The attack began with an explosion at the entrance gate. Around 46 people were taken hostage. Seven militants and one Pakistani soldier also died during the rescue operation.\n\nThe Balochistan Liberation Front claimed responsibility. The group has been fighting for independence from Pakistan for decades. People in Balochistan say the government takes money from the region's resources but does little for local people. Pakistan accused India of being behind the attack. India denied this. The mining company, Barrick, suspended all operations and said it was helping the families of those killed.",
-    "b2": "Eight civilians were killed when separatist militants stormed the Reko Diq mine in Balochistan, south-western Pakistan. Among them were one Australian, two South Africans, and five Pakistanis. The attackers used explosives to break through the entrance gate and took around 46 people hostage. South African authorities said the two South Africans were separated from the other hostages and killed before their bodies were recovered by Pakistani special forces. Seven attackers and one soldier died during the rescue operation, which ended about 24 hours after the attack began.\n\nThe Balochistan Liberation Front claimed responsibility. It is one of several armed groups that have waged a long insurgency seeking independence from Pakistan. A central grievance is that Balochistan's considerable natural resources — copper, gold, gas — generate wealth that largely flows elsewhere, while the region itself remains underdeveloped. Pakistan accused India of sponsoring those behind the attack; India rejected the claim as baseless. Barrick Mining, which co-owns the mine with the Pakistani government, suspended all operations and said it was working to support the families of those killed.",
-    "c1": "Eight civilians died when separatist fighters attacked the Reko Diq copper and gold mine in Balochistan, Pakistan — one of the largest undeveloped mineral deposits in the world. One Australian, two South Africans, and five Pakistanis were killed. South African authorities said their two nationals were deliberately separated from other hostages and executed before Pakistani special forces recovered their bodies — acts the South African government described as violations of international law. Around 46 people were taken hostage in total. Seven attackers and one Pakistani soldier died during a rescue operation that lasted roughly 24 hours.\n\nThe Balochistan Liberation Front claimed the attack. Balochistan has seen decades of armed insurgency rooted, in part, in a genuine and long-standing grievance: the region holds enormous mineral wealth, yet locals argue they have seen little of the resulting revenue while development has lagged far behind the rest of Pakistan. That economic resentment has helped sustain groups willing to use violence. Pakistan, for its part, accused India of financing the network behind the assault — a claim Delhi flatly denied. The attack raises uncomfortable questions about foreign investment in conflict-affected regions: who ultimately profits, what risks workers and communities absorb, and how far a government's duty of protection extends when profit and danger occupy the same ground."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "militant",
-      "pos": "noun",
-      "def": "a person who uses violence for a political cause",
-      "ex": "The militants attacked the mine at night.",
-      "forms": [
-       "militants",
-       "militant"
-      ]
-     },
-     {
-      "w": "hostage",
-      "pos": "noun",
-      "def": "a person held by force until demands are met",
-      "ex": "The soldiers worked to free the hostages.",
-      "forms": [
-       "hostage",
-       "hostages"
-      ]
-     },
-     {
       "w": "mine",
       "pos": "noun",
-      "def": "a place underground where people dig for metals or other materials",
-      "ex": "The mine produces copper and gold.",
+      "def": "a place underground where metals are dug out",
+      "ex": "The copper mine had not yet started full production.",
       "forms": [
        "mine",
        "mining"
       ]
      },
      {
+      "w": "condemn",
+      "pos": "verb",
+      "def": "to say publicly that something is wrong and unacceptable",
+      "ex": "The prime minister condemned the killing.",
+      "forms": [
+       "condemned"
+      ]
+     },
+     {
       "w": "rescue",
       "pos": "noun/verb",
-      "def": "an action to save people from danger",
-      "ex": "The rescue operation lasted 24 hours.",
+      "def": "an operation to free people who are in danger",
+      "ex": "Soldiers launched a rescue and freed more than a thousand workers.",
       "forms": [
        "rescue",
-       "rescued"
+       "rescue operation"
       ]
      },
      {
-      "w": "separatist",
-      "pos": "noun/adjective",
-      "def": "a person or group that wants their region to become independent",
-      "ex": "Separatist groups have fought for decades in the area.",
+      "w": "security",
+      "pos": "noun",
+      "def": "measures taken to keep people or places safe",
+      "ex": "Hudson was head of security at the camp.",
       "forms": [
-       "separatist",
-       "separatists"
-      ]
-     },
-     {
-      "w": "suspend",
-      "pos": "verb",
-      "def": "to stop something for a period of time",
-      "ex": "The company decided to suspend all work at the site.",
-      "forms": [
-       "suspended"
+       "security"
       ]
      }
     ],
@@ -4590,944 +1725,1979 @@ window.NEWS = {
      {
       "w": "insurgency",
       "pos": "noun",
-      "def": "an armed uprising against a government or authority",
-      "ex": "The region has seen a low-level insurgency for many years.",
+      "def": "an organised, often armed, campaign against a government or authority",
+      "ex": "The province has faced a separatist insurgency for decades.",
       "forms": [
-       "insurgency",
-       "insurgent"
+       "insurgency"
+      ]
+     },
+     {
+      "w": "propaganda",
+      "pos": "noun",
+      "def": "material designed to promote a cause and influence opinion",
+      "ex": "The attackers filmed propaganda videos before the killings.",
+      "forms": [
+       "propaganda"
+      ]
+     },
+     {
+      "w": "deposit",
+      "pos": "noun",
+      "def": "a natural store of a mineral found in the ground",
+      "ex": "The site contains one of the world's largest copper deposits.",
+      "forms": [
+       "deposit",
+       "deposits"
+      ]
+     },
+     {
+      "w": "evacuate",
+      "pos": "verb",
+      "def": "to move people away from a dangerous place quickly",
+      "ex": "Soldiers evacuated more than a thousand workers during the operation.",
+      "forms": [
+       "evacuated"
+      ]
+     },
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "a share of ownership in a business or project",
+      "ex": "Barrick holds a 50% stake in the project.",
+      "forms": [
+       "stake"
       ]
      },
      {
       "w": "grievance",
       "pos": "noun",
-      "def": "a feeling that you have been treated unfairly",
-      "ex": "Long-standing grievances about resource wealth fuelled the conflict.",
+      "def": "a feeling that one has been treated unfairly",
+      "ex": "The insurgency is rooted in grievances about who benefits from the region's resources.",
       "forms": [
-       "grievance",
        "grievances"
       ]
      },
      {
-      "w": "execute",
-      "pos": "verb",
-      "def": "to kill someone deliberately, especially as an act of power",
-      "ex": "The hostages were executed before help arrived.",
-      "forms": [
-       "executed",
-       "execution"
-      ]
-     },
-     {
-      "w": "undeveloped",
+      "w": "consular",
       "pos": "adjective",
-      "def": "not yet used or built on, often despite having potential",
-      "ex": "Reko Diq is one of the largest undeveloped mineral sites in the world.",
+      "def": "relating to official government support for citizens abroad",
+      "ex": "Officials provided consular assistance to the families of those affected.",
       "forms": [
-       "undeveloped"
-      ]
-     },
-     {
-      "w": "compound",
-      "pos": "noun",
-      "def": "an enclosed area containing buildings, used by a company or military",
-      "ex": "Workers lived inside the mining compound.",
-      "forms": [
-       "compound"
-      ]
-     },
-     {
-      "w": "condemn",
-      "pos": "verb",
-      "def": "to say publicly and strongly that something is wrong",
-      "ex": "Several governments condemned the attack.",
-      "forms": [
-       "condemned"
-      ]
-     },
-     {
-      "w": "sponsor",
-      "pos": "verb",
-      "def": "to give money or support to a person or group, here for a harmful purpose",
-      "ex": "Pakistan accused India of sponsoring the attackers.",
-      "forms": [
-       "sponsoring",
-       "sponsored"
+       "consular"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "How many people were killed in the attack, and where were they from?",
-     "Are there parts of your country where the government warns people not to travel? Do you know why?",
-     "Do you think foreign companies should stop working in dangerous regions, or is the work too important to stop?"
+     "What happened to the workers at the Reko Diq mine camp?",
+     "Is your country involved in any mining or large projects in risky parts of the world?",
+     "Do you think companies should be allowed to send workers to places with serious safety warnings?"
     ],
     "high": [
-     "What does the fact that the two South Africans were separated and killed separately suggest about the attackers' intentions?",
-     "Have you ever worked, or known someone who has worked, in a country or region that felt unsafe? How did that feel?",
-     "Who do you think bears the greatest responsibility when foreign workers are killed in a conflict zone — the company, the government of that country, or the workers' own governments?"
+     "What does the fact that the gunmen filmed propaganda videos before the killings suggest about their intentions?",
+     "Have you ever had to weigh up personal safety against a job or opportunity? How did you decide?",
+     "Who do you think bears the most responsibility for Hudson's death: the company, the government, or the individuals who chose to work there?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+     "date": "2026-12-06"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Would you ever consider doing a job in another country? Why or why not?",
+     "Do you think some jobs are too dangerous? Can you give an example?",
+     "Have you ever had to take a risk as part of your work or studies?"
+    ],
+    "p2": {
+     "task": "Describe a person you admire who has done a difficult or dangerous job.",
+     "points": [
+      "What the job involved and why it was difficult or dangerous",
+      "When you first learned about this person or their work",
+      "Who this person is and what their background is"
+     ],
+     "explain": "and explain why their work has made an impression on you."
+    },
+    "p3": [
+     "Do you think companies have a duty to protect their workers when they send them to dangerous parts of the world?",
+     "Should workers themselves be responsible for researching the risks before accepting a job in an unstable region?",
+     "How do you think governments should respond when their citizens are killed while working abroad?",
+     "Some argue that large international mining and energy projects bring little real benefit to local communities and can even increase instability. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "iran-security-structure",
+   "order": 10,
+   "place": "Tehran, Iran",
+   "country": "Iran",
+   "region": "mideast",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "topic": "society",
+   "mood": "serious",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Iran wants a new security deal for the Middle East",
+    "high": "Iran's foreign minister calls for a regional security overhaul"
+   },
+   "teaser": {
+    "low": "Iran says the US cannot protect the region and wants a fresh start.",
+    "high": "Tehran pushes for an Iran-led security framework as US talks stall."
+   },
+   "why": "Can a country that has attacked its neighbours be trusted to help build regional peace?",
+   "exam": "To what extent can rival states in the same region build a shared security framework when active conflicts are still ongoing?",
+   "hook": {
+    "low": "Can countries that fight each other ever work together to keep the peace?",
+    "high": "When two states have recently exchanged military strikes, is a shared security agreement realistic or merely diplomatic theatre?"
+   },
+   "text": {
+    "a2": "Iran's foreign minister, Abbas Araghchi, says the Middle East needs a new security system. He wants Iran, the Gulf states and Iraq to work together. He said the US has not been able to protect its allies in the region.\n\nAraghchi said some Gulf countries have already started talking with Iran. He also said the war should end through diplomacy, not more fighting. However, there are no peace talks at the moment, and the situation is still very dangerous.",
+    "b1": "Iran's foreign minister, Abbas Araghchi, has called for a new security arrangement in the Middle East. He said the system led by the United States has failed to protect Gulf countries, and that Iran should be part of any future agreement. Speaking in an interview, he said the goal was \"prosperity for all, peace for all.\"\n\nAraghchi confirmed that Iran had already begun a dialogue with some Gulf states. At the same time, he admitted the situation remains extremely fragile. There are no active peace talks, and the US said it is no longer seeking a deal with Iran. Araghchi said the conflict should be resolved through diplomacy, but added it needed to end \"one way or another.\"",
+    "b2": "Iran's foreign minister, Abbas Araghchi, has argued that the Middle East needs a completely new security framework — one that includes Iran, the Gulf Co-operation Council states and Iraq. In an interview, he said US-led arrangements have proved unable to protect American allies in the region, and suggested that Gulf neighbours had reached the same conclusion.\n\nAraghchi said a dialogue between Iran and some Gulf states had already started, with the focus on shared prosperity and stability. Yet the broader picture remains bleak. Iran has previously struck American bases and energy infrastructure in Gulf countries during the ongoing conflict, killing dozens of civilians and non-US nationals. Hostilities have since reduced, but no peace process is under way. The US has stated it is no longer seeking a deal with Tehran, and Araghchi described recent contacts with the American negotiating team as \"not useful.\" He said the war would only be truly over when fighting in Lebanon also stopped, calling the two conflicts part of a single war.",
+    "c1": "Iran's foreign minister, Abbas Araghchi, has made a pointed argument: the United States-centred security architecture in the Middle East has failed, and a new framework — one that formally includes Iran — should replace it. Speaking in a widely circulated interview, he said Gulf states had themselves come to recognise that Washington could not guarantee their protection, and that a dialogue between Tehran and several of those states had already begun. His stated vision was one of collective regional security built on shared prosperity.\n\nThe proposal, however, sits against a deeply uncomfortable backdrop. During the ongoing conflict, Iran struck US military bases and energy infrastructure across Gulf countries, with dozens of non-US civilians reported killed by May. While hostilities have since diminished, there is no peace process in place. The US has openly abandoned pursuit of a new deal with Tehran, and Araghchi characterised recent contacts with the American envoy as worthless. He insisted that the conflict — which he framed as \"unprovoked, unjustified, illegal\" — must end through diplomacy, and that any genuine end to the war must include a halt to fighting in Lebanon, which he described as part of the same conflict. The gap between his language of regional partnership and Iran's recent conduct is precisely what makes the proposal so contested."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "security",
+      "pos": "noun",
+      "def": "protection from danger or attack",
+      "ex": "The two countries signed a new security agreement.",
+      "forms": [
+       "security"
+      ]
+     },
+     {
+      "w": "foreign minister",
+      "pos": "noun",
+      "def": "the government official who deals with other countries",
+      "ex": "The foreign minister flew to Paris for talks.",
+      "forms": [
+       "foreign minister"
+      ]
+     },
+     {
+      "w": "arrangement",
+      "pos": "noun",
+      "def": "a plan or system that people agree on",
+      "ex": "They made an arrangement to meet every month.",
+      "forms": [
+       "arrangement"
+      ]
+     },
+     {
+      "w": "dialogue",
+      "pos": "noun",
+      "def": "talks between two sides who may disagree",
+      "ex": "The two sides began a dialogue about the border.",
+      "forms": [
+       "dialogue"
+      ]
+     },
+     {
+      "w": "diplomacy",
+      "pos": "noun",
+      "def": "solving problems between countries by talking",
+      "ex": "The crisis was resolved through careful diplomacy.",
+      "forms": [
+       "diplomacy"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or damaged; not stable",
+      "ex": "Peace in the region is still very fragile.",
+      "forms": [
+       "fragile"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "framework",
+      "pos": "noun",
+      "def": "a basic system or structure that other things are built on",
+      "ex": "The two sides agreed on a framework for future talks.",
+      "forms": [
+       "framework",
+       "security framework"
+      ]
+     },
+     {
+      "w": "architecture",
+      "pos": "noun",
+      "def": "here, the overall design of a political or security system",
+      "ex": "The post-war security architecture has not kept pace with events.",
+      "forms": [
+       "architecture",
+       "security architecture"
+      ]
+     },
+     {
+      "w": "envoy",
+      "pos": "noun",
+      "def": "a person sent to represent their government in negotiations",
+      "ex": "The US envoy arrived in Geneva for the latest round of talks.",
+      "forms": [
+       "envoy"
+      ]
+     },
+     {
+      "w": "infrastructure",
+      "pos": "noun",
+      "def": "the basic physical systems a country depends on, such as power and transport",
+      "ex": "Attacks on energy infrastructure caused widespread shortages.",
+      "forms": [
+       "infrastructure",
+       "energy infrastructure"
+      ]
+     },
+     {
+      "w": "hostilities",
+      "pos": "noun",
+      "def": "acts of war or armed conflict between two sides",
+      "ex": "Both governments agreed to suspend hostilities for 72 hours.",
+      "forms": [
+       "hostilities"
+      ]
+     },
+     {
+      "w": "contested",
+      "pos": "adjective",
+      "def": "strongly disagreed about by different sides",
+      "ex": "His version of events remains highly contested.",
+      "forms": [
+       "contested"
+      ]
+     },
+     {
+      "w": "collective",
+      "pos": "adjective",
+      "def": "done or shared by all members of a group",
+      "ex": "Collective security means that an attack on one is an attack on all.",
+      "forms": [
+       "collective"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What countries does Iran want to include in the new security system?",
+     "Does your country have any formal security agreements with its neighbours? Do most people trust them?",
+     "Do you think countries that have been at war can build a fair peace agreement together? Why or why not?"
+    ],
+    "high": [
+     "What does Araghchi's description of recent US contacts as \"not useful\" suggest about the current state of Iran-US relations?",
+     "Has your country ever been part of a regional security arrangement? Did it work, in your view?",
+     "Is it reasonable for a country to propose a peace framework while it has recently been attacking others in the region? Where do you draw the line?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The National",
+     "headline": "Iran's Foreign Minister says Middle East needs 'new security structure'",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/07/tucker-carlson-iran-araghchi-interview/",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Russia attacked global security in Europe and Middle East, Ukrainian deputy FM tells Euronews",
+     "url": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you think neighbours — whether people or countries — should try to solve their problems by talking rather than fighting?",
+     "Have you ever had a disagreement with someone that was hard to resolve? How did you handle it?",
+     "Do you follow international news? Is there a part of the world you find particularly interesting to hear about?"
+    ],
+    "p2": {
+     "task": "Describe a time when two people or groups who did not get along managed to work together or reach an agreement.",
+     "points": [
+      "Who the people or groups were and what the disagreement was about",
+      "When this happened and how the situation developed",
+      "What steps were taken to reach an agreement or improve relations"
+     ],
+     "explain": "and explain what you think made the resolution possible."
+    },
+    "p3": [
+     "In general, do you think countries can trust each other enough to build lasting peace agreements?",
+     "What role, if any, should outside countries or international organisations play when regional neighbours are in conflict?",
+     "Some people say that a country's past actions should prevent it from being included in future peace talks. Do you agree?",
+     "To what extent do you think economic interests, such as trade and energy, are more powerful than political differences when it comes to building peace between nations?"
+    ]
+   }
+  },
+  {
+   "id": "uk-social-media-ban",
+   "order": 11,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "technology",
+   "mood": "serious",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "UK bans under-16s from social media from May 2027",
+    "high": "UK sets May 2027 deadline for under-16 social media ban"
+   },
+   "teaser": {
+    "low": "Children under 16 in the UK will not be allowed to use social media from next May.",
+    "high": "The UK government has confirmed a hard deadline for its under-16 social media ban, but enforcement questions remain."
+   },
+   "why": "Whether governments can or should control what young people do online, and whether bans actually protect children or just push the risks out of sight.",
+   "exam": "To what extent should governments restrict young people's access to social media, and how effective are such restrictions likely to be in practice?",
+   "hook": {
+    "low": "Should children under 16 be allowed to use social media?",
+    "high": "Does banning under-16s from social media protect them, or simply move the risks somewhere harder to see?"
+   },
+   "text": {
+    "a2": "From 26 May 2027, children under 16 in the UK will not be allowed to have accounts on social media platforms. The government expects this to include Instagram, TikTok, YouTube, Facebook, Snapchat and several others. Companies that do not follow the rules can be fined up to £18 million or 10% of their worldwide income.\n\nTech companies must check the ages of their users. They can do this by comparing a selfie with an ID document, or using a banking app. Games, music apps and messaging services like WhatsApp are not included in the ban. Parents and children will not be punished if a child is found on social media.",
+    "b1": "The UK government has confirmed that children under 16 will be banned from social media from 26 May 2027. Platforms expected to be affected include TikTok, Instagram, YouTube, Facebook, Snapchat, X and several others. The ban targets sites with features such as infinite scrolling, personalised recommendations and autoplay content. Messaging services, music platforms and online games are not included.\n\nTech companies are legally responsible for putting in place strong age checks before the deadline. Ofcom, the UK's communications regulator, will enforce the rules and can fine companies up to £18 million or 10% of their global revenue. Some experts have welcomed the move but warn that enforcement will be difficult. Others say the ban does not go far enough to protect children from harmful content online.",
+    "b2": "The UK government has confirmed that a ban on under-16s using social media will take effect on 26 May 2027. Platforms including TikTok, Instagram, YouTube, Facebook, Snapchat and X are expected to be in scope. The rules target sites with features designed to keep users engaged, such as infinite scrolling, autoplay and personalised algorithms. Messaging apps, music streamers and gaming platforms are exempt.\n\nTech companies must introduce reliable age-verification systems — such as matching a selfie against an ID document or using a banking confirmation — before the deadline. Ofcom will oversee compliance and can impose fines of up to £18 million or 10% of global revenue. The UK follows Australia, which introduced a similar ban in December 2025. Critics argue that unanswered questions remain about which harms the law is meant to prevent, and whether a ban can realistically be enforced when determined young people can use tools such as VPNs to get around it.",
+    "c1": "The UK government has set 26 May 2027 as the date its ban on under-16s using social media takes effect. Expected to cover platforms including TikTok, Instagram, YouTube, Facebook, Snapchat and X, the rules target services with engagement-driven features such as infinite scrolling, personalised algorithms and autoplay. Messaging services, gaming platforms and audio streamers are exempt. Platforms can avoid restrictions by removing the features that bring them within scope — an exemption critics say creates an obvious loophole.\n\nThe burden of age verification falls entirely on tech companies, which must implement robust checks such as facial age estimation or banking confirmation before the deadline. Ofcom receives £20 million in extra funding to enforce compliance, and non-compliant platforms face fines of up to £18 million or 10% of worldwide revenue. Yet serious doubts remain. An online safety lawyer argued that the government has not been clear about which specific harms it is trying to prevent, and that restrictions must be proportionate rather than broad. The charity set up in memory of Molly Russell, a 14-year-old who died in 2017 after viewing harmful content online, warned that the regulator may lack the power to enforce the rules effectively. The UK's move is part of a wider global trend: Australia, Denmark, Malaysia, Canada and others are pursuing similar measures, though Australia's own ban already faces a court challenge and persistent enforcement problems."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "ban",
+      "pos": "noun",
+      "def": "an official rule that stops people doing something",
+      "ex": "The government announced a ban on under-16s using social media.",
+      "forms": [
+       "ban",
+       "banned"
+      ]
+     },
+     {
+      "w": "platform",
+      "pos": "noun",
+      "def": "a website or app where people share content and communicate",
+      "ex": "TikTok is one of the platforms included in the ban.",
+      "forms": [
+       "platform",
+       "platforms"
+      ]
+     },
+     {
+      "w": "revenue",
+      "pos": "noun",
+      "def": "money a company earns from its business",
+      "ex": "The fine can be 10% of the company's global revenue.",
+      "forms": [
+       "revenue"
+      ]
+     },
+     {
+      "w": "verify",
+      "pos": "verb",
+      "def": "to check that something is true or correct",
+      "ex": "Companies must verify the ages of their users.",
+      "forms": [
+       "verify",
+       "verification"
+      ]
+     },
+     {
+      "w": "exempt",
+      "pos": "adjective",
+      "def": "not included in a rule or law",
+      "ex": "Messaging apps are exempt from the ban.",
+      "forms": [
+       "exempt",
+       "exemptions"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official organisation that makes sure companies follow the rules",
+      "ex": "Ofcom is the regulator that will enforce the ban.",
+      "forms": [
+       "regulator"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "algorithm",
+      "pos": "noun",
+      "def": "a set of rules a computer uses to decide what to show you",
+      "ex": "Platforms use personalised algorithms to keep users scrolling.",
+      "forms": [
+       "algorithm",
+       "algorithms"
+      ]
+     },
+     {
+      "w": "compliance",
+      "pos": "noun",
+      "def": "following the rules that have been set",
+      "ex": "Companies face large fines for non-compliance.",
+      "forms": [
+       "compliance",
+       "non-compliance"
+      ]
+     },
+     {
+      "w": "enforcement",
+      "pos": "noun",
+      "def": "the act of making sure rules are actually followed",
+      "ex": "Critics questioned whether enforcement of the ban was realistic.",
+      "forms": [
+       "enforcement"
+      ]
+     },
+     {
+      "w": "scope",
+      "pos": "noun",
+      "def": "the range of things covered by a rule or plan",
+      "ex": "Messaging apps fall outside the scope of the ban.",
+      "forms": [
+       "scope",
+       "in scope"
+      ]
+     },
+     {
+      "w": "loophole",
+      "pos": "noun",
+      "def": "a gap in a law that allows people to avoid it",
+      "ex": "Removing certain features could give platforms a loophole.",
+      "forms": [
+       "loophole"
+      ]
+     },
+     {
+      "w": "proportionate",
+      "pos": "adjective",
+      "def": "appropriate in size or degree compared to the situation",
+      "ex": "Any restrictions, the lawyer said, must be proportionate to the harm.",
+      "forms": [
+       "proportionate"
+      ]
+     },
+     {
+      "w": "liability",
+      "pos": "noun",
+      "def": "legal responsibility for something",
+      "ex": "Tech companies carry full liability for age-verification failures.",
+      "forms": [
+       "liability"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "From what date will the UK ban under-16s from social media?",
+     "Is there a similar law in your country, or do you think one is likely?",
+     "Do you think this kind of ban is a good idea? Why or why not?"
+    ],
+    "high": [
+     "Why might a platform choose to remove features like infinite scrolling rather than introduce age checks?",
+     "Have you ever changed your behaviour online because of a rule or age restriction? What happened?",
+     "Is it the government's job to protect young people from social media, or should that responsibility rest with parents?"
     ]
    },
    "sources": [
     {
      "outlet": "BBC News",
-     "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-06"
+     "headline": "UK social media ban for under-16s to start on 26 May",
+     "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
     },
     {
-     "outlet": "The National",
-     "headline": "Three foreigners among eight civilians killed in Pakistan mine attack",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/eight-killed-and-dozens-taken-hostage-in-attack-on-pakistani-mining-project/",
-     "date": "2026-12-05"
+     "outlet": "Al Jazeera",
+     "headline": "UK to enforce under-16 social media ban from May 2027",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+     "date": "2026-12-08"
     }
    ],
    "ielts": {
-    "topic": "Government and society",
+    "topic": "Technology",
     "p1": [
-     "Have you ever visited a place that felt unsafe or made you feel nervous?",
-     "Do you think the area where you live is generally safe?",
-     "Would you ever consider working abroad in a country you were unfamiliar with?"
+     "How much time do you spend on social media each day?",
+     "Did you use social media when you were younger? How has your use changed?",
+     "Do you think social media has more positive or negative effects on young people?"
     ],
     "p2": {
-     "task": "Describe a news event that shocked or upset you",
+     "task": "Describe a time when you or someone you know changed the way they used technology because of a concern about its effects.",
      "points": [
-      "What the event was and where it happened",
-      "When you heard about it and how",
-      "Who you talked to about it afterwards"
+      "What the technology was and what the concern was about",
+      "When this change happened and what triggered it",
+      "Who made the decision to change and how they went about it"
      ],
-     "explain": "and explain why it had such a strong effect on you"
+     "explain": "and explain whether you think the change made a real difference."
     },
     "p3": [
-     "Why do you think some regions of a country feel that the central government does not treat them fairly?",
-     "Should large international companies be responsible for the safety of local workers in the areas where they operate? Why or why not?",
-     "How should governments balance economic development — such as mining — with the rights and wishes of local communities?",
-     "To what extent do you think violence can ever be justified as a way to draw attention to political or economic grievances?"
+     "Do you think parents or governments are more responsible for protecting children from harmful content online?",
+     "How realistic do you think it is to enforce an age limit on social media? What problems might arise?",
+     "Some people argue that restricting young people's access to social media takes away their freedom to learn and connect. How far do you agree?",
+     "In the long term, do you think laws and bans are the most effective way to manage the negative effects of technology on society, or are there better approaches?"
     ]
    }
   },
   {
-   "id": "afd-saxony-anhalt",
-   "order": 24,
-   "place": "Magdeburg, Germany",
-   "country": "Germany",
-   "region": "europe",
-   "lat": 52.1205,
-   "lon": 11.6276,
-   "topic": "politics",
-   "mood": "serious",
-   "dateText": "5 Dec",
+   "id": "nigeria-ebola-free",
+   "order": 12,
+   "place": "Abuja, Nigeria",
+   "country": "Nigeria",
+   "region": "africa",
+   "lat": 9.0765,
+   "lon": 7.3986,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "7 Dec",
    "title": {
-    "low": "Far-right party tries to take power in a German state",
-    "high": "AfD moves to install its first state premier in Saxony-Anhalt"
+    "low": "Nigeria is now free of Ebola",
+    "high": "Nigeria declared Ebola-free after 42-day countdown ends with zero new cases"
    },
    "teaser": {
-    "low": "A far-right politician could become the head of a German state for the first time.",
-    "high": "A ballot this week may hand the AfD its first regional government, exposing cracks across the mainstream."
+    "low": "Nigeria went 42 days without a new Ebola case, so the outbreak is over.",
+    "high": "A single imported case triggered a national emergency — Nigeria contained it without one further infection."
    },
-   "why": "Whether other parties should work with a far-right party — even informally — to keep government running.",
-   "exam": "To what extent should mainstream political parties cooperate with far-right movements in order to prevent government paralysis?",
+   "why": "Whether poor countries can trust their own health systems — and what this outbreak shows about the gap between nations that contain disease quickly and those that cannot.",
+   "exam": "To what extent does the speed of a government's response to a disease outbreak depend on money rather than political will?",
    "hook": {
-    "low": "Should parties ever work with politicians they strongly disagree with?",
-    "high": "When, if ever, is it right for mainstream parties to cooperate with far-right politicians in government?"
+    "low": "Would you trust your country to stop a deadly disease fast?",
+    "high": "How much do you trust your own government to protect you if a dangerous disease arrives?"
    },
    "text": {
-    "a2": "In the German state of Saxony-Anhalt, a far-right party called the AfD won the most seats in elections in September. Now its candidate, Ulrich Siegmund, wants to become the state's leader. Other parties are trying to stop him. The SPD, the Greens, and the Left party all say they will vote against him.\n\nTo win, Siegmund needs votes from at least one other party. The CDU, the second-largest party, plans to leave the room before the vote so they cannot be blamed. One smaller party, the BSW, plans to stay but not vote at all. This could help Siegmund win in a third round of voting.",
-    "b1": "In September, the far-right Alternative for Germany party — the AfD — won the most seats in state elections in Saxony-Anhalt. Its candidate, Ulrich Siegmund, is now trying to become state premier. To win in the first two rounds, he needs at least three votes from other parties. So far, the SPD, the Greens, and the Left party all say they will vote against him.\n\nThe CDU, which came second, plans to walk out of the chamber before the vote so no one can accuse them of helping the AfD into power. A smaller party, the BSW, plans to abstain. In the third round, abstentions are not counted against a candidate, which could give Siegmund enough votes to win. If he does, he would lead a minority government — meaning he would need to find support from other parties every time he wanted to pass a law.",
-    "b2": "After winning 39 of 83 seats in September's state elections, the AfD in Saxony-Anhalt is attempting to put its candidate, Ulrich Siegmund, into the role of state premier. The left-of-centre parties — the SPD, the Greens, and the Left — have declared they will vote against him unanimously. The CDU, stung by losing 25 seats and reduced to just 15, plans to leave the chamber before the vote to avoid any suggestion of cooperation with the far right.\n\nA small party called the BSW plans to abstain. Under voting rules, abstentions in the third round do not count as opposition, which could allow Siegmund to win on a simple majority. Political scientist Aiko Wagner believes Siegmund is likely to succeed, though probably not in the first round. If he does take power, he would face serious constraints. Some of his party's proposed policies — including a cash payment for families that excludes parents who are not German citizens — have been called straightforwardly racist by Wagner, who says no German court would uphold them.",
-    "c1": "Three months after the AfD became the largest party in Saxony-Anhalt's state legislature, its candidate Ulrich Siegmund is attempting to become Germany's first far-right state premier. With 39 of 83 seats, the AfD falls short of a majority and needs at least three votes from outside its ranks in the first two rounds of voting. The SPD, the Greens, and the Left party have committed to voting against him as a bloc. The CDU — reduced from 40 seats to 15 — intends to leave the chamber entirely before the vote, a move designed to insulate the party from accusations of facilitating the far right, though at least one CDU member has broken ranks.\n\nThe critical variable is the BSW, a party that combines left-wing economic positions with hard-line anti-immigration rhetoric. It plans to abstain. Under Saxony-Anhalt's rules, abstentions in a third round are not counted against a candidate, meaning Siegmund could win on a simple plurality. Wagner, a political scientist at Berlin's Free University, considers this likely, while warning that governing would be a different matter. A minority AfD government would need ad-hoc support on every vote. Some common ground with the BSW exists — both parties want to cut funding for a public broadcaster — but the AfD's proposal to pay cash bonuses to families only where at least one parent holds German citizenship has been described by Wagner as \"clearly racism\" that no court would sustain. That Saxony-Anhalt's own intelligence agency classifies the AfD as confirmed far-right extremist adds a further dimension: a premier from such a party would create direct political difficulties for Chancellor Friedrich Merz, who leads the CDU nationally and has consistently ruled out any formal cooperation with the AfD."
+    "a2": "Nigeria had one Ebola case in October 2026. A woman from Uganda arrived in the country and became sick. She went to hospital, and doctors found she had Ebola. The government acted quickly. It found 62 people who had been near her and watched them all for 21 days. None of them got sick.\n\nAfter 42 days with no new cases, the World Health Organization said Nigeria was free of Ebola. The health minister said the country had stopped the virus without one extra case. The WHO chief said Nigeria showed that fast action and good health systems save lives.",
+    "b1": "In October 2026, a Ugandan woman travelling with her Swiss diplomat husband arrived in Nigeria and developed Ebola symptoms four days later. She was treated at a private hospital in Abuja, and tests confirmed she had the Bundibugyo strain of the virus. She was later flown to Switzerland for further treatment. Nigerian health authorities identified 62 people who had been in contact with her and monitored all of them for 21 days. None developed the disease.\n\nThe World Health Organization confirmed Nigeria free of Ebola on 7 December, after the required 42-day monitoring period ended without any further infections. The WHO chief congratulated Nigeria and said the result showed how early detection and strong public health systems protect people. The health minister called it an effective containment, adding that not a single additional case had been recorded.",
+    "b2": "When a Ugandan woman arrived in Abuja in early October 2026 with her Swiss diplomat husband, she had no obvious symptoms. Four days later she fell ill, sought treatment at a private hospital, and laboratory tests confirmed she was carrying the Bundibugyo strain of Ebola — the first case of the virus in Nigeria in over a decade. She and her husband were evacuated to Switzerland on 26 October. By then, Nigerian health authorities had already identified 62 contacts and placed them all under a 21-day monitoring programme. Not one developed symptoms.\n\nThe 42-day countdown — equal to two full incubation cycles of the virus — began after the patient left the country. On 7 December, the WHO confirmed that Nigeria had completed the period without a single case of secondary transmission. Nigeria's health minister announced the country officially Ebola-free. The WHO Director General praised Nigeria's swift response and urged continued vigilance, noting that the outbreak's origin in the Democratic Republic of Congo remains active, with over 12,000 confirmed cases and more than 6,000 deaths recorded there as of early December.",
+    "c1": "Nigeria's handling of its October 2026 Ebola case will be studied as a model of rapid containment. A Ugandan woman arrived in Abuja with her Swiss diplomat husband on 3 October, having transited through Ethiopia. She developed symptoms four days later and sought care at a private hospital. Laboratory analysis confirmed the Bundibugyo strain — the same one driving an outbreak centred in the Democratic Republic of Congo that had already killed more than 6,000 people. She was evacuated to Switzerland on 26 October; her husband, identified as a close contact, went with her. Nigerian authorities had by then mapped 62 contacts, all of whom completed 21 days of monitoring without a confirmed infection.\n\nWhat the declaration of Ebola-free status on 7 December underlines is not simply good fortune. The government had already approved an emergency preparedness fund and introduced health declaration forms for travellers from high-risk countries in September — weeks before the case was confirmed. The WHO Director General, speaking at a ministerial conference in Abuja, credited early detection and strong public health infrastructure, while warning Nigeria not to become complacent: the DRC outbreak remains active, spreading to Uganda and Kenya. The Bundibugyo strain carries no approved vaccine, which makes the capacity for rapid contact tracing and isolation more critical than ever. Nigeria's 2014 experience, when it contained a larger outbreak through the same methods, appears to have shaped a system capable of acting before a single case becomes many."
    },
    "words": {
     "low": [
      {
-      "w": "premier",
+      "w": "outbreak",
       "pos": "noun",
-      "def": "the leader of a regional or national government",
-      "ex": "Siegmund wants to become state premier.",
+      "def": "when a disease suddenly affects many people in one place",
+      "ex": "The government acted quickly when the outbreak began.",
       "forms": [
-       "premier"
+       "outbreak"
       ]
      },
      {
-      "w": "abstain",
+      "w": "contact tracing",
+      "pos": "noun phrase",
+      "def": "the process of finding everyone who has been near a sick person",
+      "ex": "Contact tracing helped stop the virus from spreading.",
+      "forms": [
+       "contact tracing"
+      ]
+     },
+     {
+      "w": "monitoring",
+      "pos": "noun",
+      "def": "watching someone closely over a period of time to check for signs of illness",
+      "ex": "All 62 people went through 42 days of monitoring.",
+      "forms": [
+       "monitoring"
+      ]
+     },
+     {
+      "w": "symptoms",
+      "pos": "noun",
+      "def": "signs in your body that tell you something is wrong",
+      "ex": "She developed symptoms four days after arriving.",
+      "forms": [
+       "symptoms"
+      ]
+     },
+     {
+      "w": "strain",
+      "pos": "noun",
+      "def": "a particular type of a virus",
+      "ex": "The woman had the Bundibugyo strain of Ebola.",
+      "forms": [
+       "strain"
+      ]
+     },
+     {
+      "w": "contain",
       "pos": "verb",
-      "def": "to choose not to vote for or against something",
-      "ex": "The BSW decided to abstain in the vote.",
+      "def": "to stop something dangerous from spreading further",
+      "ex": "The government managed to contain the virus quickly.",
       "forms": [
-       "abstain",
-       "abstentions"
+       "contained"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "incubation period",
+      "pos": "noun phrase",
+      "def": "the time between catching a disease and showing signs of it",
+      "ex": "The 42-day countdown covers two full incubation periods.",
+      "forms": [
+       "incubation periods"
       ]
      },
      {
-      "w": "majority",
-      "pos": "noun",
-      "def": "more than half of a total number",
-      "ex": "A party needs a majority to win the vote.",
+      "w": "secondary transmission",
+      "pos": "noun phrase",
+      "def": "when a disease passes from the first sick person to someone else",
+      "ex": "There was zero secondary transmission throughout the outbreak.",
       "forms": [
-       "majority"
+       "secondary transmission"
       ]
      },
      {
-      "w": "legislature",
+      "w": "surveillance",
       "pos": "noun",
-      "def": "the group of elected people who make laws in a region or country",
-      "ex": "The AfD holds 39 seats in the state legislature.",
+      "def": "careful and continuous watching for signs of a problem",
+      "ex": "Health workers kept all contacts under close surveillance.",
       "forms": [
-       "legislature"
+       "surveillance"
+      ]
+     },
+     {
+      "w": "evacuation",
+      "pos": "noun",
+      "def": "moving someone away from danger to a safer place",
+      "ex": "The patient's evacuation to Switzerland began the 42-day countdown.",
+      "forms": [
+       "evacuation",
+       "evacuated"
+      ]
+     },
+     {
+      "w": "preparedness",
+      "pos": "noun",
+      "def": "the state of being ready to deal with an emergency",
+      "ex": "The government set up an emergency preparedness fund in September.",
+      "forms": [
+       "preparedness"
+      ]
+     },
+     {
+      "w": "vigilance",
+      "pos": "noun",
+      "def": "the habit of staying alert to danger even when things seem safe",
+      "ex": "The WHO urged Nigeria to maintain vigilance.",
+      "forms": [
+       "vigilance"
+      ]
+     },
+     {
+      "w": "containment",
+      "pos": "noun",
+      "def": "action taken to prevent something dangerous from spreading",
+      "ex": "The minister described the result as effective containment.",
+      "forms": [
+       "containment",
+       "contained"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How many people were monitored after Nigeria's Ebola case, and did any of them become sick?",
+     "Does your country have a system that tracks people who may have been exposed to a dangerous disease?",
+     "Do you think it is fair that some countries can stop a disease outbreak quickly while others cannot — why do you think that happens?"
+    ],
+    "high": [
+     "What does the story suggest about why Nigeria was able to contain the outbreak so quickly, and what earlier decision supports that idea?",
+     "Has your country ever dealt with a disease emergency in the news? How did the government handle it, and how did people react?",
+     "The Bundibugyo strain has no approved vaccine. Does that make you think more or less should be spent on developing vaccines for rare diseases — and who should pay for that work?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Nigeria declared free of Ebola after 42-day monitoring period",
+     "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Nigeria is declared free of Ebola virus, WHO confirms",
+     "url": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Health",
+    "p1": [
+     "How do you usually take care of your health on a day-to-day basis?",
+     "Have you ever been worried about catching an illness that was spreading in your area?",
+     "Do you think people in your country generally trust the advice given by doctors and health authorities?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or someone close to you dealt with a health scare or a serious illness.",
+     "points": [
+      "What the illness or health concern was",
+      "When it happened and how quickly the situation developed",
+      "Who was involved in providing help or support"
+     ],
+     "explain": "and explain how the experience changed the way you or those around you think about health."
+    },
+    "p3": [
+     "Do you think governments spend enough money on preparing for health emergencies before they happen?",
+     "How important is international cooperation when a dangerous disease breaks out in one country?",
+     "Some people argue that wealthier countries respond to disease outbreaks much more effectively than poorer ones simply because of resources, not skill. Do you agree?",
+     "To what extent do you think individuals, rather than governments, are responsible for controlling the spread of infectious diseases within a community?"
+    ]
+   }
+  },
+  {
+   "id": "banksy-caine-tribute",
+   "order": 13,
+   "place": "London, UK",
+   "country": "UK",
+   "region": "europe",
+   "lat": 51.5021,
+   "lon": -0.1261,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Banksy paints a tribute to Michael Caine on a London wall",
+    "high": "Banksy turns surveillance cameras into a Michael Caine memorial"
+   },
+   "teaser": {
+    "low": "The street artist used two security cameras as the actor's eyes.",
+    "high": "A few spray-painted lines on a government wall stopped London in its tracks."
+   },
+   "why": "Whether a quick spray-paint on a public building counts as great art — or just vandalism with good PR.",
+   "exam": "To what extent does the identity or reputation of an artist affect how we judge the value of their work?",
+   "hook": {
+    "low": "Can a simple drawing ever be great art?",
+    "high": "Does knowing who made a piece of art change whether you think it is good?"
+   },
+   "text": {
+    "a2": "Michael Caine, one of Britain's most famous actors, died last week in London. He was 93. The street artist Banksy made a tribute to him on a brick wall near Whitehall in central London.\n\nThe picture is very simple. Two security cameras on the wall become Caine's eyes, and a few spray-painted lines show his nose and mouth. Banksy posted a photo on Instagram with the words \"R.I.P. Michael Caine.\" Within two hours, the post got about 250,000 likes. People quickly went to the wall to take photos.",
+    "b1": "Michael Caine, one of Britain's best-known actors, died last week in London at the age of 93. Within days, the anonymous street artist Banksy had painted a tribute to him on the wall of Gwydyr House, a government building near Whitehall in central London.\n\nThe artwork is very simple. Two real security cameras on the wall serve as Caine's eyes, and a few spray-painted lines suggest his nose and his well-known slight smile. Banksy posted the image on Instagram with the caption \"R.I.P. Michael Caine.\" The post received around 250,000 likes in two hours. By the end of the day, people were stopping at the wall to take selfies — watched, of course, by the same cameras that form the picture.",
+    "b2": "Michael Caine, born Maurice Micklewhite into poverty in London, became one of the most recognisable actors in the world. He died last week at 93. Within days, Banksy — the anonymous British street artist — had placed a tribute to him on the wall of Gwydyr House, a government building just off Whitehall in central London.\n\nThe piece uses two existing security cameras as Caine's famously sleepy eyes, with a few spray-painted lines beneath them for his nose and slight smirk. Banksy captioned the Instagram post simply: \"R.I.P. Michael Caine.\" Some people read a deeper meaning into it, noting that one of Caine's early roles was as a spy who carries out surveillance across London. Reactions were mixed. Some called it a moving and clever tribute; others pointed out that the image is, at its core, little more than a smiley face on a wall, and questioned whether its fame rests entirely on the artist's reputation.",
+    "c1": "Michael Caine, born Maurice Micklewhite into working-class poverty in south London, rose to become one of British cinema's defining figures. He died last week at 93. Within days, Banksy had responded with a piece on the wall of Gwydyr House, the London headquarters of the Wales Office, just off Whitehall.\n\nThe work is characteristically spare. Two security cameras already fixed to the building stand in for Caine's heavy-lidded eyes, while a curved line and a faint upward stroke beneath them recreate his signature nose and smirk. The Instagram post, captioned \"R.I.P. Michael Caine,\" drew around 250,000 likes in two hours. Some observers saw additional resonance in the choice of subject: Caine's breakout role in 1965 cast him as an intelligence agent conducting surveillance across London, lending the camera-eyes an extra layer of meaning. Public reaction, however, was divided. Several people praised the wit and economy of the image; others argued plainly that the piece amounts to a smiley face sprayed on a public building, and that its perceived value is inseparable from the mystique surrounding its maker. That tension — between conceptual elegance and visual simplicity — sits at the heart of most arguments about Banksy's work."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tribute",
+      "pos": "noun",
+      "def": "something done to show respect for someone who has died",
+      "ex": "The city held a concert as a tribute to the singer.",
+      "forms": [
+       "tribute"
+      ]
+     },
+     {
+      "w": "security camera",
+      "pos": "noun",
+      "def": "a camera used to watch a place and keep it safe",
+      "ex": "The security camera recorded everyone who entered the building.",
+      "forms": [
+       "security cameras"
+      ]
+     },
+     {
+      "w": "caption",
+      "pos": "noun",
+      "def": "words written under a photo to explain it",
+      "ex": "She added a short caption to the picture she posted online.",
+      "forms": [
+       "caption"
+      ]
+     },
+     {
+      "w": "anonymous",
+      "pos": "adjective",
+      "def": "not telling people your name or who you are",
+      "ex": "The letter was anonymous — nobody knew who sent it.",
+      "forms": [
+       "anonymous"
+      ]
+     },
+     {
+      "w": "spray-painted",
+      "pos": "adjective",
+      "def": "coloured or drawn using paint in a pressurised can",
+      "ex": "The spray-painted letters on the wall appeared overnight.",
+      "forms": [
+       "spray-painted"
+      ]
+     },
+     {
+      "w": "tribute",
+      "pos": "noun",
+      "def": "something done to show respect for someone who has died",
+      "ex": "The city held a concert as a tribute to the singer.",
+      "forms": [
+       "tribute"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "spare",
+      "pos": "adjective",
+      "def": "using very little — no extra details or decoration",
+      "ex": "The director's spare style used silence more than dialogue.",
+      "forms": [
+       "spare",
+       "characteristically spare"
+      ]
+     },
+     {
+      "w": "resonance",
+      "pos": "noun",
+      "def": "a quality that makes something feel meaningful or significant beyond its surface",
+      "ex": "Her speech had a quiet resonance that people remembered for years.",
+      "forms": [
+       "resonance",
+       "extra layer of meaning"
+      ]
+     },
+     {
+      "w": "mystique",
+      "pos": "noun",
+      "def": "a sense of mystery that makes someone or something seem special",
+      "ex": "The band's refusal to give interviews added to their mystique.",
+      "forms": [
+       "mystique"
+      ]
+     },
+     {
+      "w": "conceptual",
+      "pos": "adjective",
+      "def": "based on an idea rather than on visual skill or beauty",
+      "ex": "The installation was more conceptual than decorative.",
+      "forms": [
+       "conceptual"
+      ]
+     },
+     {
+      "w": "economy",
+      "pos": "noun",
+      "def": "the quality of doing or saying something with great efficiency and no waste",
+      "ex": "Good writing depends on economy — cutting every unnecessary word.",
+      "forms": [
+       "economy",
+       "wit and economy"
+      ]
+     },
+     {
+      "w": "defining",
+      "pos": "adjective",
+      "def": "capturing the most important qualities of something or someone",
+      "ex": "It was a defining performance that made her career.",
+      "forms": [
+       "defining"
+      ]
+     },
+     {
+      "w": "heavy-lidded",
+      "pos": "adjective",
+      "def": "having eyes that look half-closed or drowsy",
+      "ex": "He had a heavy-lidded look that made him seem permanently bored.",
+      "forms": [
+       "heavy-lidded"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did Banksy use for Michael Caine's eyes in the picture?",
+     "Is it common for artists or ordinary people to leave tributes in public places in your country?",
+     "Do you think it is a good tribute to Michael Caine — why or why not?"
+    ],
+    "high": [
+     "What does the writer suggest about why the security cameras were a particularly fitting choice for this tribute?",
+     "Have you ever seen a piece of street art that made you stop and think? What was it?",
+     "One person in the article says anyone could have made this picture. Do you think the artist's identity should affect how we judge a work of art?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Banksy sees the eyes of Michael Caine in security cameras in tribute to late British actor",
+     "url": "https://www.hindustantimes.com/world-news/banksy-sees-the-eyes-of-michael-caine-in-security-cameras-in-tribute-to-late-british-actor-101796672819622.html",
+     "date": "2026-12-08"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "Banksy tribute to Michael Caine appears in London",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy visiting art galleries or museums?",
+     "Have you ever made anything creative, like a drawing or a craft?",
+     "Do you think art should always have a serious meaning, or can it just be fun?"
+    ],
+    "p2": {
+     "task": "Describe a piece of art or creative work that you found interesting or memorable.",
+     "points": [
+      "What the artwork was and where you saw or heard about it",
+      "When you came across it",
+      "Who made it, or who you were with when you discovered it"
+     ],
+     "explain": "and explain why it stayed in your memory."
+    },
+    "p3": [
+     "Why do you think some people enjoy street art while others find it offensive?",
+     "Should governments protect street art, or is it right to remove it from public buildings?",
+     "How does the fame of an artist affect the way people judge their work?",
+     "Do you think art in public spaces has more power to change people's opinions than art in a gallery? Why, or why not?"
+    ]
+   }
+  },
+  {
+   "id": "wolf-elder-understanding",
+   "order": 14,
+   "place": "Bella Bella, Canada",
+   "country": "Canada",
+   "region": "northam",
+   "lat": 52.1667,
+   "lon": -128.1333,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "A very old wolf surprises scientists",
+    "high": "The death of a coastal wolf raises new questions about animal elders"
+   },
+   "teaser": {
+    "low": "A wolf who lived far longer than most has made scientists think again.",
+    "high": "One remarkably old wolf is forcing researchers to reconsider what age means in a social species."
+   },
+   "why": "Whether the age and experience of individual animals should change how we protect and manage wildlife populations.",
+   "exam": "To what extent should conservation policy take into account the social roles of individual animals, rather than focusing purely on population numbers?",
+   "hook": {
+    "low": "Does experience make older people more valuable in a group?",
+    "high": "In what situations does the experience of older members make a community stronger or safer?"
+   },
+   "text": {
+    "a2": "Most wolves do not live long. They are killed by humans or other wolves, or they starve. Very few live past three years old. So when scientists found a wolf in a small Canadian village who was at least 11 years old, they were surprised. They called him Guy Fieri because of the white fur on his head.\n\nThe wolf lived near a village called Bella Bella, where the local Indigenous people protect wolves instead of hunting them. When he died, scientists studied his body and found he was one of the oldest wild wolves ever recorded in North America. This made them ask: what do old wolves teach younger ones?",
+    "b1": "Wolves have hard, short lives. Most are shot, trapped or killed by rival wolves before they reach three years old. So when a stiff, grey-muzzled wolf walked into the Canadian coastal village of Bella Bella one summer, clearly exhausted and near death, researchers were struck by how old he looked. They named him Guy Fieri. After he was shot by a villager and his body was examined, scientists found he was at least 11 years old — nearly a decade beyond what most wolves manage.\n\nThe village sits inside the territory of the Haíɫzaqv people, who have protected local wolves for generations. Researchers believe this protection is a key reason Guy Fieri survived so long. His age has pushed scientists to ask a new question: in a social animal, do elders matter? In elephants and killer whales, older individuals pass on vital knowledge. The same could be true of wolves — but only in places where they are allowed to grow old.",
+    "b2": "Most wild wolves in North America do not reach three years old. They are shot, trapped, poisoned or killed by rival packs. Against those odds, a coastal wolf in British Columbia — nicknamed Guy Fieri for the white tufts of fur on his head — was at least 11 years old when he stumbled, emaciated, into the village of Bella Bella and was shot by a resident. A study of his teeth confirmed his age; it is possible he was as old as 14. The oldest previously recorded wild wolf in North America lived to 13.8 years.\n\nWhat makes Bella Bella different is the Haíɫzaqv people, who have lived alongside wolves for hundreds of generations and do not hunt them. Researchers believe this protected environment allowed Guy Fieri to reach an age almost unheard of in the wild. His death has opened a broader question: does longevity matter ecologically? In killer whales and elephants, older individuals guide younger ones to food and safety. Ecologist Kyle Artelle and his team now want to know whether old wolves play a similar role — and whether wildlife management, which tends to focus on raw population numbers, is missing something important when it ignores the social value of individual animals.",
+    "c1": "The wolf known as Guy Fieri was not remarkable for his strength or his territory. He was remarkable simply for surviving. Most wolves in North America are dead before they turn three, killed by humans, rival packs or starvation. Guy Fieri, a coastal wolf living near the Haíɫzaqv village of Bella Bella in British Columbia, was at least 11 when he walked into the village, delirious and close to death, and was shot. Tooth analysis placed him among the oldest wild wolves ever recorded on the continent; accounting for the known margin of error in such studies, he may have been 14. Ecologist Kyle Artelle, who had monitored the population for years, said plainly that the wolf's death hurt.\n\nThe conditions that allowed Guy Fieri to reach that age are inseparable from the community around him. The Haíɫzaqv people do not hunt wolves; their relationship with them, sustained across hundreds of generations, has created an environment where old age in a wolf is at least possible. That fact sits at the centre of a wider scientific argument. Research on killer whales and elephants has shown that elder animals carry knowledge — of food sources, of danger, of social order — that younger animals rely on. Artelle and his colleagues are now asking whether the same is true of wolves, and whether a conservation framework built around population counts alone is fundamentally incomplete. If the age structure of a group matters ecologically, the implications reach well beyond wolves."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "survive",
+      "pos": "verb",
+      "def": "to stay alive through danger or difficulty",
+      "ex": "Very few wolves survive past three years old.",
+      "forms": [
+       "survive",
+       "survived",
+       "surviving"
+      ]
+     },
+     {
+      "w": "protect",
+      "pos": "verb",
+      "def": "to keep something safe from harm",
+      "ex": "The local people protect the wolves and do not hunt them.",
+      "forms": [
+       "protect",
+       "protecting",
+       "protected"
+      ]
+     },
+     {
+      "w": "record",
+      "pos": "verb",
+      "def": "to note or measure something officially",
+      "ex": "Scientists record the age of wolves by studying their teeth.",
+      "forms": [
+       "recorded"
+      ]
+     },
+     {
+      "w": "examine",
+      "pos": "verb",
+      "def": "to look at something carefully",
+      "ex": "They examined the wolf's body after he died.",
+      "forms": [
+       "examined"
+      ]
+     },
+     {
+      "w": "elder",
+      "pos": "noun",
+      "def": "an older member of a group, often respected",
+      "ex": "In some animals, elders teach younger ones where to find food.",
+      "forms": [
+       "elders"
+      ]
+     },
+     {
+      "w": "starvation",
+      "pos": "noun",
+      "def": "suffering or death from having no food",
+      "ex": "If wolves cannot hunt, starvation is a real danger.",
+      "forms": [
+       "starvation"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "emaciated",
+      "pos": "adjective",
+      "def": "extremely thin from lack of food",
+      "ex": "The wolf walked into the village emaciated and barely able to stand.",
+      "forms": [
+       "emaciated"
+      ]
+     },
+     {
+      "w": "longevity",
+      "pos": "noun",
+      "def": "the fact of living or lasting a long time",
+      "ex": "Scientists are now studying what longevity means for a wolf pack's behaviour.",
+      "forms": [
+       "longevity"
+      ]
+     },
+     {
+      "w": "ecologist",
+      "pos": "noun",
+      "def": "a scientist who studies how living things relate to their environment",
+      "ex": "The ecologist had watched the wolf population for several years.",
+      "forms": [
+       "ecologist",
+       "ecologists"
+      ]
+     },
+     {
+      "w": "margin of error",
+      "pos": "noun phrase",
+      "def": "the amount by which a measurement could be wrong",
+      "ex": "The margin of error in the study means the wolf could have been even older.",
+      "forms": [
+       "margin of error"
+      ]
+     },
+     {
+      "w": "conservation",
+      "pos": "noun",
+      "def": "the protection of animals and their natural environments",
+      "ex": "Current conservation policy tends to focus on numbers, not individual animals.",
+      "forms": [
+       "conservation"
+      ]
+     },
+     {
+      "w": "framework",
+      "pos": "noun",
+      "def": "a system of rules or ideas used to plan or judge something",
+      "ex": "Researchers say the existing framework for wildlife management may need to change.",
+      "forms": [
+       "framework"
+      ]
+     },
+     {
+      "w": "implication",
+      "pos": "noun",
+      "def": "a possible result or consequence that is not stated directly",
+      "ex": "The findings have implications for how we think about protecting other social animals.",
+      "forms": [
+       "implications"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How old was Guy Fieri when he died, and why did that surprise scientists?",
+     "In your country, are wild animals usually protected or hunted? Has that changed in your lifetime?",
+     "Do you think communities that live close to wild animals should have more say in how those animals are protected?"
+    ],
+    "high": [
+     "The article says current wildlife management is \"a numbers game.\" What does the research on Guy Fieri suggest is missing from that approach?",
+     "Have you ever lived or worked somewhere that treated older people's knowledge as genuinely important — or somewhere that ignored it?",
+     "Should conservation science give more weight to Indigenous communities' long-term relationships with local animals? What are the arguments on both sides?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you have a pet, or did you have one when you were younger?",
+     "Have you ever seen a wild animal up close?",
+     "Are you interested in nature documentaries or programmes about animals?"
+    ],
+    "p2": {
+     "task": "Describe an experience you had with an animal that you found memorable.",
+     "points": [
+      "What the animal was and where you encountered it",
+      "When this happened",
+      "Who you were with at the time"
+     ],
+     "explain": "and explain what made the experience stick in your mind."
+    },
+    "p3": [
+     "Why do you think some people care deeply about protecting wild animals while others do not?",
+     "Should local communities have a say in how wildlife in their area is managed?",
+     "How much responsibility do governments have to protect species that are not endangered but are still vulnerable?",
+     "Some scientists argue that older animals in a group are more valuable than younger ones because of their experience. Do you think human societies treat older people in the same way? Why, or why not?"
+    ]
+   }
+  },
+  {
+   "id": "norway-christmas-tree",
+   "order": 15,
+   "place": "Oslo, Norway",
+   "country": "Norway",
+   "region": "europe",
+   "lat": 59.9139,
+   "lon": 10.7522,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Norway's gift tree for London faces a new threat",
+    "high": "Oslo's Trafalgar Square spruce under threat from bark beetles"
+   },
+   "teaser": {
+    "low": "Every year Oslo cuts down one big tree and sends it to London. Now beetles and hot summers could end the tradition.",
+    "high": "A wartime gift that has lasted nearly eighty years may not survive the climate pressures reshaping Europe's forests."
+   },
+   "why": "When a beloved tradition depends on a healthy natural environment, who is responsible for protecting it — and what happens if it cannot continue?",
+   "exam": "How far should cities go to protect long-standing cultural traditions when environmental conditions make them harder to sustain?",
+   "hook": {
+    "low": "Does your country have a tradition you think could disappear soon?",
+    "high": "Which long-standing national traditions do you think are most at risk from environmental or social change, and why?"
+   },
+   "text": {
+    "a2": "Every year, the people of Oslo cut down a large spruce tree and send it to London. It stands in Trafalgar Square as a Christmas tree. Oslo has been doing this since after the Second World War, when Britain helped Norway. This year's tree is 20 metres tall and 65 years old.\n\nBut forests in Europe have a serious problem. A small insect called the bark beetle is killing millions of spruce trees. Hot, dry summers help the beetle to spread. The people who look after Oslo's forests are worried. They are not sure the tradition can continue for another twenty years.",
+    "b1": "Each year, the city of Oslo selects a large spruce tree from its nearby forest and sends it to London as a gift. The tree stands in Trafalgar Square over Christmas. The tradition began after the Second World War as a thank-you for British support when Norway's royal family lived in exile in London. This year's tree is 65 years old, 20 metres tall, and one of the largest ever sent.\n\nHowever, the bark beetle is now a serious threat to spruce forests across Europe. In one recent year, the beetle destroyed the equivalent of up to 250 million trees across Sweden and central Europe. Hot, dry summers allow the beetle to breed more easily and weaken the trees it attacks. The forest managers in Oslo keep hundreds of candidate trees ready, partly because of this risk. Some people now wonder whether the tradition will reach its hundredth year.",
+    "b2": "For nearly eighty years, the city of Oslo has cut down a large spruce each December and sent it to London, where it stands as the Christmas tree in Trafalgar Square. The gift dates from the Second World War, when Britain sheltered Norway's royal family and government in exile. The tree is chosen years in advance, carefully tended, and inspected for disease before it travels. This year's tree, nicknamed \"Jolly Cheery\" after a public vote, was 65 years old and among the tallest ever sent.\n\nThe tradition now faces a threat that no ceremony can address. The spruce bark beetle has caused enormous damage across European forests in recent years, destroying the equivalent of up to 250 million trees in a single year across Sweden and central Europe. Warm, dry summers help the beetle breed, while drought weakens spruce trees and reduces their natural defences. Oslo's forest managers already keep around 200 candidate trees in reserve partly to guard against this. The manager responsible for the forest is frank about the danger: trees that his team has tended for decades could be lost. Whether the tradition survives to its centenary is, at this point, an open question.",
+    "c1": "For nearly eighty years, Oslo has sent a large spruce to London each December as a Christmas tree for Trafalgar Square — a gesture of gratitude for British support during the Second World War, when Norway's government and royal family spent years in exile in the city. The tree is selected from a shortlist built up over decades, then fertilised and given extra light for its final years to keep it in peak condition. It is inspected for disease while still standing, and again at the British border. This year's tree, 65 years old and 20 metres tall, was felled with speeches, schoolchildren, and a two-handed saw before a chainsaw finished the job.\n\nWhat gives the story weight is not the ceremony but the quiet anxiety beneath it. The spruce bark beetle has caused devastation across European forests: in one year alone it destroyed the equivalent of up to 250 million trees across Sweden and central Europe. Rising temperatures create ideal breeding conditions for the beetle while simultaneously weakening the spruce trees it targets, since drought reduces the resin that is their main defence. Oslo's forest managers are candid about the risk: nursery stock bred for fast growth may have shallow roots poorly suited to dry conditions, and stands that have been tended for decades could be lost within years. The lord mayor of Westminster insisted the ceremony \"feels more meaningful than ever\" in a troubled world. That may be true, but meaningfulness alone will not keep the forest standing."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "tradition",
+      "pos": "noun",
+      "def": "a custom that people have followed for a long time",
+      "ex": "Sending the tree to London is a tradition that started after the war.",
+      "forms": [
+       "tradition",
+       "traditions"
+      ]
+     },
+     {
+      "w": "fell",
+      "pos": "verb",
+      "def": "to cut a tree down",
+      "ex": "Workers came to fell the giant spruce in the forest.",
+      "forms": [
+       "felled",
+       "felling"
+      ]
+     },
+     {
+      "w": "threat",
+      "pos": "noun",
+      "def": "something that may cause damage or harm",
+      "ex": "The beetle is a serious threat to forests across Europe.",
+      "forms": [
+       "threat",
+       "threats"
+      ]
+     },
+     {
+      "w": "select",
+      "pos": "verb",
+      "def": "to choose one thing carefully from several",
+      "ex": "The team takes years to select the right tree.",
+      "forms": [
+       "selected",
+       "selecting"
       ]
      },
      {
       "w": "candidate",
       "pos": "noun",
-      "def": "a person who is trying to be chosen for a job or position",
-      "ex": "Siegmund is the AfD's candidate for premier.",
+      "def": "one person or thing being considered for something",
+      "ex": "The forest keeps about 200 candidate trees ready at any time.",
       "forms": [
-       "candidate"
+       "candidate",
+       "candidates"
       ]
      },
      {
-      "w": "coalition",
+      "w": "exile",
       "pos": "noun",
-      "def": "a government formed by two or more parties working together",
-      "ex": "No other party wants to form a coalition with the AfD.",
+      "def": "a situation in which someone is forced to live away from their own country",
+      "ex": "Norway's royal family lived in exile in London during the war.",
       "forms": [
-       "coalition"
+       "exile"
       ]
      }
     ],
     "high": [
      {
-      "w": "plurality",
+      "w": "devastation",
       "pos": "noun",
-      "def": "more votes than any other single candidate, but not more than half",
-      "ex": "Siegmund could win on a simple plurality in the third round.",
+      "def": "very serious and widespread damage or destruction",
+      "ex": "The beetle caused devastation across spruce forests in central Europe.",
       "forms": [
-       "plurality"
+       "devastation"
       ]
      },
      {
-      "w": "facilitate",
-      "pos": "verb",
-      "def": "to make something easier or possible",
-      "ex": "The CDU did not want to be seen facilitating a far-right win.",
+      "w": "candid",
+      "pos": "adjective",
+      "def": "honest and direct, even about difficult things",
+      "ex": "The forest manager was candid about the risk to the trees.",
       "forms": [
-       "facilitating"
+       "candid",
+       "candidly"
       ]
      },
      {
-      "w": "rhetoric",
-      "pos": "noun",
-      "def": "language used to persuade, often stronger than the reality behind it",
-      "ex": "The BSW uses strong anti-immigration rhetoric.",
+      "w": "simultaneously",
+      "pos": "adverb",
+      "def": "at exactly the same time",
+      "ex": "Warm summers help the beetle breed and simultaneously weaken the trees it attacks.",
       "forms": [
-       "rhetoric"
-      ]
-     },
-     {
-      "w": "insulate",
-      "pos": "verb",
-      "def": "to protect something or someone from an unwanted effect",
-      "ex": "The CDU's walkout was meant to insulate the party from criticism.",
-      "forms": [
-       "insulate"
+       "simultaneously"
       ]
      },
      {
       "w": "sustain",
       "pos": "verb",
-      "def": "to keep something going, or to uphold something in law",
-      "ex": "Wagner said no court would sustain the AfD's citizenship payment policy.",
+      "def": "to keep something going over a long period",
+      "ex": "It is not clear whether Oslo can sustain the tradition for another twenty years.",
       "forms": [
-       "sustain"
+       "sustain",
+       "sustained",
+       "sustaining"
       ]
      },
      {
-      "w": "ad-hoc",
-      "pos": "adjective",
-      "def": "arranged for a particular purpose each time, not planned in advance",
-      "ex": "A minority government must build ad-hoc support on every vote.",
+      "w": "centenary",
+      "pos": "noun",
+      "def": "the moment when something reaches one hundred years",
+      "ex": "People are asking whether the tradition will ever reach its centenary.",
       "forms": [
-       "ad-hoc"
+       "centenary"
       ]
      },
      {
-      "w": "classify",
-      "pos": "verb",
-      "def": "to put something into an official category",
-      "ex": "The state intelligence agency classifies the AfD as far-right extremist.",
+      "w": "resin",
+      "pos": "noun",
+      "def": "a sticky natural substance that some trees produce as a defence",
+      "ex": "Drought reduces the resin that spruce trees use to repel insects.",
       "forms": [
-       "classifies"
+       "resin"
+      ]
+     },
+     {
+      "w": "shortlist",
+      "pos": "noun",
+      "def": "a small group of finalists chosen from a larger set",
+      "ex": "The tree had been on a shortlist of candidates for nearly fifty years.",
+      "forms": [
+       "shortlist",
+       "shortlisted"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "What do the SPD, the Greens, and the Left party plan to do when the vote happens?",
-     "In your country, do far-right parties have seats in parliament? How do other parties usually respond to them?",
-     "Do you think it is right for the CDU to leave the room rather than vote? Is that honest, or just a way to avoid responsibility?"
+     "When did Oslo start sending a Christmas tree to London, and why?",
+     "Does your country have a tradition of giving gifts to another country? If so, what is it?",
+     "Do you think it matters whether the tradition continues? Why or why not?"
     ],
     "high": [
-     "What does the CDU's decision to walk out suggest about how it sees its own voters and its own principles?",
-     "Has your country ever had a situation where a party won elections but other parties refused to work with them? What happened?",
-     "Wagner says the AfD's cash payment policy is \"clearly racism.\" Do you agree that a policy can be racist even if no individual is directly attacked?"
+     "What does the article suggest about the relationship between climate change and the future of the tradition?",
+     "Has your country ever had a tradition that disappeared, or one that you think is under threat? What happened, or what might happen?",
+     "Is it reasonable to continue a tradition like this if it has an environmental cost — such as cutting down an old tree? Where would you draw the line?"
     ]
    },
    "sources": [
-    {
-     "outlet": "DW",
-     "headline": "The far-right AfD has a pathway to power in Saxony-Anhalt",
-     "url": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf",
-     "date": "2026-12-05"
-    }
-   ],
-   "ielts": {
-    "topic": "Government and society",
-    "p1": [
-     "Are you interested in politics? Why or why not?",
-     "Have you ever voted in an election, or would you like to when you are old enough?",
-     "Do you talk about political topics with your family or friends?"
-    ],
-    "p2": {
-     "task": "Describe a decision you once had to make that felt uncomfortable or difficult",
-     "points": [
-      "What the decision was about",
-      "When you had to make it and what your choices were",
-      "Who, if anyone, helped you think it through"
-     ],
-     "explain": "and explain why it felt difficult and whether you think you made the right choice"
-    },
-    "p3": [
-     "Why do you think some voters choose parties with very strong or extreme views?",
-     "Should mainstream political parties ever work with parties they strongly disagree with in order to keep government running?",
-     "How can a democracy protect itself from parties that want to change the rules of the system itself?",
-     "Some people argue that if an extreme party wins votes fairly, it has the right to govern. Others say certain parties should be kept out of power regardless. Where do you stand, and why?"
-    ]
-   }
-  },
-  {
-   "id": "spain-plane-crash",
-   "order": 25,
-   "place": "Galicia, Spain",
-   "country": "Spain",
-   "region": "europe",
-   "lat": 41.9794,
-   "lon": -8.8794,
-   "topic": "society",
-   "mood": "serious",
-   "dateText": "7 Dec",
-   "title": {
-    "low": "Small plane crashes into the sea off Spain — three people missing",
-    "high": "Search suspended overnight after plane sinks off Galician coast"
-   },
-   "teaser": {
-    "low": "A small plane fell into the sea near Spain. Three people are still missing.",
-    "high": "Rescuers found wreckage but no survivors after a Portuguese flight school aircraft went down off Galicia."
-   },
-   "why": "When a search is called off because of darkness, should authorities be required to continue with artificial lighting or more resources?",
-   "exam": "To what extent should governments invest in round-the-clock maritime search and rescue capability, even when the cost is very high?",
-   "hook": {
-    "low": "Have you ever been on a small plane? Would you feel safe?",
-    "high": "How much risk should people accept when they travel by light aircraft for leisure?"
-   },
-   "text": {
-    "a2": "A small plane with three people on board fell into the sea off the north coast of Spain on Sunday. The plane belonged to a Portuguese flying school called Nortavia. It left from near Porto in Portugal and was flying to Vigo in Spain. On the way back, contact was lost near a town called Oia.\n\nPeople on a nearby beach saw the plane fall into the water and called the emergency services. Rescue teams searched the area and found a small piece of wreckage about five miles from the coast. The three people on board were all Portuguese. By the evening, no survivors had been found, and the search was stopped because it was dark.",
-    "b1": "A small twin-engine plane carrying three Portuguese nationals disappeared into the sea off the Galician coast of northern Spain on Sunday afternoon. The aircraft, operated by Portuguese flight school Nortavia, had set off from an airfield near Porto on a round trip to Vigo. It disappeared from contact on the return leg, as it flew near the town of Oia.\n\nWitnesses on a beach saw the plane drop suddenly and hit the water. Emergency services arrived shortly before 1pm and a large search operation began, involving helicopters, drones, the coastguard, police, and fire crews. Rescuers found a small piece of wreckage about five miles offshore, but no sign of the three people on board. The search was suspended overnight due to poor light and was due to restart the following morning.",
-    "b2": "A small twin-engine aircraft carrying three Portuguese nationals went down in the sea off the Galician coast of northern Spain on Sunday, triggering a major search and rescue operation that was eventually suspended overnight. The plane, a Tecnam P2006T operated by Portuguese flight school Nortavia, had departed from an airfield near Porto on what was described as a private recreational round trip to Vigo. It was on the return leg, passing near the town of Oia in the province of Pontevedra, when all contact was lost.\n\nWitnesses on the beach at Area das Besadas saw the aircraft fall sharply into the sea and alerted the emergency services. A large operation involving coastguard vessels, two rescue helicopters, drones, the Civil Guard, regional police, and fire crews searched an area roughly five miles offshore. A piece of wreckage was recovered and confirmed as belonging to the aircraft, but none of the three people on board were located. Nortavia said the plane was carrying one crew member and two passengers. Portugal's foreign ministry confirmed all three were Portuguese nationals and said it was in close contact with Spanish authorities. The search was halted when darkness made the operation unsafe to continue.",
-    "c1": "A Tecnam P2006T twin-engine aircraft operated by Portuguese flight school Nortavia went down in the Atlantic off the Galician coast of northern Spain on Sunday afternoon, prompting a large-scale search and rescue operation that yielded wreckage but no survivors. The plane had left an airfield near Porto on a private recreational round trip to Vigo, and contact was lost on the return journey as it passed near Oia in the province of Pontevedra. Flight tracking data showed it had been travelling at around 160mph at roughly 4,350 feet when its final signal was received.\n\nThe alarm was raised by witnesses on the beach at Area das Besadas, who reported seeing the aircraft fall steeply before hitting the water. A coordinated response involving the Spanish coastguard, Civil Guard, regional police, fire services, air rescue units, and drones scoured an area some five miles offshore. A fragment of wreckage was identified and confirmed, but the three Portuguese nationals on board — one crew member and two passengers — were not found. The operation was suspended once darkness made further searching unsafe, with plans to resume at first light. Portugal's foreign ministry confirmed it was monitoring developments closely and working with Spanish civil protection authorities. The incident raises difficult questions about how flight school aircraft on recreational routes are tracked and what response capacity exists for maritime emergencies in coastal regions where conditions can deteriorate rapidly."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "wreckage",
-      "pos": "noun",
-      "def": "broken pieces left after a crash or accident",
-      "ex": "Rescue teams spotted a piece of wreckage floating in the sea.",
-      "forms": [
-       "wreckage"
-      ]
-     },
-     {
-      "w": "coast",
-      "pos": "noun",
-      "def": "the land along the edge of the sea",
-      "ex": "The plane went down near the northern coast of Spain.",
-      "forms": [
-       "coast",
-       "coastal"
-      ]
-     },
-     {
-      "w": "emergency services",
-      "pos": "noun phrase",
-      "def": "the organisations that respond to accidents, such as police, fire, and ambulance",
-      "ex": "The emergency services arrived within minutes of the alarm being raised.",
-      "forms": [
-       "emergency services"
-      ]
-     },
-     {
-      "w": "nationals",
-      "pos": "noun",
-      "def": "people who are citizens of a particular country",
-      "ex": "All three people on board were Portuguese nationals.",
-      "forms": [
-       "nationals"
-      ]
-     },
-     {
-      "w": "recreational",
-      "pos": "adjective",
-      "def": "done for pleasure, not for work",
-      "ex": "It was a private recreational flight, not a commercial one.",
-      "forms": [
-       "recreational"
-      ]
-     },
-     {
-      "w": "survive",
-      "pos": "verb",
-      "def": "to stay alive after a dangerous event",
-      "ex": "Rescue teams searched for anyone who might have survived the crash.",
-      "forms": [
-       "survivors",
-       "survivor"
-      ]
-     },
-     {
-      "w": "suspend",
-      "pos": "verb",
-      "def": "to stop something for a period of time",
-      "ex": "The search was suspended when it got dark.",
-      "forms": [
-       "suspended"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "trigger",
-      "pos": "verb",
-      "def": "to cause something to start, especially a reaction or process",
-      "ex": "The crash triggered a large search and rescue operation.",
-      "forms": [
-       "triggering",
-       "triggered"
-      ]
-     },
-     {
-      "w": "yield",
-      "pos": "verb",
-      "def": "to produce a result or outcome",
-      "ex": "Hours of searching yielded only a small piece of wreckage.",
-      "forms": [
-       "yielded"
-      ]
-     },
-     {
-      "w": "coordinate",
-      "pos": "verb",
-      "def": "to organise different people or groups so they work together effectively",
-      "ex": "The operation was coordinated by regional emergency services.",
-      "forms": [
-       "coordinated"
-      ]
-     },
-     {
-      "w": "deteriorate",
-      "pos": "verb",
-      "def": "to become worse, especially conditions or a situation",
-      "ex": "Search teams had to withdraw as conditions deteriorated after dark.",
-      "forms": [
-       "deteriorate"
-      ]
-     },
-     {
-      "w": "fragment",
-      "pos": "noun",
-      "def": "a small broken-off piece of something larger",
-      "ex": "A fragment of the aircraft was recovered from the sea.",
-      "forms": [
-       "fragment"
-      ]
-     },
-     {
-      "w": "capacity",
-      "pos": "noun",
-      "def": "the ability or resources to do something",
-      "ex": "The incident raises questions about maritime rescue capacity in the region.",
-      "forms": [
-       "capacity"
-      ]
-     },
-     {
-      "w": "recreational",
-      "pos": "adjective",
-      "def": "relating to leisure activities done for enjoyment",
-      "ex": "The flight was a private recreational trip, not a commercial service.",
-      "forms": [
-       "recreational"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "Where did the plane take off from, and where was it going?",
-     "Have you ever seen or heard about a search and rescue operation in your country? What happened?",
-     "Do you think it was the right decision to stop the search when it got dark? Why or why not?"
-    ],
-    "high": [
-     "What does the fact that the search was suspended overnight suggest about the limitations of current rescue operations?",
-     "Have you ever been in a situation where bad conditions forced a difficult decision to stop or continue something risky?",
-     "To what extent do you think private recreational flights should be subject to tighter safety monitoring and tracking?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Thesun",
-     "headline": "Three missing after small plane crashes and sinks into water off Spanish coast – as major search underway",
-     "url": "https://www.thesun.co.uk/news/41291220/plane-crash-spain-three-missing/",
-     "date": "2026-12-07"
-    },
-    {
-     "outlet": "Mirror",
-     "headline": "Plane crashes into sea off Spain as urgent search launched for three missing",
-     "url": "https://www.mirror.co.uk/news/world-news/plane-crash-vigo-galicia-spain-37951305",
-     "date": "2026-12-07"
-    }
-   ],
-   "ielts": {
-    "topic": "Travel",
-    "p1": [
-     "Have you ever travelled by plane? How did it make you feel?",
-     "Do you think flying is a safe way to travel compared with other forms of transport?",
-     "Have you ever been in a situation where you felt worried about your safety while travelling?"
-    ],
-    "p2": {
-     "task": "Describe a journey that did not go as planned",
-     "points": [
-      "Where you were going and how you were travelling",
-      "What went wrong and when it happened",
-      "Who you were with at the time"
-     ],
-     "explain": "and explain how you dealt with the situation and how you felt afterwards"
-    },
-    "p3": [
-     "In general, do you think governments do enough to keep travellers safe?",
-     "Should emergency search and rescue operations always continue through the night, even when conditions are dangerous for the rescue teams themselves?",
-     "How do you think advances in technology, such as drones and satellite tracking, have changed the way rescue operations are carried out?",
-     "Who do you think should bear responsibility — and cost — when a privately operated aircraft is involved in an accident at sea?"
-    ]
-   }
-  },
-  {
-   "id": "verstappen-abu-dhabi",
-   "order": 26,
-   "place": "Abu Dhabi, UAE",
-   "country": "UAE",
-   "region": "mideast",
-   "lat": 24.4672,
-   "lon": 54.6031,
-   "topic": "sport",
-   "mood": "light",
-   "dateText": "6 Dec",
-   "title": {
-    "low": "Max Verstappen wins the last F1 race of the year",
-    "high": "Verstappen delivers emotional comeback victory to close the 2026 season"
-   },
-   "teaser": {
-    "low": "He was nearly going to stop the race — then he won it.",
-    "high": "A car that was \"falling apart\" and a week of grief: Verstappen won anyway."
-   },
-   "why": "Whether a penalty decided by stewards hours after a race is a fair way to settle a championship.",
-   "exam": "To what extent should sporting results be decided by post-race investigations rather than on-track competition?",
-   "hook": {
-    "low": "Have you ever kept going when you wanted to give up?",
-    "high": "When is quitting the right choice, and what makes someone push through instead?"
-   },
-   "text": {
-    "a2": "Max Verstappen won the last Formula One race of 2026 in Abu Dhabi. It was a difficult race for him. His car had problems and he fell back to fifth place. He thought about stopping the race, but he stayed and kept fighting.\n\nIn the end he passed Oscar Piastri one lap before the finish and won. It was an emotional win for Verstappen. His uncle died the week before the race, and he had promised his family he would win for him. After the race, he cried.",
-    "b1": "Max Verstappen won the Abu Dhabi Grand Prix, the final race of the 2026 Formula One season. It was not an easy victory. His car had serious problems during the race — his steering was unstable and his tyres gave him little grip. He dropped to fifth place and told his team the car was \"falling apart.\" He even considered retiring from the race.\n\nHe stayed, switched to soft tyres late in the race, and fought his way back to the front. He passed Piastri one lap from the end to win. The victory was deeply personal: Verstappen's uncle had died days earlier, and he had promised the family he would win for them. He also said goodbye to his long-time race engineer Gianpiero Lambiase, who is leaving for McLaren next year.",
-    "b2": "Max Verstappen won the Abu Dhabi Grand Prix in one of the most dramatic finishes to an F1 season in recent years. For much of the race the victory looked impossible. His car had a flexing steering column, poor grip on medium tyres and he dropped to fifth place, telling his team it was \"falling apart.\" He seriously considered retiring from the race altogether.\n\nHe remained in the race, took on soft tyres in the final third and found the pace he needed. He passed George Russell, then Kimi Antonelli, then Lando Norris, and finally Oscar Piastri with one lap to go — a decisive move through turn nine that sealed his sixth Abu Dhabi win in seven years.\n\nThe victory carried extra weight. Verstappen's uncle Johan had died the previous week, and Verstappen had made a personal promise to the family. It was also his last race alongside engineer Gianpiero Lambiase, with whom he has worked since 2016. Verstappen said he was in tears on the slowing-down lap.",
-    "c1": "Max Verstappen's victory at the 2026 Abu Dhabi Grand Prix was not just a race win — it was the kind of performance that defines a driver's reputation. At one stage Verstappen was running fifth in a car he described as \"falling apart,\" troubled by a flexing steering column and severe oversteer on medium compound tyres. He openly suggested to his team that retirement might be the sensible option.\n\nThat he did not retire, and instead mounted a measured fightback to pass Piastri on the penultimate lap, was a reminder of what distinguishes elite competitors from the rest. His final stint on soft tyres showed Red Bull's underlying pace, suggesting the team could be a serious championship threat in 2027.\n\nThe result also reshaped the constructors' standings in Red Bull's favour. McLaren's Lando Norris was handed a five-second penalty more than two hours after the finish — the stewards ruled he had cut a corner and held a \"lasting advantage\" over Russell — dropping him from fourth to fifth. That single place cost McLaren third in the constructors' championship and an estimated nine million dollars in prize money, with McLaren indicating they may appeal.\n\nFor Verstappen personally, the race carried grief and finality in equal measure. His uncle had died days before, and his race engineer of a decade, Gianpiero Lambiase, was leaving for McLaren. He said the week had been \"a little bit too much\" — which, from a driver rarely given to public emotion, said a great deal."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "victory",
-      "pos": "noun",
-      "def": "the act of winning a competition",
-      "ex": "Winning the final race gave him his sixth Abu Dhabi victory.",
-      "forms": [
-       "victory"
-      ]
-     },
-     {
-      "w": "lap",
-      "pos": "noun",
-      "def": "one full journey around a racing circuit",
-      "ex": "He passed Piastri with one lap left in the race.",
-      "forms": [
-       "lap",
-       "laps"
-      ]
-     },
-     {
-      "w": "grip",
-      "pos": "noun",
-      "def": "the ability of a tyre to hold the road surface",
-      "ex": "The tyres had very little grip and the car kept sliding.",
-      "forms": [
-       "grip"
-      ]
-     },
-     {
-      "w": "retire",
-      "pos": "verb",
-      "def": "to stop competing during a race before it finishes",
-      "ex": "He thought about retiring from the race when his car broke.",
-      "forms": [
-       "retire",
-       "retiring"
-      ]
-     },
-     {
-      "w": "promise",
-      "pos": "verb",
-      "def": "to tell someone you will definitely do something",
-      "ex": "He promised his family he would win the race for them.",
-      "forms": [
-       "promised"
-      ]
-     },
-     {
-      "w": "emotional",
-      "pos": "adjective",
-      "def": "showing or causing strong feelings",
-      "ex": "It was an emotional win because his uncle had just died.",
-      "forms": [
-       "emotional"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "fightback",
-      "pos": "noun",
-      "def": "a determined effort to recover after falling behind",
-      "ex": "His fightback from fifth place impressed even his rivals.",
-      "forms": [
-       "fightback"
-      ]
-     },
-     {
-      "w": "penultimate",
-      "pos": "adjective",
-      "def": "coming immediately before the last",
-      "ex": "He made the decisive overtake on the penultimate lap.",
-      "forms": [
-       "penultimate"
-      ]
-     },
-     {
-      "w": "stewards",
-      "pos": "noun",
-      "def": "the officials who investigate and rule on incidents in a race",
-      "ex": "The stewards examined the incident for over two hours.",
-      "forms": [
-       "stewards"
-      ]
-     },
-     {
-      "w": "oversteer",
-      "pos": "noun",
-      "def": "a handling problem where the rear of a car slides wide in corners",
-      "ex": "Oversteer on the medium tyres made the car very hard to control.",
-      "forms": [
-       "oversteer"
-      ]
-     },
-     {
-      "w": "adjudge",
-      "pos": "verb",
-      "def": "to make an official ruling or judgment",
-      "ex": "The stewards adjudged that he had gained a lasting advantage.",
-      "forms": [
-       "adjudged"
-      ]
-     },
-     {
-      "w": "compound",
-      "pos": "noun",
-      "def": "a specific type or grade of tyre material",
-      "ex": "Switching to a softer compound transformed his race pace.",
-      "forms": [
-       "compound"
-      ]
-     },
-     {
-      "w": "finality",
-      "pos": "noun",
-      "def": "the quality of being conclusive or of marking an ending",
-      "ex": "The race had a sense of finality as his engineer's last day.",
-      "forms": [
-       "finality"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What problem did Verstappen have during the race?",
-     "Do drivers in your country ever become national heroes because of sport? Who?",
-     "Was it right for Verstappen to keep racing when his car had problems, or should he have stopped?"
-    ],
-    "high": [
-     "What does Verstappen's decision to stay in the race, despite suggesting he might retire, tell us about him as a competitor?",
-     "Has a sporting result in your country ever been changed by an official decision after the event? How did people react?",
-     "Is it reasonable for a team to lose millions of dollars and a championship position because of a penalty applied hours after the race ended?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "The National",
-     "headline": "Abu Dhabi GP: Max Verstappen wins season finale at Yas Marina after stunning comeback",
-     "url": "https://www.thenationalnews.com/sport/f1/2026/12/06/abu-dhabi-gp-max-verstappen-wins-incredible-finale-at-yas-marina-after-stunning-comeback/",
-     "date": "2026-12-06"
-    },
     {
      "outlet": "The Guardian",
-     "headline": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of F1 season",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/max-verstappen-wins-abu-dhabi-f1-grand-prix-oscar-piastri-kimi-antonelli",
-     "date": "2026-12-06"
-    }
-   ],
-   "ielts": {
-    "topic": "Sport",
-    "p1": [
-     "Do you enjoy watching or playing any sports?",
-     "Have you ever watched a live sporting event? What was it like?",
-     "Do you think it matters who wins in sport, or is taking part more important?"
-    ],
-    "p2": {
-     "task": "Describe a time when you or someone you know did not give up even though things were going badly",
-     "points": [
-      "What the situation was and why it looked unlikely to succeed",
-      "When this happened and what was at stake",
-      "Who was involved"
-     ],
-     "explain": "and explain what made you or that person carry on and what the outcome was"
-    },
-    "p3": [
-     "Why do you think so many people around the world are passionate fans of motor racing or other fast-paced sports?",
-     "In sport, decisions made by officials or judges are sometimes changed long after a competition has finished. Do you think this is fair to the athletes involved?",
-     "Some sports stars earn extraordinarily large sums of money. Do you think this is justified?",
-     "To what extent do you think personal events in an athlete's private life — such as a bereavement — should be considered when we judge their performance?"
-    ]
-   }
-  },
-  {
-   "id": "amazon-fires",
-   "order": 27,
-   "place": "Manaus, Brazil",
-   "country": "Brazil",
-   "region": "latam",
-   "lat": -3.119,
-   "lon": -60.0217,
-   "topic": "environment",
-   "mood": "serious",
-   "dateText": "7 Dec",
-   "title": {
-    "low": "Amazon fires force school closures as smoke chokes cities",
-    "high": "Amazon records worst November fire season in two decades as criminal burning drives health crisis"
-   },
-   "teaser": {
-    "low": "Smoke from record fires is making people ill in Brazil's Amazon cities.",
-    "high": "Satellite data and criminal charges point to deliberate burning behind the Amazon's worst November fire season since 2004."
-   },
-   "why": "Who is responsible — illegal land-grabbers, a warming climate, or governments that fail to enforce the law?",
-   "exam": "To what extent should governments prioritise economic development in regions where it comes at an environmental and public health cost?",
-   "hook": {
-    "low": "Have you ever had to stay inside because of bad air?",
-    "high": "Should individuals, companies, or governments bear the greatest responsibility for stopping illegal deforestation?"
-   },
-   "text": {
-    "a2": "In November 2024, fires in the Brazilian Amazon were the worst in twenty years. Satellites counted more than 21,000 heat signals across the region. The smoke was so thick that authorities closed schools in at least 25 towns in Amazonas state. The mayor of Manaus, the state capital, said children were arriving at clinics with breathing problems.\n\nThe air quality in some places was dangerously bad. The World Health Organization says daily air pollution should stay below 15 micrograms per cubic metre, but one town recorded nearly 450 — thirty times that limit. Prosecutors said most of the fires were criminal and linked to illegal land clearing for farming and cattle.",
-    "b1": "Satellite data published in December 2024 showed that November was the worst month for fires in the Brazilian Amazon in twenty years. More than 21,000 heat signals were recorded across the region, with roughly two-thirds of them in Pará state in the east. Schools in at least 25 towns were closed because of dangerous smoke, and health centres in one town recorded over 170 cases of smoke inhalation in a single month.\n\nAir pollution in some areas reached levels far above what the World Health Organization considers safe. The mayor of Manaus said children were falling ill, and prosecutors filed a lawsuit arguing that the vast majority of fires were criminal acts connected to illegal land clearing. An ongoing El Niño weather event has also made conditions hotter and drier, making fires easier to start and harder to control.",
-    "b2": "Satellite data released in December 2024 confirmed that November was the worst month for fires in the Brazilian Amazon since 2004. More than 21,000 heat signals were detected across the region, with Pará state alone accounting for around two-thirds of them. Authorities closed schools in at least 25 municipalities in Amazonas state as thick smoke made the air dangerous to breathe. Health officials in one municipality recorded over 170 cases of smoke inhalation in under a month.\n\nAir pollution levels in some places were extreme. The World Health Organization recommends a daily limit of 15 micrograms of fine particles per cubic metre, yet one riverside town recorded nearly 450 on a single day. Federal prosecutors argued in a lawsuit that most of the fires were deliberate and directly linked to illegal land clearing for agriculture and cattle ranching on the expanding economic frontier. An unusually strong El Niño — which scientists say is roughly six and a half times more likely because of climate change — has made conditions drier and hotter, creating ideal conditions for fire.",
-    "c1": "Satellite data published in early December 2024 confirmed that November was the worst month for fires in the Brazilian Amazon in two decades, with more than 21,000 heat signals recorded region-wide. Pará state, in the eastern Amazon, accounted for roughly two-thirds of those signals, while Amazonas state, though less affected by fire numbers, suffered severe health consequences. Schools were closed in at least 25 municipalities, and air pollution in some towns reached levels that were thirty times the World Health Organization's recommended daily limit for fine particles.\n\nThe scale of the crisis reflects two overlapping forces. Federal prosecutors filed suit arguing that the overwhelming majority of fires in Pará were criminal acts — deliberate burning to clear land for beef production and commodity agriculture, driven by illegal land-grabbing on the region's expanding economic frontier. At the same time, an exceptionally strong El Niño event has made the Amazon hotter and drier than usual, lowering the threshold at which fires ignite and spread. Scientists note that climate change has made such strong El Niño events roughly six and a half times more likely, and that what once occurred roughly every fifteen years has now happened three times in a single decade. The two causes reinforce each other: criminal burning exploits climate-driven drought, and a warming climate turns what might have been contained fires into a regional health emergency affecting children most of all."
-   },
-   "words": {
-    "low": [
-     {
-      "w": "hotspot",
-      "pos": "noun",
-      "def": "a point where heat is detected, often by satellite",
-      "ex": "Satellites recorded thousands of hotspots across the region.",
-      "forms": [
-       "hotspots"
-      ]
-     },
-     {
-      "w": "smoke inhalation",
-      "pos": "noun phrase",
-      "def": "breathing in harmful smoke",
-      "ex": "Doctors treated over 170 cases of smoke inhalation.",
-      "forms": [
-       "smoke inhalation"
-      ]
-     },
-     {
-      "w": "authorities",
-      "pos": "noun",
-      "def": "people or organisations with official power",
-      "ex": "Authorities decided to close the schools.",
-      "forms": [
-       "authorities"
-      ]
-     },
-     {
-      "w": "prosecutor",
-      "pos": "noun",
-      "def": "a lawyer who brings criminal charges against someone",
-      "ex": "Prosecutors filed a lawsuit over the fires.",
-      "forms": [
-       "prosecutors"
-      ]
-     },
-     {
-      "w": "deforestation",
-      "pos": "noun",
-      "def": "cutting down or clearing large areas of forest",
-      "ex": "Illegal deforestation was linked to the fires.",
-      "forms": [
-       "deforestation"
-      ]
-     },
-     {
-      "w": "El Niño",
-      "pos": "noun",
-      "def": "a weather pattern that brings hotter, drier conditions to some regions",
-      "ex": "El Niño made the fire season worse.",
-      "forms": [
-       "El Niño"
-      ]
-     }
-    ],
-    "high": [
-     {
-      "w": "arson",
-      "pos": "noun",
-      "def": "the crime of deliberately setting fire to something",
-      "ex": "Eleven arson suspects were arrested in October.",
-      "forms": [
-       "arson"
-      ]
-     },
-     {
-      "w": "extractive",
-      "pos": "adjective",
-      "def": "relating to industries that remove natural resources from the land",
-      "ex": "The extractive economic frontier was expanding into the forest.",
-      "forms": [
-       "extractive"
-      ]
-     },
-     {
-      "w": "commodity",
-      "pos": "noun",
-      "def": "a raw material or agricultural product that is bought and sold",
-      "ex": "Fires were linked to commodity agriculture such as beef.",
-      "forms": [
-       "commodity"
-      ]
-     },
-     {
-      "w": "geopolitical",
-      "pos": "adjective",
-      "def": "relating to the influence of geography on politics and international power",
-      "ex": "The region has become a geopolitical focal point.",
-      "forms": [
-       "geopolitical"
-      ]
-     },
-     {
-      "w": "micrograms",
-      "pos": "noun",
-      "def": "units of mass equal to one millionth of a gram, used to measure pollution",
-      "ex": "Air pollution reached 449 micrograms per cubic metre.",
-      "forms": [
-       "micrograms"
-      ]
-     },
-     {
-      "w": "litigation",
-      "pos": "noun",
-      "def": "the process of taking legal action",
-      "ex": "Federal prosecutors used litigation to challenge the illegal burning.",
-      "forms": [
-       "litigation"
-      ]
-     },
-     {
-      "w": "exacerbate",
-      "pos": "verb",
-      "def": "to make a bad situation worse",
-      "ex": "Climate change has exacerbated the conditions that lead to fires.",
-      "forms": [
-       "exacerbated"
-      ]
-     }
-    ]
-   },
-   "questions": {
-    "low": [
-     "What did authorities do because of the smoke in Amazonas state?",
-     "Is air pollution from fires a problem in your country? How do people normally respond to it?",
-     "Do you think governments do enough to stop illegal deforestation? Why or why not?"
-    ],
-    "high": [
-     "What does the fact that prosecutors filed a criminal lawsuit suggest about how the Brazilian government views the fires?",
-     "Has your country ever faced an environmental crisis that affected daily life — schools, health, work? What happened?",
-     "To what extent do you think climate change, rather than human decisions, is responsible for disasters like this one?"
-    ]
-   },
-   "sources": [
-    {
-     "outlet": "Mongabay",
-     "headline": "Smoke engulfs Brazilian Amazon as November fires reach two-decade high",
-     "url": "https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/",
+     "headline": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/trafalgar-square-london-christmas-tree-norway-queen-of-forest-in-pictures-aoe",
      "date": "2026-12-07"
     }
    ],
    "ielts": {
     "topic": "Environment",
     "p1": [
-     "Have you ever been to a forest, a park or somewhere in nature that you found beautiful or memorable?",
-     "Do you think people in your country care enough about the environment?",
-     "Have you personally changed any habits to try to help the environment?"
+     "Do you have any traditions in your family that happen at a particular time of year?",
+     "How important is it to you to spend time outdoors in nature?",
+     "Have you noticed any changes in the weather or seasons where you live?"
     ],
     "p2": {
-     "task": "Describe a time when you noticed damage to the natural environment around you",
+     "task": "Describe a tradition or annual event that is important to you or your community.",
      "points": [
-      "What you saw and where it was",
-      "When this was and what may have caused it",
-      "Who else was with you or was aware of it"
+      "What the tradition is and where it takes place",
+      "When it happens each year",
+      "Who takes part in it"
      ],
-     "explain": "and explain how it made you feel and whether anything was done about it"
+     "explain": "and explain why you think it matters to the people involved."
     },
     "p3": [
-     "In your opinion, who is most responsible for protecting large natural areas like forests — local communities, national governments, or the international community?",
-     "Some farmers and landowners argue they have the right to use land as they choose, even if it means clearing forest. How should governments respond to this argument?",
-     "Air pollution from wildfires can travel vast distances and harm people in other countries. Does this mean that environmental law should be decided at an international level rather than a national one?",
-     "To what extent do you think economic development and environmental protection are fundamentally in conflict with each other?"
+     "Why do you think people find it difficult to give up traditions even when circumstances change?",
+     "How much should governments spend on protecting forests and green spaces?",
+     "Do you think international gestures of friendship, like the Oslo Christmas tree, still have real meaning today?",
+     "Some people argue that protecting the environment should come before cultural traditions when the two conflict. To what extent do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "japan-korea-k-pop",
+   "order": 16,
+   "place": "Seoul, South Korea",
+   "country": "South Korea",
+   "region": "eastasia",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Japan and South Korea are becoming friends again",
+    "high": "Japan and South Korea's unlikely rapprochement gathers pace"
+   },
+   "teaser": {
+    "low": "Two countries that did not get along are now closer than they have been for years.",
+    "high": "Old wounds and new pressures are reshaping one of Asia's most difficult relationships."
+   },
+   "why": "Can tourism and pop culture do what politicians and diplomats failed to do for decades — or will history always get in the way?",
+   "exam": "To what extent can cultural exchange and economic ties overcome deep historical grievances between nations?",
+   "hook": {
+    "low": "Has a foreign country ever surprised you in a good way?",
+    "high": "When people from two countries mix freely, does history between those countries matter less over time?"
+   },
+   "text": {
+    "a2": "Japan and South Korea had very bad relations for many years. They argued about things Japan did when it controlled Korea long ago. But since 2023, the two countries have been trying to get along better. Their leaders have met several times, and more meetings are planned.\n\nOrdinary people are also changing. Millions of South Koreans visit Japan every year, and millions of Japanese visit South Korea. Young people in both countries enjoy each other's food, music and films. In one survey, nearly 70% of South Koreans said the relationship between the two countries was good — the highest number since the survey began.",
+    "b1": "Japan and South Korea have a painful history. Japan controlled Korea for decades and treated many Koreans very badly. Relations were still frozen as recently as 2022. But since 2023, the two governments have been working to rebuild trust. Their leaders have met several times, and military and financial co-operation has quietly grown.\n\nPublic opinion has also shifted, especially among younger people. South Korean visitors to Japan reached 9.5 million last year, making South Korea Japan's biggest source of tourists. Japanese travellers made South Korea their top destination. Many young people in both countries grew up enjoying the other's culture — anime in South Korea, K-pop and K-dramas in Japan. Some see this cultural familiarity as one of the strongest forces pushing the two countries together.",
+    "b2": "Japan and South Korea share a troubled past. Japan's colonial rule over Korea lasted for decades and left deep scars. Relations were still effectively frozen in 2022, but a reconciliation process that began in 2023 has proved more durable than many expected. Leaders on both sides — despite coming from opposite ends of the political spectrum — have held multiple summits and expanded co-operation in defence, finance, and energy security.\n\nA changing public mood has helped. Tourism between the two countries is at record levels, and surveys show that South Koreans who have visited Japan are significantly more likely to view it favourably. Younger generations have grown up with each other's culture: anime, K-pop and K-dramas have built a kind of informal familiarity that politicians alone could never create. Some business leaders are now talking openly about deeper economic integration, even a framework resembling the European Union. Serious obstacles remain, however — unresolved historical grievances, different priorities over China and North Korea, and no free-trade agreement. Whether the warmth lasts will depend in part on whether leaders on both sides can avoid the inflammatory gestures that have derailed progress before.",
+    "c1": "For most of the period since the Second World War, Japan and South Korea have managed to be both close allies and deeply uncomfortable neighbours. Japan's colonial rule over Korea — which ended in 1945 — left wounds that have never been formally healed: forced labour, sexual slavery, and a persistent Japanese reluctance to offer what many Koreans regard as genuine contrition. As recently as 2022, relations were described as frozen. What has changed since then is striking.\n\nA reconciliation launched in 2023 has survived leadership transitions that seemed likely to destroy it. South Korea's left-wing president and Japan's right-wing prime minister have met repeatedly, driven together by shared anxieties: an unpredictable United States, an assertive China, and a nuclear-armed North Korea. Defence co-operation, long almost nonexistent, has expanded significantly. Business leaders are building semiconductor supply chains together, and finance ministers have renewed a currency-swap agreement. Some prominent voices are beginning to speak, cautiously, about an economic union.\n\nWhat makes this moment potentially different from earlier thaws is the depth of the shift in public attitudes, particularly among the young. Mass tourism and shared popular culture — anime flowing one way, K-pop and K-beauty the other — have generated a degree of mutual warmth that politicians once found it useful to undermine. The calculus has inverted: hostility is now a vote-loser. Yet the foundations remain fragile. A visit by Japan's prime minister to the Yasukuni Shrine, or a South Korean court ordering fresh compensation for wartime labourers, could unravel years of progress overnight. Historical reconciliation, of the kind that underpins Franco-German relations, is still nowhere in sight."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "relations",
+      "pos": "noun",
+      "def": "the way two countries or groups feel about and treat each other",
+      "ex": "Relations between the two countries were very bad for many years.",
+      "forms": [
+       "relations"
+      ]
+     },
+     {
+      "w": "survey",
+      "pos": "noun",
+      "def": "a set of questions asked to many people to find out what they think",
+      "ex": "In a survey, nearly 70% of South Koreans said the relationship was good.",
+      "forms": [
+       "survey"
+      ]
+     },
+     {
+      "w": "frozen",
+      "pos": "adjective",
+      "def": "completely stopped, with no progress or warmth",
+      "ex": "Their relationship was frozen and nothing was happening.",
+      "forms": [
+       "frozen"
+      ]
+     },
+     {
+      "w": "co-operation",
+      "pos": "noun",
+      "def": "working together to achieve something",
+      "ex": "Military co-operation between the two countries has grown.",
+      "forms": [
+       "co-operation"
+      ]
+     },
+     {
+      "w": "familiar",
+      "pos": "adjective",
+      "def": "knowing something well because you have seen or experienced it before",
+      "ex": "Young people are familiar with each other's music and films.",
+      "forms": [
+       "familiar",
+       "familiarity"
+      ]
+     },
+     {
+      "w": "destination",
+      "pos": "noun",
+      "def": "the place someone is travelling to",
+      "ex": "South Korea was the top destination for Japanese travellers.",
+      "forms": [
+       "destination"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "rapprochement",
+      "pos": "noun",
+      "def": "a move towards friendlier relations after a period of hostility",
+      "ex": "The two governments began a rapprochement after years of tension.",
+      "forms": [
+       "rapprochement"
+      ]
+     },
+     {
+      "w": "reconciliation",
+      "pos": "noun",
+      "def": "the process of restoring a friendly relationship after conflict or disagreement",
+      "ex": "True reconciliation requires both sides to acknowledge the past honestly.",
+      "forms": [
+       "reconciliation"
+      ]
+     },
+     {
+      "w": "grievance",
+      "pos": "noun",
+      "def": "a strong feeling that one has been treated unfairly, often over a long period",
+      "ex": "Historical grievances still make full trust between the two countries difficult.",
+      "forms": [
+       "grievances"
+      ]
+     },
+     {
+      "w": "contrition",
+      "pos": "noun",
+      "def": "a genuine feeling of regret and responsibility for a past wrong",
+      "ex": "Many Koreans felt Japan had never shown real contrition for colonial abuses.",
+      "forms": [
+       "contrition"
+      ]
+     },
+     {
+      "w": "calculus",
+      "pos": "noun",
+      "def": "the way a person or group weighs up costs and benefits before deciding what to do",
+      "ex": "Popular support for friendly ties changed the political calculus entirely.",
+      "forms": [
+       "calculus"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily damaged or broken, especially after being carefully built up",
+      "ex": "The relationship, though warmer than before, remains fragile.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "assertive",
+      "pos": "adjective",
+      "def": "behaving confidently and forcefully, especially in pursuit of one's interests",
+      "ex": "An assertive China has pushed both countries to look for new partners.",
+      "forms": [
+       "assertive"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "When did Japan and South Korea start trying to improve their relationship?",
+     "Do people in your country have strong feelings about a neighbouring country? What are they?",
+     "Do you think tourism is a good way to improve relations between countries? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest about why younger people in Japan and South Korea view each other more positively than older generations do?",
+     "Have you ever changed your opinion of a country or culture after experiencing it directly — through travel, food, music or meeting people?",
+     "Is it possible for two countries to build a genuinely close partnership without first resolving their historical disputes, or does unresolved history always come back to cause problems?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+     "url": "https://www.hindustantimes.com/world-news/kpop-diplomacy-how-japan-and-south-korea-are-becoming-friends-101796698360275.html",
+     "date": "2026-12-08"
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "headline": "A joint Japan-South Korea Arctic plan is overdue",
+     "url": "https://asia.nikkei.com/opinion/a-joint-japan-south-korea-arctic-plan-is-overdue",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "Do you enjoy music, films or TV shows from other countries?",
+     "Have you ever visited a country whose culture was quite different from your own?",
+     "Do you think young people today are more open to other cultures than older generations?"
+    ],
+    "p2": {
+     "task": "Describe a time when you learned something interesting about a different culture.",
+     "points": [
+      "What culture it was and what you discovered",
+      "When and how you came across it",
+      "Who introduced you to it or who you shared it with"
+     ],
+     "explain": "and explain how it affected the way you think about that country or its people."
+    },
+    "p3": [
+     "In what ways can tourism help people from different countries understand each other better?",
+     "Do you think popular culture, such as music and film, is more effective than politics at bringing countries closer together?",
+     "What are the risks when one country's culture becomes very dominant in another country?",
+     "To what extent do you think shared economic interests can overcome deep historical disagreements between nations?"
+    ]
+   }
+  },
+  {
+   "id": "tesla-spacex-merger-off",
+   "order": 17,
+   "place": "Palo Alto, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 37.4419,
+   "lon": -122.143,
+   "topic": "technology",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Tesla and SpaceX end merger talks",
+    "high": "Tesla-SpaceX mega-merger collapses over valuation dispute"
+   },
+   "teaser": {
+    "low": "The two biggest companies Elon Musk runs tried to join together — but could not agree on a price.",
+    "high": "Talks to create one of the largest corporate mergers in history have broken down, leaving Musk's divided attention unresolved."
+   },
+   "why": "Whether a single person should control so many powerful companies — in cars, space, AI, satellites and social media — at the same time.",
+   "exam": "To what extent should governments be able to block corporate mergers on the grounds that they concentrate too much power in one person's hands?",
+   "hook": {
+    "low": "Should one person be allowed to run five big companies at once?",
+    "high": "Does it matter to society when a single individual controls companies in cars, space, AI and media simultaneously?"
+   },
+   "text": {
+    "a2": "Elon Musk runs two very big companies: Tesla, which makes electric cars, and SpaceX, which builds rockets and satellites. This year, they started talking about joining together to make one huge company. But on Monday they stopped the talks. They could not agree on how much each company was worth.\n\nWhen people heard the news, Tesla's share price fell by about 12%. This means investors were disappointed. Musk had said he thought the merger was a good idea, but he was not part of the official talks because he owns a large part of both companies, which could have caused problems.",
+    "b1": "Elon Musk is the chief executive of both Tesla, the electric car company, and SpaceX, which builds rockets and runs the Starlink satellite internet service. Earlier this year, the two companies set up special committees to look at whether they should merge into one giant business. But on Monday both companies announced they had ended the talks. The main problem was that they could not agree on what each company was worth.\n\nTesla's share price fell by nearly 12% after the announcement. The two companies together are each valued at over one trillion dollars, so agreeing on a fair price was always going to be difficult. Musk had said publicly that he thought a merger made sense, but he was kept out of the formal discussions because he has a large financial stake in both companies, which would have made it hard for him to be impartial.",
+    "b2": "Elon Musk runs Tesla, the electric car company, and SpaceX, which builds rockets, operates Starlink satellites and provides secure communications for the US government. In October, both companies formed special committees to explore a merger — one that analysts said would have been among the largest in corporate history, since each company is worth more than a trillion dollars. On Monday, those committees were dissolved after the two sides failed to agree on terms, particularly on how to value each business.\n\nTesla's share price dropped by nearly 12% on the news. SpaceX's also fell back after a brief early rise. Musk had said publicly he supported the idea, but he was excluded from the formal talks because he is the largest shareholder in both companies — a clear conflict of interest. Some analysts noted that because Musk no longer holds a controlling stake in Tesla, its independent committee was free to reject the deal and choose to focus on Tesla's existing business instead. Whether talks might resume in a different form remains an open question.",
+    "c1": "Elon Musk controls Tesla, an electric car and robotics company, and SpaceX, which builds launch rockets, runs the Starlink satellite network and operates Starshield, a secured communications system used by the Pentagon. In October, both companies announced they had formed independent committees to study a potential merger — a deal that, given each company's trillion-dollar valuation, would have ranked among the largest in corporate history. On Monday, both filed documents with the US Securities and Exchange Commission confirming that the committees had been dissolved after failing to agree on terms, with valuation cited as the central sticking point.\n\nThe collapse raises questions that go beyond a single failed negotiation. Because Musk no longer holds a controlling stake in Tesla, its board had the independence to walk away — something analysts say reflects a genuine governance constraint on his ambitions. Tesla shareholders would also have faced a difficult vote: the merged entity would have drawn in SpaceX's very different businesses, diluted Tesla's stronger revenues, and potentially attracted regulatory scrutiny given that Tesla manufactures cars in China while SpaceX holds sensitive US government contracts. One analyst noted that Musk's attention \"remains split\" between the two companies with no structural fix in sight. The governance debate around both boards is unlikely to end here, and analysts suggest the question of a future merger has not been permanently closed."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "merge",
+      "pos": "verb",
+      "def": "to join two things together to make one",
+      "ex": "The two banks decided to merge and become one company.",
+      "forms": [
+       "merger",
+       "merging"
+      ]
+     },
+     {
+      "w": "shareholder",
+      "pos": "noun",
+      "def": "a person who owns part of a company",
+      "ex": "She is a shareholder in the airline, so she votes on big decisions.",
+      "forms": [
+       "shareholder",
+       "shareholders"
+      ]
+     },
+     {
+      "w": "committee",
+      "pos": "noun",
+      "def": "a small group chosen to look into something",
+      "ex": "The committee met every week to discuss the plan.",
+      "forms": [
+       "committee",
+       "committees"
+      ]
+     },
+     {
+      "w": "valuation",
+      "pos": "noun",
+      "def": "a judgment of how much something is worth",
+      "ex": "They disagreed on the valuation of the old building.",
+      "forms": [
+       "valuation"
+      ]
+     },
+     {
+      "w": "satellite",
+      "pos": "noun",
+      "def": "a machine sent into space that sends signals back to Earth",
+      "ex": "The satellite provides internet to remote areas.",
+      "forms": [
+       "satellites"
+      ]
+     },
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "the share of a company that someone owns",
+      "ex": "He sold his stake in the business last year.",
+      "forms": [
+       "stake"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "conflict of interest",
+      "pos": "noun phrase",
+      "def": "a situation where personal gain could affect a fair decision",
+      "ex": "The judge had a conflict of interest because his brother was on trial.",
+      "forms": [
+       "conflict of interest"
+      ]
+     },
+     {
+      "w": "dissolution",
+      "pos": "noun",
+      "def": "the formal ending of a group or agreement",
+      "ex": "The dissolution of the committee was announced on Monday.",
+      "forms": [
+       "dissolved"
+      ]
+     },
+     {
+      "w": "valuation",
+      "pos": "noun",
+      "def": "a formal judgment of how much a company or asset is worth",
+      "ex": "Disagreement over valuation caused the deal to collapse.",
+      "forms": [
+       "valuation",
+       "valued"
+      ]
+     },
+     {
+      "w": "regulatory hurdle",
+      "pos": "noun phrase",
+      "def": "a legal or government obstacle that must be cleared before something can happen",
+      "ex": "The merger faced a serious regulatory hurdle because of the company's overseas operations.",
+      "forms": [
+       "regulatory hurdles"
+      ]
+     },
+     {
+      "w": "dilute",
+      "pos": "verb",
+      "def": "to weaken something by mixing it with something else or spreading it thinner",
+      "ex": "Joining a less profitable company would dilute Tesla's earnings.",
+      "forms": [
+       "diluted"
+      ]
+     },
+     {
+      "w": "governance",
+      "pos": "noun",
+      "def": "the system of rules and people that controls how an organisation is run",
+      "ex": "Poor governance at the firm led to serious mistakes.",
+      "forms": [
+       "governance"
+      ]
+     },
+     {
+      "w": "controlling stake",
+      "pos": "noun phrase",
+      "def": "owning enough shares to make the final decisions in a company",
+      "ex": "Because he no longer holds a controlling stake, the board can overrule him.",
+      "forms": [
+       "controlling stake"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What was the main reason the merger talks ended?",
+     "Have you ever heard of a business merger in your country that people talked a lot about? What happened?",
+     "Do you think it is a good idea for one person to be in charge of many very big companies at the same time?"
+    ],
+    "high": [
+     "What does the fact that Tesla's board could reject the merger without Musk's approval suggest about the limits of his power?",
+     "Has your country ever blocked or investigated a large merger? Do you think the decision was the right one?",
+     "When a person controls companies in AI, space, cars and communications, should governments treat that as a risk — and if so, how should they respond?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "NPR",
+     "headline": "Tesla and SpaceX call off a merger — at least for now",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you follow news about big companies or business in general?",
+     "Have you ever made a decision about spending money that did not turn out as you expected?",
+     "Do you think it matters to ordinary people who owns large, well-known companies?"
+    ],
+    "p2": {
+     "task": "Describe a time when a plan or decision you were involved in did not work out as expected.",
+     "points": [
+      "What the plan was and what you were hoping to achieve",
+      "When this happened",
+      "Who else was involved"
+     ],
+     "explain": "and explain what you learned from the experience."
+    },
+    "p3": [
+     "Why do you think some business leaders become as famous as celebrities?",
+     "Should there be limits on how many different companies one person is allowed to control?",
+     "How does the success or failure of large companies affect ordinary workers and consumers?",
+     "Some people argue that very powerful business leaders have too much influence over governments and public life. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "nasa-roman-telescope",
+   "order": 18,
+   "place": "Washington, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "NASA shares first photos from its huge new space telescope",
+    "high": "Roman Space Telescope's debut images redefine the scale of cosmic observation"
+   },
+   "teaser": {
+    "low": "A new NASA telescope has sent back its first pictures of deep space — and they are like nothing seen before.",
+    "high": "NASA's Roman telescope has released debut images of staggering resolution, raising hopes of finding Earth-like planets and mapping dark matter."
+   },
+   "why": "Whether spending billions on space exploration is the right priority when Earth faces urgent problems.",
+   "exam": "To what extent should governments fund pure scientific research when the practical benefits are uncertain?",
+   "hook": {
+    "low": "Would you rather explore space or fix problems here on Earth?",
+    "high": "Does the wonder of space exploration justify its enormous cost when so many earthly problems remain unsolved?"
+   },
+   "text": {
+    "a2": "NASA has released the first photos from its new Nancy Grace Roman Space Telescope. The telescope launched in August 2026 on a rocket and now sits about one million miles from Earth. Its first photos show clouds of gas, millions of stars, and a nearby galaxy called the Large Magellanic Cloud.\n\nScientists are very excited. The telescope can photograph much larger areas of the sky than older telescopes like Hubble. NASA says it has enough fuel to work for at least 22 years. In that time, it could find up to 100,000 new planets outside our solar system.",
+    "b1": "NASA has shared the first images from its Nancy Grace Roman Space Telescope, launched in August 2026 aboard a SpaceX rocket. The telescope now operates about one million miles from Earth. Its early photos include a vast star field in the Carina Nebula, the centre of the Milky Way containing 300 million stars, and a nearby dwarf galaxy called the Large Magellanic Cloud.\n\nRoman's field of view is 100 times larger than the Hubble Space Telescope's, and it can photograph huge areas of sky very quickly. Scientists plan to use it to study how galaxies move and change over time. It is also designed to search for planets beyond our solar system, with the potential to find around 100,000 of them. NASA says the telescope has fuel for at least 22 years of operation.",
+    "b2": "NASA has released the first images from its Nancy Grace Roman Space Telescope, unveiled at a scientific conference in San Francisco on 8 December 2026. The telescope launched in August aboard a SpaceX Falcon Heavy rocket and now sits at a gravitationally stable point roughly one million miles from Earth.\n\nThe images are remarkable in scale. One view of the Milky Way's centre, made up of more than ten billion pixels, contains 300 million stars and shows the region around a supermassive black hole four million times the mass of the sun. Roman's field of view is 100 times larger than Hubble's, and it can cover areas of sky that would have taken previous telescopes weeks to photograph. Beyond capturing beautiful images, the telescope has serious scientific aims: mapping the distribution of dark matter and dark energy, which together are thought to make up most of the universe, and searching for planets outside our solar system. NASA expects Roman to find around 100,000 such planets. Full science operations are due to begin next month.",
+    "c1": "On 8 December 2026, NASA presented the first images from its Nancy Grace Roman Space Telescope at the American Geophysical Union's annual meeting in San Francisco. The telescope, which launched on a SpaceX Falcon Heavy rocket in August and now operates at a gravitationally stable point about 1.6 million kilometres from Earth, has produced imagery of a scale and resolution that existing equipment cannot match. A single view of the Milky Way's core, containing 300 million stars, runs to more than ten billion pixels — far beyond the capacity of any screen to display at full resolution.\n\nThe ambition behind Roman goes well beyond the aesthetic. Its panoramic field of view, 100 times wider than Hubble's, allows rapid survey of enormous swaths of sky, which scientists intend to use for mapping the large-scale architecture of the universe. This means tracking the behaviour of dark matter, the invisible mass that holds galaxies together, and dark energy, the force thought to be driving the universe's accelerating expansion — both still poorly understood. Roman also carries a coronagraph instrument that blocks starlight to allow direct imaging of exoplanets, with expectations of finding roughly 100,000 of them. What is learned from this technology is intended to inform the design of a future Habitable Worlds Observatory, whose explicit goal is to search for signs of life elsewhere. With fuel estimated to last at least 22 years, far beyond the original five-year requirement, the telescope's potential reach is considerable."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "telescope",
+      "pos": "noun",
+      "def": "an instrument that makes distant objects appear closer and clearer",
+      "ex": "The new telescope can photograph millions of stars at once.",
+      "forms": [
+       "telescope",
+       "telescope's"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to send a vehicle into space",
+      "ex": "NASA decided to launch the rocket in August.",
+      "forms": [
+       "launched"
+      ]
+     },
+     {
+      "w": "galaxy",
+      "pos": "noun",
+      "def": "a very large group of stars held together in space",
+      "ex": "Our solar system is inside a galaxy called the Milky Way.",
+      "forms": [
+       "galaxy",
+       "galaxies"
+      ]
+     },
+     {
+      "w": "fuel",
+      "pos": "noun",
+      "def": "a substance burned or used to produce power",
+      "ex": "The spacecraft carries enough fuel to last 22 years.",
+      "forms": [
+       "fuel"
+      ]
+     },
+     {
+      "w": "planet",
+      "pos": "noun",
+      "def": "a large object that moves around a star",
+      "ex": "Scientists are looking for planets where life might exist.",
+      "forms": [
+       "planet",
+       "planets"
+      ]
+     },
+     {
+      "w": "image",
+      "pos": "noun",
+      "def": "a picture or photograph",
+      "ex": "The first images from the telescope showed millions of stars.",
+      "forms": [
+       "image",
+       "images"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "resolution",
+      "pos": "noun",
+      "def": "the level of detail and sharpness in an image",
+      "ex": "The image was printed at such high resolution that every star was distinct.",
+      "forms": [
+       "resolution"
+      ]
+     },
+     {
+      "w": "panoramic",
+      "pos": "adjective",
+      "def": "covering a very wide area in a single view",
+      "ex": "The panoramic shot showed the entire mountain range at once.",
+      "forms": [
+       "panoramic"
+      ]
+     },
+     {
+      "w": "supermassive",
+      "pos": "adjective",
+      "def": "having an extraordinarily large mass, far beyond the ordinary",
+      "ex": "At the centre of most large galaxies sits a supermassive black hole.",
+      "forms": [
+       "supermassive"
+      ]
+     },
+     {
+      "w": "coronagraph",
+      "pos": "noun",
+      "def": "an instrument that blocks a star's light to reveal objects near it",
+      "ex": "The coronagraph allowed scientists to photograph a planet orbiting a distant star.",
+      "forms": [
+       "coronagraph"
+      ]
+     },
+     {
+      "w": "exoplanet",
+      "pos": "noun",
+      "def": "a planet that orbits a star outside our own solar system",
+      "ex": "Astronomers have confirmed the existence of thousands of exoplanets.",
+      "forms": [
+       "exoplanet",
+       "exoplanets"
+      ]
+     },
+     {
+      "w": "dark matter",
+      "pos": "noun",
+      "def": "invisible material in space detectable only through its gravitational effects",
+      "ex": "Scientists believe dark matter makes up much of the universe's total mass.",
+      "forms": [
+       "dark matter"
+      ]
+     },
+     {
+      "w": "architecture",
+      "pos": "noun",
+      "def": "the underlying structure or organisation of something large and complex",
+      "ex": "Researchers want to understand the architecture of the universe itself.",
+      "forms": [
+       "architecture"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did the Roman telescope launch from, and when did it launch?",
+     "Does your country have a space programme, or does it follow news about space from other countries?",
+     "Do you think spending money on space exploration is a good idea? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest Roman will contribute to our understanding of dark matter and dark energy?",
+     "Has your country ever been involved in space research, and does space science feel relevant to your daily life?",
+     "Should the search for life on other planets be a higher priority than solving problems on Earth? Defend your view."
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NPR",
+     "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "headline": "NASA reveals breathtaking first images from Roman Space Telescope",
+     "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Were you interested in science at school? Which topics did you enjoy most?",
+     "Do you ever look at the night sky or find space interesting?",
+     "Have you read or watched anything about science recently that you found surprising?"
+    ],
+    "p2": {
+     "task": "Describe something you learned about the natural world or the universe that amazed you.",
+     "points": [
+      "What it was and where you learned about it",
+      "When you discovered it",
+      "Who told you about it or who you discussed it with"
+     ],
+     "explain": "and explain why it had such a strong effect on you."
+    },
+    "p3": [
+     "Why do you think many people find the idea of space exploration exciting, even if they know very little about science?",
+     "How should governments decide how much money to spend on scientific research compared to more immediate social problems?",
+     "Do you think discoveries about distant parts of the universe have any practical value for life on Earth?",
+     "Some argue that space exploration is essentially a competition between powerful nations rather than a shared human project. To what extent do you agree, and does it matter?"
     ]
    }
   },
   {
    "id": "lyon-festival-lights",
-   "order": 28,
+   "order": 19,
    "place": "Lyon, France",
    "country": "France",
    "region": "europe",
@@ -5537,159 +3707,162 @@ window.NEWS = {
    "mood": "light",
    "dateText": "7 Dec",
    "title": {
-    "low": "Lyon lights up the city for four nights",
-    "high": "Lyon's Festival of Lights returns with AI and environment at its heart"
+    "low": "Lyon's big light festival fills the city for four nights",
+    "high": "Lyon's Festival of Lights returns with 27 installations exploring AI and the environment"
    },
    "teaser": {
-    "low": "Twenty-seven light artworks fill the streets of Lyon this week.",
-    "high": "From Pac-Man to projections on ancient hills, Lyon's annual light festival asks big questions through art."
+    "low": "Every December, Lyon turns its streets into an outdoor art show made of light.",
+    "high": "For four nights, 27 large-scale light works take over Lyon's squares, riverbanks and hillsides."
    },
-   "why": "Whether public art funded by a city should carry a political or environmental message, or simply entertain.",
-   "exam": "To what extent should public art festivals address serious social and environmental issues, rather than focusing purely on spectacle?",
+   "why": "Whether public art funded by a city is worth the cost, and what it says about a place's identity.",
+   "exam": "To what extent should cities invest public money in large cultural events that are free to attend?",
    "hook": {
-    "low": "Has a piece of art ever surprised or moved you?",
-    "high": "When does spectacular public art cross the line from entertainment into something that genuinely changes how people think?"
+    "low": "Has a piece of art or a show ever surprised you?",
+    "high": "When did a public event or space make you see your own city differently?"
    },
    "text": {
-    "a2": "Every year in December, the city of Lyon in France holds a Festival of Lights. This year, 27 light artworks appear on streets, squares and buildings across the city. The event is free and open to everyone.\n\nOne popular piece shows Pac-Man in giant size around a fountain. Visitors stand in the middle and lights and sounds move all around them. Some artworks this year are about the environment and artificial intelligence.",
-    "b1": "Every December, Lyon becomes an open-air gallery during its famous Festival of Lights. The 2026 edition runs until 8 December and features 27 works placed across the city — on historic buildings, in parks and along the river banks. It is free for everyone.\n\nArtists from France and other countries created the works this year. Several pieces explore themes of environmental fragility, new technology and what human creativity means in an age of artificial intelligence. One installation turns a city square into a life-size Pac-Man game, with coloured beams of light and sound surrounding the crowd on all sides. Small candles still glow in the windows of homes, keeping an older tradition alive alongside the modern spectacle.",
-    "b2": "Lyon's Festival of Lights has returned for 2026, filling the city with 27 immersive artworks until 8 December. Installations appear on squares, hillsides, riverbanks and the facades of historic buildings, turning the entire city into a stage. The event is free and draws visitors from across Europe each year.\n\nThis year's works, made by French and international artists, engage with themes that go beyond pure spectacle. Several pieces address environmental fragility, the role of new technologies, and what it means to be creative at a time when artificial intelligence can generate art itself. One installation on the Place des Jacobins places a giant Pac-Man game around the central fountain, surrounding the audience with light beams and sound from every direction. The artists behind it say they were not trying to trigger nostalgia, but to explore the meeting point of video games and light as art forms. Meanwhile, candles still flicker in private windows across the city, linking the modern festival to a much older local custom.",
-    "c1": "Lyon's annual Festival of Lights, the Fête des Lumières, returned in 2026 with 27 installations spread across the city until 8 December. The works occupy squares, riverbanks, a large park and the ancient Fourvière hill, treating the city itself as the exhibition space. As in previous years, the event is free and unrestricted, which means the audience is not self-selecting in the way that gallery visitors tend to be.\n\nWhat gives this year's programme a sharper edge is its choice of themes. Several works address environmental fragility and the growing presence of artificial intelligence — specifically the question of where human creativity stands when machines can produce images, music and text at scale. That is a genuinely contested area, and placing it in a popular, celebratory context forces a kind of casual engagement that a formal exhibition rarely achieves. The Pac-Man installation on the Place des Jacobins pulls in the opposite direction: its creators frame it not as nostalgia but as an examination of how games and light interact as artistic languages. Whether that distinction holds up under scrutiny is debatable, but the tension between the playful and the earnest running through the programme is itself worth noticing. Small candles in private windows, a custom that predates the modern festival, quietly remind visitors that the event grew from something local and human long before it became an international spectacle."
+    "a2": "Every December, the French city of Lyon puts on a festival of lights. This year, 27 light artworks appear in streets, squares and parks across the city. The event is free and open to everyone.\n\nThe works are made by artists from France and other countries. Some use colour and projection. Others are immersive, meaning you stand inside them. One artwork puts a giant Pac-Man game around a fountain, with the crowd standing in the middle of it.",
+    "b1": "Lyon's Festival of Lights is one of the biggest free public events in France. This year's edition runs until 8 December and features 27 artworks spread across the city — on riverbanks, hillsides, squares and in the city's main park.\n\nThe artists come from France and abroad, and their works use light, colour, sound and projection. Several pieces this year look at the environment and the role of artificial intelligence in human creativity. One of the most playful installations is on Place des Jacobins, where a giant Pac-Man game surrounds the fountain, with visitors standing in the middle as though they are part of the game itself.",
+    "b2": "Each December, Lyon gives its streets, squares and monuments over to artists who work with light. The 2026 Festival of Lights runs until 8 December and brings together 27 installations spread from the banks of the Saône to the Fourvière hill and the Parc de la Tête d'Or.\n\nThe works range from large projections to fully immersive environments where the audience enters the piece itself. This year's programme has a clear focus: several artists address the fragility of the natural world and the growing question of what human creativity means now that artificial intelligence is part of it. On Place des Jacobins, a more lighthearted work turns the whole square into a Pac-Man arcade game at enormous scale — visitors find themselves surrounded by the characters, the coloured beams and the sound. The creators say the aim is not to make people feel nostalgic, but to bring two art forms, video games and light, into the same space.",
+    "c1": "Lyon's Festival of Lights has long occupied a particular place in the French cultural calendar — a free, outdoor event that temporarily transforms familiar urban space into something stranger and more considered. The 2026 edition, running until 8 December, presents 27 works across sites that include the Saône riverbanks, the Fourvière hill and the city's main park, with artists drawn from France and further afield.\n\nThe curatorial thread running through this year's programme is not purely aesthetic. Several works engage directly with two of the more pressing questions of the moment: the vulnerability of natural systems and the ambiguous position of human creativity in an era shaped by artificial intelligence. These are not simple subjects to address through light alone, and how successfully individual pieces manage it is, inevitably, a matter of debate. The most discussed installation may be the one on Place des Jacobins, where the 1980 arcade character Pac-Man is reproduced at vast scale around a fountain, drawing the crowd physically into the game. Its creators are careful to frame this not as nostalgia but as a genuine intersection of gaming culture and light art — though the distinction is one visitors will likely argue about on the walk home. What the festival as a whole demonstrates, with some consistency, is that public art does not need to be difficult to be serious."
    },
    "words": {
     "low": [
      {
-      "w": "artwork",
-      "pos": "noun",
-      "def": "a painting, sculpture or other creative object",
-      "ex": "The school bought a new artwork for the main hall.",
-      "forms": [
-       "artworks"
-      ]
-     },
-     {
       "w": "festival",
       "pos": "noun",
-      "def": "a public event with music, art or celebration",
-      "ex": "We went to a food festival in the city centre.",
+      "def": "a public event that happens every year at the same time",
+      "ex": "The whole town came to the winter festival.",
       "forms": [
        "festival"
       ]
      },
      {
-      "w": "installation",
+      "w": "artwork",
       "pos": "noun",
-      "def": "a large artwork made for a specific place",
-      "ex": "The installation filled the whole room with light.",
+      "def": "a piece of art made by an artist",
+      "ex": "The museum has a new artwork near the entrance.",
       "forms": [
-       "installations",
-       "install"
+       "artworks",
+       "artwork"
       ]
      },
      {
-      "w": "fountain",
+      "w": "projection",
       "pos": "noun",
-      "def": "a structure that shoots water into the air",
-      "ex": "Children played near the fountain in the square.",
+      "def": "an image sent onto a wall or surface using light",
+      "ex": "The projection turned the old building into a waterfall.",
       "forms": [
-       "fountain"
+       "projections",
+       "projection"
       ]
      },
-     {
-      "w": "tradition",
-      "pos": "noun",
-      "def": "something people have done for a long time",
-      "ex": "It is a tradition in our family to eat together on Sundays.",
-      "forms": [
-       "tradition"
-      ]
-     },
-     {
-      "w": "fragility",
-      "pos": "noun",
-      "def": "the state of being easily broken or harmed",
-      "ex": "The fragility of old paper means you must handle it carefully.",
-      "forms": [
-       "fragility"
-      ]
-     }
-    ],
-    "high": [
      {
       "w": "immersive",
       "pos": "adjective",
-      "def": "surrounding you so completely that you feel part of it",
-      "ex": "The immersive theatre show placed actors right next to the audience.",
+      "def": "surrounding you completely so you feel part of it",
+      "ex": "The immersive show put the audience inside the story.",
       "forms": [
        "immersive"
       ]
      },
      {
-      "w": "spectacle",
+      "w": "fountain",
       "pos": "noun",
-      "def": "an impressive and striking public display",
-      "ex": "The opening ceremony was a spectacle that nobody in the stadium forgot.",
+      "def": "a structure in a public place that sends water into the air",
+      "ex": "Children ran around the fountain in the square.",
       "forms": [
-       "spectacle"
+       "fountain"
       ]
      },
      {
-      "w": "nostalgia",
-      "pos": "noun",
-      "def": "a warm feeling for things that belong to the past",
-      "ex": "The old photographs filled her with nostalgia for her childhood.",
+      "w": "giant",
+      "pos": "adjective",
+      "def": "much bigger than normal",
+      "ex": "A giant screen showed the match to the whole crowd.",
       "forms": [
+       "giant"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "installation",
+      "pos": "noun",
+      "def": "a large artwork made for a specific place, often using objects, light or sound",
+      "ex": "The riverside installation drew large crowds every evening.",
+      "forms": [
+       "installations",
+       "installation"
+      ]
+     },
+     {
+      "w": "immersive",
+      "pos": "adjective",
+      "def": "designed so that a person feels completely surrounded by and inside an experience",
+      "ex": "Visitors described the immersive environment as disorienting in the best way.",
+      "forms": [
+       "immersive"
+      ]
+     },
+     {
+      "w": "curatorial",
+      "pos": "adjective",
+      "def": "relating to the choices made about what to include in an exhibition or programme",
+      "ex": "The curatorial decisions shaped the whole mood of the show.",
+      "forms": [
+       "curatorial"
+      ]
+     },
+     {
+      "w": "ambiguous",
+      "pos": "adjective",
+      "def": "having more than one possible meaning or not clearly one thing or another",
+      "ex": "The artist's statement about AI was deliberately ambiguous.",
+      "forms": [
+       "ambiguous"
+      ]
+     },
+     {
+      "w": "intersection",
+      "pos": "noun",
+      "def": "the point where two things or ideas meet and overlap",
+      "ex": "The work sits at the intersection of architecture and performance.",
+      "forms": [
+       "intersection"
+      ]
+     },
+     {
+      "w": "vulnerability",
+      "pos": "noun",
+      "def": "the state of being easily harmed or damaged",
+      "ex": "The piece was a meditation on the vulnerability of coastal ecosystems.",
+      "forms": [
+       "vulnerability"
+      ]
+     },
+     {
+      "w": "nostalgic",
+      "pos": "adjective",
+      "def": "feeling a warm but slightly sad fondness for the past",
+      "ex": "The game's music was nostalgic without being sentimental.",
+      "forms": [
+       "nostalgic",
        "nostalgia"
-      ]
-     },
-     {
-      "w": "contested",
-      "pos": "adjective",
-      "def": "strongly argued about, with no settled answer",
-      "ex": "The cause of the disaster remains deeply contested among experts.",
-      "forms": [
-       "contested"
-      ]
-     },
-     {
-      "w": "facade",
-      "pos": "noun",
-      "def": "the front face of a building",
-      "ex": "Coloured lights were projected onto the cathedral facade.",
-      "forms": [
-       "facades"
-      ]
-     },
-     {
-      "w": "self-selecting",
-      "pos": "adjective",
-      "def": "made up of people who have actively chosen to be there",
-      "ex": "A self-selecting group of enthusiasts does not represent the general public.",
-      "forms": [
-       "self-selecting"
-      ]
-     },
-     {
-      "w": "engagement",
-      "pos": "noun",
-      "def": "active interest in and involvement with something",
-      "ex": "The campaign aimed to increase public engagement with local politics.",
-      "forms": [
-       "engagement"
       ]
      }
     ]
    },
    "questions": {
     "low": [
-     "What kinds of places in Lyon host the light artworks this year?",
-     "Is there a free, open-air arts event like this where you live? Would you go to one?",
-     "Do you think a festival like this — free, in the streets — is a good way to show art to people?"
+     "How many light artworks are there at the 2026 festival?",
+     "Does your city have any big free public events like this? What are they like?",
+     "Do you think free art events are important for a city? Why or why not?"
     ],
     "high": [
-     "The article says the Pac-Man artists did not want to \"play the nostalgia card.\" What do you think they meant, and do you find that argument convincing?",
-     "Have you ever seen art in a public space — not a gallery — that made you think about something differently?",
-     "Should festivals that use public money take a position on issues like climate or artificial intelligence, or should they stay politically neutral?"
+     "The article says the creators of the Pac-Man installation do not want to \"play the nostalgia card\" — what do you think they mean, and do you believe them?",
+     "Have you ever been to a public event that made you think about something serious, like the environment or technology? What was it?",
+     "Is it possible for a large, free, crowd-pleasing event to also be genuinely thought-provoking, or do those two things pull against each other?"
     ]
    },
    "sources": [
@@ -5703,153 +3876,746 @@ window.NEWS = {
    "ielts": {
     "topic": "Art and culture",
     "p1": [
-     "Do you enjoy going to art exhibitions or public art events?",
-     "Have you ever visited a festival or outdoor event in your city?",
-     "Do you think art is an important part of everyday life?"
+     "Do you enjoy visiting art exhibitions or cultural events in your city?",
+     "Have you ever seen any kind of outdoor art or street performance?",
+     "Do you think it is important for cities to spend money on public art?"
     ],
     "p2": {
-     "task": "Describe a public event or arts festival you have attended or would like to attend",
+     "task": "Describe a public event or festival you have attended or would like to attend.",
      "points": [
-      "what the event was and where it took place",
-      "when you went or why you would like to go",
-      "who you went with or who you imagine going with"
+      "What the event was and where it took place",
+      "When you went or when you would like to go",
+      "Who you were with or who you would go with"
      ],
-     "explain": "and explain what made the event special or memorable for you"
+     "explain": "and explain what made or would make the experience memorable for you."
     },
     "p3": [
-     "Should art in public spaces be free for everyone, or is it reasonable to charge an entrance fee?",
-     "Do you think it is important for public art to carry a serious message, or should it simply be enjoyable?",
-     "How far do you think technology is changing the way artists create and the way audiences experience art?",
-     "Some people argue that if artificial intelligence can produce art, then human creativity becomes less valuable. How far do you agree?"
+     "Why do you think some cities invest heavily in arts festivals and cultural events?",
+     "Do you think public art has the power to change the way people feel about where they live?",
+     "Some people say that money spent on art festivals should go to more practical things like roads or hospitals. What is your view?",
+     "How do you think the growing use of artificial intelligence will change what we consider to be genuine human creativity?"
+    ]
+   }
+  },
+  {
+   "id": "bezos-liverpool-investment",
+   "order": 20,
+   "place": "Liverpool, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 53.4308,
+   "lon": -2.9608,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Billionaires buy a share in Liverpool FC",
+    "high": "Bezos-led consortium clears regulators to acquire Liverpool stake"
+   },
+   "teaser": {
+    "low": "A group that includes Jeff Bezos now owns part of one of England's biggest football clubs.",
+    "high": "A billionaire consortium has won approval for a 38% stake in Liverpool, with a full takeover possible within a year."
+   },
+   "why": "Whether the super-rich should be allowed to own football clubs, and what it means for ordinary fans.",
+   "exam": "To what extent should governments regulate the ownership of major sports clubs by billionaires and foreign investors?",
+   "hook": {
+    "low": "Should very rich people be allowed to buy football clubs?",
+    "high": "Does billionaire ownership protect a football club or simply turn it into a business asset?"
+   },
+   "text": {
+    "a2": "A group of very rich investors has bought 38% of Liverpool Football Club. The group includes Jeff Bezos, who started Amazon and is one of the richest people in the world. The deal was approved by the Premier League and the football regulator.\n\nThe group is called 1892 Holdings. The current owners, Fenway Sports Group, still have more than half the club. But 1892 Holdings can buy the rest in one year. If that happens, Liverpool would be worth about £5.3 billion.",
+    "b1": "A group of wealthy investors called 1892 Holdings has received approval to buy a 38% stake in Liverpool Football Club. The group includes Jeff Bezos, founder of Amazon, and Eduardo Saverin, one of the people who set up Facebook. It is led by businessman Amit Bhatia.\n\nThe current owners, Fenway Sports Group, stay in control for now but the new group has the option to buy the whole club within a year. A full takeover would value Liverpool at around £5.3 billion. FSG bought the club for £300 million in 2010, so a sale would represent an enormous profit.",
+    "b2": "A consortium called 1892 Holdings — named after the year Liverpool were founded — has been approved to purchase a 38% minority stake in the club. The group includes Jeff Bezos, the world's second-richest person, and Facebook co-founder Eduardo Saverin. Its leader, Amit Bhatia, will join the board as vice-chairman. The deal was confirmed by both the Premier League and the Independent Football Regulator.\n\nFenway Sports Group, which bought the club for £300 million in 2010, keeps majority control for now. However, the consortium holds an option to purchase the remaining shares within twelve months, which would value Liverpool at roughly £5.3 billion. Many observers read this as FSG preparing to exit, having spent years building the club into one of the most commercially powerful in world football.",
+    "c1": "A consortium known as 1892 Holdings has cleared regulatory approval to acquire a 38% stake in Liverpool Football Club, with an option to complete a full takeover within twelve months. The group is led by businessman Amit Bhatia and includes Jeff Bezos — whose personal fortune Forbes estimates at £287.6 billion — and Eduardo Saverin, a co-founder of Facebook. Bhatia, who spent eighteen years as a director and co-owner of Queens Park Rangers, will join Liverpool's board as vice-chairman.\n\nFenway Sports Group retains majority control and insists it is not stepping back, but the structure of the deal reads unmistakably as an exit plan. FSG acquired Liverpool for £300 million in 2010, taking over from previous owners whose tenure ended in bitterness and legal dispute; a full sale at the implied £5.3 billion valuation would represent a remarkable return. For supporters, the arrival of some of the world's wealthiest individuals raises familiar and uncomfortable questions: whether financial power guarantees footballing ambition, or whether a club with deep working-class roots is simply becoming another asset in a portfolio."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "stake",
+      "pos": "noun",
+      "def": "a share of ownership in something",
+      "ex": "The group bought a 38% stake in the club.",
+      "forms": [
+       "stake"
+      ]
+     },
+     {
+      "w": "investor",
+      "pos": "noun",
+      "def": "a person who puts money into something to make a profit",
+      "ex": "Several wealthy investors joined the deal.",
+      "forms": [
+       "investors"
+      ]
+     },
+     {
+      "w": "approved",
+      "pos": "verb",
+      "def": "officially accepted or allowed",
+      "ex": "The deal was approved by the Premier League.",
+      "forms": [
+       "approved"
+      ]
+     },
+     {
+      "w": "founder",
+      "pos": "noun",
+      "def": "a person who started an organisation or company",
+      "ex": "He is the founder of a large technology company.",
+      "forms": [
+       "founder"
+      ]
+     },
+     {
+      "w": "majority",
+      "pos": "noun",
+      "def": "more than half of something",
+      "ex": "FSG kept majority control of the club.",
+      "forms": [
+       "majority"
+      ]
+     },
+     {
+      "w": "takeover",
+      "pos": "noun",
+      "def": "when one person or group gets control of something",
+      "ex": "A full takeover could happen next year.",
+      "forms": [
+       "takeover"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "consortium",
+      "pos": "noun",
+      "def": "a group of people or companies acting together for a shared purpose",
+      "ex": "The consortium placed a bid for the entire club.",
+      "forms": [
+       "consortium"
+      ]
+     },
+     {
+      "w": "ratified",
+      "pos": "verb",
+      "def": "formally confirmed or approved by an official body",
+      "ex": "The agreement was ratified by the regulator.",
+      "forms": [
+       "ratified"
+      ]
+     },
+     {
+      "w": "regulator",
+      "pos": "noun",
+      "def": "an official body that controls an industry and enforces rules",
+      "ex": "The football regulator checked the finances of both sides.",
+      "forms": [
+       "regulator"
+      ]
+     },
+     {
+      "w": "valuation",
+      "pos": "noun",
+      "def": "an official estimate of how much something is worth",
+      "ex": "The valuation placed the club at over five billion pounds.",
+      "forms": [
+       "valuation"
+      ]
+     },
+     {
+      "w": "tenure",
+      "pos": "noun",
+      "def": "the period during which someone holds a position or owns something",
+      "ex": "Their tenure as owners lasted more than a decade.",
+      "forms": [
+       "tenure"
+      ]
+     },
+     {
+      "w": "minority stake",
+      "pos": "noun phrase",
+      "def": "a share of ownership that is less than half",
+      "ex": "Buying a minority stake gives influence but not full control.",
+      "forms": [
+       "minority stake"
+      ]
+     },
+     {
+      "w": "exit strategy",
+      "pos": "noun phrase",
+      "def": "a planned way of leaving an investment, usually by selling",
+      "ex": "The structure of the deal looked like an exit strategy.",
+      "forms": [
+       "exit strategy"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Who are the main people in the group that bought a share of Liverpool?",
+     "In your country, do very rich foreign investors own major sports clubs?",
+     "Do you think it is good for a football club when billionaires buy it?"
+    ],
+    "high": [
+     "What does the structure of this deal suggest about Fenway Sports Group's long-term intentions?",
+     "Has foreign or billionaire investment in sport affected a team or sport you follow?",
+     "Is the commercialisation of football clubs inevitable, or is it something supporters and regulators should resist?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
+     "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Sport",
+    "p1": [
+     "Do you follow any sports teams, either locally or internationally?",
+     "Have you ever been to a live sports event? What was it like?",
+     "Is sport an important part of life in your country?"
+    ],
+    "p2": {
+     "task": "Describe a sports team or sports event that is important to you or to people in your community.",
+     "points": [
+      "What the team or event is",
+      "When you first became interested in it",
+      "Who else around you shares that interest"
+     ],
+     "explain": "and explain why it matters so much to the people who follow it."
+    },
+    "p3": [
+     "Why do you think so many extremely wealthy people choose to invest in professional sports clubs?",
+     "Do you think ordinary fans should have any say in how their football club is run? Why or why not?",
+     "Some people argue that when billionaires buy sports clubs, the sport loses its connection to local communities. Do you agree?",
+     "To what extent do you think the commercialisation of sport is inevitable in a globalised world, and what might be lost as a result?"
+    ]
+   }
+  },
+  {
+   "id": "trump-tower-hanoi",
+   "order": 21,
+   "place": "Hanoi, Vietnam",
+   "country": "Vietnam",
+   "region": "eastasia",
+   "lat": 21.0285,
+   "lon": 105.8542,
+   "topic": "cities",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Vietnam plans a giant Trump Tower in Hanoi",
+    "high": "Hanoi's $920m Trump Tower raises questions about trade and presidential profit"
+   },
+   "teaser": {
+    "low": "Vietnam wants to build an 86-floor skyscraper with Trump's name on it.",
+    "high": "As Vietnam negotiates to avoid US tariffs, a $920m tower bearing the president's name is announced in Hanoi."
+   },
+   "why": "Whether a sitting president should earn money from deals made with countries his government is negotiating with.",
+   "exam": "To what extent should heads of government be required to separate their personal financial interests from their political decisions?",
+   "hook": {
+    "low": "Should a president be allowed to run a business at the same time?",
+    "high": "Can a leader make fair foreign policy decisions when their own business interests are at stake?"
+   },
+   "text": {
+    "a2": "Vietnam plans to build a very tall skyscraper in Hanoi called Trump Tower. It will be 86 floors high and about 360 metres tall. It will cost around $920 million. It would be the tallest building in the city.\n\nThe building will be built in a part of Hanoi called Xuan Dinh. Work is planned to start in 2027 and finish in 2033. Vietnam and the United States are also talking about trade. The US has threatened to put high taxes on Vietnamese goods, but Vietnam hopes a deal can lower them.",
+    "b1": "Vietnam has announced plans for an 86-floor skyscraper in Hanoi called Trump Tower. At around 360 metres, it would be the tallest building in the city and cost about $920 million. The complex will also include 30 smaller buildings and cover 3.4 hectares. Work is due to start in 2027 and finish in 2033.\n\nThe announcement comes while Vietnam and the United States are in talks over trade. The US threatened to place tariffs of up to 35% on Vietnamese goods, but Vietnam's trade ministry said the rate could fall to 20% if a deal is reached. Watchdog groups say Trump usually licenses his name to local developers for a fee, and warn that his overseas building projects create conflicts of interest, since he is making personal money from countries he is negotiating with as president.",
+    "b2": "Vietnam has published plans for an 86-floor skyscraper in Hanoi to be called Trump Tower. Standing at roughly 360 metres, it would overtake the current tallest building in the city and cost around $920 million. The mixed-use development will also include 30 low-rise villas across 3.4 hectares, with construction scheduled to begin in 2027 and complete in 2033.\n\nThe timing is significant. Vietnam and the United States are currently negotiating a trade deal after the Trump administration threatened tariffs of up to 35% on Vietnamese goods. Vietnam's trade ministry said those rates could fall to 20% with an agreement in place. This is not Vietnam's only Trump-branded project: a $1.5 billion luxury resort and golf course in Hung Yen province has already been confirmed, though it has seen little progress. The American ethics watchdog Citizens for Responsibility and Ethics in Washington says the Trump Organisation and foreign partners are currently working on 23 projects worldwide, arguing these create serious conflicts of interest when the president's financial gains depend on the same governments he is making policy decisions about.",
+    "c1": "Vietnam has released planning documents for an 86-floor skyscraper in central Hanoi bearing Donald Trump's name. At approximately 360 metres and a projected cost of $920 million, the tower would become the city's tallest structure. The development covers 3.4 hectares, includes 30 low-rise villas, and is scheduled to begin construction in mid-2027, with completion set for 2033.\n\nThe announcement arrives at a pointed moment. Vietnam and the United States are actively negotiating a trade agreement after Washington threatened tariffs of up to 35% on Vietnamese imports. Vietnam's trade ministry has indicated the rate could be reduced to 20% if talks succeed. This is already the second confirmed Trump-branded development in Vietnam — a $1.5 billion resort and golf course in Hung Yen province was announced earlier, though it has made little visible progress. The standard model for these international ventures, according to watchdog groups, is that the Trump Organisation licenses the president's name to local developers in exchange for a fee, without necessarily investing capital directly. Citizens for Responsibility and Ethics in Washington says Trump and foreign partners are currently pursuing 23 such projects globally. The watchdog's core concern is straightforward: when a president profits personally from relationships with foreign governments, it becomes genuinely difficult to know whether his policy decisions reflect the national interest or his own financial ones."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "skyscraper",
+      "pos": "noun",
+      "def": "a very tall building in a city",
+      "ex": "They built a new skyscraper near the river.",
+      "forms": [
+       "skyscraper",
+       "skyscrapers"
+      ]
+     },
+     {
+      "w": "tariff",
+      "pos": "noun",
+      "def": "a tax that one country puts on goods coming in from another country",
+      "ex": "The government put a tariff on imported cars.",
+      "forms": [
+       "tariff",
+       "tariffs"
+      ]
+     },
+     {
+      "w": "trade deal",
+      "pos": "noun phrase",
+      "def": "an agreement between countries about buying and selling goods",
+      "ex": "The two countries signed a trade deal last year.",
+      "forms": [
+       "trade deal"
+      ]
+     },
+     {
+      "w": "license",
+      "pos": "verb",
+      "def": "to give official permission to use something, usually for money",
+      "ex": "The company licensed its name to a shop in another country.",
+      "forms": [
+       "licenses",
+       "licensed"
+      ]
+     },
+     {
+      "w": "watchdog",
+      "pos": "noun",
+      "def": "a group that checks whether organisations or governments are behaving properly",
+      "ex": "A watchdog said the company had broken the rules.",
+      "forms": [
+       "watchdog",
+       "watchdogs"
+      ]
+     },
+     {
+      "w": "conflict of interest",
+      "pos": "noun phrase",
+      "def": "a situation where someone's personal benefit could affect a decision they should make fairly",
+      "ex": "The judge had a conflict of interest because his son worked for the company.",
+      "forms": [
+       "conflict of interest"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "mixed-use",
+      "pos": "adjective",
+      "def": "designed to include several different purposes, such as homes, offices and shops, in one development",
+      "ex": "The mixed-use tower will contain flats, offices and a hotel.",
+      "forms": [
+       "mixed-use"
+      ]
+     },
+     {
+      "w": "ethics",
+      "pos": "noun",
+      "def": "the study or practice of deciding what is right and wrong in behaviour",
+      "ex": "The company was criticised for its poor business ethics.",
+      "forms": [
+       "ethics"
+      ]
+     },
+     {
+      "w": "projected",
+      "pos": "adjective",
+      "def": "calculated or estimated in advance",
+      "ex": "The projected cost of the bridge rose sharply.",
+      "forms": [
+       "projected"
+      ]
+     },
+     {
+      "w": "avert",
+      "pos": "verb",
+      "def": "to stop something bad from happening",
+      "ex": "Talks between the two sides helped to avert a crisis.",
+      "forms": [
+       "avert"
+      ]
+     },
+     {
+      "w": "incentive",
+      "pos": "noun",
+      "def": "something that encourages a person to act in a particular way",
+      "ex": "A financial incentive made the deal more attractive to investors.",
+      "forms": [
+       "incentives",
+       "financial incentives"
+      ]
+     },
+     {
+      "w": "confirmation",
+      "pos": "noun",
+      "def": "a statement or sign that something is definitely true or going ahead",
+      "ex": "Confirmation of the new project came from official documents.",
+      "forms": [
+       "confirmation"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence a situation, especially because of an advantage you hold",
+      "ex": "Small countries can use trade as leverage in negotiations.",
+      "forms": [
+       "leverage"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "How tall will the Trump Tower in Hanoi be, and when is it planned to open?",
+     "Are there buildings in your city or country that were named after a foreign person or company? How do people feel about that?",
+     "Do you think it is a problem if a country's leader earns money from business deals with foreign governments? Why?"
+    ],
+    "high": [
+     "What does the timing of Vietnam's announcement suggest about the relationship between the tower project and the trade negotiations?",
+     "Have you ever been in a situation — at work or in your personal life — where your own interest and your duty to others pulled in different directions? How did you handle it?",
+     "Should there be a law preventing heads of government from holding personal financial interests in foreign countries while they are in office? What would be the main arguments for and against such a law?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+     "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+     "date": "2026-12-08"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "Vietnam publishes $920 million ‘Trump Tower’ plans for Hanoi",
+     "url": "https://www.thehindu.com/news/international/vietnam-publishes-920-million-trump-tower-plans-for-hanoi/article71786462.ece",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Are you interested in politics or the news about your country's government?",
+     "Have you ever noticed a famous brand or name being used on a building or landmark near you?",
+     "Do you think it matters who owns large buildings or businesses in your city?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt that something important was decided unfairly or without considering ordinary people.",
+     "points": [
+      "What the situation was",
+      "When and where it happened",
+      "Who was involved or affected"
+     ],
+     "explain": "and explain why you felt it was unfair and how it made you feel."
+    },
+    "p3": [
+     "Why do you think it is important for politicians to keep their personal business interests separate from their public duties?",
+     "Do you think citizens in most countries trust their governments to act in the public interest? Why or why not?",
+     "How should a country decide whether to accept large foreign investment projects, especially from politically connected individuals?",
+     "Some people say that in a globalised economy, the line between business and political power has become impossible to draw clearly. How far do you agree?"
+    ]
+   }
+  },
+  {
+   "id": "trump-pardons-billie-holiday",
+   "order": 22,
+   "place": "New York, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 40.7128,
+   "lon": -74.006,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "4 Dec",
+   "title": {
+    "low": "Trump pardons jazz singer Billie Holiday, 67 years after her death",
+    "high": "Trump grants posthumous pardon to Billie Holiday over 1947 drug conviction"
+   },
+   "teaser": {
+    "low": "The US president has forgiven a dead jazz singer for a drugs crime from nearly 80 years ago.",
+    "high": "A largely symbolic act reopens questions about whether Holiday was ever a criminal at all."
+   },
+   "why": "Whether a pardon given nearly 80 years too late — and to someone who cannot benefit from it — means anything, or whether it is simply politics dressed as justice.",
+   "exam": "To what extent should governments use symbolic gestures, such as posthumous pardons, to address historical injustice?",
+   "hook": {
+    "low": "Can you forgive someone after they are already dead?",
+    "high": "Does pardoning a dead person correct a historical injustice, or is it just an empty gesture?"
+   },
+   "text": {
+    "a2": "US President Donald Trump has pardoned jazz singer Billie Holiday. She died in 1959, so the pardon cannot help her. In 1947, the government arrested her for having heroin. She went to prison for one year. Many people believe she was arrested because she sang a protest song about racism.\n\nHoliday was one of the greatest jazz singers in American history. Her most famous song, \"Strange Fruit,\" described the killing of Black people in the southern United States. After her arrest, she was not allowed to perform in New York clubs. Trump also pardoned more than 60 other people at the same time.",
+    "b1": "US President Donald Trump has given a posthumous pardon to jazz singer Billie Holiday, nearly 70 years after her death. The pardon covers a 1947 conviction for possessing heroin. She was arrested at her hotel in Philadelphia, tried quickly, and sent to prison for a year. After her release, she was banned from performing at nightclubs in New York City.\n\nMany people believe Holiday was deliberately targeted by the government because of her protest song \"Strange Fruit,\" which described the racist killing of Black Americans. The pardon is largely symbolic — it cannot change what happened to her. Her record label said she was \"wrongfully and unjustly targeted\" and welcomed the recognition, even though they had not asked for it. Trump pardoned more than 60 people in the same round of clemency grants.",
+    "b2": "US President Donald Trump has granted a posthumous pardon to Billie Holiday, the jazz singer who died in 1959 at the age of 44. The pardon relates to a 1947 conviction for narcotics possession. Holiday was arrested at her hotel in Philadelphia, tried within weeks, and imprisoned for a year in West Virginia. After her release, she lost the right to perform at New York City nightclubs — a severe blow to her career.\n\nThe pardon is widely described as symbolic, since the Justice Department does not normally process posthumous applications and Holiday herself cannot benefit. Some believe her arrest was driven not by the drug charge itself but by her refusal to stop performing \"Strange Fruit,\" a song about the lynching of Black Americans that was blacklisted by radio stations and drew hostility from audiences. Her record label said she had been \"wrongfully and unjustly targeted\" and welcomed the pardon as overdue recognition. The move came as part of a wider batch of more than 60 pardons and commutations Trump signed, covering a range of individuals from political allies to people he considered unfairly prosecuted.",
+    "c1": "US President Donald Trump has issued a posthumous pardon to Billie Holiday, the jazz singer and civil rights figure who died in 1959, covering her 1947 federal conviction for narcotics possession. Holiday was arrested at her Philadelphia hotel, tried within weeks, and imprisoned for a year. On her release, New York City authorities used the conviction to bar her from performing in its nightclubs, effectively strangling her professional life in the city where she had made her name.\n\nThe pardon carries no legal consequence — the Justice Department does not ordinarily process posthumous applications — and Holiday's label, BMG, confirmed it had not lobbied for one. What it does reopen is the question of whether the conviction was ever legitimate. There is a credible case that federal narcotics agents, working under Harry Anslinger's Federal Bureau of Narcotics, pursued Holiday specifically because of \"Strange Fruit,\" her unflinching account of the lynching of Black Americans, which she refused to stop performing despite government pressure. If that account is accurate, the original prosecution was an act of political suppression, not law enforcement. A pardon, by its nature, acknowledges guilt and offers forgiveness rather than declaring innocence — which means Trump's gesture, however well received by Holiday's estate, stops short of the full historical reckoning her supporters have long argued she deserves. The pardon arrived alongside more than 60 others, in a batch that also included political allies and loyalists, complicating any reading of it as a purely principled act."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "pardon",
+      "pos": "noun",
+      "def": "an official decision to forgive someone for a crime",
+      "ex": "The president signed a pardon for the singer.",
+      "forms": [
+       "pardon",
+       "pardoned",
+       "pardons"
+      ]
+     },
+     {
+      "w": "posthumous",
+      "pos": "adjective",
+      "def": "happening after a person has died",
+      "ex": "She received a posthumous award for her music.",
+      "forms": [
+       "posthumous",
+       "posthumously"
+      ]
+     },
+     {
+      "w": "conviction",
+      "pos": "noun",
+      "def": "an official decision in court that someone is guilty",
+      "ex": "His conviction meant he had to go to prison.",
+      "forms": [
+       "conviction"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "noun",
+      "def": "a strong public statement against something unfair",
+      "ex": "The song was used as a protest against racism.",
+      "forms": [
+       "protest"
+      ]
+     },
+     {
+      "w": "possession",
+      "pos": "noun",
+      "def": "the crime of having an illegal substance",
+      "ex": "She was arrested for possession of heroin.",
+      "forms": [
+       "possession"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially stop someone from doing something",
+      "ex": "After her arrest, she was banned from performing in clubs.",
+      "forms": [
+       "banned",
+       "barred"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "posthumous",
+      "pos": "adjective",
+      "def": "done or given after the person concerned has died",
+      "ex": "The award was posthumous, as she had died the year before.",
+      "forms": [
+       "posthumous",
+       "posthumously"
+      ]
+     },
+     {
+      "w": "clemency",
+      "pos": "noun",
+      "def": "the decision by an authority to reduce or cancel a punishment",
+      "ex": "The president's clemency grants covered more than sixty people.",
+      "forms": [
+       "clemency"
+      ]
+     },
+     {
+      "w": "symbolic",
+      "pos": "adjective",
+      "def": "important as a sign or gesture rather than for practical effect",
+      "ex": "The pardon was largely symbolic since she could not benefit from it.",
+      "forms": [
+       "symbolic",
+       "symbolically"
+      ]
+     },
+     {
+      "w": "lynching",
+      "pos": "noun",
+      "def": "the illegal killing of a person by a crowd, historically used against Black Americans in the US South",
+      "ex": "\"Strange Fruit\" was written in response to the practice of lynching.",
+      "forms": [
+       "lynching"
+      ]
+     },
+     {
+      "w": "blacklisted",
+      "pos": "verb",
+      "def": "officially refused airplay, work, or access, usually for political reasons",
+      "ex": "The song was blacklisted by several radio stations.",
+      "forms": [
+       "blacklisted"
+      ]
+     },
+     {
+      "w": "prosecute",
+      "pos": "verb",
+      "def": "to bring a criminal charge against someone in a court of law",
+      "ex": "There are grounds to question whether the government had a legitimate reason to prosecute her.",
+      "forms": [
+       "prosecuted",
+       "prosecution"
+      ]
+     },
+     {
+      "w": "suppression",
+      "pos": "noun",
+      "def": "the use of force or authority to stop something from being expressed",
+      "ex": "Some argue her arrest was an act of political suppression, not law enforcement.",
+      "forms": [
+       "suppression"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What crime was Billie Holiday convicted of in 1947, and what punishment did she receive?",
+     "Is it common in your country for a leader to officially forgive someone for a past crime? Do people there take it seriously?",
+     "Do you think it is worth pardoning someone who is already dead, or is it pointless?"
+    ],
+    "high": [
+     "The article says the pardon is \"largely symbolic\" but also that it \"reopens questions\" about the original conviction. In what way can something be both symbolic and meaningful at the same time?",
+     "Has your country ever made an official apology or symbolic gesture for a historical injustice? Did people feel it was enough?",
+     "A pardon acknowledges guilt and offers forgiveness rather than declaring innocence. Do you think that distinction matters, or is the gesture itself what counts?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-04"
+    },
+    {
+     "outlet": "Euronews",
+     "headline": "Donald Trump posthumously pardons jazz legend Billie Holiday",
+     "url": "https://www.euronews.com/2026/12/07/donald-trump-posthumously-pardons-jazz-legend-billie-holiday",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Crime and law",
+    "p1": [
+     "Do you think the justice system in your country treats everyone fairly?",
+     "Have you ever read about or watched a film or documentary about a famous legal case?",
+     "Is it common in your country to talk about justice or fairness in everyday conversation?"
+    ],
+    "p2": {
+     "task": "Describe a person from history or from your own life who you think was treated unjustly.",
+     "points": [
+      "Who the person is or was",
+      "What happened to them and when",
+      "How you found out about their story"
+     ],
+     "explain": "and explain why you feel their treatment was wrong and what should have been done differently."
+    },
+    "p3": [
+     "Do you think official apologies or pardons for historical wrongs have any real value for the people affected?",
+     "Why do you think governments sometimes choose to revisit old legal cases that happened many decades ago?",
+     "Some people argue that symbolic gestures by politicians, such as posthumous pardons, are more about image than genuine justice. Do you agree?",
+     "How should societies balance the need to acknowledge past injustices with the practical challenge that those who suffered are no longer alive to benefit?"
     ]
    }
   }
  ],
- "follow": [],
  "bigStories": [
   {
-   "headline": "What hurdles remain for Eisenkot to become Israel's next PM?",
+   "headline": "Israel's Knesset to hold confidence vote on Gadi Eisenkot government within a week, says speaker",
    "outlets": [
-    "Al Jazeera",
-    "Al-Monitor",
-    "BBC News",
-    "CNBC",
-    "DW",
-    "Daily Maverick",
-    "Euronews",
+    "Africanews",
     "Hindustan Times",
-    "Kathmandu Post",
-    "NBC News",
-    "NPR",
-    "The Guardian",
-    "The Hindu",
-    "The Japan Times",
-    "The National",
-    "The New York Times"
+    "Reuters"
    ],
-   "included": "israeli-pm-race"
+   "included": "israel-confidence-vote"
   },
   {
-   "headline": "Houthi drone strikes iconic Riyadh tower",
+   "headline": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
    "outlets": [
     "Al Jazeera",
     "Arab News",
-    "The Guardian",
+    "Euronews",
+    "Kyiv Independent",
+    "Meduza",
     "The Hindu",
+    "The Japan Times",
     "The National"
    ],
-   "included": "houthi-riyadh-tower"
+   "included": "trump-ukraine-aid"
+  },
+  {
+   "headline": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "outlets": [
+    "BBC News",
+    "Euronews",
+    "The Guardian"
+   ],
+   "included": "notre-dame-windows"
   },
   {
    "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
    "outlets": [
     "Africanews",
+    "Arab News",
+    "BBC News",
+    "Hindustan Times",
+    "The National"
+   ],
+   "included": "friendly-fire-hormuz"
+  },
+  {
+   "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+   "outlets": [
     "Al Jazeera",
-    "Arab News",
     "BBC News",
-    "CBS News",
+    "CNA",
     "DW",
-    "Hindustan Times",
-    "The Guardian",
-    "The Hindu",
-    "The Japan Times",
-    "The National"
-   ],
-   "included": "friendly-fire-f16"
-  },
-  {
-   "headline": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-   "outlets": [
     "Euronews",
     "Hindustan Times",
-    "Kyiv Independent",
-    "Meduza",
-    "Taipei Times",
     "The Guardian",
     "The Hindu"
    ],
-   "included": "putin-ukraine-winter"
+   "included": "nyc-subway-killing"
   },
   {
-   "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
    "outlets": [
-    "Al-Monitor",
     "BBC News",
-    "Euronews",
     "Hindustan Times",
-    "Kathmandu Post",
-    "NPR",
-    "The Hindu",
-    "The Japan Times",
-    "The National"
+    "Nikkei Asia",
+    "The New York Times"
    ],
-   "included": "hamas-commander-killed"
+   "included": "nvidia-huang-affair"
   },
   {
-   "headline": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+   "headline": "China shows off latest robots, jets and drones at expo",
    "outlets": [
-    "Euronews",
-    "Kyiv Independent",
-    "Meduza",
+    "ABC News (Australia)"
+   ],
+   "included": "china-military-expo"
+  },
+  {
+   "headline": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+   "outlets": [
+    "The Guardian",
     "The Hindu"
    ],
-   "included": "russian-attacks-ukraine"
+   "included": "myanmar-ambassador-uk"
   },
   {
-   "headline": "Lebanon bans sale of fireworks as Aoun urges restraint in Hezbollah protests",
+   "headline": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
    "outlets": [
-    "Al-Monitor",
     "Arab News",
+    "Hindustan Times",
+    "The Conversation",
+    "The Guardian"
+   ],
+   "included": "australian-hostage-pakistan"
+  },
+  {
+   "headline": "Iran's Foreign Minister says Middle East needs 'new security structure'",
+   "outlets": [
+    "Euronews",
     "The National"
    ],
-   "included": "lebanon-fireworks-ban"
-  },
-  {
-   "headline": "Last-ditch £53m search for missing MH370 flight RESUMES 12 years on from plane’s mysterious disappearance",
-   "outlets": [
-    "Bluewin",
-    "News",
-    "Thesun"
-   ],
-   "included": "mh370-search-resumes"
-  },
-  {
-   "headline": "Type 055 destroyer newly named 'Zhuhai' opens to public at airshow",
-   "outlets": [
-    "Chinadaily",
-    "Dynamitenews",
-    "Militarywatchmagazine"
-   ],
-   "included": "type-055-destroyer"
-  },
-  {
-   "headline": "West needs AI crisis hotline with China amid ‘unprecedented danger’, warns MI6 chief",
-   "outlets": [
-    "Inews",
-    "Thenextweb",
-    "Wionews"
-   ],
-   "included": "ai-crisis-hotline"
+   "included": "iran-security-structure"
   }
  ]
 };
