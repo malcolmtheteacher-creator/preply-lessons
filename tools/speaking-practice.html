@@ -355,7 +355,7 @@ function go(j){
   if(j>=T.steps.length)return finish();
   var s=T.steps[j];
   if(!prev||prev.part!==s.part){if(prev)T.pe[prev.part]=now();T.ps[s.part]=now()}
-  T.i=j;T.ss=now();pills(s.part);
+  T.i=j;T.ss=now();T.reading=s.kind!=='p2';pills(s.part);
   if(s.kind!=='p2')T.asked.push([s.part,s.q]);
   if(s.kind==='p2'){T.p2.phase='intro';drawP2()}else drawQ(s);
   if(j>0)$('notice').hidden=true;
@@ -391,15 +391,24 @@ function drawQ(s){
     '<div class="ansbox"><div class="row"><span class="lbl">Your answer</span><span class="clock" id="ac">0:00</span><span class="hint" id="ah"></span></div>'+m+'</div>'+
     (G.tip?'<p class="tip">'+G.tip+'</p>':'')+
     '<div class="row end"><button class="btn dark big" id="next">Next</button></div></div>';
-  $('next').onclick=nextQ;update();
+  if(T.reading)$('stage').querySelector('.ansbox').insertAdjacentHTML('beforebegin','<p class="tip" id="rt" style="margin-top:0">Take your time to read the question. The clock starts when you press <b>Start answering</b>.</p>');
+  var nb=$('next');
+  if(T.reading){nb.textContent='Start answering';$('ac').textContent='0:00';
+    nb.onclick=function(){T.reading=false;var r=$('rt');if(r)r.remove();T.ss=now();nb.textContent='Next';nb.onclick=nextQ;update()}}
+  else nb.onclick=nextQ;
+  update();
 }
 function cueHTML(){var p=T.S.p2;return '<div class="cue"><b>'+esc(p.t)+'</b><br>You should say:<ul>'+p.say.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+esc(p.ex)+'</div>'}
 function drawP2(){
   var P=T.p2,h='<div class="card exam" style="--c:#d9502f"><div class="who">Examiner</div>';
   if(P.phase==='intro'){
     h+="<p class=\"ask\" style=\"font-size:1.3rem;font-weight:400\">Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. Before you talk, you'll have one minute to think about what you're going to say. You can make some notes if you wish. Here's your topic.</p>"+
-      '<p class="tip" style="margin-top:0">When you press the button, the card appears and your one minute to make notes starts straight away.</p>'+
+      '<p class="tip" style="margin-top:0">When you press the button, the card appears. Read it, then press <b>Start my minute</b> to begin your one minute of notes.</p>'+
       '<div class="row end"><button class="btn dark big" id="p2go">Show me the card</button></div>';
+  }else if(P.phase==='read'){
+    h+='<div class="two"><div>'+cueHTML()+'</div><div><span class="lbl">Time to make notes</span><div class="bigclock">1:00</div>'+
+      '<p class="tip" style="margin-top:0">Read the card. The clock starts when you press the button.</p>'+
+      '<div class="row"><button class="btn dark big" id="prepgo">Start my minute</button></div></div></div>';
   }else if(P.phase==='prep'){
     h+='<div class="two"><div>'+cueHTML()+'</div><div><span class="lbl">Time to make notes</span><div class="bigclock" id="bc">1:00</div>'+
       '<textarea id="nts" placeholder="Single words, not sentences. One line for each point on the card."></textarea>'+
@@ -416,7 +425,8 @@ function drawP2(){
   }
   $('stage').innerHTML=h+'</div>';
   window.scrollTo(0,0);
-  if(P.phase==='intro')$('p2go').onclick=function(){P.phase='prep';P.end=now()+60;drawP2()};
+  if(P.phase==='intro')$('p2go').onclick=function(){P.phase='read';drawP2()};
+  if(P.phase==='read')$('prepgo').onclick=function(){P.phase='prep';P.end=now()+60;drawP2()};
   if(P.phase==='prep'){var ta=$('nts');ta.value=T.notes;ta.oninput=function(){T.notes=ta.value};}
   if(P.phase==='ready')$('talkgo').onclick=function(){P.phase='talk';P.ts=now();P.end=now()+120;drawP2()};
   if(P.phase==='talk')$('talkend').onclick=function(){endTalk(false)};
@@ -437,6 +447,7 @@ function update(){
     }
     return;
   }
+  if(T.reading){var rh=$('ah');if(rh){rh.textContent='';rh.className='hint'}return}
   var t=now()-T.ss,G=guideFor(s),ac=$('ac'),ah=$('ah'),am=$('am');
   if(ac)ac.textContent=fmt(t);
   var g=G.say(t);if(ah){ah.textContent=g[0];ah.className='hint'+(g[1]?' warn':'')}
