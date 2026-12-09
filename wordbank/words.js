@@ -10214,6 +10214,24 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "strange_norrell_bookclub",
+   "title": "Jonathan Strange & Mr Norrell by Susanna Clarke",
+   "level": "",
+   "words": [
+    "spell",
+    "enchant",
+    "curse",
+    "prophecy",
+    "recluse",
+    "pupil",
+    "rival",
+    "butler",
+    "bargain",
+    "footnote",
+    "alternative history"
+   ]
+  },
+  {
    "id": "techniques_a_chameleon",
    "title": "A Chameleon by Anton Chekhov",
    "level": "",
@@ -54689,11 +54707,12 @@ window.WORDBANK={
   },
   "footnote": {
    "w": "footnote",
-   "pos": "",
+   "pos": "noun",
    "def": "a note at the bottom of a page that tells you where a fact or quotation comes from.",
-   "ex": "",
+   "ex": "Some of the funniest parts of the novel are hidden in the footnotes.",
    "lessons": [
-    "bc_ai_report_c1"
+    "bc_ai_report_c1",
+    "strange_norrell_bookclub"
    ]
   },
   "instalment": {
@@ -55574,7 +55593,7 @@ window.WORDBANK={
    "w": "rival",
    "pos": "(noun)",
    "def": "A person or company that wants to win against you.",
-   "ex": "The two rival companies launched new phones in the same week.",
+   "ex": "The teacher and the student started as friends and ended as rivals.",
    "lessons": [
     "bc_apple1997_a2b1",
     "bc_kodak_a2b1",
@@ -55605,6 +55624,7 @@ window.WORDBANK={
     "short_history_the_olympic_games",
     "short_history_the_space_race",
     "short_history_the_spanish_armada",
+    "strange_norrell_bookclub",
     "tib_prisoners_b2",
     "tib_tuckman_b2",
     "short_history_anne_boleyn_a2b1",
@@ -75677,13 +75697,14 @@ window.WORDBANK={
   },
   "prophecy": {
    "w": "prophecy",
-   "pos": "n",
+   "pos": "noun",
    "def": "a prediction.",
-   "ex": "",
+   "ex": "An old prophecy said that two magicians would appear in England.",
    "lessons": [
     "odyssey_henry_iv",
     "odyssey_macbeth",
     "short_history_the_aztecs",
+    "strange_norrell_bookclub",
     "rs_y7_spr1_03_02",
     "rs_y10_aut2_20_01"
    ]
@@ -89482,11 +89503,12 @@ window.WORDBANK={
   },
   "curse": {
    "w": "curse",
-   "pos": "n",
+   "pos": "noun",
    "def": "words or magic intended to bring harm or bad luck to someone.",
    "ex": "In the fairy tale, the angry witch placed a curse on the baby princess, swearing she would fall into a deep sleep on her sixteenth birthday.",
    "lessons": [
     "short_history_tutankhamun",
+    "strange_norrell_bookclub",
     "short_history_tutankhamun_a2b1"
    ]
   },
@@ -90749,6 +90771,78 @@ window.WORDBANK={
     "world_ea_group",
     "bc_nine_team_roles_belbin_b2c1",
     "grammar_c2_03_complex_modality"
+   ]
+  },
+  "spell": {
+   "w": "spell",
+   "pos": "noun",
+   "def": "special words or actions that are supposed to make magic happen",
+   "ex": "He read the spell from an old book, and the stone statue began to speak.",
+   "lessons": [
+    "strange_norrell_bookclub",
+    "techniques_metamorphosis_1",
+    "sf_a1_08_the_hotel"
+   ]
+  },
+  "enchant": {
+   "w": "enchant",
+   "pos": "verb",
+   "def": "to put someone under a magic power, so that they do or feel things they cannot control",
+   "ex": "The fairy enchanted her, and every night she had to dance in his palace until morning.",
+   "lessons": [
+    "strange_norrell_bookclub"
+   ]
+  },
+  "recluse": {
+   "w": "recluse",
+   "pos": "noun",
+   "def": "a person who lives alone and avoids other people as much as possible",
+   "ex": "For years he was a recluse, hidden away in his library with his books.",
+   "lessons": [
+    "strange_norrell_bookclub"
+   ]
+  },
+  "pupil": {
+   "w": "pupil",
+   "pos": "noun",
+   "def": "a person who is being taught, especially by one particular teacher",
+   "ex": "The young man became the old magician's first and only pupil.",
+   "lessons": [
+    "strange_norrell_bookclub"
+   ]
+  },
+  "butler": {
+   "w": "butler",
+   "pos": "noun",
+   "def": "the most important male servant in a large, rich house, in charge of the other servants",
+   "ex": "The butler opened the door to the guests and ran the whole household.",
+   "lessons": [
+    "strange_norrell_bookclub",
+    "techniques_jekyll_and_hyde_3_a2b1"
+   ]
+  },
+  "bargain": {
+   "w": "bargain",
+   "pos": "noun",
+   "def": "an agreement in which each side promises to give the other something",
+   "ex": "The bargain sounded generous, but it had a deadline built into it.",
+   "lessons": [
+    "strange_norrell_bookclub",
+    "techniques_how_much_land",
+    "techniques_the_bottle_imp",
+    "techniques_the_ransom_of_red_chief",
+    "world_mena_souk",
+    "rp_17_haggling_at_a_market",
+    "su_a2_17_getting_a_bargain"
+   ]
+  },
+  "alternative history": {
+   "w": "alternative history",
+   "pos": "noun",
+   "def": "a story set in the real past, but where one big thing is different from what really happened",
+   "ex": "It is an alternative history: the real wars against Napoleon, but with magicians fighting in them.",
+   "lessons": [
+    "strange_norrell_bookclub"
    ]
   },
   "sycophantic": {
@@ -92389,20 +92483,6 @@ window.WORDBANK={
     "techniques_how_much_land"
    ]
   },
-  "bargain": {
-   "w": "bargain",
-   "pos": "n",
-   "def": "An agreement between two sides; also, something bought cheaply.",
-   "ex": "The bargain sounded generous, but it had a deadline built into it.",
-   "lessons": [
-    "techniques_how_much_land",
-    "techniques_the_bottle_imp",
-    "techniques_the_ransom_of_red_chief",
-    "world_mena_souk",
-    "rp_17_haggling_at_a_market",
-    "su_a2_17_getting_a_bargain"
-   ]
-  },
   "scrape together": {
    "w": "scrape together",
    "pos": "phr v",
@@ -92900,15 +92980,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_jekyll_and_hyde_3"
-   ]
-  },
-  "butler": {
-   "w": "butler",
-   "pos": "n",
-   "def": "the most important man servant in a big, rich house. In this story the butler is called Poole.",
-   "ex": "",
-   "lessons": [
-    "techniques_jekyll_and_hyde_3_a2b1"
    ]
   },
   "voice": {
@@ -93532,16 +93603,6 @@ window.WORDBANK={
     "techniques_the_last_class",
     "techniques_the_two_labyrinths",
     "techniques_the_yellow_wallpaper"
-   ]
-  },
-  "spell": {
-   "w": "spell",
-   "pos": "n",
-   "def": "a short period of a particular kind of weather, activity or feeling. A dizzy spell = a short attack of dizziness; a dry spell, a cold spell, a spell in hospital. (The magic spell and to spell a word are separate words that happen to look the same.)",
-   "ex": "",
-   "lessons": [
-    "techniques_metamorphosis_1",
-    "sf_a1_08_the_hotel"
    ]
   },
   "pitiful": {
