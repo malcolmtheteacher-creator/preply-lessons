@@ -4442,6 +4442,24 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "never_let_me_go_bookclub",
+   "title": "Never Let Me Go by Kazuo Ishiguro",
+   "level": "",
+   "words": [
+    "boarding school",
+    "guardian",
+    "rumour",
+    "clone",
+    "organ",
+    "donor",
+    "carer",
+    "deferral",
+    "soul",
+    "euphemism",
+    "resigned"
+   ]
+  },
+  {
    "id": "news_desk_who_said_that",
    "title": "The News Desk: Who Said That?",
    "level": "",
@@ -7005,6 +7023,39 @@ window.WORDBANK={
     "rapport",
     "repair",
     "tactful"
+   ]
+  },
+  {
+   "id": "rebecca_bookclub",
+   "title": "Rebecca by Daphne du Maurier",
+   "level": "",
+   "words": [
+    "widower",
+    "companion",
+    "housekeeper",
+    "estate",
+    "jealousy",
+    "haunted",
+    "sinister",
+    "confess",
+    "inquest",
+    "blackmail",
+    "twist"
+   ]
+  },
+  {
+   "id": "rs_y10_aut1_19_01",
+   "title": "What Is God Like? Christian Beliefs About God",
+   "level": "",
+   "words": [
+    "monotheism",
+    "omnipotent",
+    "omnibenevolent",
+    "just",
+    "justice",
+    "mercy",
+    "parable",
+    "worship"
    ]
   },
   {
@@ -20672,21 +20723,6 @@ window.WORDBANK={
     "deliberate",
     "appeal",
     "zone"
-   ]
-  },
-  {
-   "id": "rs_y10_aut1_19_01",
-   "title": "Who Is God? The Nature of God - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "attribute",
-    "omnipotent",
-    "omniscient",
-    "omnibenevolent",
-    "transcendent",
-    "immanent",
-    "monotheism",
-    "paradox"
    ]
   },
   {
@@ -57977,7 +58013,6 @@ window.WORDBANK={
     "tib_swot_b2",
     "rs_y10_sum1_23_03",
     "rs_y7_aut2_02_03",
-    "rs_y10_aut1_19_01",
     "bc_ielts_two_part_questions_b2c1",
     "rs_y10_aut1_19_06"
    ]
@@ -58277,7 +58312,6 @@ window.WORDBANK={
     "bc_zhuangzi_c1",
     "bq_02_same_ship_c1",
     "discuss_c1_universal_now",
-    "rs_y10_aut1_19_01",
     "acad_c2_08_keynote_academic",
     "speaking_naturally_teens_bonus_camus_absurd_hero",
     "bp_c2_04_the_power_of_imprecision",
@@ -61003,7 +61037,6 @@ window.WORDBANK={
     "bc_rumi_c1",
     "rs_y7_aut2_02_01",
     "rs_y7_spr2_04_06",
-    "rs_y10_aut1_19_01",
     "rs_y9_aut1_13_01",
     "rs_y10_aut1_19_06"
    ]
@@ -64598,11 +64631,12 @@ window.WORDBANK={
   },
   "haunted": {
    "w": "haunted",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "tormented by a persistent, disturbing memory.",
    "ex": "Years after the crash, he was still haunted by the sound of it, hearing it again in quiet rooms whenever he tried to sleep.",
    "lessons": [
     "behind_the_screen_shutter_island",
+    "rebecca_bookclub",
     "horror_history_c1_part1",
     "grammar_b2_07_impersonal_reporting_passive"
    ]
@@ -65289,7 +65323,6 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_the_truman_show",
     "rs_y7_aut2_02_01",
-    "rs_y10_aut1_19_01",
     "rs_y9_aut1_13_01",
     "rs_y10_aut1_19_06"
    ]
@@ -66587,6 +66620,7 @@ window.WORDBANK={
    "lessons": [
     "business_c1_the_tone_desk_for_leaders",
     "discuss_c1_ib_poetry_my_last_duchess",
+    "never_let_me_go_bookclub",
     "rp_35_the_house_viewing"
    ]
   },
@@ -66942,11 +66976,12 @@ window.WORDBANK={
   },
   "blackmail": {
    "w": "blackmail",
-   "pos": "n/v",
+   "pos": "verb",
    "def": "threatening to reveal someone's secret unless they pay you or do what you want.",
    "ex": "“Pay me two thousand a month,” he said, “or your husband will see these photographs.” It was blackmail, and she knew it.",
    "lessons": [
     "columbo_c1_death_lends_a_hand",
+    "rebecca_bookclub",
     "techniques_jekyll_and_hyde_1",
     "greenland_tariffs_c1"
    ]
@@ -67655,6 +67690,7 @@ window.WORDBANK={
    "ex": "Every other house on the street had bright paint and polished brass. This one had no windows, no bell, and a door that nobody had cleaned in twenty years — there was something sinister about it.",
    "lessons": [
     "discuss_c1_ib_poetry_my_last_duchess",
+    "rebecca_bookclub",
     "techniques_jekyll_and_hyde_1",
     "techniques_the_adventure_of_the_speckled_band"
    ]
@@ -70604,6 +70640,7 @@ window.WORDBANK={
    "ex": "The family's estate had its own wood, its own farms and, nearby, its own coal mine.",
    "lessons": [
     "lady_chatterley_bookclub",
+    "rebecca_bookclub",
     "short_history_the_french_revolution",
     "qf_falsefriend_italian_estate"
    ]
@@ -71448,6 +71485,114 @@ window.WORDBANK={
    "lessons": [
     "music_02_blues_b2c1",
     "speaking_naturally_teens_06_who_are_you_really"
+   ]
+  },
+  "boarding school": {
+   "w": "boarding school",
+   "pos": "noun",
+   "def": "a school where children live and sleep during the school year, instead of going home every day",
+   "ex": "At the boarding school, the children only saw the outside world on special trips.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "b1_30_bringing_ideas_together"
+   ]
+  },
+  "guardian": {
+   "w": "guardian",
+   "pos": "noun",
+   "def": "a person who is responsible for looking after a child; in this book, the word for the teachers at the school",
+   "ex": "The guardians told the children again and again to keep their bodies healthy.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "odyssey_robert_ii",
+    "short_history_the_stories_we_agree_on",
+    "rs_y10_sum1_23_04"
+   ]
+  },
+  "rumour": {
+   "w": "rumour",
+   "pos": "noun",
+   "def": "a story that many people repeat, although nobody knows if it is true",
+   "ex": "There was a rumour that couples who were truly in love could get extra time.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "short_history_the_knights_templar",
+    "techniques_a_piece_of_string",
+    "techniques_desirees_baby",
+    "rp_29_a_leaving_party",
+    "short_history_rasputin_a2b1",
+    "grammar_b2_07_impersonal_reporting_passive",
+    "talk_fame_and_privacy_a2b1"
+   ]
+  },
+  "clone": {
+   "w": "clone",
+   "pos": "noun",
+   "def": "a living thing made from a single cell of another one, so that its body is an exact biological copy",
+   "ex": "In the novel, the children are clones, made from ordinary people they have never met.",
+   "lessons": [
+    "never_let_me_go_bookclub"
+   ]
+  },
+  "organ": {
+   "w": "organ",
+   "pos": "noun",
+   "def": "a part inside the body with its own special job, such as the heart, a kidney or the liver",
+   "ex": "The skin is the biggest organ of the human body.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "story_b1b2_the_body"
+   ]
+  },
+  "donor": {
+   "w": "donor",
+   "pos": "noun",
+   "def": "a person who gives a part of their body, such as blood or an organ, to help someone else",
+   "ex": "After her second operation, the donor was too weak to walk.",
+   "lessons": [
+    "never_let_me_go_bookclub"
+   ]
+  },
+  "carer": {
+   "w": "carer",
+   "pos": "noun",
+   "def": "a person whose job is to look after someone who is ill, old or weak",
+   "ex": "Kathy was a good carer: her patients always felt calm with her.",
+   "lessons": [
+    "never_let_me_go_bookclub"
+   ]
+  },
+  "deferral": {
+   "w": "deferral",
+   "pos": "noun",
+   "def": "permission to do something later than planned; a delay that someone officially allows",
+   "ex": "They hoped for a deferral of three years, so they could spend some time together.",
+   "lessons": [
+    "never_let_me_go_bookclub"
+   ]
+  },
+  "soul": {
+   "w": "soul",
+   "pos": "noun",
+   "def": "the part of a person that thinks and feels, which many people believe is more than just the body",
+   "ex": "The school kept the children's paintings to prove that they had souls.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "techniques_the_egg",
+    "rs_y10_aut2_20_03",
+    "epicurean_08_soul_and_death",
+    "techniques_the_bottle_imp_a2b1",
+    "rs_y11_sum1_29_03"
+   ]
+  },
+  "resigned": {
+   "w": "resigned",
+   "pos": "adjective",
+   "def": "accepting something bad because you believe you cannot change it",
+   "ex": "She stopped arguing. Her voice went flat and resigned, as if the thing were already decided and she no longer cared.",
+   "lessons": [
+    "never_let_me_go_bookclub",
+    "techniques_hills_like_white_elephants"
    ]
   },
   "stunt": {
@@ -77394,17 +77539,6 @@ window.WORDBANK={
     "rs_y11_spr1_27_04"
    ]
   },
-  "guardian": {
-   "w": "guardian",
-   "pos": "n",
-   "def": "a person who rules for a king.",
-   "ex": "The court named her uncle as the child's guardian.",
-   "lessons": [
-    "odyssey_robert_ii",
-    "short_history_the_stories_we_agree_on",
-    "rs_y10_sum1_23_04"
-   ]
-  },
   "elderly": {
    "w": "elderly",
    "pos": "adj",
@@ -81408,6 +81542,7 @@ window.WORDBANK={
    "ex": "Nobody saw the twist coming: the detective was the thief.",
    "lessons": [
     "reading_c1_the_writers_magic_tricks",
+    "rebecca_bookclub",
     "topic_horror_films_b2",
     "gr_b1_story_chain",
     "gr_b2_split_second",
@@ -81548,6 +81683,163 @@ window.WORDBANK={
     "world_eu_directness",
     "sp_prep_b2_58",
     "talk_white_lies_b2c1"
+   ]
+  },
+  "widower": {
+   "w": "widower",
+   "pos": "noun",
+   "def": "a man whose wife has died and who has not married again",
+   "ex": "He was a rich widower in his forties when he met her.",
+   "lessons": [
+    "rebecca_bookclub"
+   ]
+  },
+  "companion": {
+   "w": "companion",
+   "pos": "noun",
+   "def": "in the past, a person (usually a young woman) paid to live with an older person and keep them company",
+   "ex": "As a paid companion, she had to listen to the old lady all day.",
+   "lessons": [
+    "rebecca_bookclub",
+    "wp_50_the_purest_way_to_see"
+   ]
+  },
+  "housekeeper": {
+   "w": "housekeeper",
+   "pos": "noun",
+   "def": "the woman in charge of running a big house and its servants",
+   "ex": "The housekeeper knew every room in the house, and every secret.",
+   "lessons": [
+    "rebecca_bookclub"
+   ]
+  },
+  "jealousy": {
+   "w": "jealousy",
+   "pos": "noun",
+   "def": "the unhappy feeling that someone else has what you want, or might take what is yours",
+   "ex": "Her jealousy of the first wife grew every day.",
+   "lessons": [
+    "rebecca_bookclub"
+   ]
+  },
+  "confess": {
+   "w": "confess",
+   "pos": "verb",
+   "def": "to admit that you did something wrong, especially something you have hidden",
+   "ex": "Late that night, he confessed what really happened on the boat.",
+   "lessons": [
+    "rebecca_bookclub",
+    "short_history_the_knights_templar",
+    "techniques_god_sees_the_truth",
+    "thinker_b2_13_augustine",
+    "tib_prisoners_b2",
+    "ts_dna_fingerprint_b2",
+    "wp_22_the_restless_heart"
+   ]
+  },
+  "inquest": {
+   "w": "inquest",
+   "pos": "noun",
+   "def": "an official meeting, a little like a court, to find out how and why someone died",
+   "ex": "The inquest decided that her death was suicide.",
+   "lessons": [
+    "rebecca_bookclub"
+   ]
+  },
+  "monotheism": {
+   "w": "monotheism",
+   "pos": "noun",
+   "def": "believing that there is only one God",
+   "ex": "Christianity, Judaism and Islam all teach monotheism.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "rs_y10_sum1_23_02",
+    "rs_y7_aut2_02_01",
+    "rs_y11_sum1_29_03",
+    "rs_y9_sum2_18_03"
+   ]
+  },
+  "omnipotent": {
+   "w": "omnipotent",
+   "pos": "adjective",
+   "def": "all-powerful; able to do anything at all",
+   "ex": "Christians pray because they believe God is omnipotent and can change things.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "rs_y7_aut2_02_01",
+    "rs_y8_aut2_08_01",
+    "rs_y9_aut1_13_01",
+    "rs_y10_aut1_19_06"
+   ]
+  },
+  "omnibenevolent": {
+   "w": "omnibenevolent",
+   "pos": "adjective",
+   "def": "all-loving; completely good and loving towards everyone",
+   "ex": "The parable of the lost son shows an omnibenevolent God who welcomes people back.",
+   "lessons": [
+    "rs_y10_aut1_19_01"
+   ]
+  },
+  "just": {
+   "w": "just",
+   "pos": "adjective",
+   "def": "completely fair; caring that wrong things are put right",
+   "ex": "Because God is just, Christians believe everyone will one day be judged.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "rs_y11_spr2_28_02",
+    "a1p_43_present_perfect_vs_past"
+   ]
+  },
+  "justice": {
+   "w": "justice",
+   "pos": "noun",
+   "def": "fairness; making sure people get what is right",
+   "ex": "The prophet Amos wanted justice to flow like a river.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "short_history_al_capone",
+    "techniques_god_sees_the_truth",
+    "rs_y11_spr2_28_01",
+    "rs_y9_spr1_15_02"
+   ]
+  },
+  "mercy": {
+   "w": "mercy",
+   "pos": "noun",
+   "def": "forgiving someone instead of giving them the punishment they deserve",
+   "ex": "The father in the story showed mercy when he hugged his son.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "rs_y10_sum1_23_03",
+    "rs_y7_sum1_05_04",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "parable": {
+   "w": "parable",
+   "pos": "noun",
+   "def": "a short, simple story told by Jesus with a lesson hidden inside it",
+   "ex": "The lost son is a parable about God's love.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "rs_y7_sum1_05_03",
+    "rs_y7_sum2_06_03",
+    "wp_21_the_teacher"
+   ]
+  },
+  "worship": {
+   "w": "worship",
+   "pos": "verb",
+   "def": "to show deep respect, love and praise to God, for example by praying or singing",
+   "ex": "Christians worship God every Sunday in church.",
+   "lessons": [
+    "rs_y10_aut1_19_01",
+    "short_history_the_pyramids",
+    "rs_y7_spr2_04_06",
+    "rs_y10_aut1_19_02",
+    "rs_y10_spr1_21_06"
    ]
   },
   "relentless": {
@@ -82082,18 +82374,6 @@ window.WORDBANK={
     "techniques_a_vendetta",
     "techniques_romeo_and_juliet",
     "techniques_the_interlopers"
-   ]
-  },
-  "justice": {
-   "w": "justice",
-   "pos": "",
-   "def": "\"to bring someone to justice\": to catch a criminal and make them answer for their crime in a fair legal process.",
-   "ex": "",
-   "lessons": [
-    "short_history_al_capone",
-    "techniques_god_sees_the_truth",
-    "rs_y11_spr2_28_01",
-    "rs_y9_spr1_15_02"
    ]
   },
   "arrest": {
@@ -87661,21 +87941,6 @@ window.WORDBANK={
     "diagnostic_focus_b2_mixed_conditionals"
    ]
   },
-  "rumour": {
-   "w": "rumour",
-   "pos": "n",
-   "def": "an unofficial story passed from person to person, which may or may not be true.",
-   "ex": "The rumour hardened until no fact could dislodge it.",
-   "lessons": [
-    "short_history_the_knights_templar",
-    "techniques_a_piece_of_string",
-    "techniques_desirees_baby",
-    "rp_29_a_leaving_party",
-    "short_history_rasputin_a2b1",
-    "grammar_b2_07_impersonal_reporting_passive",
-    "talk_fame_and_privacy_a2b1"
-   ]
-  },
   "ascetic": {
    "w": "ascetic",
    "pos": "n",
@@ -87725,20 +87990,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_knights_templar",
     "techniques_after_twenty_years"
-   ]
-  },
-  "confess": {
-   "w": "confess",
-   "pos": "v",
-   "def": "to admit, often under pressure, that you have done something wrong.",
-   "ex": "He finally confessed that he had broken the window.",
-   "lessons": [
-    "short_history_the_knights_templar",
-    "techniques_god_sees_the_truth",
-    "thinker_b2_13_augustine",
-    "tib_prisoners_b2",
-    "ts_dna_fingerprint_b2",
-    "wp_22_the_restless_heart"
    ]
   },
   "mystique": {
@@ -88329,18 +88580,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_printing_press",
     "tib_pdca_b2"
-   ]
-  },
-  "worship": {
-   "w": "worship",
-   "pos": "v",
-   "def": "to show deep respect and love for a god, often through prayer or ritual.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_pyramids",
-    "rs_y7_spr2_04_06",
-    "rs_y10_aut1_19_02",
-    "rs_y10_spr1_21_06"
    ]
   },
   "pharaoh": {
@@ -90501,15 +90740,6 @@ window.WORDBANK={
     "story_b1b2_the_body"
    ]
   },
-  "organ": {
-   "w": "organ",
-   "pos": "n",
-   "def": "a part of the body that has its own special job, like the heart, the lungs or the brain",
-   "ex": "The skin is the biggest organ of the human body.",
-   "lessons": [
-    "story_b1b2_the_body"
-   ]
-  },
   "signal": {
    "w": "signal",
    "pos": "n",
@@ -92404,15 +92634,6 @@ window.WORDBANK={
    "pos": "v",
    "def": "to persuade someone gradually by gentle, patient talk.",
    "ex": "",
-   "lessons": [
-    "techniques_hills_like_white_elephants"
-   ]
-  },
-  "resigned": {
-   "w": "resigned",
-   "pos": "adj",
-   "def": "accepting something unpleasant because you feel you cannot change it.",
-   "ex": "She stopped arguing. Her voice went flat and resigned, as if the thing were already decided and she no longer cared.",
    "lessons": [
     "techniques_hills_like_white_elephants"
    ]
@@ -95020,19 +95241,6 @@ window.WORDBANK={
    "ex": "You catch on quickly,\" God says, almost approvingly.",
    "lessons": [
     "techniques_the_egg"
-   ]
-  },
-  "soul": {
-   "w": "soul",
-   "pos": "n",
-   "def": "The spiritual part of a person, often believed to survive the body's death.",
-   "ex": "In the story, every soul turns out to be a single soul.",
-   "lessons": [
-    "techniques_the_egg",
-    "rs_y10_aut2_20_03",
-    "epicurean_08_soul_and_death",
-    "techniques_the_bottle_imp_a2b1",
-    "rs_y11_sum1_29_03"
    ]
   },
   "wrong": {
@@ -109381,19 +109589,6 @@ window.WORDBANK={
     "rs_y11_sum1_29_03"
    ]
   },
-  "monotheism": {
-   "w": "monotheism",
-   "pos": "n",
-   "def": "the belief in only one God",
-   "ex": "Islam is a strict form of monotheism.",
-   "lessons": [
-    "rs_y10_sum1_23_02",
-    "rs_y7_aut2_02_01",
-    "rs_y10_aut1_19_01",
-    "rs_y11_sum1_29_03",
-    "rs_y9_sum2_18_03"
-   ]
-  },
   "merciful": {
    "w": "merciful",
    "pos": "adj",
@@ -109403,17 +109598,6 @@ window.WORDBANK={
     "rs_y10_sum1_23_03",
     "rs_y7_aut2_02_03",
     "rs_y9_sum2_18_03"
-   ]
-  },
-  "mercy": {
-   "w": "mercy",
-   "pos": "n",
-   "def": "kindness and forgiveness shown to someone",
-   "ex": "They pray every night for God's mercy.",
-   "lessons": [
-    "rs_y10_sum1_23_03",
-    "rs_y7_sum1_05_04",
-    "rs_y10_sum1_23_06"
    ]
   },
   "immanence": {
@@ -110393,16 +110577,6 @@ window.WORDBANK={
     "rs_y11_spr2_28_01"
    ]
   },
-  "just": {
-   "w": "just",
-   "pos": "adj",
-   "def": "fair and morally right in the eyes of most people",
-   "ex": "A war can only be just if it follows strict rules.",
-   "lessons": [
-    "rs_y11_spr2_28_02",
-    "a1p_43_present_perfect_vs_past"
-   ]
-  },
   "mass destruction": {
    "w": "mass destruction",
    "pos": "n",
@@ -110837,19 +111011,6 @@ window.WORDBANK={
     "rs_y7_aut2_02_01"
    ]
   },
-  "omnipotent": {
-   "w": "omnipotent",
-   "pos": "adj",
-   "def": "all-powerful, able to do anything",
-   "ex": "Many believers say God is omnipotent.",
-   "lessons": [
-    "rs_y7_aut2_02_01",
-    "rs_y10_aut1_19_01",
-    "rs_y8_aut2_08_01",
-    "rs_y9_aut1_13_01",
-    "rs_y10_aut1_19_06"
-   ]
-  },
   "immanent": {
    "w": "immanent",
    "pos": "adj",
@@ -110857,7 +111018,6 @@ window.WORDBANK={
    "ex": "An immanent God is close to people.",
    "lessons": [
     "rs_y7_aut2_02_01",
-    "rs_y10_aut1_19_01",
     "rs_y9_aut1_13_01",
     "rs_y10_aut1_19_06"
    ]
@@ -111624,17 +111784,6 @@ window.WORDBANK={
     "rs_y7_sum1_05_03",
     "rs_y10_aut2_20_03",
     "rs_y9_sum1_17_02"
-   ]
-  },
-  "parable": {
-   "w": "parable",
-   "pos": "n",
-   "def": "a short story that teaches a moral idea",
-   "ex": "The parable of the sheep and the goats is famous.",
-   "lessons": [
-    "rs_y7_sum1_05_03",
-    "rs_y7_sum2_06_03",
-    "wp_21_the_teacher"
    ]
   },
   "universalist": {
@@ -117908,15 +118057,6 @@ window.WORDBANK={
     "rp_40_the_ticket_inspector"
    ]
   },
-  "omnibenevolent": {
-   "w": "omnibenevolent",
-   "pos": "adj",
-   "def": "perfectly good and loving towards all creation",
-   "ex": "Believers say an omnibenevolent God wants the best for people.",
-   "lessons": [
-    "rs_y10_aut1_19_01"
-   ]
-  },
   "divine": {
    "w": "divine",
    "pos": "adj",
@@ -122480,15 +122620,6 @@ window.WORDBANK={
    "lessons": [
     "b1_28_study_advice",
     "bc_making_deductions_c1"
-   ]
-  },
-  "boarding school": {
-   "w": "boarding school",
-   "pos": "n",
-   "def": "a school where pupils live during term time",
-   "ex": "He went to a boarding school far from his family.",
-   "lessons": [
-    "b1_30_bringing_ideas_together"
    ]
   },
   "mixed school": {
@@ -144180,15 +144311,6 @@ window.WORDBANK={
    "lessons": [
     "wp_50_the_purest_way_to_see",
     "cpe_read_c1_14_loneliness_epidemic"
-   ]
-  },
-  "companion": {
-   "w": "companion",
-   "pos": "n",
-   "def": "a person you spend time or travel with",
-   "ex": "Her dog is her constant companion.",
-   "lessons": [
-    "wp_50_the_purest_way_to_see"
    ]
   },
   "inhabited": {
