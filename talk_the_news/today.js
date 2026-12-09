@@ -4501,8 +4501,1407 @@ window.NEWS = {
      "Some people argue that in a genuine public health crisis, protecting individual privacy should take second place to saving lives. How far do you agree?"
     ]
    }
+  },
+  {
+   "id": "tiger-escape-india",
+   "order": 23,
+   "place": "Chennai, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 13.0827,
+   "lon": 80.2707,
+   "topic": "society",
+   "mood": "light",
+   "dateText": "9 Dec",
+   "title": {
+    "low": "A dangerous tiger escapes from a zoo in India",
+    "high": "Hunt for man-eating tiger enters fourth day after Chennai zoo break-out"
+   },
+   "teaser": {
+    "low": "Hundreds of people are searching for a tiger that killed two men and then escaped from its cage.",
+    "high": "A tiger that mauled two men to death has broken out of a Chennai zoo, triggering a vast security operation."
+   },
+   "why": "Whether a tiger that has killed people should be captured alive or shot dead — and who gets to decide.",
+   "exam": "To what extent should the safety of local communities take priority over the preservation of dangerous wild animals?",
+   "hook": {
+    "low": "Would you feel safe living near a forest with a loose tiger?",
+    "high": "When a wild animal has already killed people, should authorities prioritise its life or public safety?"
+   },
+   "text": {
+    "a2": "A tiger escaped from a zoo in Chennai, India, on Saturday. The tiger, called T37, broke a rusty lock and got out of its cage. Before it was caught and put in the zoo, it had killed two men in a forest area.\n\nHundreds of police, forest workers, and vets are now searching for the tiger. They are using drones and two elephants to help. Schools near the forest were closed for a day. Officials want to catch the tiger alive, but it has not been found yet.",
+    "b1": "A twelve-year-old Bengal tiger named T37 escaped from a zoo in Chennai, India, after breaking through a rusty lock on its cage. Before being captured three months ago, the tiger had killed and eaten two men in the Nilgiris hills. People on social media started calling it \"Tiger Kumar.\"\n\nA huge search operation is now in its fourth day. Around 500 people are involved, including police, vets, and special commando units normally used for anti-terrorism work. Teams are using thermal drones and two elephants to search the thick forest. To attract the tiger into cages, officials are playing recordings of female tigers and leaving out large amounts of meat. Both the courts and the state's chief minister have ordered that the tiger must be taken alive.",
+    "b2": "A Bengal tiger known as T37 escaped from Arignar Anna Zoological Park in Chennai, India, on Saturday after forcing open a rusty lock. The animal was not an ordinary zoo tiger — less than three months earlier, it had been captured following a three-week operation after killing and eating two men in villages near the Nilgiris hill range. Online, people renamed it \"Tiger Kumar,\" giving it a kind of celebrity status even as the search intensified.\n\nThe operation to recapture T37 has grown into one of the largest of its kind. Around 500 personnel are involved, including National Security Guard commandos more typically deployed against terrorists. Thermal drones sweep the dense forest where the tiger is believed to be hiding. Two tusker elephants, used in missing-persons searches, have also been brought in. The tiger has been spotted four times but has not been caught. Officials are attempting to lure it into cage traps using female tiger calls, urine, and large quantities of meat. Both the Madras High Court and the state chief minister have stated that T37 must be captured alive, not killed.",
+    "c1": "T37, a twelve-year-old Bengal tiger, escaped from Chennai's Arignar Anna Zoological Park on Saturday after breaking a corroded lock — an escape that raised immediate and serious questions about the zoo's maintenance standards. The animal's history made the situation particularly alarming. Fewer than three months earlier, T37 had been the subject of a major capture operation after killing and devouring two men dragged from their homes in villages near the Nilgiris hills. It had been officially classified as a man-eater, a designation that in India typically leads to a shoot-on-sight order. That it was brought in alive at all reflected a deliberate policy choice.\n\nThe response to its escape has been extraordinary in scale. Around 500 personnel — police, forest department staff, veterinarians, and National Security Guard commandos ordinarily assigned to counter-terrorism — have been deployed alongside thermal drones and two trained elephants. Despite four confirmed sightings, T37 has evaded every attempt at capture, helped by dense forest cover. The tension at the heart of the operation is a familiar one: a court order and a ministerial directive both insist the tiger be taken alive, yet the same animal has already demonstrated it will kill people. The zoo itself has a poor record — a leopard vanished for 45 days in 2002, and a lion escaped only last year. That T37 was housed there at all, behind a lock that failed, may prove the most uncomfortable question of all."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "escape",
+      "pos": "verb",
+      "def": "to get out of a place where you are kept",
+      "ex": "The prisoner escaped through a window.",
+      "forms": [
+       "escaped",
+       "escape"
+      ]
+     },
+     {
+      "w": "cage",
+      "pos": "noun",
+      "def": "a closed space with bars used to keep an animal",
+      "ex": "The lion paced back and forth in its cage.",
+      "forms": [
+       "cage",
+       "cages"
+      ]
+     },
+     {
+      "w": "capture",
+      "pos": "verb",
+      "def": "to catch a person or animal and stop them getting away",
+      "ex": "Soldiers captured the enemy commander.",
+      "forms": [
+       "captured",
+       "capture"
+      ]
+     },
+     {
+      "w": "rusty",
+      "pos": "adjective",
+      "def": "covered in rust because of age or damp",
+      "ex": "He tried to open the rusty gate but it would not move.",
+      "forms": [
+       "rusty"
+      ]
+     },
+     {
+      "w": "deploy",
+      "pos": "verb",
+      "def": "to send people or equipment somewhere for a purpose",
+      "ex": "The army deployed extra troops to the border.",
+      "forms": [
+       "deployed"
+      ]
+     },
+     {
+      "w": "drone",
+      "pos": "noun",
+      "def": "a small aircraft with no pilot, controlled by remote",
+      "ex": "The drone flew over the field to check for damage.",
+      "forms": [
+       "drones"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "corroded",
+      "pos": "adjective",
+      "def": "slowly destroyed by rust or chemicals",
+      "ex": "The corroded pipe finally burst after years of leaks.",
+      "forms": [
+       "corroded"
+      ]
+     },
+     {
+      "w": "designation",
+      "pos": "noun",
+      "def": "an official label or title given to something",
+      "ex": "The area received a designation as a protected nature zone.",
+      "forms": [
+       "designation"
+      ]
+     },
+     {
+      "w": "evade",
+      "pos": "verb",
+      "def": "to avoid being caught despite someone's efforts",
+      "ex": "The suspect managed to evade police for three days.",
+      "forms": [
+       "evaded",
+       "evading"
+      ]
+     },
+     {
+      "w": "perimeter",
+      "pos": "noun",
+      "def": "the outer edge or boundary of an area",
+      "ex": "Guards were posted around the entire perimeter of the camp.",
+      "forms": [
+       "perimeter"
+      ]
+     },
+     {
+      "w": "lure",
+      "pos": "verb",
+      "def": "to attract something or someone into a trap or a place",
+      "ex": "They used food to lure the bear away from the campsite.",
+      "forms": [
+       "lure",
+       "luring"
+      ]
+     },
+     {
+      "w": "thermal",
+      "pos": "adjective",
+      "def": "relating to heat, especially used to detect heat from a distance",
+      "ex": "The thermal camera picked up the body heat of the missing hiker.",
+      "forms": [
+       "thermal"
+      ]
+     },
+     {
+      "w": "intensify",
+      "pos": "verb",
+      "def": "to become stronger or more serious",
+      "ex": "Fighting intensified along the border overnight.",
+      "forms": [
+       "intensified",
+       "intensifying"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why was T37 put in the zoo before it escaped?",
+     "Do you think zoos in your country keep dangerous animals safely?",
+     "Should a tiger that has killed people be captured alive or put down?"
+    ],
+    "high": [
+     "What does the deployment of counter-terrorism commandos suggest about how seriously officials viewed the danger?",
+     "Have you ever been in a situation where your safety depended on decisions made by authorities rather than yourself?",
+     "Is it right for a court to order that a dangerous animal be taken alive when local people are at risk?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+     "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+     "date": "2026-12-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you have any animals at home, or did you have pets when you were growing up?",
+     "Have you ever visited a zoo? Did you enjoy it?",
+     "Are there any wild animals that live near where you grew up?"
+    ],
+    "p2": {
+     "task": "Describe a time when you found out about a wild animal in an unusual or unexpected place.",
+     "points": [
+      "What the animal was and where it was found",
+      "When you heard about this and how",
+      "Who told you or who was involved in dealing with the situation"
+     ],
+     "explain": "and explain how you felt when you heard about it and why it stayed in your memory."
+    },
+    "p3": [
+     "Why do you think some people feel sympathy for a dangerous animal rather than fear of it?",
+     "Should zoos be responsible for keeping dangerous animals that have already harmed people? Why or why not?",
+     "Who do you think should make the final decision about whether a dangerous animal is captured or killed — local communities, scientists, or the government?",
+     "Some people argue that putting a wild animal in a zoo after it has killed people is fundamentally wrong for both the animal and the public. How far do you agree, and what alternatives might exist?"
+    ]
+   }
+  },
+  {
+   "id": "nurses-rescuers-librarian-ukraine",
+   "order": 24,
+   "place": "Komyshuvakha, Ukraine",
+   "country": "Ukraine",
+   "region": "europe",
+   "lat": 48.9833,
+   "lon": 36.4167,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "9 Dec",
+   "title": {
+    "low": "Dozens of ordinary people killed in a bomb attack on an underground shelter in Ukraine",
+    "high": "Russia bombs underground school shelter in Ukraine, killing at least 72 civilians"
+   },
+   "teaser": {
+    "low": "A village used its underground school as a safe place. Then Russia bombed it.",
+    "high": "At least 72 people died when Russian forces struck a shelter that a Ukrainian village had trusted with their lives."
+   },
+   "why": "Whether deliberately targeting civilians changes how the world should respond to this war, and whether evidence like this matters when powerful countries choose not to act.",
+   "exam": "To what extent do you think international documentation of civilian casualties in war influences the decisions of governments and military forces?",
+   "hook": {
+    "low": "Have you ever trusted that a place was completely safe?",
+    "high": "When a place that was meant to be safe turns deadly, who do you think should be held responsible?"
+   },
+   "text": {
+    "a2": "In the Ukrainian village of Komyshuvakha, people used an underground school as a shelter during air raids. They thought it was very safe because it was seven metres below the ground. On 2 November, Russia dropped bombs directly on it. At least 72 people died.\n\nThe people killed were ordinary villagers. There were nurses, cleaners, a teacher, a librarian, and social workers among the dead. Some of them were there to give out bread to neighbours that morning. Russia first said its military had destroyed a military unit, but journalists found evidence that those killed were civilians.",
+    "b1": "The village of Komyshuvakha in Ukraine had an underground school, built seven metres below the surface, which people used as a shelter during Russian air raids. On 2 November, Russian forces dropped several bombs directly on the site. At least 72 people died, with four still missing. It was the deadliest attack of this kind since the bombing of a theatre in Mariupol in 2022.\n\nJournalists traced the identities of the dead. Among them were nurses, street cleaners, a 69-year-old teacher, a 76-year-old doctor, two rescuers, and social workers. Around 30 villagers had gathered that morning for a weekly bread handout. Russian sources first claimed the strike had hit a military target, then stopped commenting. The Kremlin did not respond to requests for a statement.",
+    "b2": "The village of Komyshuvakha, 15 kilometres from the front line, had turned its underground school into a combined shelter, clinic, and community space. Built seven metres below ground, it was considered the safest place in the village. On 2 November, Russian forces struck it with multiple bombs, killing at least 72 people and leaving four more missing. It was the worst such attack since Russian forces bombed a theatre in Mariupol in 2022.\n\nJournalists spent a month identifying the dead. Those killed included nurses, a 69-year-old teacher giving an online biology lesson every Monday, a 76-year-old GP who was days away from leaving the village, maintenance workers, and around 30 residents who had come for a weekly food handout. Russian military channels initially claimed the strike destroyed a drone unit, then went silent. Physical evidence and bodycam footage from the scene pointed to a mass killing of civilians. The Kremlin offered no comment.",
+    "c1": "Komyshuvakha, a small Ukrainian village 15 kilometres from the front line, had made an extraordinary effort to keep its remaining residents alive. After a missile strike destroyed the original school in 2023, local authorities excavated a seven-metre-deep site and opened a fully equipped underground facility in October 2025, with working classrooms, a medical clinic, council offices, and a police station. The investment was widely seen as a statement of intent: people planned to stay. Weeks later, intensified air strikes forced the evacuation of all children, but several hundred adults remained, and the underground complex became the centre of daily life.\n\nOn 2 November, Russian forces dropped multiple bombs directly on the site, killing at least 72 people and leaving four unaccounted for. A month of journalistic investigation identified the dead as nurses, cleaners, a 69-year-old teacher conducting remote biology classes, a 76-year-old GP who had a flat arranged for her in town that same week, maintenance workers who had spent the war repairing bomb damage, and around 30 villagers attending a routine bread handout. Russian military channels claimed a drone unit had been destroyed, then deleted or abandoned the claim. Evidence from bodycam footage and the accounts of survivors pointed clearly to civilian deaths on a large scale. The pattern of the strike — a first bomb drawing people and rescuers together, a second bomb hitting the same site — was consistent with what Ukraine has described as a deliberate double-tap tactic. The Kremlin gave no response."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "shelter",
+      "pos": "noun",
+      "def": "a place that keeps people safe from danger",
+      "ex": "The villagers ran to the shelter when the alarm sounded.",
+      "forms": [
+       "shelter"
+      ]
+     },
+     {
+      "w": "raid",
+      "pos": "noun",
+      "def": "a sudden military attack on a place",
+      "ex": "People hid underground during every air raid.",
+      "forms": [
+       "air raids",
+       "air raid"
+      ]
+     },
+     {
+      "w": "civilian",
+      "pos": "noun",
+      "def": "a person who is not in the army",
+      "ex": "Most of those killed were civilians, not soldiers.",
+      "forms": [
+       "civilians"
+      ]
+     },
+     {
+      "w": "evacuate",
+      "pos": "verb",
+      "def": "to move people away from a dangerous place",
+      "ex": "All children were evacuated from the village.",
+      "forms": [
+       "evacuated"
+      ]
+     },
+     {
+      "w": "evidence",
+      "pos": "noun",
+      "def": "facts or objects that show something is true",
+      "ex": "Journalists found evidence that those killed were ordinary people.",
+      "forms": [
+       "evidence"
+      ]
+     },
+     {
+      "w": "maintenance",
+      "pos": "noun",
+      "def": "the work of keeping buildings or machines in good condition",
+      "ex": "He worked on the council maintenance team after every attack.",
+      "forms": [
+       "maintenance"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "deliberate",
+      "pos": "adjective",
+      "def": "done on purpose, not by accident",
+      "ex": "The pattern of the strikes appeared deliberate.",
+      "forms": [
+       "deliberate",
+       "deliberately"
+      ]
+     },
+     {
+      "w": "excavate",
+      "pos": "verb",
+      "def": "to dig out a large amount of earth",
+      "ex": "Authorities excavated the site to build the shelter underground.",
+      "forms": [
+       "excavated"
+      ]
+     },
+     {
+      "w": "facility",
+      "pos": "noun",
+      "def": "a place built for a particular purpose",
+      "ex": "The underground facility had classrooms, a clinic, and offices.",
+      "forms": [
+       "facility"
+      ]
+     },
+     {
+      "w": "unaccounted for",
+      "pos": "phrase",
+      "def": "not found and not known to be safe or dead",
+      "ex": "Four people remain unaccounted for a month after the attack.",
+      "forms": [
+       "unaccounted for"
+      ]
+     },
+     {
+      "w": "tactic",
+      "pos": "noun",
+      "def": "a particular method used to achieve something",
+      "ex": "A double-tap tactic means striking the same place twice.",
+      "forms": [
+       "tactic",
+       "tactics"
+      ]
+     },
+     {
+      "w": "consistent with",
+      "pos": "phrase",
+      "def": "matching what you would expect from something",
+      "ex": "The evidence was consistent with a deliberate attack on civilians.",
+      "forms": [
+       "consistent with"
+      ]
+     },
+     {
+      "w": "intent",
+      "pos": "noun",
+      "def": "what someone plans or means to do",
+      "ex": "Staying in the village was a statement of intent.",
+      "forms": [
+       "intent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did people in Komyshuvakha think the underground school was safe?",
+     "Is there a place near you where people go in an emergency? Do people trust it?",
+     "Do you think Russia should face consequences for this attack? Why or why not?"
+    ],
+    "high": [
+     "What does the behaviour of Russian military channels — claiming a military target, then going silent — suggest about how they viewed the strike?",
+     "Have you ever lived somewhere where danger became a normal part of daily life? How does that change the way people behave?",
+     "Does documenting the names and lives of those killed serve any purpose beyond grief, or can it change something?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Have you ever done any kind of volunteer work in your community?",
+     "Is there someone in your neighbourhood — a teacher, a doctor, a local worker — who you feel does something really valuable?",
+     "Do you follow the news regularly? How do you usually get your news?"
+    ],
+    "p2": {
+     "task": "Describe a person you know of, or have read about, who helped others during a very difficult time.",
+     "points": [
+      "Who this person was and what they did",
+      "When this happened and what the difficult situation was",
+      "Who benefited from what they did"
+     ],
+     "explain": "and explain why you found this person's actions particularly impressive or moving."
+    },
+    "p3": [
+     "Why do you think people continue to go about their daily lives — teaching, helping others — even when they are living through danger?",
+     "Do you think the international community has a responsibility to respond when there is clear evidence that civilians have been deliberately targeted in a war?",
+     "Some people say that when powerful countries choose not to act on evidence of atrocities, it sends a message to others that such actions are acceptable. Do you agree?",
+     "To what extent do you think international law is effective in protecting ordinary people during armed conflict, and what would need to change for it to work better?"
+    ]
+   }
+  },
+  {
+   "id": "papua-riots-indonesia",
+   "order": 25,
+   "place": "Jakarta, Indonesia",
+   "country": "Indonesia",
+   "region": "oceania",
+   "lat": -6.2088,
+   "lon": 106.8456,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "9 Dec",
+   "title": {
+    "low": "Riots in Papua show growing anger at Indonesia's government",
+    "high": "Papua unrest signals revival of separatist feeling across Indonesia"
+   },
+   "teaser": {
+    "low": "Deadly riots have broken out in Papua, and people in other regions are also angry with Jakarta.",
+    "high": "Violence in Papua has exposed a wider mood of separatist sentiment that experts link to central government budget cuts."
+   },
+   "why": "Whether a central government has the right to cut local budgets — and what it owes regions that want independence.",
+   "exam": "To what extent should central governments allow regions with distinct identities to govern themselves?",
+   "hook": {
+    "low": "Should your region make its own decisions, or should the capital decide?",
+    "high": "When a central government cuts funding to a region, does it lose the right to expect loyalty from that region?"
+   },
+   "text": {
+    "a2": "Riots broke out last week in Papua, a region in eastern Indonesia. People were killed. Papua has long been unhappy with the government in Jakarta, and some people there want independence.\n\nExperts say the anger is growing in other parts of Indonesia too. Regions like Aceh, Maluku, and Borneo are also unhappy. One reason is that Jakarta has cut money it sends to local areas. People in these regions feel that the government does not listen to them.",
+    "b1": "Deadly riots hit Papua last week, a region in eastern Indonesia that has had tensions with the central government for many years. Some people in Papua want to be independent from Indonesia. On 1 December, students in Yogyakarta held a rally to mark the anniversary of West Papua's 1961 declaration of independence.\n\nExperts say separatist feelings are also returning in other Indonesian regions, including Aceh, Maluku, and Borneo. They link this to growing unhappiness with policies coming from Jakarta and to cuts in the budgets sent to local governments. Many people in these regions feel that the capital is not responding to their needs.",
+    "b2": "Deadly riots broke out last week in Papua, an eastern Indonesian region with a long history of tension with the central government in Jakarta. Separatist sentiment there is not new, but experts say it is growing again. On 1 December, students in Yogyakarta marched to mark the anniversary of West Papua's 1961 declaration of independence, a reminder that the independence movement still has public support.\n\nAnalysts link the renewed unrest not only to Papua but to a broader mood of discontent across several Indonesian provinces. Aceh, Maluku, and Borneo are among the regions where separatist calls are reportedly getting louder. Experts attribute this to two things: growing frustration with central government policies, and cuts to the budgets that Jakarta sends to local areas. When regions receive less money and feel their concerns are ignored, the argument for self-rule becomes easier for local leaders to make.",
+    "c1": "Deadly riots in Papua last week have drawn attention to something many Indonesian officials would prefer not to discuss: separatist sentiment is not confined to Papua, and it appears to be strengthening. On 1 December, students in Yogyakarta took to the streets to mark the anniversary of West Papua's 1961 declaration of independence — a date that carries real symbolic weight for the independence movement. The scenes were a pointed reminder that this is not a fringe cause.\n\nExperts point to two forces driving renewed discontent across multiple provinces. First, Jakarta's recent cuts to local government budgets have left regions like Aceh, Maluku, and Borneo with less money and a sharper sense that the capital is indifferent to their needs. Second, central government policy is increasingly seen as something imposed from above rather than negotiated. The combination is dangerous: when a region feels both financially squeezed and politically unheard, the case for independence stops being a historical grievance and starts feeling like a practical solution. Indonesia is a vast and diverse country held together partly by the promise that Jakarta will distribute its wealth and listen to its regions. When that promise appears to break down, the unity of the state itself comes into question."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "riot",
+      "pos": "noun",
+      "def": "violent, out-of-control public disorder",
+      "ex": "Riots broke out in several cities after the election result.",
+      "forms": [
+       "riots",
+       "riot"
+      ]
+     },
+     {
+      "w": "separatist",
+      "pos": "noun/adjective",
+      "def": "relating to a group that wants to break away and form its own country",
+      "ex": "A separatist movement in the region has been growing for decades.",
+      "forms": [
+       "separatist"
+      ]
+     },
+     {
+      "w": "independence",
+      "pos": "noun",
+      "def": "the state of governing yourself, free from another country's control",
+      "ex": "The country celebrated fifty years of independence.",
+      "forms": [
+       "independence"
+      ]
+     },
+     {
+      "w": "region",
+      "pos": "noun",
+      "def": "a large area of a country, often with its own identity",
+      "ex": "The northern region has a very different culture from the capital.",
+      "forms": [
+       "region",
+       "regions"
+      ]
+     },
+     {
+      "w": "budget",
+      "pos": "noun",
+      "def": "the amount of money a government plans to spend",
+      "ex": "The local budget was cut by twenty percent this year.",
+      "forms": [
+       "budgets",
+       "budget"
+      ]
+     },
+     {
+      "w": "discontent",
+      "pos": "noun",
+      "def": "a feeling of unhappiness with the way things are",
+      "ex": "There is growing discontent among workers who have not had a pay rise.",
+      "forms": [
+       "discontent"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "sentiment",
+      "pos": "noun",
+      "def": "a feeling or opinion widely held by a group of people",
+      "ex": "Anti-government sentiment was rising across the country.",
+      "forms": [
+       "sentiment",
+       "separatist sentiment"
+      ]
+     },
+     {
+      "w": "attribute",
+      "pos": "verb",
+      "def": "to say that something is caused by a particular thing",
+      "ex": "Experts attribute the unrest to years of broken promises.",
+      "forms": [
+       "attribute"
+      ]
+     },
+     {
+      "w": "unrest",
+      "pos": "noun",
+      "def": "a situation where people are angry and acting against authority",
+      "ex": "Social unrest spread to three more cities overnight.",
+      "forms": [
+       "unrest"
+      ]
+     },
+     {
+      "w": "confined",
+      "pos": "adjective",
+      "def": "limited to a particular place or group",
+      "ex": "The problem is not confined to one city — it is national.",
+      "forms": [
+       "confined"
+      ]
+     },
+     {
+      "w": "indifferent",
+      "pos": "adjective",
+      "def": "showing no interest or care about something",
+      "ex": "The government appeared indifferent to the suffering of people in rural areas.",
+      "forms": [
+       "indifferent"
+      ]
+     },
+     {
+      "w": "grievance",
+      "pos": "noun",
+      "def": "a real or felt sense of being treated unfairly",
+      "ex": "The workers listed their grievances in an open letter to management.",
+      "forms": [
+       "grievance"
+      ]
+     },
+     {
+      "w": "fringe",
+      "pos": "adjective",
+      "def": "on the outer edge; not shared by most people",
+      "ex": "What was once a fringe view is now mainstream.",
+      "forms": [
+       "fringe"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened in Papua last week, and why are people angry?",
+     "Are there regions in your country where people feel the government does not listen to them?",
+     "Do you think cutting local budgets is a fair way for a government to save money?"
+    ],
+    "high": [
+     "What does the article suggest is the connection between budget cuts and the return of separatist feeling?",
+     "Is there a place in your country or region where people feel their identity is not recognised by the central government?",
+     "Can a government ever fully prevent separatist movements, or does it always come down to how fairly it treats its regions?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Nikkei Asia",
+     "headline": "Papua riots highlight reemergence of separatist sentiment in Indonesia",
+     "url": "https://asia.nikkei.com/politics/papua-riots-highlight-reemergence-of-separatist-sentiment-in-indonesia",
+     "date": "2026-12-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Where did you grow up — a big city, a small town, or a rural area?",
+     "Do you feel your local area gets enough support and attention from the national government?",
+     "Have you ever taken part in a public event, march, or community meeting about a local issue?"
+    ],
+    "p2": {
+     "task": "Describe a time when you or people in your community felt that decisions were being made about your area without your input.",
+     "points": [
+      "What the decision or situation was",
+      "When this happened and how people found out about it",
+      "Who was affected and how they reacted"
+     ],
+     "explain": "and explain how that experience affected the way you think about local versus central power."
+    },
+    "p3": [
+     "Why do you think people in some regions feel more strongly attached to their local or regional identity than to their national identity?",
+     "Should central governments always have the final say over how money is shared between regions? What are the arguments for and against this?",
+     "Some people argue that if a region consistently feels ignored, independence becomes a rational rather than an emotional choice. How far do you agree?",
+     "Is it possible for a large, diverse country to hold together fairly over time, or do you think tensions between the centre and the regions are, in the end, unavoidable?"
+    ]
+   }
+  },
+  {
+   "id": "wolf-elder-nature",
+   "order": 26,
+   "place": "Bella Bella, Canada",
+   "country": "Canada",
+   "region": "northam",
+   "lat": 52.1667,
+   "lon": -128.1333,
+   "topic": "science",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "The old wolf who lived much longer than most",
+    "high": "The wolf elder raising new questions about animal ageing"
+   },
+   "teaser": {
+    "low": "A wolf on the Canadian coast lived to at least 11 years old — far longer than almost any other.",
+    "high": "A single remarkably long-lived wolf is prompting scientists to rethink what old age means for a pack."
+   },
+   "why": "Whether protecting wolves near human communities is worth the conflict it may cause — and who gets to decide.",
+   "exam": "To what extent should the cultural beliefs of indigenous communities shape national wildlife policy?",
+   "hook": {
+    "low": "Does where you grow up change how long you live?",
+    "high": "How far should a community's traditions influence the way wild animals are managed in their area?"
+   },
+   "text": {
+    "a2": "Most wolves do not live long. Many are killed by hunters or other wolves. Very few live past three years old. But one wolf in Canada, later named Guy Fieri, lived to at least 11 years. Scientists were surprised.\n\nThe wolf lived near a small village called Bella Bella. The people there do not hunt wolves. When the old wolf died, scientists studied his body. They learned that old wolves may help their group in important ways — just as older elephants and whales help their families.",
+    "b1": "Most wolves live short, dangerous lives. They can be shot, trapped, or killed by rival wolves. Very few survive past three years. So when a stiff, grey-furred wolf wandered into a village on the coast of British Columbia, scientists took notice. After the animal died and was examined, they discovered he was at least 11 years old — nearly a decade beyond what most wolves manage.\n\nThe wolf lived near Bella Bella, a village where local Indigenous people have protected wolves for generations. Scientists now believe this protection helped him live so long. The discovery has raised a bigger question: do older wolves, like older elephants and whales, hold knowledge that benefits the whole group? If so, age in a wolf pack may matter far more than anyone previously thought.",
+    "b2": "Most wolves live brutal, short lives. They are shot, trapped, or killed by rival packs, and very few outside protected areas survive past three years. When a gaunt, grey wolf stumbled into the coastal village of Bella Bella in British Columbia, researchers had no idea what they were looking at. After the animal died and was examined, scientists found he was at least 11 years old, and possibly as old as 14. They named him Guy Fieri, after a celebrity chef, because of the white tufts of fur on his head.\n\nThe wolf had lived so long partly because the local Haíɫzaqv people, following Indigenous traditions, do not hunt wolves. Scientists are now asking a larger question: do old wolves, like grandmother orcas or elder elephants, carry knowledge and experience that helps the whole group? In many species, older individuals know where to find food or water during hard times. If the same is true for wolves, then killing older animals — as happens routinely in most of British Columbia — may cost the population far more than a simple count of numbers suggests.",
+    "c1": "Wolves in North America face starvation, human hunters, and lethal competition from their own kind. Outside protected land, few survive past three years. So when a visibly aged, emaciated wolf walked into the village of Bella Bella on the coast of British Columbia, he immediately stood out. After his death — he was shot by a villager as he wandered, delirious, through the settlement — scientists examined his remains and found, through a study of his teeth, that he was at least 11 years old and possibly as old as 14. The oldest reliably recorded wild wolf in North America had lived to just under 14. This animal, named Guy Fieri, was close to that record and had spent his life on the fringes of a human community.\n\nHe had survived so long, researchers believe, because the local Haíɫzaqv people protect wolves as part of a centuries-old relationship with the land. That protection creates a question with implications well beyond one village: does longevity matter in a wolf pack? In elephants and orcas, elder individuals are known to carry crucial knowledge — where water is during a drought, how to navigate lean seasons. If wolf elders perform a similar function, then standard wildlife management, which treats population size as the only meaningful number, may be missing something important. Culling wolves indiscriminately, as is common practice across much of British Columbia, might remove experienced animals whose value to the group cannot be recovered simply by letting younger wolves breed. The researchers are careful not to overstate what one animal proves, but they argue the question deserves serious attention."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "survive",
+      "pos": "verb",
+      "def": "to stay alive when something dangerous is happening",
+      "ex": "Very few wolves survive past the age of three.",
+      "forms": [
+       "survive",
+       "survived"
+      ]
+     },
+     {
+      "w": "examine",
+      "pos": "verb",
+      "def": "to look at something carefully to find out more about it",
+      "ex": "Scientists examined the wolf's body after it died.",
+      "forms": [
+       "examined"
+      ]
+     },
+     {
+      "w": "protected",
+      "pos": "adjective",
+      "def": "kept safe from danger or harm",
+      "ex": "The wolves lived near a village where they were protected.",
+      "forms": [
+       "protected"
+      ]
+     },
+     {
+      "w": "rival",
+      "pos": "adjective",
+      "def": "competing against you",
+      "ex": "The wolf avoided being killed by rival packs.",
+      "forms": [
+       "rival"
+      ]
+     },
+     {
+      "w": "stiff",
+      "pos": "adjective",
+      "def": "moving with difficulty, as if joints are painful or tight",
+      "ex": "The old wolf walked in a stiff way.",
+      "forms": [
+       "stiff"
+      ]
+     },
+     {
+      "w": "generation",
+      "pos": "noun",
+      "def": "all the people born and living at roughly the same time",
+      "ex": "The village had lived alongside wolves for many generations.",
+      "forms": [
+       "generations"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "emaciated",
+      "pos": "adjective",
+      "def": "extremely thin because of a lack of food",
+      "ex": "The wolf was so emaciated that his bones were visible.",
+      "forms": [
+       "emaciated"
+      ]
+     },
+     {
+      "w": "culling",
+      "pos": "noun",
+      "def": "the practice of killing some animals in a group to reduce numbers",
+      "ex": "Culling older wolves may remove animals with important knowledge.",
+      "forms": [
+       "culling"
+      ]
+     },
+     {
+      "w": "longevity",
+      "pos": "noun",
+      "def": "a long duration of life",
+      "ex": "Scientists now wonder whether longevity matters for a wolf pack's survival.",
+      "forms": [
+       "longevity"
+      ]
+     },
+     {
+      "w": "indiscriminately",
+      "pos": "adverb",
+      "def": "without making any careful distinctions or choices",
+      "ex": "Wolves are hunted indiscriminately across much of the province.",
+      "forms": [
+       "indiscriminately"
+      ]
+     },
+     {
+      "w": "implications",
+      "pos": "noun",
+      "def": "the possible effects or consequences of something",
+      "ex": "The findings have implications for how we manage wildlife.",
+      "forms": [
+       "implications"
+      ]
+     },
+     {
+      "w": "necropsy",
+      "pos": "noun",
+      "def": "a medical examination of a dead animal to find out why or how it died",
+      "ex": "A necropsy revealed the wolf had been only weeks from death.",
+      "forms": [
+       "necropsy"
+      ]
+     },
+     {
+      "w": "nuisance",
+      "pos": "noun",
+      "def": "something or someone that causes problems or irritation",
+      "ex": "In most of the province, wolves are treated as a nuisance.",
+      "forms": [
+       "nuisance"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Why did scientists think the wolf in this story was unusual?",
+     "In your country, are wild animals usually protected or hunted — and do you think people's attitudes are changing?",
+     "Do you think communities near wild animals should decide how those animals are treated, or should it be a national decision?"
+    ],
+    "high": [
+     "What does the story suggest about the limits of counting animals as a way of protecting them?",
+     "Have you ever lived somewhere with a strong local tradition — around land, nature, or animals — that conflicted with official rules or modern thinking?",
+     "Should a community's long-standing relationship with an animal give them the right to override national conservation law?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "How Guy Fieri the wolf could revolutionize our understanding of animal elders",
+     "url": "https://www.theguardian.com/environment/2026/dec/07/guy-fieri-wolf-north-america-ageing-research",
+     "date": "2026-12-07"
+    }
+   ],
+   "ielts": {
+    "topic": "Nature and animals",
+    "p1": [
+     "Do you spend much time in nature — forests, mountains, the countryside? Do you enjoy it?",
+     "Have you ever seen a wild animal somewhere unexpected? How did you react?",
+     "Did you learn about wildlife or nature at school? Was it something you found interesting?"
+    ],
+    "p2": {
+     "task": "Describe an experience you had in a natural environment that you found memorable or surprising.",
+     "points": [
+      "Where you were and what you saw or experienced",
+      "When this happened and who you were with",
+      "What made it unexpected or different from what you had expected"
+     ],
+     "explain": "and explain why the experience stayed with you and whether it changed how you think about the natural world."
+    },
+    "p3": [
+     "Why do you think some communities have traditionally lived alongside large predators without trying to eliminate them?",
+     "Should local people who live near wolves or other dangerous animals have more say in how those animals are managed than national governments or scientists?",
+     "Some people argue that protecting wolves or other predators is a luxury that only wealthy, urban people can afford to support. How far do you agree?",
+     "To what extent do you think scientific discoveries about animal intelligence and social behaviour should change the way humans treat wild animals at a legal and policy level?"
+    ]
+   }
+  },
+  {
+   "id": "china-astronaut-space",
+   "order": 27,
+   "place": "Beijing, China",
+   "country": "China",
+   "region": "eastasia",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "topic": "space",
+   "mood": "light",
+   "dateText": "8 Dec",
+   "title": {
+    "low": "Pakistan sends its first astronaut into space on a Chinese rocket",
+    "high": "China's foreign astronaut mission signals a new era in space diplomacy"
+   },
+   "teaser": {
+    "low": "A Pakistani astronaut flew to China's space station for the first time.",
+    "high": "Beijing's invitation to a foreign astronaut is a calculated move to reshape who leads in space."
+   },
+   "why": "Whether space cooperation is genuine scientific partnership or mainly a tool of political influence.",
+   "exam": "To what extent should space exploration be driven by international cooperation rather than national competition?",
+   "hook": {
+    "low": "Would you trust another country to send your astronaut into space?",
+    "high": "When a nation offers a seat on its spacecraft, is that generosity or geopolitics?"
+   },
+   "text": {
+    "a2": "A Pakistani astronaut flew to China's space station in November 2026. His name was Muhammad Zeeshan Ali. He was the first person from Pakistan to go into space. He was also the first foreign astronaut to visit China's station, called Tiangong. He spent five days there doing science experiments.\n\nChina and Pakistan already worked together in space before this flight. This mission was something new and bigger. Some experts say China is using space to show other countries what it can offer them as a partner.",
+    "b1": "In November 2026, Muhammad Zeeshan Ali became the first Pakistani to travel into space. He flew aboard China's Shenzhou-24 rocket and spent five days at Tiangong, China's space station. He carried out science experiments there before returning to Earth.\n\nFor Pakistan, the mission built on an existing space partnership with China. For China, it was a chance to show the world what kind of partner it can be. Experts say Beijing wants to attract countries, especially developing nations, that do not yet have their own space programmes. By offering them a seat at the table — or on the rocket — China strengthens its influence in how space is governed internationally.",
+    "b2": "In late November 2026, Muhammad Zeeshan Ali, a former Pakistani air force pilot, became the first Pakistani in space and the first foreign astronaut to board China's Tiangong station. He spent five days in orbit conducting experiments before returning to Earth.\n\nThe mission matters beyond the science. China has been expanding its use of space as a diplomatic tool, and this flight was a significant step. By welcoming a foreign astronaut, Beijing demonstrated that it can offer developing countries something the United States and its partners have not always made easy to access: a seat on a crewed mission and time in an orbital laboratory. Experts say this positions China as a champion of nations that have historically been left out of the leading space programmes.\n\nThe timing adds weight to this. The International Space Station is due to retire around 2030, and if its commercial replacement is not ready in time, Tiangong could briefly be the only crewed station in orbit — giving China even greater leverage in deciding who gets access to space.",
+    "c1": "In late November 2026, Muhammad Zeeshan Ali became the first Pakistani in space and the first foreign astronaut to board China's Tiangong station, spending five days there as a payload specialist before returning to Earth. The flight was the product of a long-standing Pakistan-China partnership that already covered satellite launches and lunar exploration, but this was its most visible moment yet.\n\nFor Beijing, the symbolic value was substantial. Hosting a foreign astronaut signals that China has arrived as a serious space power — one capable of doing what historically only the United States and Russia have done. More pointedly, it gives China a credible pitch to developing nations whose own programmes lack the resources for crewed spaceflight. By offering access to Tiangong, Beijing can present itself as a partner of choice for the Global South and, in doing so, expand its influence over how rules for space cooperation are written.\n\nThat influence could grow. The International Space Station is set to retire around 2030, and while the United States is pursuing commercial replacements, the transition carries risk. If no successor station is ready in time, Tiangong would stand alone as the world's only crewed orbital laboratory. China also operates Tiangong without the multi-agency oversight that governs the ISS, giving Beijing sole discretion over access and partnerships. Analysts caution, however, that the diplomatic gains must be weighed against the enormous cost of running a space station — and that much will depend on how the United States responds with its own offers to the same countries."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "astronaut",
+      "pos": "noun",
+      "def": "a person who travels into space",
+      "ex": "The astronaut spent five days on the space station.",
+      "forms": [
+       "astronaut",
+       "astronauts"
+      ]
+     },
+     {
+      "w": "orbit",
+      "pos": "noun",
+      "def": "the path a spacecraft takes around the Earth",
+      "ex": "The rocket entered orbit twenty minutes after launch.",
+      "forms": [
+       "orbit",
+       "orbital"
+      ]
+     },
+     {
+      "w": "station",
+      "pos": "noun",
+      "def": "a place in space where astronauts live and work",
+      "ex": "China's space station is called Tiangong.",
+      "forms": [
+       "station"
+      ]
+     },
+     {
+      "w": "experiment",
+      "pos": "noun",
+      "def": "a test done to find out something new",
+      "ex": "She carried out an experiment on tiny plants.",
+      "forms": [
+       "experiment",
+       "experiments"
+      ]
+     },
+     {
+      "w": "partner",
+      "pos": "noun",
+      "def": "a country or organisation that works with another",
+      "ex": "The two countries became partners in a space project.",
+      "forms": [
+       "partner",
+       "partnership"
+      ]
+     },
+     {
+      "w": "launch",
+      "pos": "verb",
+      "def": "to send a rocket into space",
+      "ex": "The rocket launched on a clear morning in November.",
+      "forms": [
+       "launched",
+       "launches"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "diplomacy",
+      "pos": "noun",
+      "def": "using relationships and agreements to gain political influence",
+      "ex": "The flight was widely seen as an act of space diplomacy.",
+      "forms": [
+       "diplomacy",
+       "diplomatic"
+      ]
+     },
+     {
+      "w": "leverage",
+      "pos": "noun",
+      "def": "the power to influence decisions or negotiations",
+      "ex": "Controlling the only space station gives a country real leverage.",
+      "forms": [
+       "leverage"
+      ]
+     },
+     {
+      "w": "governance",
+      "pos": "noun",
+      "def": "the systems and rules used to manage something at a high level",
+      "ex": "The two professors disagreed about who should lead space governance.",
+      "forms": [
+       "governance"
+      ]
+     },
+     {
+      "w": "discretion",
+      "pos": "noun",
+      "def": "the freedom to decide something without outside control",
+      "ex": "Beijing has full discretion over who may board Tiangong.",
+      "forms": [
+       "discretion"
+      ]
+     },
+     {
+      "w": "sustain",
+      "pos": "verb",
+      "def": "to keep something going over a long period",
+      "ex": "Both programmes hope to sustain a human presence on the Moon.",
+      "forms": [
+       "sustained"
+      ]
+     },
+     {
+      "w": "payload specialist",
+      "pos": "noun phrase",
+      "def": "an astronaut who carries out specific scientific experiments rather than flying the craft",
+      "ex": "He flew as a payload specialist, focusing on biological research.",
+      "forms": [
+       "payload specialist"
+      ]
+     },
+     {
+      "w": "successor",
+      "pos": "noun",
+      "def": "something that comes after and replaces something else",
+      "ex": "No successor to the ISS has been confirmed yet.",
+      "forms": [
+       "successor"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where did Muhammad Zeeshan Ali travel, and how long did he stay there?",
+     "Is your country involved in any kind of space programme, even a small one?",
+     "Do you think it is important for countries like Pakistan to send people into space? Why or why not?"
+    ],
+    "high": [
+     "What does the article suggest China hopes to gain by offering other countries access to Tiangong?",
+     "Has your country ever benefited from, or been left out of, a major international scientific project?",
+     "Is it right that one country can decide alone who gets access to a space station? What problems could this cause?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "headline": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+     "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+     "date": "2026-12-08"
+    }
+   ],
+   "ielts": {
+    "topic": "Science",
+    "p1": [
+     "Were you interested in space or astronomy when you were a child?",
+     "Can you remember a moment when you looked up at the sky — the stars, the moon, a sunrise — and felt something strong?",
+     "Do you think science subjects were well taught at your school?"
+    ],
+    "p2": {
+     "task": "Describe a time when you felt proud of an achievement by someone from your country or region on the world stage.",
+     "points": [
+      "What the achievement was and who was involved",
+      "When it happened and how you found out about it",
+      "Who you shared the news with or who you remember discussing it with"
+     ],
+     "explain": "and explain why this achievement felt personally meaningful to you, even if you were not directly involved."
+    },
+    "p3": [
+     "Why do you think space exploration still captures the public imagination, even when there are so many problems to solve on Earth?",
+     "Should space programmes be run by individual countries, or would it be better for all space exploration to be managed as a global effort?",
+     "Some people argue that offering developing countries access to space missions is simply a form of political influence dressed up as generosity. Do you agree?",
+     "As private companies and rival nations compete to control resources and territory in space, do you think existing international agreements are strong enough to prevent serious conflict, or does something new need to be built?"
+    ]
+   }
+  },
+  {
+   "id": "tesla-spacex-merger",
+   "order": 28,
+   "place": "Austin, USA",
+   "country": "USA",
+   "region": "northam",
+   "lat": 30.2672,
+   "lon": -97.7431,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "7 Dec",
+   "title": {
+    "low": "Tesla and SpaceX stop merger talks",
+    "high": "Tesla-SpaceX mega-merger collapses over valuation dispute"
+   },
+   "teaser": {
+    "low": "The two biggest companies owned by Elon Musk could not agree on a deal.",
+    "high": "Talks that could have created one of the largest mergers in history ended without agreement."
+   },
+   "why": "Whether one person should lead multiple trillion-dollar companies at the same time, and what that means for shareholders and governance.",
+   "exam": "To what extent should regulators limit the power of individuals who control multiple large corporations simultaneously?",
+   "hook": {
+    "low": "Should one person be allowed to run two huge companies at the same time?",
+    "high": "When a single person controls multiple trillion-dollar companies, whose interests are really being served?"
+   },
+   "text": {
+    "a2": "Elon Musk runs two very large companies: Tesla, which makes electric cars, and SpaceX, which builds rockets and satellites. In October, both companies started talks about joining together to become one company. But on 7 December 2026, they said the talks were over. They could not agree on how much each company was worth.\n\nAfter the news, Tesla's share price fell by nearly 12%. Musk had said a merger could help both companies because they work on similar technology, like artificial intelligence and computer chips. But Tesla's committee, which was responsible for the talks, decided not to continue.",
+    "b1": "Elon Musk is the chief executive of both Tesla, the world's best-known electric car company, and SpaceX, which builds rockets and satellites. In October 2026, both companies formed special committees to study a possible merger. Such a deal would have been one of the largest in history, since each company is worth more than one trillion dollars.\n\nOn 7 December, the companies announced they could not agree on the terms, particularly on how to value each business. Tesla's share price dropped by nearly 12% after the news. One analyst noted that Musk had pushed for the merger, but Tesla's committee was able to reject it because Musk no longer has full control over Tesla's decisions. Whether talks could return in a different form remains an open question.",
+    "b2": "Elon Musk is chief executive of both Tesla, the electric carmaker, and SpaceX, the rocket and satellite company he founded in 2002. In October 2026, both firms set up special committees to explore a merger that would have combined Tesla's cars, robots and self-driving technology with SpaceX's rockets, satellites and data centres. Each company is worth more than one trillion dollars, so a deal would have ranked among the largest corporate mergers ever attempted.\n\nOn 7 December, the companies confirmed they had ended talks, saying they were \"unable to reach agreement on the terms\" — primarily on how to value each business. Tesla's share price fell by almost 12% following the announcement. Because Musk no longer holds a controlling stake in Tesla, its committee was free to reject the deal and focus on Tesla's own business. One analyst observed that Musk clearly wanted the merger, so the question of whether discussions restart in some other form is unlikely to disappear.",
+    "c1": "Elon Musk controls SpaceX outright but no longer holds a controlling stake in Tesla, and that structural difference quietly shaped the outcome of merger talks that ended on 7 December 2026. Both companies had formed independent committees in October to examine a combination that would have brought together Tesla's electric vehicles, humanoid robots and self-driving software with SpaceX's rockets, Starlink satellites, data centres and the Starshield government network. Had it succeeded, the deal would have been one of the largest in corporate history, with each company individually valued above one trillion dollars.\n\nThe committees ultimately reported they could not agree on valuation — a problem that analysts had anticipated, given the speculative, long-horizon nature of both firms' worth. Because Musk declared himself a \"conflicted party\" and stepped back from negotiations, Tesla's committee retained real authority and exercised it by walking away. Tesla shares fell nearly 12% on the news. Critics argue that the episode exposes a deeper governance problem: Musk's attention and ambitions span multiple vast enterprises simultaneously, with no structural resolution in sight. Supporters counter that his vision is precisely what drives the technology forward. Whether the idea of a merger returns, in some adjusted form, may depend less on committees and more on how long shareholders on both sides remain patient."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "merger",
+      "pos": "noun",
+      "def": "when two companies join together to become one",
+      "ex": "The two banks agreed to a merger and became one large bank.",
+      "forms": [
+       "merger"
+      ]
+     },
+     {
+      "w": "committee",
+      "pos": "noun",
+      "def": "a small group chosen to study or decide something",
+      "ex": "The school formed a committee to look at the new rules.",
+      "forms": [
+       "committee",
+       "committees"
+      ]
+     },
+     {
+      "w": "share price",
+      "pos": "noun",
+      "def": "the amount of money one part of a company costs to buy",
+      "ex": "The share price fell after the bad news.",
+      "forms": [
+       "share price"
+      ]
+     },
+     {
+      "w": "agreement",
+      "pos": "noun",
+      "def": "a decision that two or more people or groups both accept",
+      "ex": "The two sides finally reached an agreement.",
+      "forms": [
+       "agreement"
+      ]
+     },
+     {
+      "w": "satellite",
+      "pos": "noun",
+      "def": "a machine sent into space that sends signals back to Earth",
+      "ex": "The satellite sends television signals to millions of homes.",
+      "forms": [
+       "satellites"
+      ]
+     },
+     {
+      "w": "value",
+      "pos": "noun/verb",
+      "def": "how much something is worth in money",
+      "ex": "It is hard to put a value on a company this large.",
+      "forms": [
+       "value",
+       "valued"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "valuation",
+      "pos": "noun",
+      "def": "a judgment of how much something is worth financially",
+      "ex": "The two sides disagreed sharply on the valuation of the firm.",
+      "forms": [
+       "valuation"
+      ]
+     },
+     {
+      "w": "controlling stake",
+      "pos": "noun phrase",
+      "def": "owning enough shares to make the main decisions in a company",
+      "ex": "She sold part of her controlling stake and lost her power to decide.",
+      "forms": [
+       "controlling stake"
+      ]
+     },
+     {
+      "w": "governance",
+      "pos": "noun",
+      "def": "the systems and rules by which a company or organisation is run",
+      "ex": "Poor governance at the firm led to serious mistakes.",
+      "forms": [
+       "governance"
+      ]
+     },
+     {
+      "w": "speculative",
+      "pos": "adjective",
+      "def": "based on hope or future possibility rather than proven facts",
+      "ex": "The investment was highly speculative, with no guarantee of a return.",
+      "forms": [
+       "speculative"
+      ]
+     },
+     {
+      "w": "enterprise",
+      "pos": "noun",
+      "def": "a large and ambitious business or project",
+      "ex": "Running three enterprises at once put enormous pressure on the team.",
+      "forms": [
+       "enterprises"
+      ]
+     },
+     {
+      "w": "structural",
+      "pos": "adjective",
+      "def": "relating to the way something is organised at its most basic level",
+      "ex": "The problem was structural and could not be fixed with a simple rule.",
+      "forms": [
+       "structural"
+      ]
+     },
+     {
+      "w": "resolution",
+      "pos": "noun",
+      "def": "a final solution or decision that ends a problem",
+      "ex": "The dispute ended without any clear resolution.",
+      "forms": [
+       "resolution"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What was the main reason the merger talks ended?",
+     "Have two large companies in your country ever tried to merge? What happened?",
+     "Do you think it is a good idea for one person to run two very large companies at the same time?"
+    ],
+    "high": [
+     "What does the fact that Tesla's committee could reject the deal tell us about Musk's actual control over Tesla?",
+     "Has a major corporate deal in your country ever collapsed at the last moment? What was the public reaction?",
+     "Should governments have the power to block mergers involving companies this large and influential?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07"
+    },
+    {
+     "outlet": "The Hindu",
+     "headline": "SpaceX, Tesla ‘terminated discussions’ on merger",
+     "url": "https://www.thehindu.com/news/international/spacex-tesla-terminated-discussions-on-merger/article71787106.ece",
+     "date": "2026-12-09"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Have you ever had to make a big financial decision — buying something expensive, changing jobs for more money, or saving up for something important?",
+     "Do you follow business or financial news, or do you generally find it uninteresting?",
+     "Is there a company or brand that you particularly trust or admire? Why?"
+    ],
+    "p2": {
+     "task": "Describe a time when a plan or deal you were involved in, or knew about, fell apart before it was completed.",
+     "points": [
+      "What the plan or deal was and what it was meant to achieve",
+      "When this happened and what caused it to break down",
+      "Who was involved and how they reacted when it collapsed"
+     ],
+     "explain": "and explain what you think could have been done differently to give it a better chance of succeeding."
+    },
+    "p3": [
+     "Why do you think investors and ordinary people pay so much attention to the decisions of a small number of very powerful business leaders?",
+     "Should there be limits on how many major companies a single person is allowed to lead at the same time? What are the arguments on both sides?",
+     "Some people argue that when one individual controls multiple enormous companies, it becomes a threat to fair competition and to democracy itself. How far do you agree?",
+     "To what extent do you think shareholder power is a reliable check on the behaviour of company leaders, and what other mechanisms might be needed to hold them accountable?"
+    ]
+   }
+  },
+  {
+   "id": "louise-minchin-frostbite",
+   "order": 29,
+   "place": "London, United Kingdom",
+   "country": "United Kingdom",
+   "region": "europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "topic": "health",
+   "mood": "light",
+   "dateText": "9 Dec",
+   "title": {
+    "low": "TV presenter loses parts of four toes after Arctic bike race",
+    "high": "Former BBC host loses toe tissue after Arctic cycling challenge goes wrong"
+   },
+   "teaser": {
+    "low": "Louise Minchin cycled in -40C temperatures and got serious frostbite.",
+    "high": "A charity Arctic cycle left a former BBC presenter facing amputation and months of recovery."
+   },
+   "why": "Whether pushing the body to dangerous extremes for charity is admirable or reckless.",
+   "exam": "To what extent should individuals be free to take extreme physical risks in the name of charity or personal challenge?",
+   "hook": {
+    "low": "Have you ever pushed yourself too far doing something physical?",
+    "high": "Where should the line be between admirable determination and dangerous self-punishment?"
+   },
+   "text": {
+    "a2": "Louise Minchin is a former TV presenter. In March 2026, she tried to cycle 300 miles in three days in the Arctic in Canada. The temperatures were as low as -40C. After 14 hours of cycling, she stopped 30km before the finish. She was raising money for a charity.\n\nAfter the race, her hands and feet stayed cold and did not warm up. Doctors found she had frostbite in all her fingers and toes. Six weeks later, she had to have the tops of four toes removed. She said she could not do simple things like shower or make tea for weeks.",
+    "b1": "Louise Minchin, a former BBC Breakfast presenter, took part in a charity bike race across the Canadian Arctic in March 2026. The race covered 300 miles in three days, with temperatures dropping as low as -40C. After 14 hours of cycling, Minchin stopped 30km before the finish line. She was raising money for the Duke of Edinburgh Award.\n\nWhen her support team picked her up, her hands and feet were not warming up. She removed her glove and saw that her skin had turned a \"deathly grey.\" Doctors confirmed she had severe frostbite in all her fingers and toes. Despite treatment in hospitals in both Canada and the UK, the tops of four toes had to be amputated six weeks later. She said the experience changed how she thinks about taking on extreme challenges.",
+    "b2": "Louise Minchin, who presented BBC Breakfast for nearly 20 years before leaving in 2021, took part in a charity Arctic bike race in Canada in March 2026. The challenge involved cycling 300 miles in three days along the Dempster Highway in temperatures as low as -40C. Minchin and her friend, ultramarathon record-holder Mimi Anderson, prepared carefully, training indoors and outdoors in cold conditions before the event.\n\nAfter 14 hours of cycling, Minchin pulled out 30km from the finish line. She had no idea how serious her injury was until she noticed her hands and feet were not warming up. She removed her glove and saw that her skin was a \"deathly grey.\" Despite treatment in hospitals in both Canada and the UK, nothing could be done to save the tissue, and the tops of four toes were amputated six weeks later. For weeks she could not shower, do up buttons or walk the dog. She said the experience had made her question why she takes on extreme challenges and whether she needs to push herself into genuinely dangerous situations.",
+    "c1": "Louise Minchin, who spent nearly two decades as a BBC Breakfast presenter, has spoken publicly about losing parts of four toes to frostbite following a charity Arctic bike race in Canada in March 2026. She and ultramarathon record-holder Mimi Anderson had prepared carefully for the event — an attempt to cycle 300 miles in three days along the Dempster Highway in Canada's Northwest Territories, in temperatures that fell as low as -40C. Despite having the right equipment and clothing, Minchin was dangerously cold after 14 hours of cycling and pulled out 30km short of the finish line, still unaware of the full extent of her injury.\n\nIt was only when her hands and feet refused to warm up that she suspected something was seriously wrong. Removing her glove, she found her skin had turned a \"deathly grey.\" Hospitals in both Canada and the UK treated her, but could not save the tissue in four toes, which were partially amputated six weeks later. The recovery was slow and non-linear: for weeks she could not perform basic tasks, and a summer she had hoped to spend swimming was largely lost. Minchin has since written that the experience has made her reconsider the impulse behind extreme physical challenges — asking herself whether she was pushing her limits out of genuine purpose, or subjecting herself to unnecessary harm. \"I don't need to push myself, punish myself or do something that is inherently dangerous,\" she wrote."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "frostbite",
+      "pos": "noun",
+      "def": "damage to skin and flesh caused by extreme cold",
+      "ex": "She got frostbite because she was outside in -40C temperatures for too long.",
+      "forms": [
+       "frostbite"
+      ]
+     },
+     {
+      "w": "amputate",
+      "pos": "verb",
+      "def": "to cut off a part of the body for medical reasons",
+      "ex": "The doctor had to amputate part of his finger after the accident.",
+      "forms": [
+       "amputated"
+      ]
+     },
+     {
+      "w": "charity",
+      "pos": "noun",
+      "def": "an organisation that raises money to help people",
+      "ex": "She cycled 300 miles to raise money for a charity.",
+      "forms": [
+       "charity"
+      ]
+     },
+     {
+      "w": "temperature",
+      "pos": "noun",
+      "def": "how hot or cold something is, measured in degrees",
+      "ex": "The temperature dropped to -40C during the race.",
+      "forms": [
+       "temperatures"
+      ]
+     },
+     {
+      "w": "severe",
+      "pos": "adjective",
+      "def": "very serious or extreme",
+      "ex": "She had a severe injury that needed hospital treatment.",
+      "forms": [
+       "severe"
+      ]
+     },
+     {
+      "w": "recover",
+      "pos": "verb",
+      "def": "to get better after an illness or injury",
+      "ex": "It took her many weeks to recover and walk normally again.",
+      "forms": [
+       "recovery"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "tissue",
+      "pos": "noun",
+      "def": "the material that makes up parts of the body, such as skin and muscle",
+      "ex": "The cold killed the tissue in her toes, so it had to be removed.",
+      "forms": [
+       "tissue"
+      ]
+     },
+     {
+      "w": "amputation",
+      "pos": "noun",
+      "def": "the surgical removal of a limb or part of a limb",
+      "ex": "The amputation was performed six weeks after the race.",
+      "forms": [
+       "amputation",
+       "amputated"
+      ]
+     },
+     {
+      "w": "non-linear",
+      "pos": "adjective",
+      "def": "not following a simple, steady path forward",
+      "ex": "Recovery from serious injury is often non-linear — you improve, then get worse again.",
+      "forms": [
+       "non-linear"
+      ]
+     },
+     {
+      "w": "wilderness",
+      "pos": "noun",
+      "def": "a large area of land that is wild and has no towns or roads",
+      "ex": "They cycled through Canada's Arctic wilderness, far from any help.",
+      "forms": [
+       "wilderness"
+      ]
+     },
+     {
+      "w": "impulse",
+      "pos": "noun",
+      "def": "a sudden strong feeling that makes you want to do something",
+      "ex": "She questioned the impulse that drove her to take on such dangerous challenges.",
+      "forms": [
+       "impulse"
+      ]
+     },
+     {
+      "w": "inherently",
+      "pos": "adverb",
+      "def": "in a way that is a basic or permanent part of something",
+      "ex": "Some extreme sports are inherently dangerous, no matter how well you prepare.",
+      "forms": [
+       "inherently"
+      ]
+     },
+     {
+      "w": "ordeal",
+      "pos": "noun",
+      "def": "a very difficult and painful experience",
+      "ex": "She described the race and its aftermath as a terrible ordeal.",
+      "forms": [
+       "ordeal"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What happened to Louise Minchin's toes after the race?",
+     "Do people in your country take part in extreme sports or charity challenges? Can you give an example?",
+     "Do you think it was a good idea for her to do this race? Why or why not?"
+    ],
+    "high": [
+     "Minchin says she and her friend prepared \"meticulously\" before the race. Why, then, do you think the injury still happened?",
+     "Have you ever done something that turned out to be more dangerous than you expected? What did you learn from it?",
+     "Minchin says she realised she did not need to \"push or punish\" herself. Do you think extreme physical challenges are more about courage or something else — ego, perhaps, or a need for approval?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "headline": "Louise Minchin had toes amputated after suffering frostbite in Arctic",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/louise-minchin-toes-amputated-frostbite-arctic-charity-bike-race",
+     "date": "2026-12-09"
+    },
+    {
+     "outlet": "BBC News",
+     "headline": "Louise Minchin says she had toe amputations after Arctic challenge",
+     "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-08"
+    }
+   ]
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",

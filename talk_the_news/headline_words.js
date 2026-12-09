@@ -1,5 +1,12 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "hunt": {means: "a large organised search for a person or animal", ex: "HUNT FOR ESCAPED LION ENTERS SECOND WEEK"},
+  "tracing": {means: "searching for and finding out about", ex: "Journalists tracing the victims of the blast"},
+  "dig": {means: "to make a hole in the ground", ex: "ENGINEERS DIG NEW BORDER DEFENCES IN BALTIC"},
+  "reemergence": {means: "coming back after a time away", ex: "\"Reemergence of far-right politics alarms EU leaders\""},
+  "restive": {means: "uneasy and difficult to control, often used of a region or crowd", ex: "\"Restive province rejects new tax law\""},
+  "mega-": {means: "used before a noun to mean very large or very important", ex: "Tech giants agree mega-merger deal"},
+  "tie-up": {means: "an agreement to work together or join together", ex: "Airline tie-up could cut hundreds of jobs"},
   "swaps": {means: "exchanges one thing for another", ex: "\"MP swaps parties after leadership row\""},
   "firewall": {means: "a policy that stops two sides from working together", ex: "AfD WIN SHATTERS GERMANY'S POLITICAL FIREWALL"},
   "drafts": {means: "prepares an official document that is not yet final", ex: "Pentagon drafts order to cut overseas deployments"},
