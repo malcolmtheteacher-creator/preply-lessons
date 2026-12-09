@@ -1,5 +1,18 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "swaps": {means: "exchanges one thing for another", ex: "\"MP swaps parties after leadership row\""},
+  "firewall": {means: "a policy that stops two sides from working together", ex: "AfD WIN SHATTERS GERMANY'S POLITICAL FIREWALL"},
+  "drafts": {means: "prepares an official document that is not yet final", ex: "Pentagon drafts order to cut overseas deployments"},
+  "shuts down": {means: "stops operating because of a lack of money or agreement", ex: "Government shuts down after Congress fails to agree"},
+  "bids": {means: "tries to achieve something, often in competition", ex: "Opposition leader bids to form new government"},
+  "absent": {means: "not present, missing from an expected list", ex: "133 nations sign war rules pact \u2014 US absent"},
+  "stun": {means: "to shock or surprise completely", ex: "Brazil stun Germany with late winner"},
+  "seesaw": {means: "something that goes up and down in turns; used here to mean each partner takes turns being on top", ex: "\"Seesaw careers: how couples are trading turns at the top\""},
+  "blankets": {means: "covers a place completely", ex: "Snow Blankets Capital as Temperatures Fall"},
+  "grips": {means: "takes hold of a place, usually meaning bad weather or trouble", ex: "Cold Snap Grips Southern Europe"},
+  "brings home": {means: "returns something to its country of origin", ex: "Zimbabwe Brings Home Colonial-Era Remains From British Museums"},
+  "nullifies": {means: "cancels something officially and makes it have no legal force", ex: "Court Nullifies Fuel Price Deal After Public Outcry"},
+  "strikes down": {means: "officially rules that a law or agreement is no longer valid", ex: "Judges Strike Down New Border Policy"},
   "fired": {means: "dismissed from a job", ex: "Teachers fired after school protest over pay cuts"},
   "hit": {means: "attacked or badly affected", ex: "HOSPITAL HIT BY SECOND CYBER-ATTACK IN A MONTH"},
   "threatens": {means: "says clearly that something bad will happen", ex: "US threatens aid cut if deal fails"},
