@@ -16254,6 +16254,50 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "writing_academic_english_ch5_process_essays",
+   "title": "Process Essays: Writing in Time Order",
+   "level": "",
+   "words": [
+    "chronological",
+    "process",
+    "procedure",
+    "stage",
+    "meanwhile",
+    "gradually",
+    "eventually"
+   ]
+  },
+  {
+   "id": "writing_academic_english_ch6_cause_and_effect_essays",
+   "title": "Cause and Effect Essays",
+   "level": "",
+   "words": [
+    "cause",
+    "effect",
+    "consequence",
+    "consequently",
+    "due to",
+    "result in",
+    "affect",
+    "chain reaction"
+   ]
+  },
+  {
+   "id": "writing_academic_english_ch7_comparison_and_contrast_essays",
+   "title": "Comparison and Contrast Essays",
+   "level": "",
+   "words": [
+    "compare",
+    "contrast",
+    "similarity",
+    "whereas",
+    "unlike",
+    "likewise",
+    "despite",
+    "on the other hand"
+   ]
+  },
+  {
    "id": "acad_b1_25_understanding_feedback",
    "title": "Understanding Teacher Feedback",
    "level": "B1",
@@ -70358,6 +70402,7 @@ window.WORDBANK={
    "ex": "Stressing 'black' shows a contrast with white coffee.",
    "lessons": [
     "ielts_speaking_pronunciation",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
     "bc_memorable_language_c1",
     "su_a2_78_choosing_a_restaurant",
     "short_history_vincent_van_gogh_a2b1",
@@ -70503,6 +70548,7 @@ window.WORDBANK={
    "lessons": [
     "ielts_task_1_lesson_3_bar_pie",
     "ts_noise_b2",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
     "su_a2_82_religious_art_and_history",
     "cambridge_cae_lesson3_open_cloze",
     "lv_alevel_01_two_texts_one_essay",
@@ -80281,6 +80327,7 @@ window.WORDBANK={
    "ex": "If you lose your card, the procedure is to call the bank straight away.",
    "lessons": [
     "psy_04_can_you_trust_memory_b2c1",
+    "writing_academic_english_ch5_process_essays",
     "rp_37_at_the_consulate",
     "acad_c2_13_methodology",
     "bc_business_rules_innovation_c1",
@@ -87718,9 +87765,10 @@ window.WORDBANK={
    "w": "chain reaction",
    "pos": "n",
    "def": "a series of events in which each one causes the next, growing very fast; in physics, splitting atoms that go on to split still more atoms.",
-   "ex": "",
+   "ex": "One late train started a chain reaction of delays.",
    "lessons": [
-    "short_history_the_manhattan_project"
+    "short_history_the_manhattan_project",
+    "writing_academic_english_ch6_cause_and_effect_essays"
    ]
   },
   "armaments": {
@@ -88844,10 +88892,11 @@ window.WORDBANK={
    "w": "cause",
    "pos": "n",
    "def": "an aim or principle that people work hard for and strongly believe in.",
-   "ex": "Nobody knows the cause of the fire yet.",
+   "ex": "Speeding is the main cause of road accidents.",
    "lessons": [
     "short_history_the_suffragettes",
     "thinker_b2_22_spinoza",
+    "writing_academic_english_ch6_cause_and_effect_essays",
     "b1_50_volunteering",
     "bc_charity_b2c1",
     "ielts_lesson_9_problem_solution",
@@ -98784,6 +98833,7 @@ window.WORDBANK={
     "thinker_b2_27_kant",
     "thinker_b2_33_james",
     "tib_riskmatrix_b2",
+    "writing_academic_english_ch6_cause_and_effect_essays",
     "gr_b2_chain_reaction",
     "su_a2_78_choosing_a_restaurant",
     "b1_12_life_coaching",
@@ -100512,10 +100562,11 @@ window.WORDBANK={
    "w": "stage",
    "pos": "n",
    "def": "one period in a process that has several parts.",
-   "ex": "",
+   "ex": "At this stage, the beans are still green.",
    "lessons": [
     "tib_tuckman_b2",
     "ts_erikson_b2",
+    "writing_academic_english_ch5_process_essays",
     "rp_23_buying_tickets_for_a_show_a2b1",
     "ielts_route"
    ]
@@ -101650,20 +101701,22 @@ window.WORDBANK={
   },
   "unlike": {
    "w": "unlike",
-   "pos": "",
+   "pos": "prep",
    "def": "it goes before a noun (bias) and compares it with the subject after the comma.",
-   "ex": "",
+   "ex": "Unlike his sister, he hates travelling.",
    "lessons": [
-    "ts_noise_b2"
+    "ts_noise_b2",
+    "writing_academic_english_ch7_comparison_and_contrast_essays"
    ]
   },
   "on the other hand": {
    "w": "on the other hand",
-   "pos": "",
+   "pos": "phrase",
    "def": "after a semicolon (or a full stop) you need a linking adverb, then a comma.",
-   "ex": "",
+   "ex": "The flat is small. On the other hand, it is very cheap.",
    "lessons": [
     "ts_noise_b2",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
     "ct_b1_23_structuring_arguments"
    ]
   },
@@ -105953,6 +106006,165 @@ window.WORDBANK={
     "bc_follow_the_rules_c1"
    ]
   },
+  "chronological": {
+   "w": "chronological",
+   "pos": "adj",
+   "def": "arranged in the order in which things happened in time",
+   "ex": "The photos are in chronological order, from 1990 to today.",
+   "lessons": [
+    "writing_academic_english_ch5_process_essays",
+    "st_pro_02_your_origin_story",
+    "lesson-22-dates-historical",
+    "bc_lit_review_architecture_phd"
+   ]
+  },
+  "process": {
+   "w": "process",
+   "pos": "n",
+   "def": "a set of steps that lead to a result",
+   "ex": "Applying for a visa is a slow process.",
+   "lessons": [
+    "writing_academic_english_ch5_process_essays",
+    "c1_pro_04_active_listening",
+    "lesson_25_b1_review_fluency",
+    "sp_a2_19_explaining_processes",
+    "sp_prep_a2_19"
+   ]
+  },
+  "meanwhile": {
+   "w": "meanwhile",
+   "pos": "adv",
+   "def": "at the same time as something else is happening",
+   "ex": "Boil the pasta. Meanwhile, chop the garlic.",
+   "lessons": [
+    "writing_academic_english_ch5_process_essays"
+   ]
+  },
+  "gradually": {
+   "w": "gradually",
+   "pos": "adv",
+   "def": "slowly, a little at a time",
+   "ex": "The sky gradually turned from blue to orange.",
+   "lessons": [
+    "writing_academic_english_ch5_process_essays",
+    "cambridge_cae_exam_simulation",
+    "ielts_task_1_complete_interactive"
+   ]
+  },
+  "eventually": {
+   "w": "eventually",
+   "pos": "adv",
+   "def": "in the end, after a long time",
+   "ex": "We waited for hours, but eventually the train arrived.",
+   "lessons": [
+    "writing_academic_english_ch5_process_essays",
+    "su_a2_27_creating_a_story",
+    "epicurean_29_legacy_tensions",
+    "a1p_47_discussing_future_plans",
+    "qf_falsefriend_polish_ewentualnie",
+    "qf_vocab_eventually_finally",
+    "sp_a2_04_telling_stories"
+   ]
+  },
+  "effect": {
+   "w": "effect",
+   "pos": "n",
+   "def": "a change or result that something produces",
+   "ex": "The new law had an immediate effect on prices.",
+   "lessons": [
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "ielts_lesson_9_problem_solution",
+    "sp_prep_a2_11"
+   ]
+  },
+  "consequently": {
+   "w": "consequently",
+   "pos": "adv",
+   "def": "because of what has just been said; so",
+   "ex": "The bridge was closed; consequently, we drove round.",
+   "lessons": [
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "sp_prep_b1_34",
+    "acad_b1_27_cause_and_effect"
+   ]
+  },
+  "due to": {
+   "w": "due to",
+   "pos": "prep",
+   "def": "because of; caused by",
+   "ex": "The flight was delayed due to fog.",
+   "lessons": [
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "su_a2_05_comparing_cultures",
+    "acad_b1_27_cause_and_effect"
+   ]
+  },
+  "result in": {
+   "w": "result in",
+   "pos": "v",
+   "def": "to make something happen as an outcome",
+   "ex": "The new rules resulted in fewer accidents.",
+   "lessons": [
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "acad_b1_27_cause_and_effect"
+   ]
+  },
+  "affect": {
+   "w": "affect",
+   "pos": "v",
+   "def": "to change or have an influence on something",
+   "ex": "The weather can affect your mood.",
+   "lessons": [
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "gr_warmup_a2_hot_takes_weather",
+    "first_impressions_small_talk"
+   ]
+  },
+  "compare": {
+   "w": "compare",
+   "pos": "v",
+   "def": "to show how two things are alike",
+   "ex": "The essay compares two job offers and finds that the holidays are the same.",
+   "lessons": [
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "a1p_15_review_past_future",
+    "a1p_22_bigger_better",
+    "sp_a2_07_comparing_things",
+    "grammar_a1_11_comparatives_superlatives"
+   ]
+  },
+  "similarity": {
+   "w": "similarity",
+   "pos": "n",
+   "def": "a way in which two things are the same",
+   "ex": "There is a strong similarity between the two paintings.",
+   "lessons": [
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "lv_alevel_06_the_two_essays",
+    "rs_y9_sum2_18_06",
+    "acad_b1_12_comparing_contrasting"
+   ]
+  },
+  "likewise": {
+   "w": "likewise",
+   "pos": "adv",
+   "def": "in the same way; also",
+   "ex": "Doctors must protect patients' secrets; likewise, lawyers must protect clients'.",
+   "lessons": [
+    "writing_academic_english_ch7_comparison_and_contrast_essays"
+   ]
+  },
+  "despite": {
+   "w": "despite",
+   "pos": "prep",
+   "def": "without being stopped by something; even with",
+   "ex": "Despite the rain, the match went ahead.",
+   "lessons": [
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "su_a2_69_acts_of_bravery",
+    "cambridge_cae_lesson3_open_cloze"
+   ]
+  },
   "constructive criticism": {
    "w": "constructive criticism",
    "pos": "n",
@@ -108352,16 +108564,6 @@ window.WORDBANK={
    "ex": "The noise from the street is very annoying.",
    "lessons": [
     "gr_warmup_a2_hot_takes_weather"
-   ]
-  },
-  "affect": {
-   "w": "affect",
-   "pos": "v",
-   "def": "to change or have an effect on something",
-   "ex": "Bad weather can affect your plans.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_weather",
-    "first_impressions_small_talk"
    ]
   },
   "salvation": {
@@ -119420,16 +119622,6 @@ window.WORDBANK={
     "b1_07_discussing_art"
    ]
   },
-  "despite": {
-   "w": "despite",
-   "pos": "prep",
-   "def": "without being stopped by something",
-   "ex": "She went to work despite feeling ill.",
-   "lessons": [
-    "su_a2_69_acts_of_bravery",
-    "cambridge_cae_lesson3_open_cloze"
-   ]
-  },
   "trendy": {
    "w": "trendy",
    "pos": "adj",
@@ -123368,17 +123560,6 @@ window.WORDBANK={
     "st_pro_02_your_origin_story"
    ]
   },
-  "chronological": {
-   "w": "chronological",
-   "pos": "adj",
-   "def": "arranged in the order that events happened",
-   "ex": "List your jobs in chronological order.",
-   "lessons": [
-    "st_pro_02_your_origin_story",
-    "lesson-22-dates-historical",
-    "bc_lit_review_architecture_phd"
-   ]
-  },
   "credentials": {
    "w": "credentials",
    "pos": "n",
@@ -123599,16 +123780,6 @@ window.WORDBANK={
    "ex": "My town is not as cold as the mountains.",
    "lessons": [
     "su_a2_05_comparing_cultures"
-   ]
-  },
-  "due to": {
-   "w": "due to",
-   "pos": "prep",
-   "def": "because of something, or caused by something",
-   "ex": "The train was late due to bad weather.",
-   "lessons": [
-    "su_a2_05_comparing_cultures",
-    "acad_b1_27_cause_and_effect"
    ]
   },
   "active listening": {
@@ -124511,20 +124682,6 @@ window.WORDBANK={
     "short_history_rasputin_a2b1",
     "lesson_32_inversion",
     "ielts_task1_gauntlet_b2"
-   ]
-  },
-  "eventually": {
-   "w": "eventually",
-   "pos": "adv",
-   "def": "in the end, after a long time",
-   "ex": "We eventually found the hotel after an hour.",
-   "lessons": [
-    "su_a2_27_creating_a_story",
-    "epicurean_29_legacy_tensions",
-    "a1p_47_discussing_future_plans",
-    "qf_falsefriend_polish_ewentualnie",
-    "qf_vocab_eventually_finally",
-    "sp_a2_04_telling_stories"
    ]
   },
   "stick in your mind": {
@@ -126970,18 +127127,6 @@ window.WORDBANK={
     "first_lesson_assessment",
     "rs_y9_sum1_17_02",
     "qf_collocation_sensible_sensitive"
-   ]
-  },
-  "process": {
-   "w": "process",
-   "pos": "v",
-   "def": "to deal with information and understand it",
-   "ex": "I need time to process all this news.",
-   "lessons": [
-    "c1_pro_04_active_listening",
-    "lesson_25_b1_review_fluency",
-    "sp_a2_19_explaining_processes",
-    "sp_prep_a2_19"
    ]
   },
   "aggressive": {
@@ -148737,18 +148882,6 @@ window.WORDBANK={
     "qf_pronunciation_schwa"
    ]
   },
-  "compare": {
-   "w": "compare",
-   "pos": "v",
-   "def": "to look at two things to see how they are different",
-   "ex": "Compare the two sentences and find the change.",
-   "lessons": [
-    "a1p_15_review_past_future",
-    "a1p_22_bigger_better",
-    "sp_a2_07_comparing_things",
-    "grammar_a1_11_comparatives_superlatives"
-   ]
-  },
   "difference": {
    "w": "difference",
    "pos": "n",
@@ -149922,16 +150055,6 @@ window.WORDBANK={
    "lessons": [
     "cae_exam_overview",
     "sp_b1_36_signposting"
-   ]
-  },
-  "gradually": {
-   "w": "gradually",
-   "pos": "adv",
-   "def": "slowly over a period of time",
-   "ex": "The weather gradually got warmer during the week.",
-   "lessons": [
-    "cambridge_cae_exam_simulation",
-    "ielts_task_1_complete_interactive"
    ]
   },
   "exceptional": {
@@ -153108,16 +153231,6 @@ window.WORDBANK={
     "sp_prep_b1_27"
    ]
   },
-  "effect": {
-   "w": "effect",
-   "pos": "n",
-   "def": "a change that happens because of something else",
-   "ex": "The new law had a positive effect on air quality.",
-   "lessons": [
-    "ielts_lesson_9_problem_solution",
-    "sp_prep_a2_11"
-   ]
-  },
   "non-specialist": {
    "w": "non-specialist",
    "pos": "adj",
@@ -153802,17 +153915,6 @@ window.WORDBANK={
    "ex": "The graphology of the poster draws the eye to the price.",
    "lessons": [
     "lv_alevel_06_the_two_essays"
-   ]
-  },
-  "similarity": {
-   "w": "similarity",
-   "pos": "n",
-   "def": "a way in which two things are alike",
-   "ex": "There is a strong similarity between the two songs.",
-   "lessons": [
-    "lv_alevel_06_the_two_essays",
-    "rs_y9_sum2_18_06",
-    "acad_b1_12_comparing_contrasting"
    ]
   },
   "arm yourself": {
@@ -156930,16 +157032,6 @@ window.WORDBANK={
     "sp_prep_b1_33"
    ]
   },
-  "consequently": {
-   "w": "consequently",
-   "pos": "adv",
-   "def": "as a result of something just mentioned",
-   "ex": "The road was closed; consequently, we were late.",
-   "lessons": [
-    "sp_prep_b1_34",
-    "acad_b1_27_cause_and_effect"
-   ]
-  },
   "have the floor": {
    "w": "have the floor",
    "pos": "phr",
@@ -159371,15 +159463,6 @@ window.WORDBANK={
    "ex": "He enjoys outdoor sports such as hiking and cycling.",
    "lessons": [
     "acad_b1_24_giving_examples"
-   ]
-  },
-  "result in": {
-   "w": "result in",
-   "pos": "phr v",
-   "def": "to cause a particular outcome",
-   "ex": "The new road resulted in less traffic in town.",
-   "lessons": [
-    "acad_b1_27_cause_and_effect"
    ]
   },
   "subheading": {
