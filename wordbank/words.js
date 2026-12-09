@@ -4256,6 +4256,24 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "lady_chatterley_bookclub",
+   "title": "Lady Chatterley's Lover by D. H. Lawrence",
+   "level": "",
+   "words": [
+    "estate",
+    "gamekeeper",
+    "paralysed",
+    "heir",
+    "affair",
+    "class",
+    "tenderness",
+    "obscene",
+    "ban",
+    "censorship",
+    "verdict"
+   ]
+  },
+  {
    "id": "lw_carlill_c1",
    "title": "The Advert That Became a Promise: Carlill v Carbolic Smoke Ball",
    "level": "",
@@ -52060,11 +52078,12 @@ window.WORDBANK={
   },
   "class": {
    "w": "class",
-   "pos": "n",
+   "pos": "noun",
    "def": "a group who learn together",
-   "ex": "In many countries, the middle class has grown in the last fifty years.",
+   "ex": "In 1920s England, a lady and a servant were from different classes and were not supposed to mix.",
    "lessons": [
     "a1s_33_nextweek",
+    "lady_chatterley_bookclub",
     "thinker_b2_30_marx",
     "world_ea_exams_a2",
     "rp_18_joining_a_gym_a2b1"
@@ -55198,11 +55217,12 @@ window.WORDBANK={
   },
   "ban": {
    "w": "ban",
-   "pos": "v",
+   "pos": "verb",
    "def": "To say that something is not allowed.",
-   "ex": "Some cities ban cars from the centre.",
+   "ex": "Several countries banned the novel, so shops could not sell it.",
    "lessons": [
     "bc_airbnb_a2b1",
+    "lady_chatterley_bookclub",
     "lesson_24_environment_sustainability",
     "talk_cars_in_cities_a2b1",
     "talk_phones_in_schools_a2b1"
@@ -65143,11 +65163,12 @@ window.WORDBANK={
   },
   "tenderness": {
    "w": "tenderness",
-   "pos": "n",
+   "pos": "noun",
    "def": "gentle, careful affection and kindness towards someone.",
    "ex": "Instead of scolding the crying child, she knelt down and spoke with such tenderness that his sobs slowly quietened into hiccups.",
    "lessons": [
     "behind_the_screen_the_tree_of_life",
+    "lady_chatterley_bookclub",
     "techniques_the_little_match_girl"
    ]
   },
@@ -65865,9 +65886,10 @@ window.WORDBANK={
    "w": "verdict",
    "pos": "noun",
    "def": "a final opinion or decision after thinking about something carefully",
-   "ex": "My verdict: worth reading, but not on holiday.",
+   "ex": "Everyone in the courtroom waited for the verdict: guilty or not guilty?",
    "lessons": [
     "booker_prize_2026_c1",
+    "lady_chatterley_bookclub",
     "short_history_nelson_mandela",
     "techniques_in_a_grove",
     "gr_b2_the_courtroom",
@@ -70555,6 +70577,103 @@ window.WORDBANK={
     "acad_b1_12_comparing_contrasting"
    ]
   },
+  "estate": {
+   "w": "estate",
+   "pos": "noun",
+   "def": "a large area of countryside owned by one rich family, with a big house, fields and woods",
+   "ex": "The family's estate had its own wood, its own farms and, nearby, its own coal mine.",
+   "lessons": [
+    "lady_chatterley_bookclub",
+    "short_history_the_french_revolution",
+    "qf_falsefriend_italian_estate"
+   ]
+  },
+  "gamekeeper": {
+   "w": "gamekeeper",
+   "pos": "noun",
+   "def": "a man paid by a rich landowner to look after the wild birds and animals on the land, so that the owner and his guests can shoot them",
+   "ex": "The gamekeeper lived alone in a small cottage in the middle of the wood.",
+   "lessons": [
+    "lady_chatterley_bookclub"
+   ]
+  },
+  "paralysed": {
+   "w": "paralysed",
+   "pos": "adjective",
+   "def": "not able to move or feel part of your body, usually after an injury",
+   "ex": "After the war he was paralysed from the waist down and used a wheelchair.",
+   "lessons": [
+    "lady_chatterley_bookclub",
+    "acad_c1_02_synthesising_sources",
+    "komorebi_06_the_paradox_of_choice"
+   ]
+  },
+  "heir": {
+   "w": "heir",
+   "pos": "noun",
+   "def": "the person who will receive someone's house, land, money or title after they die",
+   "ex": "Without a son, the family had no heir to take over the estate.",
+   "lessons": [
+    "lady_chatterley_bookclub",
+    "odyssey_dafydd_ap_llywelyn",
+    "odyssey_donald_iii",
+    "odyssey_edward_the_confessor",
+    "odyssey_edward_vii",
+    "odyssey_henry_i",
+    "odyssey_henry_v",
+    "odyssey_james_ii",
+    "odyssey_william_iv",
+    "short_history_alexander_the_great",
+    "short_history_charlemagne",
+    "short_history_hiroshima",
+    "short_history_joan_of_arc",
+    "short_history_magna_carta",
+    "short_history_mary_queen_of_scots",
+    "short_history_queen_victoria",
+    "short_history_the_battle_of_hastings",
+    "short_history_the_maya",
+    "short_history_the_romanovs",
+    "short_history_the_spanish_flu",
+    "short_history_the_trojan_war",
+    "short_history_the_tudors",
+    "short_history_the_romanovs_a2b1",
+    "techniques_the_brazilian_cat"
+   ]
+  },
+  "affair": {
+   "w": "affair",
+   "pos": "noun",
+   "def": "a secret sexual relationship with someone who is not your husband or wife",
+   "ex": "Everyone in the village knew about the affair before her husband did.",
+   "lessons": [
+    "lady_chatterley_bookclub",
+    "odyssey_llywelyn_ap_iorwerth",
+    "behind_the_screen_the_crucible_a2b1"
+   ]
+  },
+  "obscene": {
+   "w": "obscene",
+   "pos": "adjective",
+   "def": "showing or describing sex in a way that the law, or most people at that time, find shocking and offensive",
+   "ex": "In 1960 the question for the court was simple: is this book obscene or not?",
+   "lessons": [
+    "lady_chatterley_bookclub"
+   ]
+  },
+  "censorship": {
+   "w": "censorship",
+   "pos": "noun",
+   "def": "when a government or another authority stops people from reading, seeing or hearing something it does not approve of",
+   "ex": "The government allowed no bad news to reach the public; under wartime censorship, every newspaper report of falling morale or rising deaths was quietly cut.",
+   "lessons": [
+    "lady_chatterley_bookclub",
+    "persepolis_bc_revolution",
+    "short_history_the_printing_press",
+    "short_history_the_spanish_flu",
+    "wp_09_the_just_city",
+    "lesson_48_art_literature_creativity"
+   ]
+  },
   "consideration": {
    "w": "consideration",
    "pos": "n",
@@ -72951,37 +73070,6 @@ window.WORDBANK={
     "short_history_blackbeard",
     "short_history_vlad_the_impaler",
     "short_history_blackbeard_a2b1"
-   ]
-  },
-  "heir": {
-   "w": "heir",
-   "pos": "n",
-   "def": "a person who inherits.",
-   "ex": "",
-   "lessons": [
-    "odyssey_dafydd_ap_llywelyn",
-    "odyssey_donald_iii",
-    "odyssey_edward_the_confessor",
-    "odyssey_edward_vii",
-    "odyssey_henry_i",
-    "odyssey_henry_v",
-    "odyssey_james_ii",
-    "odyssey_william_iv",
-    "short_history_alexander_the_great",
-    "short_history_charlemagne",
-    "short_history_hiroshima",
-    "short_history_joan_of_arc",
-    "short_history_magna_carta",
-    "short_history_mary_queen_of_scots",
-    "short_history_queen_victoria",
-    "short_history_the_battle_of_hastings",
-    "short_history_the_maya",
-    "short_history_the_romanovs",
-    "short_history_the_spanish_flu",
-    "short_history_the_trojan_war",
-    "short_history_the_tudors",
-    "short_history_the_romanovs_a2b1",
-    "techniques_the_brazilian_cat"
    ]
   },
   "title": {
@@ -76806,16 +76894,6 @@ window.WORDBANK={
     "odyssey_llywelyn_ap_iorwerth"
    ]
   },
-  "affair": {
-   "w": "affair",
-   "pos": "n",
-   "def": "a secret romantic relationship.",
-   "ex": "",
-   "lessons": [
-    "odyssey_llywelyn_ap_iorwerth",
-    "behind_the_screen_the_crucible_a2b1"
-   ]
-  },
   "forgive": {
    "w": "forgive",
    "pos": "v",
@@ -78103,19 +78181,6 @@ window.WORDBANK={
    "lessons": [
     "persepolis_bc_revolution",
     "short_history_the_world_cup"
-   ]
-  },
-  "censorship": {
-   "w": "censorship",
-   "pos": "noun",
-   "def": "the official banning or cutting of books, films, music or ideas that the authorities do not approve of.",
-   "ex": "The government allowed no bad news to reach the public; under wartime censorship, every newspaper report of falling morale or rising deaths was quietly cut.",
-   "lessons": [
-    "persepolis_bc_revolution",
-    "short_history_the_printing_press",
-    "short_history_the_spanish_flu",
-    "wp_09_the_just_city",
-    "lesson_48_art_literature_creativity"
    ]
   },
   "defiant": {
@@ -86676,16 +86741,6 @@ window.WORDBANK={
    "ex": "Under the old system, the king held absolute power — no parliament, no vote and no law could stand above his personal will.",
    "lessons": [
     "short_history_the_french_revolution"
-   ]
-  },
-  "estate": {
-   "w": "estate",
-   "pos": "n",
-   "def": "one of the fixed legal classes into which a society was divided.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_french_revolution",
-    "qf_falsefriend_italian_estate"
    ]
   },
   "exaction": {
@@ -106795,16 +106850,6 @@ window.WORDBANK={
    "lessons": [
     "acad_c1_02_synthesising_sources",
     "cpe_read_c1_12_colour_perception"
-   ]
-  },
-  "paralysed": {
-   "w": "paralysed",
-   "pos": "adj",
-   "def": "unable to act or make decisions",
-   "ex": "Too many choices left her paralysed in the supermarket.",
-   "lessons": [
-    "acad_c1_02_synthesising_sources",
-    "komorebi_06_the_paradox_of_choice"
    ]
   },
   "motion": {
