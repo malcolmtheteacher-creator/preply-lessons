@@ -49386,6 +49386,286 @@ window.WORDBANK={
     "stake",
     "electorate"
    ]
+  },
+  {
+   "id": "talk_sleep_a2b1",
+   "title": "Sleep",
+   "level": "A2/B1",
+   "words": [
+    "tired",
+    "wake up",
+    "stay up",
+    "nap",
+    "rest",
+    "screen"
+   ]
+  },
+  {
+   "id": "talk_sleep_b2c1",
+   "title": "Sleep",
+   "level": "B2/C1",
+   "words": [
+    "sleep-deprived",
+    "insomnia",
+    "night owl",
+    "body clock",
+    "catch up on",
+    "drowsy",
+    "productivity",
+    "burn the midnight oil"
+   ]
+  },
+  {
+   "id": "talk_university_worth_it_a2b1",
+   "title": "Is University Worth It?",
+   "level": "A2/B1",
+   "words": [
+    "degree",
+    "fees",
+    "loan",
+    "graduate",
+    "salary",
+    "apprenticeship"
+   ]
+  },
+  {
+   "id": "talk_university_worth_it_b2c1",
+   "title": "Is University Worth It?",
+   "level": "B2/C1",
+   "words": [
+    "tuition",
+    "debt",
+    "graduate premium",
+    "vocational",
+    "transferable skills",
+    "overqualified",
+    "return on investment",
+    "rite of passage"
+   ]
+  },
+  {
+   "id": "talk_social_media_children_a2b1",
+   "title": "Social Media and Children",
+   "level": "A2/B1",
+   "words": [
+    "app",
+    "post",
+    "online",
+    "ban",
+    "screen time",
+    "addicted"
+   ]
+  },
+  {
+   "id": "talk_social_media_children_b2c1",
+   "title": "Social Media and Children",
+   "level": "B2/C1",
+   "words": [
+    "age verification",
+    "cyberbullying",
+    "algorithm",
+    "addictive",
+    "wellbeing",
+    "peer pressure",
+    "enforce",
+    "digital literacy"
+   ]
+  },
+  {
+   "id": "talk_caring_for_older_parents_a2b1",
+   "title": "Caring for Older Parents",
+   "level": "A2/B1",
+   "words": [
+    "look after",
+    "elderly",
+    "care home",
+    "retire",
+    "lonely",
+    "independent"
+   ]
+  },
+  {
+   "id": "talk_caring_for_older_parents_b2c1",
+   "title": "Caring for Older Parents",
+   "level": "B2/C1",
+   "words": [
+    "ageing population",
+    "carer",
+    "burden",
+    "filial duty",
+    "intergenerational",
+    "residential care",
+    "sandwich generation",
+    "dignity"
+   ]
+  },
+  {
+   "id": "talk_renting_or_buying_a2b1",
+   "title": "Renting or Buying a Home",
+   "level": "A2/B1",
+   "words": [
+    "rent",
+    "landlord",
+    "own",
+    "move",
+    "borrow",
+    "save"
+   ]
+  },
+  {
+   "id": "talk_renting_or_buying_b2c1",
+   "title": "Renting or Buying a Home",
+   "level": "B2/C1",
+   "words": [
+    "mortgage",
+    "deposit",
+    "tenant",
+    "property ladder",
+    "interest rate",
+    "eviction",
+    "asset",
+    "put down roots"
+   ]
+  },
+  {
+   "id": "talk_free_public_transport_a2b1",
+   "title": "Free Public Transport",
+   "level": "A2/B1",
+   "words": [
+    "ticket",
+    "passenger",
+    "traffic",
+    "pollution",
+    "tax",
+    "crowded"
+   ]
+  },
+  {
+   "id": "talk_free_public_transport_b2c1",
+   "title": "Free Public Transport",
+   "level": "B2/C1",
+   "words": [
+    "fare",
+    "commuter",
+    "subsidise",
+    "congestion",
+    "emissions",
+    "infrastructure",
+    "foot the bill",
+    "reliable"
+   ]
+  },
+  {
+   "id": "talk_robots_and_jobs_a2b1",
+   "title": "Robots and Jobs",
+   "level": "A2/B1",
+   "words": [
+    "robot",
+    "machine",
+    "replace",
+    "skill",
+    "lose",
+    "learn"
+   ]
+  },
+  {
+   "id": "talk_robots_and_jobs_b2c1",
+   "title": "Robots and Jobs",
+   "level": "B2/C1",
+   "words": [
+    "automation",
+    "redundant",
+    "retrain",
+    "routine",
+    "obsolete",
+    "workforce",
+    "safety net",
+    "Luddite"
+   ]
+  },
+  {
+   "id": "talk_sharing_housework_a2b1",
+   "title": "Sharing the Housework",
+   "level": "A2/B1",
+   "words": [
+    "chore",
+    "tidy",
+    "wash up",
+    "share",
+    "fair",
+    "laundry"
+   ]
+  },
+  {
+   "id": "talk_sharing_housework_b2c1",
+   "title": "Sharing the Housework",
+   "level": "B2/C1",
+   "words": [
+    "mental load",
+    "pull your weight",
+    "breadwinner",
+    "domestic",
+    "resentment",
+    "delegate",
+    "household",
+    "take for granted"
+   ]
+  },
+  {
+   "id": "talk_marriage_a2b1",
+   "title": "Is Marriage Still Important?",
+   "level": "A2/B1",
+   "words": [
+    "wedding",
+    "married",
+    "partner",
+    "divorce",
+    "ceremony",
+    "promise"
+   ]
+  },
+  {
+   "id": "talk_marriage_b2c1",
+   "title": "Is Marriage Still Important?",
+   "level": "B2/C1",
+   "words": [
+    "commitment",
+    "cohabit",
+    "spouse",
+    "tie the knot",
+    "civil ceremony",
+    "prenuptial agreement",
+    "institution",
+    "outdated"
+   ]
+  },
+  {
+   "id": "talk_cooking_at_home_a2b1",
+   "title": "Cooking at Home or Eating Out",
+   "level": "A2/B1",
+   "words": [
+    "recipe",
+    "ingredient",
+    "takeaway",
+    "order",
+    "healthy",
+    "leftovers"
+   ]
+  },
+  {
+   "id": "talk_cooking_at_home_b2c1",
+   "title": "Cooking at Home or Eating Out",
+   "level": "B2/C1",
+   "words": [
+    "home-cooked",
+    "portion",
+    "processed food",
+    "delivery app",
+    "dine out",
+    "meal prep",
+    "from scratch",
+    "markup"
+   ]
   }
  ],
  "words": {
@@ -50385,7 +50665,8 @@ window.WORDBANK={
     "bc_microsoft_a2b1",
     "techniques_dr_heideggers_experiment",
     "tib_pdca_b2",
-    "world_ssa_languages_a2"
+    "world_ssa_languages_a2",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "try": {
@@ -50961,7 +51242,8 @@ window.WORDBANK={
     "world_na_work_a2",
     "rp_25_at_the_vet_a2b1",
     "sf_a1_04_a_working_day",
-    "a1p_12_yesterdays_story"
+    "a1p_12_yesterdays_story",
+    "talk_sleep_a2b1"
    ]
   },
   "tray": {
@@ -51849,7 +52131,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_money",
     "behind_the_screen_schindlers_list_a2b1",
     "skills_a2_trade_fair_your_product",
-    "talk_money_and_happiness_a2b1"
+    "talk_money_and_happiness_a2b1",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "hope": {
@@ -51951,7 +52234,8 @@ window.WORDBANK={
     "bc_may_might_could_a2",
     "behind_the_screen_the_imitation_game_a2b1",
     "explore_b1_need_for_speed",
-    "short_history_leonardo_da_vinci_a2b1"
+    "short_history_leonardo_da_vinci_a2b1",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "hard work": {
@@ -52235,7 +52519,8 @@ window.WORDBANK={
     "rp_29_a_leaving_party_a2b1",
     "su_a2_77_budget",
     "b1_59_leaving_again_goodbye",
-    "short_history_the_space_race_a2b1"
+    "short_history_the_space_race_a2b1",
+    "talk_marriage_a2b1"
    ]
   },
   "grey": {
@@ -52633,7 +52918,8 @@ window.WORDBANK={
     "a1s_39_sick",
     "techniques_the_yellow_wallpaper_a2b1",
     "rp_03_at_the_doctors_a2b1",
-    "qf_falsefriend_french_rester"
+    "qf_falsefriend_french_rester",
+    "talk_sleep_a2b1"
    ]
   },
   "doctor": {
@@ -53021,7 +53307,8 @@ window.WORDBANK={
     "techniques_the_remarkable_rocket_a2b1",
     "rp_26_a_wedding_invitation_a2b1",
     "short_history_queen_victoria_a2b1",
-    "qf_falsefriend_french_attendre"
+    "qf_falsefriend_french_attendre",
+    "talk_marriage_a2b1"
    ]
   },
   "city": {
@@ -53072,7 +53359,8 @@ window.WORDBANK={
    "def": "to go to another place",
    "ex": "",
    "lessons": [
-    "a1s_45_ifitrains"
+    "a1s_45_ifitrains",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "inside": {
@@ -53522,7 +53810,8 @@ window.WORDBANK={
     "techniques_a_piece_of_string_a2b1",
     "techniques_the_necklace_a2b1",
     "rp_16_reporting_something_lost_a2b1",
-    "lesson_06_present_perfect_vs_past_simple"
+    "lesson_06_present_perfect_vs_past_simple",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "practise": {
@@ -53920,7 +54209,8 @@ window.WORDBANK={
     "su_a2_44_working_smarter",
     "c1_pro_11_delegation",
     "leading_under_pressure",
-    "wk_06_the_interview"
+    "wk_06_the_interview",
+    "talk_sharing_housework_b2c1"
    ]
   },
   "ratify": {
@@ -54231,7 +54521,8 @@ window.WORDBANK={
     "b1_45_social_media_life",
     "bc_ethics_of_ai_c1",
     "IELTS-Reading-Practice-Test-7",
-    "talk_online_dating_b2c1"
+    "talk_online_dating_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "surge pricing": {
@@ -54296,7 +54587,8 @@ window.WORDBANK={
     "talk_cars_in_cities_b2c1",
     "bc_complex_situations_c1",
     "cae_essay_practice_2",
-    "IELTS-Reading-Practice-Test-10"
+    "IELTS-Reading-Practice-Test-10",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "regulation": {
@@ -54673,7 +54965,8 @@ window.WORDBANK={
     "lesson-29-practice-system",
     "grammar_a1_01_basic_present_tenses",
     "qf_collocation_catch_bus",
-    "qf_collocation_have_shower"
+    "qf_collocation_have_shower",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "quality": {
@@ -55225,7 +55518,8 @@ window.WORDBANK={
     "techniques_the_furnished_room_a2b1",
     "short_history_the_irish_potato_famine_a2b1",
     "skills_b1b2_being_a_landlord",
-    "rp_15_renting_a_flat_a2b1"
+    "rp_15_renting_a_flat_a2b1",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "stranger": {
@@ -55289,7 +55583,8 @@ window.WORDBANK={
     "lady_chatterley_bookclub",
     "lesson_24_environment_sustainability",
     "talk_cars_in_cities_a2b1",
-    "talk_phones_in_schools_a2b1"
+    "talk_phones_in_schools_a2b1",
+    "talk_social_media_children_a2b1"
    ]
   },
   "lay off": {
@@ -56246,7 +56541,8 @@ window.WORDBANK={
     "su_a2_88_cooking_at_home",
     "ct_a2_19_explaining_processes",
     "sp_prep_a2_19",
-    "grammar_a2_01_past_future_tense"
+    "grammar_a2_01_past_future_tense",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "contain": {
@@ -56970,7 +57266,8 @@ window.WORDBANK={
     "bc_rivian_ev_a2b1",
     "giving_opinions_suggestions",
     "qf_collocation_get_married",
-    "talk_online_dating_a2b1"
+    "talk_online_dating_a2b1",
+    "talk_marriage_a2b1"
    ]
   },
   "studio": {
@@ -57344,7 +57641,8 @@ window.WORDBANK={
     "bc_golive_a2b1",
     "bc_kodak_a2b1",
     "bc_translation_a2b1",
-    "rs_y8_aut1_07_03"
+    "rs_y8_aut1_07_03",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "go live": {
@@ -57380,7 +57678,8 @@ window.WORDBANK={
     "su_a2_91_online_shopping",
     "rp_02_ordering_at_a_cafe_a2b1",
     "a1p_08_food_drinks",
-    "sp_a2_19_explaining_processes"
+    "sp_a2_19_explaining_processes",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "over budget": {
@@ -58153,7 +58452,8 @@ window.WORDBANK={
     "world_ssa_food_a2",
     "anansi_and_the_moss_covered_rock",
     "behind_the_screen_the_social_network_a2b1",
-    "short_history_the_roman_republic_a2b1"
+    "short_history_the_roman_republic_a2b1",
+    "talk_sharing_housework_a2b1"
    ]
   },
   "foundry": {
@@ -58571,7 +58871,8 @@ window.WORDBANK={
     "bc_lego_a2b1",
     "odyssey_george_iv",
     "speaking_naturally_teens_06_generation_vs_parents",
-    "behind_the_screen_the_big_short_a2b1"
+    "behind_the_screen_the_big_short_a2b1",
+    "talk_university_worth_it_b2c1"
    ]
   },
   "sell off": {
@@ -59170,7 +59471,8 @@ window.WORDBANK={
     "bc_marvel_a2b1",
     "rp_20_at_the_library_a2b1",
     "su_a2_33_mistakes_and_misadventures",
-    "behind_the_screen_the_big_short_a2b1"
+    "behind_the_screen_the_big_short_a2b1",
+    "talk_university_worth_it_a2b1"
    ]
   },
   "famous": {
@@ -59312,7 +59614,8 @@ window.WORDBANK={
     "bc_may_might_could_a2",
     "world_ea_technology_a2",
     "behind_the_screen_blade_runner_a2b1",
-    "su_a2_48_solving_problems"
+    "su_a2_48_solving_problems",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "technology": {
@@ -60064,7 +60367,8 @@ window.WORDBANK={
    "def": "A program on your phone.",
    "ex": "The whole service was inside an app.",
    "lessons": [
-    "bc_onlinetherapy_a2b1"
+    "bc_onlinetherapy_a2b1",
+    "talk_social_media_children_a2b1"
    ]
   },
   "private": {
@@ -60275,7 +60579,8 @@ window.WORDBANK={
     "qf_falsefriend_french_librairie",
     "grammar_a1_04_conditionals_questions",
     "grammar_b1_16_gerunds_infinitives_semantic",
-    "qf_collocation_lend_borrow"
+    "qf_collocation_lend_borrow",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "sell": {
@@ -60547,7 +60852,8 @@ window.WORDBANK={
    "ex": "Who owns the company after the founder dies?",
    "lessons": [
     "bc_patagonia_a2b1",
-    "the-power-of-accents"
+    "the-power-of-accents",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "charity": {
@@ -60616,7 +60922,8 @@ window.WORDBANK={
     "pol_06_nordics_a2",
     "behind_the_screen_everything_everywhere_all_at_once_a2b1",
     "short_history_the_boston_tea_party_a2b1",
-    "talk_basic_income_a2b1"
+    "talk_basic_income_a2b1",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "purpose": {
@@ -61836,7 +62143,8 @@ window.WORDBANK={
     "cae_essay_practice_2",
     "bc_ielts_problem_solution_b2c1",
     "sp_b1_34_problem_solution",
-    "acad_b1_02_taking_notes"
+    "acad_b1_02_taking_notes",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "limit": {
@@ -61986,7 +62294,8 @@ window.WORDBANK={
     "lf_16_moving_in",
     "short_history_the_irish_potato_famine_a2b1",
     "skills_b1b2_being_a_landlord",
-    "grammar_b1_04_modals_obligation_deduction"
+    "grammar_b1_04_modals_obligation_deduction",
+    "talk_renting_or_buying_a2b1"
    ]
   },
   "be worth": {
@@ -63491,7 +63800,8 @@ window.WORDBANK={
     "Jane_Birdcage_STUDENT",
     "rs_y8_aut1_07_02",
     "curious_conversations_nietzsche_metamorphoses",
-    "talk_retirement_age_b2c1"
+    "talk_retirement_age_b2c1",
+    "talk_caring_for_older_parents_b2c1"
    ]
   },
   "wild and disorganised": {
@@ -63597,7 +63907,8 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_fight_club",
     "topic_sleep_b2",
-    "cpe_read_c1_01_sleep_science"
+    "cpe_read_c1_01_sleep_science",
+    "talk_sleep_b2c1"
    ]
   },
   "numb": {
@@ -64985,7 +65296,8 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_the_last_samurai",
     "ai_and_the_law_c1",
-    "techniques_the_machine_stops"
+    "techniques_the_machine_stops",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "staunch": {
@@ -65263,7 +65575,8 @@ window.WORDBANK={
     "short_history_marie_antoinette",
     "techniques_the_lottery_ticket",
     "wk_38_suddenly_the_boss",
-    "b2_36_awkward_situations"
+    "b2_36_awkward_situations",
+    "talk_sharing_housework_b2c1"
    ]
   },
   "surveillance": {
@@ -69468,7 +69781,8 @@ window.WORDBANK={
     "bl_01_memory_liar",
     "first_lesson_b2c1",
     "talk_adult_friendships_a2b1",
-    "may_might_could_finance"
+    "may_might_could_finance",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "drawback": {
@@ -70090,7 +70404,8 @@ window.WORDBANK={
     "ielts_speaking_band8_models",
     "b1_04_technology_friend_or_foe",
     "lf_33_the_washing_up",
-    "grammar_b1_17_quantifiers_distributive"
+    "grammar_b1_17_quantifiers_distributive",
+    "talk_sharing_housework_a2b1"
    ]
   },
   "come down to": {
@@ -71563,7 +71878,8 @@ window.WORDBANK={
    "def": "a person whose job is to look after someone who is ill, old or weak",
    "ex": "Kathy was a good carer: her patients always felt calm with her.",
    "lessons": [
-    "never_let_me_go_bookclub"
+    "never_let_me_go_bookclub",
+    "talk_caring_for_older_parents_b2c1"
    ]
   },
   "deferral": {
@@ -71971,7 +72287,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "nq_04_what_if_c1",
-    "talk_basic_income_b2c1"
+    "talk_basic_income_b2c1",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "worst-case scenario": {
@@ -76149,7 +76466,8 @@ window.WORDBANK={
     "odyssey_hywel_dda",
     "rs_y11_spr1_27_01",
     "behind_the_screen_her_a2b1",
-    "rs_y9_spr2_16_03"
+    "rs_y9_spr2_16_03",
+    "talk_marriage_a2b1"
    ]
   },
   "upstart": {
@@ -77550,7 +77868,8 @@ window.WORDBANK={
    "lessons": [
     "odyssey_robert_ii",
     "grammar_c1_09_advanced_articles_determiners",
-    "talk_retirement_age_a2b1"
+    "talk_retirement_age_a2b1",
+    "talk_caring_for_older_parents_a2b1"
    ]
   },
   "lieutenant": {
@@ -80032,7 +80351,8 @@ window.WORDBANK={
     "behind_the_screen_bridge_of_spies_a2b1",
     "talk_death_penalty_a2b1",
     "talk_tipping_a2b1",
-    "talk_sports_stars_pay_a2b1"
+    "talk_sports_stars_pay_a2b1",
+    "talk_sharing_housework_a2b1"
    ]
   },
   "advertisement": {
@@ -80803,7 +81123,8 @@ window.WORDBANK={
     "sp_b2_41_academic_structure",
     "acad_b1_20_writing_conclusions",
     "duolingo_det_practice_5",
-    "talk_four_day_week_b2c1"
+    "talk_four_day_week_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "lasting": {
@@ -82290,7 +82611,8 @@ window.WORDBANK={
     "two_dinners",
     "acad_c1_07_critical_analysis",
     "komorebi_09_the_hedonic_treadmill",
-    "the-art-of-simple-pleasures"
+    "the-art-of-simple-pleasures",
+    "talk_sharing_housework_b2c1"
    ]
   },
   "establish": {
@@ -83813,7 +84135,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_ching_shih",
     "short_history_the_berlin_wall",
-    "talk_phones_in_schools_b2c1"
+    "talk_phones_in_schools_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "navigate": {
@@ -88163,7 +88486,8 @@ window.WORDBANK={
     "short_history_the_industrial_revolution",
     "world_mena_women",
     "world_oce_laidback",
-    "prof_c2_10_future_of_work"
+    "prof_c2_10_future_of_work",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "urbanisation": {
@@ -88233,7 +88557,8 @@ window.WORDBANK={
     "rp_15_renting_a_flat",
     "lf_31_the_broken_boiler",
     "skills_b1b2_being_a_landlord",
-    "grammar_a2_07_relatives_determiners"
+    "grammar_a2_07_relatives_determiners",
+    "talk_renting_or_buying_b2c1"
    ]
   },
   "eviction": {
@@ -88242,7 +88567,8 @@ window.WORDBANK={
    "def": "the removal of a tenant from a property by legal force. Verb: to evict.",
    "ex": "",
    "lessons": [
-    "short_history_the_irish_potato_famine"
+    "short_history_the_irish_potato_famine",
+    "talk_renting_or_buying_b2c1"
    ]
   },
   "workhouse": {
@@ -89524,7 +89850,8 @@ window.WORDBANK={
    "ex": "The university is one of the oldest institutions in the country.",
    "lessons": [
     "short_history_the_stories_we_agree_on",
-    "qf_falsefriend_french_attendre"
+    "qf_falsefriend_french_attendre",
+    "talk_marriage_b2c1"
    ]
   },
   "cause": {
@@ -90181,7 +90508,8 @@ window.WORDBANK={
     "skills_a2_interview_starter",
     "a1p_16_can_you_help",
     "lesson-29-practice-system",
-    "talk_video_games_a2b1"
+    "talk_video_games_a2b1",
+    "talk_robots_and_jobs_a2b1"
    ]
   },
   "improve": {
@@ -91615,7 +91943,8 @@ window.WORDBANK={
     "are_we_forgetting_how_to_be_friends",
     "short_history_queen_victoria_a2b1",
     "talk_working_from_home_a2b1",
-    "talk_online_dating_a2b1"
+    "talk_online_dating_a2b1",
+    "talk_caring_for_older_parents_a2b1"
    ]
   },
   "cage": {
@@ -93813,7 +94142,8 @@ window.WORDBANK={
     "cpe_read_c2_15_right_to_forget",
     "rs_y9_spr1_15_06",
     "ib_adichie_analysis_lesson",
-    "talk_basic_income_b2c1"
+    "talk_basic_income_b2c1",
+    "talk_caring_for_older_parents_b2c1"
    ]
   },
   "slate": {
@@ -94206,7 +94536,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_metamorphosis_2_a2b1",
-    "talk_pets_a2b1"
+    "talk_pets_a2b1",
+    "talk_caring_for_older_parents_a2b1"
    ]
   },
   "faint": {
@@ -94343,7 +94674,8 @@ window.WORDBANK={
    "ex": "The fare to the airport is thirty euros.",
    "lessons": [
     "techniques_misery",
-    "rp_21_taking_a_taxi"
+    "rp_21_taking_a_taxi",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "huddled": {
@@ -94596,7 +94928,8 @@ window.WORDBANK={
     "speaking_naturally_05_complaining_problems",
     "lf_08_your_brother_s_debt",
     "ml_10_the_holiday_budget",
-    "grammar_c2_04_subjunctive_formal_conditionals"
+    "grammar_c2_04_subjunctive_formal_conditionals",
+    "talk_renting_or_buying_b2c1"
    ]
   },
   "loyal": {
@@ -95921,7 +96254,8 @@ window.WORDBANK={
    "def": "the food that people do not eat. It stays on the table after the meal.",
    "ex": "After the party there was a lot of food on the table: sandwiches, cakes, ten pieces of bread. Mother put all the leftovers in a basket.",
    "lessons": [
-    "techniques_the_garden_party_a2b1"
+    "techniques_the_garden_party_a2b1",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "whisper": {
@@ -98447,7 +98781,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_winter_dreams_a2b1",
-    "behind_the_screen_suffragette_a2b1"
+    "behind_the_screen_suffragette_a2b1",
+    "talk_sharing_housework_a2b1"
    ]
   },
   "engaged": {
@@ -99771,7 +100106,8 @@ window.WORDBANK={
     "resolution_problem",
     "talk_volunteering_b2c1",
     "su_a2_67_effective_meetings",
-    "talk_online_dating_b2c1"
+    "talk_online_dating_b2c1",
+    "talk_marriage_b2c1"
    ]
   },
   "belief": {
@@ -100438,7 +100774,8 @@ window.WORDBANK={
     "world_na_food",
     "world_na_food_a2",
     "su_a2_78_choosing_a_restaurant",
-    "b1_34_food_and_drink"
+    "b1_34_food_and_drink",
+    "talk_cooking_at_home_b2c1"
    ]
   },
   "diet": {
@@ -101457,7 +101794,8 @@ window.WORDBANK={
     "c1_pro_10_meeting_facilitation",
     "b2_08_great_achievements",
     "bc_four_day_week_c1",
-    "sentence_architecture"
+    "sentence_architecture",
+    "talk_sleep_b2c1"
    ]
   },
   "disconnect": {
@@ -102011,7 +102349,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "ts_erikson_b2",
-    "bc_looking_ahead_c1"
+    "bc_looking_ahead_c1",
+    "talk_university_worth_it_a2b1"
    ]
   },
   "mistrust": {
@@ -102752,7 +103091,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "ts_tu_youyou_b2",
-    "talk_books_and_screens_a2b1"
+    "talk_books_and_screens_a2b1",
+    "talk_sleep_a2b1"
    ]
   },
   "hold forth": {
@@ -103127,7 +103467,8 @@ window.WORDBANK={
     "sp_c1_06_high_stakes_communication",
     "bc_academic_notetaking_for_phd_c1",
     "grammar_a1_08_adjectives_adverbs_comparatives",
-    "grammar_b2_02_future_tenses_advanced"
+    "grammar_b2_02_future_tenses_advanced",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "noodle": {
@@ -103699,7 +104040,8 @@ window.WORDBANK={
    "ex": "You can vote online in Estonia.",
    "lessons": [
     "world_eu_east_a2",
-    "talk_video_games_a2b1"
+    "talk_video_games_a2b1",
+    "talk_social_media_children_a2b1"
    ]
   },
   "modern": {
@@ -103984,7 +104326,8 @@ window.WORDBANK={
    "lessons": [
     "world_eu_swiss_a2",
     "rp_28_at_the_hairdressers_a2b1",
-    "grammar_a1_12_conjunctions_basic"
+    "grammar_a1_12_conjunctions_basic",
+    "talk_sharing_housework_a2b1"
    ]
   },
   "descent": {
@@ -104398,7 +104741,8 @@ window.WORDBANK={
     "sf_a1_04_a_working_day",
     "talk_city_or_countryside_a2b1",
     "qf_collocation_heavy_strong_rain",
-    "talk_driverless_cars_a2b1"
+    "talk_driverless_cars_a2b1",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "keep someone waiting": {
@@ -104813,7 +105157,8 @@ window.WORDBANK={
    "lessons": [
     "world_mena_women",
     "su_a2_59_applying_for_a_job",
-    "lesson_28_future_perfect"
+    "lesson_28_future_perfect",
+    "talk_university_worth_it_a2b1"
    ]
   },
   "headscarf": {
@@ -104951,7 +105296,8 @@ window.WORDBANK={
     "world_sa_cities_a2",
     "b1_06_a_memorable_holiday",
     "talk_tourism_a2b1",
-    "grammar_b1_13_adjectives_adverbs_intermediate"
+    "grammar_b1_13_adjectives_adverbs_intermediate",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "hockey": {
@@ -105340,7 +105686,8 @@ window.WORDBANK={
    "def": "not ruled by another country",
    "ex": "Samoa became independent in 1962.",
    "lessons": [
-    "world_oce_background_a2"
+    "world_oce_background_a2",
+    "talk_caring_for_older_parents_a2b1"
    ]
   },
   "barista": {
@@ -105898,7 +106245,8 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_cities",
     "talk_cars_in_cities_b2c1",
     "cae_essay_practice_2",
-    "bc_ielts_problem_solution_b2c1"
+    "bc_ielts_problem_solution_b2c1",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "vendor": {
@@ -105937,7 +106285,8 @@ window.WORDBANK={
     "IELTS-Reading-Practice-Test-2",
     "talk_cars_in_cities_a2b1",
     "talk_climate_action_a2b1",
-    "talk_plastic_a2b1"
+    "talk_plastic_a2b1",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "air": {
@@ -106920,7 +107269,8 @@ window.WORDBANK={
    "def": "the money paid for being taught at a college or university",
    "ex": "Tuition fees have gone up again this year.",
    "lessons": [
-    "acad_b1_30_study_abroad"
+    "acad_b1_30_study_abroad",
+    "talk_university_worth_it_b2c1"
    ]
   },
   "syllabus": {
@@ -108876,7 +109226,8 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_food",
     "daily_routines_a2",
     "pet_food_speaking_a2",
-    "talk_junk_food_tax_a2b1"
+    "talk_junk_food_tax_a2b1",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "dessert": {
@@ -109083,7 +109434,8 @@ window.WORDBANK={
    "ex": "I often have a short nap after lunch.",
    "lessons": [
     "gr_warmup_a2_hot_takes_sleep",
-    "qf_collocation_have_shower"
+    "qf_collocation_have_shower",
+    "talk_sleep_a2b1"
    ]
   },
   "team sport": {
@@ -110630,7 +110982,8 @@ window.WORDBANK={
    "def": "the husband or wife of someone",
    "ex": "Faithfulness to your spouse is a key teaching.",
    "lessons": [
-    "rs_y11_spr1_27_02"
+    "rs_y11_spr1_27_02",
+    "talk_marriage_b2c1"
    ]
   },
   "forbid": {
@@ -111057,7 +111410,8 @@ window.WORDBANK={
    "ex": "A wedding is an important ceremony.",
    "lessons": [
     "rs_y7_aut1_01_03",
-    "b1_03_talking_about_events"
+    "b1_03_talking_about_events",
+    "talk_marriage_a2b1"
    ]
   },
   "dimension": {
@@ -112559,7 +112913,8 @@ window.WORDBANK={
    "lessons": [
     "bc_pamir_cycling_narrative_c1",
     "rs_y8_spr1_09_01",
-    "rs_y8_spr1_09_06"
+    "rs_y8_spr1_09_06",
+    "talk_university_worth_it_b2c1"
    ]
   },
   "unscripted": {
@@ -112765,7 +113120,8 @@ window.WORDBANK={
    "def": "a loan from a bank used to buy a home",
    "ex": "We pay our mortgage on the first day of every month.",
    "lessons": [
-    "bc_personal_finances_c1"
+    "bc_personal_finances_c1",
+    "talk_renting_or_buying_b2c1"
    ]
   },
   "make a dent in": {
@@ -113360,7 +113716,8 @@ window.WORDBANK={
    "ex": "Peer pressure persuaded many neighbours to join the recycling scheme.",
    "lessons": [
     "bc_solar_uptake_schemes_c1",
-    "talk_school_uniforms_b2c1"
+    "talk_school_uniforms_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "nanoscale": {
@@ -114999,7 +115356,8 @@ window.WORDBANK={
    "def": "training people for a particular job or trade",
    "ex": "He chose a vocational course in plumbing.",
    "lessons": [
-    "gr_warmup_b2_hot_takes_education"
+    "gr_warmup_b2_hot_takes_education",
+    "talk_university_worth_it_b2c1"
    ]
   },
   "credential": {
@@ -115518,7 +115876,8 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_parenting",
     "gr_warmup_b2_hot_takes_technology",
     "b1_45_social_media_life",
-    "talk_phones_in_schools_a2b1"
+    "talk_phones_in_schools_a2b1",
+    "talk_social_media_children_a2b1"
    ]
   },
   "tantrum": {
@@ -116475,7 +116834,8 @@ window.WORDBANK={
    "ex": "This medicine might make you drowsy, so do not drive.",
    "lessons": [
     "rp_14_at_the_pharmacy",
-    "b2_26_modern_medicine"
+    "b2_26_modern_medicine",
+    "talk_sleep_b2c1"
    ]
   },
   "chesty": {
@@ -117000,7 +117360,8 @@ window.WORDBANK={
     "sf_a1_13_flying_home",
     "short_history_the_hindenburg_a2b1",
     "rp_21_taking_a_taxi_a2b1",
-    "talk_driverless_cars_a2b1"
+    "talk_driverless_cars_a2b1",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "meter": {
@@ -117153,7 +117514,8 @@ window.WORDBANK={
    "lessons": [
     "rp_23_buying_tickets_for_a_show_a2b1",
     "rp_10_at_the_train_station_a2b1",
-    "a1p_38_travel_transport"
+    "a1p_38_travel_transport",
+    "talk_free_public_transport_a2b1"
    ]
   },
   "pity": {
@@ -117335,7 +117697,8 @@ window.WORDBANK={
     "sf_a1_02_my_family",
     "a1p_06_family_people",
     "lesson_09_my_future_life",
-    "qf_collocation_get_married"
+    "qf_collocation_get_married",
+    "talk_marriage_a2b1"
    ]
   },
   "congratulations": {
@@ -120148,7 +120511,8 @@ window.WORDBANK={
     "cae_essay_practice_1",
     "general_lesson_38_work_career_interactive",
     "talk_money_and_happiness_a2b1",
-    "talk_four_day_week_a2b1"
+    "talk_four_day_week_a2b1",
+    "talk_university_worth_it_a2b1"
    ]
   },
   "overheads": {
@@ -120175,7 +120539,8 @@ window.WORDBANK={
    "def": "to pay for something, often something expensive",
    "ex": "The company footed the bill for the team dinner.",
    "lessons": [
-    "su_a2_74_cost_cutting"
+    "su_a2_74_cost_cutting",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "lump sum": {
@@ -122245,7 +122610,8 @@ window.WORDBANK={
     "general_lesson_36_technology_society_interactive",
     "lesson_36_technology_society",
     "sp_a2_08_giving_reasons",
-    "talk_phones_in_schools_b2c1"
+    "talk_phones_in_schools_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "hurtful": {
@@ -123234,7 +123600,8 @@ window.WORDBANK={
     "prof_c2_10_future_of_work",
     "cambridge_cae_writing_essay",
     "sp_b2_48_concession",
-    "talk_basic_income_b2c1"
+    "talk_basic_income_b2c1",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "highly likely": {
@@ -125303,7 +125670,8 @@ window.WORDBANK={
    "def": "the percentage you pay when you borrow money",
    "ex": "The bank raised its interest rate last month.",
    "lessons": [
-    "su_a2_37_budget"
+    "su_a2_37_budget",
+    "talk_renting_or_buying_b2c1"
    ]
   },
   "investment": {
@@ -125490,7 +125858,8 @@ window.WORDBANK={
    "ex": "I'm a night owl, so I work best after dinner.",
    "lessons": [
     "su_a2_44_working_smarter",
-    "sp_a2_03_simple_opinions"
+    "sp_a2_03_simple_opinions",
+    "talk_sleep_b2c1"
    ]
   },
   "productive": {
@@ -126505,7 +126874,8 @@ window.WORDBANK={
    "def": "food that has been changed in a factory before being sold",
    "ex": "Try to eat less processed food and more fresh vegetables.",
    "lessons": [
-    "b1_36_awareness_campaign"
+    "b1_36_awareness_campaign",
+    "talk_cooking_at_home_b2c1"
    ]
   },
   "registration": {
@@ -126704,7 +127074,8 @@ window.WORDBANK={
     "business_heist_a2b1",
     "su_a2_88_cooking_at_home",
     "sf_a1_05_the_weekend",
-    "grammar_b1_10_relative_clauses_extended"
+    "grammar_b1_10_relative_clauses_extended",
+    "talk_cooking_at_home_a2b1"
    ]
   },
   "flavour": {
@@ -129862,7 +130233,8 @@ window.WORDBANK={
    "def": "the person who earns money for a family",
    "ex": "In the past, men were often the breadwinner.",
    "lessons": [
-    "rs_y9_spr2_16_01"
+    "rs_y9_spr2_16_01",
+    "talk_sharing_housework_b2c1"
    ]
   },
   "ordain": {
@@ -130003,7 +130375,8 @@ window.WORDBANK={
    "lessons": [
     "rs_y9_spr2_16_04",
     "c1_pro_29_digital_transformation",
-    "talk_traditions_b2c1"
+    "talk_traditions_b2c1",
+    "talk_marriage_b2c1"
    ]
   },
   "just looking": {
@@ -131261,7 +131634,8 @@ window.WORDBANK={
    "def": "from the very beginning, without using earlier work",
    "ex": "We had to rewrite the report from scratch.",
    "lessons": [
-    "c1c2_the_ulysses_contract_for_leaders"
+    "c1c2_the_ulysses_contract_for_leaders",
+    "talk_cooking_at_home_b2c1"
    ]
   },
   "at face value": {
@@ -132803,7 +133177,8 @@ window.WORDBANK={
    "lessons": [
     "daily_life_conversations_a2",
     "a1p_07_daily_routines",
-    "a1_simple_past_yesterday_interactive"
+    "a1_simple_past_yesterday_interactive",
+    "talk_sleep_a2b1"
    ]
   },
   "get ready": {
@@ -134833,7 +135208,8 @@ window.WORDBANK={
     "lesson_gaming_world_interactive",
     "curious_conversations_07_phone_addiction",
     "sp_b1_23_three_part_structure",
-    "talk_books_and_screens_a2b1"
+    "talk_books_and_screens_a2b1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "graphics": {
@@ -140794,7 +141170,8 @@ window.WORDBANK={
    "def": "to pay part of the cost of something for someone",
    "ex": "Customers should not have to subsidise low wages.",
    "lessons": [
-    "talk_tipping_b2c1"
+    "talk_tipping_b2c1",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "commercialise": {
@@ -142444,7 +142821,8 @@ window.WORDBANK={
    "def": "having lost your job because it is no longer needed",
    "ex": "Two hundred workers were made redundant last year.",
    "lessons": [
-    "wk_18_made_redundant"
+    "wk_18_made_redundant",
+    "talk_robots_and_jobs_b2c1"
    ]
   },
   "winded": {
@@ -147453,7 +147831,8 @@ window.WORDBANK={
    "ex": "Digital literacy is essential for most jobs today.",
    "lessons": [
     "bc_future_of_work_c1",
-    "talk_phones_in_schools_b2c1"
+    "talk_phones_in_schools_b2c1",
+    "talk_social_media_children_b2c1"
    ]
   },
   "soft skills": {
@@ -152324,7 +152703,8 @@ window.WORDBANK={
    "lessons": [
     "lesson_28_future_perfect",
     "su_a2_22_dream_retirement",
-    "talk_retirement_age_a2b1"
+    "talk_retirement_age_a2b1",
+    "talk_caring_for_older_parents_a2b1"
    ]
   },
   "reach": {
@@ -153778,7 +154158,8 @@ window.WORDBANK={
    "def": "all the people who live together in one home",
    "ex": "Most households in the area own a car.",
    "lessons": [
-    "ielts_task1_intro_flip_b2"
+    "ielts_task1_intro_flip_b2",
+    "talk_sharing_housework_b2c1"
    ]
   },
   "steep": {
@@ -159449,7 +159830,8 @@ window.WORDBANK={
    "def": "having more skills or education than a job needs",
    "ex": "He was told he was overqualified for the role.",
    "lessons": [
-    "b2_89_you_have_to_apply_for_that"
+    "b2_89_you_have_to_apply_for_that",
+    "talk_university_worth_it_b2c1"
    ]
   },
   "suitability": {
@@ -160709,7 +161091,8 @@ window.WORDBANK={
    "def": "a person who travels regularly to work",
    "ex": "The train was packed with commuters.",
    "lessons": [
-    "essay_practice_problem_solution"
+    "essay_practice_problem_solution",
+    "talk_free_public_transport_b2c1"
    ]
   },
   "portrayal": {
@@ -163189,7 +163572,8 @@ window.WORDBANK={
    "def": "not able to stop doing something, even when you want to",
    "ex": "He is addicted to his phone.",
    "lessons": [
-    "talk_phones_in_schools_a2b1"
+    "talk_phones_in_schools_a2b1",
+    "talk_social_media_children_a2b1"
    ]
   },
   "restrict": {
@@ -163450,7 +163834,8 @@ window.WORDBANK={
    "def": "a population in which the share of older people is growing",
    "ex": "An ageing population puts pressure on health services.",
    "lessons": [
-    "talk_retirement_age_b2c1"
+    "talk_retirement_age_b2c1",
+    "talk_caring_for_older_parents_b2c1"
    ]
   },
   "phased retirement": {
@@ -163468,7 +163853,8 @@ window.WORDBANK={
    "def": "between or involving different generations, such as young and old people",
    "ex": "The pension debate is about intergenerational fairness.",
    "lessons": [
-    "talk_retirement_age_b2c1"
+    "talk_retirement_age_b2c1",
+    "talk_caring_for_older_parents_b2c1"
    ]
   },
   "self-expression": {
@@ -163559,6 +163945,312 @@ window.WORDBANK={
    "ex": "Older people make up a growing share of the electorate.",
    "lessons": [
     "talk_voting_at_16_b2c1"
+   ]
+  },
+  "stay up": {
+   "w": "stay up",
+   "pos": "v",
+   "def": "to go to bed later than usual",
+   "ex": "We stayed up until midnight to watch the film.",
+   "lessons": [
+    "talk_sleep_a2b1"
+   ]
+  },
+  "sleep-deprived": {
+   "w": "sleep-deprived",
+   "pos": "adj",
+   "def": "suffering because you have not had enough sleep for a period of time",
+   "ex": "Many new parents are badly sleep-deprived.",
+   "lessons": [
+    "talk_sleep_b2c1"
+   ]
+  },
+  "body clock": {
+   "w": "body clock",
+   "pos": "n",
+   "def": "the natural system in your body that controls when you feel awake or sleepy",
+   "ex": "Long flights confuse your body clock.",
+   "lessons": [
+    "talk_sleep_b2c1"
+   ]
+  },
+  "catch up on": {
+   "w": "catch up on",
+   "pos": "v",
+   "def": "to get the sleep (or work) that you missed earlier",
+   "ex": "I try to catch up on sleep at the weekend.",
+   "lessons": [
+    "talk_sleep_b2c1"
+   ]
+  },
+  "burn the midnight oil": {
+   "w": "burn the midnight oil",
+   "pos": "idiom",
+   "def": "to work or study very late into the night",
+   "ex": "She burnt the midnight oil before every exam.",
+   "lessons": [
+    "talk_sleep_b2c1"
+   ]
+  },
+  "fees": {
+   "w": "fees",
+   "pos": "n",
+   "def": "the money you pay to study at a school or university",
+   "ex": "The fees for this course are very high.",
+   "lessons": [
+    "talk_university_worth_it_a2b1"
+   ]
+  },
+  "apprenticeship": {
+   "w": "apprenticeship",
+   "pos": "n",
+   "def": "a job where you learn a skill at work, and you get paid while you learn",
+   "ex": "He did an apprenticeship to become a plumber.",
+   "lessons": [
+    "talk_university_worth_it_a2b1"
+   ]
+  },
+  "graduate premium": {
+   "w": "graduate premium",
+   "pos": "n",
+   "def": "the extra money people with a degree earn, on average, compared with people without one",
+   "ex": "The graduate premium is much larger for some subjects than for others.",
+   "lessons": [
+    "talk_university_worth_it_b2c1"
+   ]
+  },
+  "transferable skills": {
+   "w": "transferable skills",
+   "pos": "n",
+   "def": "abilities, such as writing or teamwork, that are useful in many different jobs",
+   "ex": "A history degree gives you transferable skills like research and argument.",
+   "lessons": [
+    "talk_university_worth_it_b2c1"
+   ]
+  },
+  "return on investment": {
+   "w": "return on investment",
+   "pos": "n",
+   "def": "what you get back compared with what you spent",
+   "ex": "Some degrees offer a poor return on investment.",
+   "lessons": [
+    "talk_university_worth_it_b2c1"
+   ]
+  },
+  "post": {
+   "w": "post",
+   "pos": "v",
+   "def": "to put a photo, video or message on the internet for other people to see",
+   "ex": "She posts a photo of her lunch every day.",
+   "lessons": [
+    "talk_social_media_children_a2b1"
+   ]
+  },
+  "age verification": {
+   "w": "age verification",
+   "pos": "n",
+   "def": "checking that a person is old enough, for example with an ID card or a face scan",
+   "ex": "The new law depends on reliable age verification.",
+   "lessons": [
+    "talk_social_media_children_b2c1"
+   ]
+  },
+  "care home": {
+   "w": "care home",
+   "pos": "n",
+   "def": "a place where old people live and nurses help them every day",
+   "ex": "My grandmother moved into a care home last year.",
+   "lessons": [
+    "talk_caring_for_older_parents_a2b1"
+   ]
+  },
+  "filial duty": {
+   "w": "filial duty",
+   "pos": "n",
+   "def": "the responsibility that children have towards their parents",
+   "ex": "In many cultures, filial duty is taught from an early age.",
+   "lessons": [
+    "talk_caring_for_older_parents_b2c1"
+   ]
+  },
+  "residential care": {
+   "w": "residential care",
+   "pos": "n",
+   "def": "care in a home where older or disabled people live and get help every day",
+   "ex": "The cost of residential care can be more than a year's salary.",
+   "lessons": [
+    "talk_caring_for_older_parents_b2c1"
+   ]
+  },
+  "sandwich generation": {
+   "w": "sandwich generation",
+   "pos": "n",
+   "def": "adults who care for their own children and their ageing parents at the same time",
+   "ex": "As part of the sandwich generation, she rarely has time for herself.",
+   "lessons": [
+    "talk_caring_for_older_parents_b2c1"
+   ]
+  },
+  "property ladder": {
+   "w": "property ladder",
+   "pos": "n",
+   "def": "the idea of buying a small home first and then moving to bigger, more expensive ones over time",
+   "ex": "Rising prices make it hard for young people to get on the property ladder.",
+   "lessons": [
+    "talk_renting_or_buying_b2c1"
+   ]
+  },
+  "asset": {
+   "w": "asset",
+   "pos": "n",
+   "def": "something valuable that a person or company owns, such as a house or savings",
+   "ex": "For many families, their home is their biggest asset.",
+   "lessons": [
+    "talk_renting_or_buying_b2c1"
+   ]
+  },
+  "put down roots": {
+   "w": "put down roots",
+   "pos": "idiom",
+   "def": "to settle in a place and start to feel part of the community there",
+   "ex": "After years of moving around, they wanted to put down roots in a small town.",
+   "lessons": [
+    "talk_renting_or_buying_b2c1"
+   ]
+  },
+  "retrain": {
+   "w": "retrain",
+   "pos": "v",
+   "def": "to learn new skills so that you can do a different kind of work",
+   "ex": "At 50, she retrained as a software tester.",
+   "lessons": [
+    "talk_robots_and_jobs_b2c1"
+   ]
+  },
+  "Luddite": {
+   "w": "Luddite",
+   "pos": "n",
+   "def": "a person who is against new technology, named after English workers who broke machines in the 1800s",
+   "ex": "Don't be such a Luddite: the new system is easy to use.",
+   "lessons": [
+    "talk_robots_and_jobs_b2c1"
+   ]
+  },
+  "wash up": {
+   "w": "wash up",
+   "pos": "v",
+   "def": "to clean the plates, cups and pans after a meal",
+   "ex": "I cook, and my brother washes up.",
+   "lessons": [
+    "talk_sharing_housework_a2b1"
+   ]
+  },
+  "mental load": {
+   "w": "mental load",
+   "pos": "n",
+   "def": "the invisible work of planning, remembering and organising everything a home needs",
+   "ex": "She carries the mental load: she knows when every bill is due.",
+   "lessons": [
+    "talk_sharing_housework_b2c1"
+   ]
+  },
+  "pull your weight": {
+   "w": "pull your weight",
+   "pos": "idiom",
+   "def": "to do your fair part of the work in a group",
+   "ex": "Everyone in a shared flat should pull their weight.",
+   "lessons": [
+    "talk_sharing_housework_b2c1"
+   ]
+  },
+  "domestic": {
+   "w": "domestic",
+   "pos": "adj",
+   "def": "connected with the home and family life",
+   "ex": "Cooking and cleaning are domestic tasks that never end.",
+   "lessons": [
+    "talk_sharing_housework_b2c1"
+   ]
+  },
+  "cohabit": {
+   "w": "cohabit",
+   "pos": "v",
+   "def": "to live together as a couple without being married",
+   "ex": "More couples now cohabit before they marry.",
+   "lessons": [
+    "talk_marriage_b2c1"
+   ]
+  },
+  "tie the knot": {
+   "w": "tie the knot",
+   "pos": "idiom",
+   "def": "to get married",
+   "ex": "They finally tied the knot after twelve years together.",
+   "lessons": [
+    "talk_marriage_b2c1"
+   ]
+  },
+  "civil ceremony": {
+   "w": "civil ceremony",
+   "pos": "n",
+   "def": "a wedding led by a public official, not by a religious leader",
+   "ex": "They had a civil ceremony at the town hall.",
+   "lessons": [
+    "talk_marriage_b2c1"
+   ]
+  },
+  "prenuptial agreement": {
+   "w": "prenuptial agreement",
+   "pos": "n",
+   "def": "a legal document, signed before a wedding, that says how money and property will be divided if the couple separate",
+   "ex": "Her lawyer advised her to sign a prenuptial agreement.",
+   "lessons": [
+    "talk_marriage_b2c1"
+   ]
+  },
+  "home-cooked": {
+   "w": "home-cooked",
+   "pos": "adj",
+   "def": "made in your own kitchen, not bought ready to eat",
+   "ex": "Nothing beats a home-cooked meal after a long trip.",
+   "lessons": [
+    "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "delivery app": {
+   "w": "delivery app",
+   "pos": "n",
+   "def": "a phone program that lets you order restaurant food to your door",
+   "ex": "I ordered noodles on a delivery app, and they came in twenty minutes.",
+   "lessons": [
+    "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "dine out": {
+   "w": "dine out",
+   "pos": "v",
+   "def": "to eat a meal in a restaurant",
+   "ex": "We dine out once a month as a treat.",
+   "lessons": [
+    "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "meal prep": {
+   "w": "meal prep",
+   "pos": "n",
+   "def": "cooking food for several days in advance, often at the weekend",
+   "ex": "Meal prep on Sunday saves me time all week.",
+   "lessons": [
+    "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "markup": {
+   "w": "markup",
+   "pos": "n",
+   "def": "the extra amount a seller adds to the cost of something to make a profit",
+   "ex": "The markup on wine in restaurants can be very high.",
+   "lessons": [
+    "talk_cooking_at_home_b2c1"
    ]
   }
  }
