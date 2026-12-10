@@ -7059,6 +7059,87 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "rs_y10_aut1_19_02",
+   "title": "The Trinity: One God in Three Persons",
+   "level": "",
+   "words": [
+    "trinity",
+    "father",
+    "son",
+    "holy spirit",
+    "person",
+    "baptism",
+    "creed",
+    "mystery"
+   ]
+  },
+  {
+   "id": "rs_y10_aut1_19_03",
+   "title": "Why Is There Suffering? Christianity and the Problem of Evil",
+   "level": "",
+   "words": [
+    "natural evil",
+    "moral evil",
+    "atheist",
+    "theodicy",
+    "free will",
+    "fall",
+    "soul-making",
+    "chaplain"
+   ]
+  },
+  {
+   "id": "rs_y10_aut1_19_04",
+   "title": "Creation: Christian Beliefs About How the World Began",
+   "level": "",
+   "words": [
+    "creation",
+    "genesis",
+    "ex nihilo",
+    "word",
+    "imago dei",
+    "stewardship",
+    "literal",
+    "creationist",
+    "evolution"
+   ]
+  },
+  {
+   "id": "rs_y10_aut1_19_05",
+   "title": "Jesus, God Made Human: The Incarnation",
+   "level": "",
+   "words": [
+    "incarnation",
+    "virgin birth",
+    "gospel",
+    "son of god",
+    "christ",
+    "messiah",
+    "miracle",
+    "sin",
+    "salvation"
+   ]
+  },
+  {
+   "id": "rs_y10_aut1_19_06",
+   "title": "Christian Beliefs About God: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "monotheism",
+    "omnipotent",
+    "omnibenevolent",
+    "just",
+    "trinity",
+    "natural evil",
+    "moral evil",
+    "free will",
+    "creation",
+    "stewardship",
+    "incarnation",
+    "messiah"
+   ]
+  },
+  {
    "id": "say_bridge_c1",
    "title": "Twelve Times the Same Question",
    "level": "",
@@ -20723,66 +20804,6 @@ window.WORDBANK={
     "deliberate",
     "appeal",
     "zone"
-   ]
-  },
-  {
-   "id": "rs_y10_aut1_19_02",
-   "title": "One God, Three Persons: The Trinity - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "trinity",
-    "divine",
-    "doctrine",
-    "baptism",
-    "worship",
-    "distinct",
-    "analogy",
-    "heresy"
-   ]
-  },
-  {
-   "id": "rs_y10_aut1_19_03",
-   "title": "The Problem of Evil and Suffering - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "suffering",
-    "theodicy",
-    "free will",
-    "moral evil",
-    "natural evil",
-    "injustice",
-    "compassionate",
-    "incompatible"
-   ]
-  },
-  {
-   "id": "rs_y10_aut1_19_04",
-   "title": "In the Beginning: Creation - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "stewardship",
-    "dominion",
-    "literal",
-    "metaphorical",
-    "creator",
-    "evolution",
-    "dignity",
-    "interpretation"
-   ]
-  },
-  {
-   "id": "rs_y10_aut1_19_05",
-   "title": "God Became Human: The Incarnation - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "incarnation",
-    "divinity",
-    "humanity",
-    "flesh",
-    "redemption",
-    "scripture",
-    "significance",
-    "eternal"
    ]
   },
   {
@@ -42133,20 +42154,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "rs_y10_aut1_19_06",
-   "title": "Assessment: Christianity Beliefs Part 1 - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "omnipotent",
-    "omniscient",
-    "transcendent",
-    "immanent",
-    "incarnation",
-    "attribute",
-    "stewardship"
-   ]
-  },
-  {
    "id": "rs_y10_aut2_20_06",
    "title": "Assessment: Christianity Beliefs Part 2 - Year 10 Religious Studies",
    "level": "",
@@ -49817,11 +49824,12 @@ window.WORDBANK={
   },
   "father": {
    "w": "father",
-   "pos": "n",
+   "pos": "noun",
    "def": "your male parent",
-   "ex": "Her father was often difficult with her.",
+   "ex": "At Jesus' baptism, the Father spoke from heaven.",
    "lessons": [
     "a1s_04_family",
+    "rs_y10_aut1_19_02",
     "techniques_eveline_a2b1"
    ]
   },
@@ -55024,9 +55032,10 @@ window.WORDBANK={
    "w": "fall",
    "pos": "verb — fell / fallen",
    "def": "To go down — for example a number, a price or a person.",
-   "ex": "The tree fell on both men.\" / \"Be careful — do not fall!",
+   "ex": "Many Christians believe suffering came into the world after the Fall.",
    "lessons": [
     "bc_airace_a2b1",
+    "rs_y10_aut1_19_03",
     "techniques_rip_van_winkle",
     "techniques_the_interlopers_a2b1",
     "techniques_the_last_leaf_a2b1",
@@ -58013,8 +58022,7 @@ window.WORDBANK={
     "tib_swot_b2",
     "rs_y10_sum1_23_03",
     "rs_y7_aut2_02_03",
-    "bc_ielts_two_part_questions_b2c1",
-    "rs_y10_aut1_19_06"
+    "bc_ielts_two_part_questions_b2c1"
    ]
   },
   "assemble": {
@@ -60684,10 +60692,10 @@ window.WORDBANK={
     "bc_patagonia_c1",
     "bc_rachel_carson_c1",
     "discuss_c1_ib_poetry_mary_oliver",
-    "rs_y7_sum1_05_01",
     "rs_y10_aut1_19_04",
-    "rs_y9_spr2_16_05",
     "rs_y10_aut1_19_06",
+    "rs_y7_sum1_05_01",
+    "rs_y9_spr2_16_05",
     "rs_y11_sum2_30_02"
    ]
   },
@@ -61037,8 +61045,7 @@ window.WORDBANK={
     "bc_rumi_c1",
     "rs_y7_aut2_02_01",
     "rs_y7_spr2_04_06",
-    "rs_y9_aut1_13_01",
-    "rs_y10_aut1_19_06"
+    "rs_y9_aut1_13_01"
    ]
   },
   "ego": {
@@ -64430,7 +64437,6 @@ window.WORDBANK={
     "behind_the_screen_schindlers_list",
     "behind_the_screen_whiplash",
     "rs_y10_aut2_20_05",
-    "rs_y10_aut1_19_05",
     "Rhetorical Devices in British Literary History",
     "lesson_review_sheet",
     "cpe_read_c2_15_right_to_forget",
@@ -65323,8 +65329,7 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_the_truman_show",
     "rs_y7_aut2_02_01",
-    "rs_y9_aut1_13_01",
-    "rs_y10_aut1_19_06"
+    "rs_y9_aut1_13_01"
    ]
   },
   "contrive": {
@@ -67955,7 +67960,6 @@ window.WORDBANK={
     "the_art_of_the_analogy_c2",
     "the_curse_of_knowledge_c2",
     "rs_y7_aut2_02_02",
-    "rs_y10_aut1_19_02",
     "rhetorical_devices_british_texts_interactive",
     "bc_explain_intuitively_c1",
     "sp_b1_29_reformulation",
@@ -68139,7 +68143,6 @@ window.WORDBANK={
     "piranesi_bc_meaning",
     "gr_b2_the_courtroom",
     "rs_y7_spr1_03_06",
-    "rs_y10_aut1_19_04",
     "rs_y9_aut2_14_02",
     "playing_the_room",
     "ib_lesson_04_pacer_framework"
@@ -68445,13 +68448,14 @@ window.WORDBANK={
   },
   "free will": {
    "w": "free will",
-   "pos": "n",
+   "pos": "noun",
    "def": "to act of your own free will; the problem of free will. The opposite idea is determinism.",
-   "ex": "",
+   "ex": "Augustine said God gave humans free will because forced love is not real love.",
    "lessons": [
     "discuss_c1_will_to_believe",
-    "rs_y10_sum1_23_05",
     "rs_y10_aut1_19_03",
+    "rs_y10_aut1_19_06",
+    "rs_y10_sum1_23_05",
     "rs_y8_aut2_08_03"
    ]
   },
@@ -77217,8 +77221,7 @@ window.WORDBANK={
     "odyssey_mary_i",
     "short_history_joan_of_arc",
     "short_history_the_printing_press",
-    "short_history_the_renaissance",
-    "rs_y10_aut1_19_02"
+    "short_history_the_renaissance"
    ]
   },
   "burn at the stake": {
@@ -81750,9 +81753,10 @@ window.WORDBANK={
    "w": "monotheism",
    "pos": "noun",
    "def": "believing that there is only one God",
-   "ex": "Christianity, Judaism and Islam all teach monotheism.",
+   "ex": "Christianity is a form of monotheism, even though Christians speak of Father, Son and Holy Spirit.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y10_aut1_19_06",
     "rs_y10_sum1_23_02",
     "rs_y7_aut2_02_01",
     "rs_y11_sum1_29_03",
@@ -81766,10 +81770,10 @@ window.WORDBANK={
    "ex": "Christians pray because they believe God is omnipotent and can change things.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y10_aut1_19_06",
     "rs_y7_aut2_02_01",
     "rs_y8_aut2_08_01",
-    "rs_y9_aut1_13_01",
-    "rs_y10_aut1_19_06"
+    "rs_y9_aut1_13_01"
    ]
   },
   "omnibenevolent": {
@@ -81778,7 +81782,8 @@ window.WORDBANK={
    "def": "all-loving; completely good and loving towards everyone",
    "ex": "The parable of the lost son shows an omnibenevolent God who welcomes people back.",
    "lessons": [
-    "rs_y10_aut1_19_01"
+    "rs_y10_aut1_19_01",
+    "rs_y10_aut1_19_06"
    ]
   },
   "just": {
@@ -81788,6 +81793,7 @@ window.WORDBANK={
    "ex": "Because God is just, Christians believe everyone will one day be judged.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y10_aut1_19_06",
     "rs_y11_spr2_28_02",
     "a1p_43_present_perfect_vs_past"
    ]
@@ -81838,8 +81844,327 @@ window.WORDBANK={
     "rs_y10_aut1_19_01",
     "short_history_the_pyramids",
     "rs_y7_spr2_04_06",
-    "rs_y10_aut1_19_02",
     "rs_y10_spr1_21_06"
+   ]
+  },
+  "trinity": {
+   "w": "trinity",
+   "pos": "noun",
+   "def": "the Christian belief that the one God is Father, Son and Holy Spirit",
+   "ex": "The shield of the Trinity shows that each person is God, but they are not each other.",
+   "lessons": [
+    "rs_y10_aut1_19_02",
+    "rs_y10_aut1_19_06",
+    "rs_y7_aut2_02_02"
+   ]
+  },
+  "son": {
+   "w": "son",
+   "pos": "noun",
+   "def": "the second person of the Trinity: God who lived a human life as Jesus",
+   "ex": "Christians believe Jesus the Son is fully God.",
+   "lessons": [
+    "rs_y10_aut1_19_02"
+   ]
+  },
+  "holy spirit": {
+   "w": "holy spirit",
+   "pos": "noun",
+   "def": "the third person of the Trinity: God at work in people and in the world today",
+   "ex": "Christians pray for the Holy Spirit to give them strength.",
+   "lessons": [
+    "rs_y10_aut1_19_02"
+   ]
+  },
+  "person": {
+   "w": "person",
+   "pos": "noun",
+   "def": "in the Trinity, one of the three ways the one God really exists, each with its own name and part; it does not mean a human being",
+   "ex": "God is one God in three persons.",
+   "lessons": [
+    "rs_y10_aut1_19_02"
+   ]
+  },
+  "baptism": {
+   "w": "baptism",
+   "pos": "noun",
+   "def": "a ceremony using water to welcome someone into the Christian faith, as a sign of a fresh start with God",
+   "ex": "At her baptism, the priest poured water on her head three times.",
+   "lessons": [
+    "rs_y10_aut1_19_02",
+    "rs_y10_spr1_21_03",
+    "rs_y8_spr1_09_04",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "creed": {
+   "w": "creed",
+   "pos": "noun",
+   "def": "a short statement of what a religion believes, often said aloud together",
+   "ex": "The Nicene Creed begins 'We believe in one God'.",
+   "lessons": [
+    "rs_y10_aut1_19_02",
+    "rs_y10_aut2_20_02",
+    "rs_y9_sum2_18_02"
+   ]
+  },
+  "mystery": {
+   "w": "mystery",
+   "pos": "noun",
+   "def": "in religion, something believed to be true about God that human minds can never fully understand",
+   "ex": "How the ancient builders moved such huge stones is still not fully explained — it is a real mystery.",
+   "lessons": [
+    "rs_y10_aut1_19_02",
+    "story_b1b2_the_body",
+    "rs_y10_spr1_21_04",
+    "rs_y7_aut2_02_02",
+    "su_a2_76_films_and_entertainment",
+    "short_history_agatha_christie_a2b1",
+    "short_history_stonehenge_a2b1",
+    "short_history_the_mary_celeste_a2b1",
+    "lesson_29_modal_perfects",
+    "short_history_amelia_earhart_a2b1",
+    "short_history_the_bermuda_triangle_a2b1"
+   ]
+  },
+  "natural evil": {
+   "w": "natural evil",
+   "pos": "noun",
+   "def": "suffering caused by nature, which nobody chose, such as floods, earthquakes and disease",
+   "ex": "The earthquake was an example of natural evil.",
+   "lessons": [
+    "rs_y10_aut1_19_03",
+    "rs_y10_aut1_19_06"
+   ]
+  },
+  "moral evil": {
+   "w": "moral evil",
+   "pos": "noun",
+   "def": "suffering caused by people's choices, such as war, crime and bullying",
+   "ex": "Bullying is moral evil, because someone chooses to hurt another person.",
+   "lessons": [
+    "rs_y10_aut1_19_03",
+    "rs_y10_aut1_19_06"
+   ]
+  },
+  "atheist": {
+   "w": "atheist",
+   "pos": "noun",
+   "def": "a person who believes there is no God",
+   "ex": "Many atheists say that suffering shows there is no loving God.",
+   "lessons": [
+    "rs_y10_aut1_19_03",
+    "rs_y7_aut1_01_01",
+    "epicurean_09_epicurean_gods"
+   ]
+  },
+  "theodicy": {
+   "w": "theodicy",
+   "pos": "noun",
+   "def": "an answer that tries to explain why a good God allows suffering",
+   "ex": "Augustine's theodicy is based on free will.",
+   "lessons": [
+    "rs_y10_aut1_19_03",
+    "rs_y8_aut2_08_01",
+    "rs_y8_aut2_08_06"
+   ]
+  },
+  "soul-making": {
+   "w": "soul-making",
+   "pos": "noun",
+   "def": "the idea that hard times help people grow into good, strong people",
+   "ex": "Irenaeus saw the world as a place of soul-making, like a school.",
+   "lessons": [
+    "rs_y10_aut1_19_03"
+   ]
+  },
+  "chaplain": {
+   "w": "chaplain",
+   "pos": "noun",
+   "def": "a minister who works in a hospital, prison, school or the army, caring for people there",
+   "ex": "The hospital chaplain sat with the family all night.",
+   "lessons": [
+    "rs_y10_aut1_19_03",
+    "rs_y11_spr2_28_04"
+   ]
+  },
+  "creation": {
+   "w": "creation",
+   "pos": "noun",
+   "def": "the making of the universe and everything in it; Christians believe God did this",
+   "ex": "The first chapter of the Bible tells the story of creation in six days.",
+   "lessons": [
+    "rs_y10_aut1_19_04",
+    "rs_y10_aut1_19_06",
+    "rs_y7_sum1_05_01"
+   ]
+  },
+  "genesis": {
+   "w": "genesis",
+   "pos": "noun",
+   "def": "the first book of the Bible; its name means \"beginning\"",
+   "ex": "Genesis opens with the words 'In the beginning God created the heaven and the earth.'",
+   "lessons": [
+    "rs_y10_aut1_19_04"
+   ]
+  },
+  "ex nihilo": {
+   "w": "ex nihilo",
+   "pos": "phrase",
+   "def": "Latin for \"out of nothing\"; God made the world without using anything that was already there",
+   "ex": "Christians believe God created the universe ex nihilo.",
+   "lessons": [
+    "rs_y10_aut1_19_04"
+   ]
+  },
+  "word": {
+   "w": "word",
+   "pos": "noun",
+   "def": "John's name for the Son, the second person of the Trinity, through whom everything was made; in Greek, Logos",
+   "ex": "John says that all things were made by the Word.",
+   "lessons": [
+    "rs_y10_aut1_19_04",
+    "world_mena_languages_a2",
+    "world_na_english_a2"
+   ]
+  },
+  "imago dei": {
+   "w": "imago dei",
+   "pos": "phrase",
+   "def": "Latin for \"the image of God\"; the belief that humans are made to be like God in some ways",
+   "ex": "Because of imago Dei, Christians believe every human life is precious.",
+   "lessons": [
+    "rs_y10_aut1_19_04"
+   ]
+  },
+  "literal": {
+   "w": "literal",
+   "pos": "adjective",
+   "def": "taking words exactly as they are written, as plain fact",
+   "ex": "A literal reading of Genesis says the world was made in six 24-hour days.",
+   "lessons": [
+    "rs_y10_aut1_19_04",
+    "thinker_b2_16_averroes",
+    "gr_b2_the_translator",
+    "rs_y7_spr1_03_01",
+    "talk_ai_and_language_learning_b2c1",
+    "rs_y9_sum1_17_02",
+    "rs_y10_aut2_20_06"
+   ]
+  },
+  "creationist": {
+   "w": "creationist",
+   "pos": "noun",
+   "def": "a person who believes the Genesis creation stories are exactly, factually true",
+   "ex": "A creationist believes the world is only a few thousand years old.",
+   "lessons": [
+    "rs_y10_aut1_19_04"
+   ]
+  },
+  "evolution": {
+   "w": "evolution",
+   "pos": "noun",
+   "def": "the scientific theory that living things slowly changed over millions of years into the many kinds alive today",
+   "ex": "Many Christians believe God used evolution to bring about life.",
+   "lessons": [
+    "rs_y10_aut1_19_04",
+    "rs_y11_spr1_27_04",
+    "rs_y9_aut2_14_03",
+    "cpe_read_c2_06_cooking_human"
+   ]
+  },
+  "incarnation": {
+   "w": "incarnation",
+   "pos": "noun",
+   "def": "God becoming a human being in Jesus; literally \"coming into flesh\"",
+   "ex": "Christians celebrate the incarnation at Christmas.",
+   "lessons": [
+    "rs_y10_aut1_19_05",
+    "rs_y10_aut1_19_06"
+   ]
+  },
+  "virgin birth": {
+   "w": "virgin birth",
+   "pos": "noun",
+   "def": "the belief that Mary became pregnant with Jesus without a human father, by the power of the Holy Spirit",
+   "ex": "Matthew's Gospel describes the virgin birth.",
+   "lessons": [
+    "rs_y10_aut1_19_05"
+   ]
+  },
+  "gospel": {
+   "w": "gospel",
+   "pos": "noun",
+   "def": "one of the four books of the Bible (Matthew, Mark, Luke and John) that tell the story of Jesus' life",
+   "ex": "Luke's Gospel tells us about the shepherds.",
+   "lessons": [
+    "rs_y10_aut1_19_05"
+   ]
+  },
+  "son of god": {
+   "w": "son of god",
+   "pos": "noun",
+   "def": "a title for Jesus showing that he shares God's own nature",
+   "ex": "The angel told Mary her baby would be called the Son of God.",
+   "lessons": [
+    "rs_y10_aut1_19_05"
+   ]
+  },
+  "christ": {
+   "w": "christ",
+   "pos": "noun",
+   "def": "a Greek title meaning \"the chosen one\"; the king God promised to send",
+   "ex": "Peter said to Jesus, 'Thou art the Christ.'",
+   "lessons": [
+    "rs_y10_aut1_19_05"
+   ]
+  },
+  "messiah": {
+   "w": "messiah",
+   "pos": "noun",
+   "def": "the Hebrew word for the chosen king that God promised to send to his people",
+   "ex": "Christians believe Jesus was the Messiah the Jewish prophets spoke about.",
+   "lessons": [
+    "rs_y10_aut1_19_05",
+    "rs_y10_aut1_19_06",
+    "rs_y8_aut1_07_03"
+   ]
+  },
+  "miracle": {
+   "w": "miracle",
+   "pos": "noun",
+   "def": "an amazing event that the laws of nature cannot explain, believed to be done by God",
+   "ex": "Turning water into wine was Jesus' first miracle in John's Gospel.",
+   "lessons": [
+    "rs_y10_aut1_19_05",
+    "rs_y10_spr2_22_01",
+    "rs_y8_sum2_12_03",
+    "rs_y9_aut2_14_04",
+    "bc_aliens_probability_b2c1",
+    "rs_y9_aut2_14_06"
+   ]
+  },
+  "sin": {
+   "w": "sin",
+   "pos": "noun",
+   "def": "a wrong thing done against God's will, which Christians believe separates people from God",
+   "ex": "Jesus shocked people by forgiving a man's sins.",
+   "lessons": [
+    "rs_y10_aut1_19_05",
+    "rs_y10_aut2_20_01",
+    "rs_y9_sum2_18_02"
+   ]
+  },
+  "salvation": {
+   "w": "salvation",
+   "pos": "noun",
+   "def": "being saved from sin and brought back to God",
+   "ex": "Christians believe the incarnation made salvation possible.",
+   "lessons": [
+    "rs_y10_aut1_19_05",
+    "rs_y10_aut2_20_04",
+    "rs_y7_sum1_05_03",
+    "rs_y10_aut2_20_06"
    ]
   },
   "relentless": {
@@ -85366,7 +85691,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_nelson_mandela",
     "rs_y11_aut2_26_05",
-    "rs_y10_aut1_19_03",
     "rs_y8_spr2_10_05"
    ]
   },
@@ -90756,24 +91080,6 @@ window.WORDBANK={
     "ielts_lesson_4_time_management"
    ]
   },
-  "mystery": {
-   "w": "mystery",
-   "pos": "n",
-   "def": "something that people cannot understand or explain",
-   "ex": "How the ancient builders moved such huge stones is still not fully explained — it is a real mystery.",
-   "lessons": [
-    "story_b1b2_the_body",
-    "rs_y10_spr1_21_04",
-    "rs_y7_aut2_02_02",
-    "su_a2_76_films_and_entertainment",
-    "short_history_agatha_christie_a2b1",
-    "short_history_stonehenge_a2b1",
-    "short_history_the_mary_celeste_a2b1",
-    "lesson_29_modal_perfects",
-    "short_history_amelia_earhart_a2b1",
-    "short_history_the_bermuda_triangle_a2b1"
-   ]
-  },
   "puzzle": {
    "w": "puzzle",
    "pos": "v",
@@ -93499,7 +93805,6 @@ window.WORDBANK={
     "thinker_b2_27_kant",
     "thinker_b2_38_weil",
     "rs_y11_spr1_27_04",
-    "rs_y10_aut1_19_04",
     "someone_i_admire_b2c1",
     "rs_y9_spr1_15_01",
     "lf_20_being_dumped",
@@ -96190,7 +96495,6 @@ window.WORDBANK={
    "ex": "For three centuries the empire held dominion over half the known world — and then, within a single generation, lost everything.",
    "lessons": [
     "techniques_the_masque_of_the_red_death",
-    "rs_y10_aut1_19_04",
     "rs_y11_sum2_30_02"
    ]
   },
@@ -97210,7 +97514,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_the_spiders_thread",
     "bc_women_political_leaders_c1",
-    "rs_y10_aut1_19_03",
     "rs_y8_aut2_08_04",
     "qf_falsefriend_russian_sympathetic"
    ]
@@ -98959,21 +99262,6 @@ window.WORDBANK={
     "thinker_b2_15_avicenna"
    ]
   },
-  "literal": {
-   "w": "literal",
-   "pos": "adj",
-   "def": "taking the basic, exact meaning of words, not an imaginative one",
-   "ex": "'It's raining cats and dogs' doesn't have a literal meaning.",
-   "lessons": [
-    "thinker_b2_16_averroes",
-    "gr_b2_the_translator",
-    "rs_y7_spr1_03_01",
-    "rs_y10_aut1_19_04",
-    "talk_ai_and_language_learning_b2c1",
-    "rs_y9_sum1_17_02",
-    "rs_y10_aut2_20_06"
-   ]
-  },
   "coexist": {
    "w": "coexist",
    "pos": "v",
@@ -99239,7 +99527,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_24_leibniz",
     "thinker_b2_29_schopenhauer",
-    "rs_y10_aut1_19_03",
     "rs_y8_aut2_08_01"
    ]
   },
@@ -100529,7 +100816,6 @@ window.WORDBANK={
     "tib_ooda_b2",
     "rs_y7_aut2_02_02",
     "gr_warmup_b2_hot_takes_belief",
-    "rs_y10_aut1_19_02",
     "rs_y8_aut1_07_04",
     "wp_02_everything_flows",
     "rs_y11_sum1_29_01"
@@ -100921,7 +101207,6 @@ window.WORDBANK={
    "ex": "He resigned because the company's new direction was incompatible with his values.",
    "lessons": [
     "tib_venn_b2",
-    "rs_y10_aut1_19_03",
     "rs_y8_aut2_08_02",
     "epicurean_21_hidden_currents",
     "acad_b2_07_essay_structure"
@@ -104338,16 +104623,6 @@ window.WORDBANK={
     "sp_prep_a2_06"
    ]
   },
-  "word": {
-   "w": "word",
-   "pos": "n",
-   "def": "a group of letters with a meaning.  is an Arabic word in English.”",
-   "ex": "I do not know that word.",
-   "lessons": [
-    "world_mena_languages_a2",
-    "world_na_english_a2"
-   ]
-  },
   "renewable": {
    "w": "renewable",
    "pos": "adj",
@@ -104605,7 +104880,6 @@ window.WORDBANK={
    "lessons": [
     "world_na_background",
     "rs_y7_aut2_02_02",
-    "rs_y10_aut1_19_02",
     "bc_building_your_brand_c1",
     "ielts_lesson_10_two_part_questions",
     "lesson-04-memory-palace"
@@ -108103,7 +108377,6 @@ window.WORDBANK={
    "ex": "Few people saw the significance of the discovery at first.",
    "lessons": [
     "gr_b2_time_auction",
-    "rs_y10_aut1_19_05",
     "acad_b1_21_asking_good_questions",
     "acad_c2_11_thesis_defence",
     "lesson_world_war_2_interactive",
@@ -108880,17 +109153,6 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_weather"
    ]
   },
-  "salvation": {
-   "w": "salvation",
-   "pos": "n",
-   "def": "being saved from sin and its results, in Christian belief",
-   "ex": "Christians believe salvation comes through faith in Jesus.",
-   "lessons": [
-    "rs_y10_aut2_20_04",
-    "rs_y7_sum1_05_03",
-    "rs_y10_aut2_20_06"
-   ]
-  },
   "original sin": {
    "w": "original sin",
    "pos": "n",
@@ -109096,18 +109358,6 @@ window.WORDBANK={
     "rs_y10_spr1_21_02"
    ]
   },
-  "baptism": {
-   "w": "baptism",
-   "pos": "n",
-   "def": "a ceremony using water to welcome someone into the Church",
-   "ex": "Their baby's baptism was held last Sunday.",
-   "lessons": [
-    "rs_y10_spr1_21_03",
-    "rs_y10_aut1_19_02",
-    "rs_y8_spr1_09_04",
-    "rs_y10_spr1_21_06"
-   ]
-  },
   "immersion": {
    "w": "immersion",
    "pos": "n",
@@ -109233,19 +109483,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_spr2_22_01",
     "rs_y11_sum1_29_02"
-   ]
-  },
-  "miracle": {
-   "w": "miracle",
-   "pos": "n",
-   "def": "an amazing event believed to be caused by God",
-   "ex": "They believe a miracle happened there.",
-   "lessons": [
-    "rs_y10_spr2_22_01",
-    "rs_y8_sum2_12_03",
-    "rs_y9_aut2_14_04",
-    "bc_aliens_probability_b2c1",
-    "rs_y9_aut2_14_06"
    ]
   },
   "reflection": {
@@ -110467,18 +110704,6 @@ window.WORDBANK={
     "wr_b1_persuasive_peel"
    ]
   },
-  "evolution": {
-   "w": "evolution",
-   "pos": "n",
-   "def": "the slow change of living things over many generations",
-   "ex": "Many Christians accept evolution as God's method.",
-   "lessons": [
-    "rs_y11_spr1_27_04",
-    "rs_y10_aut1_19_04",
-    "rs_y9_aut2_14_03",
-    "cpe_read_c2_06_cooking_human"
-   ]
-  },
   "cosmology": {
    "w": "cosmology",
    "pos": "n",
@@ -110689,15 +110914,6 @@ window.WORDBANK={
     "rs_y11_sum2_30_04"
    ]
   },
-  "chaplain": {
-   "w": "chaplain",
-   "pos": "n",
-   "def": "a religious leader who works in a prison or hospital",
-   "ex": "The prison chaplain visits every inmate.",
-   "lessons": [
-    "rs_y11_spr2_28_04"
-   ]
-  },
   "death penalty": {
    "w": "death penalty",
    "pos": "n",
@@ -110748,16 +110964,6 @@ window.WORDBANK={
     "epicurean_20_epicurus_as_villain",
     "rs_y7_sum2_06_06",
     "rs_y9_sum1_17_06"
-   ]
-  },
-  "atheist": {
-   "w": "atheist",
-   "pos": "n",
-   "def": "a person who believes there is no God",
-   "ex": "An atheist does not believe in any god.",
-   "lessons": [
-    "rs_y7_aut1_01_01",
-    "epicurean_09_epicurean_gods"
    ]
   },
   "agnostic": {
@@ -111018,8 +111224,7 @@ window.WORDBANK={
    "ex": "An immanent God is close to people.",
    "lessons": [
     "rs_y7_aut2_02_01",
-    "rs_y9_aut1_13_01",
-    "rs_y10_aut1_19_06"
+    "rs_y9_aut1_13_01"
    ]
   },
   "unknowable": {
@@ -111030,16 +111235,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_aut2_02_01",
     "cpe_read_c2_11_cathedral_thinking"
-   ]
-  },
-  "trinity": {
-   "w": "trinity",
-   "pos": "n",
-   "def": "the Christian belief in one God as three persons",
-   "ex": "The Trinity is a key Christian belief.",
-   "lessons": [
-    "rs_y7_aut2_02_02",
-    "rs_y10_aut1_19_02"
    ]
   },
   "incarnate": {
@@ -111143,7 +111338,6 @@ window.WORDBANK={
    "ex": "Hindus believe Brahman is eternal and unchanging.",
    "lessons": [
     "rs_y7_aut2_02_04",
-    "rs_y10_aut1_19_05",
     "rs_y10_aut2_20_03",
     "epicurean_26_baptizing_atoms",
     "rs_y11_sum1_29_01"
@@ -111264,7 +111458,6 @@ window.WORDBANK={
    "ex": "Many believers read scripture every day.",
    "lessons": [
     "rs_y7_spr1_03_01",
-    "rs_y10_aut1_19_05",
     "rs_y9_sum2_18_01"
    ]
   },
@@ -111670,15 +111863,6 @@ window.WORDBANK={
     "rs_y7_spr2_04_06"
    ]
   },
-  "creation": {
-   "w": "creation",
-   "pos": "n",
-   "def": "the making of the world and everything in it",
-   "ex": "Every religion has its own creation story.",
-   "lessons": [
-    "rs_y7_sum1_05_01"
-   ]
-  },
   "cosmos": {
    "w": "cosmos",
    "pos": "n",
@@ -111713,7 +111897,6 @@ window.WORDBANK={
    "ex": "Many read the creation story as metaphorical.",
    "lessons": [
     "rs_y7_sum1_05_01",
-    "rs_y10_aut1_19_04",
     "rs_y9_aut2_14_02",
     "rs_y10_aut2_20_06"
    ]
@@ -118057,94 +118240,6 @@ window.WORDBANK={
     "rp_40_the_ticket_inspector"
    ]
   },
-  "divine": {
-   "w": "divine",
-   "pos": "adj",
-   "def": "coming from or being God",
-   "ex": "Christians believe Jesus is both human and divine.",
-   "lessons": [
-    "rs_y10_aut1_19_02"
-   ]
-  },
-  "theodicy": {
-   "w": "theodicy",
-   "pos": "n",
-   "def": "an argument explaining why a good God allows evil",
-   "ex": "Free will is one famous theodicy.",
-   "lessons": [
-    "rs_y10_aut1_19_03",
-    "rs_y8_aut2_08_01",
-    "rs_y8_aut2_08_06"
-   ]
-  },
-  "moral evil": {
-   "w": "moral evil",
-   "pos": "n",
-   "def": "harm caused by human choices, like cruelty",
-   "ex": "War is an example of moral evil.",
-   "lessons": [
-    "rs_y10_aut1_19_03"
-   ]
-  },
-  "natural evil": {
-   "w": "natural evil",
-   "pos": "n",
-   "def": "harm caused by things like earthquakes and floods, not people",
-   "ex": "An earthquake is a type of natural evil.",
-   "lessons": [
-    "rs_y10_aut1_19_03"
-   ]
-  },
-  "creator": {
-   "w": "creator",
-   "pos": "n",
-   "def": "the person or being that makes something",
-   "ex": "Christians believe God is the creator of everything.",
-   "lessons": [
-    "rs_y10_aut1_19_04",
-    "rs_y9_aut2_14_02",
-    "rs_y9_sum2_18_02"
-   ]
-  },
-  "incarnation": {
-   "w": "incarnation",
-   "pos": "n",
-   "def": "the belief that God became a human in Jesus",
-   "ex": "Christmas is when Christians celebrate the Incarnation.",
-   "lessons": [
-    "rs_y10_aut1_19_05",
-    "rs_y10_aut1_19_06"
-   ]
-  },
-  "divinity": {
-   "w": "divinity",
-   "pos": "n",
-   "def": "the state of being God or a god",
-   "ex": "Christians believe in the divinity of Jesus.",
-   "lessons": [
-    "rs_y10_aut1_19_05",
-    "rs_y11_sum1_29_01"
-   ]
-  },
-  "humanity": {
-   "w": "humanity",
-   "pos": "n",
-   "def": "having ordinary feelings and needs, like hunger and sadness",
-   "ex": "The story shows the humanity of Jesus, who felt hunger.",
-   "lessons": [
-    "rs_y10_aut1_19_05",
-    "b2_80_in_the_news"
-   ]
-  },
-  "flesh": {
-   "w": "flesh",
-   "pos": "n",
-   "def": "the soft part of a human or animal body",
-   "ex": "The Bible says the Word became flesh.",
-   "lessons": [
-    "rs_y10_aut1_19_05"
-   ]
-  },
   "crucifixion": {
    "w": "crucifixion",
    "pos": "n",
@@ -118163,16 +118258,6 @@ window.WORDBANK={
    "ex": "He was accused of blasphemy by the leaders.",
    "lessons": [
     "rs_y10_aut2_20_01"
-   ]
-  },
-  "sin": {
-   "w": "sin",
-   "pos": "n",
-   "def": "an action that is against God's law",
-   "ex": "Christians believe all people have committed sin.",
-   "lessons": [
-    "rs_y10_aut2_20_01",
-    "rs_y9_sum2_18_02"
    ]
   },
   "ascension": {
@@ -118211,16 +118296,6 @@ window.WORDBANK={
    "ex": "Believers say the recovery was miraculous.",
    "lessons": [
     "rs_y10_aut2_20_02"
-   ]
-  },
-  "creed": {
-   "w": "creed",
-   "pos": "n",
-   "def": "a short statement of what a religion believes",
-   "ex": "The creed is said aloud in many churches.",
-   "lessons": [
-    "rs_y10_aut2_20_02",
-    "rs_y9_sum2_18_02"
    ]
   },
   "separation": {
@@ -128308,15 +128383,6 @@ window.WORDBANK={
     "rs_y8_aut1_07_03"
    ]
   },
-  "messiah": {
-   "w": "messiah",
-   "pos": "n",
-   "def": "a promised leader sent by God to save people",
-   "ex": "Christians believe the messiah has already come.",
-   "lessons": [
-    "rs_y8_aut1_07_03"
-   ]
-  },
   "priesthood": {
    "w": "priesthood",
    "pos": "n",
@@ -129522,6 +129588,16 @@ window.WORDBANK={
    "ex": "Geological evidence shows the earth is very old.",
    "lessons": [
     "rs_y9_aut2_14_02"
+   ]
+  },
+  "creator": {
+   "w": "creator",
+   "pos": "n",
+   "def": "a being who makes something",
+   "ex": "Believers see God as the creator of the universe.",
+   "lessons": [
+    "rs_y9_aut2_14_02",
+    "rs_y9_sum2_18_02"
    ]
   },
   "organism": {
@@ -146260,6 +146336,15 @@ window.WORDBANK={
     "b2_79_making_a_complaint"
    ]
   },
+  "humanity": {
+   "w": "humanity",
+   "pos": "n",
+   "def": "all the people in the world together",
+   "ex": "Climate change is a threat to all humanity.",
+   "lessons": [
+    "b2_80_in_the_news"
+   ]
+  },
   "maritime": {
    "w": "maritime",
    "pos": "adj",
@@ -155956,6 +156041,15 @@ window.WORDBANK={
    "ex": "Many believers oppose the plan because of the sanctity of life.",
    "lessons": [
     "rs_y11_spr1_27_06"
+   ]
+  },
+  "divinity": {
+   "w": "divinity",
+   "pos": "n",
+   "def": "the quality of being a god or like a god",
+   "ex": "The ancient people believed in the divinity of their kings.",
+   "lessons": [
+    "rs_y11_sum1_29_01"
    ]
   },
   "prophethood": {
