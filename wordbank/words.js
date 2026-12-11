@@ -3449,6 +3449,23 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "confronting_someone_at_work_b2c1",
+   "title": "Confronting Someone at Work",
+   "level": "B2/C1",
+   "words": [
+    "raise",
+    "candid",
+    "defensive",
+    "undermine",
+    "escalate",
+    "de-escalate",
+    "acknowledge",
+    "hold the line",
+    "hedge",
+    "follow up"
+   ]
+  },
+  {
    "id": "discuss_a2_frankl_meaning",
    "title": "The Freedom Nobody Could Take",
    "level": "",
@@ -64213,6 +64230,7 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_her",
     "business_c1_the_tone_desk_for_leaders",
+    "confronting_someone_at_work_b2c1",
     "discuss_c1_the_steady_voice",
     "persepolis_bc_pictures",
     "skills_c1_interview_starter",
@@ -65119,6 +65137,7 @@ window.WORDBANK={
    "ex": "If they refuse, we'll escalate to their medical director.",
    "lessons": [
     "behind_the_screen_suffragette",
+    "confronting_someone_at_work_b2c1",
     "discuss_b2c1_hinge_moments",
     "short_history_cuban_missile_crisis",
     "skills_c1_senior_interview_2_leadership",
@@ -66703,9 +66722,10 @@ window.WORDBANK={
    "w": "undermine",
    "pos": "verb",
    "def": "to weaken something gradually, especially someone's confidence or authority.",
-   "ex": "The setting undermines the king's claim.",
+   "ex": "Constant last-minute changes undermine the team's confidence.",
    "lessons": [
     "bq_06_free_will_c1",
+    "confronting_someone_at_work_b2c1",
     "discuss_c1_ib_poetry_ozymandias",
     "bp_c2_04_the_power_of_imprecision",
     "wp_30_the_razor",
@@ -67039,6 +67059,7 @@ window.WORDBANK={
    "lessons": [
     "business_c1_the_tone_desk_for_leaders",
     "calibrated_certainty_c2",
+    "confronting_someone_at_work_b2c1",
     "discuss_c1_arrow_of_time",
     "discuss_c1_when_the_story_stops_holding",
     "exam_c1_ielts_speaking_journey",
@@ -67447,6 +67468,100 @@ window.WORDBANK={
     "piranesi_bc_other",
     "techniques_a_jury_of_her_peers",
     "bc_murder_mystery_c1"
+   ]
+  },
+  "raise": {
+   "w": "raise",
+   "pos": "v",
+   "def": "To bring up a subject or a problem so that people discuss it.",
+   "ex": "She raised the issue of overtime at the team meeting.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "end_beat_c1",
+    "tib_fivewhys_b2",
+    "tib_tuckman_b2",
+    "skills_b1b2_trade_fair_objections",
+    "ml_02_the_screen_time_talk",
+    "sp_prep_b1_27"
+   ]
+  },
+  "defensive": {
+   "w": "defensive",
+   "pos": "adj",
+   "def": "Quick to protect yourself from criticism, often by making excuses or blaming others.",
+   "ex": "Try not to get defensive; I'm on your side here.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "rp_20_at_the_library",
+    "rp_24_a_noisy_neighbour",
+    "skills_b1b2_trade_fair_objections",
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "everyday_echoes_phrase_bank",
+    "wk_03_the_presentation",
+    "wk_25_the_joke",
+    "lf_03_the_sibling_who_never_comes"
+   ]
+  },
+  "de-escalate": {
+   "w": "de-escalate",
+   "pos": "v",
+   "def": "To make a tense situation calmer and less serious.",
+   "ex": "Lowering your voice is one of the fastest ways to calm an argument down: it de-escalates it.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "scenario-lessons"
+   ]
+  },
+  "acknowledge": {
+   "w": "acknowledge",
+   "pos": "v",
+   "def": "To say that you accept something is true, or that you understand someone's feelings.",
+   "ex": "The tilt of the head can acknowledge what someone says without agreeing to it.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "odyssey_sweyn",
+    "world_sa_gestures",
+    "acad_b1_25_understanding_feedback",
+    "gr_c1_devils_advocate",
+    "bc_navigating_misunderstandings_c1",
+    "gr_warmup_c1_hot_takes_apology_tour",
+    "skills_b1b2_trade_fair_objections",
+    "st_pro_09_the_crisis_story",
+    "su_a2_52_handling_questions",
+    "c2_pro_17_organisational_politics",
+    "ct_b1_30_combining_skills",
+    "kuba_lesson_1_professional_presence",
+    "prof_c1_01_managing_difficult_conversations",
+    "workplace_conflict_resolution_interactive",
+    "cambridge_cae_writing_essay",
+    "lesson_49_advanced_fluency_challenge",
+    "lf_23_the_receptionist",
+    "sp_b1_27_acknowledging_views",
+    "sp_prep_b1_27",
+    "bc_academic_reading_phd_c1"
+   ]
+  },
+  "hold the line": {
+   "w": "hold the line",
+   "pos": "phr",
+   "def": "To keep calmly to your position or request, without attacking and without giving in.",
+   "ex": "She stayed friendly but held the line: the budget would not change.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "acad_c1_09_hedging_in_academia"
+   ]
+  },
+  "follow up": {
+   "w": "follow up",
+   "pos": "phr v",
+   "def": "To check later that what was agreed is really happening.",
+   "ex": "I'll follow up next week to see how it's going.",
+   "lessons": [
+    "confronting_someone_at_work_b2c1",
+    "acad_b2_14_academic_emails",
+    "closing_meetings_following_up",
+    "skills_a2_trade_fair_contacts",
+    "b2_37_formal_emails"
    ]
   },
   "alive": {
@@ -68891,20 +69006,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "end_beat_c1"
-   ]
-  },
-  "raise": {
-   "w": "raise",
-   "pos": "",
-   "def": "to bring a topic up for discussion; also to make something higher or louder.",
-   "ex": "",
-   "lessons": [
-    "end_beat_c1",
-    "tib_fivewhys_b2",
-    "tib_tuckman_b2",
-    "skills_b1b2_trade_fair_objections",
-    "ml_02_the_screen_time_talk",
-    "sp_prep_b1_27"
    ]
   },
   "pace": {
@@ -78050,34 +78151,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_sweyn"
-   ]
-  },
-  "acknowledge": {
-   "w": "acknowledge",
-   "pos": "v",
-   "def": "to accept or recognise officially.",
-   "ex": "The tilt of the head can acknowledge what someone says without agreeing to it.",
-   "lessons": [
-    "odyssey_sweyn",
-    "world_sa_gestures",
-    "acad_b1_25_understanding_feedback",
-    "gr_c1_devils_advocate",
-    "bc_navigating_misunderstandings_c1",
-    "gr_warmup_c1_hot_takes_apology_tour",
-    "skills_b1b2_trade_fair_objections",
-    "st_pro_09_the_crisis_story",
-    "su_a2_52_handling_questions",
-    "c2_pro_17_organisational_politics",
-    "ct_b1_30_combining_skills",
-    "kuba_lesson_1_professional_presence",
-    "prof_c1_01_managing_difficult_conversations",
-    "workplace_conflict_resolution_interactive",
-    "cambridge_cae_writing_essay",
-    "lesson_49_advanced_fluency_challenge",
-    "lf_23_the_receptionist",
-    "sp_b1_27_acknowledging_views",
-    "sp_prep_b1_27",
-    "bc_academic_reading_phd_c1"
    ]
   },
   "hostages": {
@@ -107772,18 +107845,6 @@ window.WORDBANK={
     "c1_pro_01_strategic_emails"
    ]
   },
-  "follow up": {
-   "w": "follow up",
-   "pos": "phr v",
-   "def": "to contact someone again to continue something already started",
-   "ex": "I will follow up with a phone call next week.",
-   "lessons": [
-    "acad_b2_14_academic_emails",
-    "closing_meetings_following_up",
-    "skills_a2_trade_fair_contacts",
-    "b2_37_formal_emails"
-   ]
-  },
   "cross-examination": {
    "w": "cross-examination",
    "pos": "n",
@@ -108133,15 +108194,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "changed so that it is no longer true or accurate",
    "ex": "The story became distorted as it passed from person to person.",
-   "lessons": [
-    "acad_c1_09_hedging_in_academia"
-   ]
-  },
-  "hold the line": {
-   "w": "hold the line",
-   "pos": "phr",
-   "def": "to refuse to change your position under pressure",
-   "ex": "Despite the pressure, she managed to hold the line on the budget.",
    "lessons": [
     "acad_c1_09_hedging_in_academia"
    ]
@@ -117405,22 +117457,6 @@ window.WORDBANK={
    "lessons": [
     "rp_20_at_the_library",
     "memory_arts_part1"
-   ]
-  },
-  "defensive": {
-   "w": "defensive",
-   "pos": "adj",
-   "def": "acting as if someone is attacking you",
-   "ex": "He got defensive when I asked about the fine.",
-   "lessons": [
-    "rp_20_at_the_library",
-    "rp_24_a_noisy_neighbour",
-    "skills_b1b2_trade_fair_objections",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
-    "everyday_echoes_phrase_bank",
-    "wk_03_the_presentation",
-    "wk_25_the_joke",
-    "lf_03_the_sibling_who_never_comes"
    ]
   },
   "reserve": {
@@ -140017,15 +140053,6 @@ window.WORDBANK={
    "ex": "She listened kindly and offered to come back.",
    "lessons": [
     "sb_03_handling_a_complaint_a2b1"
-   ]
-  },
-  "de-escalate": {
-   "w": "de-escalate",
-   "pos": "v",
-   "def": "to make a tense situation calmer and less serious",
-   "ex": "Stay calm and try to de-escalate the argument.",
-   "lessons": [
-    "scenario-lessons"
    ]
   },
   "outage": {
