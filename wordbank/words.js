@@ -4273,6 +4273,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "ielts_task2_band8_models",
+   "title": "Band 8 Model Essays for Every Question Type",
+   "level": "",
+   "words": [
+    "compulsory",
+    "counterproductive",
+    "outweigh",
+    "exemption",
+    "hybrid",
+    "isolation",
+    "inevitable",
+    "associate"
+   ]
+  },
+  {
    "id": "ielts_task_1_lesson_2_line_graphs",
    "title": "Line Graphs",
    "level": "",
@@ -66996,6 +67011,7 @@ window.WORDBANK={
     "bq_06_free_will_c1",
     "discuss_c1_future_fixed",
     "ib_poetry_05_writing_the_poetry_paragraph",
+    "ielts_task2_band8_models",
     "techniques_appointment_in_samarra",
     "techniques_the_masque_of_the_red_death",
     "thinker_b2_10_zeno",
@@ -70228,6 +70244,7 @@ window.WORDBANK={
    "ex": "For me, the benefits of living in the city outweigh the noise.",
    "lessons": [
     "htp_b2_01_the_hiring_panel",
+    "ielts_task2_band8_models",
     "speaking_b2c1_the_scales",
     "thinker_b2_24_leibniz",
     "acad_c1_03_academic_debate",
@@ -71289,6 +71306,80 @@ window.WORDBANK={
    "lessons": [
     "ielts_task1_band8_models",
     "wp_30_the_razor"
+   ]
+  },
+  "compulsory": {
+   "w": "compulsory",
+   "pos": "adjective",
+   "def": "something you must do because a rule or law says so",
+   "ex": "In some countries, military service is compulsory.",
+   "lessons": [
+    "ielts_task2_band8_models",
+    "pol_05_compulsory",
+    "pol_05_compulsory_a2",
+    "rs_y11_aut1_25_03",
+    "bc_cycling_built_for_speed_c1",
+    "cae_exam_overview",
+    "rs_y8_sum2_12_06",
+    "wr_b1_persuasive_peel"
+   ]
+  },
+  "counterproductive": {
+   "w": "counterproductive",
+   "pos": "adjective",
+   "def": "having the opposite result to the one you wanted",
+   "ex": "Shouting at a nervous child is counterproductive.",
+   "lessons": [
+    "ielts_task2_band8_models"
+   ]
+  },
+  "exemption": {
+   "w": "exemption",
+   "pos": "noun",
+   "def": "permission not to follow a rule that others must follow",
+   "ex": "Taxis have an exemption from the bus-lane rule.",
+   "lessons": [
+    "ielts_task2_band8_models"
+   ]
+  },
+  "hybrid": {
+   "w": "hybrid",
+   "pos": "adjective",
+   "def": "made by mixing two different things",
+   "ex": "Many firms now use a hybrid system of home and office work.",
+   "lessons": [
+    "ielts_task2_band8_models",
+    "nq_02_which_c1",
+    "c1_pro_16_remote_teams",
+    "ml_07_working_from_home",
+    "b2_46_remote_work"
+   ]
+  },
+  "isolation": {
+   "w": "isolation",
+   "pos": "noun",
+   "def": "the feeling or state of being alone and cut off from other people",
+   "ex": "Long hospital stays can cause isolation.",
+   "lessons": [
+    "ielts_task2_band8_models",
+    "gr_warmup_b2_hot_takes_loneliness",
+    "b1_21_cause_and_effect",
+    "talk_city_or_countryside_b2c1",
+    "wp_36_the_best_of_all_worlds",
+    "cpe_read_c1_02_feral_children",
+    "sp_b1_28_advantages_disadvantages",
+    "b1_33_cause_and_effect"
+   ]
+  },
+  "associate": {
+   "w": "associate",
+   "pos": "verb",
+   "def": "to connect two things in your mind",
+   "ex": "Many people associate summer with holidays.",
+   "lessons": [
+    "ielts_task2_band8_models",
+    "discuss_b2_emotional_intelligence",
+    "b2_63_thanks_for_the_memory"
    ]
   },
   "key feature": {
@@ -72531,18 +72622,6 @@ window.WORDBANK={
    "ex": "Calling a division a failure became self-fulfilling: its budget was cut, its best people left, and it declined exactly as predicted.",
    "lessons": [
     "nq_02_which_c1"
-   ]
-  },
-  "hybrid": {
-   "w": "hybrid",
-   "pos": "",
-   "def": "The company chose a hybrid: automation for scale, people for quality.",
-   "ex": "",
-   "lessons": [
-    "nq_02_which_c1",
-    "c1_pro_16_remote_teams",
-    "ml_07_working_from_home",
-    "b2_46_remote_work"
    ]
   },
   "option": {
@@ -80337,21 +80416,6 @@ window.WORDBANK={
     "short_history_the_roman_republic_a2b1",
     "bc_citizenship_test_c1",
     "ielts_language_accuracy_clinic_v2"
-   ]
-  },
-  "compulsory": {
-   "w": "compulsory",
-   "pos": "adj",
-   "def": "required by law",
-   "ex": "Voting is compulsory in Australia.",
-   "lessons": [
-    "pol_05_compulsory",
-    "pol_05_compulsory_a2",
-    "rs_y11_aut1_25_03",
-    "bc_cycling_built_for_speed_c1",
-    "cae_exam_overview",
-    "rs_y8_sum2_12_06",
-    "wr_b1_persuasive_peel"
    ]
   },
   "polling station": {
@@ -116070,21 +116134,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_language"
    ]
   },
-  "isolation": {
-   "w": "isolation",
-   "pos": "n",
-   "def": "being cut off from other people, usually in a painful way",
-   "ex": "Many older people suffer from isolation in winter.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_loneliness",
-    "b1_21_cause_and_effect",
-    "talk_city_or_countryside_b2c1",
-    "wp_36_the_best_of_all_worlds",
-    "cpe_read_c1_02_feral_children",
-    "sp_b1_28_advantages_disadvantages",
-    "b1_33_cause_and_effect"
-   ]
-  },
   "crave company": {
    "w": "crave company",
    "pos": "phr",
@@ -149238,16 +149287,6 @@ window.WORDBANK={
    "ex": "This painting is the crown jewel of the gallery.",
    "lessons": [
     "dinosaur_heist"
-   ]
-  },
-  "associate": {
-   "w": "associate",
-   "pos": "v",
-   "def": "to connect one thing with another in your mind",
-   "ex": "I always associate the smell of pine with Christmas.",
-   "lessons": [
-    "discuss_b2_emotional_intelligence",
-    "b2_63_thanks_for_the_memory"
    ]
   },
   "performer": {
