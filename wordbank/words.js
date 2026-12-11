@@ -863,6 +863,51 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "amst_05_the_civil_war",
+   "title": "The Civil War",
+   "level": "",
+   "words": [
+    "secede",
+    "confederacy",
+    "union",
+    "abolitionist",
+    "proclamation",
+    "devastated",
+    "surrender",
+    "reconstruction"
+   ]
+  },
+  {
+   "id": "amst_06_the_frontier_and_the_west",
+   "title": "The Frontier and the West",
+   "level": "",
+   "words": [
+    "frontier",
+    "settle",
+    "removal",
+    "treaty",
+    "destiny",
+    "claim",
+    "extinct",
+    "displaced"
+   ]
+  },
+  {
+   "id": "amst_07_finding_an_american_voice",
+   "title": "Finding an American Voice",
+   "level": "",
+   "words": [
+    "imitate",
+    "self-reliance",
+    "free verse",
+    "vernacular",
+    "narrator",
+    "controversial",
+    "celebrate",
+    "suggest"
+   ]
+  },
+  {
    "id": "b1_26_ielts_speaking_practice",
    "title": "Speaking Under Pressure",
    "level": "",
@@ -53963,9 +54008,10 @@ window.WORDBANK={
    "w": "frontier",
    "pos": "noun",
    "def": "the edge of settled territory, beyond which lies wild or unexplored land.",
-   "ex": "Beyond the last road lay the frontier, where scattered cabins stood between the settlements and the wilderness.",
+   "ex": "For settlers, the frontier was the line where their farms and towns stopped and the land they did not yet control began.",
    "lessons": [
     "amst_01_what_is_american_studies",
+    "amst_06_the_frontier_and_the_west",
     "bc_airace_c1",
     "behind_the_screen_interstellar",
     "odyssey_edward_the_elder",
@@ -54318,6 +54364,287 @@ window.WORDBANK={
     "amst_04_the_constitution",
     "pol_01_power",
     "world_eu_swiss"
+   ]
+  },
+  "secede": {
+   "w": "secede",
+   "pos": "v",
+   "def": "to leave a country or organisation officially and become separate from it.",
+   "ex": "When Lincoln won the election, South Carolina decided to secede: it announced it was no longer part of the United States.",
+   "lessons": [
+    "amst_05_the_civil_war"
+   ]
+  },
+  "confederacy": {
+   "w": "confederacy",
+   "pos": "n",
+   "def": "the group of eleven southern states that left the United States in 1860–61 and fought against it.",
+   "ex": "The southern states that left formed the Confederacy, with their own president and their own army.",
+   "lessons": [
+    "amst_05_the_civil_war"
+   ]
+  },
+  "union": {
+   "w": "union",
+   "pos": "n",
+   "def": "the United States as one country; in the Civil War, the northern side.",
+   "ex": "In the North, people spoke of saving the Union, meaning the United States as one country.",
+   "lessons": [
+    "amst_05_the_civil_war",
+    "odyssey_james_vi_scot",
+    "epicurean_27_gassendi_ethics"
+   ]
+  },
+  "abolitionist": {
+   "w": "abolitionist",
+   "pos": "n",
+   "def": "a person who worked to end slavery.",
+   "ex": "",
+   "lessons": [
+    "amst_05_the_civil_war",
+    "rs_y9_spr1_15_04"
+   ]
+  },
+  "proclamation": {
+   "w": "proclamation",
+   "pos": "n",
+   "def": "an official public announcement by a leader or government.",
+   "ex": "With the stroke of a pen, Lincoln’s proclamation declared that enslaved people in the rebel states were free.",
+   "lessons": [
+    "amst_05_the_civil_war"
+   ]
+  },
+  "devastated": {
+   "w": "devastated",
+   "pos": "adj",
+   "def": "completely destroyed or badly damaged.",
+   "ex": "Four years of fighting left the South devastated: its cities burned, its farms ruined.",
+   "lessons": [
+    "amst_05_the_civil_war",
+    "speaking_naturally_advanced_success_failure"
+   ]
+  },
+  "surrender": {
+   "w": "surrender",
+   "pos": "v",
+   "def": "to stop fighting and accept that the other side has won.",
+   "ex": "On 9 April 1865, General Lee had no choice but to surrender to General Grant.",
+   "lessons": [
+    "amst_05_the_civil_war",
+    "bc_rumi_c1",
+    "odyssey_dafydd_ap_llywelyn",
+    "odyssey_sweyn",
+    "short_history_the_manhattan_project_a2b1",
+    "thinker_b2_21_hobbes",
+    "lesson_world_war_2_interactive",
+    "ois_20_the_modern_age",
+    "short_history_blackbeard_a2b1",
+    "short_history_hiroshima_a2b1",
+    "wp_35_the_blank_slate"
+   ]
+  },
+  "reconstruction": {
+   "w": "reconstruction",
+   "pos": "n",
+   "def": "the period after the Civil War (1865–1877) when the South was rebuilt and rejoined the United States.",
+   "ex": "After the war, the long work of Reconstruction tried to rebuild the South and bring it back into the country.",
+   "lessons": [
+    "amst_05_the_civil_war"
+   ]
+  },
+  "settle": {
+   "w": "settle",
+   "pos": "v",
+   "def": "to agree and pay a final amount on a claim",
+   "ex": "We aim to settle claims within ten days.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "tib_tuckman_b2",
+    "short_history_the_vikings_a2b1",
+    "b2_98_insurance_partial_claim"
+   ]
+  },
+  "removal": {
+   "w": "removal",
+   "pos": "n",
+   "def": "the act of forcing people to leave the place where they live.",
+   "ex": "The Cherokee were forced to leave their homes, and the march west became known as the Trail of Tears; this removal cost thousands of lives.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "treaty": {
+   "w": "treaty",
+   "pos": "n",
+   "def": "a formal written agreement between countries or nations.",
+   "ex": "The government signed a treaty promising the Lakota their sacred hills forever, then broke it when gold was found there.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "odyssey_background",
+    "odyssey_edmund_ironside",
+    "odyssey_henry_v",
+    "odyssey_ire_end",
+    "odyssey_james_iv_scot",
+    "odyssey_llywelyn_ap_gruffydd",
+    "short_history_magna_carta",
+    "short_history_the_panama_canal",
+    "short_history_the_scramble_for_africa",
+    "world_la_language",
+    "world_oce_maori",
+    "short_history_the_scramble_for_africa_a2b1"
+   ]
+  },
+  "destiny": {
+   "w": "destiny",
+   "pos": "n",
+   "def": "what is believed to be certain to happen in the future, as if planned.",
+   "ex": "Many newspapers believed it was America’s destiny to spread across the whole continent.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "rs_y10_sum1_23_05"
+   ]
+  },
+  "claim": {
+   "w": "claim",
+   "pos": "n",
+   "def": "a request to be paid for a loss",
+   "ex": "We have accepted part of your claim.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "bc_ai_chatbot_c1",
+    "odyssey_edward_iii",
+    "odyssey_henry_vii",
+    "odyssey_ire_ui_neill",
+    "odyssey_william_i",
+    "short_history_the_battle_of_hastings",
+    "short_history_the_gold_rush",
+    "tib_swot_b2",
+    "acad_b1_22_understanding_arguments",
+    "ct_b1_33_justifying_opinions",
+    "epicurean_10_pleasure_highest_good",
+    "b2_92_language_of_historical_debate",
+    "b2_98_insurance_partial_claim",
+    "lesson_20_reported_speech",
+    "ielts_speaking_part3"
+   ]
+  },
+  "extinct": {
+   "w": "extinct",
+   "pos": "adj",
+   "def": "no longer existing, because every one has died.",
+   "ex": "Hunters killed buffalo in such numbers that the great herds almost became extinct.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west",
+    "bc_de_extinction_c1"
+   ]
+  },
+  "displaced": {
+   "w": "displaced",
+   "pos": "adj",
+   "def": "forced to leave your home or your land.",
+   "ex": "The Lakota on the reservation were displaced people, living far from the land of their grandparents.",
+   "lessons": [
+    "amst_06_the_frontier_and_the_west"
+   ]
+  },
+  "imitate": {
+   "w": "imitate",
+   "pos": "verb",
+   "def": "to copy the way someone else does something.",
+   "ex": "The sounds imitate gunfire.",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "ib_poetry_03_sound_and_rhythm"
+   ]
+  },
+  "self-reliance": {
+   "w": "self-reliance",
+   "pos": "n",
+   "def": "the ability to depend on yourself and your own judgement, not on others.",
+   "ex": "Self-reliance, for Emerson, meant trusting your own mind instead of following the crowd.",
+   "lessons": [
+    "amst_07_finding_an_american_voice"
+   ]
+  },
+  "free verse": {
+   "w": "free verse",
+   "pos": "n",
+   "def": "poetry that does not use regular rhyme or a fixed rhythm.",
+   "ex": "Whitman’s lines do not rhyme and have no regular rhythm: they are written in free verse.",
+   "lessons": [
+    "amst_07_finding_an_american_voice"
+   ]
+  },
+  "vernacular": {
+   "w": "vernacular",
+   "pos": "n / adj",
+   "def": "the everyday language spoken by ordinary people in a particular place.",
+   "ex": "Twain wrote the way ordinary people in the Mississippi valley actually talked, in the local vernacular.",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "short_history_the_printing_press"
+   ]
+  },
+  "narrator": {
+   "w": "narrator",
+   "pos": "noun",
+   "def": "the person who tells the story in a book.",
+   "ex": "The narrator is an adult looking back, but she tells the story through the eyes of the child she used to be.",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "persepolis_child",
+    "reading_b2c1_the_unreliable_narrator",
+    "reading_c1_the_writers_magic_tricks",
+    "ib_lesson_techniques_overcoat",
+    "ib_lesson_02_naming_techniques"
+   ]
+  },
+  "controversial": {
+   "w": "controversial",
+   "pos": "adj",
+   "def": "causing a lot of disagreement or strong opinions.",
+   "ex": "Critics praised the book’s humour, but its language about race has made it controversial ever since.",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "tib_foodpyramid_b2",
+    "acad_c1_01_argumentation",
+    "bc_mind_over_body_health_b2c1",
+    "gr_warmup_b2_hot_takes",
+    "speaking_naturally_01_agreement_disagreement",
+    "breaking_news_enhanced_games_jan_2026",
+    "cancel_culture_proper",
+    "epicurean_14_death_full_treatment",
+    "bc_complex_situations_c1",
+    "curious_conversations_01_true_crime",
+    "lesson_39_culture_identity",
+    "sp_b2_42_strong_hedging",
+    "sp_prep_b2_52",
+    "sentence_architecture"
+   ]
+  },
+  "celebrate": {
+   "w": "celebrate",
+   "pos": "v",
+   "def": "to praise something and show that it is important and good.",
+   "ex": "Whitman’s poems celebrate ordinary workers: carpenters, mothers, boatmen, farmers.",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "su_a2_11_cultural_celebrations",
+    "short_history_the_berlin_wall_a2b1",
+    "a1p_40_review_unit4_complete",
+    "talk_traditions_a2b1"
+   ]
+  },
+  "suggest": {
+   "w": "suggest",
+   "pos": "v",
+   "def": "(of a text) to show or mean something without saying it directly.",
+   "ex": "",
+   "lessons": [
+    "amst_07_finding_an_american_voice",
+    "su_a2_01_discussing_restaurants",
+    "a1p_48_giving_advice"
    ]
   },
   "linking word": {
@@ -54946,29 +55273,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "bc_ai_chatbot_c1"
-   ]
-  },
-  "claim": {
-   "w": "claim",
-   "pos": "n",
-   "def": "a request to be paid for a loss",
-   "ex": "We have accepted part of your claim.",
-   "lessons": [
-    "bc_ai_chatbot_c1",
-    "odyssey_edward_iii",
-    "odyssey_henry_vii",
-    "odyssey_ire_ui_neill",
-    "odyssey_william_i",
-    "short_history_the_battle_of_hastings",
-    "short_history_the_gold_rush",
-    "tib_swot_b2",
-    "acad_b1_22_understanding_arguments",
-    "ct_b1_33_justifying_opinions",
-    "epicurean_10_pleasure_highest_good",
-    "b2_92_language_of_historical_debate",
-    "b2_98_insurance_partial_claim",
-    "lesson_20_reported_speech",
-    "ielts_speaking_part3"
    ]
   },
   "recruitment": {
@@ -61447,24 +61751,6 @@ window.WORDBANK={
    "lessons": [
     "bc_rumi_c1",
     "wp_20_the_one"
-   ]
-  },
-  "surrender": {
-   "w": "surrender",
-   "pos": "v",
-   "def": "To give up control or resistance willingly; to let go.",
-   "ex": "At the border, travellers had to surrender their passports for checking.",
-   "lessons": [
-    "bc_rumi_c1",
-    "odyssey_dafydd_ap_llywelyn",
-    "odyssey_sweyn",
-    "short_history_the_manhattan_project_a2b1",
-    "thinker_b2_21_hobbes",
-    "lesson_world_war_2_interactive",
-    "ois_20_the_modern_age",
-    "short_history_blackbeard_a2b1",
-    "short_history_hiroshima_a2b1",
-    "wp_35_the_blank_slate"
    ]
   },
   "perseverance": {
@@ -70294,15 +70580,6 @@ window.WORDBANK={
     "nobel_prize_2026_anne_carson_c1"
    ]
   },
-  "imitate": {
-   "w": "imitate",
-   "pos": "verb",
-   "def": "to copy the sound or form of something",
-   "ex": "The sounds imitate gunfire.",
-   "lessons": [
-    "ib_poetry_03_sound_and_rhythm"
-   ]
-  },
   "quatrain": {
    "w": "quatrain",
    "pos": "noun",
@@ -73070,26 +73347,6 @@ window.WORDBANK={
     "odyssey_background",
     "short_history_the_tudors",
     "ois_13_henry_viii"
-   ]
-  },
-  "treaty": {
-   "w": "treaty",
-   "pos": "n",
-   "def": "a formal agreement between rulers.",
-   "ex": "The Treaty of Waitangi was signed in 1840.",
-   "lessons": [
-    "odyssey_background",
-    "odyssey_edmund_ironside",
-    "odyssey_henry_v",
-    "odyssey_ire_end",
-    "odyssey_james_iv_scot",
-    "odyssey_llywelyn_ap_gruffydd",
-    "short_history_magna_carta",
-    "short_history_the_panama_canal",
-    "short_history_the_scramble_for_africa",
-    "world_la_language",
-    "world_oce_maori",
-    "short_history_the_scramble_for_africa_a2b1"
    ]
   },
   "parliament": {
@@ -77328,16 +77585,6 @@ window.WORDBANK={
     "odyssey_james_vi_scot"
    ]
   },
-  "union": {
-   "w": "union",
-   "pos": "n",
-   "def": "joining together.",
-   "ex": "",
-   "lessons": [
-    "odyssey_james_vi_scot",
-    "epicurean_27_gassendi_ethics"
-   ]
-  },
   "pacific": {
    "w": "pacific",
    "pos": "adj",
@@ -78833,19 +79080,6 @@ window.WORDBANK={
    "lessons": [
     "persepolis_bc_story",
     "topic_money_c1c2"
-   ]
-  },
-  "narrator": {
-   "w": "narrator",
-   "pos": "noun",
-   "def": "the voice that tells a story; the person or character who is telling it.",
-   "ex": "The narrator is an adult looking back, but she tells the story through the eyes of the child she used to be.",
-   "lessons": [
-    "persepolis_child",
-    "reading_b2c1_the_unreliable_narrator",
-    "reading_c1_the_writers_magic_tricks",
-    "ib_lesson_techniques_overcoat",
-    "ib_lesson_02_naming_techniques"
    ]
   },
   "naive": {
@@ -89315,15 +89549,6 @@ window.WORDBANK={
    "w": "pamphlet",
    "pos": "n",
    "def": "a short, cheap, unbound printed work of a few pages, usually arguing a case.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_printing_press"
-   ]
-  },
-  "vernacular": {
-   "w": "vernacular",
-   "pos": "n / adj",
-   "def": "the ordinary spoken language of a place, as opposed to a formal or learned one.",
    "ex": "",
    "lessons": [
     "short_history_the_printing_press"
@@ -100831,28 +101056,6 @@ window.WORDBANK={
     "world_ssa_food"
    ]
   },
-  "controversial": {
-   "w": "controversial",
-   "pos": "",
-   "def": "causing a lot of public disagreement. (noun controversy)",
-   "ex": "The new rule was controversial: some experts praised it, others attacked it.",
-   "lessons": [
-    "tib_foodpyramid_b2",
-    "acad_c1_01_argumentation",
-    "bc_mind_over_body_health_b2c1",
-    "gr_warmup_b2_hot_takes",
-    "speaking_naturally_01_agreement_disagreement",
-    "breaking_news_enhanced_games_jan_2026",
-    "cancel_culture_proper",
-    "epicurean_14_death_full_treatment",
-    "bc_complex_situations_c1",
-    "curious_conversations_01_true_crime",
-    "lesson_39_culture_identity",
-    "sp_b2_42_strong_hedging",
-    "sp_prep_b2_52",
-    "sentence_architecture"
-   ]
-  },
   "nutrient": {
    "w": "nutrient",
    "pos": "",
@@ -101600,17 +101803,6 @@ window.WORDBANK={
    "lessons": [
     "tib_tuckman_b2",
     "b2_71_work_life_balance"
-   ]
-  },
-  "settle": {
-   "w": "settle",
-   "pos": "v",
-   "def": "to agree and pay a final amount on a claim",
-   "ex": "We aim to settle claims within ten days.",
-   "lessons": [
-    "tib_tuckman_b2",
-    "short_history_the_vikings_a2b1",
-    "b2_98_insurance_partial_claim"
    ]
   },
   "stage": {
@@ -110428,15 +110620,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_sum1_23_05",
     "wp_24_the_consolation"
-   ]
-  },
-  "destiny": {
-   "w": "destiny",
-   "pos": "n",
-   "def": "what will happen to someone in the future",
-   "ex": "Some believe their destiny is in God's hands.",
-   "lessons": [
-    "rs_y10_sum1_23_05"
    ]
   },
   "strive": {
@@ -123802,15 +123985,6 @@ window.WORDBANK={
     "talk_it_through_b1b2"
    ]
   },
-  "devastated": {
-   "w": "devastated",
-   "pos": "adj",
-   "def": "extremely shocked and upset by bad news",
-   "ex": "She was devastated when the business closed.",
-   "lessons": [
-    "speaking_naturally_advanced_success_failure"
-   ]
-  },
   "burn through": {
    "w": "burn through",
    "pos": "phr v",
@@ -124447,16 +124621,6 @@ window.WORDBANK={
     "su_a2_01_discussing_restaurants"
    ]
   },
-  "suggest": {
-   "w": "suggest",
-   "pos": "v",
-   "def": "to give someone an idea about what to do",
-   "ex": "Can you suggest a good place for lunch near here?",
-   "lessons": [
-    "su_a2_01_discussing_restaurants",
-    "a1p_48_giving_advice"
-   ]
-  },
   "why don't we": {
    "w": "why don't we",
    "pos": "phr",
@@ -124812,18 +124976,6 @@ window.WORDBANK={
    "ex": "A dishwasher can save time after a big dinner.",
    "lessons": [
     "su_a2_10_planning_the_future"
-   ]
-  },
-  "celebrate": {
-   "w": "celebrate",
-   "pos": "v",
-   "def": "to do something special for an important day or event",
-   "ex": "We celebrate my grandmother's birthday every June.",
-   "lessons": [
-    "su_a2_11_cultural_celebrations",
-    "short_history_the_berlin_wall_a2b1",
-    "a1p_40_review_unit4_complete",
-    "talk_traditions_a2b1"
    ]
   },
   "colourful": {
@@ -130270,15 +130422,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "keeping groups of people apart by law",
    "ex": "Segregation kept people apart by race.",
-   "lessons": [
-    "rs_y9_spr1_15_04"
-   ]
-  },
-  "abolitionist": {
-   "w": "abolitionist",
-   "pos": "n",
-   "def": "a person who fights to end slavery",
-   "ex": "Many abolitionists were people of faith.",
    "lessons": [
     "rs_y9_spr1_15_04"
    ]
@@ -147621,15 +147764,6 @@ window.WORDBANK={
     "pron_c1_04_connected_speech"
    ]
   },
-  "extinct": {
-   "w": "extinct",
-   "pos": "adj",
-   "def": "no longer existing as a species",
-   "ex": "Many animals became extinct after humans arrived.",
-   "lessons": [
-    "bc_de_extinction_c1"
-   ]
-  },
   "de-extinction": {
    "w": "de-extinction",
    "pos": "n",
@@ -164011,15 +164145,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "tattoos, piercings and other designs on the body, seen as a form of art",
    "ex": "Body art is now common in every age group.",
-   "lessons": [
-    "talk_tattoos_b2c1"
-   ]
-  },
-  "removal": {
-   "w": "removal",
-   "pos": "n",
-   "def": "the act of taking something away",
-   "ex": "Laser removal is slow and painful.",
    "lessons": [
     "talk_tattoos_b2c1"
    ]
