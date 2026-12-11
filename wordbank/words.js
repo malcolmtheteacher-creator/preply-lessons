@@ -14588,6 +14588,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "words_of_the_year_2026_a2b1",
+   "title": "Words of the Year 2026",
+   "level": "A2/B1",
+   "words": [
+    "human-made",
+    "fake",
+    "keep up with",
+    "within walking distance",
+    "vote",
+    "shortlist",
+    "doomscrolling",
+    "slopaganda"
+   ]
+  },
+  {
+   "id": "words_of_the_year_2026_b2c1",
+   "title": "Words of the Year 2026",
+   "level": "B2/C1",
+   "words": [
+    "coin",
+    "blend",
+    "compound",
+    "catch on",
+    "overrule",
+    "outshine",
+    "doomscrolling",
+    "slopaganda"
+   ]
+  },
+  {
    "id": "work_story_first_person_to_say_red",
    "title": "The First Person to Say Red: Starting a New Job",
    "level": "",
@@ -52110,11 +52140,12 @@ window.WORDBANK={
    "w": "coin",
    "pos": "noun",
    "def": "round metal money",
-   "ex": "",
+   "ex": "Nobody is quite sure who first coined 'doomscrolling'.",
    "lessons": [
     "a1s_29_wish",
     "techniques_idgah_a2b1",
     "techniques_mateo_falcone_a2b1",
+    "words_of_the_year_2026_b2c1",
     "techniques_the_bottle_imp_a2b1",
     "techniques_the_model_millionaire_a2b1"
    ]
@@ -66160,7 +66191,8 @@ window.WORDBANK={
    "ex": "Six novels made the shortlist this year.",
    "lessons": [
     "booker_prize_2026_c1",
-    "htp_b2_01_the_hiring_panel"
+    "htp_b2_01_the_hiring_panel",
+    "words_of_the_year_2026_a2b1"
    ]
   },
   "genre": {
@@ -68971,11 +69003,12 @@ window.WORDBANK={
   },
   "overrule": {
    "w": "overrule",
-   "pos": "",
+   "pos": "v",
    "def": "to use authority to reject a decision or opinion that someone else has made.",
-   "ex": "",
+   "ex": "The experts overruled the public and chose a different word.",
    "lessons": [
     "end_hold_c1",
+    "words_of_the_year_2026_b2c1",
     "wk_34_showing_the_ropes"
    ]
   },
@@ -79780,9 +79813,10 @@ window.WORDBANK={
    "w": "vote",
    "pos": "v",
    "def": "to choose someone or something in an election",
-   "ex": "Adults vote in many countries.",
+   "ex": "Thousands of people voted for their favourite word.",
    "lessons": [
     "pol_01_power_a2",
+    "words_of_the_year_2026_a2b1",
     "world_eu_swiss_a2",
     "behind_the_screen_suffragette_a2b1",
     "discuss_b1_french_elections",
@@ -95878,7 +95912,8 @@ window.WORDBANK={
    "def": "To begin to understand something; to realise.",
    "ex": "You catch on quickly,\" God says, almost approvingly.",
    "lessons": [
-    "techniques_the_egg"
+    "techniques_the_egg",
+    "words_of_the_year_2026_b2c1"
    ]
   },
   "wrong": {
@@ -102713,9 +102748,10 @@ window.WORDBANK={
    "w": "compound",
    "pos": "n",
    "def": "an active compound, a chemical compound. The compound here: penicillin, named after the mould Penicillium.",
-   "ex": "",
+   "ex": "German is famous for long compounds such as 'Anpassungskrise'.",
    "lessons": [
     "ts_penicillin_b2",
+    "words_of_the_year_2026_b2c1",
     "memory_arts_p1_04",
     "essay_practice_problem_solution"
    ]
@@ -103215,6 +103251,88 @@ window.WORDBANK={
    "ex": "English borrowed the word coffee by way of Arabic and Turkish.",
    "lessons": [
     "word_thieves"
+   ]
+  },
+  "human-made": {
+   "w": "human-made",
+   "pos": "adj",
+   "def": "Made by a person, not by a machine or a computer.",
+   "ex": "These decorations are human-made: the children made them at school.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1"
+   ]
+  },
+  "fake": {
+   "w": "fake",
+   "pos": "adj",
+   "def": "Not real, but made to look real, often to trick people.",
+   "ex": "The photo of snow in the desert was fake.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1",
+    "world_na_friendly_a2",
+    "behind_the_screen_the_matrix_a2b1",
+    "short_history_alcatraz_a2b1",
+    "bc_mask_we_wear_c1",
+    "behind_the_screen_the_truman_show_a2b1",
+    "qf_falsefriend_portuguese_pretender"
+   ]
+  },
+  "keep up with": {
+   "w": "keep up with",
+   "pos": "phr v",
+   "def": "To change or learn as fast as something else changes, so you are not left behind.",
+   "ex": "Technology changes so fast that it is hard to keep up with it.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1",
+    "gr_warmup_c1_hot_takes_status"
+   ]
+  },
+  "within walking distance": {
+   "w": "within walking distance",
+   "pos": "phr",
+   "def": "Close enough to walk to.",
+   "ex": "The market is within walking distance of my house.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1"
+   ]
+  },
+  "doomscrolling": {
+   "w": "doomscrolling",
+   "pos": "n",
+   "def": "Reading bad news on a phone for a long time and feeling worse.",
+   "ex": "I deleted the news app to stop my doomscrolling.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1",
+    "words_of_the_year_2026_b2c1",
+    "social_media_digital_ethics_interactive"
+   ]
+  },
+  "slopaganda": {
+   "w": "slopaganda",
+   "pos": "n",
+   "def": "Bad, fake pictures and videos made by AI to change what people think.",
+   "ex": "Fact-checkers spent the whole year debunking slopaganda.",
+   "lessons": [
+    "words_of_the_year_2026_a2b1",
+    "words_of_the_year_2026_b2c1"
+   ]
+  },
+  "blend": {
+   "w": "blend",
+   "pos": "n",
+   "def": "A new word made from parts of two words, like 'brunch'.",
+   "ex": "'Slopaganda' is a blend of 'slop' and 'propaganda'.",
+   "lessons": [
+    "words_of_the_year_2026_b2c1"
+   ]
+  },
+  "outshine": {
+   "w": "outshine",
+   "pos": "v",
+   "def": "To be much better or more impressive than someone or something.",
+   "ex": "The young singer outshone the famous stars on stage.",
+   "lessons": [
+    "words_of_the_year_2026_b2c1"
    ]
   },
   "flag": {
@@ -105431,20 +105549,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "world_na_friendly"
-   ]
-  },
-  "fake": {
-   "w": "fake",
-   "pos": "adj",
-   "def": "not real",
-   "ex": "His smile is fake.",
-   "lessons": [
-    "world_na_friendly_a2",
-    "behind_the_screen_the_matrix_a2b1",
-    "short_history_alcatraz_a2b1",
-    "bc_mask_we_wear_c1",
-    "behind_the_screen_the_truman_show_a2b1",
-    "qf_falsefriend_portuguese_pretender"
    ]
   },
   "melting pot": {
@@ -119231,15 +119335,6 @@ window.WORDBANK={
     "acad_b1_27_cause_and_effect"
    ]
   },
-  "doomscrolling": {
-   "w": "doomscrolling",
-   "pos": "n",
-   "def": "reading bad news online for a long time and feeling worse",
-   "ex": "I stopped doomscrolling before bed and now sleep better.",
-   "lessons": [
-    "social_media_digital_ethics_interactive"
-   ]
-  },
   "clickbait": {
    "w": "clickbait",
    "pos": "n",
@@ -127856,15 +127951,6 @@ window.WORDBANK={
    "pos": "phr v",
    "def": "to act as if you are better than someone",
    "ex": "Since his promotion, he lords it over the rest of us.",
-   "lessons": [
-    "gr_warmup_c1_hot_takes_status"
-   ]
-  },
-  "keep up with": {
-   "w": "keep up with",
-   "pos": "phr v",
-   "def": "to stay at the same level as other people",
-   "ex": "They bought a second car to keep up with the neighbours.",
    "lessons": [
     "gr_warmup_c1_hot_takes_status"
    ]
