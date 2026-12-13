@@ -6696,6 +6696,19 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "pron_c1_00_rp_guide",
+   "title": "RP: A Guide to Posh British English",
+   "level": "",
+   "words": [
+    "accent",
+    "posh",
+    "vowel",
+    "consonant",
+    "syllable",
+    "rhythm"
+   ]
+  },
+  {
    "id": "psy_01_marshmallow_a2b1",
    "title": "The Marshmallow Test",
    "level": "A2/B1",
@@ -71108,6 +71121,7 @@ window.WORDBANK={
    "ex": "She has a strong Scottish accent, but she's very easy to understand.",
    "lessons": [
     "ielts_speaking_pronunciation",
+    "pron_c1_00_rp_guide",
     "topic_english_language_b2",
     "world_la_language",
     "world_la_language_a2",
@@ -71126,9 +71140,10 @@ window.WORDBANK={
    "w": "syllable",
    "pos": "noun",
    "def": "one beat of a word; \"banana\" has three",
-   "ex": "In 'photographer', the second beat is the strong one.",
+   "ex": "The word 'water' has two beats, so each is a syllable.",
    "lessons": [
     "ielts_speaking_pronunciation",
+    "pron_c1_00_rp_guide",
     "limerick_laboratory",
     "cla_alevel_02_the_sound_system",
     "ielts-spelling-gym",
@@ -71172,6 +71187,7 @@ window.WORDBANK={
    "lessons": [
     "ielts_speaking_pronunciation",
     "meet_the_family",
+    "pron_c1_00_rp_guide",
     "world_la_party",
     "world_la_party_a2",
     "world_ssa_music",
@@ -80828,6 +80844,44 @@ window.WORDBANK={
     "aviation_eapt_06",
     "qf_falsefriend_spanish_exito",
     "talk_phones_in_schools_a2b1"
+   ]
+  },
+  "posh": {
+   "w": "posh",
+   "pos": "adjective",
+   "def": "sounding or looking rich and upper class (informal)",
+   "ex": "They stayed at a very posh hotel.",
+   "lessons": [
+    "pron_c1_00_rp_guide"
+   ]
+  },
+  "vowel": {
+   "w": "vowel",
+   "pos": "noun",
+   "def": "an open sound made with nothing blocking the air",
+   "ex": "The word 'cat' has one vowel in the middle.",
+   "lessons": [
+    "pron_c1_00_rp_guide",
+    "bc_green_news_c1",
+    "pron_c1_02_vowel_map",
+    "qf_pronunciation_final_consonant_clusters",
+    "qf_pronunciation_minimal_pairs_i",
+    "lesson-07-major-system",
+    "grammar_b1_11_articles_zero_article"
+   ]
+  },
+  "consonant": {
+   "w": "consonant",
+   "pos": "noun",
+   "def": "a sound made by stopping or squeezing the air",
+   "ex": "The word 'cat' starts with a consonant.",
+   "lessons": [
+    "pron_c1_00_rp_guide",
+    "bc_spelling_secrets_c1",
+    "qf_pronunciation_final_consonant_clusters",
+    "lesson-07-major-system",
+    "grammar_b1_11_articles_zero_article",
+    "pron_c1_03_consonant_signatures"
    ]
   },
   "experiment": {
@@ -114175,19 +114229,6 @@ window.WORDBANK={
    "ex": "The k in knife is a silent letter.",
    "lessons": [
     "bc_spelling_secrets_c1"
-   ]
-  },
-  "consonant": {
-   "w": "consonant",
-   "pos": "n",
-   "def": "a speech sound or letter that is not a vowel",
-   "ex": "Many English words double the final consonant before adding ing.",
-   "lessons": [
-    "bc_spelling_secrets_c1",
-    "qf_pronunciation_final_consonant_clusters",
-    "lesson-07-major-system",
-    "grammar_b1_11_articles_zero_article",
-    "pron_c1_03_consonant_signatures"
    ]
   },
   "sequence": {
@@ -148268,20 +148309,6 @@ window.WORDBANK={
    "ex": "A good headline should catch your interest immediately.",
    "lessons": [
     "bc_green_news_c1"
-   ]
-  },
-  "vowel": {
-   "w": "vowel",
-   "pos": "n",
-   "def": "a speech sound made with an open mouth",
-   "ex": "English has five vowel letters but many vowel sounds.",
-   "lessons": [
-    "bc_green_news_c1",
-    "pron_c1_02_vowel_map",
-    "qf_pronunciation_final_consonant_clusters",
-    "qf_pronunciation_minimal_pairs_i",
-    "lesson-07-major-system",
-    "grammar_b1_11_articles_zero_article"
    ]
   },
   "adjective": {
