@@ -1,5 +1,9 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "signal": {means: "to be a sign that something is likely to happen", ex: "Empty Shops Signal Hard Year Ahead"},
+  "summit": {means: "a meeting of top leaders", ex: "Leaders head to summit on food prices"},
+  "gathers": {means: "brings people together", ex: "Mayor gathers local bosses for jobs talks"},
+  "face": {means: "to have to deal with something, often something unwelcome", ex: "Drivers face higher parking fees"},
   "medics": {means: "doctors and other medical workers", ex: "Medics rush to crash scene"},
   "c-section": {means: "short for caesarean, a birth by surgery", ex: "Mother recovers after emergency C-section"},
   "targeted": {means: "chosen as the object of an attack", ex: "Aid lorry targeted near border"},

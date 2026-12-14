@@ -4354,8 +4354,1025 @@ window.NEWS = {
      "date": "2026-12-14"
     }
    ]
+  },
+  {
+   "id": "tel-aviv-protest",
+   "order": 23,
+   "place": "Tel Aviv, Israel",
+   "country": "Israel",
+   "region": "mideast",
+   "lat": 32.074,
+   "lon": 34.792,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "13 Dec",
+   "title": {
+    "low": "Angry protest against Israel's new government",
+    "high": "Violence on Tel Aviv highway tests Israel's new government"
+   },
+   "teaser": {
+    "low": "Some people celebrate the new leader, but others block a road.",
+    "high": "The prime minister has changed, but the bitterness has not gone away."
+   },
+   "why": "Adults may disagree about where protest ends and incitement begins, and how police should respond.",
+   "exam": "To what extent should the right to protest be limited when demonstrations turn violent or threaten particular groups?",
+   "hook": {
+    "low": "Would you block a road to protest against your government?",
+    "high": "At what point does angry protest stop being a democratic right and become a threat?"
+   },
+   "text": {
+    "a2": "Israel has a new prime minister, Gadi Eisenkot. On Saturday night, people in Tel Aviv protested against his government. They blocked a big road. Some threw stones and burned tyres. Some shouted \"Death to Arabs\". Police arrested people, and some officers were hurt.\n\nMany other people went to a different rally. They supported the new government. Some hoped for peace. The old prime minister, Benjamin Netanyahu, did not go to the protest. But he praised the protesters and said this was only the start.",
+    "b1": "Protests turned violent in Tel Aviv on Saturday night, only days after Gadi Eisenkot became Israel's prime minister. People who oppose his government blocked the city's main highway. Some started fires, threw stones at police and shouted \"Death to Arabs\". Police used water cannons and arrested at least 16 people. Several officers were injured, and journalists said they were attacked.\n\nNearby, thousands of people held a rally to support Eisenkot. Many were relieved that Benjamin Netanyahu was no longer in power. However, Netanyahu, who now leads the opposition, praised the protesters and said their campaign had only started. The new government is weak because it does not have a majority of its own. It needs help from other parties, including an Arab party.",
+    "b2": "The first protest against Gadi Eisenkot's new government turned violent on Saturday night, two days after parliament voted it into office. Demonstrators loyal to former prime minister Benjamin Netanyahu blocked Tel Aviv's main highway, burned tyres and threw objects at police, who responded with water cannons and stun grenades. Some chanted \"Death to Arabs\", and journalists reported being attacked. Accounts of the arrests differ, ranging from 16 to 30 people.\n\nA short distance away, thousands attended a rally backing the government, organised by families of people killed or taken hostage on 7 October 2023. Netanyahu, who had called for protests, did not attend but praised the demonstrators, while his Likud party complained that police had been too forceful. Yair Golan, the new public security minister, said freedom to protest did not allow people to incite violence. The tension may not fade quickly. Eisenkot leads a fragile minority coalition that relied on an Arab party, Ra'am, to take power, something Netanyahu's side strongly attacks.",
+    "c1": "Israel's change of government has not healed its political divisions. On Saturday night, two days after Gadi Eisenkot was sworn in, supporters of his predecessor, Benjamin Netanyahu, blocked Tel Aviv's main highway. The protest descended into disorder: fires were lit, stones thrown and journalists attacked, while parts of the crowd chanted \"Death to Arabs\". Police, who deployed water cannons and stun grenades, reported injured officers and numerous arrests. Not far away, thousands rallied in support of the new government, many of them relieved to see Netanyahu gone.\n\nAt the heart of the dispute is who has a legitimate claim to share power. Arab-Israeli parties won a historic 19 of the Knesset's 120 seats, and Eisenkot's fragile coalition relied on one of them, Ra'am, to get into office. Netanyahu and his allies portray these parties as dangerous traitors, and one right-wing protest leader accused them of exploiting democracy to seize power. Ministers counter that protest is a basic democratic right, but not a licence for incitement or threats. Likud, meanwhile, argues that police used excessive force. With Netanyahu declaring that his campaign has only begun, and the government already moving to undo some of his policies, analysts fear the hostility could deepen."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "government",
+      "pos": "noun",
+      "def": "the group of people who run a country",
+      "ex": "The government has a new plan for schools.",
+      "forms": [
+       "government"
+      ]
+     },
+     {
+      "w": "protest",
+      "pos": "verb, noun",
+      "def": "to show in public that you are against something",
+      "ex": "Students protested about the high prices.",
+      "forms": [
+       "protested",
+       "protests"
+      ]
+     },
+     {
+      "w": "block",
+      "pos": "verb",
+      "def": "to stop people or cars from getting past",
+      "ex": "A fallen tree blocked our street.",
+      "forms": [
+       "blocked"
+      ]
+     },
+     {
+      "w": "arrest",
+      "pos": "verb",
+      "def": "(of police) to take and hold someone who may have broken the law",
+      "ex": "Police arrested a man near the station.",
+      "forms": [
+       "arrested"
+      ]
+     },
+     {
+      "w": "support",
+      "pos": "verb",
+      "def": "to be on someone's side and want them to succeed",
+      "ex": "My family always supports my choices.",
+      "forms": [
+       "supported",
+       "support"
+      ]
+     },
+     {
+      "w": "praise",
+      "pos": "verb",
+      "def": "to say good things about someone or what they did",
+      "ex": "The teacher praised her hard work.",
+      "forms": [
+       "praised"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "loyal",
+      "pos": "adjective",
+      "def": "staying faithful to a person or group",
+      "ex": "He remained loyal to his old boss.",
+      "forms": [
+       "loyal"
+      ]
+     },
+     {
+      "w": "swear in",
+      "pos": "phrasal verb",
+      "def": "to officially give someone a job after a formal promise",
+      "ex": "The new mayor was sworn in on Monday.",
+      "forms": [
+       "sworn in"
+      ]
+     },
+     {
+      "w": "incite",
+      "pos": "verb",
+      "def": "to encourage people to do something violent or illegal",
+      "ex": "The speaker was accused of trying to incite the crowd.",
+      "forms": [
+       "incite"
+      ]
+     },
+     {
+      "w": "fragile",
+      "pos": "adjective",
+      "def": "easily broken or likely to fail",
+      "ex": "The two sides reached a fragile agreement.",
+      "forms": [
+       "fragile"
+      ]
+     },
+     {
+      "w": "coalition",
+      "pos": "noun",
+      "def": "a partnership of political parties that govern together",
+      "ex": "Three parties formed a coalition after the election.",
+      "forms": [
+       "coalition"
+      ]
+     },
+     {
+      "w": "descend into",
+      "pos": "phrasal verb",
+      "def": "to gradually become something much worse",
+      "ex": "The meeting descended into a shouting match.",
+      "forms": [
+       "descended into"
+      ]
+     },
+     {
+      "w": "legitimate",
+      "pos": "adjective",
+      "def": "fair and accepted as right or legal",
+      "ex": "She had a legitimate reason to complain.",
+      "forms": [
+       "legitimate"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What did the protesters in Tel Aviv block?",
+     "Have you ever seen a protest where you live? What happened?",
+     "Should people be allowed to block roads when they protest? Why or why not?"
+    ],
+    "high": [
+     "Why might Eisenkot's government find it difficult to stay in power?",
+     "How do people around you react when the side they support loses an election?",
+     "Is it responsible for a defeated leader to call supporters onto the streets? Why or why not?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "NPR",
+     "headline": "Protest against Israel's new government leads to arrests",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+     "date": "2026-12-13"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Violent Protest in Israel Signals Coming Challenge for New Government",
+     "url": "https://www.hindustantimes.com/world-news/violent-protest-in-israel-signals-coming-challenge-for-new-government-101797219035944.html",
+     "date": "2026-12-14"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you enjoy living in your local area? Why or why not?",
+     "Is there anything you would like to change about your neighbourhood?",
+     "Do people where you live often take part in community activities?"
+    ],
+    "p2": {
+     "task": "Describe a time when you disagreed with a rule or decision",
+     "points": [
+      "what the rule or decision was",
+      "when this happened",
+      "who you talked to about it"
+     ],
+     "explain": "and explain why you disagreed with it."
+    },
+    "p3": [
+     "What kinds of local issues do people in your country care most about?",
+     "What are the best ways for people to show that they disagree with a government decision?",
+     "How should the police balance public safety with people's right to protest?",
+     "To what extent can a society stay united when people have very different political views?"
+    ]
+   }
+  },
+  {
+   "id": "g20-florida-dinner",
+   "order": 24,
+   "place": "Doral, United States",
+   "country": "United States",
+   "region": "northam",
+   "lat": 25.8195,
+   "lon": -80.3553,
+   "topic": "world",
+   "mood": "serious",
+   "dateText": "14 Dec",
+   "title": {
+    "low": "Trump meets world leaders, but some are missing",
+    "high": "Trump hosts G20 in Florida as guest list stirs controversy"
+   },
+   "teaser": {
+    "low": "There is a big meeting and a dinner, but not everyone can come.",
+    "high": "Trump wants goodwill, but who was left out may matter as much as who came."
+   },
+   "why": "Should a host country be free to choose who attends a global meeting, and should Russia be welcomed while its war continues?",
+   "exam": "Is it better for world leaders to talk to governments they strongly disagree with, or to exclude them?",
+   "hook": {
+    "low": "Would you invite someone you disagree with to your dinner party?",
+    "high": "Should a host welcome an aggressor to the table if it might help bring peace?"
+   },
+   "text": {
+    "a2": "President Donald Trump hosts a two-day G20 summit in Florida. The G20 is a group of large economies. Trump wants to discuss trade, war and peace. On Monday evening, the leaders have dinner at Mar-a-Lago, his property in Palm Beach.\n\nSome leaders are not there. Trump did not invite Ukraine's president, Volodymyr Zelensky. He also banned South Africa's president. Russia's president, Vladimir Putin, does not come in person. Trump says Putin plans to join by video. European leaders are very worried about the decision on Zelensky.",
+    "b1": "Leaders of the world's biggest economies are meeting in Florida for the G20 summit. President Donald Trump is hosting the two-day event at his golf club in Doral, near Miami. He says he wants to talk about trade, war and peace, and to build good relationships. On Monday night, the leaders are due to travel north for dinner at Mar-a-Lago, another Trump property, and a long section of highway is closing for their cars.\n\nThe guest list is causing arguments. Ukraine's president, Volodymyr Zelensky, was not invited, although the White House encouraged Russia's Vladimir Putin to come. Putin is expected to join by video instead. Trump has also banned South Africa's president, and Saudi Arabia's crown prince is not attending.",
+    "b2": "Donald Trump is welcoming G20 leaders to his golf resort near Miami for two days of talks on trade, growth and security. The US president, politically weakened by his party's losses in last month's midterm elections, says building relationships is his main goal. His schedule includes signing a trade agreement with Vietnam, a group dinner at Mar-a-Lago and, on Tuesday, a dinner with China's President Xi Jinping. US officials expect artificial intelligence to come up, at a time when a scandal over computer chips is straining ties.\n\nThe war in Ukraine is likely to cast a shadow over the meeting. Trump has left out Ukrainian President Volodymyr Zelensky, arguing that his country is not a G20 member, even though leaders of other non-member states were invited. Russia's Vladimir Putin, who was encouraged to attend in person, is expected to appear only by video. Britain's Prime Minister Andy Burnham has promised to condemn Russia's invasion directly, and European leaders are deeply concerned. No solution to the war is expected.",
+    "c1": "As host of the G20, whose members produce about 85 per cent of global economic output, Donald Trump is betting on goodwill. Politically weakened after the midterms, and with his tariffs still causing friction, he says relationships are his main aim. The setting is very much his own: talks at his Doral golf club, then a leaders' dinner at Mar-a-Lago, with miles of highway closed for motorcades. His first-term attempt to hold a G7 summit at Doral provoked outrage, but this time there has been little objection.\n\nThe sharper argument concerns who belongs at the table. Trump says Volodymyr Zelensky was not invited because Ukraine is not a G20 member, yet other non-members are welcome. Meanwhile South Africa, a founding member, has been barred, partly over Trump's unfounded claim that white farmers there face genocide. The White House also encouraged Vladimir Putin to come in person, although he is now expected only by video. Trump believes Russia wants a deal more than Ukraine does. Zelensky rejects this, accuses Moscow of repeatedly stalling and warns against welcoming it back. Some may argue that ending a war requires talking to the aggressor; others will say a warm reception rewards invasion."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "summit",
+      "pos": "noun",
+      "def": "an important meeting between leaders of countries",
+      "ex": "The leaders met at a summit to talk about peace.",
+      "forms": [
+       "summit"
+      ]
+     },
+     {
+      "w": "host",
+      "pos": "verb",
+      "def": "to organise an event and welcome the guests",
+      "ex": "My city will host a music festival next year.",
+      "forms": [
+       "hosts",
+       "hosting"
+      ]
+     },
+     {
+      "w": "economy",
+      "pos": "noun",
+      "def": "the system of money, business and jobs in a country",
+      "ex": "Tourism is important for our economy.",
+      "forms": [
+       "economies"
+      ]
+     },
+     {
+      "w": "invite",
+      "pos": "verb",
+      "def": "to ask someone to come to an event",
+      "ex": "I want to invite my neighbours to the party.",
+      "forms": [
+       "invite",
+       "invited"
+      ]
+     },
+     {
+      "w": "ban",
+      "pos": "verb",
+      "def": "to officially say that someone cannot do or join something",
+      "ex": "The club decided to ban him for a month.",
+      "forms": [
+       "banned"
+      ]
+     },
+     {
+      "w": "relationship",
+      "pos": "noun",
+      "def": "the way two people or groups feel and behave towards each other",
+      "ex": "She has a good relationship with her boss.",
+      "forms": [
+       "relationships"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "goodwill",
+      "pos": "noun",
+      "def": "friendly and helpful feelings between people or groups",
+      "ex": "The free lunch created goodwill among the staff.",
+      "forms": [
+       "goodwill"
+      ]
+     },
+     {
+      "w": "friction",
+      "pos": "noun",
+      "def": "disagreement or bad feeling between people or groups",
+      "ex": "Money often causes friction in families.",
+      "forms": [
+       "friction"
+      ]
+     },
+     {
+      "w": "motorcade",
+      "pos": "noun",
+      "def": "a line of cars carrying important people",
+      "ex": "The road was closed for the president's motorcade.",
+      "forms": [
+       "motorcades"
+      ]
+     },
+     {
+      "w": "condemn",
+      "pos": "verb",
+      "def": "to say publicly that something is very wrong",
+      "ex": "Many governments were quick to condemn the attack.",
+      "forms": [
+       "condemn"
+      ]
+     },
+     {
+      "w": "barred",
+      "pos": "verb",
+      "def": "officially prevented from entering or taking part",
+      "ex": "He was barred from the competition for cheating.",
+      "forms": [
+       "barred"
+      ]
+     },
+     {
+      "w": "unfounded",
+      "pos": "adjective",
+      "def": "not supported by any facts or evidence",
+      "ex": "The company said the rumours were unfounded.",
+      "forms": [
+       "unfounded"
+      ]
+     },
+     {
+      "w": "stall",
+      "pos": "verb",
+      "def": "to delay on purpose in order to avoid acting or deciding",
+      "ex": "Stop trying to stall and give me an answer.",
+      "forms": [
+       "stalling"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Where do the leaders have dinner on Monday evening?",
+     "Who do you find it difficult to invite to a party or family meal, and why?",
+     "Do you think Trump should invite Ukraine's president? Why or why not?"
+    ],
+    "high": [
+     "What does the lack of objection to the venue suggest about how attitudes have changed since Trump's first term?",
+     "Have you ever had to work or socialise with someone you strongly disagreed with? How did you handle it?",
+     "Does inviting a country at war to international talks encourage peace, or reward aggression?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Hindustan Times",
+     "headline": "Trump's Florida G20 summit to have a Mar-a-Lago dinner party",
+     "url": "https://www.hindustantimes.com/world-news/us-news/trumps-florida-g20-summit-to-have-a-mar-a-lago-dinner-party-101797233103371.html",
+     "date": "2026-12-14"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "headline": "Trump gathers world leaders in south Florida for G20 summit",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-gathers-world-leaders-south-florida-g20-summit",
+     "date": "2026-12-14"
+    }
+   ],
+   "ielts": {
+    "topic": "Government and society",
+    "p1": [
+     "Do you like having guests at your home?",
+     "How do you usually get to know new people?",
+     "Have you ever learned about another country from someone who comes from there?"
+    ],
+    "p2": {
+     "task": "Describe an occasion when you invited people to an event or a meal",
+     "points": [
+      "what the occasion was",
+      "who you invited",
+      "what happened during it"
+     ],
+     "explain": "and explain how you decided who to invite."
+    },
+    "p3": [
+     "Why is it useful for people to meet face to face to solve problems?",
+     "What qualities does a country need to be a good host of an international event?",
+     "Should countries that are in conflict still be included in international meetings? Why or why not?",
+     "How much can meetings between world leaders really change people's everyday lives?"
+    ]
+   }
+  },
+  {
+   "id": "west-bengal-coal-mine",
+   "order": 25,
+   "place": "Asansol, India",
+   "country": "India",
+   "region": "southasia",
+   "lat": 23.6833,
+   "lon": 86.9667,
+   "topic": "work",
+   "mood": "serious",
+   "dateText": "14 Dec",
+   "title": {
+    "low": "Miners Trapped After Explosion in India",
+    "high": "Gas and Smoke Hamper Search for Miners After Deadly Indian Blast"
+   },
+   "teaser": {
+    "low": "Families wait for news outside a coal mine.",
+    "high": "As relatives demand answers, a fatal explosion puts mine safety under scrutiny."
+   },
+   "why": "Who should answer for safety when a state-owned mine is run by a private company?",
+   "exam": "To what extent should employers be held personally responsible when workers die in accidents?",
+   "hook": {
+    "low": "Would you do a dangerous job for good money?",
+    "high": "Would you accept a dangerous job if it were the best way to support your family?"
+   },
+   "text": {
+    "a2": "There was an explosion in a coal mine near Asansol, in India, on Sunday evening. At least two people are dead. Officials believe that dozens of miners are still underground. At first, gas, thick smoke and a broken fan stopped the rescue teams.\n\nFamilies wait outside the mine. They want news, and some are angry because the rescue is slow. Police used sticks to move the crowd. Officials think that a gas called methane caused the blast, but they are not sure yet.",
+    "b1": "An explosion hit a coal mine near the city of Asansol, in eastern India, on Sunday evening. It happened soon after workers went underground for their shift. At least two people have died, and dozens more may be trapped. Rescue teams tried to reach them, but smoke, dangerous gas and a damaged fan forced them to turn back. The fan was later repaired.\n\nFamilies spent the night outside the mine. Some complained that they had received little information, and police used batons to break up the crowd. Early findings suggest that methane, a gas that burns very easily, may have caused the blast. Indian media say two officials have been arrested for negligence, which means failing to take proper care.",
+    "b2": "Rescuers in the Indian state of West Bengal are struggling to reach dozens of miners after an explosion at a coal mine near Asansol on Sunday evening. At least two workers have died. Reports of the number still missing vary, but the state's chief minister put it at 58 on Monday. Toxic gas, dense smoke and a damaged ventilation fan forced early rescue teams to retreat. Although the fan was repaired, it was not powerful enough to clear the deepest sections.\n\nThe mine belongs to a state-owned company but is run by a private firm. A first investigation points to a build-up of methane, although the cause has not been confirmed. Indian media quote the chief minister as saying that two officials have been arrested on negligence charges. Outside, anxious relatives have protested against alleged delays, and police have used batons to disperse crowds. The disaster has also raised safety concerns: in 1958, an explosion at the same mine killed at least 175 people.",
+    "c1": "A blast at the Chinakuri coal mine, near Asansol in eastern India, has killed at least two workers and left dozens unaccounted for, with West Bengal's chief minister putting the number trapped at 58 on Monday. The explosion on Sunday evening damaged vital ventilation equipment, and rescue teams were driven back by fumes and poor visibility. Even after repairs, the fan was too weak to ventilate the deeper sections, while high methane levels and a criss-crossing network of tunnels have made the operation especially hazardous. The air force has been called in to fly a specialist team to the site.\n\nMethane is the suspected cause, but this has yet to be confirmed, and the gas occurs naturally in coal mines. The harder question is whether the danger was properly managed. Indian media, quoting the chief minister, report that two officials have been arrested over alleged negligence, although an arrest does not establish guilt. The mine itself is state-owned but privately operated. Relatives, meanwhile, say they have been told little, and police have used batons on crowds and restricted gatherings. The tragedy also highlights the risks facing workers who leave poorer Indian states for dangerous or poorly regulated jobs. This particular mine has a grim history: an explosion there in 1958 killed at least 175 people."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "explosion",
+      "pos": "noun",
+      "def": "a sudden, loud and violent burst that causes damage",
+      "ex": "The explosion broke many windows.",
+      "forms": [
+       "explosion"
+      ]
+     },
+     {
+      "w": "underground",
+      "pos": "adverb",
+      "def": "below the surface of the earth",
+      "ex": "Some trains in big cities travel underground.",
+      "forms": [
+       "underground"
+      ]
+     },
+     {
+      "w": "trapped",
+      "pos": "adjective",
+      "def": "unable to get out of a place",
+      "ex": "We were trapped in the lift for an hour.",
+      "forms": [
+       "trapped"
+      ]
+     },
+     {
+      "w": "rescue",
+      "pos": "noun",
+      "def": "the work of saving people from danger",
+      "ex": "The rescue took all night.",
+      "forms": [
+       "rescue"
+      ]
+     },
+     {
+      "w": "shift",
+      "pos": "noun",
+      "def": "a fixed period of working hours",
+      "ex": "My shift starts at six in the morning.",
+      "forms": [
+       "shift"
+      ]
+     },
+     {
+      "w": "crowd",
+      "pos": "noun",
+      "def": "a large group of people in one place",
+      "ex": "A crowd waited outside the station.",
+      "forms": [
+       "crowd"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "retreat",
+      "pos": "verb",
+      "def": "to move back, away from danger or difficulty",
+      "ex": "The firefighters had to retreat when the roof began to fall.",
+      "forms": [
+       "retreat"
+      ]
+     },
+     {
+      "w": "ventilation",
+      "pos": "noun",
+      "def": "the movement of fresh air through an enclosed space",
+      "ex": "Poor ventilation made the office hot and stuffy.",
+      "forms": [
+       "ventilation"
+      ]
+     },
+     {
+      "w": "build-up",
+      "pos": "noun",
+      "def": "a gradual increase in the amount of something",
+      "ex": "A build-up of traffic delayed the buses.",
+      "forms": [
+       "build-up"
+      ]
+     },
+     {
+      "w": "negligence",
+      "pos": "noun",
+      "def": "failure to take proper care, especially when it causes harm",
+      "ex": "The family accused the hospital of negligence.",
+      "forms": [
+       "negligence"
+      ]
+     },
+     {
+      "w": "disperse",
+      "pos": "verb",
+      "def": "to make a group of people go in different directions",
+      "ex": "Officers tried to disperse the protesters.",
+      "forms": [
+       "disperse"
+      ]
+     },
+     {
+      "w": "alleged",
+      "pos": "adjective",
+      "def": "claimed to be true but not yet proved",
+      "ex": "The alleged theft is still being investigated.",
+      "forms": [
+       "alleged"
+      ]
+     },
+     {
+      "w": "hazardous",
+      "pos": "adjective",
+      "def": "full of risk to health or safety",
+      "ex": "Ice made the journey hazardous.",
+      "forms": [
+       "hazardous"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What problems did the rescue teams have?",
+     "Are there dangerous jobs where you live? What are they?",
+     "Do you think families should get news often during a rescue? Why?"
+    ],
+    "high": [
+     "Why might relatives protest even while a rescue operation is under way?",
+     "Have you, or has someone you know, ever felt unsafe at work? What happened?",
+     "Should managers face arrest before an investigation into an accident is complete?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "headline": "Race to find survivors as dozens feared trapped in India coal mine",
+     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-14"
+    },
+    {
+     "outlet": "DW",
+     "headline": "Dozens feared trapped after deadly coal mine explosion in India",
+     "url": "https://www.dw.com/en/dozens-feared-trapped-after-deadly-coal-mine-explosion-in-india/a-80217375?maca=en-rss-en-all-1573-rdf",
+     "date": "2026-12-14"
+    }
+   ],
+   "ielts": {
+    "topic": "Work and jobs",
+    "p1": [
+     "Do you work or are you a student?",
+     "What do you like most about your work or studies?",
+     "Is the place where you work or study comfortable?"
+    ],
+    "p2": {
+     "task": "Describe a time when you had to follow safety rules",
+     "points": [
+      "where you were",
+      "what the rules were",
+      "who explained them to you"
+     ],
+     "explain": "and explain why you think these rules were important."
+    },
+    "p3": [
+     "Which jobs in your country are considered the most dangerous?",
+     "Why do some people choose to do risky jobs?",
+     "Who should be mainly responsible for safety at work, employers or employees?",
+     "Do you think private companies and governments differ in how well they protect workers? Why?"
+    ]
+   }
+  },
+  {
+   "id": "influencers-tax-sa",
+   "order": 26,
+   "place": "Pretoria, South Africa",
+   "country": "South Africa",
+   "region": "africa",
+   "lat": -25.7479,
+   "lon": 28.2293,
+   "topic": "money",
+   "mood": "light",
+   "dateText": "13 Dec",
+   "title": {
+    "low": "No new tax for influencers, but free things count",
+    "high": "Influencers face no new tax, but their freebies still count"
+   },
+   "teaser": {
+    "low": "A free phone for an advert can be part of your income.",
+    "high": "No cash changed hands? The tax office may still want to hear about it."
+   },
+   "why": "Adults may disagree about whether rules for ordinary jobs suit people who earn irregularly, online and partly in free products.",
+   "exam": "How well do you think tax systems can keep up with new ways of earning money?",
+   "hook": {
+    "low": "If you get a free phone, should you pay tax?",
+    "high": "Should a free hotel weekend in return for promotion be taxed like cash?"
+   },
+   "text": {
+    "a2": "South Africa's tax office has a message for influencers. There is no new tax for them. The old rules are for them too. Influencers make videos and posts online, and some get money from companies.\n\nFree things also count. For example, a company gives a woman a phone for an advert. She must tell the tax office about the phone and its value. This does not mean she pays all that value as tax. The office looks at all her income first.",
+    "b1": "South Africa's tax service, SARS, says there is no new tax for influencers and other content creators. The money they earn is already covered by the existing rules. SARS explained this at an online meeting for creators. It showed how to report brand deals, payments to agents and business costs.\n\nFree products can count as income too. In one invented example, a young woman receives clothes, a hotel weekend and a phone for promoting something. Together they are worth 23,000 rand. She must declare this amount, although she got no cash. It is not the amount of tax she has to pay. She can also subtract some business costs, such as editing, but not her food shopping.",
+    "b2": "The South African Revenue Service (SARS) has told content creators that it is not introducing a new tax for them. Their earnings, including free products and other benefits that are not cash, fall under rules that already exist. Officials used a webinar to explain how brand deals, agents' fees and business expenses should be declared. SARS says it wants to understand and support the sector, while it is also working to bring more people into the tax system.\n\nAn invented influencer called Thando showed how this works. If her agent arranges a 100,000-rand deal and keeps 20%, she receives 80,000 rand. However, she must declare the full 100,000 and then claim the commission as an expense. Clothes, a hotel stay and a phone given in return for promotion are also part of her income. Everyday costs such as groceries cannot be deducted. SARS says its research found that creators generally want to obey the rules, but many find them hard to apply.",
+    "c1": "Influencers in South Africa are not facing a new tax, according to the country's Revenue Service (SARS). Its position is that what creators earn is already taxable, whether it arrives as cash from sponsors or as clothes, hotel stays and phones exchanged for promotion. What has changed, on this view, is not the rules but the way people make money. At a webinar, SARS presented its interest as an effort to understand and support the sector, though this is also tied to a drive to widen the tax base and encourage people to comply voluntarily.\n\nThe difficulty lies in applying familiar rules to unfamiliar working lives. SARS's own focus groups, which involved no audits or investigations, suggested that creators generally want to comply but struggle with income that is irregular, spread across several platforms and sometimes not money at all. One participant argued that officials still do not understand how creators operate and rely on the way they tax regular employees, explaining how to file without listening in return. Even the size of the group is uncertain, since SARS knows of no official national count. The open question is whether guidance alone can close the gap, or whether the tax authority also has more to learn about the people it is trying to reach."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "influencer",
+      "pos": "noun",
+      "def": "a person who is followed online and can affect what people buy",
+      "ex": "The influencer showed her new shoes in a video.",
+      "forms": [
+       "influencers"
+      ]
+     },
+     {
+      "w": "tax",
+      "pos": "noun",
+      "def": "money that people and companies must pay to the government",
+      "ex": "We pay tax on the money we earn.",
+      "forms": [
+       "tax"
+      ]
+     },
+     {
+      "w": "rule",
+      "pos": "noun",
+      "def": "an instruction that says what you must or must not do",
+      "ex": "Our school has a rule about phones.",
+      "forms": [
+       "rules"
+      ]
+     },
+     {
+      "w": "income",
+      "pos": "noun",
+      "def": "money or other things of value that you get, often for work",
+      "ex": "His income is higher this year.",
+      "forms": [
+       "income"
+      ]
+     },
+     {
+      "w": "advert",
+      "pos": "noun",
+      "def": "a picture, film or message that tries to sell something",
+      "ex": "I saw an advert for a new car.",
+      "forms": [
+       "advert"
+      ]
+     },
+     {
+      "w": "declare",
+      "pos": "verb",
+      "def": "to officially tell the government about something",
+      "ex": "You must declare the money you earn.",
+      "forms": [
+       "declare"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "taxable",
+      "pos": "adjective",
+      "def": "that the government can take a share of by law",
+      "ex": "Her prize money was taxable.",
+      "forms": [
+       "taxable"
+      ]
+     },
+     {
+      "w": "expense",
+      "pos": "noun",
+      "def": "money you spend in order to do your work",
+      "ex": "Travel is a large expense for our company.",
+      "forms": [
+       "expenses",
+       "expense"
+      ]
+     },
+     {
+      "w": "commission",
+      "pos": "noun",
+      "def": "a share of a sale or deal paid to the person who arranged it",
+      "ex": "The agent took a 10% commission.",
+      "forms": [
+       "commission"
+      ]
+     },
+     {
+      "w": "deduct",
+      "pos": "verb",
+      "def": "to take an amount away from a total",
+      "ex": "You can deduct the cost of your tools.",
+      "forms": [
+       "deducted"
+      ]
+     },
+     {
+      "w": "comply",
+      "pos": "verb",
+      "def": "to do what a law or instruction requires",
+      "ex": "All shops must comply with safety laws.",
+      "forms": [
+       "comply"
+      ]
+     },
+     {
+      "w": "irregular",
+      "pos": "adjective",
+      "def": "not coming at fixed times or in equal amounts",
+      "ex": "Freelancers often have irregular pay.",
+      "forms": [
+       "irregular"
+      ]
+     },
+     {
+      "w": "voluntarily",
+      "pos": "adverb",
+      "def": "by choice, without being forced",
+      "ex": "He voluntarily returned the extra money.",
+      "forms": [
+       "voluntarily"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "Is there a new tax for influencers in South Africa?",
+     "Have you ever bought something because a person online showed it?",
+     "Do you think people should pay tax on free things? Why or why not?"
+    ],
+    "high": [
+     "Why might a creator find it harder than a salaried employee to report income correctly?",
+     "Have you ever been unsure about an official rule that affected your money or work? What did you do?",
+     "Is it fair to tax free products in the same way as cash payments?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Daily Maverick",
+     "headline": "CONTENT CREATORS: SARS: Influencers don’t face a new tax — existing rules apply",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-13-sars-influencers-dont-face-a-new-tax-existing-rules-apply/",
+     "date": "2026-12-13"
+    }
+   ],
+   "ielts": {
+    "topic": "Money and shopping",
+    "p1": [
+     "Do you like receiving gifts? Why or why not?",
+     "Do you prefer to shop online or in shops?",
+     "Are you good at keeping track of the money you spend?"
+    ],
+    "p2": {
+     "task": "Describe something you received for free that you found useful",
+     "points": [
+      "what it was",
+      "when you received it",
+      "who gave it to you"
+     ],
+     "explain": "and explain why it was useful to you."
+    },
+    "p3": [
+     "Why do companies often give away free products?",
+     "How much do you think online recommendations influence what people buy?",
+     "Why might it be difficult for people with irregular incomes to manage their money?",
+     "Should tax rules be different for new kinds of work, such as creating online content? Why or why not?"
+    ]
+   }
+  },
+  {
+   "id": "sao-paulo-forro-samba",
+   "order": 27,
+   "place": "São Paulo, Brazil",
+   "country": "Brazil",
+   "region": "latam",
+   "lat": -23.5667,
+   "lon": -46.7019,
+   "topic": "culture",
+   "mood": "light",
+   "dateText": "14 Dec",
+   "title": {
+    "low": "A Dance Night in São Paulo on a Monday",
+    "high": "São Paulo Guide Backs Forró Night as Other Listings Go Unconfirmed"
+   },
+   "teaser": {
+    "low": "One dance show is checked, but other shows are less certain.",
+    "high": "An AI-produced nightlife guide shows how little of a night out it could confirm."
+   },
+   "why": "Adults may disagree about whether a guide is useful when many of its details are unchecked.",
+   "exam": "How far should people rely on automated services for information about local events?",
+   "hook": {
+    "low": "Would you trust a computer to plan your night out?",
+    "high": "Would you trust an AI-written guide to plan your night in an unfamiliar city?"
+   },
+   "text": {
+    "a2": "It is Monday, 14 December, in São Paulo. A news website has a guide to music for the night. Its top choice is a forró show at Remelexo Brasil. Forró is music for couples to dance to. It comes from north-east Brazil.\n\nThe show starts at 8:30 in the evening and ends at 3 in the morning. The music venue's page does not give a price. There are other shows too, with samba and rap. But the writers could not check their ticket pages.",
+    "b1": "A Rio Times guide to Monday night in São Paulo, on 14 December, picks one event: Forró de Terno at Remelexo Brasil, a music venue in the Pinheiros area. Forró is a type of dance music for couples from Brazil's north-east. The night starts at 8:30 p.m. and continues until 3 a.m.\n\nWhy only one pick? The guide could check this show on the venue's own page. Information about other events, including samba and rap, came from a listing website. Their ticket pages did not open, so their prices and times are not confirmed. Even the Remelexo page shows no price. It also has an old vaccine notice from 2021, so visitors should check the entry rules before they go.",
+    "b2": "Monday looks like a quiet, modest start to the week for entertainment in São Paulo. In a guide for 14 December, The Rio Times names just one pick: Forró de Terno at Remelexo Brasil in the western district of Pinheiros. This style of forró is played by a trio using accordion, triangle and zabumba drum, and the night runs from 8:30 p.m. until 3 a.m.\n\nThe choice reflects what could be verified. A listing site, Radar de Rolês, showed 13 events for the day, from an orchestra concert to free community activities. However, three ticket sellers' pages would not open, so the guide could not confirm details such as prices, age limits or whether shows were sold out. The prices it does give come from the listing site, which is not the organiser. For example, a rap night in República is listed at R$15, about US$2.61. Visitors should also know that the Remelexo page still carries a 2021 notice about proof of vaccination, without saying whether it applies today.",
+    "c1": "How much can a nightlife guide usefully recommend when it can verify so little? That question hangs over The Rio Times' São Paulo listings for Monday, 14 December, produced by its automated AI newsroom, with its publisher named as editorially responsible. It singled out only Forró de Terno, a night of couples' dance music at Remelexo Brasil in Pinheiros, running from 8:30 p.m. to 3 a.m. The venue's own page confirmed the time and address.\n\nOther events were treated more cautiously. Radar de Rolês, an events aggregator rather than an organiser, listed 13 entries, and the guide passed on some of its prices while attributing them to the site. Because three ticket sellers' pages would not open, door times, prices, age limits and availability remained unconfirmed for five shows. The approach is transparent, yet it leaves readers with homework. Even the recommended night has gaps: no price appears, and an old vaccine-proof notice from 2021 remains on the page, with no indication of whether it is still in force. The guide also offered no safety warning, explaining that it had found no dated notice for these neighbourhoods. That is not the same as declaring them safe. Anyone heading out would be wise to check before setting off."
+   },
+   "words": {
+    "low": [
+     {
+      "w": "guide",
+      "pos": "noun",
+      "def": "writing that gives people helpful information about a subject",
+      "ex": "We read a guide to the city before our trip.",
+      "forms": [
+       "guide"
+      ]
+     },
+     {
+      "w": "venue",
+      "pos": "noun",
+      "def": "a place where events such as concerts happen",
+      "ex": "The venue was full of people dancing.",
+      "forms": [
+       "venue",
+       "venue's"
+      ]
+     },
+     {
+      "w": "couple",
+      "pos": "noun",
+      "def": "two people together, often partners",
+      "ex": "The couple danced all evening.",
+      "forms": [
+       "couples"
+      ]
+     },
+     {
+      "w": "price",
+      "pos": "noun",
+      "def": "the money you must pay for something",
+      "ex": "The price of the ticket was low.",
+      "forms": [
+       "price",
+       "prices"
+      ]
+     },
+     {
+      "w": "check",
+      "pos": "verb",
+      "def": "to look at something to make sure it is right",
+      "ex": "Please check the time before you leave.",
+      "forms": [
+       "check"
+      ]
+     },
+     {
+      "w": "confirm",
+      "pos": "verb",
+      "def": "to say or show that something is definitely true",
+      "ex": "The hotel will confirm your booking by email.",
+      "forms": [
+       "confirmed"
+      ]
+     }
+    ],
+    "high": [
+     {
+      "w": "modest",
+      "pos": "adjective",
+      "def": "small and not very impressive",
+      "ex": "The event began with a modest crowd.",
+      "forms": [
+       "modest"
+      ]
+     },
+     {
+      "w": "verify",
+      "pos": "verb",
+      "def": "to make sure that information is true or correct",
+      "ex": "Reporters must verify facts before publishing them.",
+      "forms": [
+       "verify",
+       "verified"
+      ]
+     },
+     {
+      "w": "organiser",
+      "pos": "noun",
+      "def": "a person or group that plans and runs an event",
+      "ex": "The organiser cancelled the festival because of the storm.",
+      "forms": [
+       "organiser"
+      ]
+     },
+     {
+      "w": "aggregator",
+      "pos": "noun",
+      "def": "a service that collects information from many sources in one place",
+      "ex": "I use a news aggregator to see headlines from several papers.",
+      "forms": [
+       "aggregator"
+      ]
+     },
+     {
+      "w": "cautiously",
+      "pos": "adverb",
+      "def": "in a careful way that avoids risk",
+      "ex": "She cautiously accepted the offer after reading the contract.",
+      "forms": [
+       "cautiously"
+      ]
+     },
+     {
+      "w": "attribute",
+      "pos": "verb",
+      "def": "to say where a piece of information or a quotation came from",
+      "ex": "Good writers attribute every figure to a source.",
+      "forms": [
+       "attributing"
+      ]
+     },
+     {
+      "w": "transparent",
+      "pos": "adjective",
+      "def": "open and honest about how something is done",
+      "ex": "The company was transparent about its mistake.",
+      "forms": [
+       "transparent"
+      ]
+     }
+    ]
+   },
+   "questions": {
+    "low": [
+     "What time does the forró night at Remelexo Brasil start?",
+     "Do you like going out on a Monday night? Why or why not?",
+     "Do you think music venues should always show ticket prices online?"
+    ],
+    "high": [
+     "What can readers learn from the lack of a safety warning, and what can they not learn from it?",
+     "When did online information about an event last cause you a problem, or save you from one?",
+     "Is it responsible to publish listings when important details cannot be confirmed?"
+    ]
+   },
+   "sources": [
+    {
+     "outlet": "Rio Times",
+     "headline": "São Paulo Nightlife Tonight: Forró and Samba — December 14, 2026",
+     "url": "https://www.riotimesonline.com/sao-paulo-nightlife-tonight-december-14-2026/",
+     "date": "2026-12-14"
+    }
+   ],
+   "ielts": {
+    "topic": "Art and culture",
+    "p1": [
+     "What kind of music do you enjoy listening to?",
+     "Do you like dancing?",
+     "What do you usually do in the evenings?"
+    ],
+    "p2": {
+     "task": "Describe a live performance or music event that you enjoyed",
+     "points": [
+      "what the event was",
+      "when and where it took place",
+      "who you went with"
+     ],
+     "explain": "and explain why you enjoyed it."
+    },
+    "p3": [
+     "How do people in your country usually find out about local events?",
+     "Why is it important to keep traditional music and dance alive?",
+     "How far can people trust the information and reviews they find online about places to go?",
+     "Should governments spend public money on arts and entertainment when there are other urgent needs?"
+    ]
+   }
   }
  ],
+ "follow": [],
  "bigStories": [
   {
    "headline": "Earthquake in northwest China kills at least 39",
