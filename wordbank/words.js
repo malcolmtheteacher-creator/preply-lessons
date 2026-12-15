@@ -49786,6 +49786,51 @@ window.WORDBANK={
     "from scratch",
     "markup"
    ]
+  },
+  {
+   "id": "sf_a1_16_a_problem_at_the_port",
+   "title": "Speak First: A Problem at the Port",
+   "level": "A1/A2",
+   "words": [
+    "container",
+    "truck",
+    "driver",
+    "break down",
+    "fix",
+    "mechanic",
+    "arrive",
+    "accident"
+   ]
+  },
+  {
+   "id": "sf_a1_17_the_new_colleague",
+   "title": "Speak First: The New Colleague",
+   "level": "A1/A2",
+   "words": [
+    "CV",
+    "interview",
+    "experience",
+    "skill",
+    "apply",
+    "hire",
+    "language",
+    "start"
+   ]
+  },
+  {
+   "id": "sf_a1_18_a_busy_day_at_the_office",
+   "title": "Speak First: A Busy Day at the Office",
+   "level": "A1/A2",
+   "words": [
+    "message",
+    "busy",
+    "meeting",
+    "call back",
+    "answer",
+    "repeat",
+    "hold on",
+    "number"
+   ]
   }
  ],
  "words": {
@@ -50672,7 +50717,8 @@ window.WORDBANK={
     "daily_life_conversations_a2",
     "rp_10_at_the_train_station_a2b1",
     "sf_a1_04_a_working_day",
-    "rp_21_taking_a_taxi_a2b1"
+    "rp_21_taking_a_taxi_a2b1",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "help": {
@@ -51179,7 +51225,8 @@ window.WORDBANK={
     "a1s_15_sister",
     "a1s_50_home",
     "su_a2_28_a_good_holiday",
-    "qf_falsefriend_polish_ewentualnie"
+    "qf_falsefriend_polish_ewentualnie",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "hug": {
@@ -53687,7 +53734,8 @@ window.WORDBANK={
    "ex": "He did not wait for my answer.",
    "lessons": [
     "a1s_48_quiz",
-    "world_na_friendly_a2"
+    "world_na_friendly_a2",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "question": {
@@ -57169,7 +57217,8 @@ window.WORDBANK={
     "bc_boeing_max_c1",
     "tib_fivewhys_b2",
     "lf_02_your_mother_s_advice",
-    "b2_21_the_workshop_project"
+    "b2_21_the_workshop_project",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "deferred prosecution agreement": {
@@ -58252,7 +58301,8 @@ window.WORDBANK={
     "talk_volunteering_a2b1",
     "su_a2_04_describing_experiences",
     "qf_collocation_do_have_experience",
-    "talk_retirement_age_a2b1"
+    "talk_retirement_age_a2b1",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "instinct": {
@@ -59447,7 +59497,8 @@ window.WORDBANK={
    "def": "A very large metal box that carries goods on a ship, a train or a lorry.",
    "ex": "Maersk moves millions of containers every year.",
    "lessons": [
-    "bc_maersk_a2b1"
+    "bc_maersk_a2b1",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "server": {
@@ -81246,7 +81297,8 @@ window.WORDBANK={
     "techniques_the_signal_man_a2b1",
     "su_a2_51_life_stories",
     "short_history_the_titanic_a2b1",
-    "talk_driverless_cars_a2b1"
+    "talk_driverless_cars_a2b1",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "smash": {
@@ -83207,7 +83259,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "say_so_what_c1",
-    "a1p_32_phone_calls"
+    "a1p_32_phone_calls",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "hurt": {
@@ -83265,7 +83318,8 @@ window.WORDBANK={
    "def": "to keep something tightly in your hand or in your life",
    "ex": "Hold on to the rail on the stairs.",
    "lessons": [
-    "second_arrow_a2b1"
+    "second_arrow_a2b1",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "let go": {
@@ -90959,7 +91013,8 @@ window.WORDBANK={
     "a1p_16_can_you_help",
     "lesson-29-practice-system",
     "talk_video_games_a2b1",
-    "talk_robots_and_jobs_a2b1"
+    "talk_robots_and_jobs_a2b1",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "improve": {
@@ -98922,7 +98977,8 @@ window.WORDBANK={
     "b1_54_second_chances",
     "a1_asking_for_directions_interactive",
     "ielts_speaking_part2",
-    "sp_prep_a2_01"
+    "sp_prep_a2_01",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "warn": {
@@ -99398,7 +99454,8 @@ window.WORDBANK={
     "tib_fivewhys_b2",
     "b1_02_life_stories",
     "sp_prep_b2_41",
-    "sp_prep_c1_69"
+    "sp_prep_c1_69",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "apt": {
@@ -100818,7 +100875,8 @@ window.WORDBANK={
     "epicurean_08_soul_and_death",
     "b2_31_job_interview",
     "ielts_task1_phrase_vault_b2",
-    "sp_prep_b1_26"
+    "sp_prep_b1_26",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "memorise": {
@@ -103830,7 +103888,8 @@ window.WORDBANK={
     "world_oce_maori_a2",
     "world_sa_background_a2",
     "world_sa_bollywood_a2",
-    "world_ssa_background_a2"
+    "world_ssa_background_a2",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "writing": {
@@ -104489,7 +104548,8 @@ window.WORDBANK={
     "world_eu_directness_a2",
     "behind_the_screen_thirteen_days_a2b1",
     "sf_a1_04_a_working_day",
-    "qf_falsefriend_french_attendre"
+    "qf_falsefriend_french_attendre",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "iron curtain": {
@@ -118133,7 +118193,8 @@ window.WORDBANK={
     "rp_27_car_trouble",
     "su_a2_18_choosing_a_job",
     "rp_27_car_trouble_a2b1",
-    "grammar_b1_08_reported_speech_core"
+    "grammar_b1_08_reported_speech_core",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "brake": {
@@ -131682,7 +131743,8 @@ window.WORDBANK={
    "lessons": [
     "c1_pro_17_recruitment",
     "lesson_35_subjunctive_formal_structures",
-    "su_a2_67_effective_meetings"
+    "su_a2_67_effective_meetings",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "assessment": {
@@ -131704,7 +131766,8 @@ window.WORDBANK={
     "c1_pro_17_recruitment",
     "aviation_eapt_01",
     "qf_vocab_job_work",
-    "su_a2_04_describing_experiences"
+    "su_a2_04_describing_experiences",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "waterfall": {
@@ -139940,7 +140003,8 @@ window.WORDBANK={
    "def": "to begin doing something, such as a job",
    "ex": "When can you start the new job?",
    "lessons": [
-    "rp_11_a_job_interview_a2b1"
+    "rp_11_a_job_interview_a2b1",
+    "sf_a1_17_the_new_colleague"
    ]
   },
   "family planning": {
@@ -140462,7 +140526,8 @@ window.WORDBANK={
    "lessons": [
     "sf_a1_01_name_and_job",
     "rp_21_taking_a_taxi_a2b1",
-    "talk_driverless_cars_a2b1"
+    "talk_driverless_cars_a2b1",
+    "sf_a1_16_a_problem_at_the_port"
    ]
   },
   "daughter": {
@@ -149673,7 +149738,8 @@ window.WORDBANK={
    "def": "a word or sign like one, two or three that counts things",
    "ex": "Write your phone number at the top of the page.",
    "lessons": [
-    "a1p_04_numbers_basics"
+    "a1p_04_numbers_basics",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "age": {
@@ -150166,7 +150232,8 @@ window.WORDBANK={
    "def": "to phone someone again or phone a person who called you",
    "ex": "I am busy now, can I call you back later?",
    "lessons": [
-    "a1p_32_phone_calls"
+    "a1p_32_phone_calls",
+    "sf_a1_18_a_busy_day_at_the_office"
    ]
   },
   "possibility": {
@@ -164555,6 +164622,24 @@ window.WORDBANK={
    "ex": "The markup on wine in restaurants can be very high.",
    "lessons": [
     "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "truck": {
+   "w": "truck",
+   "pos": "n",
+   "def": "a big vehicle that carries goods on the road",
+   "ex": "The truck broke down last night.",
+   "lessons": [
+    "sf_a1_16_a_problem_at_the_port"
+   ]
+  },
+  "CV": {
+   "w": "CV",
+   "pos": "n",
+   "def": "a paper with your jobs, your school and your skills",
+   "ex": "Here is my CV. It has two pages.",
+   "lessons": [
+    "sf_a1_17_the_new_colleague"
    ]
   }
  }
