@@ -102,17 +102,20 @@ var css='.sbcard h3{margin-top:0}.sbintro{margin:0 0 12px}.sbrow{display:grid;gr
 '@media (max-width:860px){.sbrow{grid-template-columns:1fr 1fr}}@media (max-width:520px){.sbrow{grid-template-columns:1fr}}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 function esc(s){return s}
-function build(key){
-  var d=DATA[key];if(!d)return null;
-  var html='<h3>'+d.title+' · four boxes, in order</h3>'+
-   '<p class="sbintro">'+(d.intro||'Read the four boxes from left to right. Each box is one part of the answer: what it is for, and how its sentences can start. There is no conclusion in Task 1: when the details are finished, you stop.')+'</p><div class="sbrow">';
-  d.panels.forEach(function(p,i){
+function rowHtml(panels){
+  var html='<div class="sbrow">';
+  panels.forEach(function(p,i){
     var c=p[0];
     html+='<div class="sbp" style="--c:'+c+'"><span class="n">'+(i+1)+'</span><span class="ic">'+ICON[p[1]](c)+'</span><h4>'+p[2]+'</h4><p class="job">'+p[3]+'</p><ol class="fr">'+
       p[4].map(function(f,j){return '<li>'+(p[5]?'<i>'+STACK[j]+'</i>':'')+f+'</li>'}).join('')+'</ol></div>'});
-  html+='</div><div class="sbtools"><button class="btn" data-sbcover="1">Cover the boxes and test yourself</button><span class="hint">Click again to show them.</span></div>'+
-   '<div class="sbq"><b>Try it:</b> Cover the boxes. Can you say, from memory, what each of the four parts is for? Then look at the plan and the essay below and find the four parts.</div>';
-  return html}
+  return html+'</div>'}
+function build(key){
+  var d=DATA[key];if(!d)return null;
+  return '<h3>'+d.title+' · four boxes, in order</h3>'+
+   '<p class="sbintro">'+(d.intro||'Read the four boxes from left to right. Each box is one part of the answer: what it is for, and how its sentences can start. There is no conclusion in Task 1: when the details are finished, you stop.')+'</p>'+rowHtml(d.panels)+
+   '<div class="sbtools"><button class="btn" data-sbcover="1">Cover the boxes and test yourself</button><span class="hint">Click again to show them.</span></div>'+
+   '<div class="sbq"><b>Try it:</b> Cover the boxes. Can you say, from memory, what each of the four parts is for? Then look at the plan and the essay below and find the four parts.</div>'}
+window.IELTS_SB={rowHtml:rowHtml,b:b,COLORS:{T:T,C:C,B:B,G:G,P:P,INK:INK}};
 [].forEach.call(document.querySelectorAll('.panel'),function(panel){
   var key=panel.id.replace(/^p-/,''),h=build(key);if(!h)return;
   var cards=panel.querySelectorAll('.card'),target=null;
