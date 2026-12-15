@@ -49831,6 +49831,51 @@ window.WORDBANK={
     "hold on",
     "number"
    ]
+  },
+  {
+   "id": "sf_a1_19_going_to_hamburg",
+   "title": "sf_a1_19_going_to_hamburg",
+   "level": "",
+   "words": [
+    "trip",
+    "timetable",
+    "ticket",
+    "platform",
+    "pack",
+    "miss",
+    "plan",
+    "early"
+   ]
+  },
+  {
+   "id": "sf_a1_20_three_offers",
+   "title": "sf_a1_20_three_offers",
+   "level": "",
+   "words": [
+    "offer",
+    "price",
+    "compare",
+    "choose",
+    "reliable",
+    "discount",
+    "delivery",
+    "decision"
+   ]
+  },
+  {
+   "id": "sf_a1_21_the_stock_check",
+   "title": "sf_a1_21_the_stock_check",
+   "level": "",
+   "words": [
+    "stock",
+    "pallet",
+    "shelf",
+    "empty",
+    "full",
+    "enough",
+    "order",
+    "count"
+   ]
   }
  ],
  "words": {
@@ -51300,7 +51345,8 @@ window.WORDBANK={
     "skills_b1_weekends_holidays_and_plans",
     "a1p_14_making_plans",
     "a1_going_to_future_plans_interactive",
-    "qf_falsefriend_portuguese_pretender"
+    "qf_falsefriend_portuguese_pretender",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "bike": {
@@ -51608,7 +51654,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "a1s_20_always",
-    "a1s_30_work"
+    "a1s_30_work",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "lazy": {
@@ -51703,7 +51750,8 @@ window.WORDBANK={
     "techniques_after_twenty_years_a2b1",
     "behind_the_screen_fight_club_a2b1",
     "short_history_machu_picchu_a2b1",
-    "short_history_the_mary_celeste_a2b1"
+    "short_history_the_mary_celeste_a2b1",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "have got": {
@@ -51902,7 +51950,8 @@ window.WORDBANK={
     "discuss_a2_will_to_believe",
     "pol_02_pm_president_a2",
     "world_sa_marriage_a2",
-    "talk_school_uniforms_a2b1"
+    "talk_school_uniforms_a2b1",
+    "sf_a1_20_three_offers"
    ]
   },
   "best": {
@@ -52587,7 +52636,8 @@ window.WORDBANK={
     "skills_a2_trade_fair_your_product",
     "b2_79_making_a_complaint",
     "bc_international_presentations_c1",
-    "lesson_50_c1_final_mastery"
+    "lesson_50_c1_final_mastery",
+    "sf_a1_20_three_offers"
    ]
   },
   "class": {
@@ -52758,7 +52808,8 @@ window.WORDBANK={
     "techniques_romeo_and_juliet_a2b1",
     "rp_29_a_leaving_party_a2b1",
     "b1_57_going_home_trip",
-    "qf_vocab_miss_meaning"
+    "qf_vocab_miss_meaning",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "reason": {
@@ -53549,7 +53600,8 @@ window.WORDBANK={
    "lessons": [
     "a1s_45_ifitrains",
     "a1s_47_toomuch",
-    "techniques_how_much_land_a2b1"
+    "techniques_how_much_land_a2b1",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "race": {
@@ -54813,7 +54865,8 @@ window.WORDBANK={
     "b1_47_dream_home",
     "rp_19_planning_a_holiday_a2b1",
     "sf_a1_13_flying_home",
-    "qf_vocab_trip_travel_journey"
+    "qf_vocab_trip_travel_journey",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "collect": {
@@ -55746,7 +55799,8 @@ window.WORDBANK={
     "short_history_the_great_depression_a2b1",
     "techniques_the_bottle_imp_a2b1",
     "a1p_13_going_shopping",
-    "talk_junk_food_tax_a2b1"
+    "talk_junk_food_tax_a2b1",
+    "sf_a1_20_three_offers"
    ]
   },
   "fall": {
@@ -56562,7 +56616,8 @@ window.WORDBANK={
     "su_a2_91_online_shopping",
     "sb_02_giving_a_quote_a2b1",
     "sf_a1_12_a_present_for_carla",
-    "qf_falsefriend_french_librairie"
+    "qf_falsefriend_french_librairie",
+    "sf_a1_20_three_offers"
    ]
   },
   "designer brand": {
@@ -56799,7 +56854,8 @@ window.WORDBANK={
     "techniques_the_ransom_of_red_chief_a2b1",
     "ml_27_the_better_deal",
     "b2_87_organising_event",
-    "a1p_39_could_would"
+    "a1p_39_could_would",
+    "sf_a1_20_three_offers"
    ]
   },
   "refuse": {
@@ -58108,7 +58164,8 @@ window.WORDBANK={
     "rp_02_ordering_at_a_cafe_a2b1",
     "a1p_08_food_drinks",
     "sp_a2_19_explaining_processes",
-    "talk_cooking_at_home_a2b1"
+    "talk_cooking_at_home_a2b1",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "over budget": {
@@ -62441,7 +62498,8 @@ window.WORDBANK={
     "htp_a2_05_spot_the_difference",
     "fantasy_history_c1_part1",
     "a1_there_is_there_are_interactive",
-    "grammar_a1_09_prepositions_conjunctions_sentence_structure"
+    "grammar_a1_09_prepositions_conjunctions_sentence_structure",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "remove": {
@@ -62969,7 +63027,8 @@ window.WORDBANK={
    "def": "The things that a shop has ready to sell.",
    "ex": "The shop has no more blue shirts in stock.",
    "lessons": [
-    "bc_zara_a2b1"
+    "bc_zara_a2b1",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "trend": {
@@ -70115,7 +70174,8 @@ window.WORDBANK={
     "htp_b1_06_the_weekend_plan",
     "rp_38_at_the_school_office",
     "talk_homework_a2b1",
-    "grammar_b1_03_future_tenses_nuanced"
+    "grammar_b1_03_future_tenses_nuanced",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "platform": {
@@ -70128,7 +70188,8 @@ window.WORDBANK={
     "b1_45_social_media_life",
     "rp_10_at_the_train_station",
     "a1p_38_travel_transport",
-    "su_a2_31_social_networking"
+    "su_a2_31_social_networking",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "fully booked": {
@@ -70282,7 +70343,8 @@ window.WORDBANK={
     "first_lesson_b2c1",
     "talk_adult_friendships_a2b1",
     "may_might_could_finance",
-    "talk_free_public_transport_b2c1"
+    "talk_free_public_transport_b2c1",
+    "sf_a1_20_three_offers"
    ]
   },
   "drawback": {
@@ -101002,7 +101064,8 @@ window.WORDBANK={
     "su_a2_67_effective_meetings",
     "qf_collocation_have_reason",
     "qf_collocation_make_do",
-    "talk_voting_at_16_a2b1"
+    "talk_voting_at_16_a2b1",
+    "sf_a1_20_three_offers"
    ]
   },
   "pressing": {
@@ -107624,7 +107687,8 @@ window.WORDBANK={
     "a1p_15_review_past_future",
     "a1p_22_bigger_better",
     "sp_a2_07_comparing_things",
-    "grammar_a1_11_comparatives_superlatives"
+    "grammar_a1_11_comparatives_superlatives",
+    "sf_a1_20_three_offers"
    ]
   },
   "similarity": {
@@ -117988,7 +118052,8 @@ window.WORDBANK={
     "rp_23_buying_tickets_for_a_show_a2b1",
     "rp_10_at_the_train_station_a2b1",
     "a1p_38_travel_transport",
-    "talk_free_public_transport_a2b1"
+    "talk_free_public_transport_a2b1",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "pity": {
@@ -127704,7 +127769,8 @@ window.WORDBANK={
    "def": "to put things into a bag or case for a trip",
    "ex": "Don't forget to pack your phone charger.",
    "lessons": [
-    "b1_57_going_home_trip"
+    "b1_57_going_home_trip",
+    "sf_a1_19_going_to_hamburg"
    ]
   },
   "storytelling": {
@@ -139452,7 +139518,8 @@ window.WORDBANK={
    "def": "having no space left for more people",
    "ex": "Sorry, the restaurant is full tonight.",
    "lessons": [
-    "rp_01_at_the_museum_a2b1"
+    "rp_01_at_the_museum_a2b1",
+    "sf_a1_21_the_stock_check"
    ]
   },
   "mummies": {
@@ -164640,6 +164707,24 @@ window.WORDBANK={
    "ex": "Here is my CV. It has two pages.",
    "lessons": [
     "sf_a1_17_the_new_colleague"
+   ]
+  },
+  "pallet": {
+   "w": "pallet",
+   "pos": "n",
+   "def": "a flat wooden base for carrying boxes",
+   "ex": "There are twelve pallets in the warehouse.",
+   "lessons": [
+    "sf_a1_21_the_stock_check"
+   ]
+  },
+  "count": {
+   "w": "count",
+   "pos": "v",
+   "def": "to say the numbers one, two, three… to find how many",
+   "ex": "Count the boxes on the shelves.",
+   "lessons": [
+    "sf_a1_21_the_stock_check"
    ]
   }
  }
