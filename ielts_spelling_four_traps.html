@@ -185,7 +185,18 @@ mark{background:#f3e6c4;padding:0 2px;border-radius:3px}
     <li>Put both numbers in the box below.</li>
   </ol>
   <div class="calc">Words: <input type="number" id="cWords" min="1" aria-label="Number of words"> Mistakes: <input type="number" id="cMist" min="0" aria-label="Number of spelling mistakes"> <span>=</span> <span class="out" id="cOut">?</span> <span>per 100 words</span></div>
-  <p>Remember this number. Next time, try to make it smaller.</p>
+  <div class="talk"><h3>What the number is for</h3>
+  <p style="margin:0 0 10px"><b>1. It tells you which trap to work on.</b> Sort the mistakes that are left into the four traps:</p>
+  <p class="traptally" style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px">
+   <label>th <input type="number" min="0" class="tt" data-t="the th sound" style="width:58px"></label>
+   <label>double letters <input type="number" min="0" class="tt" data-t="double letters" style="width:58px"></label>
+   <label>same sound <input type="number" min="0" class="tt" data-t="same sound, different letters" style="width:58px"></label>
+   <label>quiet middle <input type="number" min="0" class="tt" data-t="the quiet middle sound" style="width:58px"></label></p>
+  <p id="ttOut" style="margin:0 0 14px;font-weight:bold"></p>
+  <p style="margin:0 0 10px"><b>2. It shows your progress.</b> Save tonight's number. Each time you write, save the new one and watch the line.</p>
+  <p style="margin:0 0 8px"><button type="button" id="saveNum">Save tonight's number</button> <button type="button" id="clearNum" style="font-size:14px">Clear the record</button></p>
+  <div id="numRec" style="margin:0 0 14px"></div>
+  <p style="margin:0"><b>3. It connects to your IELTS score.</b> The official IELTS descriptions of writing say that at Band 6 there are <i>some</i> spelling mistakes, and at Band 8 they are <i>rare</i>. A smaller number each time means you are moving from "some" towards "rare".</p></div>
   <div class="talk"><h3>Talk about it</h3><ol><li>Which trap made most of the mistakes that were left?</li><li>Which words will you put on your own list to learn?</li></ol></div>
 </section>
 <section class="screen">
@@ -309,6 +320,29 @@ mark{background:#f3e6c4;padding:0 2px;border-radius:3px}
   document.getElementById('next').onclick=function(){show(i+1)};
   document.addEventListener('keydown',function(e){if(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA'||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
   show((parseInt(location.hash.slice(1),10)||1)-1);
+})();
+</script>
+<script>
+(function(){
+  function $(id){return document.getElementById(id)}
+  var K='four_traps_numbers';
+  function load(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return[]}}
+  function draw(){var r=load(),el=$('numRec');if(!el)return;
+    if(!r.length){el.innerHTML='<i>No numbers saved yet.</i>';return}
+    var w=520,h=120,p=28,mx=Math.max.apply(null,r.map(function(x){return x.v}))||1,n=r.length;
+    var pts=r.map(function(x,i){var X=p+(n>1?i*(w-2*p)/(n-1):(w-2*p)/2),Y=h-p-(x.v/mx)*(h-2*p);return [X,Y,x]});
+    var s='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="A line showing your saved numbers" style="width:100%;max-width:520px;height:auto;background:#fff;border:1px solid #cfc4ad;border-radius:8px">';
+    if(n>1)s+='<polyline fill="none" stroke="#3d5a80" stroke-width="3" points="'+pts.map(function(q){return q[0]+','+q[1]}).join(' ')+'"/>';
+    pts.forEach(function(q){s+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="5" fill="#9a6b2f"/><text x="'+q[0]+'" y="'+(q[1]-9)+'" text-anchor="middle" font-family="Georgia" font-size="14">'+q[2].v+'</text><text x="'+q[0]+'" y="'+(h-8)+'" text-anchor="middle" font-family="Georgia" font-size="12" fill="#5e574c">'+q[2].d+'</text>'});
+    el.innerHTML=s+'</svg>'}
+  function tally(){var best=null,bv=0,tot=0;[].forEach.call(document.querySelectorAll('.tt'),function(i){var v=+i.value||0;tot+=v;if(v>bv){bv=v;best=i.dataset.t}});
+    $('ttOut').textContent=best?'Your trap this week: '+best+'. Learn the words in that group on the list of 30.':'';window.fourTrapsTrap=best}
+  [].forEach.call(document.querySelectorAll('.tt'),function(i){i.addEventListener('input',tally)});
+  if($('saveNum'))$('saveNum').onclick=function(){var v=parseFloat($('cOut').textContent);if(isNaN(v)){alert('First put your words and mistakes in the box above.');return}
+    var r=load(),d=new Date();r.push({v:v,d:d.getDate()+'/'+(d.getMonth()+1)});try{localStorage.setItem(K,JSON.stringify(r.slice(-12)))}catch(e){};draw()};
+  if($('clearNum'))$('clearNum').onclick=function(){if(confirm('Clear all saved numbers?')){try{localStorage.removeItem(K)}catch(e){};draw()}};
+  draw();
+  var old=window.onScreen;window.onScreen=function(i){if(old)old(i);var s=$('summary');if(s&&window.fourTrapsTrap){s.innerHTML+='<p><b>Your trap this week:</b> '+window.fourTrapsTrap+'.</p>'}};
 })();
 </script>
 </body>
