@@ -3817,6 +3817,138 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "duolingo_det_practice",
+   "title": "Duolingo English Test 2026: Meet Every Task",
+   "level": "",
+   "words": [
+    "adaptive",
+    "subscore",
+    "average",
+    "round up",
+    "fake",
+    "prompt",
+    "punctuation",
+    "elderly",
+    "barista"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_2",
+   "title": "Duolingo English Test Word Tasks: Real Words and Missing Letters",
+   "level": "",
+   "words": [
+    "thrive",
+    "reluctant",
+    "versatile",
+    "cautious",
+    "abundant",
+    "ponder",
+    "quaint",
+    "gauge",
+    "obtain",
+    "as a result"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_3",
+   "title": "Duolingo English Test Practice Test and Final Week",
+   "level": "",
+   "words": [
+    "adaptive",
+    "subscore",
+    "summarize",
+    "proofread",
+    "pace",
+    "valid",
+    "distraction",
+    "rehearse",
+    "wrap up"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_4",
+   "title": "Duolingo English Test Listening: Listen and Type and Interactive Listening",
+   "level": "",
+   "words": [
+    "office hours",
+    "deadline",
+    "source",
+    "assignment",
+    "catch",
+    "go over",
+    "rough",
+    "book",
+    "have in mind"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_5",
+   "title": "Duolingo English Test Interactive Reading: All Five Question Types",
+   "level": "",
+   "words": [
+    "cargo",
+    "goods",
+    "port",
+    "separately",
+    "doubter",
+    "shape",
+    "pay attention",
+    "borrow",
+    "groan",
+    "main idea"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_6",
+   "title": "Duolingo English Test Writing: Write About the Photo and Interactive Writing",
+   "level": "",
+   "words": [
+    "jog",
+    "stroll",
+    "concentrate",
+    "lean",
+    "volunteer",
+    "foreground",
+    "background",
+    "leafy",
+    "habit",
+    "benefit"
+   ]
+  },
+  {
+   "id": "duolingo_det_practice_7",
+   "title": "Duolingo English Test Writing Sample and Speaking Sample",
+   "level": "",
+   "words": [
+    "relevant",
+    "coherent",
+    "outline",
+    "admittedly",
+    "in hindsight",
+    "turning point",
+    "proofread",
+    "elaborate",
+    "drawback"
+   ]
+  },
+  {
+   "id": "duolingo_det_speaking_photo_voice",
+   "title": "Duolingo English Test Speaking: Photo, Voice and Quick Questions",
+   "level": "",
+   "words": [
+    "bustling",
+    "stall",
+    "vendor",
+    "browse",
+    "steam",
+    "foreground",
+    "background",
+    "festive",
+    "cosy",
+    "seem"
+   ]
+  },
+  {
    "id": "end_beat_c1",
    "title": "The Teachers Who Learned to Wait",
    "level": "",
@@ -4239,6 +4371,23 @@ window.WORDBANK={
     "emphasise",
     "contrast",
     "pace"
+   ]
+  },
+  {
+   "id": "ielts_spelling_four_traps",
+   "title": "Four Spelling Traps in IELTS Writing",
+   "level": "",
+   "words": [
+    "approximately",
+    "proportion",
+    "overall",
+    "whereas",
+    "significantly",
+    "considerably",
+    "gradually",
+    "fluctuate",
+    "decline",
+    "respectively"
    ]
   },
   {
@@ -10436,6 +10585,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "story_talk_gift_of_the_magi",
+   "title": "The Gift of the Magi by O. Henry (Story Talk)",
+   "level": "",
+   "words": [
+    "treasure",
+    "precious",
+    "sacrifice",
+    "comb",
+    "chain",
+    "stare",
+    "foolish",
+    "wise"
+   ]
+  },
+  {
    "id": "strange_norrell_bookclub",
    "title": "Jonathan Strange & Mr Norrell by Susanna Clarke",
    "level": "",
@@ -10451,6 +10615,136 @@ window.WORDBANK={
     "bargain",
     "footnote",
     "alternative history"
+   ]
+  },
+  {
+   "id": "talk_end_of_year_a2b1",
+   "title": "End of the Year",
+   "level": "A2/B1",
+   "words": [
+    "tradition",
+    "get together",
+    "dress up",
+    "recipe",
+    "leftovers",
+    "take it easy",
+    "have a lie-in",
+    "switch off",
+    "resolution",
+    "fresh start"
+   ]
+  },
+  {
+   "id": "talk_end_of_year_b2c1",
+   "title": "End of the Year",
+   "level": "B2/C1",
+   "words": [
+    "fly by",
+    "out of the blue",
+    "deep-rooted",
+    "for old times' sake",
+    "let your hair down",
+    "call it a night",
+    "tuck in",
+    "overindulge",
+    "wind down",
+    "fall off the wagon"
+   ]
+  },
+  {
+   "id": "talk_how_we_live_now_b2c1",
+   "title": "How We Live Now",
+   "level": "B2/C1",
+   "words": [
+    "be stretched thin",
+    "breathing space",
+    "come round to",
+    "dig your heels in",
+    "track record",
+    "put down roots",
+    "zone out",
+    "lucky break",
+    "against the odds"
+   ]
+  },
+  {
+   "id": "talk_looking_back_on_the_year_b2c1",
+   "title": "Looking Back on the Year",
+   "level": "B2/C1",
+   "words": [
+    "in hindsight",
+    "mixed bag",
+    "come off",
+    "overplay your hand",
+    "run on empty",
+    "ease back in",
+    "token gesture",
+    "pan out"
+   ]
+  },
+  {
+   "id": "talk_travel_and_places_a2b1",
+   "title": "Travel and Places",
+   "level": "A2/B1",
+   "words": [
+    "journey",
+    "sightseeing",
+    "souvenir",
+    "miss",
+    "luggage",
+    "abroad",
+    "visitor",
+    "famous for",
+    "book",
+    "trip"
+   ]
+  },
+  {
+   "id": "talk_travel_and_places_b2c1",
+   "title": "Travel and Places",
+   "level": "B2/C1",
+   "words": [
+    "off the beaten track",
+    "live up to expectations",
+    "broaden your horizons",
+    "culture shock",
+    "be stranded",
+    "tourist trap",
+    "soak up the atmosphere",
+    "hidden gem",
+    "staycation"
+   ]
+  },
+  {
+   "id": "talk_working_life_a2b1",
+   "title": "Working Life",
+   "level": "A2/B1",
+   "words": [
+    "colleague",
+    "salary",
+    "get on well with",
+    "take a break",
+    "skill",
+    "earn",
+    "team",
+    "dream job",
+    "free time",
+    "work from home"
+   ]
+  },
+  {
+   "id": "talk_working_life_b2c1",
+   "title": "Working Life",
+   "level": "B2/C1",
+   "words": [
+    "learn the ropes",
+    "stumble into",
+    "drag on",
+    "pull your weight",
+    "means to an end",
+    "make ends meet",
+    "be made redundant",
+    "draw the line"
    ]
   },
   {
@@ -46515,84 +46809,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "duolingo_det_practice",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "webcam",
-    "pronunciation",
-    "fluency",
-    "silently",
-    "aloud",
-    "trainable"
-   ]
-  },
-  {
-   "id": "duolingo_det_practice_2",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "dictation",
-    "lantern",
-    "pile",
-    "shopper",
-    "newsreader",
-    "calmly"
-   ]
-  },
-  {
-   "id": "duolingo_det_practice_3",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "stall",
-    "cramming",
-    "panic",
-    "loosen",
-    "communicator",
-    "colourful"
-   ]
-  },
-  {
-   "id": "duolingo_det_practice_4",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "freeze",
-    "foliage",
-    "pigeon",
-    "contraction",
-    "connector",
-    "reschedule"
-   ]
-  },
-  {
-   "id": "duolingo_det_practice_5",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "joyful",
-    "gown",
-    "clapping",
-    "conclusive",
-    "wellbeing",
-    "checklist"
-   ]
-  },
-  {
-   "id": "duolingo_det_practice_6",
-   "title": "Duolingo English Test: Practice & Strategy",
-   "level": "",
-   "words": [
-    "teamwork",
-    "reassure",
-    "negligible",
-    "prosper",
-    "hesitate",
-    "prefix"
-   ]
-  },
-  {
    "id": "essay_evaluation_workshop",
    "title": "Essay Evaluation Workshop",
    "level": "",
@@ -49834,8 +50050,8 @@ window.WORDBANK={
   },
   {
    "id": "sf_a1_19_going_to_hamburg",
-   "title": "sf_a1_19_going_to_hamburg",
-   "level": "",
+   "title": "Speak First: Going to Hamburg",
+   "level": "A1/A2",
    "words": [
     "trip",
     "timetable",
@@ -49849,8 +50065,8 @@ window.WORDBANK={
   },
   {
    "id": "sf_a1_20_three_offers",
-   "title": "sf_a1_20_three_offers",
-   "level": "",
+   "title": "Speak First: Three Offers",
+   "level": "A1/A2",
    "words": [
     "offer",
     "price",
@@ -49864,8 +50080,8 @@ window.WORDBANK={
   },
   {
    "id": "sf_a1_21_the_stock_check",
-   "title": "sf_a1_21_the_stock_check",
-   "level": "",
+   "title": "Speak First: The Stock Check",
+   "level": "A1/A2",
    "words": [
     "stock",
     "pallet",
@@ -50506,11 +50722,13 @@ window.WORDBANK={
   },
   "book": {
    "w": "book",
-   "pos": "n",
+   "pos": "verb",
    "def": "you read it",
    "ex": "He read many books.\" / \"This book is very long.",
    "lessons": [
     "a1s_06_like",
+    "duolingo_det_practice_4",
+    "talk_travel_and_places_a2b1",
     "techniques_the_bet_a2b1",
     "sf_a1_14_the_phone_call",
     "rp_12_at_the_restaurant_a2b1",
@@ -52266,11 +52484,12 @@ window.WORDBANK={
   },
   "free time": {
    "w": "free time",
-   "pos": "",
+   "pos": "noun",
    "def": "time when you don't work",
-   "ex": "",
+   "ex": "In my free time I read.",
    "lessons": [
     "a1s_28_hobbies",
+    "talk_working_life_a2b1",
     "hobbies_free_time_a2",
     "su_a2_90_weekend_activities",
     "ct_a2_20_mastery_prep",
@@ -52585,8 +52804,7 @@ window.WORDBANK={
     "a1s_50_home",
     "world_mena_ramadan",
     "world_mena_ramadan_a2",
-    "su_a2_11_cultural_celebrations",
-    "duolingo_det_practice_2"
+    "su_a2_11_cultural_celebrations"
    ]
   },
   "dance": {
@@ -52804,6 +53022,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_35_because",
     "psy_02_invisible_gorilla_a2b1",
+    "talk_travel_and_places_a2b1",
     "techniques_araby",
     "techniques_romeo_and_juliet_a2b1",
     "rp_29_a_leaving_party_a2b1",
@@ -53431,6 +53650,7 @@ window.WORDBANK={
     "a1s_43_ever",
     "odyssey_john",
     "short_history_tutankhamun",
+    "story_talk_gift_of_the_magi",
     "techniques_the_gift_of_the_magi_a2b1",
     "short_history_angkor_a2b1",
     "short_history_the_conquistadors_a2b1",
@@ -53748,12 +53968,13 @@ window.WORDBANK={
   },
   "team": {
    "w": "team",
-   "pos": "n",
+   "pos": "noun",
    "def": "a group who play together",
    "ex": "I like working in a small team.",
    "lessons": [
     "a1s_48_quiz",
     "skills_a2_interview_starter",
+    "talk_working_life_a2b1",
     "world_oce_sport_a2",
     "rp_22_talking_about_sport_a2b1",
     "sf_a1_11_the_meeting",
@@ -54858,11 +55079,12 @@ window.WORDBANK={
   },
   "trip": {
    "w": "trip",
-   "pos": "v",
+   "pos": "noun",
    "def": "To hit something with your foot and almost fall.",
    "ex": "'I tripped over the cat in the dark.'",
    "lessons": [
     "b1_47_dream_home",
+    "talk_travel_and_places_a2b1",
     "rp_19_planning_a_holiday_a2b1",
     "sf_a1_13_flying_home",
     "qf_vocab_trip_travel_journey",
@@ -55588,9 +55810,10 @@ window.WORDBANK={
    "w": "source",
    "pos": "noun phrase",
    "def": "a person, document or place that information comes from.",
-   "ex": "Solar system is the source; the atom is the target.",
+   "ex": "The library doesn't have enough sources on my topic.",
    "lessons": [
     "bc_ai_report_c1",
+    "duolingo_det_practice_4",
     "pol_08_news",
     "pol_08_news_a2",
     "the_art_of_the_analogy_c2",
@@ -56649,11 +56872,12 @@ window.WORDBANK={
   },
   "journey": {
    "w": "journey",
-   "pos": "n",
+   "pos": "noun",
    "def": "Travelling from one place to another.",
    "ex": "The journey from London takes about an hour.",
    "lessons": [
     "bc_bicester_a2b1",
+    "talk_travel_and_places_a2b1",
     "behind_the_screen_interstellar_a2b1",
     "su_a2_81_travel_plans",
     "first_lesson_assessment",
@@ -56700,11 +56924,12 @@ window.WORDBANK={
   },
   "visitor": {
    "w": "visitor",
-   "pos": "n",
+   "pos": "noun",
    "def": "A person who goes to a place to see it or use it.",
    "ex": "Millions of visitors came in 2019.",
    "lessons": [
     "bc_bicester_a2b1",
+    "talk_travel_and_places_a2b1",
     "techniques_the_open_window_a2b1",
     "world_sa_smiles_a2",
     "skills_b1b2_trade_fair_features_benefits"
@@ -57117,12 +57342,13 @@ window.WORDBANK={
   },
   "deadline": {
    "w": "deadline",
-   "pos": "n",
+   "pos": "noun",
    "def": "The date when something must be finished.",
    "ex": "The deadline shaped every decision about the plane.",
    "lessons": [
     "bc_boeing_a2b1",
     "bc_golive_a2b1",
+    "duolingo_det_practice_4",
     "world_eu_punctuality",
     "world_eu_punctuality_a2",
     "acad_b1_26_time_management",
@@ -57354,12 +57580,13 @@ window.WORDBANK={
   },
   "turning point": {
    "w": "turning point",
-   "pos": "n",
+   "pos": "noun",
    "def": "A moment when an important change begins.",
    "ex": "That day was a turning point — after it, everything felt possible.",
    "lessons": [
     "bc_breaking_the_barrier_b2",
     "bc_connecting_the_dots_b2",
+    "duolingo_det_practice_7",
     "odyssey_harold_ii",
     "st_pro_05_the_reframe",
     "prof_c1_11_corporate_storytelling"
@@ -58406,20 +58633,22 @@ window.WORDBANK={
    "w": "cargo",
    "pos": "noun (uncountable)",
    "def": "The goods that a ship, plane or lorry carries.",
-   "ex": "The cargo was worth about fourteen billion dollars.",
+   "ex": "The ship was carrying cargo from one continent to another.",
    "lessons": [
     "bc_hanjin_a2b1",
+    "duolingo_det_practice_5",
     "short_history_the_first_stock_market",
     "su_a2_81_travel_plans"
    ]
   },
   "port": {
    "w": "port",
-   "pos": "n",
+   "pos": "noun",
    "def": "A place where ships stop to load and unload.",
-   "ex": "Ports all over the world refused the ships.",
+   "ex": "In the past, a ship could spend a week in port.",
    "lessons": [
     "bc_hanjin_a2b1",
+    "duolingo_det_practice_5",
     "sf_a1_15_the_visit"
    ]
   },
@@ -59155,11 +59384,12 @@ window.WORDBANK={
   },
   "precious": {
    "w": "precious",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Very valuable, or very important to you.",
    "ex": "It is not expensive, but it is precious to me.",
    "lessons": [
-    "bc_kintsugi_b2"
+    "bc_kintsugi_b2",
+    "story_talk_gift_of_the_magi"
    ]
   },
   "fragile": {
@@ -59460,9 +59690,10 @@ window.WORDBANK={
    "w": "cosy",
    "pos": "adj",
    "def": "Warm, comfortable and safe, in a pleasant way.",
-   "ex": "A cosy evening at home with friends.",
+   "ex": "The kitchen looks warm and cosy on a cold night.",
    "lessons": [
-    "bc_lost_in_translation_b2"
+    "bc_lost_in_translation_b2",
+    "duolingo_det_speaking_photo_voice"
    ]
   },
   "capture": {
@@ -59822,6 +60053,7 @@ window.WORDBANK={
     "bc_marie_curie_c1",
     "bq_04_trolley_c1",
     "short_history_the_suffragettes",
+    "story_talk_gift_of_the_magi",
     "techniques_the_bottle_imp",
     "techniques_the_gift_of_the_magi",
     "techniques_the_happy_prince",
@@ -59978,11 +60210,12 @@ window.WORDBANK={
   },
   "earn": {
    "w": "earn",
-   "pos": "v",
+   "pos": "verb",
    "def": "To get money for your work or from selling something.",
    "ex": "The film earned about 585 million dollars.",
    "lessons": [
     "bc_marvel_a2b1",
+    "talk_working_life_a2b1",
     "gr_warmup_a2_hot_takes_money",
     "gr_warmup_a2_hot_takes_sport",
     "su_a2_41_my_past_story",
@@ -60397,11 +60630,12 @@ window.WORDBANK={
   },
   "tradition": {
    "w": "tradition",
-   "pos": "n",
+   "pos": "noun",
    "def": "An old custom or way of doing things that people keep for many years.",
-   "ex": "Roasting coffee is an important tradition in Ethiopia.",
+   "ex": "Eating fish on Christmas Eve is a tradition in my family.",
    "lessons": [
     "bc_naguib_mahfouz_b1b2",
+    "talk_end_of_year_a2b1",
     "world_ssa_food",
     "su_a2_05_comparing_cultures",
     "b1_46_family_traditions",
@@ -61050,11 +61284,12 @@ window.WORDBANK={
   },
   "borrow": {
    "w": "borrow",
-   "pos": "v",
+   "pos": "verb",
    "def": "To take money from a bank now and give it back later.",
    "ex": "Can I borrow your pen?\" / \"She borrowed the necklace from her friend.",
    "lessons": [
     "bc_orsted_bet_the_company_a2",
+    "duolingo_det_practice_5",
     "techniques_the_necklace_a2b1",
     "world_na_english",
     "bc_spelling_secrets_c1",
@@ -63788,11 +64023,12 @@ window.WORDBANK={
   },
   "volunteer": {
    "w": "volunteer",
-   "pos": "n/v",
+   "pos": "noun",
    "def": "a volunteer chooses freely. a bargaining chip (n) is a person or thing you hold on to precisely because the other side wants it, so that you can trade it for something you want.",
    "ex": "Thousands of volunteers patrol the beaches each summer.",
    "lessons": [
     "behind_the_screen_bridge_of_spies",
+    "duolingo_det_practice_6",
     "magic_lesson_a2b1",
     "magic_lesson_b2c1",
     "topic_sleep_b2",
@@ -65706,11 +65942,12 @@ window.WORDBANK={
   },
   "ponder": {
    "w": "ponder",
-   "pos": "v",
+   "pos": "verb",
    "def": "to think about something carefully and deeply for a period of time.",
-   "ex": "",
+   "ex": "She pondered the job offer for a week before she said yes.",
    "lessons": [
-    "behind_the_screen_the_imitation_game"
+    "behind_the_screen_the_imitation_game",
+    "duolingo_det_practice_2"
    ]
   },
   "seclusion": {
@@ -67447,7 +67684,6 @@ window.WORDBANK={
     "wk_21_the_colleague_who_cries",
     "ml_04_back_in_touch",
     "b2_99_clinical_anxious_patient",
-    "duolingo_det_practice_6",
     "grammar_a1_03_commands_ability"
    ]
   },
@@ -68178,10 +68414,12 @@ window.WORDBANK={
    "w": "in hindsight",
    "pos": "phrase",
    "def": "understanding a situation only after it has happened. Hindsight is a wonderful thing.",
-   "ex": "In hindsight, learning with my dad was a mistake.",
+   "ex": "In hindsight, the year of work was the best decision I made.",
    "lessons": [
     "discuss_b2c1_hinge_moments",
+    "duolingo_det_practice_7",
     "ielts_speaking_band8_models",
+    "talk_looking_back_on_the_year_b2c1",
     "acad_c2_02_grant_proposals"
    ]
   },
@@ -68447,8 +68685,7 @@ window.WORDBANK={
     "say_number_c1",
     "story_c1_the_body",
     "topic_what_if_b2",
-    "bc_passion_for_danger_c1",
-    "duolingo_det_practice_6"
+    "bc_passion_for_danger_c1"
    ]
   },
   "imagery": {
@@ -69356,6 +69593,722 @@ window.WORDBANK={
     "qf_collocation_bring_take"
    ]
   },
+  "adaptive": {
+   "w": "adaptive",
+   "pos": "adjective",
+   "def": "changing to fit what happens; in the test, the next question gets harder or easier after your answer",
+   "ex": "The test is adaptive, so the questions get harder when you answer well.",
+   "lessons": [
+    "duolingo_det_practice",
+    "duolingo_det_practice_3",
+    "exam_b2_duolingo_test_journey"
+   ]
+  },
+  "subscore": {
+   "w": "subscore",
+   "pos": "noun",
+   "def": "a smaller score for one skill, which is part of your full result",
+   "ex": "Her Writing subscore was higher than her Speaking subscore.",
+   "lessons": [
+    "duolingo_det_practice",
+    "duolingo_det_practice_3",
+    "exam_b2_duolingo_test_journey"
+   ]
+  },
+  "average": {
+   "w": "average",
+   "pos": "noun",
+   "def": "the number you get when you add several numbers and divide by how many there are",
+   "ex": "The average of 110 and 120 is 115.",
+   "lessons": [
+    "duolingo_det_practice",
+    "world_eu_stereotypes",
+    "world_eu_stereotypes_a2",
+    "ielts_lesson_2_marking_criteria"
+   ]
+  },
+  "round up": {
+   "w": "round up",
+   "pos": "phrasal verb",
+   "def": "change a number to the next higher, simpler number",
+   "ex": "An average of 117.5 is rounded up to 120.",
+   "lessons": [
+    "duolingo_det_practice"
+   ]
+  },
+  "fake": {
+   "w": "fake",
+   "pos": "adj",
+   "def": "not real, but made to look real",
+   "ex": "Some of the words in Read and Select are fake.",
+   "lessons": [
+    "duolingo_det_practice",
+    "words_of_the_year_2026_a2b1",
+    "world_na_friendly_a2",
+    "behind_the_screen_the_matrix_a2b1",
+    "short_history_alcatraz_a2b1",
+    "bc_mask_we_wear_c1",
+    "behind_the_screen_the_truman_show_a2b1",
+    "qf_falsefriend_portuguese_pretender"
+   ]
+  },
+  "prompt": {
+   "w": "prompt",
+   "pos": "noun",
+   "def": "the question or instruction on the screen that tells you what to write or say",
+   "ex": "Read the prompt carefully before you plan your answer.",
+   "lessons": [
+    "duolingo_det_practice",
+    "exam_b2_duolingo_test_journey"
+   ]
+  },
+  "punctuation": {
+   "w": "punctuation",
+   "pos": "noun",
+   "def": "marks such as full stops, commas and question marks in writing",
+   "ex": "At the end, check your spelling and punctuation.",
+   "lessons": [
+    "duolingo_det_practice",
+    "rs_y11_sum1_29_05",
+    "grammar_b1_15_conjunctions_discourse"
+   ]
+  },
+  "elderly": {
+   "w": "elderly",
+   "pos": "adj",
+   "def": "old; a polite way to talk about older people",
+   "ex": "An elderly couple are sitting on a park bench.",
+   "lessons": [
+    "duolingo_det_practice",
+    "odyssey_robert_ii",
+    "grammar_c1_09_advanced_articles_determiners",
+    "talk_retirement_age_a2b1",
+    "talk_caring_for_older_parents_a2b1"
+   ]
+  },
+  "barista": {
+   "w": "barista",
+   "pos": "noun",
+   "def": "a person whose job is making coffee in a café",
+   "ex": "The barista is making coffee at a big machine.",
+   "lessons": [
+    "duolingo_det_practice",
+    "world_oce_coffee",
+    "grammar_b1_09_reported_speech_advanced"
+   ]
+  },
+  "thrive": {
+   "w": "thrive",
+   "pos": "verb",
+   "def": "grow, develop or do very well",
+   "ex": "Some plants thrive in dry, sunny places.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "short_history_easter_island",
+    "topic_good_life_b2",
+    "ts_the_body_b2",
+    "bc_nine_team_roles_belbin_b2c1",
+    "talk_competition_b2c1",
+    "c2_pro_30_legacy_leadership",
+    "sp_a2_12_follow_up_questions"
+   ]
+  },
+  "reluctant": {
+   "w": "reluctant",
+   "pos": "adj",
+   "def": "not wanting to do something, so you do it slowly or unhappily",
+   "ex": "New team members are often reluctant to criticise the boss in public.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "odyssey_george_vi",
+    "odyssey_jane_grey",
+    "thinker_b2_06_plato",
+    "tib_johari_b2",
+    "world_sa_smiles",
+    "gr_c1_the_negotiator",
+    "ml_15_the_big_favour",
+    "paper_1_practice"
+   ]
+  },
+  "versatile": {
+   "w": "versatile",
+   "pos": "adj",
+   "def": "useful in many different ways, or able to do many different things well",
+   "ex": "A laptop is a versatile tool for students.",
+   "lessons": [
+    "duolingo_det_practice_2"
+   ]
+  },
+  "cautious": {
+   "w": "cautious",
+   "pos": "adj",
+   "def": "careful to avoid danger or mistakes",
+   "ex": "Rikki did not attack at once; he stayed low and cautious, watching every movement before he took a single step.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "techniques_rikki_tikki_tavi",
+    "curious_conversations_04_best_advice",
+    "sp_b1_32_speculating_images",
+    "grammar_c1_13_discourse_hedging",
+    "writing_lesson_01"
+   ]
+  },
+  "abundant": {
+   "w": "abundant",
+   "pos": "adj",
+   "def": "more than enough; there in large amounts",
+   "ex": "Fresh fruit is abundant in the summer.",
+   "lessons": [
+    "duolingo_det_practice_2"
+   ]
+  },
+  "quaint": {
+   "w": "quaint",
+   "pos": "adj",
+   "def": "charming and pretty in an old-fashioned way",
+   "ex": "We stayed in a quaint little village with stone houses.",
+   "lessons": [
+    "duolingo_det_practice_2"
+   ]
+  },
+  "gauge": {
+   "w": "gauge",
+   "pos": "verb",
+   "def": "judge or measure something, often roughly",
+   "ex": "It's hard to gauge how long the project will take.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "bc_adapt_presentation_c1"
+   ]
+  },
+  "obtain": {
+   "w": "obtain",
+   "pos": "verb",
+   "def": "get something, often with some effort",
+   "ex": "You need to obtain a visa before you travel.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "acad_b1_28_formal_vs_informal",
+    "qf_falsefriend_german_bekommen"
+   ]
+  },
+  "as a result": {
+   "w": "as a result",
+   "pos": "phrase",
+   "def": "because of what was just said",
+   "ex": "He missed the bus. As a result, he was late for the exam.",
+   "lessons": [
+    "duolingo_det_practice_2",
+    "gr_b2_chain_reaction",
+    "pss_lesson_01_explaining_clearly",
+    "sp_a2_11_cause_and_effect",
+    "sp_prep_a2_11"
+   ]
+  },
+  "summarize": {
+   "w": "summarize",
+   "pos": "verb",
+   "def": "give only the main points of something, in a few sentences",
+   "ex": "In 75 seconds, summarize what the student and the professor agreed.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "sp_prep_b1_23"
+   ]
+  },
+  "proofread": {
+   "w": "proofread",
+   "pos": "verb",
+   "def": "read your writing again to find and correct mistakes",
+   "ex": "Leave thirty seconds at the end to proofread your Writing Sample.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "duolingo_det_practice_7",
+    "acad_b1_25_understanding_feedback",
+    "rs_y11_sum1_29_05"
+   ]
+  },
+  "pace": {
+   "w": "pace",
+   "pos": "noun",
+   "def": "the speed at which you work or move",
+   "ex": "A beginner who starts too fast usually can't keep the same pace for the whole race.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "end_beat_c1",
+    "ielts_speaking_pronunciation",
+    "story_a2b1_dorando_marathon",
+    "story_b2_dorando_marathon",
+    "skills_c1_trade_fair_presentations",
+    "su_a2_66_more_than_words",
+    "Jane_Performance_STUDENT",
+    "lesson-21-speed-memorization"
+   ]
+  },
+  "valid": {
+   "w": "valid",
+   "pos": "adj",
+   "def": "official and still accepted, not out of date",
+   "ex": "You need a valid ID on test day.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "sp_b1_31_managing_disagreement",
+    "sp_prep_b1_27"
+   ]
+  },
+  "distraction": {
+   "w": "distraction",
+   "pos": "noun",
+   "def": "something that takes your attention away from what you are doing",
+   "ex": "Turn off your messages so there are no distractions during the test.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "tib_eisenhower_b2",
+    "su_a2_44_working_smarter",
+    "boredom_is_a_superpower_lesson",
+    "talk_books_and_screens_b2c1",
+    "ielts_lesson_16_timed_practice_1",
+    "sp_b1_28_advantages_disadvantages",
+    "talk_working_from_home_a2b1"
+   ]
+  },
+  "rehearse": {
+   "w": "rehearse",
+   "pos": "verb",
+   "def": "practise something before the real event",
+   "ex": "The day before the test, rehearse your setup: room, camera, microphone and ID.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "rp_30_first_day_at_work",
+    "c2_pro_12_difficult_conversations",
+    "bc_managing_nerves_c1",
+    "lf_06_the_house",
+    "lesson-13-presentations",
+    "diagnostic-assessment-lesson"
+   ]
+  },
+  "wrap up": {
+   "w": "wrap up",
+   "pos": "phrasal verb",
+   "def": "finish something, often with one short final sentence",
+   "ex": "When you have five seconds left, wrap up your answer.",
+   "lessons": [
+    "duolingo_det_practice_3",
+    "closing_meetings_following_up",
+    "wk_03_the_presentation",
+    "sp_b1_23_three_part_structure"
+   ]
+  },
+  "office hours": {
+   "w": "office hours",
+   "pos": "noun",
+   "def": "the times each week when a teacher stays in their room so that students can visit with questions",
+   "ex": "I asked about my essay during office hours.",
+   "lessons": [
+    "duolingo_det_practice_4"
+   ]
+  },
+  "assignment": {
+   "w": "assignment",
+   "pos": "noun",
+   "def": "a piece of work that a student is given to do",
+   "ex": "She has already handed in her assignment for this week.",
+   "lessons": [
+    "duolingo_det_practice_4",
+    "talk_homework_b2c1",
+    "qf_falsefriend_spanish_carpeta",
+    "acad_b1_04_writing_paragraphs"
+   ]
+  },
+  "catch": {
+   "w": "catch",
+   "pos": "verb",
+   "def": "hear and understand something that someone says",
+   "ex": "Sorry, I didn't catch the last word. Could you say it again?",
+   "lessons": [
+    "duolingo_det_practice_4",
+    "qf_collocation_catch_bus"
+   ]
+  },
+  "go over": {
+   "w": "go over",
+   "pos": "phrasal verb",
+   "def": "look at or explain something again, carefully",
+   "ex": "Could we go over the notes together before the quiz?",
+   "lessons": [
+    "duolingo_det_practice_4"
+   ]
+  },
+  "rough": {
+   "w": "rough",
+   "pos": "adj",
+   "def": "first and simple, not finished or detailed yet",
+   "ex": "I'll write a rough plan for the slides.",
+   "lessons": [
+    "duolingo_det_practice_4",
+    "qf_pronunciation_ough"
+   ]
+  },
+  "have in mind": {
+   "w": "have in mind",
+   "pos": "phrase",
+   "def": "be thinking of a particular idea or plan",
+   "ex": "Do you have another topic in mind?",
+   "lessons": [
+    "duolingo_det_practice_4"
+   ]
+  },
+  "goods": {
+   "w": "goods",
+   "pos": "noun",
+   "def": "things that are made to be sold",
+   "ex": "Most goods cross the ocean in metal containers.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "short_history_petra_a2b1"
+   ]
+  },
+  "separately": {
+   "w": "separately",
+   "pos": "adverb",
+   "def": "one by one, not together",
+   "ex": "Each item was moved separately, so loading took days.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "grammar_b1_17_quantifiers_distributive"
+   ]
+  },
+  "doubter": {
+   "w": "doubter",
+   "pos": "noun",
+   "def": "a person who does not believe that something will work",
+   "ex": "Within twenty years, the doubters had changed their minds.",
+   "lessons": [
+    "duolingo_det_practice_5"
+   ]
+  },
+  "shape": {
+   "w": "shape",
+   "pos": "verb",
+   "def": "have a strong effect on how something grows or develops",
+   "ex": "Cheap transport shaped the modern world.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "physics_a2b1_06_solid_liquid_gas",
+    "lesson-06-simple-number-systems"
+   ]
+  },
+  "pay attention": {
+   "w": "pay attention",
+   "pos": "phrase",
+   "def": "watch, listen or think about something carefully",
+   "ex": "At first, nobody paid much attention to the power cut.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "su_a2_56_seeing_is_believing",
+    "qf_vocab_listen_hear"
+   ]
+  },
+  "groan": {
+   "w": "groan",
+   "pos": "verb",
+   "def": "make a low, unhappy sound",
+   "ex": "A few people groaned when the lights came back on.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "beat_the_clock_writing_full",
+    "paper_1_practice"
+   ]
+  },
+  "main idea": {
+   "w": "main idea",
+   "pos": "noun",
+   "def": "the most important point that a whole text is about",
+   "ex": "Read all the choices before you decide on the main idea.",
+   "lessons": [
+    "duolingo_det_practice_5",
+    "acad_b1_11_summarising"
+   ]
+  },
+  "jog": {
+   "w": "jog",
+   "pos": "verb",
+   "def": "run slowly and steadily, usually for exercise",
+   "ex": "A young woman is jogging through the park.",
+   "lessons": [
+    "duolingo_det_practice_6"
+   ]
+  },
+  "stroll": {
+   "w": "stroll",
+   "pos": "verb",
+   "def": "walk slowly, in a relaxed way, with no hurry",
+   "ex": "A few people are strolling along the path.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "b2_anchoring"
+   ]
+  },
+  "concentrate": {
+   "w": "concentrate",
+   "pos": "verb",
+   "def": "give all your attention to one thing",
+   "ex": "She is concentrating on the music in front of her.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "talk_homework_a2b1",
+    "talk_phones_in_schools_a2b1"
+   ]
+  },
+  "lean": {
+   "w": "lean",
+   "pos": "verb",
+   "def": "rest against something at an angle, not standing straight",
+   "ex": "Some empty canvases are leaning against the wall.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "b1_43_healthy_eating"
+   ]
+  },
+  "foreground": {
+   "w": "foreground",
+   "pos": "noun",
+   "def": "the part of a photo that is nearest to you",
+   "ex": "In the foreground, a woman is standing with her daughter.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "duolingo_det_speaking_photo_voice",
+    "lesson_41_nuances_tense_aspect",
+    "sp_a2_02_describing_photos",
+    "sp_prep_b1_32",
+    "ct_b1_32_speculation_language"
+   ]
+  },
+  "background": {
+   "w": "background",
+   "pos": "noun",
+   "def": "the part of a photo that is furthest away from you",
+   "ex": "In the background, there are tall old buildings.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "duolingo_det_speaking_photo_voice",
+    "b1_42_star_interview_technique",
+    "general_lesson_02_interrupted_stories_interactive",
+    "sp_a2_02_describing_photos"
+   ]
+  },
+  "leafy": {
+   "w": "leafy",
+   "pos": "adj",
+   "def": "with many trees and green leaves",
+   "ex": "She is running through a leafy park.",
+   "lessons": [
+    "duolingo_det_practice_6"
+   ]
+  },
+  "habit": {
+   "w": "habit",
+   "pos": "noun",
+   "def": "something you do often, usually without thinking about it",
+   "ex": "Checking my phone first thing in the morning is a habit I'd like to stop.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "thinker_b2_07_aristotle",
+    "thinker_b2_25_hume",
+    "thinker_b2_33_james",
+    "topic_habits_b2",
+    "su_a2_21_being_nostalgic",
+    "b1_54_second_chances",
+    "a1p_18_how_often",
+    "a1p_18_how_often_fr",
+    "a1p_21_right_now",
+    "a1_how_often_interactive",
+    "a1_simple_present_vs_present_continuous_interactive",
+    "lesson_04_used_to_would",
+    "lesson_47_psychology_human_behavior",
+    "lesson-15-applications-review"
+   ]
+  },
+  "benefit": {
+   "w": "benefit",
+   "pos": "noun",
+   "def": "a good result or advantage that you get from something",
+   "ex": "Some inventors guard their methods jealously; others give them away freely, believing knowledge should be for the benefit of all humanity.",
+   "lessons": [
+    "duolingo_det_practice_6",
+    "pol_06_nordics",
+    "pol_06_nordics_a2",
+    "short_history_marie_curie",
+    "world_na_work",
+    "skills_b1b2_trade_fair_features_benefits",
+    "b1_39_joining_a_club",
+    "ielts_interactive_lesson",
+    "sp_prep_b1_28"
+   ]
+  },
+  "relevant": {
+   "w": "relevant",
+   "pos": "adj",
+   "def": "closely connected to the question or the subject you are talking about",
+   "ex": "Keep speaking for as long as you have something relevant to say.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "c1_pro_10_meeting_facilitation",
+    "ielts_spelling_finding_her_voice",
+    "sp_prep_b1_33"
+   ]
+  },
+  "coherent": {
+   "w": "coherent",
+   "pos": "adjective",
+   "def": "clear and easy to follow, with ideas in a sensible order",
+   "ex": "His Part 2 talk was coherent because it followed the card.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "ielts_speaking_band8_models",
+    "lesson_49_advanced_fluency_challenge",
+    "sp_c1_05_cohesion_flow",
+    "sp_prep_b1_36",
+    "ib_lesson_04_pacer_framework"
+   ]
+  },
+  "outline": {
+   "w": "outline",
+   "pos": "noun",
+   "def": "a short plan that shows only the main points",
+   "ex": "In 30 seconds, I make a three-line outline in my head.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "bc_off_to_a_great_start_c1",
+    "acad_b1_07_basic_presentations",
+    "IELTS Writing Task 2 - Complete Course",
+    "bc_ielts_advantages_disadvantages_b2c1",
+    "ielts_lesson_16_timed_practice_1",
+    "rs_y9_sum2_18_05",
+    "sp_prep_b1_36"
+   ]
+  },
+  "admittedly": {
+   "w": "admittedly",
+   "pos": "adv",
+   "def": "used when you accept a point against your own opinion",
+   "ex": "Admittedly, groups can be useful for checking.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "sp_prep_b2_48",
+    "grammar_c1_11_sophisticated_modification"
+   ]
+  },
+  "elaborate": {
+   "w": "elaborate",
+   "pos": "verb",
+   "def": "give more details or explain an idea more fully",
+   "ex": "She gave a short answer and then went on to elaborate with an example.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "exam_c1_ielts_speaking_journey",
+    "bc_mind_over_body_health_b2c1",
+    "acad_b1_21_asking_good_questions",
+    "wp_30_the_razor",
+    "lesson_40_b2_review_fluency_challenge",
+    "sp_a2_08_giving_reasons",
+    "sp_prep_b1_36"
+   ]
+  },
+  "drawback": {
+   "w": "drawback",
+   "pos": "noun",
+   "def": "a disadvantage or a problem that comes with something",
+   "ex": "One drawback of a year of work is that it is hard to go back to studying.",
+   "lessons": [
+    "duolingo_det_practice_7",
+    "htp_b2_01_the_hiring_panel",
+    "speaking_b2c1_the_scales",
+    "cambridge_cae_writing_reviews_letters",
+    "bc_ielts_two_part_questions_b2c1",
+    "ielts_lesson_8_advantages_disadvantages",
+    "sp_b1_28_advantages_disadvantages",
+    "sp_prep_b1_28",
+    "essay_practice_advantages_disadvantages"
+   ]
+  },
+  "bustling": {
+   "w": "bustling",
+   "pos": "adjective",
+   "def": "full of people who are busy and moving around",
+   "ex": "The market was bustling with shoppers buying last-minute gifts.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "speaking_c1_oxford_pop_up_city"
+   ]
+  },
+  "stall": {
+   "w": "stall",
+   "pos": "noun",
+   "def": "a small open shop or table where things are sold at a market",
+   "ex": "There is a bread stall on the left.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "rp_17_haggling_at_a_market",
+    "skills_c1_trade_fair_closing_deals",
+    "lesson-15-applications-review",
+    "may_might_could_professional"
+   ]
+  },
+  "vendor": {
+   "w": "vendor",
+   "pos": "noun",
+   "def": "a person who sells things, often in the street",
+   "ex": "The vendor in the red hat is selling hot drinks.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "world_sa_cities",
+    "world_sa_cities_a2",
+    "bc_supplier_analysis_c1",
+    "production_sme_interview_guide"
+   ]
+  },
+  "browse": {
+   "w": "browse",
+   "pos": "verb",
+   "def": "look at things slowly, without a clear plan to buy",
+   "ex": "Some people are browsing the Christmas trees.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "rp_08_buying_clothes"
+   ]
+  },
+  "steam": {
+   "w": "steam",
+   "pos": "noun",
+   "def": "the white cloud that rises from very hot water or food",
+   "ex": "Steam is rising from the big pot.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "physics_a2b1_06_solid_liquid_gas",
+    "ois_18_nelson_and_wellington"
+   ]
+  },
+  "festive": {
+   "w": "festive",
+   "pos": "adj",
+   "def": "bright and happy, like a holiday or a celebration",
+   "ex": "The lights make the street look festive.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "rs_y11_aut2_26_04",
+    "curious_conversations_christmas_special"
+   ]
+  },
+  "seem": {
+   "w": "seem",
+   "pos": "verb",
+   "def": "look or feel true, from what you can see",
+   "ex": "The people seem relaxed and happy.",
+   "lessons": [
+    "duolingo_det_speaking_photo_voice",
+    "sp_a2_02_describing_photos"
+   ]
+  },
   "interrupt": {
    "w": "interrupt",
    "pos": "v",
@@ -69431,22 +70384,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "end_beat_c1"
-   ]
-  },
-  "pace": {
-   "w": "pace",
-   "pos": "noun",
-   "def": "the speed at which something happens or someone moves or speaks.",
-   "ex": "A beginner who starts too fast usually can't keep the same pace for the whole race.",
-   "lessons": [
-    "end_beat_c1",
-    "ielts_speaking_pronunciation",
-    "story_a2b1_dorando_marathon",
-    "story_b2_dorando_marathon",
-    "skills_c1_trade_fair_presentations",
-    "su_a2_66_more_than_words",
-    "Jane_Performance_STUDENT",
-    "lesson-21-speed-memorization"
    ]
   },
   "caucus": {
@@ -69623,24 +70560,6 @@ window.WORDBANK={
     "end_point_c1"
    ]
   },
-  "adaptive": {
-   "w": "adaptive",
-   "pos": "adjective",
-   "def": "changing to suit the person; in a test, the questions become harder or easier depending on how you answer",
-   "ex": "An adaptive test gives a stronger student harder questions.",
-   "lessons": [
-    "exam_b2_duolingo_test_journey"
-   ]
-  },
-  "subscore": {
-   "w": "subscore",
-   "pos": "noun",
-   "def": "a smaller result for one skill, shown beside your overall result",
-   "ex": "Her speaking subscore was higher than her writing subscore.",
-   "lessons": [
-    "exam_b2_duolingo_test_journey"
-   ]
-  },
   "proficiency": {
    "w": "proficiency",
    "pos": "noun",
@@ -69686,8 +70605,7 @@ window.WORDBANK={
     "b2_11_right_or_left_brain",
     "bc_debate_defend_view_c1",
     "lesson_10_a2_review_fluency_challenge",
-    "acad_b2_04_academic_vocabulary",
-    "duolingo_det_practice"
+    "acad_b2_04_academic_vocabulary"
    ]
   },
   "highlight": {
@@ -69701,15 +70619,6 @@ window.WORDBANK={
     "ielts_writing_guides",
     "sp_a2_12_follow_up_questions",
     "acad_b1_03_reading_textbooks"
-   ]
-  },
-  "prompt": {
-   "w": "prompt",
-   "pos": "noun",
-   "def": "the question or instruction that tells you what to write or say",
-   "ex": "Read the prompt carefully before you plan your answer.",
-   "lessons": [
-    "exam_b2_duolingo_test_journey"
    ]
   },
   "unfinished": {
@@ -69833,6 +70742,7 @@ window.WORDBANK={
    "ex": "Visitor numbers fluctuate from year to year but stay close to fifty thousand.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_spelling_four_traps",
     "ielts_task1_phrase_cheatsheet",
     "ielts_task_1_master_lesson",
     "acad_b1_10_describing_graphs"
@@ -69894,28 +70804,14 @@ window.WORDBANK={
    "w": "respectively",
    "pos": "adverb",
    "def": "in the same order as the things just named",
-   "ex": "Newspapers and television stood at 62% and 70% respectively.",
+   "ex": "In 2020, Hadley and Kestrel Bay reached 41% and 45% respectively.",
    "lessons": [
     "exam_c1_ielts_paper_landscape",
+    "ielts_spelling_four_traps",
     "ielts_task1_band8_models",
     "ielts_task1_phrase_cheatsheet",
     "ielts_task_1_lesson_3_bar_pie",
     "ielts_task_1_master_lesson"
-   ]
-  },
-  "elaborate": {
-   "w": "elaborate",
-   "pos": "verb",
-   "def": "add more detail to what you have just said",
-   "ex": "She gave a short answer and then went on to elaborate with an example.",
-   "lessons": [
-    "exam_c1_ielts_speaking_journey",
-    "bc_mind_over_body_health_b2c1",
-    "acad_b1_21_asking_good_questions",
-    "wp_30_the_razor",
-    "lesson_40_b2_review_fluency_challenge",
-    "sp_a2_08_giving_reasons",
-    "sp_prep_b1_36"
    ]
   },
   "hesitation": {
@@ -70345,22 +71241,6 @@ window.WORDBANK={
     "may_might_could_finance",
     "talk_free_public_transport_b2c1",
     "sf_a1_20_three_offers"
-   ]
-  },
-  "drawback": {
-   "w": "drawback",
-   "pos": "noun",
-   "def": "a disadvantage or problem",
-   "ex": "The only drawback is that he can't start until March.",
-   "lessons": [
-    "htp_b2_01_the_hiring_panel",
-    "speaking_b2c1_the_scales",
-    "cambridge_cae_writing_reviews_letters",
-    "bc_ielts_two_part_questions_b2c1",
-    "ielts_lesson_8_advantages_disadvantages",
-    "sp_b1_28_advantages_disadvantages",
-    "sp_prep_b1_28",
-    "essay_practice_advantages_disadvantages"
    ]
   },
   "outweigh": {
@@ -70936,19 +71816,6 @@ window.WORDBANK={
     "wp_25_the_house_of_wisdom"
    ]
   },
-  "coherent": {
-   "w": "coherent",
-   "pos": "adjective",
-   "def": "clearly organised, so each part follows from the one before",
-   "ex": "His Part 2 talk was coherent because it followed the card.",
-   "lessons": [
-    "ielts_speaking_band8_models",
-    "lesson_49_advanced_fluency_challenge",
-    "sp_c1_05_cohesion_flow",
-    "sp_prep_b1_36",
-    "ib_lesson_04_pacer_framework"
-   ]
-  },
   "chore": {
    "w": "chore",
    "pos": "noun",
@@ -71003,8 +71870,7 @@ window.WORDBANK={
     "bc_confident_meetings_c1",
     "cambridge_cae_writing_reviews_letters",
     "ielts_writing_opinion_essay",
-    "sp_prep_a2_16",
-    "duolingo_det_practice_6"
+    "sp_prep_a2_16"
    ]
   },
   "self-correction": {
@@ -71364,12 +72230,24 @@ window.WORDBANK={
     "acad_b1_12_comparing_contrasting"
    ]
   },
+  "approximately": {
+   "w": "approximately",
+   "pos": "adv",
+   "def": "close to a number, but not exactly",
+   "ex": "In 2010, approximately two in five commuters in Hadley cycled to work.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "b1_13_the_green_workplace",
+    "IELTS-Reading-Practice-Test-1"
+   ]
+  },
   "proportion": {
    "w": "proportion",
    "pos": "noun",
-   "def": "a part of a whole, usually given as a percentage",
-   "ex": "The proportion of commuters who cycled rose from 4% to 29%.",
+   "def": "a part of a whole, often given as a percentage",
+   "ex": "The proportion of cyclists in Brampton rose from 3% to 12%.",
    "lessons": [
+    "ielts_spelling_four_traps",
     "ielts_task1_band8_models",
     "ielts_task1_phrase_cheatsheet",
     "ielts_task_1_lesson_3_bar_pie",
@@ -71378,6 +72256,89 @@ window.WORDBANK={
     "bc_ielts_task1_graphs_b2c1",
     "ielts_task1_compare_flip_b2",
     "ielts_task1_compare_vault_b2"
+   ]
+  },
+  "overall": {
+   "w": "overall",
+   "pos": "adv",
+   "def": "looking at the whole picture, not the small details",
+   "ex": "Overall, cycling became more popular in every city.",
+   "lessons": [
+    "ielts_spelling_four_traps"
+   ]
+  },
+  "whereas": {
+   "w": "whereas",
+   "pos": "conjunction",
+   "def": "a linking word that puts two different facts side by side",
+   "ex": "Japan spent the most on housing, whereas the UK spent the most on transport.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "ielts_task_1_lesson_3_bar_pie",
+    "ts_noise_b2",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "su_a2_82_religious_art_and_history",
+    "cambridge_cae_lesson3_open_cloze",
+    "lv_alevel_01_two_texts_one_essay",
+    "acad_b1_12_comparing_contrasting"
+   ]
+  },
+  "significantly": {
+   "w": "significantly",
+   "pos": "adv",
+   "def": "by a large amount that really matters",
+   "ex": "The figure for Brampton rose significantly.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "christmas_conversations_compass"
+   ]
+  },
+  "considerably": {
+   "w": "considerably",
+   "pos": "adv",
+   "def": "by quite a lot",
+   "ex": "Kestrel Bay was considerably ahead of Morrow in both years.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "bc_ielts_task1_graphs_b2c1",
+    "ielts_task1_compare_flip_b2",
+    "grammar_c2_07_academic_precision"
+   ]
+  },
+  "gradually": {
+   "w": "gradually",
+   "pos": "adv",
+   "def": "slowly, a little at a time",
+   "ex": "The sky gradually turned from blue to orange.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "writing_academic_english_ch5_process_essays",
+    "cambridge_cae_exam_simulation",
+    "ielts_task_1_complete_interactive"
+   ]
+  },
+  "decline": {
+   "w": "decline",
+   "pos": "v",
+   "def": "to go down or become less",
+   "ex": "Tormented by the injustice, he declined rapidly and wasted away.",
+   "lessons": [
+    "ielts_spelling_four_traps",
+    "odyssey_ire_eoganacht",
+    "techniques_a_piece_of_string",
+    "techniques_the_yellow_wallpaper",
+    "rs_y10_spr2_22_05",
+    "rs_y7_aut1_01_05",
+    "bc_tourism_alternative_holidays_b2c1",
+    "rp_26_a_wedding_invitation",
+    "epicurean_19_the_decline",
+    "the-art-of-growing-older",
+    "a1p_29_making_suggestions",
+    "a1p_44_making_invitations",
+    "IELTS-Reading-Practice-Test-1",
+    "ielts_task_1_complete_interactive",
+    "lf_39_the_subscription_trap",
+    "grammar_c2_01_register_style_shifting"
    ]
   },
   "percentage point": {
@@ -71566,21 +72527,6 @@ window.WORDBANK={
     "pol_03_parties",
     "pol_03_parties_a2",
     "world_sa_background"
-   ]
-  },
-  "whereas": {
-   "w": "whereas",
-   "pos": "conjunction",
-   "def": "used to join two facts that are different from each other",
-   "ex": "Japan spent the most on housing, whereas the UK spent the most on transport.",
-   "lessons": [
-    "ielts_task_1_lesson_3_bar_pie",
-    "ts_noise_b2",
-    "writing_academic_english_ch7_comparison_and_contrast_essays",
-    "su_a2_82_religious_art_and_history",
-    "cambridge_cae_lesson3_open_cloze",
-    "lv_alevel_01_two_texts_one_essay",
-    "acad_b1_12_comparing_contrasting"
    ]
   },
   "estate": {
@@ -76180,22 +77126,6 @@ window.WORDBANK={
     "lego_quest"
    ]
   },
-  "reluctant": {
-   "w": "reluctant",
-   "pos": "adj",
-   "def": "unwilling.",
-   "ex": "New team members are often reluctant to criticise the boss in public.",
-   "lessons": [
-    "odyssey_george_vi",
-    "odyssey_jane_grey",
-    "thinker_b2_06_plato",
-    "tib_johari_b2",
-    "world_sa_smiles",
-    "gr_c1_the_negotiator",
-    "ml_15_the_big_favour",
-    "paper_1_practice"
-   ]
-  },
   "speech therapist": {
    "w": "speech therapist",
    "pos": "n",
@@ -77209,29 +78139,6 @@ window.WORDBANK={
    "lessons": [
     "odyssey_ire_eoganacht",
     "bc_appliance_of_science_c1"
-   ]
-  },
-  "decline": {
-   "w": "decline",
-   "pos": "v",
-   "def": "to become weaker.",
-   "ex": "Tormented by the injustice, he declined rapidly and wasted away.",
-   "lessons": [
-    "odyssey_ire_eoganacht",
-    "techniques_a_piece_of_string",
-    "techniques_the_yellow_wallpaper",
-    "rs_y10_spr2_22_05",
-    "rs_y7_aut1_01_05",
-    "bc_tourism_alternative_holidays_b2c1",
-    "rp_26_a_wedding_invitation",
-    "epicurean_19_the_decline",
-    "the-art-of-growing-older",
-    "a1p_29_making_suggestions",
-    "a1p_44_making_invitations",
-    "IELTS-Reading-Practice-Test-1",
-    "ielts_task_1_complete_interactive",
-    "lf_39_the_subscription_trap",
-    "grammar_c2_01_register_style_shifting"
    ]
   },
   "chapel": {
@@ -78449,18 +79356,6 @@ window.WORDBANK={
     "rs_y11_spr1_27_04"
    ]
   },
-  "elderly": {
-   "w": "elderly",
-   "pos": "adj",
-   "def": "old.",
-   "ex": "He was elderly by medieval standards.",
-   "lessons": [
-    "odyssey_robert_ii",
-    "grammar_c1_09_advanced_articles_determiners",
-    "talk_retirement_age_a2b1",
-    "talk_caring_for_older_parents_a2b1"
-   ]
-  },
   "lieutenant": {
    "w": "lieutenant",
    "pos": "n",
@@ -79024,6 +79919,7 @@ window.WORDBANK={
    "ex": "The first weeks in the new country brought a heavy dose of culture shock: the food, the manners, even the way people queued seemed strange.",
    "lessons": [
     "persepolis_bc_home",
+    "talk_travel_and_places_b2c1",
     "acad_b1_30_study_abroad",
     "gr_warmup_b2_hot_takes_travel",
     "bc_culture_shock_b2c1",
@@ -79541,7 +80437,6 @@ window.WORDBANK={
     "techniques_to_build_a_fire_a2b1",
     "ct_a2_20_mastery_prep",
     "ielts_lesson_4b_generating_ideas",
-    "duolingo_det_practice_4",
     "grammar_a1_13_zero_conditional"
    ]
   },
@@ -79901,16 +80796,6 @@ window.WORDBANK={
     "topic_strangers_b2"
    ]
   },
-  "steam": {
-   "w": "steam",
-   "pos": "n",
-   "def": "water as a hot gas",
-   "ex": "Steam comes out of the kettle.",
-   "lessons": [
-    "physics_a2b1_06_solid_liquid_gas",
-    "ois_18_nelson_and_wellington"
-   ]
-  },
   "evaporate": {
    "w": "evaporate",
    "pos": "v",
@@ -79919,16 +80804,6 @@ window.WORDBANK={
    "lessons": [
     "physics_a2b1_06_solid_liquid_gas",
     "bc_seminar_viva_language_phd"
-   ]
-  },
-  "shape": {
-   "w": "shape",
-   "pos": "n",
-   "def": "the form of something, like round or square",
-   "ex": "A ball has a round shape.",
-   "lessons": [
-    "physics_a2b1_06_solid_liquid_gas",
-    "lesson-06-simple-number-systems"
    ]
   },
   "fill": {
@@ -80620,22 +81495,6 @@ window.WORDBANK={
    "ex": "Denmark is a market economy.",
    "lessons": [
     "pol_06_nordics"
-   ]
-  },
-  "benefit": {
-   "w": "benefit",
-   "pos": "n",
-   "def": "money paid by the state to people who need help",
-   "ex": "Some inventors guard their methods jealously; others give them away freely, believing knowledge should be for the benefit of all humanity.",
-   "lessons": [
-    "pol_06_nordics",
-    "pol_06_nordics_a2",
-    "short_history_marie_curie",
-    "world_na_work",
-    "skills_b1b2_trade_fair_features_benefits",
-    "b1_39_joining_a_club",
-    "ielts_interactive_lesson",
-    "sp_prep_b1_28"
    ]
   },
   "universal": {
@@ -81695,7 +82554,6 @@ window.WORDBANK={
     "bc_four_day_week_c1",
     "sp_b2_41_academic_structure",
     "acad_b1_20_writing_conclusions",
-    "duolingo_det_practice_5",
     "talk_four_day_week_b2c1",
     "talk_social_media_children_b2c1"
    ]
@@ -83743,8 +84601,7 @@ window.WORDBANK={
     "short_history_alcatraz",
     "rs_y9_aut1_13_01",
     "prof_c1_07_data_driven_decisions",
-    "acad_b2_04_academic_vocabulary",
-    "duolingo_det_practice_5"
+    "acad_b2_04_academic_vocabulary"
    ]
   },
   "be outnumbered": {
@@ -84966,21 +85823,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_easter_island"
-   ]
-  },
-  "thrive": {
-   "w": "thrive",
-   "pos": "v",
-   "def": "to grow well, stay healthy and be successful, especially in difficult conditions.",
-   "ex": "",
-   "lessons": [
-    "short_history_easter_island",
-    "topic_good_life_b2",
-    "ts_the_body_b2",
-    "bc_nine_team_roles_belbin_b2c1",
-    "talk_competition_b2c1",
-    "c2_pro_30_legacy_leadership",
-    "sp_a2_12_follow_up_questions"
    ]
   },
   "extravagance": {
@@ -88489,11 +89331,12 @@ window.WORDBANK={
   },
   "abroad": {
    "w": "abroad",
-   "pos": "",
+   "pos": "adverb",
    "def": "in or to another country. \"She studied abroad for two years.\" Be careful: we say go abroad and live abroad — no \"to\" and no \"the\".",
-   "ex": "",
+   "ex": "I want to study abroad.",
    "lessons": [
     "short_history_the_gold_that_came_home_a2b1",
+    "talk_travel_and_places_a2b1",
     "su_a2_25_important_events",
     "b1_50_volunteering",
     "bc_broadening_horizons_b2c1",
@@ -91067,11 +91910,12 @@ window.WORDBANK={
   },
   "skill": {
    "w": "skill",
-   "pos": "n",
+   "pos": "noun",
    "def": "something you can do well because you learned it",
-   "ex": "Cooking is my best skill.",
+   "ex": "Cooking is a useful skill.",
    "lessons": [
     "skills_a2_interview_starter",
+    "talk_working_life_a2b1",
     "a1p_16_can_you_help",
     "lesson-29-practice-system",
     "talk_video_games_a2b1",
@@ -91114,12 +91958,13 @@ window.WORDBANK={
   },
   "track record": {
    "w": "track record",
-   "pos": "n",
+   "pos": "noun",
    "def": "everything a person has achieved or failed at in the past, taken together as evidence",
    "ex": "He has a track record of turning struggling teams around.",
    "lessons": [
     "skills_c1_interview_starter",
     "skills_c1_senior_interview_1_your_story",
+    "talk_how_we_live_now_b2c1",
     "gr_c1_the_boardroom",
     "presenting_your_business"
    ]
@@ -91787,15 +92632,6 @@ window.WORDBANK={
     "speaking_c1_oxford_pop_up_city"
    ]
   },
-  "bustling": {
-   "w": "bustling",
-   "pos": "adjective",
-   "def": "full of busy, noisy activity",
-   "ex": "The market was bustling with shoppers buying last-minute gifts.",
-   "lessons": [
-    "speaking_c1_oxford_pop_up_city"
-   ]
-  },
   "secluded": {
    "w": "secluded",
    "pos": "adjective",
@@ -92204,6 +93040,59 @@ window.WORDBANK={
     "grammar_c2_03_complex_modality"
    ]
   },
+  "comb": {
+   "w": "comb",
+   "pos": "noun",
+   "def": "a thin piece with a row of teeth for your hair; some combs stay in long hair to hold it up, like jewellery",
+   "ex": "She put a silver comb in her hair for the party.",
+   "lessons": [
+    "story_talk_gift_of_the_magi",
+    "techniques_in_a_grove_a2b1"
+   ]
+  },
+  "chain": {
+   "w": "chain",
+   "pos": "noun",
+   "def": "small metal rings joined together in a line",
+   "ex": "Old pocket watches hung on a gold or silver chain.",
+   "lessons": [
+    "story_talk_gift_of_the_magi",
+    "techniques_the_gift_of_the_magi_a2b1",
+    "short_history_houdini_a2b1",
+    "short_history_the_fall_of_constantinople_a2b1",
+    "sp_a2_11_cause_and_effect",
+    "lesson-05-linking-story"
+   ]
+  },
+  "stare": {
+   "w": "stare",
+   "pos": "verb",
+   "def": "to look at someone or something for a long time without moving your eyes",
+   "ex": "He stared at the letter and didn't say a word.",
+   "lessons": [
+    "story_talk_gift_of_the_magi",
+    "grammar_c1_02_advanced_aspect"
+   ]
+  },
+  "foolish": {
+   "w": "foolish",
+   "pos": "adjective",
+   "def": "not sensible; doing something that a careful person would not do",
+   "ex": "It was foolish to spend all my money on the first day of the holiday.",
+   "lessons": [
+    "story_talk_gift_of_the_magi"
+   ]
+  },
+  "wise": {
+   "w": "wise",
+   "pos": "adjective",
+   "def": "able to make good choices, because you understand people and life",
+   "ex": "My grandfather was wise. He always knew what really mattered.",
+   "lessons": [
+    "story_talk_gift_of_the_magi",
+    "bc_mask_we_wear_c1"
+   ]
+  },
   "spell": {
    "w": "spell",
    "pos": "noun",
@@ -92274,6 +93163,599 @@ window.WORDBANK={
    "ex": "It is an alternative history: the real wars against Napoleon, but with magicians fighting in them.",
    "lessons": [
     "strange_norrell_bookclub"
+   ]
+  },
+  "get together": {
+   "w": "get together",
+   "pos": "phrasal verb",
+   "def": "to meet as a group",
+   "ex": "We get together every December.",
+   "lessons": [
+    "talk_end_of_year_a2b1"
+   ]
+  },
+  "dress up": {
+   "w": "dress up",
+   "pos": "phrasal verb",
+   "def": "to wear special, smart clothes",
+   "ex": "Everyone dresses up for the party.",
+   "lessons": [
+    "talk_end_of_year_a2b1"
+   ]
+  },
+  "recipe": {
+   "w": "recipe",
+   "pos": "noun",
+   "def": "the instructions for cooking a dish",
+   "ex": "This is my grandmother's recipe.",
+   "lessons": [
+    "talk_end_of_year_a2b1",
+    "b1_48_street_food",
+    "business_heist_a2b1",
+    "su_a2_88_cooking_at_home",
+    "sf_a1_05_the_weekend",
+    "grammar_b1_10_relative_clauses_extended",
+    "talk_cooking_at_home_a2b1"
+   ]
+  },
+  "leftovers": {
+   "w": "leftovers",
+   "pos": "n, plural",
+   "def": "food that nobody ate at a meal",
+   "ex": "After the party there was a lot of food on the table: sandwiches, cakes, ten pieces of bread. Mother put all the leftovers in a basket.",
+   "lessons": [
+    "talk_end_of_year_a2b1",
+    "techniques_the_garden_party_a2b1",
+    "talk_cooking_at_home_a2b1"
+   ]
+  },
+  "take it easy": {
+   "w": "take it easy",
+   "pos": "phrase",
+   "def": "to relax and not work hard",
+   "ex": "In the holidays I just take it easy.",
+   "lessons": [
+    "talk_end_of_year_a2b1"
+   ]
+  },
+  "have a lie-in": {
+   "w": "have a lie-in",
+   "pos": "phrase",
+   "def": "to stay in bed later than usual in the morning",
+   "ex": "On Sunday I always have a lie-in.",
+   "lessons": [
+    "talk_end_of_year_a2b1"
+   ]
+  },
+  "switch off": {
+   "w": "switch off",
+   "pos": "phrasal verb",
+   "def": "to stop thinking about work and relax",
+   "ex": "It is hard to switch off from work.",
+   "lessons": [
+    "talk_end_of_year_a2b1",
+    "talk_working_from_home_b2c1"
+   ]
+  },
+  "resolution": {
+   "w": "resolution",
+   "pos": "noun",
+   "def": "a promise to yourself to do something better",
+   "ex": "My resolution is to walk every day.",
+   "lessons": [
+    "talk_end_of_year_a2b1",
+    "techniques_metamorphosis_2",
+    "bc_master_storytelling_c1",
+    "skills_c1_trade_fair_strategic_pitch",
+    "prof_c1_11_corporate_storytelling",
+    "b2_79_making_a_complaint",
+    "a1_christmas_new_year_special_interactive"
+   ]
+  },
+  "fresh start": {
+   "w": "fresh start",
+   "pos": "noun",
+   "def": "a chance to begin again in a new way",
+   "ex": "January feels like a fresh start.",
+   "lessons": [
+    "talk_end_of_year_a2b1",
+    "ielts_spelling_a_fresh_start"
+   ]
+  },
+  "fly by": {
+   "w": "fly by",
+   "pos": "phrasal verb",
+   "def": "to pass very quickly (time)",
+   "ex": "This year has really flown by.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "out of the blue": {
+   "w": "out of the blue",
+   "pos": "idiom",
+   "def": "suddenly, with no warning",
+   "ex": "The call came completely out of the blue.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "deep-rooted": {
+   "w": "deep-rooted",
+   "pos": "adjective",
+   "def": "very old and very strong, hard to change",
+   "ex": "It is a deep-rooted family tradition.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "for old times' sake": {
+   "w": "for old times' sake",
+   "pos": "idiom",
+   "def": "because it reminds you of the past",
+   "ex": "We went back to the old café for old times' sake.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "let your hair down": {
+   "w": "let your hair down",
+   "pos": "idiom",
+   "def": "to relax and enjoy yourself without worrying",
+   "ex": "The office party is a chance to let your hair down.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "call it a night": {
+   "w": "call it a night",
+   "pos": "idiom",
+   "def": "to stop what you are doing and go home or to bed",
+   "ex": "It was nearly two, so we called it a night.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "tuck in": {
+   "w": "tuck in",
+   "pos": "phrasal verb",
+   "def": "to start eating with pleasure",
+   "ex": "Dinner is ready, so tuck in!",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "overindulge": {
+   "w": "overindulge",
+   "pos": "verb",
+   "def": "to eat or drink much more than is good for you",
+   "ex": "Most of us overindulge at Christmas.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "wind down": {
+   "w": "wind down",
+   "pos": "phrasal verb",
+   "def": "to relax slowly after a busy time",
+   "ex": "I need a few days to wind down after work.",
+   "lessons": [
+    "talk_end_of_year_b2c1",
+    "monday_morning_ep1"
+   ]
+  },
+  "fall off the wagon": {
+   "w": "fall off the wagon",
+   "pos": "idiom",
+   "def": "to start a bad habit again after stopping it",
+   "ex": "I gave up sugar but fell off the wagon in a week.",
+   "lessons": [
+    "talk_end_of_year_b2c1"
+   ]
+  },
+  "be stretched thin": {
+   "w": "be stretched thin",
+   "pos": "idiom",
+   "def": "to have too many jobs or duties at the same time",
+   "ex": "With three projects at once, the team is stretched thin.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "breathing space": {
+   "w": "breathing space",
+   "pos": "phrase",
+   "def": "a short time to rest and think before you go on",
+   "ex": "The holiday gave me a breathing space.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "come round to": {
+   "w": "come round to",
+   "pos": "phrasal verb",
+   "def": "to slowly agree with an idea you did not like at first",
+   "ex": "I hated the plan, but I came round to it.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "dig your heels in": {
+   "w": "dig your heels in",
+   "pos": "idiom",
+   "def": "to refuse to change your opinion or plan",
+   "ex": "When they pushed, he just dug his heels in.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "put down roots": {
+   "w": "put down roots",
+   "pos": "idiom",
+   "def": "to settle in a place and start to feel part of it",
+   "ex": "After ten years in Madrid, they have put down roots.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1",
+    "talk_renting_or_buying_b2c1"
+   ]
+  },
+  "zone out": {
+   "w": "zone out",
+   "pos": "phrasal verb",
+   "def": "to stop paying attention without noticing it",
+   "ex": "I zoned out in the middle of the meeting.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "lucky break": {
+   "w": "lucky break",
+   "pos": "noun",
+   "def": "a chance that comes by luck and helps you succeed",
+   "ex": "Meeting that editor was her lucky break.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1",
+    "chatterbox_1_sliding_doors"
+   ]
+  },
+  "against the odds": {
+   "w": "against the odds",
+   "pos": "phrase",
+   "def": "when success seemed very unlikely",
+   "ex": "Against the odds, the small team won the contract.",
+   "lessons": [
+    "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "mixed bag": {
+   "w": "mixed bag",
+   "pos": "phrase",
+   "def": "a mixture of good and bad things",
+   "ex": "The year was a mixed bag.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "come off": {
+   "w": "come off",
+   "pos": "phrasal verb",
+   "def": "to happen or succeed as planned",
+   "ex": "The deal didn't come off in the end.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "overplay your hand": {
+   "w": "overplay your hand",
+   "pos": "idiom",
+   "def": "to push too hard and lose your advantage",
+   "ex": "I think we overplayed our hand in the negotiation.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "run on empty": {
+   "w": "run on empty",
+   "pos": "idiom",
+   "def": "to keep working when you have no energy left",
+   "ex": "By December most of the team is running on empty.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "ease back in": {
+   "w": "ease back in",
+   "pos": "phrasal verb",
+   "def": "to return to an activity slowly and gently",
+   "ex": "After the break I eased back in with short runs.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "token gesture": {
+   "w": "token gesture",
+   "pos": "noun",
+   "def": "a small action done only to show something, not because it really matters",
+   "ex": "A card from the CEO felt like a token gesture.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "pan out": {
+   "w": "pan out",
+   "pos": "phrasal verb",
+   "def": "to develop or end in a particular way",
+   "ex": "Let's see how the new year pans out.",
+   "lessons": [
+    "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "sightseeing": {
+   "w": "sightseeing",
+   "pos": "noun",
+   "def": "visiting famous places as a tourist",
+   "ex": "We went sightseeing in Rome.",
+   "lessons": [
+    "talk_travel_and_places_a2b1",
+    "su_a2_08_holidays",
+    "grammar_a2_17_gerunds_after_verbs"
+   ]
+  },
+  "souvenir": {
+   "w": "souvenir",
+   "pos": "noun",
+   "def": "a small thing you buy to remember a place",
+   "ex": "I bought a souvenir for my mum.",
+   "lessons": [
+    "talk_travel_and_places_a2b1",
+    "travel_adventures",
+    "talk_tourism_a2b1"
+   ]
+  },
+  "luggage": {
+   "w": "luggage",
+   "pos": "noun",
+   "def": "the bags you take when you travel",
+   "ex": "My luggage was very heavy.",
+   "lessons": [
+    "talk_travel_and_places_a2b1",
+    "su_a2_20_it_was_a_disaster",
+    "su_a2_89_holiday_planning",
+    "grammar_a2_14_determiners_quantity"
+   ]
+  },
+  "famous for": {
+   "w": "famous for",
+   "pos": "phrase",
+   "def": "known by many people because of something",
+   "ex": "My town is famous for its cheese.",
+   "lessons": [
+    "talk_travel_and_places_a2b1"
+   ]
+  },
+  "off the beaten track": {
+   "w": "off the beaten track",
+   "pos": "idiom",
+   "def": "far away from the places most people visit",
+   "ex": "We stayed in a village off the beaten track.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "live up to expectations": {
+   "w": "live up to expectations",
+   "pos": "phrase",
+   "def": "to be as good as people hoped",
+   "ex": "Venice really lived up to my expectations.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "broaden your horizons": {
+   "w": "broaden your horizons",
+   "pos": "idiom",
+   "def": "to learn about new things and see the world in a wider way",
+   "ex": "Living abroad broadened my horizons.",
+   "lessons": [
+    "talk_travel_and_places_b2c1",
+    "talk_living_abroad_b2c1"
+   ]
+  },
+  "be stranded": {
+   "w": "be stranded",
+   "pos": "phrase",
+   "def": "to be stuck somewhere with no way to leave",
+   "ex": "We were stranded at the airport overnight.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "tourist trap": {
+   "w": "tourist trap",
+   "pos": "noun",
+   "def": "a place that is crowded and too expensive because of tourists",
+   "ex": "That restaurant is a tourist trap.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "soak up the atmosphere": {
+   "w": "soak up the atmosphere",
+   "pos": "idiom",
+   "def": "to enjoy the feeling of a place slowly",
+   "ex": "We sat in the square and soaked up the atmosphere.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "hidden gem": {
+   "w": "hidden gem",
+   "pos": "noun",
+   "def": "a great place that not many people know about",
+   "ex": "This little café is a hidden gem.",
+   "lessons": [
+    "talk_travel_and_places_b2c1",
+    "b1_44_travel_stories"
+   ]
+  },
+  "staycation": {
+   "w": "staycation",
+   "pos": "noun",
+   "def": "a holiday at home or near home",
+   "ex": "We had a staycation this summer.",
+   "lessons": [
+    "talk_travel_and_places_b2c1"
+   ]
+  },
+  "colleague": {
+   "w": "colleague",
+   "pos": "noun",
+   "def": "a person you work with",
+   "ex": "My colleague sits next to me.",
+   "lessons": [
+    "talk_working_life_a2b1",
+    "rp_29_a_leaving_party",
+    "rp_30_first_day_at_work_a2b1",
+    "b1_20_flexible_communication",
+    "bp_c2_05_thinking_out_loud",
+    "sf_a1_11_the_meeting",
+    "skills_a2_trade_fair_first_contact",
+    "skills_b1_friendly_chat_at_work",
+    "a1p_29_making_suggestions",
+    "lesson_29_modal_perfects",
+    "sp_b1_24_clarification",
+    "talk_working_from_home_a2b1",
+    "grammar_a1_05_wh_questions_negation"
+   ]
+  },
+  "salary": {
+   "w": "salary",
+   "pos": "noun",
+   "def": "the money you get every month for your job",
+   "ex": "She has a good salary.",
+   "lessons": [
+    "talk_working_life_a2b1",
+    "su_a2_73_a_good_plan",
+    "skills_b1_simple_small_talk_for_work",
+    "b2_41_celebrity_debate",
+    "cae_essay_practice_1",
+    "general_lesson_38_work_career_interactive",
+    "talk_money_and_happiness_a2b1",
+    "talk_four_day_week_a2b1",
+    "talk_university_worth_it_a2b1"
+   ]
+  },
+  "get on well with": {
+   "w": "get on well with",
+   "pos": "phrasal verb",
+   "def": "to have a friendly relationship with someone",
+   "ex": "I get on well with my boss.",
+   "lessons": [
+    "talk_working_life_a2b1"
+   ]
+  },
+  "take a break": {
+   "w": "take a break",
+   "pos": "phrase",
+   "def": "to stop working for a short time to rest",
+   "ex": "Let's take a break for ten minutes.",
+   "lessons": [
+    "talk_working_life_a2b1"
+   ]
+  },
+  "dream job": {
+   "w": "dream job",
+   "pos": "noun",
+   "def": "the job you would love to have most of all",
+   "ex": "My dream job is to be a pilot.",
+   "lessons": [
+    "talk_working_life_a2b1"
+   ]
+  },
+  "work from home": {
+   "w": "work from home",
+   "pos": "phrase",
+   "def": "to do your job at home, not at the office",
+   "ex": "On Fridays I work from home.",
+   "lessons": [
+    "talk_working_life_a2b1"
+   ]
+  },
+  "learn the ropes": {
+   "w": "learn the ropes",
+   "pos": "idiom",
+   "def": "to learn how to do a new job",
+   "ex": "It took me a month to learn the ropes.",
+   "lessons": [
+    "talk_working_life_b2c1",
+    "Learning Experiences",
+    "learning_review_sheet"
+   ]
+  },
+  "stumble into": {
+   "w": "stumble into",
+   "pos": "phrasal verb",
+   "def": "to find a job or situation by chance, not by plan",
+   "ex": "She stumbled into teaching and loved it.",
+   "lessons": [
+    "talk_working_life_b2c1"
+   ]
+  },
+  "drag on": {
+   "w": "drag on",
+   "pos": "phrasal verb",
+   "def": "to go on for too long and become boring",
+   "ex": "The meeting dragged on for three hours.",
+   "lessons": [
+    "talk_working_life_b2c1"
+   ]
+  },
+  "pull your weight": {
+   "w": "pull your weight",
+   "pos": "idiom",
+   "def": "to do your fair share of the work",
+   "ex": "Everyone in the team pulls their weight.",
+   "lessons": [
+    "talk_working_life_b2c1",
+    "talk_sharing_housework_b2c1"
+   ]
+  },
+  "means to an end": {
+   "w": "means to an end",
+   "pos": "idiom",
+   "def": "something you do only to get something else",
+   "ex": "For many people a job is just a means to an end.",
+   "lessons": [
+    "talk_working_life_b2c1"
+   ]
+  },
+  "make ends meet": {
+   "w": "make ends meet",
+   "pos": "idiom",
+   "def": "to have just enough money to pay for what you need",
+   "ex": "With two jobs, they can make ends meet.",
+   "lessons": [
+    "talk_working_life_b2c1",
+    "talk_money_and_happiness_b2c1"
+   ]
+  },
+  "be made redundant": {
+   "w": "be made redundant",
+   "pos": "phrase",
+   "def": "to lose your job because it is no longer needed",
+   "ex": "Fifty people were made redundant last year.",
+   "lessons": [
+    "talk_working_life_b2c1"
+   ]
+  },
+  "draw the line": {
+   "w": "draw the line",
+   "pos": "idiom",
+   "def": "to decide the point where you stop accepting something",
+   "ex": "I answer emails at seven, but I draw the line at weekends.",
+   "lessons": [
+    "talk_working_life_b2c1",
+    "b2_57_medical_ethics"
    ]
   },
   "sycophantic": {
@@ -93893,8 +95375,7 @@ window.WORDBANK={
    "def": "To succeed and do well, especially financially; to flourish.",
    "ex": "The farm prospered for a few years, and then the wanting returned.",
    "lessons": [
-    "techniques_how_much_land",
-    "duolingo_det_practice_6"
+    "techniques_how_much_land"
    ]
   },
   "tract": {
@@ -94135,15 +95616,6 @@ window.WORDBANK={
     "behind_the_screen_braveheart_a2b1",
     "short_history_king_arthur_a2b1",
     "short_history_the_samurai_a2b1"
-   ]
-  },
-  "comb": {
-   "w": "comb",
-   "pos": "n",
-   "def": "a flat object with teeth, for your hair.",
-   "ex": "",
-   "lessons": [
-    "techniques_in_a_grove_a2b1"
    ]
   },
   "thief": {
@@ -94756,8 +96228,7 @@ window.WORDBANK={
    "def": "a long, loose piece of clothing. In old China, only educated men wore long gowns.",
    "ex": "",
    "lessons": [
-    "techniques_kong_yiji_a2b1",
-    "duolingo_det_practice_5"
+    "techniques_kong_yiji_a2b1"
    ]
   },
   "steal": {
@@ -95071,20 +96542,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_metamorphosis_2"
-   ]
-  },
-  "resolution": {
-   "w": "resolution",
-   "pos": "n",
-   "def": "→ verb to resolve (to decide firmly) → adjective resolute. Resolve is also a noun: \"her resolve weakened\". Compare a New Year's resolution.",
-   "ex": "",
-   "lessons": [
-    "techniques_metamorphosis_2",
-    "bc_master_storytelling_c1",
-    "skills_c1_trade_fair_strategic_pitch",
-    "prof_c1_11_corporate_storytelling",
-    "b2_79_making_a_complaint",
-    "a1_christmas_new_year_special_interactive"
    ]
   },
   "pelt": {
@@ -95589,19 +97046,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_rikki_tikki_tavi"
-   ]
-  },
-  "cautious": {
-   "w": "cautious",
-   "pos": "adj",
-   "def": "careful; taking care to avoid danger or mistakes.",
-   "ex": "Rikki did not attack at once; he stayed low and cautious, watching every movement before he took a single step.",
-   "lessons": [
-    "techniques_rikki_tikki_tavi",
-    "curious_conversations_04_best_advice",
-    "sp_b1_32_speculating_images",
-    "grammar_c1_13_discourse_hedging",
-    "writing_lesson_01"
    ]
   },
   "courage": {
@@ -96816,16 +98260,6 @@ window.WORDBANK={
     "techniques_the_garden_party"
    ]
   },
-  "leftovers": {
-   "w": "leftovers",
-   "pos": "n, plural",
-   "def": "the food that people do not eat. It stays on the table after the meal.",
-   "ex": "After the party there was a lot of food on the table: sandwiches, cakes, ten pieces of bread. Mother put all the leftovers in a basket.",
-   "lessons": [
-    "techniques_the_garden_party_a2b1",
-    "talk_cooking_at_home_a2b1"
-   ]
-  },
   "whisper": {
    "w": "whisper",
    "pos": "v",
@@ -96875,19 +98309,6 @@ window.WORDBANK={
    "ex": "The chain was plain and unassuming, its worth in its quality rather than in any show or sparkle.",
    "lessons": [
     "techniques_the_gift_of_the_magi"
-   ]
-  },
-  "chain": {
-   "w": "chain",
-   "pos": "noun",
-   "def": "small metal rings joined in a line, used to hold something.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_gift_of_the_magi_a2b1",
-    "short_history_houdini_a2b1",
-    "short_history_the_fall_of_constantinople_a2b1",
-    "sp_a2_11_cause_and_effect",
-    "lesson-05-linking-story"
    ]
   },
   "combs": {
@@ -99970,28 +101391,6 @@ window.WORDBANK={
     "rs_y8_sum1_11_06"
    ]
   },
-  "habit": {
-   "w": "habit",
-   "pos": "n",
-   "def": "something you do so often that you do it without thinking",
-   "ex": "Checking my phone first thing in the morning is a habit I'd like to stop.",
-   "lessons": [
-    "thinker_b2_07_aristotle",
-    "thinker_b2_25_hume",
-    "thinker_b2_33_james",
-    "topic_habits_b2",
-    "su_a2_21_being_nostalgic",
-    "b1_54_second_chances",
-    "a1p_18_how_often",
-    "a1p_18_how_often_fr",
-    "a1p_21_right_now",
-    "a1_how_often_interactive",
-    "a1_simple_present_vs_present_continuous_interactive",
-    "lesson_04_used_to_would",
-    "lesson_47_psychology_human_behavior",
-    "lesson-15-applications-review"
-   ]
-  },
   "status": {
    "w": "status",
    "pos": "n",
@@ -101102,21 +102501,6 @@ window.WORDBANK={
     "cae_essay_practice_3"
    ]
   },
-  "distraction": {
-   "w": "distraction",
-   "pos": "",
-   "def": "something that takes your attention away from what you are doing.",
-   "ex": "",
-   "lessons": [
-    "tib_eisenhower_b2",
-    "su_a2_44_working_smarter",
-    "boredom_is_a_superpower_lesson",
-    "talk_books_and_screens_b2c1",
-    "ielts_lesson_16_timed_practice_1",
-    "sp_b1_28_advantages_disadvantages",
-    "talk_working_from_home_a2b1"
-   ]
-  },
   "shipyard": {
    "w": "shipyard",
    "pos": "",
@@ -101973,8 +103357,7 @@ window.WORDBANK={
    "lessons": [
     "tib_riskmatrix_b2",
     "rp_37_at_the_consulate",
-    "lesson-02-vivid-imagery",
-    "duolingo_det_practice_5"
+    "lesson-02-vivid-imagery"
    ]
   },
   "acronym": {
@@ -103766,21 +105149,6 @@ window.WORDBANK={
     "words_of_the_year_2026_a2b1"
    ]
   },
-  "fake": {
-   "w": "fake",
-   "pos": "adj",
-   "def": "Not real, but made to look real, often to trick people.",
-   "ex": "The photo of snow in the desert was fake.",
-   "lessons": [
-    "words_of_the_year_2026_a2b1",
-    "world_na_friendly_a2",
-    "behind_the_screen_the_matrix_a2b1",
-    "short_history_alcatraz_a2b1",
-    "bc_mask_we_wear_c1",
-    "behind_the_screen_the_truman_show_a2b1",
-    "qf_falsefriend_portuguese_pretender"
-   ]
-  },
   "keep up with": {
    "w": "keep up with",
    "pos": "phr v",
@@ -104860,17 +106228,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "world_eu_stereotypes"
-   ]
-  },
-  "average": {
-   "w": "average",
-   "pos": "n",
-   "def": "a typical or middle amount.",
-   "ex": "The average is 20.",
-   "lessons": [
-    "world_eu_stereotypes",
-    "world_eu_stereotypes_a2",
-    "ielts_lesson_2_marking_criteria"
    ]
   },
   "confirmation bias": {
@@ -106300,16 +107657,6 @@ window.WORDBANK={
     "talk_caring_for_older_parents_a2b1"
    ]
   },
-  "barista": {
-   "w": "barista",
-   "pos": "n",
-   "def": "a person who makes and serves coffee in a café",
-   "ex": "The barista poured the milk with great care.",
-   "lessons": [
-    "world_oce_coffee",
-    "grammar_b1_09_reported_speech_advanced"
-   ]
-  },
   "espresso": {
    "w": "espresso",
    "pos": "n",
@@ -106857,18 +108204,6 @@ window.WORDBANK={
     "cae_essay_practice_2",
     "bc_ielts_problem_solution_b2c1",
     "talk_free_public_transport_b2c1"
-   ]
-  },
-  "vendor": {
-   "w": "vendor",
-   "pos": "n",
-   "def": "a person who sells things, especially on the street",
-   "ex": "A vendor sells fruit from a cart.",
-   "lessons": [
-    "world_sa_cities",
-    "world_sa_cities_a2",
-    "bc_supplier_analysis_c1",
-    "production_sme_interview_guide"
    ]
   },
   "overcrowded": {
@@ -107597,17 +108932,6 @@ window.WORDBANK={
     "writing_academic_english_ch5_process_essays"
    ]
   },
-  "gradually": {
-   "w": "gradually",
-   "pos": "adv",
-   "def": "slowly, a little at a time",
-   "ex": "The sky gradually turned from blue to orange.",
-   "lessons": [
-    "writing_academic_english_ch5_process_essays",
-    "cambridge_cae_exam_simulation",
-    "ielts_task_1_complete_interactive"
-   ]
-  },
   "eventually": {
    "w": "eventually",
    "pos": "adv",
@@ -107732,16 +109056,6 @@ window.WORDBANK={
     "acad_b1_25_understanding_feedback"
    ]
   },
-  "proofread": {
-   "w": "proofread",
-   "pos": "v",
-   "def": "to read a text carefully to find and correct mistakes",
-   "ex": "Always proofread your email before you send it.",
-   "lessons": [
-    "acad_b1_25_understanding_feedback",
-    "rs_y11_sum1_29_05"
-   ]
-  },
   "off-topic": {
    "w": "off-topic",
    "pos": "adj",
@@ -107792,16 +109106,6 @@ window.WORDBANK={
     "acad_b1_26_time_management",
     "skills_c1_analysing_poetry",
     "cambridge_cae_exam_simulation"
-   ]
-  },
-  "obtain": {
-   "w": "obtain",
-   "pos": "v",
-   "def": "to get something, especially through effort",
-   "ex": "You need to obtain a permit before building a garage.",
-   "lessons": [
-    "acad_b1_28_formal_vs_informal",
-    "qf_falsefriend_german_bekommen"
    ]
   },
   "numerous": {
@@ -108854,18 +110158,6 @@ window.WORDBANK={
    "lessons": [
     "gr_b2_chain_reaction",
     "c2_pro_02_crisis_communication"
-   ]
-  },
-  "as a result": {
-   "w": "as a result",
-   "pos": "phr",
-   "def": "because of the thing just mentioned",
-   "ex": "It rained all night, and as a result the match was cancelled.",
-   "lessons": [
-    "gr_b2_chain_reaction",
-    "pss_lesson_01_explaining_clearly",
-    "sp_a2_11_cause_and_effect",
-    "sp_prep_a2_11"
    ]
   },
   "oversleep": {
@@ -110482,8 +111774,7 @@ window.WORDBANK={
    "def": "very happy and full of joy",
    "ex": "The Easter service was loud and joyful.",
    "lessons": [
-    "rs_y10_spr2_22_02",
-    "duolingo_det_practice_5"
+    "rs_y10_spr2_22_02"
    ]
   },
   "commercialisation": {
@@ -111435,16 +112726,6 @@ window.WORDBANK={
    "ex": "One third of the meat is given to the needy.",
    "lessons": [
     "rs_y11_aut2_26_04"
-   ]
-  },
-  "festive": {
-   "w": "festive",
-   "pos": "adj",
-   "def": "happy and connected to a celebration",
-   "ex": "The streets have a festive feeling during Id.",
-   "lessons": [
-    "rs_y11_aut2_26_04",
-    "curious_conversations_christmas_special"
    ]
   },
   "coincide": {
@@ -113418,21 +114699,6 @@ window.WORDBANK={
     "st_pro_02_your_origin_story",
     "b2_60_film_criticism",
     "lesson-15-applications-review"
-   ]
-  },
-  "outline": {
-   "w": "outline",
-   "pos": "n",
-   "def": "a short description of the main points of something",
-   "ex": "She gave a brief outline of the plan before showing the details.",
-   "lessons": [
-    "bc_off_to_a_great_start_c1",
-    "acad_b1_07_basic_presentations",
-    "IELTS Writing Task 2 - Complete Course",
-    "bc_ielts_advantages_disadvantages_b2c1",
-    "ielts_lesson_16_timed_practice_1",
-    "rs_y9_sum2_18_05",
-    "sp_prep_b1_36"
    ]
   },
   "forward-looking": {
@@ -117636,19 +118902,6 @@ window.WORDBANK={
     "short_history_genghis_khan_a2b1"
    ]
   },
-  "stall": {
-   "w": "stall",
-   "pos": "n",
-   "def": "a small table or shop in a market",
-   "ex": "We bought fresh bread at a stall near the river.",
-   "lessons": [
-    "rp_17_haggling_at_a_market",
-    "skills_c1_trade_fair_closing_deals",
-    "lesson-15-applications-review",
-    "duolingo_det_practice_3",
-    "may_might_could_professional"
-   ]
-  },
   "hand-woven": {
    "w": "hand-woven",
    "pos": "adj",
@@ -118452,26 +119705,6 @@ window.WORDBANK={
     "rp_29_a_leaving_party"
    ]
   },
-  "colleague": {
-   "w": "colleague",
-   "pos": "n",
-   "def": "a person you work with",
-   "ex": "My colleagues organised a surprise party for me.",
-   "lessons": [
-    "rp_29_a_leaving_party",
-    "rp_30_first_day_at_work_a2b1",
-    "b1_20_flexible_communication",
-    "bp_c2_05_thinking_out_loud",
-    "sf_a1_11_the_meeting",
-    "skills_a2_trade_fair_first_contact",
-    "skills_b1_friendly_chat_at_work",
-    "a1p_29_making_suggestions",
-    "lesson_29_modal_perfects",
-    "sp_b1_24_clarification",
-    "talk_working_from_home_a2b1",
-    "grammar_a1_05_wh_questions_negation"
-   ]
-  },
   "fuss": {
    "w": "fuss",
    "pos": "n",
@@ -118571,20 +119804,6 @@ window.WORDBANK={
    "lessons": [
     "rp_30_first_day_at_work",
     "gr_b2_stress_shift"
-   ]
-  },
-  "rehearse": {
-   "w": "rehearse",
-   "pos": "v",
-   "def": "to practise something before you do it for real",
-   "ex": "I rehearsed my introduction on the bus.",
-   "lessons": [
-    "rp_30_first_day_at_work",
-    "c2_pro_12_difficult_conversations",
-    "bc_managing_nerves_c1",
-    "lf_06_the_house",
-    "lesson-13-presentations",
-    "diagnostic-assessment-lesson"
    ]
   },
   "resourceful": {
@@ -121029,22 +122248,6 @@ window.WORDBANK={
     "cambridge_cae_lesson3_open_cloze"
    ]
   },
-  "salary": {
-   "w": "salary",
-   "pos": "n",
-   "def": "the money you are paid for your job each month or year",
-   "ex": "He asked for a higher salary.",
-   "lessons": [
-    "su_a2_73_a_good_plan",
-    "skills_b1_simple_small_talk_for_work",
-    "b2_41_celebrity_debate",
-    "cae_essay_practice_1",
-    "general_lesson_38_work_career_interactive",
-    "talk_money_and_happiness_a2b1",
-    "talk_four_day_week_a2b1",
-    "talk_university_worth_it_a2b1"
-   ]
-  },
   "overheads": {
    "w": "overheads",
    "pos": "n",
@@ -121780,16 +122983,6 @@ window.WORDBANK={
     "learning_review_sheet"
    ]
   },
-  "learn the ropes": {
-   "w": "learn the ropes",
-   "pos": "phr",
-   "def": "to learn the basic ways of doing a job or activity",
-   "ex": "New staff spend their first month learning the ropes.",
-   "lessons": [
-    "Learning Experiences",
-    "learning_review_sheet"
-   ]
-  },
   "second nature": {
    "w": "second nature",
    "pos": "n",
@@ -122054,8 +123247,7 @@ window.WORDBANK={
     "acad_b1_14_exam_preparation",
     "general_lesson_37_education_learning_interactive",
     "lesson_37_education_learning",
-    "ielts_lesson_20_final_strategies",
-    "duolingo_det_practice_3"
+    "ielts_lesson_20_final_strategies"
    ]
   },
   "growth mindset": {
@@ -123258,16 +124450,6 @@ window.WORDBANK={
    "ex": "Good lighting makes a small office feel bigger.",
    "lessons": [
     "b1_13_the_green_workplace"
-   ]
-  },
-  "approximately": {
-   "w": "approximately",
-   "pos": "adv",
-   "def": "close to but not exactly a certain number",
-   "ex": "The journey takes approximately two hours.",
-   "lessons": [
-    "b1_13_the_green_workplace",
-    "IELTS-Reading-Practice-Test-1"
    ]
   },
   "dreadful": {
@@ -125050,16 +126232,6 @@ window.WORDBANK={
     "su_a2_07_the_silver_screen"
    ]
   },
-  "sightseeing": {
-   "w": "sightseeing",
-   "pos": "n",
-   "def": "visiting interesting places as a tourist",
-   "ex": "We spent the whole day sightseeing in the old town.",
-   "lessons": [
-    "su_a2_08_holidays",
-    "grammar_a2_17_gerunds_after_verbs"
-   ]
-  },
   "hiking": {
    "w": "hiking",
    "pos": "n",
@@ -125200,8 +126372,7 @@ window.WORDBANK={
    "def": "having many bright colours that are nice to see",
    "ex": "The dancers in the parade wore bright, colourful costumes.",
    "lessons": [
-    "su_a2_11_cultural_celebrations",
-    "duolingo_det_practice_3"
+    "su_a2_11_cultural_celebrations"
    ]
   },
   "competition": {
@@ -125617,17 +126788,6 @@ window.WORDBANK={
     "rs_y8_aut2_08_01",
     "short_history_the_hindenburg_a2b1",
     "short_history_chernobyl_a2b1"
-   ]
-  },
-  "luggage": {
-   "w": "luggage",
-   "pos": "n",
-   "def": "the bags and cases you take when travelling",
-   "ex": "The airline lost my luggage on the way home.",
-   "lessons": [
-    "su_a2_20_it_was_a_disaster",
-    "su_a2_89_holiday_planning",
-    "grammar_a2_14_determiners_quantity"
    ]
   },
   "what bad luck": {
@@ -126781,16 +127941,6 @@ window.WORDBANK={
     "ielts_lesson_5_conclusions_linking"
    ]
   },
-  "pay attention": {
-   "w": "pay attention",
-   "pos": "phr",
-   "def": "to listen or watch carefully",
-   "ex": "Please pay attention to the safety rules.",
-   "lessons": [
-    "su_a2_56_seeing_is_believing",
-    "qf_vocab_listen_hear"
-   ]
-  },
   "basement": {
    "w": "basement",
    "pos": "n",
@@ -127450,17 +128600,6 @@ window.WORDBANK={
     "sp_a2_16b_the_keyword_method"
    ]
   },
-  "background": {
-   "w": "background",
-   "pos": "n",
-   "def": "the facts and events that explain a situation",
-   "ex": "Can you give me some background to the problem?",
-   "lessons": [
-    "b1_42_star_interview_technique",
-    "general_lesson_02_interrupted_stories_interactive",
-    "sp_a2_02_describing_photos"
-   ]
-  },
   "specific": {
    "w": "specific",
    "pos": "adj",
@@ -127485,15 +128624,6 @@ window.WORDBANK={
     "b1_43_healthy_eating"
    ]
   },
-  "lean": {
-   "w": "lean",
-   "pos": "adj",
-   "def": "having very little fat in it",
-   "ex": "Chicken is a good source of lean meat.",
-   "lessons": [
-    "b1_43_healthy_eating"
-   ]
-  },
   "whole grain": {
    "w": "whole grain",
    "pos": "n",
@@ -127511,15 +128641,6 @@ window.WORDBANK={
    "lessons": [
     "b1_43_healthy_eating",
     "bc_follow_the_rules_c1"
-   ]
-  },
-  "hidden gem": {
-   "w": "hidden gem",
-   "pos": "n",
-   "def": "a great place or thing that few people know about",
-   "ex": "This small café is a hidden gem near the station.",
-   "lessons": [
-    "b1_44_travel_stories"
    ]
   },
   "entertainment": {
@@ -127561,20 +128682,6 @@ window.WORDBANK={
     "bc_ielts_problem_solution_b2c1",
     "su_a2_22_dream_retirement",
     "grammar_b1_18_complex_structure_word_formation"
-   ]
-  },
-  "recipe": {
-   "w": "recipe",
-   "pos": "n",
-   "def": "a set of instructions for cooking a dish",
-   "ex": "My grandmother never wrote down her recipes.",
-   "lessons": [
-    "b1_48_street_food",
-    "business_heist_a2b1",
-    "su_a2_88_cooking_at_home",
-    "sf_a1_05_the_weekend",
-    "grammar_b1_10_relative_clauses_extended",
-    "talk_cooking_at_home_a2b1"
    ]
   },
   "flavour": {
@@ -128849,7 +129956,6 @@ window.WORDBANK={
     "short_history_the_salem_witch_trials_a2b1",
     "techniques_the_red_room",
     "lesson-15-applications-review",
-    "duolingo_det_practice_3",
     "grammar_b2_05_third_mixed_conditionals"
    ]
   },
@@ -129668,8 +130774,7 @@ window.WORDBANK={
    "ex": "She practised the pronunciation of each word.",
    "lessons": [
     "rs_y8_spr1_09_05",
-    "qf_pronunciation_final_ed",
-    "duolingo_det_practice"
+    "qf_pronunciation_final_ed"
    ]
   },
   "extremist": {
@@ -131397,17 +132502,6 @@ window.WORDBANK={
     "talk_gift_giving_a2b1"
    ]
   },
-  "assignment": {
-   "w": "assignment",
-   "pos": "n",
-   "def": "a piece of work given as part of a course or job",
-   "ex": "The assignment is due on Friday morning.",
-   "lessons": [
-    "talk_homework_b2c1",
-    "qf_falsefriend_spanish_carpeta",
-    "acad_b1_04_writing_paragraphs"
-   ]
-  },
   "independent learning": {
    "w": "independent learning",
    "pos": "n",
@@ -131528,29 +132622,11 @@ window.WORDBANK={
     "talk_living_abroad_b2c1"
    ]
   },
-  "broaden your horizons": {
-   "w": "broaden your horizons",
-   "pos": "phr",
-   "def": "to increase your experience and understanding of the world",
-   "ex": "Travelling helps you broaden your horizons.",
-   "lessons": [
-    "talk_living_abroad_b2c1"
-   ]
-  },
   "disposable income": {
    "w": "disposable income",
    "pos": "n",
    "def": "money left to spend after paying for essentials and taxes",
    "ex": "Young families often have little disposable income.",
-   "lessons": [
-    "talk_money_and_happiness_b2c1"
-   ]
-  },
-  "make ends meet": {
-   "w": "make ends meet",
-   "pos": "phr",
-   "def": "to have just enough money to pay for what you need",
-   "ex": "Many families struggle to make ends meet.",
    "lessons": [
     "talk_money_and_happiness_b2c1"
    ]
@@ -131626,17 +132702,6 @@ window.WORDBANK={
    "ex": "The software comes with clear documentation.",
    "lessons": [
     "c1_pro_09_business_writing"
-   ]
-  },
-  "relevant": {
-   "w": "relevant",
-   "pos": "adj",
-   "def": "connected with what is being discussed",
-   "ex": "Please only include relevant information in the report.",
-   "lessons": [
-    "c1_pro_10_meeting_facilitation",
-    "ielts_spelling_finding_her_voice",
-    "sp_prep_b1_33"
    ]
   },
   "hand off": {
@@ -132944,15 +134009,6 @@ window.WORDBANK={
     "talk_adult_friendships_a2b1"
    ]
   },
-  "lucky break": {
-   "w": "lucky break",
-   "pos": "phr",
-   "def": "a sudden chance or event that brings success",
-   "ex": "Getting that first job was a lucky break.",
-   "lessons": [
-    "chatterbox_1_sliding_doors"
-   ]
-  },
   "pick up": {
    "w": "pick up",
    "pos": "phr v",
@@ -133163,15 +134219,6 @@ window.WORDBANK={
     "christmas_conversations_compass"
    ]
   },
-  "significantly": {
-   "w": "significantly",
-   "pos": "adv",
-   "def": "in a way that is large or important enough to notice",
-   "ex": "Prices have risen significantly this year.",
-   "lessons": [
-    "christmas_conversations_compass"
-   ]
-  },
   "barely": {
    "w": "barely",
    "pos": "adv",
@@ -133250,17 +134297,6 @@ window.WORDBANK={
    "ex": "Before we finish, let us agree on the next steps.",
    "lessons": [
     "closing_meetings_following_up"
-   ]
-  },
-  "wrap up": {
-   "w": "wrap up",
-   "pos": "phr v",
-   "def": "to finish an activity or meeting",
-   "ex": "Let's wrap up the meeting in five minutes.",
-   "lessons": [
-    "closing_meetings_following_up",
-    "wk_03_the_presentation",
-    "sp_b1_23_three_part_structure"
    ]
   },
   "colonialism": {
@@ -133610,8 +134646,7 @@ window.WORDBANK={
     "a1p_45_review_advanced_integration",
     "ielts_grammar_lesson",
     "sp_a2_11_cause_and_effect",
-    "acad_b1_27_cause_and_effect",
-    "duolingo_det_practice_4"
+    "acad_b1_27_cause_and_effect"
    ]
   },
   "romantic": {
@@ -137987,8 +139022,7 @@ window.WORDBANK={
    "def": "in a relaxed and controlled way, without panic",
    "ex": "He calmly explained the problem to the angry customer.",
    "lessons": [
-    "ois_15_stuarts_and_civil_war",
-    "duolingo_det_practice_2"
+    "ois_15_stuarts_and_civil_war"
    ]
   },
   "bloodless": {
@@ -138787,8 +139821,7 @@ window.WORDBANK={
    "def": "a person who shares information and ideas with others",
    "ex": "She is a clear communicator in meetings and emails.",
    "lessons": [
-    "prof_c1_12_cross_cultural_communication",
-    "duolingo_det_practice_3"
+    "prof_c1_12_cross_cultural_communication"
    ]
   },
   "explicit": {
@@ -139846,15 +140879,6 @@ window.WORDBANK={
    "lessons": [
     "rp_07_at_the_bank_a2b1",
     "a1p_13_going_shopping"
-   ]
-  },
-  "browse": {
-   "w": "browse",
-   "pos": "n",
-   "def": "a relaxed look at items without definitely buying",
-   "ex": "I went in for a quick browse and bought three shirts.",
-   "lessons": [
-    "rp_08_buying_clothes"
    ]
   },
   "next size up": {
@@ -141073,15 +142097,6 @@ window.WORDBANK={
     "ielts_task_1_teacher_answers"
    ]
   },
-  "goods": {
-   "w": "goods",
-   "pos": "n",
-   "def": "things that people make or sell",
-   "ex": "Camels carried goods across the desert.",
-   "lessons": [
-    "short_history_petra_a2b1"
-   ]
-  },
   "earthquake": {
    "w": "earthquake",
    "pos": "n",
@@ -141698,15 +142713,6 @@ window.WORDBANK={
     "bc_company_culture_c1",
     "bc_ielts_discussion_essay_b2c1",
     "ote_speaking_advanced"
-   ]
-  },
-  "switch off": {
-   "w": "switch off",
-   "pos": "phr v",
-   "def": "to stop thinking about work and relax",
-   "ex": "I find it hard to switch off when my desk is in the bedroom.",
-   "lessons": [
-    "talk_working_from_home_b2c1"
    ]
   },
   "breeding programme": {
@@ -142639,16 +143645,6 @@ window.WORDBANK={
    "ex": "Tariffs on steel are a form of protectionism.",
    "lessons": [
     "trade_wars_class_wars"
-   ]
-  },
-  "souvenir": {
-   "w": "souvenir",
-   "pos": "n",
-   "def": "something you buy to remember a place you visited",
-   "ex": "I bought a small painting as a souvenir.",
-   "lessons": [
-    "travel_adventures",
-    "talk_tourism_a2b1"
    ]
   },
   "worth it": {
@@ -146472,7 +147468,6 @@ window.WORDBANK={
     "cambridge_cae_lesson2_kwt",
     "qf_spelling_their_they_re",
     "sp_b2_49_register",
-    "duolingo_det_practice_4",
     "gr_b2_sound_alike",
     "grammar_a2_13_question_tags"
    ]
@@ -146735,15 +147730,6 @@ window.WORDBANK={
    "ex": "Planning meals helps reduce food waste at home.",
    "lessons": [
     "b2_56_food_sustainability"
-   ]
-  },
-  "draw the line": {
-   "w": "draw the line",
-   "pos": "phr",
-   "def": "to set a limit on what you are willing to accept",
-   "ex": "I like helping friends, but I draw the line at lending money.",
-   "lessons": [
-    "b2_57_medical_ethics"
    ]
   },
   "thrill seeker": {
@@ -147554,15 +148540,6 @@ window.WORDBANK={
     "b2_98_insurance_partial_claim"
    ]
   },
-  "stroll": {
-   "w": "stroll",
-   "pos": "v",
-   "def": "to walk slowly in a relaxed way",
-   "ex": "We strolled along the beach after dinner.",
-   "lessons": [
-    "b2_anchoring"
-   ]
-  },
   "mental trap": {
    "w": "mental trap",
    "pos": "n",
@@ -147728,15 +148705,6 @@ window.WORDBANK={
     "bc_adapt_presentation_c1"
    ]
   },
-  "gauge": {
-   "w": "gauge",
-   "pos": "v",
-   "def": "to judge or estimate how people feel",
-   "ex": "It is hard to gauge the audience's mood online.",
-   "lessons": [
-    "bc_adapt_presentation_c1"
-   ]
-  },
   "cross-functional": {
    "w": "cross-functional",
    "pos": "adj",
@@ -147772,8 +148740,7 @@ window.WORDBANK={
    "def": "working well together with others to reach a goal",
    "ex": "The project succeeded thanks to great teamwork.",
    "lessons": [
-    "bc_advanced_life_skills_c1",
-    "duolingo_det_practice_6"
+    "bc_advanced_life_skills_c1"
    ]
   },
   "data analysis": {
@@ -148950,15 +149917,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "to act a part or have a function",
    "ex": "Luck can play a role in success.",
-   "lessons": [
-    "bc_mask_we_wear_c1"
-   ]
-  },
-  "wise": {
-   "w": "wise",
-   "pos": "adj",
-   "def": "showing good judgement and experience",
-   "ex": "It would be wise to leave early.",
    "lessons": [
     "bc_mask_we_wear_c1"
    ]
@@ -151311,7 +152269,6 @@ window.WORDBANK={
    "lessons": [
     "cambridge_cae_lesson4_word_formation",
     "lesson-16-vocabulary",
-    "duolingo_det_practice_6",
     "grammar_a2_18_word_formation_basics"
    ]
   },
@@ -153307,18 +154264,6 @@ window.WORDBANK={
     "lesson_39_culture_identity"
    ]
   },
-  "foreground": {
-   "w": "foreground",
-   "pos": "n",
-   "def": "the most important or noticeable part of a scene",
-   "ex": "Put the main action in the foreground of the story.",
-   "lessons": [
-    "lesson_41_nuances_tense_aspect",
-    "sp_a2_02_describing_photos",
-    "sp_prep_b1_32",
-    "ct_b1_32_speculation_language"
-   ]
-  },
   "doer": {
    "w": "doer",
    "pos": "n",
@@ -153888,17 +154833,6 @@ window.WORDBANK={
    "ex": "Road charging could reduce traffic in the centre.",
    "lessons": [
     "bc_ielts_problem_solution_b2c1"
-   ]
-  },
-  "considerably": {
-   "w": "considerably",
-   "pos": "adv",
-   "def": "by a large amount or degree",
-   "ex": "Water usage dropped considerably after the campaign.",
-   "lessons": [
-    "bc_ielts_task1_graphs_b2c1",
-    "ielts_task1_compare_flip_b2",
-    "grammar_c2_07_academic_precision"
    ]
   },
   "skeleton": {
@@ -154864,15 +155798,6 @@ window.WORDBANK={
    "lessons": [
     "ielts_start_here",
     "lf_12_what_are_we"
-   ]
-  },
-  "fresh start": {
-   "w": "fresh start",
-   "pos": "phr",
-   "def": "a new beginning, leaving past problems behind",
-   "ex": "Moving to a new city gave him a fresh start.",
-   "lessons": [
-    "ielts_spelling_a_fresh_start"
    ]
   },
   "internship": {
@@ -156383,15 +157308,6 @@ window.WORDBANK={
     "qf_pronunciation_ough"
    ]
   },
-  "rough": {
-   "w": "rough",
-   "pos": "adj",
-   "def": "not smooth, or not gentle and calm",
-   "ex": "The sea was rough, so the boat trip was cancelled.",
-   "lessons": [
-    "qf_pronunciation_ough"
-   ]
-  },
   "dough": {
    "w": "dough",
    "pos": "n",
@@ -156926,16 +157842,6 @@ window.WORDBANK={
     "rs_y9_sum2_18_05"
    ]
   },
-  "punctuation": {
-   "w": "punctuation",
-   "pos": "n",
-   "def": "marks such as commas and full stops used in writing",
-   "ex": "Good punctuation makes long sentences easier to read.",
-   "lessons": [
-    "rs_y11_sum1_29_05",
-    "grammar_b1_15_conjunctions_discourse"
-   ]
-  },
   "omnipotence": {
    "w": "omnipotence",
    "pos": "n",
@@ -157273,15 +158179,6 @@ window.WORDBANK={
     "sp_a2_01_buying_time"
    ]
   },
-  "seem": {
-   "w": "seem",
-   "pos": "v",
-   "def": "to appear to be or to do something",
-   "ex": "The children seem to be having a great time.",
-   "lessons": [
-    "sp_a2_02_describing_photos"
-   ]
-  },
   "overuse": {
    "w": "overuse",
    "pos": "v",
@@ -157444,8 +158341,7 @@ window.WORDBANK={
    "def": "in a voice that other people can hear",
    "ex": "She read the letter aloud to the whole family.",
    "lessons": [
-    "sp_a2_16b_the_keyword_method",
-    "duolingo_det_practice"
+    "sp_a2_16b_the_keyword_method"
    ]
   },
   "unstructured": {
@@ -157530,16 +158426,6 @@ window.WORDBANK={
    "ex": "The internet created a new paradigm for shopping.",
    "lessons": [
     "sp_b1_29_reformulation"
-   ]
-  },
-  "valid": {
-   "w": "valid",
-   "pos": "adj",
-   "def": "based on good reasons and therefore acceptable",
-   "ex": "That is a valid concern, and we should discuss it.",
-   "lessons": [
-    "sp_b1_31_managing_disagreement",
-    "sp_prep_b1_27"
    ]
   },
   "educated guess": {
@@ -158146,15 +159032,6 @@ window.WORDBANK={
     "sp_prep_b1_23"
    ]
   },
-  "summarize": {
-   "w": "summarize",
-   "pos": "v",
-   "def": "to give only the main points of something",
-   "ex": "Can you summarize the report in two sentences?",
-   "lessons": [
-    "sp_prep_b1_23"
-   ]
-  },
   "specify": {
    "w": "specify",
    "pos": "v",
@@ -158325,16 +159202,6 @@ window.WORDBANK={
    "ex": "There is a gradient of meaning from warm to hot.",
    "lessons": [
     "sp_prep_b2_46"
-   ]
-  },
-  "admittedly": {
-   "w": "admittedly",
-   "pos": "adv",
-   "def": "used to accept that something is true, even if it weakens your point",
-   "ex": "Admittedly, the hotel is expensive, but the service is excellent.",
-   "lessons": [
-    "sp_prep_b2_48",
-    "grammar_c1_11_sophisticated_modification"
    ]
   },
   "granted": {
@@ -159181,16 +160048,6 @@ window.WORDBANK={
    "ex": "My uncle has a small farm with cows and chickens.",
    "lessons": [
     "talk_eating_less_meat_a2b1"
-   ]
-  },
-  "concentrate": {
-   "w": "concentrate",
-   "pos": "v",
-   "def": "to give all your attention to one thing",
-   "ex": "It is hard to concentrate with the TV on.",
-   "lessons": [
-    "talk_homework_a2b1",
-    "talk_phones_in_schools_a2b1"
    ]
   },
   "foreigner": {
@@ -160498,15 +161355,6 @@ window.WORDBANK={
     "acad_b1_11_summarising"
    ]
   },
-  "main idea": {
-   "w": "main idea",
-   "pos": "n",
-   "def": "the most important point of a text or paragraph",
-   "ex": "The main idea of the article appears in the first line.",
-   "lessons": [
-    "acad_b1_11_summarising"
-   ]
-  },
   "spacious": {
    "w": "spacious",
    "pos": "adj",
@@ -160996,16 +161844,6 @@ window.WORDBANK={
     "beat_the_clock_writing_full"
    ]
   },
-  "groan": {
-   "w": "groan",
-   "pos": "v",
-   "def": "to make a low sound of pain or annoyance",
-   "ex": "We all groaned when the exam was announced.",
-   "lessons": [
-    "beat_the_clock_writing_full",
-    "paper_1_practice"
-   ]
-  },
   "mouth-watering": {
    "w": "mouth-watering",
    "pos": "adj",
@@ -161159,107 +161997,7 @@ window.WORDBANK={
    "ex": "We had to reschedule the meeting for Friday.",
    "lessons": [
     "diagnostic_focus_c1_inverted_formal",
-    "duolingo_det_practice_4",
     "grammar_c2_06_complex_sentence_architecture"
-   ]
-  },
-  "webcam": {
-   "w": "webcam",
-   "pos": "n",
-   "def": "a small camera connected to a computer for video",
-   "ex": "Check your webcam works before the online exam starts.",
-   "lessons": [
-    "duolingo_det_practice"
-   ]
-  },
-  "silently": {
-   "w": "silently",
-   "pos": "adv",
-   "def": "without making any sound at all",
-   "ex": "He read the message silently and smiled.",
-   "lessons": [
-    "duolingo_det_practice"
-   ]
-  },
-  "trainable": {
-   "w": "trainable",
-   "pos": "adj",
-   "def": "able to be improved with practice",
-   "ex": "Listening is a trainable skill, not a natural gift.",
-   "lessons": [
-    "duolingo_det_practice"
-   ]
-  },
-  "dictation": {
-   "w": "dictation",
-   "pos": "n",
-   "def": "writing down words as someone speaks them",
-   "ex": "We did a short dictation to practise spelling.",
-   "lessons": [
-    "duolingo_det_practice_2"
-   ]
-  },
-  "pile": {
-   "w": "pile",
-   "pos": "v",
-   "def": "to put things on top of each other",
-   "ex": "Boxes were piled high in the corner of the garage.",
-   "lessons": [
-    "duolingo_det_practice_2"
-   ]
-  },
-  "shopper": {
-   "w": "shopper",
-   "pos": "n",
-   "def": "a person who is buying things in shops",
-   "ex": "The mall was full of shoppers on Saturday.",
-   "lessons": [
-    "duolingo_det_practice_2"
-   ]
-  },
-  "newsreader": {
-   "w": "newsreader",
-   "pos": "n",
-   "def": "a person who reads the news on television or radio",
-   "ex": "The newsreader spoke slowly and clearly.",
-   "lessons": [
-    "duolingo_det_practice_2"
-   ]
-  },
-  "loosen": {
-   "w": "loosen",
-   "pos": "v",
-   "def": "to make something less tight or tense",
-   "ex": "Loosen your shoulders before you start speaking.",
-   "lessons": [
-    "duolingo_det_practice_3"
-   ]
-  },
-  "foliage": {
-   "w": "foliage",
-   "pos": "n",
-   "def": "the leaves of plants and trees",
-   "ex": "The autumn foliage was red and gold.",
-   "lessons": [
-    "duolingo_det_practice_4"
-   ]
-  },
-  "pigeon": {
-   "w": "pigeon",
-   "pos": "n",
-   "def": "a grey bird common in towns and cities",
-   "ex": "Pigeons gathered around the old man feeding them.",
-   "lessons": [
-    "duolingo_det_practice_4"
-   ]
-  },
-  "clapping": {
-   "w": "clapping",
-   "pos": "n",
-   "def": "hitting your hands together to show approval",
-   "ex": "The clapping went on for several minutes.",
-   "lessons": [
-    "duolingo_det_practice_5"
    ]
   },
   "insightful": {
@@ -162402,15 +163140,6 @@ window.WORDBANK={
     "grammar_b1_17_quantifiers_distributive"
    ]
   },
-  "separately": {
-   "w": "separately",
-   "pos": "adv",
-   "def": "apart from others, not together",
-   "ex": "Please wash the dark clothes separately.",
-   "lessons": [
-    "grammar_b1_17_quantifiers_distributive"
-   ]
-  },
   "disorganised": {
    "w": "disorganised",
    "pos": "adj",
@@ -162754,15 +163483,6 @@ window.WORDBANK={
    "ex": "Someone left a leaflet about the concert in our letterbox.",
    "lessons": [
     "grammar_c1_01_future_in_past"
-   ]
-  },
-  "stare": {
-   "w": "stare",
-   "pos": "v",
-   "def": "to look at something for a long time without moving your eyes",
-   "ex": "He sat staring at the blank screen for an hour.",
-   "lessons": [
-    "grammar_c1_02_advanced_aspect"
    ]
   },
   "pavement": {
@@ -163362,15 +164082,6 @@ window.WORDBANK={
     "monday_morning_ep1"
    ]
   },
-  "wind down": {
-   "w": "wind down",
-   "pos": "phr v",
-   "def": "to relax after a busy or stressful period",
-   "ex": "I read a book to wind down before bed.",
-   "lessons": [
-    "monday_morning_ep1"
-   ]
-  },
   "microphone": {
    "w": "microphone",
    "pos": "n",
@@ -163577,15 +164288,6 @@ window.WORDBANK={
    "ex": "Listen to the recording and repeat each line.",
    "lessons": [
     "pron_c1_06_full_picture"
-   ]
-  },
-  "catch": {
-   "w": "catch",
-   "pos": "v",
-   "def": "to get on a bus, train or plane before it leaves",
-   "ex": "I need to catch the bus to work at seven.",
-   "lessons": [
-    "qf_collocation_catch_bus"
    ]
   },
   "difficulty": {
@@ -164547,15 +165249,6 @@ window.WORDBANK={
     "talk_renting_or_buying_b2c1"
    ]
   },
-  "put down roots": {
-   "w": "put down roots",
-   "pos": "idiom",
-   "def": "to settle in a place and start to feel part of the community there",
-   "ex": "After years of moving around, they wanted to put down roots in a small town.",
-   "lessons": [
-    "talk_renting_or_buying_b2c1"
-   ]
-  },
   "retrain": {
    "w": "retrain",
    "pos": "v",
@@ -164588,15 +165281,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "the invisible work of planning, remembering and organising everything a home needs",
    "ex": "She carries the mental load: she knows when every bill is due.",
-   "lessons": [
-    "talk_sharing_housework_b2c1"
-   ]
-  },
-  "pull your weight": {
-   "w": "pull your weight",
-   "pos": "idiom",
-   "def": "to do your fair part of the work in a group",
-   "ex": "Everyone in a shared flat should pull their weight.",
    "lessons": [
     "talk_sharing_housework_b2c1"
    ]
