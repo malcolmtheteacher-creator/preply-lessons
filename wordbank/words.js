@@ -4497,6 +4497,126 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "interview_ready_1_about_you_a2b1",
+   "title": "Job Interview English: Tell Me About Yourself",
+   "level": "A2/B1",
+   "words": [
+    "candidate",
+    "experience",
+    "skill",
+    "apply",
+    "manage",
+    "responsible",
+    "proud",
+    "goal"
+   ]
+  },
+  {
+   "id": "interview_ready_1_about_you_b2c1",
+   "title": "Job Interview English: Tell Me About Yourself and Why This Job",
+   "level": "B2/C1",
+   "words": [
+    "candidate",
+    "role",
+    "background",
+    "achievement",
+    "step up",
+    "attract",
+    "highlight",
+    "relevant"
+   ]
+  },
+  {
+   "id": "interview_ready_2_star_a2b1",
+   "title": "Job Interview English: The STAR Method",
+   "level": "A2/B1",
+   "words": [
+    "situation",
+    "task",
+    "result",
+    "solve",
+    "mistake",
+    "colleague",
+    "deadline",
+    "improve"
+   ]
+  },
+  {
+   "id": "interview_ready_2_star_b2c1",
+   "title": "Job Interview English: The STAR Method for \"Tell Me About a Time\"",
+   "level": "B2/C1",
+   "words": [
+    "initiative",
+    "outcome",
+    "resolve",
+    "prioritise",
+    "setback",
+    "measurable",
+    "stakeholder",
+    "adapt"
+   ]
+  },
+  {
+   "id": "interview_ready_3_strengths_a2b1",
+   "title": "Job Interview English: Strengths and Weaknesses",
+   "level": "A2/B1",
+   "words": [
+    "strength",
+    "weakness",
+    "practise",
+    "organised",
+    "calm",
+    "patient",
+    "honest",
+    "angry"
+   ]
+  },
+  {
+   "id": "interview_ready_3_strengths_b2c1",
+   "title": "Job Interview English: Strengths, Weaknesses and Tricky Questions",
+   "level": "B2/C1",
+   "words": [
+    "self-aware",
+    "delegate",
+    "composure",
+    "constructive",
+    "feedback",
+    "resilient",
+    "hypothetical",
+    "expectation"
+   ]
+  },
+  {
+   "id": "interview_ready_4_mock_a2b1",
+   "title": "Job Interview English: Questions to Ask and a Practice Interview",
+   "level": "A2/B1",
+   "words": [
+    "offer",
+    "salary",
+    "contract",
+    "interviewer",
+    "advert",
+    "polite",
+    "nervous",
+    "prepare"
+   ]
+  },
+  {
+   "id": "interview_ready_4_mock_b2c1",
+   "title": "Job Interview English: Questions to Ask, the Close and a Mock Interview",
+   "level": "B2/C1",
+   "words": [
+    "follow-up",
+    "impression",
+    "rapport",
+    "negotiate",
+    "package",
+    "onboarding",
+    "probation",
+    "shortlist"
+   ]
+  },
+  {
    "id": "lady_chatterley_bookclub",
    "title": "Lady Chatterley's Lover by D. H. Lawrence",
    "level": "",
@@ -52274,6 +52394,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_25_best",
     "a1s_50_home",
+    "interview_ready_1_about_you_a2b1",
     "techniques_desirees_baby_a2b1",
     "techniques_the_remarkable_rocket_a2b1",
     "techniques_the_two_labyrinths_a2b1",
@@ -53445,6 +53566,7 @@ window.WORDBANK={
    "ex": "Before the meeting his hands were shaking and he could not eat anything. He was very nervous.",
    "lessons": [
     "a1s_40_inspection",
+    "interview_ready_4_mock_a2b1",
     "techniques_hands_a2b1",
     "techniques_the_open_window_a2b1",
     "rp_30_first_day_at_work_a2b1",
@@ -54273,11 +54395,12 @@ window.WORDBANK={
   },
   "practise": {
    "w": "practise",
-   "pos": "",
+   "pos": "v",
    "def": "to do something many times to get better",
-   "ex": "",
+   "ex": "Practise your answers out loud before the interview.",
    "lessons": [
     "a2_lesson_tennis",
+    "interview_ready_3_strengths_a2b1",
     "behind_the_screen_whiplash_a2b1",
     "short_history_sparta_a2b1",
     "ielts_spelling_results_day",
@@ -54656,9 +54779,10 @@ window.WORDBANK={
    "w": "delegate",
    "pos": "n",
    "def": "a person chosen to represent others at a meeting or conference.",
-   "ex": "",
+   "ex": "I learnt to delegate, and my team grew as a result.",
    "lessons": [
     "amst_04_the_constitution",
+    "interview_ready_3_strengths_b2c1",
     "odyssey_robert_ii",
     "tib_eisenhower_b2",
     "bc_team_leader_delegation_c1",
@@ -55989,6 +56113,8 @@ window.WORDBANK={
    "lessons": [
     "bc_ai_screening_c1",
     "htp_b2_01_the_hiring_panel",
+    "interview_ready_1_about_you_a2b1",
+    "interview_ready_1_about_you_b2c1",
     "world_ea_exams",
     "b1_16_strengths_and_weaknesses",
     "su_a2_47_making_decisions",
@@ -57091,6 +57217,7 @@ window.WORDBANK={
    "ex": "Netflix made an offer of fifty million dollars.",
    "lessons": [
     "bc_blockbuster_a2b1",
+    "interview_ready_4_mock_a2b1",
     "techniques_the_ransom_of_red_chief_a2b1",
     "ml_27_the_better_deal",
     "b2_87_organising_event",
@@ -57341,6 +57468,7 @@ window.WORDBANK={
     "bc_bluebuffalo_a2b1",
     "bc_microsoft_a2b1",
     "bc_postit_a2b1",
+    "interview_ready_2_star_a2b1",
     "psy_03_follow_the_crowd_a2b1",
     "techniques_dr_heideggers_experiment_a2b1",
     "techniques_luck_a2b1",
@@ -57364,6 +57492,7 @@ window.WORDBANK={
     "bc_boeing_a2b1",
     "bc_golive_a2b1",
     "duolingo_det_practice_4",
+    "interview_ready_2_star_a2b1",
     "world_eu_punctuality",
     "world_eu_punctuality_a2",
     "acad_b1_26_time_management",
@@ -57558,6 +57687,7 @@ window.WORDBANK={
    "ex": "Losing the contract was a setback, but the company recovered within a year.",
    "lessons": [
     "bc_breaking_the_barrier_b2",
+    "interview_ready_2_star_b2c1",
     "second_arrow_b2c1",
     "skills_c1_interview_starter",
     "thinker_b2_10_zeno",
@@ -58023,6 +58153,7 @@ window.WORDBANK={
    "lessons": [
     "bc_disneypixar_a2b1",
     "bc_hanjin_a2b1",
+    "interview_ready_4_mock_a2b1",
     "thinker_b2_21_hobbes",
     "thinker_b2_26_rousseau",
     "gr_warmup_b2_hot_takes_sport",
@@ -58443,6 +58574,7 @@ window.WORDBANK={
    "ex": "Should the company adapt to the software, or the software to the company?",
    "lessons": [
     "bc_golive_a2b1",
+    "interview_ready_2_star_b2c1",
     "psy_06_does_money_buy_happiness_b2c1",
     "tib_acculturation_b2",
     "tib_kolb_b2",
@@ -58590,6 +58722,7 @@ window.WORDBANK={
    "ex": "I have three years of experience in a restaurant.",
    "lessons": [
     "bc_grace_under_pressure_b1b2",
+    "interview_ready_1_about_you_a2b1",
     "skills_a2_interview_starter",
     "su_a2_25_important_events",
     "ct_a2_20_mastery_prep",
@@ -59434,11 +59567,12 @@ window.WORDBANK={
    "w": "resilient",
    "pos": "adjective / noun",
    "def": "Able to recover quickly after something difficult.",
-   "ex": "Children are often stronger and more resilient than adults expect.",
+   "ex": "When the project failed, she was resilient and started again the next day.",
    "lessons": [
     "bc_kintsugi_b2",
     "bc_marie_curie_c1",
     "discuss_c1_the_steady_voice",
+    "interview_ready_3_strengths_b2c1",
     "thinker_b2_10_zeno",
     "thinker_b2_14_boethius",
     "thinker_b2_32_nietzsche",
@@ -60001,9 +60135,10 @@ window.WORDBANK={
    "w": "achievement",
    "pos": "n",
    "def": "Something good that you do after a lot of effort.",
-   "ex": "Winning two Nobel Prizes was a huge achievement.",
+   "ex": "Cutting reporting time to five days was my biggest achievement.",
    "lessons": [
     "bc_marie_curie_b1b2",
+    "interview_ready_1_about_you_b2c1",
     "imposter_syndrome_c1",
     "b2_08_great_achievements",
     "bc_inspiring_women_b2c1",
@@ -60930,6 +61065,7 @@ window.WORDBANK={
    "ex": "He was patient and calm for many years, and he never got angry.",
    "lessons": [
     "bc_novo_a2b1",
+    "interview_ready_3_strengths_a2b1",
     "techniques_before_the_law_a2b1",
     "behind_the_screen_shutter_island_a2b1",
     "rp_03_at_the_doctors_a2b1"
@@ -62635,6 +62771,7 @@ window.WORDBANK={
    "ex": "Somebody must be responsible for the words.",
    "lessons": [
     "bc_translation_a2b1",
+    "interview_ready_1_about_you_a2b1",
     "ielts_lesson_10_two_part_questions",
     "ielts_spelling_a_place_of_her_own",
     "talk_climate_action_a2b1"
@@ -62825,10 +62962,11 @@ window.WORDBANK={
    "w": "stakeholder",
    "pos": "noun",
    "def": "anyone affected by, or with an interest in, an organisation's decisions. The noun inside it: a stake (an interest, or money at risk). Contrast shareholder, who owns part of the company. Stakeholder capitalism vs shareholder value is still a live debate.",
-   "ex": "We need to keep every stakeholder informed.",
+   "ex": "I kept every stakeholder informed with a short weekly update.",
    "lessons": [
     "bc_tylenol_c1",
     "business_c1_the_tone_desk_for_leaders",
+    "interview_ready_2_star_b2c1",
     "gr_c1_spotting_the_spin",
     "bc_organising_client_events_c1",
     "bp_c2_06_the_consultants_edge",
@@ -62952,6 +63090,7 @@ window.WORDBANK={
    "lessons": [
     "bc_vw_a2b1",
     "bc_wework_a2b1",
+    "interview_ready_3_strengths_a2b1",
     "psy_03_follow_the_crowd_a2b1",
     "tib_johari_a2b1",
     "world_eu_directness_a2",
@@ -64699,6 +64838,7 @@ window.WORDBANK={
     "behind_the_screen_kill_bill",
     "columbo_c1_death_lends_a_hand",
     "end_beat_c1",
+    "interview_ready_3_strengths_b2c1",
     "say_bridge_c1",
     "short_history_db_cooper",
     "thinker_b2_10_zeno",
@@ -66887,6 +67027,7 @@ window.WORDBANK={
    "lessons": [
     "booker_prize_2026_c1",
     "htp_b2_01_the_hiring_panel",
+    "interview_ready_4_mock_b2c1",
     "words_of_the_year_2026_a2b1"
    ]
   },
@@ -69571,6 +69712,7 @@ window.WORDBANK={
    "ex": "Standing in the lamplight, he felt a sudden resolve to leave the streets behind, find honest work, and become the man he might have been.",
    "lessons": [
     "discuss_c1_will_to_believe",
+    "interview_ready_2_star_b2c1",
     "techniques_a_white_heron",
     "techniques_the_cop_and_the_anthem",
     "thinker_b2_28_hegel",
@@ -70106,6 +70248,7 @@ window.WORDBANK={
    "lessons": [
     "duolingo_det_practice_6",
     "duolingo_det_speaking_photo_voice",
+    "interview_ready_1_about_you_b2c1",
     "b1_42_star_interview_technique",
     "general_lesson_02_interrupted_stories_interactive",
     "sp_a2_02_describing_photos"
@@ -70167,6 +70310,7 @@ window.WORDBANK={
    "ex": "Keep speaking for as long as you have something relevant to say.",
    "lessons": [
     "duolingo_det_practice_7",
+    "interview_ready_1_about_you_b2c1",
     "c1_pro_10_meeting_facilitation",
     "ielts_spelling_finding_her_voice",
     "sp_prep_b1_33"
@@ -70627,9 +70771,10 @@ window.WORDBANK={
    "w": "highlight",
    "pos": "verb",
    "def": "mark part of a text, for example with your mouse",
-   "ex": "Highlight the sentence that answers the question.",
+   "ex": "Highlight the experience that matters for this job.",
    "lessons": [
     "exam_b2_duolingo_test_journey",
+    "interview_ready_1_about_you_b2c1",
     "trial_beyond_small_talk_guide_b1b2",
     "ielts_writing_guides",
     "sp_a2_12_follow_up_questions",
@@ -71953,6 +72098,7 @@ window.WORDBANK={
    "ex": "Nobody is ever going to fill the Solar System with soup. The question is entirely hypothetical — and that is exactly the point of asking it.",
    "lessons": [
     "ielts_speaking_grammar_toolkit",
+    "interview_ready_3_strengths_b2c1",
     "thinker_b2_15_avicenna",
     "topic_what_if_b2",
     "acad_b1_21_asking_good_questions",
@@ -72617,6 +72763,529 @@ window.WORDBANK={
     "pol_03_parties",
     "pol_03_parties_a2",
     "world_sa_background"
+   ]
+  },
+  "skill": {
+   "w": "skill",
+   "pos": "noun",
+   "def": "something you can do well because you learnt or practised it",
+   "ex": "Writing short posts is one of my skills.",
+   "lessons": [
+    "interview_ready_1_about_you_a2b1",
+    "skills_a2_interview_starter",
+    "talk_working_life_a2b1",
+    "a1p_16_can_you_help",
+    "lesson-29-practice-system",
+    "talk_video_games_a2b1",
+    "talk_robots_and_jobs_a2b1",
+    "sf_a1_17_the_new_colleague"
+   ]
+  },
+  "apply": {
+   "w": "apply",
+   "pos": "v",
+   "def": "to ask for a job, usually by sending a form or a CV",
+   "ex": "I applied for three jobs last month.",
+   "lessons": [
+    "interview_ready_1_about_you_a2b1",
+    "tib_blooms_b2",
+    "b1_53_uk_citizenship",
+    "epicurean_08_soul_and_death",
+    "b2_31_job_interview",
+    "ielts_task1_phrase_vault_b2",
+    "sp_prep_b1_26",
+    "sf_a1_17_the_new_colleague"
+   ]
+  },
+  "manage": {
+   "w": "manage",
+   "pos": "v",
+   "def": "to be in charge of people or work",
+   "ex": "Daniel wants to manage more people.",
+   "lessons": [
+    "interview_ready_1_about_you_a2b1",
+    "b1_49_mental_health"
+   ]
+  },
+  "goal": {
+   "w": "goal",
+   "pos": "n",
+   "def": "something you want to do in the future",
+   "ex": "My goal is to work in a big hotel.",
+   "lessons": [
+    "interview_ready_1_about_you_a2b1",
+    "skills_a2_interview_starter",
+    "lesson_07_future_plans"
+   ]
+  },
+  "role": {
+   "w": "role",
+   "pos": "n",
+   "def": "a job and the part it plays in an organisation",
+   "ex": "That's why this role caught my eye.",
+   "lessons": [
+    "interview_ready_1_about_you_b2c1",
+    "epicurean_13_virtues_as_means"
+   ]
+  },
+  "step up": {
+   "w": "step up",
+   "pos": "n",
+   "def": "a move to a job with more responsibility",
+   "ex": "This job would be a real step up for me.",
+   "lessons": [
+    "interview_ready_1_about_you_b2c1"
+   ]
+  },
+  "attract": {
+   "w": "attract",
+   "pos": "v",
+   "def": "to make someone interested in something",
+   "ex": "What attracted me to the role was your plan to expand.",
+   "lessons": [
+    "interview_ready_1_about_you_b2c1",
+    "b2_81_cultural_centre"
+   ]
+  },
+  "situation": {
+   "w": "situation",
+   "pos": "n",
+   "def": "what is happening at one time and in one place",
+   "ex": "The situation was difficult: the café was full and the card machine was broken.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "ct_b1_28_advantages_disadvantages",
+    "a1p_35_review_social_skills",
+    "qf_vocab_actual_current"
+   ]
+  },
+  "task": {
+   "w": "task",
+   "pos": "n",
+   "def": "a piece of work that you have to do",
+   "ex": "My task was to plan the deliveries for twelve shops.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "qf_vocab_job_work"
+   ]
+  },
+  "result": {
+   "w": "result",
+   "pos": "n",
+   "def": "what happens because of something you did",
+   "ex": "The result was a 12% saving on fuel.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "pol_04_referendum_a2",
+    "a1p_33_first_conditional"
+   ]
+  },
+  "solve": {
+   "w": "solve",
+   "pos": "v",
+   "def": "to find the answer to a problem",
+   "ex": "I solved the problem in fifteen minutes.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "short_history_cuban_missile_crisis_a2b1",
+    "parts_of_speech_complete_interactive"
+   ]
+  },
+  "colleague": {
+   "w": "colleague",
+   "pos": "noun",
+   "def": "a person you work with",
+   "ex": "I asked a colleague to check my work.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "talk_working_life_a2b1",
+    "rp_29_a_leaving_party",
+    "rp_30_first_day_at_work_a2b1",
+    "b1_20_flexible_communication",
+    "bp_c2_05_thinking_out_loud",
+    "sf_a1_11_the_meeting",
+    "skills_a2_trade_fair_first_contact",
+    "skills_b1_friendly_chat_at_work",
+    "a1p_29_making_suggestions",
+    "lesson_29_modal_perfects",
+    "sp_b1_24_clarification",
+    "talk_working_from_home_a2b1",
+    "grammar_a1_05_wh_questions_negation"
+   ]
+  },
+  "improve": {
+   "w": "improve",
+   "pos": "v",
+   "def": "to make something better",
+   "ex": "The new plan improved our delivery times.",
+   "lessons": [
+    "interview_ready_2_star_a2b1",
+    "skills_a2_interview_starter",
+    "a1p_33_first_conditional",
+    "pron_c1_06_full_picture"
+   ]
+  },
+  "initiative": {
+   "w": "initiative",
+   "pos": "n",
+   "def": "the ability to see what needs doing and act without being told",
+   "ex": "She took the initiative and called the supplier herself.",
+   "lessons": [
+    "interview_ready_2_star_b2c1",
+    "pol_04_referendum",
+    "st_pro_03_one_sentence_story",
+    "b1_25_career_development",
+    "c1_pro_20_diversity_inclusion",
+    "bc_company_culture_c1"
+   ]
+  },
+  "outcome": {
+   "w": "outcome",
+   "pos": "n",
+   "def": "the final result of an action or situation",
+   "ex": "The outcome was that no delivery was missed in three weeks.",
+   "lessons": [
+    "interview_ready_2_star_b2c1",
+    "psyp_09_does_the_method_matter_a2b1",
+    "ts_thinking_in_bets_b2",
+    "bc_powerful_presentations_c1",
+    "gr_warmup_c1_hot_takes_risk",
+    "su_a2_75_presentation_structure",
+    "su_a2_45_presentation_skills",
+    "b1_42_star_interview_technique",
+    "rs_y8_sum1_11_01",
+    "cae_essay_practice_2",
+    "rs_y8_sum1_11_06",
+    "sp_prep_b1_38",
+    "sp_prep_b2_54",
+    "b1_33_cause_and_effect"
+   ]
+  },
+  "prioritise": {
+   "w": "prioritise",
+   "pos": "v",
+   "def": "to decide which tasks matter most and deal with them first",
+   "ex": "When everything feels urgent, you have to prioritise.",
+   "lessons": [
+    "interview_ready_2_star_b2c1",
+    "tib_eisenhower_b2",
+    "bc_planning_priorities_c1",
+    "skills_c1_trade_fair_post_fair",
+    "acad_b1_14_exam_preparation",
+    "su_a2_44_working_smarter",
+    "cae_essay_practice_3"
+   ]
+  },
+  "measurable": {
+   "w": "measurable",
+   "pos": "adj",
+   "def": "able to be shown clearly in numbers",
+   "ex": "Always try to give a measurable result, such as time or money saved.",
+   "lessons": [
+    "interview_ready_2_star_b2c1",
+    "bc_planning_priorities_c1",
+    "rs_y9_aut2_14_05",
+    "prof_c2_08_ethical_leadership",
+    "ielts_lesson_17_timed_practice_2",
+    "acad_b1_24_giving_examples"
+   ]
+  },
+  "strength": {
+   "w": "strength",
+   "pos": "n",
+   "def": "something you do very well",
+   "ex": "My greatest strength is that I learn fast.",
+   "lessons": [
+    "interview_ready_3_strengths_a2b1",
+    "skills_a2_interview_starter",
+    "b1_16_strengths_and_weaknesses",
+    "ielts_task1_phrase_vault_b2"
+   ]
+  },
+  "weakness": {
+   "w": "weakness",
+   "pos": "n",
+   "def": "something you do not do so well and want to do better",
+   "ex": "My weakness is that I get nervous in big meetings.",
+   "lessons": [
+    "interview_ready_3_strengths_a2b1",
+    "skills_a2_interview_starter",
+    "b1_16_strengths_and_weaknesses",
+    "lesson_dinosaurs_speaking_EXPANDED",
+    "wk_06_the_interview",
+    "ielts_lesson_19_feedback_analysis",
+    "sp_a2_01_buying_time"
+   ]
+  },
+  "organised": {
+   "w": "organised",
+   "pos": "adj",
+   "def": "good at planning your work and keeping things in order",
+   "ex": "I am very organised, so I never miss a delivery.",
+   "lessons": [
+    "interview_ready_3_strengths_a2b1",
+    "ct_b1_23_structuring_arguments",
+    "sb_01_the_first_enquiry_a2b1"
+   ]
+  },
+  "calm": {
+   "w": "calm",
+   "pos": "adj",
+   "def": "not worried or angry, even when there is a problem",
+   "ex": "I stayed calm when the customer started shouting.",
+   "lessons": [
+    "interview_ready_3_strengths_a2b1",
+    "second_arrow_a2b1",
+    "world_sa_smiles",
+    "world_sa_smiles_a2",
+    "rp_25_at_the_vet_a2b1",
+    "talk_quiet_and_noise_a2b1"
+   ]
+  },
+  "angry": {
+   "w": "angry",
+   "pos": "adj",
+   "def": "feeling very unhappy with someone, so you want to shout or complain",
+   "ex": "Montresor was angry with Fortunato.\" / \"She was angry at the news.",
+   "lessons": [
+    "interview_ready_3_strengths_a2b1",
+    "techniques_a_vendetta_a2b1",
+    "techniques_the_cask_of_amontillado_a2b1",
+    "world_sa_smiles_a2"
+   ]
+  },
+  "self-aware": {
+   "w": "self-aware",
+   "pos": "adj",
+   "def": "clearly understanding your own strengths, weaknesses and feelings",
+   "ex": "A good weakness answer shows that you are self-aware.",
+   "lessons": [
+    "interview_ready_3_strengths_b2c1"
+   ]
+  },
+  "constructive": {
+   "w": "constructive",
+   "pos": "adj",
+   "def": "meant to help someone improve, not just to criticise",
+   "ex": "I give constructive feedback every fortnight.",
+   "lessons": [
+    "interview_ready_3_strengths_b2c1",
+    "b2_45_giving_feedback",
+    "sp_b1_34_problem_solution",
+    "sp_prep_c1_72"
+   ]
+  },
+  "feedback": {
+   "w": "feedback",
+   "pos": "n",
+   "def": "comments on how well someone is doing, so they can do better",
+   "ex": "I now ask my team for feedback after every big project.",
+   "lessons": [
+    "interview_ready_3_strengths_b2c1",
+    "psyp_11_judgment_or_formula_a2b1",
+    "tib_johari_a2b1",
+    "tib_johari_b2",
+    "tib_pdca_b2",
+    "world_eu_directness",
+    "world_eu_directness_a2",
+    "su_a2_63_mapping_the_customer_journey",
+    "acad_b1_15_learning_from_mistakes",
+    "bc_market_research_c1",
+    "ielts-reading-tests",
+    "ielts_lesson_17_timed_practice_2"
+   ]
+  },
+  "expectation": {
+   "w": "expectation",
+   "pos": "n",
+   "def": "what you believe will or should happen, for example about pay",
+   "ex": "Research the market so that your salary expectation is realistic.",
+   "lessons": [
+    "interview_ready_3_strengths_b2c1",
+    "thinker_b2_25_hume",
+    "world_sa_marriage",
+    "su_a2_79_mistakes_and_misadventures",
+    "Jane_Birdcage_STUDENT",
+    "bp_c2_06_the_consultants_edge",
+    "komorebi_02_the_placebo_effect",
+    "scenario-lessons",
+    "sp_c1_62_expert_hedging"
+   ]
+  },
+  "salary": {
+   "w": "salary",
+   "pos": "noun",
+   "def": "the money you get for your job, usually every month",
+   "ex": "The salary is 2,000 euros a month.",
+   "lessons": [
+    "interview_ready_4_mock_a2b1",
+    "talk_working_life_a2b1",
+    "su_a2_73_a_good_plan",
+    "skills_b1_simple_small_talk_for_work",
+    "b2_41_celebrity_debate",
+    "cae_essay_practice_1",
+    "general_lesson_38_work_career_interactive",
+    "talk_money_and_happiness_a2b1",
+    "talk_four_day_week_a2b1",
+    "talk_university_worth_it_a2b1"
+   ]
+  },
+  "interviewer": {
+   "w": "interviewer",
+   "pos": "n",
+   "def": "the person from the company who asks you questions and helps decide who gets the job",
+   "ex": "The interviewer smiled and asked my first question.",
+   "lessons": [
+    "interview_ready_4_mock_a2b1",
+    "professional_interview_prep_interactive",
+    "lesson_21_reported_questions_commands",
+    "grammar_a2_03_present_perfect_intro"
+   ]
+  },
+  "advert": {
+   "w": "advert",
+   "pos": "n",
+   "def": "a notice that tells people about a job and asks them to apply",
+   "ex": "I saw the job advert on a website.",
+   "lessons": [
+    "interview_ready_4_mock_a2b1",
+    "ml_22_the_bad_seller"
+   ]
+  },
+  "polite": {
+   "w": "polite",
+   "pos": "adjective",
+   "def": "kind and correct in the way you speak to people",
+   "ex": "In the first week, everyone was extremely polite and nobody said what they really thought.",
+   "lessons": [
+    "interview_ready_4_mock_a2b1",
+    "pol_07_debate_a2",
+    "speaking_b1_the_tone_desk",
+    "techniques_the_cask_of_amontillado_a2b1",
+    "tib_tuckman_b2",
+    "world_ea_politeness_a2",
+    "world_eu_directness_a2",
+    "world_mena_hospitality_a2",
+    "world_na_canadians_a2",
+    "world_ssa_greetings_a2",
+    "rp_16_reporting_something_lost_a2b1",
+    "su_a2_32_places_i_have_visited",
+    "ct_b1_24_clarification_building_blocks",
+    "ml_03_the_honest_review",
+    "sb_01_the_first_enquiry_a2b1",
+    "a1p_16_can_you_help",
+    "a1p_35_review_social_skills",
+    "a1p_39_could_would",
+    "sp_a2_18_agreeing_disagreeing",
+    "grammar_a1_10_can_ability",
+    "talk_white_lies_a2b1"
+   ]
+  },
+  "prepare": {
+   "w": "prepare",
+   "pos": "v",
+   "def": "to get ready for something",
+   "ex": "I prepared my questions the night before.",
+   "lessons": [
+    "interview_ready_4_mock_a2b1",
+    "a1p_30_review_unit3_complete"
+   ]
+  },
+  "follow-up": {
+   "w": "follow-up",
+   "pos": "n",
+   "def": "a question, email or meeting that comes after something to continue it",
+   "ex": "The panel asked a follow-up about my result.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "skills_c1_senior_interview_5_closing",
+    "skills_b1b2_trade_fair_followup",
+    "c1_pro_10_meeting_facilitation",
+    "wk_02_working_the_room",
+    "wk_28_the_first_sales_call",
+    "sp_a2_12_follow_up_questions",
+    "sp_prep_a2_12"
+   ]
+  },
+  "impression": {
+   "w": "impression",
+   "pos": "n",
+   "def": "the idea or feeling someone gets about you, often very quickly",
+   "ex": "A calm close leaves a good final impression.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "su_a2_39_my_celebrations",
+    "first_lesson_v4",
+    "cambridge_cae_lesson1_multiple_choice_cloze"
+   ]
+  },
+  "rapport": {
+   "w": "rapport",
+   "pos": "n",
+   "def": "a friendly, easy connection between people who understand each other",
+   "ex": "Once there's rapport, you can disagree hard and the room stays warm.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "reading_the_room_c2",
+    "skills_c1_interview_starter",
+    "world_mena_souk",
+    "bc_negotiating_c1",
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "b1_23_business_travel_socialising",
+    "business_meetings_course_guide",
+    "talk_adult_friendships_b2c1",
+    "bc_build_relationships_writing_c1",
+    "sp_b1_27_acknowledging_views",
+    "sp_c1_71_humor_wordplay"
+   ]
+  },
+  "negotiate": {
+   "w": "negotiate",
+   "pos": "v",
+   "def": "to discuss something in order to reach an agreement both sides accept",
+   "ex": "He negotiated a higher salary and an extra week of holiday.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "odyssey_david_ii",
+    "short_history_ching_shih",
+    "short_history_the_partition_of_india",
+    "techniques_the_ransom_of_red_chief",
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "books_changed_world_lesson",
+    "grammar_b2_20_making_plans",
+    "b2_anchoring",
+    "lf_06_the_house",
+    "b2_35_getting_a_pay_rise"
+   ]
+  },
+  "package": {
+   "w": "package",
+   "pos": "n",
+   "def": "everything you get from a job: salary plus holidays, pension, bonus and other benefits",
+   "ex": "The salary was lower, but the whole package was better.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "skills_c1_senior_interview_5_closing",
+    "qf_falsefriend_german_bekommen"
+   ]
+  },
+  "onboarding": {
+   "w": "onboarding",
+   "pos": "n",
+   "def": "the way a company helps a new employee settle in and learn the job in the first weeks",
+   "ex": "How does onboarding work for new starters?",
+   "lessons": [
+    "interview_ready_4_mock_b2c1",
+    "c1_pro_14_talent_retention"
+   ]
+  },
+  "probation": {
+   "w": "probation",
+   "pos": "n",
+   "def": "the first months in a new job, when the company checks that you are right for the role",
+   "ex": "There is a six-month probation period.",
+   "lessons": [
+    "interview_ready_4_mock_b2c1"
    ]
   },
   "estate": {
@@ -75290,24 +75959,6 @@ window.WORDBANK={
     "odyssey_david_ii",
     "world_mena_background",
     "world_na_english"
-   ]
-  },
-  "negotiate": {
-   "w": "negotiate",
-   "pos": "v",
-   "def": "to discuss to reach agreement.",
-   "ex": "",
-   "lessons": [
-    "odyssey_david_ii",
-    "short_history_ching_shih",
-    "short_history_the_partition_of_india",
-    "techniques_the_ransom_of_red_chief",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
-    "books_changed_world_lesson",
-    "grammar_b2_20_making_plans",
-    "b2_anchoring",
-    "lf_06_the_house",
-    "b2_35_getting_a_pay_rise"
    ]
   },
   "childless": {
@@ -81428,19 +82079,6 @@ window.WORDBANK={
     "world_eu_swiss"
    ]
   },
-  "initiative": {
-   "w": "initiative",
-   "pos": "n",
-   "def": "a proposal that citizens can put to a public vote",
-   "ex": "Campaigners launched a popular initiative.",
-   "lessons": [
-    "pol_04_referendum",
-    "st_pro_03_one_sentence_story",
-    "b1_25_career_development",
-    "c1_pro_20_diversity_inclusion",
-    "bc_company_culture_c1"
-   ]
-  },
   "signature": {
    "w": "signature",
    "pos": "n",
@@ -81488,16 +82126,6 @@ window.WORDBANK={
    "lessons": [
     "pol_04_referendum",
     "sp_prep_b2_56"
-   ]
-  },
-  "result": {
-   "w": "result",
-   "pos": "n",
-   "def": "the answer at the end of a vote",
-   "ex": "The result was very close.",
-   "lessons": [
-    "pol_04_referendum_a2",
-    "a1p_33_first_conditional"
    ]
   },
   "citizen": {
@@ -81736,34 +82364,6 @@ window.WORDBANK={
     "pol_07_debate_a2",
     "techniques_the_interlopers_a2b1",
     "short_history_the_alamo_a2b1"
-   ]
-  },
-  "polite": {
-   "w": "polite",
-   "pos": "adjective",
-   "def": "kind and with good manners",
-   "ex": "In the first week, everyone was extremely polite and nobody said what they really thought.",
-   "lessons": [
-    "pol_07_debate_a2",
-    "speaking_b1_the_tone_desk",
-    "techniques_the_cask_of_amontillado_a2b1",
-    "tib_tuckman_b2",
-    "world_ea_politeness_a2",
-    "world_eu_directness_a2",
-    "world_mena_hospitality_a2",
-    "world_na_canadians_a2",
-    "world_ssa_greetings_a2",
-    "rp_16_reporting_something_lost_a2b1",
-    "su_a2_32_places_i_have_visited",
-    "ct_b1_24_clarification_building_blocks",
-    "ml_03_the_honest_review",
-    "sb_01_the_first_enquiry_a2b1",
-    "a1p_16_can_you_help",
-    "a1p_35_review_social_skills",
-    "a1p_39_could_would",
-    "sp_a2_18_agreeing_disagreeing",
-    "grammar_a1_10_can_ability",
-    "talk_white_lies_a2b1"
    ]
   },
   "headline": {
@@ -82935,27 +83535,6 @@ window.WORDBANK={
     "talk_school_uniforms_a2b1"
    ]
   },
-  "outcome": {
-   "w": "outcome",
-   "pos": "n",
-   "def": "the result at the end of something",
-   "ex": "We are still waiting for the outcome of the meeting.",
-   "lessons": [
-    "psyp_09_does_the_method_matter_a2b1",
-    "ts_thinking_in_bets_b2",
-    "bc_powerful_presentations_c1",
-    "gr_warmup_c1_hot_takes_risk",
-    "su_a2_75_presentation_structure",
-    "su_a2_45_presentation_skills",
-    "b1_42_star_interview_technique",
-    "rs_y8_sum1_11_01",
-    "cae_essay_practice_2",
-    "rs_y8_sum1_11_06",
-    "sp_prep_b1_38",
-    "sp_prep_b2_54",
-    "b1_33_cause_and_effect"
-   ]
-  },
   "meta-analysis": {
    "w": "meta-analysis",
    "pos": "n",
@@ -83094,25 +83673,6 @@ window.WORDBANK={
     "psyp_11_judgment_or_formula_a2b1",
     "ts_noise_b2",
     "st_pro_10_reading_the_room"
-   ]
-  },
-  "feedback": {
-   "w": "feedback",
-   "pos": "n",
-   "def": "information about how well you did something, so you can do better next time",
-   "ex": "My manager gave me useful feedback on my presentation.",
-   "lessons": [
-    "psyp_11_judgment_or_formula_a2b1",
-    "tib_johari_a2b1",
-    "tib_johari_b2",
-    "tib_pdca_b2",
-    "world_eu_directness",
-    "world_eu_directness_a2",
-    "su_a2_63_mapping_the_customer_journey",
-    "acad_b1_15_learning_from_mistakes",
-    "bc_market_research_c1",
-    "ielts-reading-tests",
-    "ielts_lesson_17_timed_practice_2"
    ]
   },
   "integrate": {
@@ -83494,25 +84054,6 @@ window.WORDBANK={
    "ex": "Phrase your correction so the other person can save face, and they'll concede the point.",
    "lessons": [
     "reading_the_room_c2"
-   ]
-  },
-  "rapport": {
-   "w": "rapport",
-   "pos": "n",
-   "def": "A relationship of mutual understanding and ease that makes communication flow — built quickly through attention, warmth and matching the other's tone.",
-   "ex": "Once there's rapport, you can disagree hard and the room stays warm.",
-   "lessons": [
-    "reading_the_room_c2",
-    "skills_c1_interview_starter",
-    "world_mena_souk",
-    "bc_negotiating_c1",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
-    "b1_23_business_travel_socialising",
-    "business_meetings_course_guide",
-    "talk_adult_friendships_b2c1",
-    "bc_build_relationships_writing_c1",
-    "sp_b1_27_acknowledging_views",
-    "sp_c1_71_humor_wordplay"
    ]
   },
   "tactful": {
@@ -84295,19 +84836,6 @@ window.WORDBANK={
     "world_oce_slang_a2",
     "gr_warmup_a2_hot_takes_health",
     "epicurean_20_epicurus_as_villain"
-   ]
-  },
-  "calm": {
-   "w": "calm",
-   "pos": "adj",
-   "def": "quiet and relaxed, not angry or worried",
-   "ex": "A calm manner is greatly admired.",
-   "lessons": [
-    "second_arrow_a2b1",
-    "world_sa_smiles",
-    "world_sa_smiles_a2",
-    "rp_25_at_the_vet_a2b1",
-    "talk_quiet_and_noise_a2b1"
    ]
   },
   "accept": {
@@ -91973,67 +92501,6 @@ window.WORDBANK={
     "short_history_watergate"
    ]
   },
-  "strength": {
-   "w": "strength",
-   "pos": "n",
-   "def": "something you are very good at",
-   "ex": "My strength is working with people.",
-   "lessons": [
-    "skills_a2_interview_starter",
-    "b1_16_strengths_and_weaknesses",
-    "ielts_task1_phrase_vault_b2"
-   ]
-  },
-  "weakness": {
-   "w": "weakness",
-   "pos": "n",
-   "def": "something you are not good at yet",
-   "ex": "My weakness is that I am sometimes late.",
-   "lessons": [
-    "skills_a2_interview_starter",
-    "b1_16_strengths_and_weaknesses",
-    "lesson_dinosaurs_speaking_EXPANDED",
-    "wk_06_the_interview",
-    "ielts_lesson_19_feedback_analysis",
-    "sp_a2_01_buying_time"
-   ]
-  },
-  "skill": {
-   "w": "skill",
-   "pos": "noun",
-   "def": "something you can do well because you learned it",
-   "ex": "Cooking is a useful skill.",
-   "lessons": [
-    "skills_a2_interview_starter",
-    "talk_working_life_a2b1",
-    "a1p_16_can_you_help",
-    "lesson-29-practice-system",
-    "talk_video_games_a2b1",
-    "talk_robots_and_jobs_a2b1",
-    "sf_a1_17_the_new_colleague"
-   ]
-  },
-  "improve": {
-   "w": "improve",
-   "pos": "v",
-   "def": "to get better at something",
-   "ex": "I want to improve my computer skills.",
-   "lessons": [
-    "skills_a2_interview_starter",
-    "a1p_33_first_conditional",
-    "pron_c1_06_full_picture"
-   ]
-  },
-  "goal": {
-   "w": "goal",
-   "pos": "n",
-   "def": "something you want to do in the future",
-   "ex": "My goal is to work in a big hotel.",
-   "lessons": [
-    "skills_a2_interview_starter",
-    "lesson_07_future_plans"
-   ]
-  },
   "niche": {
    "w": "niche",
    "pos": "n",
@@ -92364,16 +92831,6 @@ window.WORDBANK={
     "skills_c1_senior_interview_5_closing"
    ]
   },
-  "package": {
-   "w": "package",
-   "pos": "n",
-   "def": "here, the complete set of pay and benefits. A compensation / remuneration package; a competitive package; a package worth… “Let’s look at the package as a whole.”",
-   "ex": "",
-   "lessons": [
-    "skills_c1_senior_interview_5_closing",
-    "qf_falsefriend_german_bekommen"
-   ]
-  },
   "variable": {
    "w": "variable",
    "pos": "",
@@ -92412,21 +92869,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "skills_c1_senior_interview_5_closing"
-   ]
-  },
-  "follow-up": {
-   "w": "follow-up",
-   "pos": "",
-   "def": "(n; verb to follow up) — in an interview, a short message the day after: a thank-you, one specific point from the discussion, and a forward-looking sentence.",
-   "ex": "",
-   "lessons": [
-    "skills_c1_senior_interview_5_closing",
-    "skills_b1b2_trade_fair_followup",
-    "c1_pro_10_meeting_facilitation",
-    "wk_02_working_the_room",
-    "wk_28_the_first_sales_call",
-    "sp_a2_12_follow_up_questions",
-    "sp_prep_a2_12"
    ]
   },
   "rude": {
@@ -93697,44 +94139,6 @@ window.WORDBANK={
     "talk_travel_and_places_b2c1"
    ]
   },
-  "colleague": {
-   "w": "colleague",
-   "pos": "noun",
-   "def": "a person you work with",
-   "ex": "My colleague sits next to me.",
-   "lessons": [
-    "talk_working_life_a2b1",
-    "rp_29_a_leaving_party",
-    "rp_30_first_day_at_work_a2b1",
-    "b1_20_flexible_communication",
-    "bp_c2_05_thinking_out_loud",
-    "sf_a1_11_the_meeting",
-    "skills_a2_trade_fair_first_contact",
-    "skills_b1_friendly_chat_at_work",
-    "a1p_29_making_suggestions",
-    "lesson_29_modal_perfects",
-    "sp_b1_24_clarification",
-    "talk_working_from_home_a2b1",
-    "grammar_a1_05_wh_questions_negation"
-   ]
-  },
-  "salary": {
-   "w": "salary",
-   "pos": "noun",
-   "def": "the money you get every month for your job",
-   "ex": "She has a good salary.",
-   "lessons": [
-    "talk_working_life_a2b1",
-    "su_a2_73_a_good_plan",
-    "skills_b1_simple_small_talk_for_work",
-    "b2_41_celebrity_debate",
-    "cae_essay_practice_1",
-    "general_lesson_38_work_career_interactive",
-    "talk_money_and_happiness_a2b1",
-    "talk_four_day_week_a2b1",
-    "talk_university_worth_it_a2b1"
-   ]
-  },
   "get on well with": {
    "w": "get on well with",
    "pos": "phrasal verb",
@@ -94381,17 +94785,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_a_vendetta_a2b1"
-   ]
-  },
-  "angry": {
-   "w": "angry",
-   "pos": "adj",
-   "def": "feeling strong bad feelings about something.",
-   "ex": "Montresor was angry with Fortunato.\" / \"She was angry at the news.",
-   "lessons": [
-    "techniques_a_vendetta_a2b1",
-    "techniques_the_cask_of_amontillado_a2b1",
-    "world_sa_smiles_a2"
    ]
   },
   "weak": {
@@ -101917,22 +102310,6 @@ window.WORDBANK={
     "thinker_b2_24_leibniz"
    ]
   },
-  "expectation": {
-   "w": "expectation",
-   "pos": "n",
-   "def": "a strong feeling or belief that something will happen",
-   "ex": "Young people sometimes feel the weight of family expectations.",
-   "lessons": [
-    "thinker_b2_25_hume",
-    "world_sa_marriage",
-    "su_a2_79_mistakes_and_misadventures",
-    "Jane_Birdcage_STUDENT",
-    "bp_c2_06_the_consultants_edge",
-    "komorebi_02_the_placebo_effect",
-    "scenario-lessons",
-    "sp_c1_62_expert_hedging"
-   ]
-  },
   "conclude": {
    "w": "conclude",
    "pos": "v",
@@ -102399,21 +102776,6 @@ window.WORDBANK={
     "acad_b1_18_listening_lectures"
    ]
   },
-  "apply": {
-   "w": "apply",
-   "pos": "",
-   "def": "“Can you apply the formula to a problem you haven't seen before?”",
-   "ex": "",
-   "lessons": [
-    "tib_blooms_b2",
-    "b1_53_uk_citizenship",
-    "epicurean_08_soul_and_death",
-    "b2_31_job_interview",
-    "ielts_task1_phrase_vault_b2",
-    "sp_prep_b1_26",
-    "sf_a1_17_the_new_colleague"
-   ]
-  },
   "memorise": {
    "w": "memorise",
    "pos": "",
@@ -102559,20 +102921,6 @@ window.WORDBANK={
    "lessons": [
     "tib_eisenhower_b2",
     "curious_conversations_05_food_crimes"
-   ]
-  },
-  "prioritise": {
-   "w": "prioritise",
-   "pos": "",
-   "def": "to decide which things are most important and deal with them first.",
-   "ex": "",
-   "lessons": [
-    "tib_eisenhower_b2",
-    "bc_planning_priorities_c1",
-    "skills_c1_trade_fair_post_fair",
-    "acad_b1_14_exam_preparation",
-    "su_a2_44_working_smarter",
-    "cae_essay_practice_3"
    ]
   },
   "shipyard": {
@@ -115110,19 +115458,6 @@ window.WORDBANK={
     "bc_pharma_off_label_c1"
    ]
   },
-  "measurable": {
-   "w": "measurable",
-   "pos": "adj",
-   "def": "able to be counted or tracked in a clear way",
-   "ex": "Set a measurable target, such as ten new clients by June.",
-   "lessons": [
-    "bc_planning_priorities_c1",
-    "rs_y9_aut2_14_05",
-    "prof_c2_08_ethical_leadership",
-    "ielts_lesson_17_timed_practice_2",
-    "acad_b1_24_giving_examples"
-   ]
-  },
   "achievable": {
    "w": "achievable",
    "pos": "adj",
@@ -127459,17 +127794,6 @@ window.WORDBANK={
     "sp_prep_b1_28"
    ]
   },
-  "impression": {
-   "w": "impression",
-   "pos": "n",
-   "def": "an effect or feeling that something gives you",
-   "ex": "The city made a strong impression on me.",
-   "lessons": [
-    "su_a2_39_my_celebrations",
-    "first_lesson_v4",
-    "cambridge_cae_lesson1_multiple_choice_cloze"
-   ]
-  },
   "owe": {
    "w": "owe",
    "pos": "v",
@@ -128763,15 +129087,6 @@ window.WORDBANK={
    "lessons": [
     "b1_49_mental_health",
     "IELTS Writing Task 2 - Complete Course"
-   ]
-  },
-  "manage": {
-   "w": "manage",
-   "pos": "v",
-   "def": "to deal with something difficult successfully",
-   "ex": "How do you manage stress before a big exam?",
-   "lessons": [
-    "b1_49_mental_health"
    ]
   },
   "make a difference": {
@@ -132845,15 +133160,6 @@ window.WORDBANK={
     "cambridge_cae_speaking_complete"
    ]
   },
-  "onboarding": {
-   "w": "onboarding",
-   "pos": "n",
-   "def": "the process of helping new workers settle into a company",
-   "ex": "Good onboarding helps new staff feel welcome.",
-   "lessons": [
-    "c1_pro_14_talent_retention"
-   ]
-  },
   "recruiting": {
    "w": "recruiting",
    "pos": "n",
@@ -134538,16 +134844,6 @@ window.WORDBANK={
     "ct_b1_23_structuring_arguments"
    ]
   },
-  "organised": {
-   "w": "organised",
-   "pos": "adj",
-   "def": "arranged in a clear and logical way",
-   "ex": "Her notes were very organised and easy to read.",
-   "lessons": [
-    "ct_b1_23_structuring_arguments",
-    "sb_01_the_first_enquiry_a2b1"
-   ]
-  },
   "in addition": {
    "w": "in addition",
    "pos": "phr",
@@ -134630,17 +134926,6 @@ window.WORDBANK={
     "sp_a2_07_comparing_things",
     "b1_10_comparing_situations",
     "grammar_b1_13_adjectives_adverbs_intermediate"
-   ]
-  },
-  "situation": {
-   "w": "situation",
-   "pos": "n",
-   "def": "the set of conditions at a particular time",
-   "ex": "Our financial situation has improved this year.",
-   "lessons": [
-    "ct_b1_28_advantages_disadvantages",
-    "a1p_35_review_social_skills",
-    "qf_vocab_actual_current"
    ]
   },
   "reformulate": {
@@ -135075,15 +135360,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a method or way of achieving a result",
    "ex": "For him, money is only a means to freedom.",
-   "lessons": [
-    "epicurean_13_virtues_as_means"
-   ]
-  },
-  "role": {
-   "w": "role",
-   "pos": "n",
-   "def": "the purpose or function that something has in a situation",
-   "ex": "Parents play a key role in a child's education.",
    "lessons": [
     "epicurean_13_virtues_as_means"
    ]
@@ -140244,17 +140520,6 @@ window.WORDBANK={
     "prof_c2_10_future_of_work"
    ]
   },
-  "interviewer": {
-   "w": "interviewer",
-   "pos": "n",
-   "def": "a person asking questions to assess a candidate",
-   "ex": "The interviewer asked about my last project.",
-   "lessons": [
-    "professional_interview_prep_interactive",
-    "lesson_21_reported_questions_commands",
-    "grammar_a2_03_present_perfect_intro"
-   ]
-  },
   "outcomes": {
    "w": "outcomes",
    "pos": "n",
@@ -141920,16 +142185,6 @@ window.WORDBANK={
    "ex": "The poorest families had very hard lives.",
    "lessons": [
     "short_history_catherine_the_great_a2b1"
-   ]
-  },
-  "solve": {
-   "w": "solve",
-   "pos": "v",
-   "def": "to find an answer to a problem",
-   "ex": "They finally managed to solve the problem peacefully.",
-   "lessons": [
-    "short_history_cuban_missile_crisis_a2b1",
-    "parts_of_speech_complete_interactive"
    ]
   },
   "rider": {
@@ -147605,17 +147860,6 @@ window.WORDBANK={
     "b2_43_making_small_talk"
    ]
   },
-  "constructive": {
-   "w": "constructive",
-   "pos": "adj",
-   "def": "helpful and meant to improve something",
-   "ex": "Thank you for your constructive comments on my essay.",
-   "lessons": [
-    "b2_45_giving_feedback",
-    "sp_b1_34_problem_solution",
-    "sp_prep_c1_72"
-   ]
-  },
   "unhelpful": {
    "w": "unhelpful",
    "pos": "adj",
@@ -151278,15 +151522,6 @@ window.WORDBANK={
    "lessons": [
     "a1p_30_review_unit3_complete",
     "lesson_28_future_perfect"
-   ]
-  },
-  "prepare": {
-   "w": "prepare",
-   "pos": "v",
-   "def": "to make yourself or something ready",
-   "ex": "I need to prepare for my job interview.",
-   "lessons": [
-    "a1p_30_review_unit3_complete"
    ]
   },
   "dish": {
@@ -156706,15 +156941,6 @@ window.WORDBANK={
     "ml_22_the_bad_seller"
    ]
   },
-  "advert": {
-   "w": "advert",
-   "pos": "n",
-   "def": "a public notice or video trying to sell something",
-   "ex": "I saw an advert for cheap flights.",
-   "lessons": [
-    "ml_22_the_bad_seller"
-   ]
-  },
   "mid-question": {
    "w": "mid-question",
    "pos": "adv",
@@ -157643,15 +157869,6 @@ window.WORDBANK={
    "ex": "We bulk-buy rice and pasta because it is cheaper.",
    "lessons": [
     "qf_vocab_economic_economical"
-   ]
-  },
-  "task": {
-   "w": "task",
-   "pos": "n",
-   "def": "a piece of work that you need to do",
-   "ex": "My first task this morning is to answer all my emails.",
-   "lessons": [
-    "qf_vocab_job_work"
    ]
   },
   "podcast": {
@@ -161137,15 +161354,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "using sound, video and images together",
    "ex": "The museum has a multimedia guide for visitors.",
-   "lessons": [
-    "b2_81_cultural_centre"
-   ]
-  },
-  "attract": {
-   "w": "attract",
-   "pos": "v",
-   "def": "to make people want to come or take part",
-   "ex": "The free concerts attract thousands of visitors.",
    "lessons": [
     "b2_81_cultural_centre"
    ]
