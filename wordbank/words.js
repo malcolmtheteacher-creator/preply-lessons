@@ -4406,6 +4406,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "ielts_task1_paraphrase_paragraph2",
+   "title": "Paraphrase the Question: IELTS Bar Chart, Paragraph 2 and Speaking",
+   "level": "",
+   "words": [
+    "paraphrase",
+    "illustrate",
+    "commuter",
+    "lag",
+    "modest",
+    "quadruple",
+    "dramatic",
+    "overtake"
+   ]
+  },
+  {
    "id": "ielts_task1_phrase_cheatsheet",
    "title": "Task 1 Language Reference",
    "level": "",
@@ -70676,6 +70691,7 @@ window.WORDBANK={
     "exam_c1_ielts_essay_house",
     "ielts_speaking_band8_models",
     "ielts_speaking_fluency",
+    "ielts_task1_paraphrase_paragraph2",
     "ielts_task1_phrase_cheatsheet",
     "acad_b2_06_referencing",
     "c1_pro_04_active_listening",
@@ -70783,6 +70799,7 @@ window.WORDBANK={
    "lessons": [
     "exam_c1_ielts_paper_landscape",
     "ielts_task1_band8_models",
+    "ielts_task1_paraphrase_paragraph2",
     "ielts_task_1_lesson_2_line_graphs",
     "ielts_task_1_master_lesson",
     "story_b2_dorando_marathon",
@@ -72396,6 +72413,79 @@ window.WORDBANK={
    "lessons": [
     "ielts_task1_band8_models",
     "wp_30_the_razor"
+   ]
+  },
+  "illustrate": {
+   "w": "illustrate",
+   "pos": "v",
+   "def": "to show something clearly, often with a picture or chart",
+   "ex": "The line graph illustrates how many people visited three museums.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2",
+    "c2_pro_05_executive_storytelling",
+    "bc_ielts_task1_graphs_b2c1",
+    "ielts_task1_intro_flip_b2",
+    "sp_b2_56_exemplification",
+    "sp_prep_b1_26"
+   ]
+  },
+  "commuter": {
+   "w": "commuter",
+   "pos": "n",
+   "def": "a person who travels to work and back home every day",
+   "ex": "In Brampton, only 3% of commuters cycled in 2010.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2",
+    "essay_practice_problem_solution",
+    "talk_free_public_transport_b2c1"
+   ]
+  },
+  "lag": {
+   "w": "lag",
+   "pos": "v",
+   "def": "to stay behind others, or move more slowly than them",
+   "ex": "The three smaller cities lagged far behind Hadley and Kestrel Bay.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2"
+   ]
+  },
+  "modest": {
+   "w": "modest",
+   "pos": "adj",
+   "def": "small, not large or dramatic",
+   "ex": "He was modest in public — though privately he knew exactly how little he had earned.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2",
+    "techniques_luck",
+    "world_ea_gifts",
+    "world_eu_nordic",
+    "world_eu_nordic_a2",
+    "world_na_canadians",
+    "bc_someone_i_admire_idioms_c1",
+    "someone_i_admire_b2c1",
+    "grammar_b1_06_conditionals"
+   ]
+  },
+  "quadruple": {
+   "w": "quadruple",
+   "pos": "v",
+   "def": "to become four times bigger",
+   "ex": "The figure for Brampton quadrupled, from 3% to 12%.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2"
+   ]
+  },
+  "dramatic": {
+   "w": "dramatic",
+   "pos": "adj",
+   "def": "very big, sudden and easy to notice",
+   "ex": "Brampton saw the most dramatic growth of all five cities.",
+   "lessons": [
+    "ielts_task1_paraphrase_paragraph2",
+    "su_a2_27_creating_a_story",
+    "short_history_rasputin_a2b1",
+    "lesson_32_inversion",
+    "ielts_task1_gauntlet_b2"
    ]
   },
   "compulsory": {
@@ -96271,22 +96361,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_luck",
     "techniques_the_adventure_of_the_speckled_band"
-   ]
-  },
-  "modest": {
-   "w": "modest",
-   "pos": "adj",
-   "def": "Not boastful; unwilling to talk up one's own abilities or achievements.",
-   "ex": "He was modest in public — though privately he knew exactly how little he had earned.",
-   "lessons": [
-    "techniques_luck",
-    "world_ea_gifts",
-    "world_eu_nordic",
-    "world_eu_nordic_a2",
-    "world_na_canadians",
-    "bc_someone_i_admire_idioms_c1",
-    "someone_i_admire_b2c1",
-    "grammar_b1_06_conditionals"
    ]
   },
   "ascend": {
@@ -127010,18 +127084,6 @@ window.WORDBANK={
     "su_a2_26_first_times"
    ]
   },
-  "dramatic": {
-   "w": "dramatic",
-   "pos": "adj",
-   "def": "exciting and full of strong feelings or sudden events",
-   "ex": "The film has a dramatic ending on a mountain.",
-   "lessons": [
-    "su_a2_27_creating_a_story",
-    "short_history_rasputin_a2b1",
-    "lesson_32_inversion",
-    "ielts_task1_gauntlet_b2"
-   ]
-  },
   "stick in your mind": {
    "w": "stick in your mind",
    "pos": "phr",
@@ -133334,19 +133396,6 @@ window.WORDBANK={
    "ex": "The speech was vapid and full of empty phrases.",
    "lessons": [
     "c2_pro_05_executive_storytelling"
-   ]
-  },
-  "illustrate": {
-   "w": "illustrate",
-   "pos": "v",
-   "def": "to make something clear by giving examples",
-   "ex": "She illustrated her point with a personal story.",
-   "lessons": [
-    "c2_pro_05_executive_storytelling",
-    "bc_ielts_task1_graphs_b2c1",
-    "ielts_task1_intro_flip_b2",
-    "sp_b2_56_exemplification",
-    "sp_prep_b1_26"
    ]
   },
   "composed": {
@@ -162268,16 +162317,6 @@ window.WORDBANK={
    "ex": "High taxes act as a disincentive to work.",
    "lessons": [
     "essay_practice_problem_solution"
-   ]
-  },
-  "commuter": {
-   "w": "commuter",
-   "pos": "n",
-   "def": "a person who travels regularly to work",
-   "ex": "The train was packed with commuters.",
-   "lessons": [
-    "essay_practice_problem_solution",
-    "talk_free_public_transport_b2c1"
    ]
   },
   "portrayal": {
