@@ -10753,6 +10753,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_books_films_music_a2b1",
+   "title": "Books, Films and Music",
+   "level": "A2/B1",
+   "words": [
+    "listen to",
+    "favourite",
+    "remind",
+    "instrument",
+    "prefer",
+    "on my own",
+    "review",
+    "boring",
+    "pay for",
+    "in the future"
+   ]
+  },
+  {
+   "id": "talk_books_films_music_b2c1",
+   "title": "Books, Films and Music",
+   "level": "B2/C1",
+   "words": [
+    "strike a chord",
+    "guilty pleasure",
+    "page-turner",
+    "each to their own",
+    "binge-watch",
+    "spoilt for choice"
+   ]
+  },
+  {
    "id": "talk_end_of_year_a2b1",
    "title": "End of the Year",
    "level": "A2/B1",
@@ -10787,6 +10817,204 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_family_and_friends_a2b1",
+   "title": "Family and Friends",
+   "level": "A2/B1",
+   "words": [
+    "grow up",
+    "close",
+    "best friend",
+    "make friends",
+    "message",
+    "trust",
+    "lend",
+    "leave home",
+    "look after",
+    "it depends"
+   ]
+  },
+  {
+   "id": "talk_family_and_friends_b2c1",
+   "title": "Family and Friends",
+   "level": "B2/C1",
+   "words": [
+    "bring up",
+    "take after",
+    "drift apart",
+    "hit it off",
+    "fair-weather friend",
+    "keep in touch",
+    "fly the nest",
+    "extended family",
+    "return the favour"
+   ]
+  },
+  {
+   "id": "talk_food_and_eating_a2b1",
+   "title": "Food and Eating",
+   "level": "A2/B1",
+   "words": [
+    "delicious",
+    "recipe",
+    "order",
+    "eat out",
+    "polite",
+    "rude",
+    "throw away",
+    "taste",
+    "strange",
+    "meal"
+   ]
+  },
+  {
+   "id": "talk_food_and_eating_b2c1",
+   "title": "Food and Eating",
+   "level": "B2/C1",
+   "words": [
+    "taste of home",
+    "acquired taste",
+    "comfort food",
+    "whip something up",
+    "linger over",
+    "picky eater",
+    "frowned upon",
+    "put me off",
+    "step too far"
+   ]
+  },
+  {
+   "id": "talk_free_time_a2b1",
+   "title": "Free Time and Hobbies",
+   "level": "A2/B1",
+   "words": [
+    "hobby",
+    "used to",
+    "relax",
+    "stay at home",
+    "go out",
+    "get up",
+    "alone",
+    "join",
+    "expensive",
+    "try"
+   ]
+  },
+  {
+   "id": "talk_free_time_b2c1",
+   "title": "Free Time and Hobbies",
+   "level": "B2/C1",
+   "words": [
+    "lose track of time",
+    "lie-in",
+    "recharge your batteries",
+    "potter about",
+    "hit it off",
+    "kindred spirit",
+    "binge-watch",
+    "guilty pleasure",
+    "side hustle",
+    "get round to"
+   ]
+  },
+  {
+   "id": "talk_growing_up_a2b1",
+   "title": "Childhood and Growing Up",
+   "level": "A2/B1",
+   "words": [
+    "remember",
+    "childhood",
+    "best friend",
+    "used to",
+    "get on well",
+    "look like",
+    "strict",
+    "housework",
+    "move out",
+    "teenager"
+   ]
+  },
+  {
+   "id": "talk_growing_up_b2c1",
+   "title": "Childhood and Growing Up",
+   "level": "B2/C1",
+   "words": [
+    "run wild",
+    "make your own fun",
+    "take after",
+    "sibling rivalry",
+    "bring up",
+    "wrap in cotton wool",
+    "learn the hard way",
+    "with hindsight"
+   ]
+  },
+  {
+   "id": "talk_health_and_wellbeing_a2b1",
+   "title": "Health and Wellbeing",
+   "level": "A2/B1",
+   "words": [
+    "ill",
+    "stay in bed",
+    "habit",
+    "go for a walk",
+    "appointment",
+    "advice",
+    "online",
+    "stressed",
+    "relax",
+    "healthy"
+   ]
+  },
+  {
+   "id": "talk_health_and_wellbeing_b2c1",
+   "title": "Health and Wellbeing",
+   "level": "B2/C1",
+   "words": [
+    "under the weather",
+    "swear by",
+    "old wives' tale",
+    "on the mend",
+    "stick to",
+    "cut down on",
+    "get a second opinion",
+    "take its toll",
+    "sedentary lifestyle"
+   ]
+  },
+  {
+   "id": "talk_home_and_neighbours_a2b1",
+   "title": "Home and Neighbours",
+   "level": "A2/B1",
+   "words": [
+    "move house",
+    "cosy",
+    "neighbour",
+    "next door",
+    "friendly",
+    "noisy",
+    "rent",
+    "expensive",
+    "area",
+    "dream home"
+   ]
+  },
+  {
+   "id": "talk_home_and_neighbours_b2c1",
+   "title": "Home and Neighbours",
+   "level": "B2/C1",
+   "words": [
+    "move house",
+    "cramped",
+    "stone's throw from",
+    "make yourself at home",
+    "put down roots",
+    "keep yourself to yourself",
+    "last straw",
+    "price someone out",
+    "up sticks"
+   ]
+  },
+  {
    "id": "talk_how_we_live_now_b2c1",
    "title": "How We Live Now",
    "level": "B2/C1",
@@ -10800,6 +11028,37 @@ window.WORDBANK={
     "zone out",
     "lucky break",
     "against the odds"
+   ]
+  },
+  {
+   "id": "talk_learning_for_life_a2b1",
+   "title": "Learning for Life",
+   "level": "A2/B1",
+   "words": [
+    "subject",
+    "strict",
+    "explain",
+    "take notes",
+    "practise",
+    "remember",
+    "difficult",
+    "useful",
+    "language",
+    "learn"
+   ]
+  },
+  {
+   "id": "talk_learning_for_life_b2c1",
+   "title": "Learning for Life",
+   "level": "B2/C1",
+   "words": [
+    "learn by heart",
+    "play truant",
+    "trial and error",
+    "click",
+    "pick something up",
+    "lost in translation",
+    "teach to the test"
    ]
   },
   {
@@ -10832,6 +11091,72 @@ window.WORDBANK={
     "ease back in",
     "token gesture",
     "pan out"
+   ]
+  },
+  {
+   "id": "talk_money_and_spending_a2b1",
+   "title": "Money and Spending",
+   "level": "A2/B1",
+   "words": [
+    "save",
+    "spend",
+    "expensive",
+    "cheap",
+    "borrow",
+    "lend",
+    "pay back",
+    "split the bill",
+    "cash",
+    "pocket money"
+   ]
+  },
+  {
+   "id": "talk_money_and_spending_b2c1",
+   "title": "Money and Spending",
+   "level": "B2/C1",
+   "words": [
+    "pocket money",
+    "save up for",
+    "splash out on",
+    "impulse buy",
+    "shop around",
+    "sleep on it",
+    "pay over the odds",
+    "split the bill",
+    "touchy subject"
+   ]
+  },
+  {
+   "id": "talk_nature_and_seasons_a2b1",
+   "title": "Nature and the Seasons",
+   "level": "A2/B1",
+   "words": [
+    "season",
+    "weather",
+    "mountain",
+    "pet",
+    "wild",
+    "plant",
+    "relax",
+    "calm",
+    "recycle",
+    "park"
+   ]
+  },
+  {
+   "id": "talk_nature_and_seasons_b2c1",
+   "title": "Nature and the Seasons",
+   "level": "B2/C1",
+   "words": [
+    "come rain or shine",
+    "stretch your legs",
+    "blow away the cobwebs",
+    "endangered species",
+    "green fingers",
+    "concrete jungle",
+    "recharge your batteries",
+    "cooped up",
+    "do your bit"
    ]
   },
   {
@@ -50742,11 +51067,12 @@ window.WORDBANK={
   },
   "get up": {
    "w": "get up",
-   "pos": "",
+   "pos": "phrasal verb",
    "def": "leave your bed in the morning",
-   "ex": "",
+   "ex": "I get up late on Sundays.",
    "lessons": [
     "a1s_05_day",
+    "talk_free_time_a2b1",
     "sf_a1_04_a_working_day"
    ]
   },
@@ -50973,6 +51299,7 @@ window.WORDBANK={
     "a1s_07_market",
     "bc_china_challenge_a2b1",
     "bc_rivian_ev_a2b1",
+    "talk_money_and_spending_a2b1",
     "world_mena_souk_a2",
     "gr_warmup_a2_hot_takes_clothes",
     "behind_the_screen_moneyball_a2b1",
@@ -50983,12 +51310,15 @@ window.WORDBANK={
   },
   "expensive": {
    "w": "expensive",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "it costs a LOT of money",
    "ex": "A very expensive gift can feel strange.",
    "lessons": [
     "a1s_07_market",
     "bc_orsted_bet_the_company_a2",
+    "talk_free_time_a2b1",
+    "talk_home_and_neighbours_a2b1",
+    "talk_money_and_spending_a2b1",
     "world_ea_gifts_a2",
     "world_mena_souk_a2",
     "rp_19_planning_a_holiday_a2b1",
@@ -51026,11 +51356,12 @@ window.WORDBANK={
   },
   "park": {
    "w": "park",
-   "pos": "n",
+   "pos": "noun",
    "def": "a green place with trees and grass",
    "ex": "She goes to the park every Sunday.\" / \"The children play in the park.",
    "lessons": [
     "a1s_08_town",
+    "talk_nature_and_seasons_a2b1",
     "techniques_miss_brill_a2b1",
     "world_ssa_safari_a2",
     "wk_08_chairing_the_meeting"
@@ -51244,6 +51575,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_10_bake",
     "bc_microsoft_a2b1",
+    "talk_learning_for_life_a2b1",
     "techniques_dr_heideggers_experiment",
     "tib_pdca_b2",
     "world_ssa_languages_a2",
@@ -51252,11 +51584,12 @@ window.WORDBANK={
   },
   "try": {
    "w": "try",
-   "pos": "",
+   "pos": "verb",
    "def": "to do something and see if you can",
-   "ex": "",
+   "ex": "I want to try yoga.",
    "lessons": [
     "a1s_10_bake",
+    "talk_free_time_a2b1",
     "a1p_28_have_you_ever"
    ]
   },
@@ -52107,6 +52440,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_21_flat",
     "htp_a2_05_spot_the_difference",
+    "talk_nature_and_seasons_a2b1",
     "explore_a2_gardening"
    ]
   },
@@ -52571,11 +52905,12 @@ window.WORDBANK={
   },
   "hobby": {
    "w": "hobby",
-   "pos": "",
+   "pos": "noun",
    "def": "something you love to do in your free time",
-   "ex": "",
+   "ex": "My hobby is painting.",
    "lessons": [
     "a1s_28_hobbies",
+    "talk_free_time_a2b1",
     "gr_warmup_a2_hot_takes_books",
     "hobbies_free_time_a2",
     "first_lesson_a2",
@@ -52717,6 +53052,7 @@ window.WORDBANK={
     "a1s_29_wish",
     "bc_ikea_a2b1",
     "physics_a2b1_05_electricity",
+    "talk_money_and_spending_a2b1",
     "gr_warmup_a2_hot_takes_money",
     "behind_the_screen_schindlers_list_a2b1",
     "skills_a2_trade_fair_your_product",
@@ -52798,6 +53134,7 @@ window.WORDBANK={
     "piranesi_bc_other",
     "pol_06_nordics",
     "pol_06_nordics_a2",
+    "talk_family_and_friends_a2b1",
     "techniques_jekyll_and_hyde_1_a2b1",
     "tib_johari_a2b1",
     "world_eu_nordic",
@@ -53271,11 +53608,12 @@ window.WORDBANK={
   },
   "neighbour": {
    "w": "neighbour",
-   "pos": "n",
+   "pos": "noun",
    "def": "a person who lives near you",
    "ex": "Canada is a neighbour of the USA.",
    "lessons": [
     "a1s_36_walkclub",
+    "talk_home_and_neighbours_a2b1",
     "world_na_background",
     "world_na_background_a2",
     "rs_y7_sum2_06_02",
@@ -53460,12 +53798,13 @@ window.WORDBANK={
   },
   "ill": {
    "w": "ill",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "not well; sick",
    "ex": "Alicia was ill. She stayed in bed all day and the doctor came every morning.",
    "lessons": [
     "a1s_39_sick",
     "short_history_the_great_serum_run_a2b1",
+    "talk_health_and_wellbeing_a2b1",
     "techniques_a_piece_of_string_a2b1",
     "techniques_metamorphosis_1_a2b1",
     "techniques_the_feather_pillow_a2b1",
@@ -54200,11 +54539,13 @@ window.WORDBANK={
   },
   "remember": {
    "w": "remember",
-   "pos": "v",
+   "pos": "verb",
    "def": "to keep something in your mind",
    "ex": "She remembered happy times from her childhood.",
    "lessons": [
     "a1s_49_year",
+    "talk_growing_up_a2b1",
+    "talk_learning_for_life_a2b1",
     "techniques_eveline_a2b1",
     "qf_vocab_remember_remind_ext",
     "qf_collocation_remember_remind"
@@ -54413,12 +54754,13 @@ window.WORDBANK={
   },
   "practise": {
    "w": "practise",
-   "pos": "v",
+   "pos": "verb",
    "def": "to do something many times to get better",
    "ex": "Practise your answers out loud before the interview.",
    "lessons": [
     "a2_lesson_tennis",
     "interview_ready_3_strengths_a2b1",
+    "talk_learning_for_life_a2b1",
     "behind_the_screen_whiplash_a2b1",
     "short_history_sparta_a2b1",
     "ielts_spelling_results_day",
@@ -56372,13 +56714,14 @@ window.WORDBANK={
   },
   "rent": {
    "w": "rent",
-   "pos": "v",
+   "pos": "verb",
    "def": "To pay money to use a room, a flat or a car for a short time.",
    "ex": "WeWork rented buildings and then rented out the desks.",
    "lessons": [
     "bc_airbnb_a2b1",
     "bc_blockbuster_a2b1",
     "bc_wework_a2b1",
+    "talk_home_and_neighbours_a2b1",
     "techniques_the_furnished_room_a2b1",
     "short_history_the_irish_potato_famine_a2b1",
     "skills_b1b2_being_a_landlord",
@@ -56409,11 +56752,12 @@ window.WORDBANK={
   },
   "review": {
    "w": "review",
-   "pos": "n",
+   "pos": "noun",
    "def": "A short text where a customer says what they think about a hotel, a shop or a product.",
    "ex": "The restaurant has very good reviews online.",
    "lessons": [
     "bc_airbnb_a2b1",
+    "talk_books_films_music_a2b1",
     "su_a2_32_places_i_have_visited",
     "c1_the_quarterly_story_for_leaders",
     "skills_a2_trade_fair_simulation",
@@ -56687,11 +57031,12 @@ window.WORDBANK={
   },
   "close": {
    "w": "close",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "To stop a business or project for ever — or to shut a door or shop.",
    "ex": "Alphabet closed the balloon project in 2021.",
    "lessons": [
     "bc_alphabet_a2b1",
+    "talk_family_and_friends_a2b1",
     "world_eu_greetings_a2"
    ]
   },
@@ -57076,6 +57421,7 @@ window.WORDBANK={
    "lessons": [
     "bc_bicester_a2b1",
     "bc_openai_agi_a2b1",
+    "talk_money_and_spending_a2b1",
     "techniques_idgah_a2b1",
     "rp_19_planning_a_holiday_a2b1",
     "talk_cash_or_card_a2b1"
@@ -58111,11 +58457,12 @@ window.WORDBANK={
   },
   "with hindsight": {
    "w": "with hindsight",
-   "pos": "phr",
+   "pos": "phrase",
    "def": "Looking back, with the knowledge you have now.",
    "ex": "With hindsight, it was the best decision I ever made.",
    "lessons": [
-    "bc_connecting_the_dots_b2"
+    "bc_connecting_the_dots_b2",
+    "talk_growing_up_b2c1"
    ]
   },
   "fate": {
@@ -58545,12 +58892,13 @@ window.WORDBANK={
   },
   "order": {
    "w": "order",
-   "pos": "n",
+   "pos": "verb",
    "def": "A request from a customer to buy and receive goods.",
    "ex": "Orders went into the system and never came out.",
    "lessons": [
     "bc_golive_a2b1",
     "short_history_the_knights_templar",
+    "talk_food_and_eating_a2b1",
     "world_oce_coffee_a2",
     "su_a2_91_online_shopping",
     "rp_02_ordering_at_a_cafe_a2b1",
@@ -59856,12 +60204,13 @@ window.WORDBANK={
   },
   "cosy": {
    "w": "cosy",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Warm, comfortable and safe, in a pleasant way.",
    "ex": "The kitchen looks warm and cosy on a cold night.",
    "lessons": [
     "bc_lost_in_translation_b2",
-    "duolingo_det_speaking_photo_voice"
+    "duolingo_det_speaking_photo_voice",
+    "talk_home_and_neighbours_a2b1"
    ]
   },
   "capture": {
@@ -60833,11 +61182,12 @@ window.WORDBANK={
   },
   "grow up": {
    "w": "grow up",
-   "pos": "phr v",
+   "pos": "phrasal verb",
    "def": "To become an adult; to spend your childhood somewhere.",
    "ex": "I grew up in a small town by the sea.",
    "lessons": [
     "bc_naguib_mahfouz_b1b2",
+    "talk_family_and_friends_a2b1",
     "techniques_after_twenty_years_a2b1",
     "b1_22_childhood_experiences",
     "behind_the_screen_the_tree_of_life_a2b1"
@@ -61460,6 +61810,7 @@ window.WORDBANK={
    "lessons": [
     "bc_orsted_bet_the_company_a2",
     "duolingo_det_practice_5",
+    "talk_money_and_spending_a2b1",
     "techniques_the_necklace_a2b1",
     "world_na_english",
     "bc_spelling_secrets_c1",
@@ -62674,11 +63025,12 @@ window.WORDBANK={
   },
   "strange": {
    "w": "strange",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Unusual, surprising, or hard to understand.",
    "ex": "Something very strange started to happen.",
    "lessons": [
     "bc_stanislaw_lem_b1b2",
+    "talk_food_and_eating_a2b1",
     "behind_the_screen_2001_a_space_odyssey_a2b1",
     "b1_58_back_home_reunions",
     "short_history_rasputin_a2b1",
@@ -63487,11 +63839,12 @@ window.WORDBANK={
   },
   "throw away": {
    "w": "throw away",
-   "pos": "phr v",
+   "pos": "phrasal verb",
    "def": "To put something in the bin because you do not want it.",
    "ex": "Don’t throw away that bottle: we can recycle it.",
    "lessons": [
     "bc_zara_a2b1",
+    "talk_food_and_eating_a2b1",
     "talk_fast_fashion_a2b1"
    ]
   },
@@ -66879,6 +67232,8 @@ window.WORDBANK={
    "ex": "Can you lend me £10? I’ll pay you back on Friday.",
    "lessons": [
     "book_jury_a2b1",
+    "talk_family_and_friends_a2b1",
+    "talk_money_and_spending_a2b1",
     "gr_warmup_a2_hot_takes_friends",
     "gr_warmup_a2_hot_takes_money",
     "su_a2_79_mistakes_and_misadventures",
@@ -70289,6 +70644,7 @@ window.WORDBANK={
    "ex": "Checking my phone first thing in the morning is a habit I'd like to stop.",
    "lessons": [
     "duolingo_det_practice_6",
+    "talk_health_and_wellbeing_a2b1",
     "thinker_b2_07_aristotle",
     "thinker_b2_25_hume",
     "thinker_b2_33_james",
@@ -72185,11 +72541,12 @@ window.WORDBANK={
   },
   "cramped": {
    "w": "cramped",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "too small for the people or things in it",
    "ex": "Our kitchen is a bit cramped, so only one of us can cook at a time.",
    "lessons": [
     "ielts_speaking_part1_lesson2_topics",
+    "talk_home_and_neighbours_b2c1",
     "acad_b1_12_comparing_contrasting",
     "grammar_c1_11_sophisticated_modification"
    ]
@@ -72270,6 +72627,7 @@ window.WORDBANK={
    "ex": "We drifted apart after we left school.",
    "lessons": [
     "ielts_speaking_part1_lesson2_topics",
+    "talk_family_and_friends_b2c1",
     "gr_warmup_b2_hot_takes_relationships",
     "talk_adult_friendships_b2c1",
     "ml_04_back_in_touch"
@@ -73049,12 +73407,13 @@ window.WORDBANK={
   },
   "calm": {
    "w": "calm",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "not worried or angry, even when there is a problem",
    "ex": "I stayed calm when the customer started shouting.",
    "lessons": [
     "interview_ready_3_strengths_a2b1",
     "second_arrow_a2b1",
+    "talk_nature_and_seasons_a2b1",
     "world_sa_smiles",
     "world_sa_smiles_a2",
     "rp_25_at_the_vet_a2b1",
@@ -73180,6 +73539,7 @@ window.WORDBANK={
     "interview_ready_4_mock_a2b1",
     "pol_07_debate_a2",
     "speaking_b1_the_tone_desk",
+    "talk_food_and_eating_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "tib_tuckman_b2",
     "world_ea_politeness_a2",
@@ -73978,6 +74338,8 @@ window.WORDBANK={
    "ex": "Eighties power ballads are my guilty pleasure.",
    "lessons": [
     "meet_the_family",
+    "talk_books_films_music_b2c1",
+    "talk_free_time_b2c1",
     "chatterbox_2_show_me_your_weird",
     "crime_history_c1_part1"
    ]
@@ -75085,13 +75447,14 @@ window.WORDBANK={
   },
   "favourite": {
    "w": "favourite",
-   "pos": "n",
+   "pos": "adjective",
    "def": "a close and powerful friend.",
-   "ex": "",
+   "ex": "My favourite singer is from Brazil.",
    "lessons": [
     "odyssey_anne",
     "odyssey_edward_ii",
     "odyssey_james_iii_scot",
+    "talk_books_films_music_a2b1",
     "rp_22_talking_about_sport_a2b1",
     "explore_all_first_lesson_intro",
     "sf_a1_03_my_home",
@@ -84825,11 +85188,12 @@ window.WORDBANK={
   },
   "message": {
    "w": "message",
-   "pos": "",
+   "pos": "noun",
    "def": "the central idea you want the listener to receive. A mixed message is one that points in two directions at once.",
-   "ex": "",
+   "ex": "I sent her a message this morning.",
    "lessons": [
     "say_so_what_c1",
+    "talk_family_and_friends_a2b1",
     "a1p_32_phone_calls",
     "sf_a1_18_a_busy_day_at_the_office"
    ]
@@ -91417,11 +91781,12 @@ window.WORDBANK={
   },
   "wild": {
    "w": "wild",
-   "pos": "",
+   "pos": "adjective",
    "def": "living in nature, not with people. A wild animal has no owner.",
-   "ex": "",
+   "ex": "Have you ever seen a wild bear?",
    "lessons": [
     "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_nature_and_seasons_a2b1",
     "talk_zoos_a2b1"
    ]
   },
@@ -92600,11 +92965,12 @@ window.WORDBANK={
   },
   "explain": {
    "w": "explain",
-   "pos": "",
+   "pos": "verb",
    "def": "it asks for reasons.",
-   "ex": "",
+   "ex": "She explains grammar very clearly.",
    "lessons": [
     "skills_c1_leading_a_discussion",
+    "talk_learning_for_life_a2b1",
     "christmas_would_you_rather",
     "explore_a2_garden_plans",
     "a1p_21_right_now"
@@ -92898,6 +93264,7 @@ window.WORDBANK={
    "ex": "Walking into a room without greeting anyone is considered rude.",
    "lessons": [
     "speaking_b1_the_tone_desk",
+    "talk_food_and_eating_a2b1",
     "world_ssa_greetings",
     "su_a2_32_places_i_have_visited",
     "ct_b1_24_clarification_building_blocks",
@@ -92959,9 +93326,10 @@ window.WORDBANK={
    "w": "friendly",
    "pos": "adjective",
    "def": "kind and warm to other people",
-   "ex": "The shop assistant was very friendly.",
+   "ex": "The people in my street are very friendly.",
    "lessons": [
     "speaking_b1_the_tone_desk",
+    "talk_home_and_neighbours_a2b1",
     "world_na_friendly_a2",
     "rp_13_talking_about_the_weather_a2b1",
     "rp_11_a_job_interview_a2b1",
@@ -93717,6 +94085,143 @@ window.WORDBANK={
     "strange_norrell_bookclub"
    ]
   },
+  "listen to": {
+   "w": "listen to",
+   "pos": "phrasal verb",
+   "def": "to pay attention to sounds or music",
+   "ex": "I listen to music on the bus.",
+   "lessons": [
+    "talk_books_films_music_a2b1"
+   ]
+  },
+  "remind": {
+   "w": "remind",
+   "pos": "verb",
+   "def": "to make you think of something from before",
+   "ex": "This song reminds me of my school.",
+   "lessons": [
+    "talk_books_films_music_a2b1",
+    "b1_51_music_and_identity",
+    "qf_vocab_remember_remind_ext",
+    "sp_a2_02_describing_photos",
+    "b2_63_thanks_for_the_memory",
+    "qf_collocation_remember_remind"
+   ]
+  },
+  "instrument": {
+   "w": "instrument",
+   "pos": "noun",
+   "def": "a thing you play to make music, like a guitar or a piano",
+   "ex": "Can you play an instrument?",
+   "lessons": [
+    "talk_books_films_music_a2b1",
+    "gr_warmup_a2_hot_takes_music",
+    "lesson_11_can_could_be_able_to",
+    "lesson_11_can_could_be_able_to_1",
+    "grammar_b1_02_past_tense_mastery"
+   ]
+  },
+  "prefer": {
+   "w": "prefer",
+   "pos": "verb",
+   "def": "to like one thing more than another",
+   "ex": "I prefer books to films.",
+   "lessons": [
+    "talk_books_films_music_a2b1",
+    "explore_a2_harry_potter",
+    "a1p_23_giving_opinions",
+    "a1_who_do_you_do_it_with_interactive",
+    "cambridge_cae_introduction",
+    "sp_prep_a2_14"
+   ]
+  },
+  "on my own": {
+   "w": "on my own",
+   "pos": "phrase",
+   "def": "alone, with no other people",
+   "ex": "I like going to the cinema on my own.",
+   "lessons": [
+    "talk_books_films_music_a2b1",
+    "su_a2_55_memorable_events"
+   ]
+  },
+  "boring": {
+   "w": "boring",
+   "pos": "adjective",
+   "def": "not interesting",
+   "ex": "The film was long and boring.",
+   "lessons": [
+    "talk_books_films_music_a2b1",
+    "explore_a2_gardening",
+    "a1p_19_describing_things",
+    "grammar_a1_11_comparatives_superlatives"
+   ]
+  },
+  "pay for": {
+   "w": "pay for",
+   "pos": "phrasal verb",
+   "def": "to give money to get something",
+   "ex": "Do you pay for music?",
+   "lessons": [
+    "talk_books_films_music_a2b1"
+   ]
+  },
+  "in the future": {
+   "w": "in the future",
+   "pos": "phrase",
+   "def": "in the time that will come later",
+   "ex": "In the future, people will read on screens.",
+   "lessons": [
+    "talk_books_films_music_a2b1"
+   ]
+  },
+  "strike a chord": {
+   "w": "strike a chord",
+   "pos": "idiom",
+   "def": "to make people feel something because it matches their own life or feelings",
+   "ex": "Her song struck a chord with a whole generation.",
+   "lessons": [
+    "talk_books_films_music_b2c1"
+   ]
+  },
+  "page-turner": {
+   "w": "page-turner",
+   "pos": "noun",
+   "def": "a book so exciting that you want to keep reading",
+   "ex": "That thriller was a real page-turner.",
+   "lessons": [
+    "talk_books_films_music_b2c1"
+   ]
+  },
+  "each to their own": {
+   "w": "each to their own",
+   "pos": "idiom",
+   "def": "people like different things, and that is fine",
+   "ex": "You love horror films? Well, each to their own.",
+   "lessons": [
+    "talk_books_films_music_b2c1"
+   ]
+  },
+  "binge-watch": {
+   "w": "binge-watch",
+   "pos": "verb",
+   "def": "to see many episodes of a series, one after another, in a short time",
+   "ex": "We binge-watched the whole series in a weekend.",
+   "lessons": [
+    "talk_books_films_music_b2c1",
+    "talk_free_time_b2c1",
+    "curious_conversations_01_true_crime"
+   ]
+  },
+  "spoilt for choice": {
+   "w": "spoilt for choice",
+   "pos": "idiom",
+   "def": "having so many good options that it is hard to pick one",
+   "ex": "With so many streaming services, we are spoilt for choice.",
+   "lessons": [
+    "talk_books_films_music_b2c1"
+   ]
+  },
   "get together": {
    "w": "get together",
    "pos": "phrasal verb",
@@ -93739,9 +94244,10 @@ window.WORDBANK={
    "w": "recipe",
    "pos": "noun",
    "def": "the instructions for cooking a dish",
-   "ex": "This is my grandmother's recipe.",
+   "ex": "Can I have your recipe for this soup?",
    "lessons": [
     "talk_end_of_year_a2b1",
+    "talk_food_and_eating_a2b1",
     "b1_48_street_food",
     "business_heist_a2b1",
     "su_a2_88_cooking_at_home",
@@ -93906,6 +94412,828 @@ window.WORDBANK={
     "talk_end_of_year_b2c1"
    ]
   },
+  "best friend": {
+   "w": "best friend",
+   "pos": "noun",
+   "def": "the person you like most of all your friends",
+   "ex": "My best friend lives in Madrid.",
+   "lessons": [
+    "talk_family_and_friends_a2b1",
+    "talk_growing_up_a2b1"
+   ]
+  },
+  "make friends": {
+   "w": "make friends",
+   "pos": "phrase",
+   "def": "to meet people and start to like each other",
+   "ex": "It is not easy to make friends in a new city.",
+   "lessons": [
+    "talk_family_and_friends_a2b1"
+   ]
+  },
+  "leave home": {
+   "w": "leave home",
+   "pos": "phrase",
+   "def": "to go and live away from your parents",
+   "ex": "I left home when I was nineteen.",
+   "lessons": [
+    "talk_family_and_friends_a2b1"
+   ]
+  },
+  "look after": {
+   "w": "look after",
+   "pos": "phrasal verb",
+   "def": "to take care of someone",
+   "ex": "My aunt looks after my grandmother.",
+   "lessons": [
+    "talk_family_and_friends_a2b1",
+    "techniques_metamorphosis_2_a2b1",
+    "talk_pets_a2b1",
+    "talk_caring_for_older_parents_a2b1"
+   ]
+  },
+  "it depends": {
+   "w": "it depends",
+   "pos": "phrase",
+   "def": "the answer changes in different situations",
+   "ex": "Do I like parties? It depends on the people.",
+   "lessons": [
+    "talk_family_and_friends_a2b1",
+    "ct_b1_27_acknowledging_views"
+   ]
+  },
+  "bring up": {
+   "w": "bring up",
+   "pos": "phrasal verb",
+   "def": "to look after a child until they are an adult",
+   "ex": "She was brought up by her grandparents.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "talk_growing_up_b2c1",
+    "lf_33_the_washing_up"
+   ]
+  },
+  "take after": {
+   "w": "take after",
+   "pos": "phrasal verb",
+   "def": "to look or behave like an older relative",
+   "ex": "She takes after her father: she never stops talking.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "talk_growing_up_b2c1"
+   ]
+  },
+  "hit it off": {
+   "w": "hit it off",
+   "pos": "idiom",
+   "def": "to like each other at once, from the first meeting",
+   "ex": "We hit it off on the first day of the course.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "talk_free_time_b2c1",
+    "gr_warmup_b2_hot_takes_relationships"
+   ]
+  },
+  "fair-weather friend": {
+   "w": "fair-weather friend",
+   "pos": "noun",
+   "def": "someone who is only on your side when life is easy",
+   "ex": "When I lost my job, I found out who my fair-weather friends were.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "gr_warmup_c1_hot_takes_loyalty"
+   ]
+  },
+  "keep in touch": {
+   "w": "keep in touch",
+   "pos": "phrase",
+   "def": "to go on calling, writing or meeting someone over time",
+   "ex": "We still keep in touch after twenty years.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "rp_29_a_leaving_party_a2b1",
+    "b1_23_business_travel_socialising",
+    "talk_adult_friendships_a2b1"
+   ]
+  },
+  "fly the nest": {
+   "w": "fly the nest",
+   "pos": "idiom",
+   "def": "to leave your parents' house and start living on your own",
+   "ex": "Both our children have flown the nest.",
+   "lessons": [
+    "talk_family_and_friends_b2c1"
+   ]
+  },
+  "extended family": {
+   "w": "extended family",
+   "pos": "noun",
+   "def": "grandparents, aunts, uncles and cousins as well as parents and children",
+   "ex": "My extended family meets every summer.",
+   "lessons": [
+    "talk_family_and_friends_b2c1",
+    "world_la_family",
+    "qf_falsefriend_italian_parenti"
+   ]
+  },
+  "return the favour": {
+   "w": "return the favour",
+   "pos": "phrase",
+   "def": "to help someone who once helped you",
+   "ex": "You helped me move, so let me return the favour.",
+   "lessons": [
+    "talk_family_and_friends_b2c1"
+   ]
+  },
+  "delicious": {
+   "w": "delicious",
+   "pos": "adjective",
+   "def": "very good to eat",
+   "ex": "This cake is delicious!",
+   "lessons": [
+    "talk_food_and_eating_a2b1",
+    "su_a2_28_a_good_holiday",
+    "pet_food_speaking_a2",
+    "sf_a1_10_dinner_with_the_customer",
+    "skills_b1_weekends_holidays_and_plans",
+    "a1p_19_describing_things"
+   ]
+  },
+  "eat out": {
+   "w": "eat out",
+   "pos": "phrasal verb",
+   "def": "to eat in a restaurant, not at home",
+   "ex": "We eat out on Fridays.",
+   "lessons": [
+    "talk_food_and_eating_a2b1",
+    "b2_13_organising_a_dinner"
+   ]
+  },
+  "taste": {
+   "w": "taste",
+   "pos": "verb",
+   "def": "to have a flavour, or to try a little food",
+   "ex": "It tastes sweet.",
+   "lessons": [
+    "talk_food_and_eating_a2b1",
+    "a1_food_eating_out_interactive"
+   ]
+  },
+  "meal": {
+   "w": "meal",
+   "pos": "noun",
+   "def": "breakfast, lunch or dinner: food you eat at one time",
+   "ex": "A big meal comes after sunset.",
+   "lessons": [
+    "talk_food_and_eating_a2b1",
+    "world_mena_ramadan_a2",
+    "anansi_and_turtle",
+    "a1_food_eating_out_interactive"
+   ]
+  },
+  "taste of home": {
+   "w": "taste of home",
+   "pos": "phrase",
+   "def": "food that reminds you of your family or the place you grew up",
+   "ex": "That soup is a real taste of home for me.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "acquired taste": {
+   "w": "acquired taste",
+   "pos": "idiom",
+   "def": "something you only start to like after trying it a few times",
+   "ex": "Strong blue cheese is an acquired taste.",
+   "lessons": [
+    "talk_food_and_eating_b2c1",
+    "curious_conversations_05_food_crimes"
+   ]
+  },
+  "comfort food": {
+   "w": "comfort food",
+   "pos": "noun",
+   "def": "simple, warm food that makes you feel better",
+   "ex": "On a cold night I want comfort food, not a salad.",
+   "lessons": [
+    "talk_food_and_eating_b2c1",
+    "world_na_food"
+   ]
+  },
+  "whip something up": {
+   "w": "whip something up",
+   "pos": "phrasal verb",
+   "def": "to make a meal quickly from what you have",
+   "ex": "She whipped up an omelette in five minutes.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "linger over": {
+   "w": "linger over",
+   "pos": "phrasal verb",
+   "def": "to take a long, slow time over a meal or drink because you enjoy it",
+   "ex": "We lingered over coffee until midnight.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "picky eater": {
+   "w": "picky eater",
+   "pos": "noun",
+   "def": "someone who only likes a few foods and refuses many others",
+   "ex": "My son is a very picky eater.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "frowned upon": {
+   "w": "frowned upon",
+   "pos": "phrase",
+   "def": "thought to be wrong or impolite by most people",
+   "ex": "Eating on the train is frowned upon there.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "put me off": {
+   "w": "put me off",
+   "pos": "phrasal verb",
+   "def": "to make me not want something",
+   "ex": "The smell put me off the fish.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "step too far": {
+   "w": "step too far",
+   "pos": "idiom",
+   "def": "more than is acceptable or sensible",
+   "ex": "Insects for dinner? That is a step too far for me.",
+   "lessons": [
+    "talk_food_and_eating_b2c1"
+   ]
+  },
+  "used to": {
+   "w": "used to",
+   "pos": "phrase",
+   "def": "something you did often in the past but do not do now",
+   "ex": "I used to play football every day.",
+   "lessons": [
+    "talk_free_time_a2b1",
+    "talk_growing_up_a2b1",
+    "b1_14_the_art_of_conversation",
+    "su_a2_21_being_nostalgic",
+    "su_a2_55_memorable_events",
+    "the-people-we-used-to-be",
+    "a1p_46_used_to"
+   ]
+  },
+  "relax": {
+   "w": "relax",
+   "pos": "verb",
+   "def": "to rest and feel calm",
+   "ex": "I relax with a book in the evening.",
+   "lessons": [
+    "talk_free_time_a2b1",
+    "talk_health_and_wellbeing_a2b1",
+    "talk_nature_and_seasons_a2b1",
+    "a1_when_do_you_do_it_part2_interactive",
+    "ielts_speaking_part1",
+    "talk_books_and_screens_a2b1",
+    "talk_video_games_a2b1"
+   ]
+  },
+  "stay at home": {
+   "w": "stay at home",
+   "pos": "phrase",
+   "def": "to not go out; to be in your house all day",
+   "ex": "On rainy days I stay at home.",
+   "lessons": [
+    "talk_free_time_a2b1"
+   ]
+  },
+  "go out": {
+   "w": "go out",
+   "pos": "phrasal verb",
+   "def": "to leave your house to meet people or have fun",
+   "ex": "We go out on Friday nights.",
+   "lessons": [
+    "talk_free_time_a2b1"
+   ]
+  },
+  "alone": {
+   "w": "alone",
+   "pos": "adjective / adverb",
+   "def": "with no other people",
+   "ex": "You are alone when nobody is with you — no friend, no family. Just you.",
+   "lessons": [
+    "talk_free_time_a2b1",
+    "techniques_metamorphosis_3_a2b1",
+    "techniques_miss_brill_a2b1",
+    "techniques_the_bet_a2b1",
+    "techniques_the_signal_man_a2b1",
+    "techniques_the_story_of_an_hour_a2b1",
+    "techniques_to_build_a_fire_a2b1",
+    "world_la_family_a2",
+    "behind_the_screen_gravity_a2b1",
+    "epicurean_28_gassendist_circle",
+    "a1_who_do_you_do_it_with_interactive"
+   ]
+  },
+  "join": {
+   "w": "join",
+   "pos": "verb",
+   "def": "to become a member of a group or club",
+   "ex": "I joined a running club.",
+   "lessons": [
+    "talk_free_time_a2b1",
+    "a1p_44_making_invitations",
+    "rp_18_joining_a_gym_a2b1"
+   ]
+  },
+  "lose track of time": {
+   "w": "lose track of time",
+   "pos": "idiom",
+   "def": "to be so busy or happy that you do not notice how many hours have passed",
+   "ex": "We lost track of time and missed the last bus.",
+   "lessons": [
+    "talk_free_time_b2c1"
+   ]
+  },
+  "lie-in": {
+   "w": "lie-in",
+   "pos": "noun",
+   "def": "a morning when you stay in bed later than usual",
+   "ex": "Sunday is for a long lie-in.",
+   "lessons": [
+    "talk_free_time_b2c1"
+   ]
+  },
+  "recharge your batteries": {
+   "w": "recharge your batteries",
+   "pos": "idiom",
+   "def": "to rest so that you get your energy back",
+   "ex": "A weekend in the hills helps me recharge my batteries.",
+   "lessons": [
+    "talk_free_time_b2c1",
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "potter about": {
+   "w": "potter about",
+   "pos": "phrasal verb",
+   "def": "to do small, easy jobs in a slow, relaxed way",
+   "ex": "I spent Saturday pottering about in the garden.",
+   "lessons": [
+    "talk_free_time_b2c1"
+   ]
+  },
+  "kindred spirit": {
+   "w": "kindred spirit",
+   "pos": "noun",
+   "def": "someone who thinks and feels the same way you do",
+   "ex": "In the book club I found a kindred spirit.",
+   "lessons": [
+    "talk_free_time_b2c1",
+    "gr_warmup_b2_hot_takes_loneliness"
+   ]
+  },
+  "side hustle": {
+   "w": "side hustle",
+   "pos": "noun",
+   "def": "a small extra job or business you do as well as your main job",
+   "ex": "Her baking started as a side hustle.",
+   "lessons": [
+    "talk_free_time_b2c1",
+    "gr_warmup_b2_hot_takes_work"
+   ]
+  },
+  "get round to": {
+   "w": "get round to",
+   "pos": "phrasal verb",
+   "def": "to finally do something you have meant to do for a long time",
+   "ex": "I never got round to learning the guitar.",
+   "lessons": [
+    "talk_free_time_b2c1"
+   ]
+  },
+  "childhood": {
+   "w": "childhood",
+   "pos": "noun",
+   "def": "the years of your life before you are a grown-up",
+   "ex": "I had a happy childhood by the sea.",
+   "lessons": [
+    "talk_growing_up_a2b1",
+    "gr_warmup_a2_hot_takes_friends",
+    "su_a2_21_being_nostalgic",
+    "su_a2_55_memorable_events",
+    "lesson_01_past_simple_life_stories",
+    "qf_vocab_remember_remind_ext"
+   ]
+  },
+  "get on well": {
+   "w": "get on well",
+   "pos": "phrasal verb",
+   "def": "to be friendly and have a good relationship",
+   "ex": "I get on well with my sister.",
+   "lessons": [
+    "talk_growing_up_a2b1"
+   ]
+  },
+  "look like": {
+   "w": "look like",
+   "pos": "phrasal verb",
+   "def": "to have the same face or body as someone",
+   "ex": "I look like my mother.",
+   "lessons": [
+    "talk_growing_up_a2b1",
+    "explore_a2_harry_potter"
+   ]
+  },
+  "strict": {
+   "w": "strict",
+   "pos": "adjective",
+   "def": "with a lot of rules that you must follow",
+   "ex": "Our maths teacher was very strict.",
+   "lessons": [
+    "talk_growing_up_a2b1",
+    "talk_learning_for_life_a2b1",
+    "gr_warmup_a2_hot_takes_family",
+    "su_a2_64_adapting_communication",
+    "behind_the_screen_whiplash_a2b1",
+    "rs_y9_sum2_18_03"
+   ]
+  },
+  "housework": {
+   "w": "housework",
+   "pos": "noun",
+   "def": "jobs in the home, like cleaning and washing",
+   "ex": "Children should help with the housework.",
+   "lessons": [
+    "talk_growing_up_a2b1",
+    "gr_warmup_a2_hot_takes_family",
+    "qf_collocation_make_do"
+   ]
+  },
+  "move out": {
+   "w": "move out",
+   "pos": "phrasal verb",
+   "def": "to leave your home and go to live in a new place",
+   "ex": "I moved out when I was twenty.",
+   "lessons": [
+    "talk_growing_up_a2b1"
+   ]
+  },
+  "teenager": {
+   "w": "teenager",
+   "pos": "noun",
+   "def": "a person between thirteen and nineteen years old",
+   "ex": "Teenagers today have their own phones.",
+   "lessons": [
+    "talk_growing_up_a2b1",
+    "su_a2_55_memorable_events",
+    "short_history_tutankhamun_a2b1",
+    "lesson_04_used_to_would",
+    "talk_voting_at_16_a2b1"
+   ]
+  },
+  "run wild": {
+   "w": "run wild",
+   "pos": "idiom",
+   "def": "to play or behave freely, with no adult in control",
+   "ex": "We ran wild in the fields all summer.",
+   "lessons": [
+    "talk_growing_up_b2c1"
+   ]
+  },
+  "make your own fun": {
+   "w": "make your own fun",
+   "pos": "phrase",
+   "def": "to find ways to enjoy yourself without toys, money or screens",
+   "ex": "We had no television, so we made our own fun.",
+   "lessons": [
+    "talk_growing_up_b2c1"
+   ]
+  },
+  "sibling rivalry": {
+   "w": "sibling rivalry",
+   "pos": "noun",
+   "def": "competition and jealousy between brothers and sisters",
+   "ex": "There was a lot of sibling rivalry in our house.",
+   "lessons": [
+    "talk_growing_up_b2c1"
+   ]
+  },
+  "wrap in cotton wool": {
+   "w": "wrap in cotton wool",
+   "pos": "idiom",
+   "def": "to protect someone too much, so they never face any danger or difficulty",
+   "ex": "You can't wrap children in cotton wool for ever.",
+   "lessons": [
+    "talk_growing_up_b2c1"
+   ]
+  },
+  "learn the hard way": {
+   "w": "learn the hard way",
+   "pos": "idiom",
+   "def": "to understand something only after making a painful mistake",
+   "ex": "I learned the hard way that money runs out.",
+   "lessons": [
+    "talk_growing_up_b2c1",
+    "speaking_naturally_advanced_success_failure"
+   ]
+  },
+  "stay in bed": {
+   "w": "stay in bed",
+   "pos": "phrase",
+   "def": "to not get up, because you are sick or tired",
+   "ex": "When I have a fever, I stay in bed.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1"
+   ]
+  },
+  "go for a walk": {
+   "w": "go for a walk",
+   "pos": "phrase",
+   "def": "to go out on foot, for pleasure or exercise",
+   "ex": "We go for a walk every Sunday.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1"
+   ]
+  },
+  "appointment": {
+   "w": "appointment",
+   "pos": "noun",
+   "def": "a time you agree to meet someone, for example a doctor",
+   "ex": "I have an appointment with him tonight.\" / \"a doctor's appointment",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "techniques_appointment_in_samarra_a2b1",
+    "world_la_time",
+    "world_la_time_a2",
+    "su_a2_87_at_the_doctor",
+    "wk_28_the_first_sales_call",
+    "a1p_32_phone_calls",
+    "lesson_08_future_arrangements",
+    "ielts_spelling_under_the_weather"
+   ]
+  },
+  "advice": {
+   "w": "advice",
+   "pos": "noun",
+   "def": "words that tell you what you should do",
+   "ex": "My doctor gave me some good advice.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "rp_14_at_the_pharmacy_a2b1",
+    "b1_28_study_advice",
+    "b2_83_changing_jobs",
+    "a1p_25_review_expressing_ideas",
+    "a1p_48_giving_advice",
+    "qf_vocab_advice_advise"
+   ]
+  },
+  "online": {
+   "w": "online",
+   "pos": "adverb",
+   "def": "on the internet",
+   "ex": "You can vote online in Estonia.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "world_eu_east_a2",
+    "talk_video_games_a2b1",
+    "talk_social_media_children_a2b1"
+   ]
+  },
+  "stressed": {
+   "w": "stressed",
+   "pos": "adjective",
+   "def": "worried and tense because there is too much to do or a problem",
+   "ex": "I feel stressed before exams.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "b2_02_explaining_emotions",
+    "talk_homework_a2b1",
+    "Effective-Pronunciation-Lesson",
+    "talk_four_day_week_a2b1"
+   ]
+  },
+  "healthy": {
+   "w": "healthy",
+   "pos": "adjective",
+   "def": "good for your body, or not ill",
+   "ex": "Fruit is healthy.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "gr_warmup_a2_hot_takes_food",
+    "daily_routines_a2",
+    "pet_food_speaking_a2",
+    "talk_junk_food_tax_a2b1",
+    "talk_cooking_at_home_a2b1"
+   ]
+  },
+  "under the weather": {
+   "w": "under the weather",
+   "pos": "idiom",
+   "def": "feeling a little ill",
+   "ex": "I am a bit under the weather today.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1",
+    "ielts_spelling_under_the_weather"
+   ]
+  },
+  "swear by": {
+   "w": "swear by",
+   "pos": "phrasal verb",
+   "def": "to be completely sure that something works, because it has worked for you",
+   "ex": "My mother swears by honey and lemon.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "old wives' tale": {
+   "w": "old wives' tale",
+   "pos": "idiom",
+   "def": "an old belief that many people repeat but that is not true",
+   "ex": "Going out with wet hair gives you a cold? That is an old wives' tale.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "on the mend": {
+   "w": "on the mend",
+   "pos": "idiom",
+   "def": "getting better after an illness or injury",
+   "ex": "He was very ill last week, but he is on the mend now.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "stick to": {
+   "w": "stick to",
+   "pos": "phrasal verb",
+   "def": "to keep doing what you planned, even when it is hard",
+   "ex": "I find it hard to stick to a diet.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1",
+    "topic_habits_b2"
+   ]
+  },
+  "cut down on": {
+   "w": "cut down on",
+   "pos": "phrasal verb",
+   "def": "to have less of something",
+   "ex": "I am trying to cut down on sugar.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "get a second opinion": {
+   "w": "get a second opinion",
+   "pos": "phrase",
+   "def": "to ask another expert, to check what the first one said",
+   "ex": "Before the operation, she got a second opinion.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "take its toll": {
+   "w": "take its toll",
+   "pos": "idiom",
+   "def": "to slowly cause damage or tiredness",
+   "ex": "Years of night shifts took their toll on him.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "sedentary lifestyle": {
+   "w": "sedentary lifestyle",
+   "pos": "phrase",
+   "def": "a way of living where you sit down for most of the day",
+   "ex": "Office work often means a sedentary lifestyle.",
+   "lessons": [
+    "talk_health_and_wellbeing_b2c1"
+   ]
+  },
+  "move house": {
+   "w": "move house",
+   "pos": "phrase",
+   "def": "to leave one place where you live and go to live in another",
+   "ex": "We moved house three times when I was a child.",
+   "lessons": [
+    "talk_home_and_neighbours_a2b1",
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "next door": {
+   "w": "next door",
+   "pos": "phrase",
+   "def": "in the house or flat beside yours",
+   "ex": "A young couple lives next door.",
+   "lessons": [
+    "talk_home_and_neighbours_a2b1"
+   ]
+  },
+  "noisy": {
+   "w": "noisy",
+   "pos": "adjective",
+   "def": "making a lot of sound",
+   "ex": "The street is noisy at night.",
+   "lessons": [
+    "talk_home_and_neighbours_a2b1",
+    "gr_warmup_a2_hot_takes_cities",
+    "rp_24_a_noisy_neighbour",
+    "b1_05_emotions_and_feelings",
+    "su_a2_32_places_i_have_visited",
+    "qf_grammar_wish_would",
+    "talk_city_or_countryside_a2b1",
+    "grammar_a1_08_adjectives_adverbs_comparatives"
+   ]
+  },
+  "area": {
+   "w": "area",
+   "pos": "noun",
+   "def": "a part of a town or city",
+   "ex": "I live in a quiet area.",
+   "lessons": [
+    "talk_home_and_neighbours_a2b1"
+   ]
+  },
+  "dream home": {
+   "w": "dream home",
+   "pos": "noun",
+   "def": "the perfect place you would love to live in",
+   "ex": "My dream home has a big garden.",
+   "lessons": [
+    "talk_home_and_neighbours_a2b1"
+   ]
+  },
+  "stone's throw from": {
+   "w": "stone's throw from",
+   "pos": "idiom",
+   "def": "very close to a place",
+   "ex": "We live a stone's throw from the station.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "make yourself at home": {
+   "w": "make yourself at home",
+   "pos": "phrase",
+   "def": "relax and act as if this place were yours; said to a guest",
+   "ex": "Come in and make yourself at home.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "put down roots": {
+   "w": "put down roots",
+   "pos": "idiom",
+   "def": "to settle in a place and build a life there",
+   "ex": "After years of moving, we finally put down roots here.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1",
+    "talk_how_we_live_now_b2c1",
+    "talk_renting_or_buying_b2c1"
+   ]
+  },
+  "keep yourself to yourself": {
+   "w": "keep yourself to yourself",
+   "pos": "idiom",
+   "def": "to stay private and not talk much with the people around you",
+   "ex": "Our neighbours are polite but keep themselves to themselves.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "last straw": {
+   "w": "last straw",
+   "pos": "idiom",
+   "def": "the final small problem that makes you lose your patience",
+   "ex": "The party at 3 a.m. was the last straw.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "price someone out": {
+   "w": "price someone out",
+   "pos": "phrasal verb",
+   "def": "to make a place cost too much for a person to live in",
+   "ex": "Rising rents have priced young families out of the centre.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "up sticks": {
+   "w": "up sticks",
+   "pos": "idiom",
+   "def": "to leave the place where you live and go to live somewhere else",
+   "ex": "They upped sticks and moved to the coast.",
+   "lessons": [
+    "talk_home_and_neighbours_b2c1"
+   ]
+  },
   "be stretched thin": {
    "w": "be stretched thin",
    "pos": "idiom",
@@ -93942,16 +95270,6 @@ window.WORDBANK={
     "talk_how_we_live_now_b2c1"
    ]
   },
-  "put down roots": {
-   "w": "put down roots",
-   "pos": "idiom",
-   "def": "to settle in a place and start to feel part of it",
-   "ex": "After ten years in Madrid, they have put down roots.",
-   "lessons": [
-    "talk_how_we_live_now_b2c1",
-    "talk_renting_or_buying_b2c1"
-   ]
-  },
   "zone out": {
    "w": "zone out",
    "pos": "phrasal verb",
@@ -93978,6 +95296,132 @@ window.WORDBANK={
    "ex": "Against the odds, the small team won the contract.",
    "lessons": [
     "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "subject": {
+   "w": "subject",
+   "pos": "noun",
+   "def": "something you study at school, like maths or history",
+   "ex": "My favourite subject was art.",
+   "lessons": [
+    "talk_learning_for_life_a2b1",
+    "a1p_34_questions"
+   ]
+  },
+  "take notes": {
+   "w": "take notes",
+   "pos": "phrase",
+   "def": "to write down the important things you hear or read",
+   "ex": "I always take notes in class.",
+   "lessons": [
+    "talk_learning_for_life_a2b1"
+   ]
+  },
+  "difficult": {
+   "w": "difficult",
+   "pos": "adjective",
+   "def": "not easy",
+   "ex": "English spelling is difficult.",
+   "lessons": [
+    "talk_learning_for_life_a2b1",
+    "a1_adjectives_describing_things_interactive"
+   ]
+  },
+  "useful": {
+   "w": "useful",
+   "pos": "adjective",
+   "def": "good for doing something; it helps you",
+   "ex": "Cooking is a useful thing to learn.",
+   "lessons": [
+    "talk_learning_for_life_a2b1",
+    "rp_30_first_day_at_work_a2b1"
+   ]
+  },
+  "language": {
+   "w": "language",
+   "pos": "noun",
+   "def": "the words people use to speak and write, like English or Chinese",
+   "ex": "People speak many languages in this region.",
+   "lessons": [
+    "talk_learning_for_life_a2b1",
+    "world_ea_background_a2",
+    "world_eu_background_a2",
+    "world_eu_swiss_a2",
+    "world_mena_background_a2",
+    "world_na_english_a2",
+    "world_oce_background_a2",
+    "world_oce_maori_a2",
+    "world_sa_background_a2",
+    "world_sa_bollywood_a2",
+    "world_ssa_background_a2",
+    "sf_a1_17_the_new_colleague"
+   ]
+  },
+  "learn by heart": {
+   "w": "learn by heart",
+   "pos": "idiom",
+   "def": "to know something so well that you can say it without looking",
+   "ex": "We had to learn the poem by heart.",
+   "lessons": [
+    "talk_learning_for_life_b2c1"
+   ]
+  },
+  "play truant": {
+   "w": "play truant",
+   "pos": "idiom",
+   "def": "to stay away from school without permission",
+   "ex": "He played truant to go to the beach.",
+   "lessons": [
+    "talk_learning_for_life_b2c1"
+   ]
+  },
+  "trial and error": {
+   "w": "trial and error",
+   "pos": "noun",
+   "def": "finding the right way by trying different ways and noticing what goes wrong",
+   "ex": "I learned to cook by trial and error.",
+   "lessons": [
+    "talk_learning_for_life_b2c1",
+    "Learning Experiences",
+    "learning_review_sheet"
+   ]
+  },
+  "click": {
+   "w": "click",
+   "pos": "verb",
+   "def": "to suddenly become clear and make sense",
+   "ex": "Fractions never clicked for me at school.",
+   "lessons": [
+    "talk_learning_for_life_b2c1",
+    "bc_explain_intuitively_c1"
+   ]
+  },
+  "pick something up": {
+   "w": "pick something up",
+   "pos": "phrasal verb",
+   "def": "to learn something easily, without lessons, just by being around it",
+   "ex": "She picked up Spanish while living in Madrid.",
+   "lessons": [
+    "talk_learning_for_life_b2c1",
+    "Learning Experiences"
+   ]
+  },
+  "lost in translation": {
+   "w": "lost in translation",
+   "pos": "idiom",
+   "def": "when the meaning or feeling disappears as words move into another language",
+   "ex": "The joke was lost in translation.",
+   "lessons": [
+    "talk_learning_for_life_b2c1"
+   ]
+  },
+  "teach to the test": {
+   "w": "teach to the test",
+   "pos": "idiom",
+   "def": "to give lessons only on what is needed to pass an exam, not real understanding",
+   "ex": "Some schools teach to the test.",
+   "lessons": [
+    "talk_learning_for_life_b2c1"
    ]
   },
   "hardest": {
@@ -94096,6 +95540,248 @@ window.WORDBANK={
    "ex": "Let's see how the new year pans out.",
    "lessons": [
     "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "pay back": {
+   "w": "pay back",
+   "pos": "phrasal verb",
+   "def": "to return money to the person who gave it to you",
+   "ex": "I will pay you back tomorrow.",
+   "lessons": [
+    "talk_money_and_spending_a2b1",
+    "su_a2_33_mistakes_and_misadventures"
+   ]
+  },
+  "split the bill": {
+   "w": "split the bill",
+   "pos": "phrase",
+   "def": "to share the cost of a meal",
+   "ex": "We split the bill four ways.",
+   "lessons": [
+    "talk_money_and_spending_a2b1",
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "cash": {
+   "w": "cash",
+   "pos": "noun",
+   "def": "money in coins and paper notes",
+   "ex": "Many shops in Japan take cash.",
+   "lessons": [
+    "talk_money_and_spending_a2b1",
+    "world_ea_technology_a2",
+    "gr_warmup_a2_hot_takes_money",
+    "talk_cash_or_card_a2b1"
+   ]
+  },
+  "pocket money": {
+   "w": "pocket money",
+   "pos": "noun",
+   "def": "money parents give to children every week or month",
+   "ex": "I got a little pocket money every Saturday.",
+   "lessons": [
+    "talk_money_and_spending_a2b1",
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "save up for": {
+   "w": "save up for",
+   "pos": "phrasal verb",
+   "def": "to keep money aside over time so you can buy one particular thing",
+   "ex": "She saved up for a bike for months.",
+   "lessons": [
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "splash out on": {
+   "w": "splash out on",
+   "pos": "phrasal verb",
+   "def": "to spend a lot of money on something you enjoy",
+   "ex": "We splashed out on a nice hotel.",
+   "lessons": [
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "impulse buy": {
+   "w": "impulse buy",
+   "pos": "noun",
+   "def": "something you buy suddenly, without planning or thinking",
+   "ex": "The jacket was an impulse buy.",
+   "lessons": [
+    "talk_money_and_spending_b2c1",
+    "talk_fast_fashion_b2c1"
+   ]
+  },
+  "shop around": {
+   "w": "shop around",
+   "pos": "phrasal verb",
+   "def": "to compare prices in different places before you choose",
+   "ex": "It pays to shop around for car insurance.",
+   "lessons": [
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "sleep on it": {
+   "w": "sleep on it",
+   "pos": "idiom",
+   "def": "to wait until the next day before making a decision",
+   "ex": "Don't sign today; sleep on it.",
+   "lessons": [
+    "talk_money_and_spending_b2c1",
+    "ml_15_the_big_favour",
+    "bc_creative_decision_making_b2c1"
+   ]
+  },
+  "pay over the odds": {
+   "w": "pay over the odds",
+   "pos": "idiom",
+   "def": "to give more money for something than it is really worth",
+   "ex": "Tourists often pay over the odds for taxis.",
+   "lessons": [
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "touchy subject": {
+   "w": "touchy subject",
+   "pos": "noun",
+   "def": "a topic that can easily upset or embarrass people",
+   "ex": "Pay is a touchy subject in our office.",
+   "lessons": [
+    "talk_money_and_spending_b2c1"
+   ]
+  },
+  "season": {
+   "w": "season",
+   "pos": "noun",
+   "def": "one of the four parts of the year, like summer or winter",
+   "ex": "Autumn is my favourite season.",
+   "lessons": [
+    "talk_nature_and_seasons_a2b1",
+    "gr_warmup_a2_hot_takes_weather",
+    "behind_the_screen_moneyball_a2b1",
+    "su_a2_89_holiday_planning",
+    "grammar_a1_11_comparatives_superlatives"
+   ]
+  },
+  "weather": {
+   "w": "weather",
+   "pos": "noun",
+   "def": "how hot, cold, wet or windy it is outside",
+   "ex": "The weather is lovely today.",
+   "lessons": [
+    "talk_nature_and_seasons_a2b1",
+    "tib_pestle_b2",
+    "explore_a2_garden_plans",
+    "a1p_36_weather"
+   ]
+  },
+  "mountain": {
+   "w": "mountain",
+   "pos": "noun",
+   "def": "a very high hill",
+   "ex": "We climbed a mountain in summer.",
+   "lessons": [
+    "talk_nature_and_seasons_a2b1",
+    "techniques_rip_van_winkle_a2b1",
+    "short_history_machu_picchu_a2b1",
+    "grammar_a1_11_comparatives_superlatives"
+   ]
+  },
+  "pet": {
+   "w": "pet",
+   "pos": "noun",
+   "def": "an animal that lives with you in your home",
+   "ex": "Our cat is a lovely pet.",
+   "lessons": [
+    "talk_nature_and_seasons_a2b1",
+    "talk_pets_a2b1"
+   ]
+  },
+  "recycle": {
+   "w": "recycle",
+   "pos": "verb",
+   "def": "to put used paper, glass or bottles in a special bin so they can be made into new things",
+   "ex": "We recycle all our glass.",
+   "lessons": [
+    "talk_nature_and_seasons_a2b1",
+    "b1_13_the_green_workplace",
+    "bc_appliance_of_science_c1",
+    "talk_climate_action_a2b1",
+    "grammar_b2_18_quantifiers_linking_conventions",
+    "talk_plastic_a2b1"
+   ]
+  },
+  "come rain or shine": {
+   "w": "come rain or shine",
+   "pos": "idiom",
+   "def": "whatever the weather; always, in every situation",
+   "ex": "He runs every morning, come rain or shine.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "stretch your legs": {
+   "w": "stretch your legs",
+   "pos": "idiom",
+   "def": "to go for a short walk, especially after sitting for a long time",
+   "ex": "Let's stop the car and stretch our legs.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "blow away the cobwebs": {
+   "w": "blow away the cobwebs",
+   "pos": "idiom",
+   "def": "to go out in the wind and open air so that you feel awake and clear again",
+   "ex": "A windy walk on the beach blows away the cobwebs.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "endangered species": {
+   "w": "endangered species",
+   "pos": "noun",
+   "def": "a kind of animal or plant that may soon disappear for ever",
+   "ex": "The tiger is an endangered species.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1",
+    "b1_32_environmental_reading"
+   ]
+  },
+  "green fingers": {
+   "w": "green fingers",
+   "pos": "idiom",
+   "def": "a natural talent for making plants grow",
+   "ex": "My neighbour has green fingers; her garden is beautiful.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "concrete jungle": {
+   "w": "concrete jungle",
+   "pos": "idiom",
+   "def": "a part of a city with lots of buildings and almost no nature",
+   "ex": "After a week in the concrete jungle, I need the sea.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "cooped up": {
+   "w": "cooped up",
+   "pos": "adjective",
+   "def": "kept inside a small space for too long",
+   "ex": "After three rainy days, we all felt cooped up.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "do your bit": {
+   "w": "do your bit",
+   "pos": "idiom",
+   "def": "to do your share to help with something",
+   "ex": "Everyone can do their bit for the planet.",
+   "lessons": [
+    "talk_nature_and_seasons_b2c1"
    ]
   },
   "sightseeing": {
@@ -95142,22 +96828,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_appointment_in_samarra_a2b1",
     "short_history_the_conquistadors_a2b1"
-   ]
-  },
-  "appointment": {
-   "w": "appointment",
-   "pos": "n",
-   "def": "A time you arrange to meet someone or to be in a certain place.",
-   "ex": "I have an appointment with him tonight.\" / \"a doctor's appointment",
-   "lessons": [
-    "techniques_appointment_in_samarra_a2b1",
-    "world_la_time",
-    "world_la_time_a2",
-    "su_a2_87_at_the_doctor",
-    "wk_28_the_first_sales_call",
-    "a1p_32_phone_calls",
-    "lesson_08_future_arrangements",
-    "ielts_spelling_under_the_weather"
    ]
   },
   "enchantment": {
@@ -97087,17 +98757,6 @@ window.WORDBANK={
     "techniques_metamorphosis_2"
    ]
   },
-  "look after": {
-   "w": "look after",
-   "pos": "phrasal v",
-   "def": "to take care of someone; to give them what they need. Who looks after your dog when you're on holiday?",
-   "ex": "",
-   "lessons": [
-    "techniques_metamorphosis_2_a2b1",
-    "talk_pets_a2b1",
-    "talk_caring_for_older_parents_a2b1"
-   ]
-  },
   "faint": {
    "w": "faint",
    "pos": "v",
@@ -97205,24 +98864,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_metamorphosis_3_a2b1"
-   ]
-  },
-  "alone": {
-   "w": "alone",
-   "pos": "adjective / adverb",
-   "def": "= without other people (it can be good or bad). lonely = sad because you are alone and nobody is with you. You can be alone and happy — but lonely is always sad.",
-   "ex": "You are alone when nobody is with you — no friend, no family. Just you.",
-   "lessons": [
-    "techniques_metamorphosis_3_a2b1",
-    "techniques_miss_brill_a2b1",
-    "techniques_the_bet_a2b1",
-    "techniques_the_signal_man_a2b1",
-    "techniques_the_story_of_an_hour_a2b1",
-    "techniques_to_build_a_fire_a2b1",
-    "world_la_family_a2",
-    "behind_the_screen_gravity_a2b1",
-    "epicurean_28_gassendist_circle",
-    "a1_who_do_you_do_it_with_interactive"
    ]
   },
   "fare": {
@@ -97649,17 +99290,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_rip_van_winkle"
-   ]
-  },
-  "mountain": {
-   "w": "mountain",
-   "pos": "",
-   "def": "a very high hill. The Catskill Mountains are real mountains in America.",
-   "ex": "",
-   "lessons": [
-    "techniques_rip_van_winkle_a2b1",
-    "short_history_machu_picchu_a2b1",
-    "grammar_a1_11_comparatives_superlatives"
    ]
   },
   "village": {
@@ -103762,17 +105392,6 @@ window.WORDBANK={
     "bc_population_change_c1"
    ]
   },
-  "weather": {
-   "w": "weather",
-   "pos": "",
-   "def": "(weather forecast, weather conditions; feel under the weather = feel slightly ill)",
-   "ex": "",
-   "lessons": [
-    "tib_pestle_b2",
-    "explore_a2_garden_plans",
-    "a1p_36_weather"
-   ]
-  },
   "think tank": {
    "w": "think tank",
    "pos": "",
@@ -104337,15 +105956,6 @@ window.WORDBANK={
    "w": "relapse",
    "pos": "v",
    "def": "to go back to a bad habit or illness after an improvement. Also a noun: a relapse.",
-   "ex": "",
-   "lessons": [
-    "topic_habits_b2"
-   ]
-  },
-  "stick to": {
-   "w": "stick to",
-   "pos": "phr v",
-   "def": "to stick to a plan / a diet / a budget / your resolution.",
    "ex": "",
    "lessons": [
     "topic_habits_b2"
@@ -105793,25 +107403,6 @@ window.WORDBANK={
     "short_history_the_bermuda_triangle_a2b1"
    ]
   },
-  "language": {
-   "w": "language",
-   "pos": "n",
-   "def": "the words people speak in a country",
-   "ex": "People speak many languages in this region.",
-   "lessons": [
-    "world_ea_background_a2",
-    "world_eu_background_a2",
-    "world_eu_swiss_a2",
-    "world_mena_background_a2",
-    "world_na_english_a2",
-    "world_oce_background_a2",
-    "world_oce_maori_a2",
-    "world_sa_background_a2",
-    "world_sa_bollywood_a2",
-    "world_ssa_background_a2",
-    "sf_a1_17_the_new_colleague"
-   ]
-  },
   "writing": {
    "w": "writing",
    "pos": "n",
@@ -106283,17 +107874,6 @@ window.WORDBANK={
     "ct_b1_22_hedging_language"
    ]
   },
-  "cash": {
-   "w": "cash",
-   "pos": "n",
-   "def": "coins and notes",
-   "ex": "Many shops in Japan take cash.",
-   "lessons": [
-    "world_ea_technology_a2",
-    "gr_warmup_a2_hot_takes_money",
-    "talk_cash_or_card_a2b1"
-   ]
-  },
   "fast": {
    "w": "fast",
    "pos": "adj",
@@ -106512,17 +108092,6 @@ window.WORDBANK={
     "world_na_canadians",
     "bc_broadening_horizons_advanced_c1",
     "discuss_b2c1_endings_and_after"
-   ]
-  },
-  "online": {
-   "w": "online",
-   "pos": "adj",
-   "def": "on the internet",
-   "ex": "You can vote online in Estonia.",
-   "lessons": [
-    "world_eu_east_a2",
-    "talk_video_games_a2b1",
-    "talk_social_media_children_a2b1"
    ]
   },
   "modern": {
@@ -106895,16 +108464,6 @@ window.WORDBANK={
    "lessons": [
     "world_la_dead",
     "ib_lesson_techniques_open_window"
-   ]
-  },
-  "extended family": {
-   "w": "extended family",
-   "pos": "n",
-   "def": "relatives beyond parents and children.",
-   "ex": "The extended family meets on Sundays.",
-   "lessons": [
-    "world_la_family",
-    "qf_falsefriend_italian_parenti"
    ]
   },
   "godparent": {
@@ -107536,17 +109095,6 @@ window.WORDBANK={
     "rs_y11_aut1_25_04"
    ]
   },
-  "meal": {
-   "w": "meal",
-   "pos": "n",
-   "def": "food that you eat at one time",
-   "ex": "A big meal comes after sunset.",
-   "lessons": [
-    "world_mena_ramadan_a2",
-    "anansi_and_turtle",
-    "a1_food_eating_out_interactive"
-   ]
-  },
   "souk": {
    "w": "souk",
    "pos": "n",
@@ -107848,15 +109396,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a market where farmers sell directly.",
    "ex": "",
-   "lessons": [
-    "world_na_food"
-   ]
-  },
-  "comfort food": {
-   "w": "comfort food",
-   "pos": "n",
-   "def": "food that makes you feel good.",
-   "ex": "Mac and cheese is classic comfort food.",
    "lessons": [
     "world_na_food"
    ]
@@ -111470,21 +113009,6 @@ window.WORDBANK={
     "grammar_b1_comparative_language"
    ]
   },
-  "noisy": {
-   "w": "noisy",
-   "pos": "adj",
-   "def": "making a lot of loud sound",
-   "ex": "Our street is very noisy at the weekend.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_cities",
-    "rp_24_a_noisy_neighbour",
-    "b1_05_emotions_and_feelings",
-    "su_a2_32_places_i_have_visited",
-    "qf_grammar_wish_would",
-    "talk_city_or_countryside_a2b1",
-    "grammar_a1_08_adjectives_adverbs_comparatives"
-   ]
-  },
   "tiring": {
    "w": "tiring",
    "pos": "adj",
@@ -111517,28 +113041,6 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_clothes",
     "lesson-05-linking-story"
-   ]
-  },
-  "strict": {
-   "w": "strict",
-   "pos": "adj",
-   "def": "making people follow rules and behave well",
-   "ex": "My father was very strict about bedtime.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_family",
-    "su_a2_64_adapting_communication",
-    "behind_the_screen_whiplash_a2b1",
-    "rs_y9_sum2_18_03"
-   ]
-  },
-  "housework": {
-   "w": "housework",
-   "pos": "n",
-   "def": "jobs you do to keep a home clean and tidy",
-   "ex": "We share the housework at the weekend.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_family",
-    "qf_collocation_make_do"
    ]
   },
   "come first": {
@@ -111588,19 +113090,6 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_films"
    ]
   },
-  "healthy": {
-   "w": "healthy",
-   "pos": "adj",
-   "def": "good for your body and keeping you well",
-   "ex": "Fruit and vegetables are part of a healthy diet.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_food",
-    "daily_routines_a2",
-    "pet_food_speaking_a2",
-    "talk_junk_food_tax_a2b1",
-    "talk_cooking_at_home_a2b1"
-   ]
-  },
   "dessert": {
    "w": "dessert",
    "pos": "n",
@@ -111609,19 +113098,6 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_food",
     "sf_a1_10_dinner_with_the_customer"
-   ]
-  },
-  "childhood": {
-   "w": "childhood",
-   "pos": "n",
-   "def": "the time when you are a child",
-   "ex": "We have been friends since childhood.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_friends",
-    "su_a2_21_being_nostalgic",
-    "su_a2_55_memorable_events",
-    "lesson_01_past_simple_life_stories",
-    "qf_vocab_remember_remind_ext"
    ]
   },
   "impossible": {
@@ -111713,18 +113189,6 @@ window.WORDBANK={
    "ex": "I want to travel alone around Japan one day.",
    "lessons": [
     "gr_warmup_a2_hot_takes_holidays"
-   ]
-  },
-  "instrument": {
-   "w": "instrument",
-   "pos": "n",
-   "def": "an object like a piano or guitar used for making music",
-   "ex": "Do you play a musical instrument?",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_music",
-    "lesson_11_can_could_be_able_to",
-    "lesson_11_can_could_be_able_to_1",
-    "grammar_b1_02_past_tense_mastery"
    ]
   },
   "live music": {
@@ -111853,18 +113317,6 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_transport",
     "short_history_the_terracotta_army_a2b1"
-   ]
-  },
-  "season": {
-   "w": "season",
-   "pos": "n",
-   "def": "one of the four parts of the year, like summer",
-   "ex": "My favourite season of the year is autumn.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_weather",
-    "behind_the_screen_moneyball_a2b1",
-    "su_a2_89_holiday_planning",
-    "grammar_a1_11_comparatives_superlatives"
    ]
   },
   "annoying": {
@@ -118059,15 +119511,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_loneliness"
    ]
   },
-  "kindred spirit": {
-   "w": "kindred spirit",
-   "pos": "n",
-   "def": "someone who thinks and feels very much like you",
-   "ex": "I met a kindred spirit at the book club.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_loneliness"
-   ]
-  },
   "materialistic": {
    "w": "materialistic",
    "pos": "adj",
@@ -118276,15 +119719,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_relationships",
     "speaking_naturally_03_why_we_stay",
     "general_lesson_38_work_career_interactive"
-   ]
-  },
-  "hit it off": {
-   "w": "hit it off",
-   "pos": "phr",
-   "def": "to like each other straight away",
-   "ex": "We hit it off at the party and talked for hours.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_relationships"
    ]
   },
   "ghosting": {
@@ -118516,15 +119950,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "to get promoted step by step in a company",
    "ex": "He climbed the ladder from intern to director.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_work"
-   ]
-  },
-  "side hustle": {
-   "w": "side hustle",
-   "pos": "n",
-   "def": "extra paid work you do besides your main job",
-   "ex": "Her baking side hustle earns more than her office job.",
    "lessons": [
     "gr_warmup_b2_hot_takes_work"
    ]
@@ -118852,15 +120277,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "betrayed to protect yourself from blame",
    "ex": "The director threw his assistant under the bus.",
-   "lessons": [
-    "gr_warmup_c1_hot_takes_loyalty"
-   ]
-  },
-  "fair-weather friend": {
-   "w": "fair-weather friend",
-   "pos": "n",
-   "def": "a person who is loyal only when things go well",
-   "ex": "He turned out to be a fair-weather friend.",
    "lessons": [
     "gr_warmup_c1_hot_takes_loyalty"
    ]
@@ -119214,20 +120630,6 @@ window.WORDBANK={
    "lessons": [
     "rp_14_at_the_pharmacy_a2b1",
     "ielts_spelling_under_the_weather"
-   ]
-  },
-  "advice": {
-   "w": "advice",
-   "pos": "n",
-   "def": "an opinion about what someone should do",
-   "ex": "The doctor gave me good advice about sleep.",
-   "lessons": [
-    "rp_14_at_the_pharmacy_a2b1",
-    "b1_28_study_advice",
-    "b2_83_changing_jobs",
-    "a1p_25_review_expressing_ideas",
-    "a1p_48_giving_advice",
-    "qf_vocab_advice_advise"
    ]
   },
   "damp": {
@@ -120209,17 +121611,6 @@ window.WORDBANK={
     "rp_29_a_leaving_party"
    ]
   },
-  "keep in touch": {
-   "w": "keep in touch",
-   "pos": "phr",
-   "def": "to continue talking or writing to someone",
-   "ex": "Let's keep in touch after you move.",
-   "lessons": [
-    "rp_29_a_leaving_party_a2b1",
-    "b1_23_business_travel_socialising",
-    "talk_adult_friendships_a2b1"
-   ]
-  },
   "good luck": {
    "w": "good luck",
    "pos": "phr",
@@ -120340,15 +121731,6 @@ window.WORDBANK={
     "rp_30_first_day_at_work_a2b1",
     "memory_arts_p1_07",
     "lesson-02-vivid-imagery"
-   ]
-  },
-  "useful": {
-   "w": "useful",
-   "pos": "adj",
-   "def": "helping you to do something",
-   "ex": "This list of names is very useful.",
-   "lessons": [
-    "rp_30_first_day_at_work_a2b1"
    ]
   },
   "expect": {
@@ -123430,30 +124812,11 @@ window.WORDBANK={
     "Jane_Performance_STUDENT"
    ]
   },
-  "pick something up": {
-   "w": "pick something up",
-   "pos": "phr v",
-   "def": "to learn something informally without studying it",
-   "ex": "I picked up some cooking skills from watching my grandmother.",
-   "lessons": [
-    "Learning Experiences"
-   ]
-  },
   "get the hang of": {
    "w": "get the hang of",
    "pos": "phr",
    "def": "to start to understand how to do something",
    "ex": "It took me a week to get the hang of the new phone.",
-   "lessons": [
-    "Learning Experiences",
-    "learning_review_sheet"
-   ]
-  },
-  "trial and error": {
-   "w": "trial and error",
-   "pos": "n",
-   "def": "a way of learning by trying different methods until one works",
-   "ex": "We fixed the old radio through trial and error.",
    "lessons": [
     "Learning Experiences",
     "learning_review_sheet"
@@ -124906,19 +126269,6 @@ window.WORDBANK={
     "b1_12_life_coaching"
    ]
   },
-  "recycle": {
-   "w": "recycle",
-   "pos": "v",
-   "def": "to treat used things so that they can be used again",
-   "ex": "We recycle all our paper and plastic at work.",
-   "lessons": [
-    "b1_13_the_green_workplace",
-    "bc_appliance_of_science_c1",
-    "talk_climate_action_a2b1",
-    "grammar_b2_18_quantifiers_linking_conventions",
-    "talk_plastic_a2b1"
-   ]
-  },
   "lighting": {
    "w": "lighting",
    "pos": "n",
@@ -124969,19 +126319,6 @@ window.WORDBANK={
     "discuss_b2c1_dealing_with_uncertainty",
     "a1p_20_review_unit2_complete",
     "lesson-20-learning-review"
-   ]
-  },
-  "used to": {
-   "w": "used to",
-   "pos": "phr",
-   "def": "describing a past habit or state that is no longer true",
-   "ex": "I used to walk to school every morning.",
-   "lessons": [
-    "b1_14_the_art_of_conversation",
-    "su_a2_21_being_nostalgic",
-    "su_a2_55_memorable_events",
-    "the-people-we-used-to-be",
-    "a1p_46_used_to"
    ]
   },
   "maintain": {
@@ -125826,15 +127163,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "something that went totally wrong",
    "ex": "The first launch was a complete disaster, but we learned a lot.",
-   "lessons": [
-    "speaking_naturally_advanced_success_failure"
-   ]
-  },
-  "learn the hard way": {
-   "w": "learn the hard way",
-   "pos": "phr",
-   "def": "to understand something through a bad experience",
-   "ex": "I learned the hard way that cheap shoes do not last.",
    "lessons": [
     "speaking_naturally_advanced_success_failure"
    ]
@@ -127495,19 +128823,6 @@ window.WORDBANK={
     "su_a2_27_creating_a_story"
    ]
   },
-  "delicious": {
-   "w": "delicious",
-   "pos": "adj",
-   "def": "having a very good taste",
-   "ex": "The soup at the market was delicious.",
-   "lessons": [
-    "su_a2_28_a_good_holiday",
-    "pet_food_speaking_a2",
-    "sf_a1_10_dinner_with_the_customer",
-    "skills_b1_weekends_holidays_and_plans",
-    "a1p_19_describing_things"
-   ]
-  },
   "stay": {
    "w": "stay",
    "pos": "v",
@@ -127628,15 +128943,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "not given enough money for the work you do",
    "ex": "Many nurses feel underpaid for their hard work.",
-   "lessons": [
-    "su_a2_33_mistakes_and_misadventures"
-   ]
-  },
-  "pay back": {
-   "w": "pay back",
-   "pos": "phr v",
-   "def": "to return money that you borrowed",
-   "ex": "I'll pay you back next week, I promise.",
    "lessons": [
     "su_a2_33_mistakes_and_misadventures"
    ]
@@ -128324,27 +129630,6 @@ window.WORDBANK={
     "b2_33_business_and_tourism"
    ]
   },
-  "on my own": {
-   "w": "on my own",
-   "pos": "phr",
-   "def": "alone, without anyone else with me",
-   "ex": "I went to school on my own from the age of ten.",
-   "lessons": [
-    "su_a2_55_memorable_events"
-   ]
-  },
-  "teenager": {
-   "w": "teenager",
-   "pos": "n",
-   "def": "a young person aged between thirteen and nineteen",
-   "ex": "As a teenager, I spent hours playing guitar.",
-   "lessons": [
-    "su_a2_55_memorable_events",
-    "short_history_tutankhamun_a2b1",
-    "lesson_04_used_to_would",
-    "talk_voting_at_16_a2b1"
-   ]
-  },
   "dolls": {
    "w": "dolls",
    "pos": "n",
@@ -128846,15 +130131,6 @@ window.WORDBANK={
     "sp_prep_b2_59"
    ]
   },
-  "endangered species": {
-   "w": "endangered species",
-   "pos": "n",
-   "def": "a type of animal or plant that may soon disappear completely",
-   "ex": "The tiger is an endangered species in many countries.",
-   "lessons": [
-    "b1_32_environmental_reading"
-   ]
-  },
   "landfill": {
    "w": "landfill",
    "pos": "n",
@@ -129185,19 +130461,6 @@ window.WORDBANK={
     "b1_51_music_and_identity"
    ]
   },
-  "remind": {
-   "w": "remind",
-   "pos": "v",
-   "def": "to make someone remember something or someone",
-   "ex": "This song reminds me of my first summer job.",
-   "lessons": [
-    "b1_51_music_and_identity",
-    "qf_vocab_remember_remind_ext",
-    "sp_a2_02_describing_photos",
-    "b2_63_thanks_for_the_memory",
-    "qf_collocation_remember_remind"
-   ]
-  },
   "chance meeting": {
    "w": "chance meeting",
    "pos": "n",
@@ -129438,18 +130701,6 @@ window.WORDBANK={
     "b2_02_explaining_emotions",
     "c1_the_ulysses_contract_for_hr",
     "bc_green_news_c1"
-   ]
-  },
-  "stressed": {
-   "w": "stressed",
-   "pos": "adj",
-   "def": "too worried and tired to relax",
-   "ex": "She has been very stressed since starting the new job.",
-   "lessons": [
-    "b2_02_explaining_emotions",
-    "talk_homework_a2b1",
-    "Effective-Pronunciation-Lesson",
-    "talk_four_day_week_a2b1"
    ]
   },
   "weird": {
@@ -134959,15 +136210,6 @@ window.WORDBANK={
     "parts_of_speech_complete_interactive"
    ]
   },
-  "it depends": {
-   "w": "it depends",
-   "pos": "phr",
-   "def": "used to say the answer changes with the situation",
-   "ex": "Will I go out tonight? It depends on the weather.",
-   "lessons": [
-    "ct_b1_27_acknowledging_views"
-   ]
-  },
   "evaluation": {
    "w": "evaluation",
    "pos": "n",
@@ -135845,17 +137087,6 @@ window.WORDBANK={
     "explore_a2_gardening"
    ]
   },
-  "boring": {
-   "w": "boring",
-   "pos": "adj",
-   "def": "not interesting and making you feel tired",
-   "ex": "Some people think watching golf on television is boring.",
-   "lessons": [
-    "explore_a2_gardening",
-    "a1p_19_describing_things",
-    "grammar_a1_11_comparatives_superlatives"
-   ]
-  },
   "magic": {
    "w": "magic",
    "pos": "n",
@@ -135866,19 +137097,6 @@ window.WORDBANK={
     "short_history_king_arthur_a2b1"
    ]
   },
-  "prefer": {
-   "w": "prefer",
-   "pos": "v",
-   "def": "to like one thing more than another thing",
-   "ex": "I prefer tea to coffee in the morning.",
-   "lessons": [
-    "explore_a2_harry_potter",
-    "a1p_23_giving_opinions",
-    "a1_who_do_you_do_it_with_interactive",
-    "cambridge_cae_introduction",
-    "sp_prep_a2_14"
-   ]
-  },
   "adult": {
    "w": "adult",
    "pos": "n",
@@ -135887,15 +137105,6 @@ window.WORDBANK={
    "lessons": [
     "explore_a2_harry_potter",
     "talk_voting_at_16_a2b1"
-   ]
-  },
-  "look like": {
-   "w": "look like",
-   "pos": "phr v",
-   "def": "to have the same appearance as someone or something",
-   "ex": "You look like your father when you smile.",
-   "lessons": [
-    "explore_a2_harry_potter"
    ]
   },
   "day off": {
@@ -137860,15 +139069,6 @@ window.WORDBANK={
     "lf_33_the_washing_up"
    ]
   },
-  "bring up": {
-   "w": "bring up",
-   "pos": "phr v",
-   "def": "to start talking about a subject",
-   "ex": "I did not want to bring up money at dinner.",
-   "lessons": [
-    "lf_33_the_washing_up"
-   ]
-  },
   "housemate": {
    "w": "housemate",
    "pos": "n",
@@ -138248,16 +139448,6 @@ window.WORDBANK={
    "ex": "You are tired, so fair enough, we can go home.",
    "lessons": [
     "ml_13_the_apology"
-   ]
-  },
-  "sleep on it": {
-   "w": "sleep on it",
-   "pos": "phr",
-   "def": "to wait until the next day before deciding",
-   "ex": "Do not sign today, just sleep on it.",
-   "lessons": [
-    "ml_15_the_big_favour",
-    "bc_creative_decision_making_b2c1"
    ]
   },
   "ask": {
@@ -147272,15 +148462,6 @@ window.WORDBANK={
     "sp_prep_a2_17"
    ]
   },
-  "eat out": {
-   "w": "eat out",
-   "pos": "phr v",
-   "def": "to have a meal in a restaurant rather than at home",
-   "ex": "We usually eat out at the end of the week.",
-   "lessons": [
-    "b2_13_organising_a_dinner"
-   ]
-  },
   "parkour": {
    "w": "parkour",
    "pos": "n",
@@ -149527,15 +150708,6 @@ window.WORDBANK={
     "bc_ethics_of_ai_c1"
    ]
   },
-  "click": {
-   "w": "click",
-   "pos": "v",
-   "def": "to suddenly become clear or understood",
-   "ex": "After the example, the idea finally clicked for me.",
-   "lessons": [
-    "bc_explain_intuitively_c1"
-   ]
-  },
   "nod along": {
    "w": "nod along",
    "pos": "phr v",
@@ -151623,15 +152795,6 @@ window.WORDBANK={
     "qf_vocab_possibility_opportunity"
    ]
   },
-  "subject": {
-   "w": "subject",
-   "pos": "n",
-   "def": "the person or thing that does the action in a sentence",
-   "ex": "In my sister sings, the subject is my sister.",
-   "lessons": [
-    "a1p_34_questions"
-   ]
-  },
   "conversation": {
    "w": "conversation",
    "pos": "n",
@@ -151734,16 +152897,6 @@ window.WORDBANK={
    "ex": "Have you seen the recent photos of the baby?",
    "lessons": [
     "a1p_43_present_perfect_vs_past"
-   ]
-  },
-  "join": {
-   "w": "join",
-   "pos": "v",
-   "def": "to come and do something with other people",
-   "ex": "Would you like to join us for coffee?",
-   "lessons": [
-    "a1p_44_making_invitations",
-    "rp_18_joining_a_gym_a2b1"
    ]
   },
   "keep alive": {
@@ -152060,15 +153213,6 @@ window.WORDBANK={
     "aviation_eapt_11"
    ]
   },
-  "difficult": {
-   "w": "difficult",
-   "pos": "adj",
-   "def": "not easy and needing a lot of effort",
-   "ex": "The last question was very difficult.",
-   "lessons": [
-    "a1_adjectives_describing_things_interactive"
-   ]
-  },
   "disgusting": {
    "w": "disgusting",
    "pos": "adj",
@@ -152119,15 +153263,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "becoming ill when you eat or touch a certain thing",
    "ex": "I am allergic to nuts, so I cannot eat this cake.",
-   "lessons": [
-    "a1_food_eating_out_interactive"
-   ]
-  },
-  "taste": {
-   "w": "taste",
-   "pos": "v",
-   "def": "to have a certain flavour in your mouth",
-   "ex": "This sauce tastes a little sweet.",
    "lessons": [
     "a1_food_eating_out_interactive"
    ]
@@ -152341,18 +153476,6 @@ window.WORDBANK={
    "lessons": [
     "a1_there_is_there_are_interactive",
     "ielts_grammar_lesson"
-   ]
-  },
-  "relax": {
-   "w": "relax",
-   "pos": "v",
-   "def": "to rest and feel calm after work or activity",
-   "ex": "I like to relax with a book after dinner.",
-   "lessons": [
-    "a1_when_do_you_do_it_part2_interactive",
-    "ielts_speaking_part1",
-    "talk_books_and_screens_a2b1",
-    "talk_video_games_a2b1"
    ]
   },
   "period": {
@@ -153719,15 +154842,6 @@ window.WORDBANK={
     "curious_conversations_01_true_crime"
    ]
   },
-  "binge-watch": {
-   "w": "binge-watch",
-   "pos": "v",
-   "def": "to watch many episodes of a show one after another",
-   "ex": "We binge-watched the whole series in one weekend.",
-   "lessons": [
-    "curious_conversations_01_true_crime"
-   ]
-  },
   "dabble in": {
    "w": "dabble in",
    "pos": "phr v",
@@ -153792,15 +154906,6 @@ window.WORDBANK={
    "ex": "I am grateful for all your help this year.",
    "lessons": [
     "curious_conversations_04_best_advice"
-   ]
-  },
-  "acquired taste": {
-   "w": "acquired taste",
-   "pos": "phr",
-   "def": "something you only start to like after trying it many times",
-   "ex": "Strong blue cheese is an acquired taste.",
-   "lessons": [
-    "curious_conversations_05_food_crimes"
    ]
   },
   "sacrilege": {
@@ -156196,15 +157301,6 @@ window.WORDBANK={
    "lessons": [
     "ielts_spelling_results_day",
     "sp_prep_a2_11"
-   ]
-  },
-  "under the weather": {
-   "w": "under the weather",
-   "pos": "phr",
-   "def": "feeling slightly ill or not completely well",
-   "ex": "I'm feeling a bit under the weather today.",
-   "lessons": [
-    "ielts_spelling_under_the_weather"
    ]
   },
   "variation": {
@@ -164993,15 +166089,6 @@ window.WORDBANK={
     "talk_fast_fashion_b2c1"
    ]
   },
-  "impulse buy": {
-   "w": "impulse buy",
-   "pos": "n",
-   "def": "something you buy suddenly, without planning or thinking",
-   "ex": "That bright yellow coat was an impulse buy.",
-   "lessons": [
-    "talk_fast_fashion_b2c1"
-   ]
-  },
   "staff shortage": {
    "w": "staff shortage",
    "pos": "n",
@@ -165190,15 +166277,6 @@ window.WORDBANK={
    "ex": "Smoking bans improved public health.",
    "lessons": [
     "talk_junk_food_tax_b2c1"
-   ]
-  },
-  "pet": {
-   "w": "pet",
-   "pos": "n",
-   "def": "an animal that lives with people in their home",
-   "ex": "Our pet cat sleeps all day.",
-   "lessons": [
-    "talk_pets_a2b1"
    ]
   },
   "animal welfare": {
