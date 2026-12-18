@@ -6728,6 +6728,23 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "poem_charge_of_the_light_brigade",
+   "title": "The Charge of the Light Brigade by Tennyson",
+   "level": "",
+   "words": [
+    "blunder",
+    "dismayed",
+    "charge",
+    "volley",
+    "sabre",
+    "reel",
+    "shatter",
+    "glory",
+    "noble",
+    "reason why"
+   ]
+  },
+  {
    "id": "pol_01_power",
    "title": "Where Does Power Sit?",
    "level": "",
@@ -80423,11 +80440,12 @@ window.WORDBANK={
   },
   "charge": {
    "w": "charge",
-   "pos": "n",
+   "pos": "noun",
    "def": "a fast attack.",
-   "ex": "",
+   "ex": "The charge lasted only twenty minutes.",
    "lessons": [
     "odyssey_richard_iii",
+    "poem_charge_of_the_light_brigade",
     "su_a2_33_mistakes_and_misadventures",
     "sb_03_handling_a_complaint_a2b1",
     "discuss_b2c1_animal_trials"
@@ -82246,6 +82264,94 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "piranesi_bc_other"
+   ]
+  },
+  "blunder": {
+   "w": "blunder",
+   "pos": "noun / verb",
+   "def": "a big, careless mistake, often by someone in charge",
+   "ex": "Every blunder he made was mistaken for genius.\" / \"She blundered into the wrong meeting.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade",
+    "techniques_luck",
+    "techniques_the_ransom_of_red_chief"
+   ]
+  },
+  "dismayed": {
+   "w": "dismayed",
+   "pos": "adjective",
+   "def": "shocked, worried and disappointed",
+   "ex": "She was dismayed to see how much the price had gone up.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade"
+   ]
+  },
+  "volley": {
+   "w": "volley",
+   "pos": "noun",
+   "def": "many shots fired at the same moment",
+   "ex": "A volley of shots rang out across the valley.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade"
+   ]
+  },
+  "sabre": {
+   "w": "sabre",
+   "pos": "noun",
+   "def": "a long, curved sword used by soldiers on horses",
+   "ex": "Each rider carried a sabre.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade"
+   ]
+  },
+  "reel": {
+   "w": "reel",
+   "pos": "verb",
+   "def": "to move back unsteadily, as if about to fall",
+   "ex": "He reeled back when the news hit him.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade"
+   ]
+  },
+  "shatter": {
+   "w": "shatter",
+   "pos": "verb",
+   "def": "to break suddenly into many small pieces",
+   "ex": "The glass shattered on the floor.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade",
+    "techniques_the_emperors_new_clothes"
+   ]
+  },
+  "glory": {
+   "w": "glory",
+   "pos": "noun",
+   "def": "great fame and praise for doing something brave",
+   "ex": "He didn't fight for money or land; he fought for glory — for a name that would be sung about long after he was gone.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade",
+    "short_history_the_trojan_war",
+    "short_history_the_trojan_war_a2b1"
+   ]
+  },
+  "noble": {
+   "w": "noble",
+   "pos": "adjective",
+   "def": "brave, good and deserving respect",
+   "ex": "It was a noble thing to do.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade",
+    "chatterbox_3_hot_seat",
+    "short_history_the_french_revolution_a2b1"
+   ]
+  },
+  "reason why": {
+   "w": "reason why",
+   "pos": "phrase",
+   "def": "to ask or think about the cause of something",
+   "ex": "Good teams let people ask the reason why.",
+   "lessons": [
+    "poem_charge_of_the_light_brigade"
    ]
   },
   "legislature": {
@@ -92492,16 +92598,6 @@ window.WORDBANK={
     "techniques_the_brazilian_cat"
    ]
   },
-  "glory": {
-   "w": "glory",
-   "pos": "n",
-   "def": "great honour and lasting fame won through brave or remarkable deeds.",
-   "ex": "He didn't fight for money or land; he fought for glory — for a name that would be sung about long after he was gone.",
-   "lessons": [
-    "short_history_the_trojan_war",
-    "short_history_the_trojan_war_a2b1"
-   ]
-  },
   "champion": {
    "w": "champion",
    "pos": "n",
@@ -98473,16 +98569,6 @@ window.WORDBANK={
     "techniques_kong_yiji_a2b1"
    ]
   },
-  "blunder": {
-   "w": "blunder",
-   "pos": "noun / verb",
-   "def": "A serious, careless or stupid mistake.",
-   "ex": "Every blunder he made was mistaken for genius.\" / \"She blundered into the wrong meeting.",
-   "lessons": [
-    "techniques_luck",
-    "techniques_the_ransom_of_red_chief"
-   ]
-  },
   "eminent": {
    "w": "eminent",
    "pos": "adjective (formal)",
@@ -100136,15 +100222,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_the_emperors_new_clothes",
     "short_history_emperor_nero_a2b1"
-   ]
-  },
-  "shatter": {
-   "w": "shatter",
-   "pos": "v",
-   "def": "to break something suddenly and completely; here, to destroy an illusion in an instant.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_emperors_new_clothes"
    ]
   },
   "impassive": {
@@ -135765,16 +135842,6 @@ window.WORDBANK={
    "ex": "The weather was gloriously sunny all week.",
    "lessons": [
     "chatterbox_3_hot_seat"
-   ]
-  },
-  "noble": {
-   "w": "noble",
-   "pos": "adj",
-   "def": "having fine moral qualities that people admire",
-   "ex": "Helping the homeless is a noble cause.",
-   "lessons": [
-    "chatterbox_3_hot_seat",
-    "short_history_the_french_revolution_a2b1"
    ]
   },
   "unnecessary": {
