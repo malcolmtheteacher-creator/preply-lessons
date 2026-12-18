@@ -3824,7 +3824,7 @@ window.WORDBANK={
     "adaptive",
     "subscore",
     "average",
-    "round up",
+    "round to the nearest",
     "fake",
     "prompt",
     "punctuation",
@@ -6981,7 +6981,7 @@ window.WORDBANK={
   },
   {
    "id": "pron_c1_00_rp_guide",
-   "title": "RP: A Guide to Posh British English",
+   "title": "RP: A Guide to the British Accent",
    "level": "",
    "words": [
     "accent",
@@ -10800,6 +10800,23 @@ window.WORDBANK={
     "zone out",
     "lucky break",
     "against the odds"
+   ]
+  },
+  {
+   "id": "talk_looking_back_on_the_year_a2b1",
+   "title": "Looking Back on the Year",
+   "level": "A2/B1",
+   "words": [
+    "hardest",
+    "give up",
+    "try again",
+    "meet halfway",
+    "agree to disagree",
+    "tired out",
+    "take a break",
+    "secret santa",
+    "speech",
+    "fresh start"
    ]
   },
   {
@@ -54256,12 +54273,13 @@ window.WORDBANK={
   },
   "speech": {
    "w": "speech",
-   "pos": "n",
+   "pos": "noun",
    "def": "when you stand and talk to people",
-   "ex": "",
+   "ex": "The manager made a short speech.",
    "lessons": [
     "a1s_50_home",
-    "odyssey_henry_v"
+    "odyssey_henry_v",
+    "talk_looking_back_on_the_year_a2b1"
    ]
   },
   "friend": {
@@ -57268,7 +57286,7 @@ window.WORDBANK={
   },
   "give up": {
    "w": "give up",
-   "pos": "phr v",
+   "pos": "phrasal verb",
    "def": "To stop trying.",
    "ex": "Most people would have given up, but she carried on.",
    "lessons": [
@@ -57276,6 +57294,7 @@ window.WORDBANK={
     "bc_breaking_the_barrier_b2",
     "bc_marie_curie_b1b2",
     "bc_sisu_b2",
+    "talk_looking_back_on_the_year_a2b1",
     "stoicism_lesson_1_dichotomy_of_control",
     "su_a2_02_lifestyle_changes",
     "lf_01_the_car_keys",
@@ -69784,11 +69803,11 @@ window.WORDBANK={
     "ielts_lesson_2_marking_criteria"
    ]
   },
-  "round up": {
-   "w": "round up",
-   "pos": "phrasal verb",
-   "def": "change a number to the next higher, simpler number",
-   "ex": "An average of 117.5 is rounded up to 120.",
+  "round to the nearest": {
+   "w": "round to the nearest",
+   "pos": "phrase",
+   "def": "choose the closest number at the given interval",
+   "ex": "Round 121.25 to the nearest multiple of 5: 120.",
    "lessons": [
     "duolingo_det_practice"
    ]
@@ -81731,11 +81750,12 @@ window.WORDBANK={
   },
   "agree to disagree": {
    "w": "agree to disagree",
-   "pos": "",
+   "pos": "phrase",
    "def": "We could not settle it, so we agreed to disagree.",
-   "ex": "",
+   "ex": "We can agree to disagree about football.",
    "lessons": [
     "piranesi_bc_meaning",
+    "talk_looking_back_on_the_year_a2b1",
     "bestiary_discourse_navigate"
    ]
   },
@@ -93788,9 +93808,10 @@ window.WORDBANK={
    "w": "fresh start",
    "pos": "noun",
    "def": "a chance to begin again in a new way",
-   "ex": "January feels like a fresh start.",
+   "ex": "A new year feels like a fresh start.",
    "lessons": [
     "talk_end_of_year_a2b1",
+    "talk_looking_back_on_the_year_a2b1",
     "ielts_spelling_a_fresh_start"
    ]
   },
@@ -93957,6 +93978,61 @@ window.WORDBANK={
    "ex": "Against the odds, the small team won the contract.",
    "lessons": [
     "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "hardest": {
+   "w": "hardest",
+   "pos": "adjective",
+   "def": "the most difficult",
+   "ex": "The hardest part was the first month.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1"
+   ]
+  },
+  "try again": {
+   "w": "try again",
+   "pos": "phrase",
+   "def": "to do something one more time after it did not work",
+   "ex": "I failed the test, so I will try again in March.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1"
+   ]
+  },
+  "meet halfway": {
+   "w": "meet halfway",
+   "pos": "phrase",
+   "def": "each person gives a little, so you agree in the middle",
+   "ex": "I wanted Italian food and he wanted pizza, so we met halfway.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1"
+   ]
+  },
+  "tired out": {
+   "w": "tired out",
+   "pos": "",
+   "def": "(adjective phrase) — completely without energy",
+   "ex": "After the long project I was tired out.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1"
+   ]
+  },
+  "take a break": {
+   "w": "take a break",
+   "pos": "phrase",
+   "def": "to stop for a short time and rest",
+   "ex": "Let's take a break and have some tea.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1",
+    "talk_working_life_a2b1"
+   ]
+  },
+  "secret santa": {
+   "w": "secret santa",
+   "pos": "noun",
+   "def": "a game where each person gives a small present to one person, and nobody knows who is giving",
+   "ex": "We do Secret Santa at the office.",
+   "lessons": [
+    "talk_looking_back_on_the_year_a2b1"
    ]
   },
   "mixed bag": {
@@ -94144,15 +94220,6 @@ window.WORDBANK={
    "pos": "phrasal verb",
    "def": "to have a friendly relationship with someone",
    "ex": "I get on well with my boss.",
-   "lessons": [
-    "talk_working_life_a2b1"
-   ]
-  },
-  "take a break": {
-   "w": "take a break",
-   "pos": "phrase",
-   "def": "to stop working for a short time to rest",
-   "ex": "Let's take a break for ten minutes.",
    "lessons": [
     "talk_working_life_a2b1"
    ]
