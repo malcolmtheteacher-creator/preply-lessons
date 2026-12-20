@@ -8048,6 +8048,509 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "rs_y10_sum2_24_01",
+   "title": "Akhirah: What Muslims Believe Happens After Death",
+   "level": "",
+   "words": [
+    "akhirah",
+    "soul",
+    "barzakh",
+    "resurrection",
+    "accountable",
+    "jannah",
+    "jahannam",
+    "intercession"
+   ]
+  },
+  {
+   "id": "rs_y10_sum2_24_02",
+   "title": "Risalah: Prophets in Islam, from Adam and Ibrahim to Muhammad",
+   "level": "",
+   "words": [
+    "risalah",
+    "prophet",
+    "messenger",
+    "khalifah",
+    "ka'bah",
+    "seal of the prophets",
+    "sunnah",
+    "hadith",
+    "hijrah"
+   ]
+  },
+  {
+   "id": "rs_y10_sum2_24_03",
+   "title": "The Qur'an and the Other Holy Books in Islam",
+   "level": "",
+   "words": [
+    "qur'an",
+    "revelation",
+    "surah",
+    "authority",
+    "hafiz",
+    "tawrat",
+    "zabur",
+    "injil",
+    "sahifah",
+    "people of the book"
+   ]
+  },
+  {
+   "id": "rs_y10_sum2_24_04",
+   "title": "The Imamate: Leadership in Shi'a Islam and the Twelve Imams",
+   "level": "",
+   "words": [
+    "imamate",
+    "imam",
+    "caliph",
+    "ahl al-bayt",
+    "infallible",
+    "twelvers",
+    "occultation",
+    "mahdi",
+    "ashura"
+   ]
+  },
+  {
+   "id": "rs_y10_sum2_24_05",
+   "title": "How Beliefs Shape Muslim Life: From Belief to Action",
+   "level": "",
+   "words": [
+    "worship",
+    "khalifah",
+    "sunnah",
+    "zakah",
+    "sadaqah",
+    "bismillah",
+    "halal",
+    "arba'een"
+   ]
+  },
+  {
+   "id": "rs_y10_sum2_24_06",
+   "title": "Life After Death, Prophets, Holy Books and Imams in Islam: Review",
+   "level": "",
+   "words": [
+    "akhirah",
+    "barzakh",
+    "resurrection",
+    "jannah",
+    "risalah",
+    "khalifah",
+    "seal of the prophets",
+    "sunnah",
+    "authority",
+    "imamate",
+    "caliph",
+    "mahdi"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_01",
+   "title": "The Five Pillars of Islam and the Shi'a Ten Obligatory Acts",
+   "level": "",
+   "words": [
+    "five pillars",
+    "shahadah",
+    "salah",
+    "zakah",
+    "sawm",
+    "hajj",
+    "ten obligatory acts",
+    "khums",
+    "obligatory",
+    "ibadah",
+    "ummah"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_02",
+   "title": "The Shahadah: The Muslim Declaration of Faith",
+   "level": "",
+   "words": [
+    "shahadah",
+    "witness",
+    "sincere",
+    "convert",
+    "messenger",
+    "risalah",
+    "seal of the prophets",
+    "adhan",
+    "shirk"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_03",
+   "title": "Salah: How and Why Muslims Pray Five Times a Day",
+   "level": "",
+   "words": [
+    "salah",
+    "rak'ah",
+    "wudu",
+    "niyyah",
+    "qiblah",
+    "mihrab",
+    "imam",
+    "jummah",
+    "khutbah",
+    "du'a",
+    "humility"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_04",
+   "title": "Sawm: Fasting in Ramadan and the Night of Power",
+   "level": "",
+   "words": [
+    "sawm",
+    "ramadan",
+    "suhur",
+    "iftar",
+    "exempt",
+    "fidyah",
+    "laylat al-qadr",
+    "taqwa",
+    "self-discipline",
+    "lunar calendar"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_05",
+   "title": "Zakah and Khums: Giving in Islam",
+   "level": "",
+   "words": [
+    "zakah",
+    "nisab",
+    "purify",
+    "khums",
+    "surplus",
+    "sadaqah",
+    "needy",
+    "charity",
+    "voluntary"
+   ]
+  },
+  {
+   "id": "rs_y11_aut1_25_06",
+   "title": "The Five Pillars, Salah, Sawm and Zakah: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "five pillars",
+    "ten obligatory acts",
+    "shahadah",
+    "salah",
+    "wudu",
+    "qiblah",
+    "jummah",
+    "sawm",
+    "laylat al-qadr",
+    "zakah",
+    "nisab",
+    "khums"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_01",
+   "title": "Hajj: Why Muslims Go on Pilgrimage to Makkah",
+   "level": "",
+   "words": [
+    "hajj",
+    "pilgrimage",
+    "makkah",
+    "ka'bah",
+    "ummah",
+    "umrah",
+    "dhul hijjah",
+    "zamzam",
+    "equality"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_02",
+   "title": "The Rituals of Hajj: Ihram, Tawaf, Arafat and Mina",
+   "level": "",
+   "words": [
+    "ihram",
+    "tawaf",
+    "sa'y",
+    "arafat",
+    "wuquf",
+    "muzdalifah",
+    "mina",
+    "jamarat",
+    "shaytan",
+    "symbol"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_03",
+   "title": "Jihad in Islam: Greater and Lesser Jihad Explained",
+   "level": "",
+   "words": [
+    "jihad",
+    "greater jihad",
+    "lesser jihad",
+    "striving",
+    "self-defence",
+    "last resort",
+    "transgress",
+    "terrorism",
+    "islamophobia"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_04",
+   "title": "Id-ul-Adha: The Muslim Festival of Sacrifice",
+   "level": "",
+   "words": [
+    "id-ul-adha",
+    "id",
+    "sacrifice",
+    "qurbani",
+    "ram",
+    "halal",
+    "piety",
+    "sermon",
+    "obedience"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_05",
+   "title": "Id-ul-Fitr and Ashura: Sunni and Shi'a Festivals",
+   "level": "",
+   "words": [
+    "id-ul-fitr",
+    "ramadan",
+    "zakat-ul-fitr",
+    "ashura",
+    "muharram",
+    "karbala",
+    "martyr",
+    "mourning",
+    "procession",
+    "voluntary"
+   ]
+  },
+  {
+   "id": "rs_y11_aut2_26_06",
+   "title": "Hajj, Jihad and Muslim Festivals: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "hajj",
+    "ihram",
+    "tawaf",
+    "sa'y",
+    "wuquf",
+    "jamarat",
+    "greater jihad",
+    "lesser jihad",
+    "id-ul-adha",
+    "id-ul-fitr",
+    "ashura",
+    "ummah"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_01",
+   "title": "Marriage, Divorce and Family: Christian and Muslim Views",
+   "level": "",
+   "words": [
+    "marriage",
+    "cohabitation",
+    "sacrament",
+    "vow",
+    "nikah",
+    "mahr",
+    "divorce",
+    "annulment",
+    "nuclear family",
+    "extended family"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_02",
+   "title": "Sex, Relationships and Contraception: Christian and Muslim Views",
+   "level": "",
+   "words": [
+    "consent",
+    "sex before marriage",
+    "adultery",
+    "homosexuality",
+    "heterosexuality",
+    "civil partnership",
+    "family planning",
+    "contraception",
+    "natural family planning"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_03",
+   "title": "Are Men and Women Equal? Christian and Muslim Views on Gender",
+   "level": "",
+   "words": [
+    "gender equality",
+    "image of god",
+    "complementary roles",
+    "priest",
+    "imam",
+    "prejudice",
+    "discrimination",
+    "sexism"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_04",
+   "title": "Big Bang, Evolution and Creation: Science and Religion",
+   "level": "",
+   "words": [
+    "big bang theory",
+    "evolution",
+    "creationist",
+    "dominion",
+    "stewardship",
+    "khalifah",
+    "amanah",
+    "pollution",
+    "animal experimentation"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_05",
+   "title": "Abortion, Euthanasia and Life After Death: Christian and Muslim Views",
+   "level": "",
+   "words": [
+    "sanctity of life",
+    "quality of life",
+    "abortion",
+    "pro-life",
+    "pro-choice",
+    "euthanasia",
+    "hospice",
+    "resurrection",
+    "akhirah",
+    "humanist"
+   ]
+  },
+  {
+   "id": "rs_y11_spr1_27_06",
+   "title": "Relationships and Religion and Life: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "cohabitation",
+    "annulment",
+    "adultery",
+    "contraception",
+    "gender equality",
+    "discrimination",
+    "stewardship",
+    "khalifah",
+    "sanctity of life",
+    "quality of life",
+    "euthanasia",
+    "akhirah"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_01",
+   "title": "Peace, Justice, Forgiveness and Reconciliation: Christian and Muslim Views",
+   "level": "",
+   "words": [
+    "peace",
+    "peacemaker",
+    "justice",
+    "forgiveness",
+    "reconciliation",
+    "salaam",
+    "conflict",
+    "violence",
+    "protest",
+    "terrorism"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_02",
+   "title": "Is War Ever Right? Just War, Holy War, Pacifism and Nuclear Weapons",
+   "level": "",
+   "words": [
+    "retaliation",
+    "self-defence",
+    "just war",
+    "holy war",
+    "jihad",
+    "pacifism",
+    "conscientious objector",
+    "civilian",
+    "weapons of mass destruction",
+    "deterrence"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_03",
+   "title": "Does Religion Cause War? Victims of War and Peacemaking",
+   "level": "",
+   "words": [
+    "victim",
+    "refugee",
+    "civilian",
+    "sadaqah",
+    "zakah",
+    "peacemaking",
+    "interfaith",
+    "parable"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_04",
+   "title": "Why Do People Commit Crime? Causes of Crime and Aims of Punishment",
+   "level": "",
+   "words": [
+    "crime",
+    "hate crime",
+    "punishment",
+    "retribution",
+    "deterrence",
+    "reformation",
+    "protection",
+    "community service",
+    "corporal punishment",
+    "shari'ah"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_05",
+   "title": "The Death Penalty and Forgiveness: Christian and Muslim Views",
+   "level": "",
+   "words": [
+    "death penalty",
+    "capital punishment",
+    "execution",
+    "pardon",
+    "sanctity of life",
+    "diya",
+    "utilitarian",
+    "forgiveness"
+   ]
+  },
+  {
+   "id": "rs_y11_spr2_28_06",
+   "title": "Peace, Conflict, Crime and Punishment: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "reconciliation",
+    "justice",
+    "just war",
+    "holy war",
+    "pacifism",
+    "weapons of mass destruction",
+    "retribution",
+    "deterrence",
+    "reformation",
+    "sanctity of life",
+    "shari'ah",
+    "forgiveness"
+   ]
+  },
+  {
    "id": "say_bridge_c1",
    "title": "Twelve Times the Same Question",
    "level": "",
@@ -19217,381 +19720,6 @@ window.WORDBANK={
     "mood",
     "annoying",
     "affect"
-   ]
-  },
-  {
-   "id": "rs_y10_sum2_24_01",
-   "title": "Akhirah: Life After Death - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "akhirah",
-    "paradise",
-    "deed",
-    "hereafter",
-    "righteous",
-    "reward",
-    "resurrect",
-    "motivate"
-   ]
-  },
-  {
-   "id": "rs_y10_sum2_24_02",
-   "title": "Risalah: Prophethood in Islam - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "risalah",
-    "prophet",
-    "revelation",
-    "sinless",
-    "trustworthy",
-    "guidance",
-    "perseverance",
-    "descendant"
-   ]
-  },
-  {
-   "id": "rs_y10_sum2_24_03",
-   "title": "The Holy Books of Islam - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "uncorrupted",
-    "recitation",
-    "memorise",
-    "hafiz",
-    "scroll",
-    "authoritative",
-    "revere",
-    "alteration"
-   ]
-  },
-  {
-   "id": "rs_y10_sum2_24_04",
-   "title": "Imamate: Leadership in Shi'a Islam - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "imamate",
-    "caliph",
-    "successor",
-    "infallible",
-    "appoint",
-    "occultation",
-    "martyrdom",
-    "consultation"
-   ]
-  },
-  {
-   "id": "rs_y10_sum2_24_05",
-   "title": "How Beliefs Shape Muslim Life - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "ummah",
-    "humility",
-    "honesty",
-    "submission",
-    "materialism",
-    "dilemma",
-    "ethical",
-    "prostration"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_01",
-   "title": "The Five Pillars of Islam - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "pillar",
-    "obligatory",
-    "zakah",
-    "fasting",
-    "pilgrimage",
-    "wealth",
-    "duty",
-    "empathy"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_02",
-   "title": "Shahadah: The Declaration of Faith - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "shahadah",
-    "declaration",
-    "sincere",
-    "intention",
-    "witness",
-    "newborn",
-    "deity",
-    "recite"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_03",
-   "title": "Salah: The Five Daily Prayers - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "salah",
-    "prostration",
-    "congregational",
-    "sermon",
-    "compulsory",
-    "wudu",
-    "purification",
-    "unify"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_04",
-   "title": "Sawm: Fasting During Ramadan - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "sawm",
-    "fasting",
-    "exempt",
-    "abstain",
-    "self-discipline",
-    "pre-dawn",
-    "empathy",
-    "backbiting"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_05",
-   "title": "Zakah: Obligatory Charitable Giving - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "zakah",
-    "obligatory",
-    "threshold",
-    "surplus",
-    "recipient",
-    "purify",
-    "greed",
-    "voluntary"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_01",
-   "title": "Hajj: The Pilgrimage to Makkah - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "hajj",
-    "pilgrim",
-    "able-bodied",
-    "lunar",
-    "endurance",
-    "undertake",
-    "unity",
-    "stampede"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_02",
-   "title": "The Rituals of Hajj - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "ritual",
-    "ihram",
-    "stoning",
-    "pebble",
-    "counter-clockwise",
-    "supplication",
-    "symbolise",
-    "piety"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_03",
-   "title": "Jihad: The Struggle - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "jihad",
-    "strive",
-    "temptation",
-    "misconception",
-    "proportionate",
-    "civilian",
-    "extremism",
-    "tyranny"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_04",
-   "title": "Id-ul-Adha: Festival of Sacrifice - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "sacrifice",
-    "obedience",
-    "willingness",
-    "commemorate",
-    "needy",
-    "festive",
-    "coincide",
-    "communal"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_05",
-   "title": "Id-ul-Fitr and Ashura - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "deliverance",
-    "martyrdom",
-    "mourn",
-    "gratitude",
-    "procession",
-    "injustice",
-    "optional",
-    "alms"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_01",
-   "title": "Marriage, Divorce, and Family Life - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "covenant",
-    "cohabitation",
-    "annulment",
-    "procreation",
-    "lifelong",
-    "mutual",
-    "divorce",
-    "companionship"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_02",
-   "title": "Sexual Relationships and Contraception - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "contraception",
-    "consent",
-    "premarital",
-    "spouse",
-    "forbid",
-    "permissible",
-    "mutual",
-    "condemn"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_03",
-   "title": "Gender Equality and the Role of Women - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "gender equality",
-    "patriarchal",
-    "feminist",
-    "ordination",
-    "egalitarian",
-    "guardianship",
-    "inclusion",
-    "restriction"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_04",
-   "title": "Origins of the Universe and Human Life - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "evolution",
-    "cosmology",
-    "compatible",
-    "literalist",
-    "sanctity",
-    "steward",
-    "dignity",
-    "mechanism"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_05",
-   "title": "Abortion, Euthanasia, and Life After Death - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "abortion",
-    "euthanasia",
-    "palliative",
-    "sanctity",
-    "autonomy",
-    "prolong",
-    "personhood",
-    "afterlife"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_01",
-   "title": "Peace, Justice, and Reconciliation - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "reconciliation",
-    "pacifism",
-    "forgiveness",
-    "justice",
-    "retribution",
-    "self-defence",
-    "peacemaker",
-    "vengeance"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_02",
-   "title": "War and Weapons of Mass Destruction - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "just",
-    "mass destruction",
-    "civilian",
-    "proportionality",
-    "deterrence",
-    "indiscriminate",
-    "legitimate",
-    "aggression"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_03",
-   "title": "Victims of War and Peace Organisations - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "refugee",
-    "humanitarian",
-    "victim",
-    "asylum",
-    "interfaith",
-    "coexistence",
-    "disarmament",
-    "impartiality"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_04",
-   "title": "Crime and Punishment - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "punishment",
-    "deterrence",
-    "retribution",
-    "rehabilitation",
-    "offender",
-    "restitution",
-    "chaplain",
-    "compensation"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_05",
-   "title": "The Death Penalty and Forgiveness - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "death penalty",
-    "execution",
-    "irreversible",
-    "abolition",
-    "clemency",
-    "revenge",
-    "imprisonment",
-    "repentance"
    ]
   },
   {
@@ -43556,76 +43684,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "rs_y10_sum2_24_06",
-   "title": "Assessment: Islam Beliefs and Teachings (Part 2) - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "afterlife",
-    "pillar",
-    "righteous",
-    "deed",
-    "messenger",
-    "ethical"
-   ]
-  },
-  {
-   "id": "rs_y11_aut1_25_06",
-   "title": "Unit 25 Assessment: Islam Practices Part 1 - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "fasting",
-    "declaration",
-    "charitable",
-    "obligatory",
-    "purification",
-    "ritual",
-    "dawn"
-   ]
-  },
-  {
-   "id": "rs_y11_aut2_26_06",
-   "title": "Assessment: Unit 26 Review & Exam Practice - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "submission",
-    "obedience",
-    "festival",
-    "garment",
-    "equality",
-    "forgiveness",
-    "legitimate"
-   ]
-  },
-  {
-   "id": "rs_y11_spr1_27_06",
-   "title": "Unit 27 Assessment: Themes A & B - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "covenant",
-    "euthanasia",
-    "sanctity of life",
-    "procreation",
-    "egalitarian",
-    "palliative",
-    "permissible"
-   ]
-  },
-  {
-   "id": "rs_y11_spr2_28_06",
-   "title": "Unit 28 Assessment: Themes D & E - Year 11 Religious Studies",
-   "level": "",
-   "words": [
-    "pacifism",
-    "reconciliation",
-    "retribution",
-    "repentance",
-    "proportionality",
-    "deterrence",
-    "civilian",
-    "refugee"
-   ]
-  },
-  {
    "id": "rs_y11_sum1_29_01",
    "title": "Christianity Beliefs & Teachings Revision - Year 11 Religious Studies",
    "level": "",
@@ -51064,9 +51122,9 @@ window.WORDBANK={
   },
   "surplus": {
    "w": "surplus",
-   "pos": "",
+   "pos": "noun",
    "def": "(noun / adjective) — more than is needed",
-   "ex": "Cafés often have surplus bread at the end of the day.",
+   "ex": "Khums is paid on surplus income, not on money for rent and food.",
    "lessons": [
     "Business-Bootcamp-Lesson1-The-Pitch",
     "rs_y11_aut1_25_05"
@@ -54524,7 +54582,6 @@ window.WORDBANK={
     "world_mena_ramadan",
     "rs_y7_aut1_01_03",
     "su_a2_05_comparing_cultures",
-    "rs_y11_aut2_26_06",
     "b1_37_cultural_events"
    ]
   },
@@ -56229,10 +56286,8 @@ window.WORDBANK={
    "ex": "The passengers drew up a covenant, a serious written promise to obey whatever laws they agreed together.",
    "lessons": [
     "amst_02_colonial_america",
-    "rs_y11_spr1_27_01",
     "rs_y7_aut1_01_02",
     "rs_y8_aut1_07_01",
-    "rs_y11_spr1_27_06",
     "rs_y8_aut1_07_06"
    ]
   },
@@ -57168,6 +57223,7 @@ window.WORDBANK={
    "lessons": [
     "bc_ada_lovelace_b1b2",
     "ib_poetry_02_imagery_and_symbol",
+    "rs_y11_aut2_26_02",
     "short_history_the_colosseum_a2b1",
     "short_history_the_taj_mahal_a2b1",
     "lesson-19-formulas",
@@ -57348,7 +57404,6 @@ window.WORDBANK={
     "techniques_the_monkeys_paw",
     "techniques_the_monkeys_paw_a2b1",
     "gr_c1_the_difficult_conversation",
-    "rs_y11_spr2_28_04",
     "bc_staff_morale_c1"
    ]
   },
@@ -59745,7 +59800,6 @@ window.WORDBANK={
     "bc_disneypixar_c1",
     "bc_forough_farrokhzad_c1",
     "bq_06_free_will_c1",
-    "rs_y11_spr1_27_05",
     "bc_passion_for_danger_c1",
     "talk_working_from_home_b2c1",
     "wp_14_the_dog_philosopher",
@@ -59937,11 +59991,12 @@ window.WORDBANK={
   },
   "transgress": {
    "w": "transgress",
-   "pos": "v",
+   "pos": "verb",
    "def": "To go beyond the limits set by morality, law or custom.",
    "ex": "She knew that to write honestly was to transgress, and she did it anyway.",
    "lessons": [
-    "bc_forough_farrokhzad_c1"
+    "bc_forough_farrokhzad_c1",
+    "rs_y11_aut2_26_03"
    ]
   },
   "candour": {
@@ -61701,6 +61756,7 @@ window.WORDBANK={
     "bc_marie_curie_c1",
     "bq_04_trolley_c1",
     "rs_y10_aut2_20_05",
+    "rs_y11_aut2_26_04",
     "short_history_the_suffragettes",
     "story_talk_gift_of_the_magi",
     "techniques_the_bottle_imp",
@@ -61708,7 +61764,6 @@ window.WORDBANK={
     "techniques_the_happy_prince",
     "techniques_the_nightingale_and_the_rose",
     "gr_b2_the_ranking_game",
-    "rs_y11_aut2_26_04",
     "Jane_Birdcage_STUDENT",
     "short_history_the_aztecs_a2b1",
     "general_lesson_38_work_career_interactive"
@@ -63195,6 +63250,7 @@ window.WORDBANK={
     "bc_patagonia_a2b1",
     "odyssey_charles_iii",
     "rs_y10_spr2_22_04",
+    "rs_y11_aut1_25_05",
     "techniques_the_cop_and_the_anthem",
     "world_mena_ramadan",
     "rs_y9_spr1_15_05",
@@ -63321,6 +63377,8 @@ window.WORDBANK={
     "discuss_c1_ib_poetry_mary_oliver",
     "rs_y10_aut1_19_04",
     "rs_y10_aut1_19_06",
+    "rs_y11_spr1_27_04",
+    "rs_y11_spr1_27_06",
     "rs_y7_sum1_05_01",
     "rs_y9_spr2_16_05",
     "rs_y11_sum2_30_02"
@@ -63499,7 +63557,6 @@ window.WORDBANK={
    "ex": "Her target was the indiscriminate spraying of whole towns, not every use of chemicals.",
    "lessons": [
     "bc_rachel_carson_c1",
-    "rs_y11_spr2_28_02",
     "rs_y11_sum2_30_03"
    ]
   },
@@ -63732,7 +63789,6 @@ window.WORDBANK={
     "bc_sisu_b2",
     "odyssey_robert_i",
     "short_history_marie_curie",
-    "rs_y10_sum2_24_02",
     "rs_y8_aut2_08_04",
     "sp_b1_26_abstract_concepts"
    ]
@@ -64232,12 +64288,13 @@ window.WORDBANK={
    "w": "accountable",
    "pos": "adjective",
    "def": "You must explain and answer for your decisions. A machine cannot be accountable.",
-   "ex": "Leaders must be accountable to the people they serve.",
+   "ex": "Muslims believe every person is accountable to God for their choices.",
    "lessons": [
     "bc_translation_a2b1",
     "bq_06_free_will_c1",
     "business_c1_the_tone_desk_for_leaders",
     "discuss_c1_the_steady_voice",
+    "rs_y10_sum2_24_01",
     "thinker_b2_37_arendt",
     "operation_absolute_resolve_lesson",
     "bc_ai_responsibility_c1"
@@ -65090,11 +65147,12 @@ window.WORDBANK={
   },
   "prejudice": {
    "w": "prejudice",
-   "pos": "n",
+   "pos": "noun",
    "def": "an unfair opinion about someone or something, formed in advance and not based on real experience or evidence.",
    "ex": "He decided he didn't like the stranger the moment she walked in, judging her only by her accent and her clothes — a prejudice formed in seconds, long before either of them had said a real word to each other.",
    "lessons": [
     "behind_the_screen_12_angry_men",
+    "rs_y11_spr1_27_03",
     "tib_acculturation_b2",
     "rs_y9_spr1_15_04",
     "wk_39_the_native_speaker",
@@ -65428,7 +65486,6 @@ window.WORDBANK={
     "pol_03_parties",
     "techniques_eveline",
     "techniques_mateo_falcone",
-    "rs_y11_aut1_25_05",
     "speaking_naturally_05_money_happiness",
     "wp_49_the_garden_and_the_kingdom",
     "cpe_read_c2_09_uncanny_valley",
@@ -65521,8 +65578,6 @@ window.WORDBANK={
     "techniques_the_egg",
     "thinker_b2_38_weil",
     "gr_c1_spotting_the_spin",
-    "rs_y11_aut1_25_01",
-    "rs_y11_aut1_25_04",
     "bc_organising_client_events_c1",
     "speaking_naturally_06_emotions_reactions",
     "rs_y8_sum1_11_03",
@@ -65550,7 +65605,6 @@ window.WORDBANK={
     "behind_the_screen_braveheart",
     "short_history_emperor_nero",
     "tib_eisenhower_b2",
-    "rs_y11_aut2_26_03",
     "komorebi_06_the_paradox_of_choice",
     "wp_38_the_social_contract"
    ]
@@ -65592,6 +65646,7 @@ window.WORDBANK={
     "persepolis_child",
     "rs_y10_spr2_22_05",
     "rs_y10_spr2_22_06",
+    "rs_y11_aut2_26_05",
     "short_history_joan_of_arc",
     "short_history_the_suffragettes",
     "ois_03_roman_britain"
@@ -66441,8 +66496,7 @@ window.WORDBANK={
     "behind_the_screen_gladiator",
     "behind_the_screen_kill_bill",
     "techniques_mateo_falcone",
-    "techniques_the_two_labyrinths",
-    "rs_y11_spr2_28_01"
+    "techniques_the_two_labyrinths"
    ]
   },
   "without pity or mercy": {
@@ -66737,12 +66791,12 @@ window.WORDBANK={
     "behind_the_screen_invictus",
     "rs_y10_aut2_20_05",
     "rs_y10_spr1_21_05",
-    "short_history_nelson_mandela",
     "rs_y11_spr2_28_01",
+    "rs_y11_spr2_28_06",
+    "short_history_nelson_mandela",
     "rs_y8_spr2_10_02",
     "rs_y8_spr2_10_05",
     "rs_y9_spr2_16_03",
-    "rs_y11_spr2_28_06",
     "rs_y11_sum2_30_06"
    ]
   },
@@ -67179,11 +67233,12 @@ window.WORDBANK={
   },
   "retaliation": {
    "w": "retaliation",
-   "pos": "n",
+   "pos": "noun",
    "def": "action taken against someone in return for harm they have done; hitting back. Verb: to retaliate.",
    "ex": "They had not started the fight, but once their city was bombed the people demanded retaliation — they wanted the enemy struck back just as hard.",
    "lessons": [
     "behind_the_screen_pearl_harbor",
+    "rs_y11_spr2_28_02",
     "short_history_pearl_harbor"
    ]
   },
@@ -68883,11 +68938,12 @@ window.WORDBANK={
   },
   "utilitarian": {
    "w": "utilitarian",
-   "pos": "adj",
-   "def": "",
-   "ex": "A utilitarian would divert the trolley.",
+   "pos": "adjective",
+   "def": "judging an action by whether it brings the greatest good to the greatest number of people",
+   "ex": "A utilitarian would ask whether the death penalty really saves lives.",
    "lessons": [
     "bq_04_trolley_c1",
+    "rs_y11_spr2_28_05",
     "cpe_read_c2_03_invented_languages"
    ]
   },
@@ -69091,7 +69147,6 @@ window.WORDBANK={
     "discuss_c1_future_fixed",
     "thinker_b2_16_averroes",
     "world_sa_marriage",
-    "rs_y11_spr1_27_04",
     "rs_y9_aut2_14_02",
     "epicurean_25_gassendi_life",
     "talk_online_dating_b2c1"
@@ -69149,12 +69204,12 @@ window.WORDBANK={
   },
   "humility": {
    "w": "humility",
-   "pos": "n",
-   "def": "",
-   "ex": "She accepted the prize with humility.",
+   "pos": "noun",
+   "def": "not thinking of yourself as important; being humble",
+   "ex": "Touching the floor with the forehead shows humility before God.",
    "lessons": [
     "bq_07_is_luck_fair_c1",
-    "rs_y10_sum2_24_05",
+    "rs_y11_aut1_25_03",
     "rs_y7_sum2_06_05",
     "komorebi_10_beginners_mind",
     "ois_07_danes_and_last_saxons",
@@ -69479,9 +69534,7 @@ window.WORDBANK={
    "def": "the relationship between two amounts — here, a year as a fraction of your life so far",
    "ex": "",
    "lessons": [
-    "c1_why_time_speeds_up",
-    "rs_y11_spr2_28_02",
-    "rs_y11_spr2_28_06"
+    "c1_why_time_speeds_up"
    ]
   },
   "novelty": {
@@ -70142,7 +70195,6 @@ window.WORDBANK={
    "ex": "A smashed glass is an irreversible change.",
    "lessons": [
     "discuss_c1_arrow_of_time",
-    "rs_y11_spr2_28_05",
     "talk_death_penalty_b2c1",
     "acad_b2_15_thesis_statements"
    ]
@@ -70953,6 +71005,7 @@ window.WORDBANK={
     "discuss_c1_what_is_energy",
     "odyssey_background",
     "rs_y10_spr2_22_04",
+    "rs_y11_aut1_25_02",
     "skills_b1b2_trade_fair_followup"
    ]
   },
@@ -71958,7 +72011,6 @@ window.WORDBANK={
    "ex": "The lights make the street look festive.",
    "lessons": [
     "duolingo_det_speaking_photo_voice",
-    "rs_y11_aut2_26_04",
     "curious_conversations_christmas_special"
    ]
   },
@@ -72993,9 +73045,9 @@ window.WORDBANK={
     "psy_04_can_you_trust_memory_a2b1",
     "rs_y10_aut2_20_02",
     "rs_y10_spr2_22_04",
+    "rs_y11_aut1_25_02",
     "techniques_jekyll_and_hyde_2_a2b1",
     "topic_memory_b2",
-    "rs_y11_aut1_25_02",
     "behind_the_screen_12_angry_men_a2b1",
     "rp_36_giving_a_statement",
     "rs_y8_spr1_09_03",
@@ -73431,8 +73483,8 @@ window.WORDBANK={
    "lessons": [
     "ib_poetry_06_timed_poem_commentary",
     "rs_y10_sum1_23_04",
+    "rs_y10_sum2_24_03",
     "techniques_the_egg",
-    "rs_y10_sum2_24_02",
     "rs_y7_spr1_03_03"
    ]
   },
@@ -74125,7 +74177,6 @@ window.WORDBANK={
     "ielts_task2_band8_models",
     "pol_05_compulsory",
     "pol_05_compulsory_a2",
-    "rs_y11_aut1_25_03",
     "bc_cycling_built_for_speed_c1",
     "cae_exam_overview",
     "rs_y8_sum2_12_06",
@@ -75668,6 +75719,7 @@ window.WORDBANK={
    "lessons": [
     "never_let_me_go_bookclub",
     "rs_y10_aut2_20_03",
+    "rs_y10_sum2_24_01",
     "techniques_the_egg",
     "epicurean_08_soul_and_death",
     "techniques_the_bottle_imp_a2b1",
@@ -76156,7 +76208,6 @@ window.WORDBANK={
     "nq_06_is_it_right_c1",
     "thinker_b2_31_kierkegaard",
     "gr_b2_the_dilemma",
-    "rs_y10_sum2_24_05",
     "rs_y7_sum2_06_01",
     "b1_52_true_friendship",
     "c1_pro_06_managing_upwards",
@@ -76179,10 +76230,10 @@ window.WORDBANK={
     "nq_06_is_it_right_c1",
     "odyssey_william_mary",
     "psyp_08_should_this_study_run_a2b1",
+    "rs_y11_spr1_27_02",
     "techniques_eveline",
     "thinker_b2_23_locke",
     "world_sa_marriage",
-    "rs_y11_spr1_27_02",
     "gr_warmup_b2_hot_takes_privacy",
     "rs_y8_spr1_09_03",
     "lesson_44_ethics_moral_dilemmas",
@@ -76564,8 +76615,7 @@ window.WORDBANK={
    "ex": "The chief executive was 64, so the board started looking for his successor.",
    "lessons": [
     "odyssey_anne",
-    "tib_ninebox_b2",
-    "rs_y10_sum2_24_04"
+    "tib_ninebox_b2"
    ]
   },
   "annex": {
@@ -77061,8 +77111,8 @@ window.WORDBANK={
     "odyssey_macbeth",
     "rs_y10_spr2_22_01",
     "rs_y10_spr2_22_06",
+    "rs_y11_aut2_26_01",
     "short_history_mansa_musa",
-    "rs_y11_aut1_25_01",
     "rs_y7_aut1_01_03",
     "rs_y8_sum2_12_02",
     "rs_y8_sum2_12_06"
@@ -77776,8 +77826,7 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_edgar",
-    "short_history_the_taj_mahal",
-    "rs_y11_aut2_26_04"
+    "short_history_the_taj_mahal"
    ]
   },
   "five boroughs": {
@@ -78646,9 +78695,9 @@ window.WORDBANK={
   },
   "peacemaker": {
    "w": "peacemaker",
-   "pos": "n",
+   "pos": "noun",
    "def": "someone who brings peace.",
-   "ex": "",
+   "ex": "Jesus said that peacemakers are blessed.",
    "lessons": [
     "odyssey_edward_vii",
     "rs_y11_spr2_28_01",
@@ -78717,8 +78766,7 @@ window.WORDBANK={
     "thinker_b2_11_marcus",
     "thinker_b2_27_kant",
     "toeic_09_reading_multiple",
-    "world_ea_group_a2",
-    "rs_y11_aut1_25_01"
+    "world_ea_group_a2"
    ]
   },
   "broadcast": {
@@ -79246,8 +79294,7 @@ window.WORDBANK={
    "lessons": [
     "odyssey_george_v",
     "short_history_nellie_bly",
-    "short_history_vincent_van_gogh",
-    "rs_y11_spr2_28_03"
+    "short_history_vincent_van_gogh"
    ]
   },
   "dutiful": {
@@ -79353,8 +79400,7 @@ window.WORDBANK={
    "def": "to make into one.",
    "ex": "",
    "lessons": [
-    "odyssey_gruffydd_ap_llywelyn",
-    "rs_y11_aut1_25_03"
+    "odyssey_gruffydd_ap_llywelyn"
    ]
   },
   "burn": {
@@ -80040,12 +80086,13 @@ window.WORDBANK={
   },
   "annulment": {
    "w": "annulment",
-   "pos": "n",
+   "pos": "noun",
    "def": "an official statement that a marriage was never valid.",
-   "ex": "",
+   "ex": "The Catholic Church gave an annulment because the bride had been forced to marry.",
    "lessons": [
     "odyssey_henry_viii",
     "rs_y11_spr1_27_01",
+    "rs_y11_spr1_27_06",
     "ois_13_henry_viii",
     "rs_y11_sum2_30_01"
    ]
@@ -80141,9 +80188,9 @@ window.WORDBANK={
   },
   "divorce": {
    "w": "divorce",
-   "pos": "n",
+   "pos": "noun",
    "def": "the legal end of a marriage.",
-   "ex": "",
+   "ex": "Muslims see divorce as a last resort, after trying to make peace.",
    "lessons": [
     "odyssey_hywel_dda",
     "rs_y11_spr1_27_01",
@@ -80397,7 +80444,6 @@ window.WORDBANK={
     "odyssey_ire_ui_neill",
     "odyssey_lulach",
     "short_history_easter_island",
-    "rs_y10_sum2_24_02",
     "rs_y8_aut1_07_01",
     "rs_y8_aut1_07_06"
    ]
@@ -80572,8 +80618,6 @@ window.WORDBANK={
     "odyssey_james_ii",
     "odyssey_robert_i",
     "short_history_the_french_revolution",
-    "rs_y11_aut1_25_02",
-    "rs_y11_aut1_25_06",
     "rs_y9_sum2_18_03"
    ]
   },
@@ -80937,7 +80981,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_jane_grey",
-    "rs_y11_spr1_27_02",
     "epicurean_21_hidden_currents"
    ]
   },
@@ -81120,8 +81163,7 @@ window.WORDBANK={
    "def": "money or food given to the poor.",
    "ex": "He gave alms to the poor.",
    "lessons": [
-    "odyssey_macbeth",
-    "rs_y11_aut2_26_05"
+    "odyssey_macbeth"
    ]
   },
   "invasion": {
@@ -81161,16 +81203,15 @@ window.WORDBANK={
   },
   "refugee": {
    "w": "refugee",
-   "pos": "n",
+   "pos": "noun",
    "def": "a person who has fled danger.",
-   "ex": "",
+   "ex": "Christian Aid was set up to help refugees after the Second World War.",
    "lessons": [
     "odyssey_malcolm_iii",
-    "short_history_the_manhattan_project",
     "rs_y11_spr2_28_03",
+    "short_history_the_manhattan_project",
     "rs_y9_spr1_15_05",
-    "discuss_b2_who_belongs_here",
-    "rs_y11_spr2_28_06"
+    "discuss_b2_who_belongs_here"
    ]
   },
   "in her own right": {
@@ -81275,12 +81316,13 @@ window.WORDBANK={
   },
   "pardon": {
    "w": "pardon",
-   "pos": "n/v",
+   "pos": "noun",
    "def": "official forgiveness.",
-   "ex": "",
+   "ex": "Timothy Evans was given a pardon in 1966, sixteen years after he was hanged.",
    "lessons": [
     "odyssey_owain_glyndwr",
     "odyssey_richard_ii",
+    "rs_y11_spr2_28_05",
     "short_history_blackbeard",
     "short_history_ching_shih",
     "techniques_a_retrieved_reformation",
@@ -81510,8 +81552,7 @@ window.WORDBANK={
    "def": "a royal official who runs the household.",
    "ex": "",
    "lessons": [
-    "odyssey_robert_ii",
-    "rs_y11_spr1_27_04"
+    "odyssey_robert_ii"
    ]
   },
   "lieutenant": {
@@ -81677,7 +81718,6 @@ window.WORDBANK={
     "odyssey_victoria",
     "short_history_the_christmas_truce",
     "techniques_the_devoted_friend",
-    "rs_y11_aut2_26_05",
     "lesson-30-certification"
    ]
   },
@@ -82406,7 +82446,6 @@ window.WORDBANK={
    "ex": "In many stories, a locked door can symbolise a lack of freedom without anyone mentioning it.",
    "lessons": [
     "persepolis_words",
-    "rs_y11_aut2_26_02",
     "rs_y8_aut1_07_03"
    ]
   },
@@ -82965,11 +83004,9 @@ window.WORDBANK={
     "short_history_the_maya",
     "world_eu_coffee",
     "world_na_friendly",
-    "rs_y11_aut2_26_02",
     "rs_y7_aut1_01_03",
     "gr_warmup_b2_hot_takes_belief",
     "talk_traditions_b2c1",
-    "rs_y11_aut1_25_06",
     "short_history_the_forbidden_city_a2b1",
     "grammar_b2_01_past_perfect_continuous_narrative"
    ]
@@ -83423,12 +83460,13 @@ window.WORDBANK={
   },
   "cohabitation": {
    "w": "cohabitation",
-   "pos": "n",
+   "pos": "noun",
    "def": "in France, a period when the president and the prime minister belong to opposing camps",
-   "ex": "Cohabitation forced President Mitterrand to work with a rival government.",
+   "ex": "Many Christians and Muslims believe cohabitation is not the right way to start a family.",
    "lessons": [
     "pol_02_pm_president",
     "rs_y11_spr1_27_01",
+    "rs_y11_spr1_27_06",
     "rs_y11_sum2_30_01"
    ]
   },
@@ -83623,7 +83661,6 @@ window.WORDBANK={
    "ex": "Some voters abstain as a form of protest.",
    "lessons": [
     "pol_05_compulsory",
-    "rs_y11_aut1_25_04",
     "b2_67_making_a_decision"
    ]
   },
@@ -84033,7 +84070,6 @@ window.WORDBANK={
     "techniques_a_white_heron_a2b1",
     "techniques_the_model_millionaire",
     "topic_willpower_b2",
-    "rs_y10_sum2_24_01",
     "short_history_the_mary_celeste_a2b1",
     "bc_education_and_training_c1",
     "lesson_47_psychology_human_behavior",
@@ -84948,7 +84984,6 @@ window.WORDBANK={
    "ex": "The fine should be proportionate to the damage that was caused.",
    "lessons": [
     "psyp_08_should_this_study_run_b2c1",
-    "rs_y11_aut2_26_03",
     "talk_death_penalty_b2c1",
     "rs_y11_sum2_30_04"
    ]
@@ -85640,7 +85675,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_01",
     "rs_y10_aut1_19_06",
-    "rs_y11_spr2_28_02",
     "a1p_43_present_perfect_vs_past"
    ]
   },
@@ -85648,13 +85682,14 @@ window.WORDBANK={
    "w": "justice",
    "pos": "noun",
    "def": "fairness; making sure people get what is right",
-   "ex": "God's justice means even an atom's weight of good is rewarded.",
+   "ex": "Christians and Muslims say there can be no peace without justice.",
    "lessons": [
     "rs_y10_aut1_19_01",
     "rs_y10_sum1_23_03",
+    "rs_y11_spr2_28_01",
+    "rs_y11_spr2_28_06",
     "short_history_al_capone",
     "techniques_god_sees_the_truth",
-    "rs_y11_spr2_28_01",
     "rs_y9_spr1_15_02"
    ]
   },
@@ -85672,9 +85707,10 @@ window.WORDBANK={
    "w": "parable",
    "pos": "noun",
    "def": "a short, simple story told by Jesus with a lesson hidden inside it",
-   "ex": "The lost son is a parable about God's love.",
+   "ex": "The Good Samaritan is a parable about helping anyone in need.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y11_spr2_28_03",
     "rs_y7_sum1_05_03",
     "rs_y7_sum2_06_03",
     "wp_21_the_teacher"
@@ -85688,6 +85724,7 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_01",
     "rs_y10_spr1_21_01",
+    "rs_y10_sum2_24_05",
     "short_history_the_pyramids",
     "rs_y7_spr2_04_06"
    ]
@@ -85826,8 +85863,7 @@ window.WORDBANK={
    "def": "a minister who works in a hospital, prison, school or the army, caring for people there",
    "ex": "The hospital chaplain sat with the family all night.",
    "lessons": [
-    "rs_y10_aut1_19_03",
-    "rs_y11_spr2_28_04"
+    "rs_y10_aut1_19_03"
    ]
   },
   "creation": {
@@ -85899,7 +85935,8 @@ window.WORDBANK={
    "def": "a person who believes the Genesis creation stories are exactly, factually true",
    "ex": "A creationist believes the world is only a few thousand years old.",
    "lessons": [
-    "rs_y10_aut1_19_04"
+    "rs_y10_aut1_19_04",
+    "rs_y11_spr1_27_04"
    ]
   },
   "evolution": {
@@ -86094,6 +86131,9 @@ window.WORDBANK={
     "rs_y10_aut2_20_06",
     "rs_y10_spr2_22_02",
     "rs_y10_spr2_22_06",
+    "rs_y10_sum2_24_01",
+    "rs_y10_sum2_24_06",
+    "rs_y11_spr1_27_05",
     "rs_y7_sum1_05_02"
    ]
   },
@@ -86158,11 +86198,9 @@ window.WORDBANK={
     "rs_y10_aut2_20_03",
     "short_history_the_pyramids",
     "short_history_the_terracotta_army",
-    "rs_y11_spr1_27_05",
     "rs_y7_aut2_02_05",
     "rs_y9_sum1_17_01",
     "wp_34_god_or_nature",
-    "rs_y10_sum2_24_06",
     "rs_y7_sum1_05_06"
    ]
   },
@@ -86263,9 +86301,7 @@ window.WORDBANK={
    "ex": "Repentance means more than saying sorry: it means changing how you live.",
    "lessons": [
     "rs_y10_aut2_20_04",
-    "rs_y11_spr2_28_05",
-    "rs_y7_sum1_05_03",
-    "rs_y11_spr2_28_06"
+    "rs_y7_sum1_05_03"
    ]
   },
   "sacrament": {
@@ -86277,6 +86313,7 @@ window.WORDBANK={
     "rs_y10_aut2_20_04",
     "rs_y10_spr1_21_05",
     "rs_y10_spr1_21_06",
+    "rs_y11_spr1_27_01",
     "rs_y8_spr1_09_04",
     "rs_y9_spr2_16_02"
    ]
@@ -86389,10 +86426,10 @@ window.WORDBANK={
    "w": "sermon",
    "pos": "noun",
    "def": "a talk in a service that explains a Bible passage and how to live by it",
-   "ex": "The minister's sermon was about the parable of the lost son.",
+   "ex": "The imam's sermon at the Id prayers told the story of Ibrahim.",
    "lessons": [
     "rs_y10_spr1_21_01",
-    "rs_y11_aut1_25_03",
+    "rs_y11_aut2_26_04",
     "rs_y7_spr2_04_03",
     "memory_arts_p1_08"
    ]
@@ -86465,7 +86502,6 @@ window.WORDBANK={
    "ex": "Her prayer before the exam was a supplication for calm.",
    "lessons": [
     "rs_y10_spr1_21_02",
-    "rs_y11_aut2_26_02",
     "rs_y7_spr2_04_01"
    ]
   },
@@ -86473,9 +86509,10 @@ window.WORDBANK={
    "w": "intercession",
    "pos": "noun",
    "def": "praying on behalf of other people and their needs",
-   "ex": "The church said prayers of intercession for the victims of the flood.",
+   "ex": "Muslims believe the Prophet will make intercession for people on the Day of Judgement.",
    "lessons": [
     "rs_y10_spr1_21_02",
+    "rs_y10_sum2_24_01",
     "rs_y7_spr2_04_01"
    ]
   },
@@ -86640,8 +86677,7 @@ window.WORDBANK={
    "def": "the service in which a bishop lays hands on someone to make them a deacon, priest or bishop",
    "ex": "Her ordination as a priest took place in the cathedral.",
    "lessons": [
-    "rs_y10_spr1_21_05",
-    "rs_y11_spr1_27_03"
+    "rs_y10_spr1_21_05"
    ]
   },
   "ordinance": {
@@ -86664,7 +86700,6 @@ window.WORDBANK={
     "short_history_the_crusades",
     "short_history_the_knights_templar",
     "world_sa_temples",
-    "rs_y11_aut2_26_01",
     "short_history_the_knights_templar_a2b1"
    ]
   },
@@ -86883,9 +86918,11 @@ window.WORDBANK={
    "w": "discrimination",
    "pos": "noun",
    "def": "treating someone unfairly because of their religion, race or another part of who they are",
-   "ex": "Losing your job for going to church is discrimination.",
+   "ex": "Sex discrimination is against the law under the Equality Act 2010.",
    "lessons": [
     "rs_y10_spr2_22_05",
+    "rs_y11_spr1_27_03",
+    "rs_y11_spr1_27_06",
     "behind_the_screen_gattaca_a2b1",
     "b1_21_cause_and_effect",
     "rs_y9_spr1_15_04",
@@ -86954,11 +86991,14 @@ window.WORDBANK={
    "w": "akhirah",
    "pos": "noun",
    "def": "life after death, including the Day of Judgement, paradise and hell",
-   "ex": "Belief in Akhirah reminds Muslims that every action counts.",
+   "ex": "Belief in Akhirah reminds Muslims that every action matters.",
    "lessons": [
     "rs_y10_sum1_23_01",
     "rs_y10_sum1_23_06",
-    "rs_y10_sum2_24_01"
+    "rs_y10_sum2_24_01",
+    "rs_y10_sum2_24_06",
+    "rs_y11_spr1_27_05",
+    "rs_y11_spr1_27_06"
    ]
   },
   "adalat": {
@@ -86996,10 +87036,11 @@ window.WORDBANK={
    "w": "shirk",
    "pos": "noun",
    "def": "treating anything as equal to God or as a partner of God; the worst sin in Islam",
-   "ex": "Praying to a statue would be shirk.",
+   "ex": "Putting money before God can become a kind of shirk.",
    "lessons": [
     "rs_y10_sum1_23_02",
     "rs_y10_sum1_23_06",
+    "rs_y11_aut1_25_02",
     "rs_y7_aut2_02_03"
    ]
   },
@@ -87007,10 +87048,12 @@ window.WORDBANK={
    "w": "shahadah",
    "pos": "noun",
    "def": "the Muslim statement of faith: there is no god but Allah, and Muhammad is the messenger of Allah",
-   "ex": "The Shahadah is whispered into a newborn baby's ear.",
+   "ex": "Saying the Shahadah sincerely makes a person a Muslim.",
    "lessons": [
     "rs_y10_sum1_23_02",
-    "rs_y11_aut1_25_02"
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_02",
+    "rs_y11_aut1_25_06"
    ]
   },
   "surah": {
@@ -87020,6 +87063,7 @@ window.WORDBANK={
    "ex": "Surah 112 is only four verses long.",
    "lessons": [
     "rs_y10_sum1_23_02",
+    "rs_y10_sum2_24_03",
     "rs_y7_spr1_03_03"
    ]
   },
@@ -87058,9 +87102,11 @@ window.WORDBANK={
    "w": "ka'bah",
    "pos": "noun",
    "def": "the cube-shaped building in Makkah that Muslims face when they pray",
-   "ex": "Pilgrims walk seven times around the Ka'bah.",
+   "ex": "On Hajj, pilgrims walk seven times around the Ka'bah.",
    "lessons": [
-    "rs_y10_sum1_23_02"
+    "rs_y10_sum1_23_02",
+    "rs_y10_sum2_24_02",
+    "rs_y11_aut2_26_01"
    ]
   },
   "beneficent": {
@@ -87097,20 +87143,22 @@ window.WORDBANK={
   },
   "bismillah": {
    "w": "bismillah",
-   "pos": "noun",
+   "pos": "phrase",
    "def": "the words \"In the name of Allah\", said by Muslims before starting things",
    "ex": "She said the Bismillah before she began eating.",
    "lessons": [
-    "rs_y10_sum1_23_03"
+    "rs_y10_sum1_23_03",
+    "rs_y10_sum2_24_05"
    ]
   },
   "du'a": {
    "w": "du'a",
    "pos": "noun",
    "def": "a personal prayer to God in a person's own words, at any time",
-   "ex": "Before the exam, he made a quiet du'a for help.",
+   "ex": "After Salah she made a du'a for her sick grandfather.",
    "lessons": [
-    "rs_y10_sum1_23_03"
+    "rs_y10_sum1_23_03",
+    "rs_y11_aut1_25_03"
    ]
   },
   "malaikah": {
@@ -87164,9 +87212,11 @@ window.WORDBANK={
    "w": "laylat al-qadr",
    "pos": "noun",
    "def": "the Night of Power, when the Qur'an was first sent down to the Prophet Muhammad",
-   "ex": "Many Muslims pray all night on Laylat al-Qadr.",
+   "ex": "Laylat al-Qadr is better than a thousand months.",
    "lessons": [
-    "rs_y10_sum1_23_04"
+    "rs_y10_sum1_23_04",
+    "rs_y11_aut1_25_04",
+    "rs_y11_aut1_25_06"
    ]
   },
   "al-qadr": {
@@ -87225,6 +87275,1620 @@ window.WORDBANK={
    "ex": "Muslims believe everyone will answer for their choices on that day.",
    "lessons": [
     "rs_y10_sum1_23_05"
+   ]
+  },
+  "barzakh": {
+   "w": "barzakh",
+   "pos": "noun",
+   "def": "the barrier or waiting time between death and the Day of Judgement",
+   "ex": "Nobody can come back from barzakh to change what they did.",
+   "lessons": [
+    "rs_y10_sum2_24_01",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "jannah": {
+   "w": "jannah",
+   "pos": "noun",
+   "def": "paradise, the garden where Muslims believe good people will live forever close to God",
+   "ex": "The Qur'an describes Jannah as a garden with rivers.",
+   "lessons": [
+    "rs_y10_sum2_24_01",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "jahannam": {
+   "w": "jahannam",
+   "pos": "noun",
+   "def": "hell, a place of fire and suffering for those who rejected God and did great wrong",
+   "ex": "Fear of Jahannam makes some Muslims think twice before doing wrong.",
+   "lessons": [
+    "rs_y10_sum2_24_01"
+   ]
+  },
+  "risalah": {
+   "w": "risalah",
+   "pos": "noun",
+   "def": "the Muslim belief that God sent prophets and messengers to guide people",
+   "ex": "The second sentence of the Shahadah is about Risalah.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y10_sum2_24_06",
+    "rs_y11_aut1_25_02"
+   ]
+  },
+  "messenger": {
+   "w": "messenger",
+   "pos": "noun",
+   "def": "a prophet who was also given a holy book or law from God; in Arabic, rasul",
+   "ex": "Musa was a messenger, because he was given the Torah.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y11_aut1_25_02",
+    "rs_y8_aut1_07_04",
+    "short_history_genghis_khan_a2b1"
+   ]
+  },
+  "khalifah": {
+   "w": "khalifah",
+   "pos": "noun",
+   "def": "a caretaker who looks after the earth on God's behalf",
+   "ex": "As khalifah, Muslims will answer to God for how they treated the earth.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y10_sum2_24_05",
+    "rs_y10_sum2_24_06",
+    "rs_y11_spr1_27_04",
+    "rs_y11_spr1_27_06"
+   ]
+  },
+  "seal of the prophets": {
+   "w": "seal of the prophets",
+   "pos": "noun",
+   "def": "a title for Muhammad, meaning he was the last prophet and completed God's message",
+   "ex": "Because Muhammad is the Seal of the Prophets, Muslims expect no new prophet.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y10_sum2_24_06",
+    "rs_y11_aut1_25_02"
+   ]
+  },
+  "sunnah": {
+   "w": "sunnah",
+   "pos": "noun",
+   "def": "the example of how the Prophet Muhammad lived, which Muslims try to follow",
+   "ex": "Eating with the right hand is part of the Sunnah.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y10_sum2_24_05",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "hadith": {
+   "w": "hadith",
+   "pos": "noun",
+   "def": "a recorded saying or action of the Prophet Muhammad",
+   "ex": "This Hadith tells Muslims to smile at their brother.",
+   "lessons": [
+    "rs_y10_sum2_24_02"
+   ]
+  },
+  "hijrah": {
+   "w": "hijrah",
+   "pos": "noun",
+   "def": "the Prophet's journey from Makkah to Madinah in 622, where the Muslim calendar begins",
+   "ex": "The Hijrah turned a small group of believers into a community.",
+   "lessons": [
+    "rs_y10_sum2_24_02"
+   ]
+  },
+  "qur'an": {
+   "w": "qur'an",
+   "pos": "noun",
+   "def": "the holy book of Islam, which Muslims believe is God's final, unchanged words, given to the Prophet Muhammad",
+   "ex": "The Qur'an has 114 surahs.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "authority": {
+   "w": "authority",
+   "pos": "noun",
+   "def": "the right to be trusted and obeyed when deciding what is right",
+   "ex": "The new manager doesn't have the authority to change our holidays.",
+   "lessons": [
+    "rs_y10_sum2_24_03",
+    "rs_y10_sum2_24_06",
+    "thinker_b2_21_hobbes",
+    "rs_y7_spr1_03_06",
+    "c2_pro_01_boardroom_rhetoric",
+    "sp_prep_c1_01"
+   ]
+  },
+  "hafiz": {
+   "w": "hafiz",
+   "pos": "noun",
+   "def": "a person who has learned the whole Qur'an by heart",
+   "ex": "She became a hafiz at the age of twelve.",
+   "lessons": [
+    "rs_y10_sum2_24_03",
+    "rs_y7_spr1_03_03"
+   ]
+  },
+  "tawrat": {
+   "w": "tawrat",
+   "pos": "noun",
+   "def": "the Torah, the holy book Muslims believe God gave to the prophet Musa",
+   "ex": "Jews still read the Tawrat today.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "zabur": {
+   "w": "zabur",
+   "pos": "noun",
+   "def": "the Psalms, the holy book Muslims believe God gave to the prophet Dawud",
+   "ex": "The Zabur is a book of songs praising God.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "injil": {
+   "w": "injil",
+   "pos": "noun",
+   "def": "the Gospel, the holy book Muslims believe God gave to the prophet Isa",
+   "ex": "The Qur'an says the Injil contained guidance and light.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "sahifah": {
+   "w": "sahifah",
+   "pos": "noun",
+   "def": "the Scrolls of Ibrahim, an early holy book Muslims believe has been lost",
+   "ex": "The Qur'an mentions the Sahifah of Ibrahim.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "people of the book": {
+   "w": "people of the book",
+   "pos": "noun",
+   "def": "Jews and Christians, who were given holy books by God before the Qur'an",
+   "ex": "The Qur'an tells Muslims to respect the People of the Book.",
+   "lessons": [
+    "rs_y10_sum2_24_03"
+   ]
+  },
+  "imamate": {
+   "w": "imamate",
+   "pos": "noun",
+   "def": "the Shi'a belief that God chose a line of perfect leaders, the Imams, from the Prophet's family; in Arabic, Imamah",
+   "ex": "The Imamate is one of the five Shi'a roots of faith.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "imam": {
+   "w": "imam",
+   "pos": "noun",
+   "def": "for Shi'a Muslims, a leader chosen by God from the Prophet's family to guide Muslims",
+   "ex": "In most mosques, the imam for a mixed group is a man.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y11_aut1_25_03",
+    "rs_y11_spr1_27_03"
+   ]
+  },
+  "caliph": {
+   "w": "caliph",
+   "pos": "noun",
+   "def": "a leader of the Muslim community after the Prophet, chosen by the community in Sunni belief",
+   "ex": "Abu Bakr was the first caliph.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "ahl al-bayt": {
+   "w": "ahl al-bayt",
+   "pos": "noun",
+   "def": "\"the people of the house\": the Prophet's close family, especially Fatimah, Ali and their children",
+   "ex": "Shi'a Muslims believe the Imams came from the Ahl al-Bayt.",
+   "lessons": [
+    "rs_y10_sum2_24_04"
+   ]
+  },
+  "infallible": {
+   "w": "infallible",
+   "pos": "adjective",
+   "def": "never making mistakes or doing wrong",
+   "ex": "Shi'a Muslims believe the Imams were infallible, protected by God from sin.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y11_sum1_29_03"
+   ]
+  },
+  "twelvers": {
+   "w": "twelvers",
+   "pos": "noun",
+   "def": "the largest group of Shi'a Muslims, who believe there were twelve Imams",
+   "ex": "Most Muslims in Iran and Iraq are Twelvers.",
+   "lessons": [
+    "rs_y10_sum2_24_04"
+   ]
+  },
+  "occultation": {
+   "w": "occultation",
+   "pos": "noun",
+   "def": "the hiding of the twelfth Imam by God since 874; in Arabic, ghaybah",
+   "ex": "During the occultation, Shi'a Muslims follow senior scholars.",
+   "lessons": [
+    "rs_y10_sum2_24_04"
+   ]
+  },
+  "mahdi": {
+   "w": "mahdi",
+   "pos": "noun",
+   "def": "\"the rightly guided one\": a leader Muslims believe will come near the end of time to fill the earth with justice",
+   "ex": "Twelver Shi'a Muslims believe the twelfth Imam will return as the Mahdi.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y10_sum2_24_06"
+   ]
+  },
+  "ashura": {
+   "w": "ashura",
+   "pos": "noun",
+   "def": "the day when Shi'a Muslims mourn the death of Imam Husayn at Karbala in 680",
+   "ex": "Many Sunni Muslims fast on Ashura to thank God for saving Musa.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y11_aut2_26_05",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "zakah": {
+   "w": "zakah",
+   "pos": "noun",
+   "def": "giving 2.5% of your savings each year to help the poor; one of the Five Pillars",
+   "ex": "Sara paid £300 in zakah on her £12,000 of savings.",
+   "lessons": [
+    "rs_y10_sum2_24_05",
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_05",
+    "rs_y11_aut1_25_06",
+    "rs_y11_spr2_28_03"
+   ]
+  },
+  "sadaqah": {
+   "w": "sadaqah",
+   "pos": "noun",
+   "def": "extra, voluntary giving or kindness, beyond what is required",
+   "ex": "Many Muslims gave sadaqah to help families fleeing the war.",
+   "lessons": [
+    "rs_y10_sum2_24_05",
+    "rs_y11_aut1_25_05",
+    "rs_y11_spr2_28_03"
+   ]
+  },
+  "halal": {
+   "w": "halal",
+   "pos": "adjective",
+   "def": "allowed by Islamic law, especially food",
+   "ex": "The animal must be killed in the halal way, with God's name said.",
+   "lessons": [
+    "rs_y10_sum2_24_05",
+    "rs_y11_aut2_26_04",
+    "rs_y7_sum2_06_04"
+   ]
+  },
+  "arba'een": {
+   "w": "arba'een",
+   "pos": "noun",
+   "def": "the day forty days after Ashura, when millions of Shi'a Muslims walk to Karbala to remember Imam Husayn",
+   "ex": "Arba'een is one of the biggest gatherings of people on earth.",
+   "lessons": [
+    "rs_y10_sum2_24_05"
+   ]
+  },
+  "five pillars": {
+   "w": "five pillars",
+   "pos": "noun",
+   "def": "the five main duties of Islam: saying the faith, praying, giving to the poor, fasting and the journey to Makkah",
+   "ex": "The Prophet said Islam is built on the Five Pillars.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "salah": {
+   "w": "salah",
+   "pos": "noun",
+   "def": "the set prayers Muslims say five times every day, facing Makkah",
+   "ex": "She keeps a prayer mat at work so she can do Salah at lunchtime.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_03",
+    "rs_y11_aut1_25_06",
+    "rs_y7_spr2_04_02"
+   ]
+  },
+  "sawm": {
+   "w": "sawm",
+   "pos": "noun",
+   "def": "fasting: going without food and drink from dawn to sunset, especially in Ramadan",
+   "ex": "Young children do not have to keep sawm.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_04",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "hajj": {
+   "w": "hajj",
+   "pos": "noun",
+   "def": "the journey to Makkah that every Muslim should make once in their life, if they are able",
+   "ex": "Her grandmother saved for twenty years to go on Hajj.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut2_26_01",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "ten obligatory acts": {
+   "w": "ten obligatory acts",
+   "pos": "noun",
+   "def": "the list of ten main duties used by Shi'a Muslims",
+   "ex": "Encouraging good is one of the Ten Obligatory Acts.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "khums": {
+   "w": "khums",
+   "pos": "noun",
+   "def": "a payment of one fifth (20%) of spare yearly income, made by Shi'a Muslims",
+   "ex": "Khums is paid on money left over after a year's living costs.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_05",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "obligatory": {
+   "w": "obligatory",
+   "pos": "adjective",
+   "def": "something you must do; a duty, not a choice",
+   "ex": "Prayer five times a day is obligatory for adult Muslims.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "world_na_tipping",
+    "rs_y7_spr2_04_02",
+    "gr_b2_stress_shift"
+   ]
+  },
+  "ibadah": {
+   "w": "ibadah",
+   "pos": "noun",
+   "def": "worship: anything done out of love and obedience to God",
+   "ex": "Muslims believe being honest at work can be a kind of ibadah.",
+   "lessons": [
+    "rs_y11_aut1_25_01"
+   ]
+  },
+  "ummah": {
+   "w": "ummah",
+   "pos": "noun",
+   "def": "the worldwide family of all Muslims",
+   "ex": "Fasting in the same month makes Muslims feel part of one Ummah.",
+   "lessons": [
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut2_26_01",
+    "rs_y11_aut2_26_06",
+    "rs_y7_spr2_04_02"
+   ]
+  },
+  "sincere": {
+   "w": "sincere",
+   "pos": "adjective",
+   "def": "honest and meant from the heart, not just said",
+   "ex": "Her apology sounded sincere, so I forgave her.",
+   "lessons": [
+    "rs_y11_aut1_25_02",
+    "speaking_c1_the_tone_desk_home_and_school",
+    "b2_79_making_a_complaint"
+   ]
+  },
+  "adhan": {
+   "w": "adhan",
+   "pos": "noun",
+   "def": "the call to prayer, sung out from the mosque before each of the five daily prayers",
+   "ex": "The Shahadah is part of the adhan.",
+   "lessons": [
+    "rs_y11_aut1_25_02"
+   ]
+  },
+  "rak'ah": {
+   "w": "rak'ah",
+   "pos": "noun",
+   "def": "one complete round of the set moves and words of prayer",
+   "ex": "The Fajr prayer has two rak'ahs.",
+   "lessons": [
+    "rs_y11_aut1_25_03"
+   ]
+  },
+  "wudu": {
+   "w": "wudu",
+   "pos": "noun",
+   "def": "the washing Muslims do in a set order before praying",
+   "ex": "He did wudu at the taps before going into the prayer hall.",
+   "lessons": [
+    "rs_y11_aut1_25_03",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "niyyah": {
+   "w": "niyyah",
+   "pos": "noun",
+   "def": "the intention in your heart to do an act for God",
+   "ex": "Wudu begins with niyyah, deciding to pray.",
+   "lessons": [
+    "rs_y11_aut1_25_03"
+   ]
+  },
+  "qiblah": {
+   "w": "qiblah",
+   "pos": "noun",
+   "def": "the direction of the Ka'bah in Makkah, which Muslims face to pray",
+   "ex": "Her phone app shows the qiblah when she travels.",
+   "lessons": [
+    "rs_y11_aut1_25_03",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "mihrab": {
+   "w": "mihrab",
+   "pos": "noun",
+   "def": "the arch in a mosque wall that shows the direction of Makkah",
+   "ex": "The imam stands in front of the mihrab.",
+   "lessons": [
+    "rs_y11_aut1_25_03"
+   ]
+  },
+  "jummah": {
+   "w": "jummah",
+   "pos": "noun",
+   "def": "the special midday prayer on Friday, said together at the mosque with a talk",
+   "ex": "The khutbah is given before Jummah prayer.",
+   "lessons": [
+    "rs_y11_aut1_25_03",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "khutbah": {
+   "w": "khutbah",
+   "pos": "noun",
+   "def": "the talk given by the imam before Friday prayer",
+   "ex": "This week's khutbah was about being kind to neighbours.",
+   "lessons": [
+    "rs_y11_aut1_25_03"
+   ]
+  },
+  "ramadan": {
+   "w": "ramadan",
+   "pos": "noun",
+   "def": "the ninth month of the Muslim year, when Muslims fast every day",
+   "ex": "Muslims believe the Qur'an was first sent down in Ramadan.",
+   "lessons": [
+    "rs_y11_aut1_25_04",
+    "rs_y11_aut2_26_05"
+   ]
+  },
+  "suhur": {
+   "w": "suhur",
+   "pos": "noun",
+   "def": "the meal Muslims eat before dawn during Ramadan",
+   "ex": "They set an alarm for suhur at half past three.",
+   "lessons": [
+    "rs_y11_aut1_25_04"
+   ]
+  },
+  "iftar": {
+   "w": "iftar",
+   "pos": "noun",
+   "def": "the meal that breaks the fast at sunset",
+   "ex": "The mosque holds a free iftar every Friday in Ramadan.",
+   "lessons": [
+    "rs_y11_aut1_25_04"
+   ]
+  },
+  "exempt": {
+   "w": "exempt",
+   "pos": "adjective",
+   "def": "let off a duty that other people must do",
+   "ex": "Young children and sick people are exempt from fasting.",
+   "lessons": [
+    "rs_y11_aut1_25_04",
+    "world_mena_ramadan"
+   ]
+  },
+  "fidyah": {
+   "w": "fidyah",
+   "pos": "noun",
+   "def": "a payment to feed a poor person for each fast day a Muslim can never make up",
+   "ex": "Her grandfather pays fidyah because he is too frail to fast.",
+   "lessons": [
+    "rs_y11_aut1_25_04"
+   ]
+  },
+  "taqwa": {
+   "w": "taqwa",
+   "pos": "noun",
+   "def": "being always aware of God and wanting to please God",
+   "ex": "The Qur'an says fasting helps Muslims grow in taqwa.",
+   "lessons": [
+    "rs_y11_aut1_25_04"
+   ]
+  },
+  "self-discipline": {
+   "w": "self-discipline",
+   "pos": "noun",
+   "def": "the ability to control what you want and do what is right",
+   "ex": "Fasting all day takes great self-discipline.",
+   "lessons": [
+    "rs_y11_aut1_25_04",
+    "talk_phones_in_schools_b2c1"
+   ]
+  },
+  "lunar calendar": {
+   "w": "lunar calendar",
+   "pos": "noun",
+   "def": "a calendar whose months follow the moon",
+   "ex": "Because Islam uses a lunar calendar, Ramadan comes about 11 days earlier each year.",
+   "lessons": [
+    "rs_y11_aut1_25_04"
+   ]
+  },
+  "nisab": {
+   "w": "nisab",
+   "pos": "noun",
+   "def": "the minimum amount of savings a Muslim must have before zakah is due, worth about 85 g of gold or 595 g of silver",
+   "ex": "His savings are below the nisab, so he does not pay zakah.",
+   "lessons": [
+    "rs_y11_aut1_25_05",
+    "rs_y11_aut1_25_06"
+   ]
+  },
+  "purify": {
+   "w": "purify",
+   "pos": "verb",
+   "def": "to make clean and free from anything bad",
+   "ex": "Muslims believe zakah purifies the heart of greed.",
+   "lessons": [
+    "rs_y11_aut1_25_05",
+    "ts_penicillin_b2",
+    "rs_y8_sum2_12_06"
+   ]
+  },
+  "needy": {
+   "w": "needy",
+   "pos": "adjective",
+   "def": "not having enough money for the basic things in life",
+   "ex": "Zakah is given to the poor and the needy.",
+   "lessons": [
+    "rs_y11_aut1_25_05"
+   ]
+  },
+  "voluntary": {
+   "w": "voluntary",
+   "pos": "adjective",
+   "def": "done because you choose to, not because you must",
+   "ex": "The Ashura fast is voluntary, unlike the fast of Ramadan.",
+   "lessons": [
+    "rs_y11_aut1_25_05",
+    "rs_y11_aut2_26_05",
+    "bc_ielts_opinion_essay_b2c1"
+   ]
+  },
+  "makkah": {
+   "w": "makkah",
+   "pos": "noun",
+   "def": "the city in Saudi Arabia where the Ka'bah stands; the holiest city in Islam",
+   "ex": "The Prophet Muhammad was born in Makkah.",
+   "lessons": [
+    "rs_y11_aut2_26_01"
+   ]
+  },
+  "umrah": {
+   "w": "umrah",
+   "pos": "noun",
+   "def": "a shorter pilgrimage to Makkah that can be made at any time of year",
+   "ex": "Umrah is a good deed, but it does not replace Hajj.",
+   "lessons": [
+    "rs_y11_aut2_26_01"
+   ]
+  },
+  "dhul hijjah": {
+   "w": "dhul hijjah",
+   "pos": "noun",
+   "def": "the twelfth month of the Muslim year, when Hajj takes place",
+   "ex": "The main days of Hajj are the 8th to the 12th of Dhul Hijjah.",
+   "lessons": [
+    "rs_y11_aut2_26_01"
+   ]
+  },
+  "zamzam": {
+   "w": "zamzam",
+   "pos": "noun",
+   "def": "the well in Makkah that Muslims believe God gave to Hajar and Isma'il",
+   "ex": "Pilgrims often bring Zamzam water home for their families.",
+   "lessons": [
+    "rs_y11_aut2_26_01"
+   ]
+  },
+  "equality": {
+   "w": "equality",
+   "pos": "noun",
+   "def": "being treated as the same in worth, whoever you are",
+   "ex": "The plain white clothes of Hajj show equality before God.",
+   "lessons": [
+    "rs_y11_aut2_26_01",
+    "world_eu_nordic",
+    "world_eu_nordic_a2",
+    "world_mena_women",
+    "gr_warmup_b2_hot_takes_gender",
+    "epicurean_04_the_garden_community",
+    "rs_y9_spr2_16_06"
+   ]
+  },
+  "ihram": {
+   "w": "ihram",
+   "pos": "noun",
+   "def": "the special state of being ready for Hajj, with plain clothes and strict rules",
+   "ex": "In ihram, pilgrims may not wear perfume or argue.",
+   "lessons": [
+    "rs_y11_aut2_26_02",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "tawaf": {
+   "w": "tawaf",
+   "pos": "noun",
+   "def": "walking seven times around the Ka'bah, anticlockwise, while praying",
+   "ex": "Tawaf shows that God is at the centre of a Muslim's life.",
+   "lessons": [
+    "rs_y11_aut2_26_02",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "sa'y": {
+   "w": "sa'y",
+   "pos": "noun",
+   "def": "walking seven times between the hills of Safa and Marwah, remembering Hajar",
+   "ex": "During sa'y, pilgrims remember how Hajar trusted God.",
+   "lessons": [
+    "rs_y11_aut2_26_02",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "arafat": {
+   "w": "arafat",
+   "pos": "noun",
+   "def": "the plain near Makkah where pilgrims stand and pray on the 9th day of Hajj",
+   "ex": "The day at Arafat is the most important part of Hajj.",
+   "lessons": [
+    "rs_y11_aut2_26_02"
+   ]
+  },
+  "wuquf": {
+   "w": "wuquf",
+   "pos": "noun",
+   "def": "standing before God in prayer at Arafat, from noon until sunset",
+   "ex": "Without wuquf, a pilgrim has not made Hajj.",
+   "lessons": [
+    "rs_y11_aut2_26_02",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "muzdalifah": {
+   "w": "muzdalifah",
+   "pos": "noun",
+   "def": "the open place where pilgrims spend the night after Arafat and collect pebbles",
+   "ex": "At Muzdalifah, pilgrims sleep under the stars.",
+   "lessons": [
+    "rs_y11_aut2_26_02"
+   ]
+  },
+  "mina": {
+   "w": "mina",
+   "pos": "noun",
+   "def": "the valley of tents near Makkah where the three pillars stand",
+   "ex": "Pilgrims stay in Mina for several nights.",
+   "lessons": [
+    "rs_y11_aut2_26_02"
+   ]
+  },
+  "jamarat": {
+   "w": "jamarat",
+   "pos": "noun",
+   "def": "the three stone pillars at Mina that pilgrims throw pebbles at, to reject evil",
+   "ex": "On the 10th day, pilgrims stone the largest of the Jamarat.",
+   "lessons": [
+    "rs_y11_aut2_26_02",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "shaytan": {
+   "w": "shaytan",
+   "pos": "noun",
+   "def": "the devil, who Muslims believe tempts people to disobey God",
+   "ex": "Ibrahim drove Shaytan away with stones.",
+   "lessons": [
+    "rs_y11_aut2_26_02"
+   ]
+  },
+  "jihad": {
+   "w": "jihad",
+   "pos": "noun",
+   "def": "striving or struggling in God's way; making a real effort to do what God wants",
+   "ex": "For most Muslims, jihad means the daily struggle to be a better person.",
+   "lessons": [
+    "rs_y11_aut2_26_03",
+    "rs_y11_spr2_28_02"
+   ]
+  },
+  "greater jihad": {
+   "w": "greater jihad",
+   "pos": "noun",
+   "def": "the struggle inside every Muslim to resist wrong and live as God wants",
+   "ex": "Getting up early to pray is part of the greater jihad.",
+   "lessons": [
+    "rs_y11_aut2_26_03",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "lesser jihad": {
+   "w": "lesser jihad",
+   "pos": "noun",
+   "def": "fighting to defend people or Islam, allowed only under strict rules",
+   "ex": "A lesser jihad must stop when the enemy offers peace.",
+   "lessons": [
+    "rs_y11_aut2_26_03",
+    "rs_y11_aut2_26_06",
+    "rs_y8_spr2_10_03"
+   ]
+  },
+  "striving": {
+   "w": "striving",
+   "pos": "noun",
+   "def": "making a great effort to reach something hard",
+   "ex": "The Qur'an promises guidance to those who keep striving for God.",
+   "lessons": [
+    "rs_y11_aut2_26_03"
+   ]
+  },
+  "self-defence": {
+   "w": "self-defence",
+   "pos": "noun",
+   "def": "protecting yourself or others from an attack",
+   "ex": "Most Christians and Muslims accept fighting in self-defence as a last resort.",
+   "lessons": [
+    "rs_y11_aut2_26_03",
+    "rs_y11_spr2_28_02"
+   ]
+  },
+  "last resort": {
+   "w": "last resort",
+   "pos": "noun",
+   "def": "something you do only when every other way has been tried and has failed",
+   "ex": "Fighting is only allowed as a last resort.",
+   "lessons": [
+    "rs_y11_aut2_26_03"
+   ]
+  },
+  "terrorism": {
+   "w": "terrorism",
+   "pos": "noun",
+   "def": "using violence against ordinary people to frighten them and get what you want",
+   "ex": "Muslim leaders teach that terrorism breaks every rule of jihad.",
+   "lessons": [
+    "rs_y11_aut2_26_03",
+    "rs_y11_spr2_28_01",
+    "rs_y8_spr2_10_03",
+    "rs_y11_sum2_30_03"
+   ]
+  },
+  "islamophobia": {
+   "w": "islamophobia",
+   "pos": "noun",
+   "def": "unfair fear, dislike or hatred of Muslims or Islam",
+   "ex": "Misunderstanding the word jihad can lead to Islamophobia.",
+   "lessons": [
+    "rs_y11_aut2_26_03"
+   ]
+  },
+  "id-ul-adha": {
+   "w": "id-ul-adha",
+   "pos": "noun",
+   "def": "the Muslim festival of sacrifice, on the 10th of Dhul Hijjah, remembering Ibrahim's test",
+   "ex": "On Id-ul-Adha, a third of the meat goes to the poor.",
+   "lessons": [
+    "rs_y11_aut2_26_04",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "id": {
+   "w": "id",
+   "pos": "noun",
+   "def": "the Arabic word for a festival, often written Eid",
+   "ex": "There are two Ids in the Muslim year.",
+   "lessons": [
+    "rs_y11_aut2_26_04"
+   ]
+  },
+  "qurbani": {
+   "w": "qurbani",
+   "pos": "noun",
+   "def": "the sacrifice of an animal at Id-ul-Adha, with the meat shared out",
+   "ex": "Many families give their qurbani to a charity.",
+   "lessons": [
+    "rs_y11_aut2_26_04"
+   ]
+  },
+  "ram": {
+   "w": "ram",
+   "pos": "noun",
+   "def": "a male sheep",
+   "ex": "God gave Ibrahim a ram to sacrifice in place of his son.",
+   "lessons": [
+    "rs_y11_aut2_26_04"
+   ]
+  },
+  "piety": {
+   "w": "piety",
+   "pos": "noun",
+   "def": "real love of God and the wish to obey God",
+   "ex": "The Qur'an says it is piety, not meat, that reaches God.",
+   "lessons": [
+    "rs_y11_aut2_26_04",
+    "short_history_charlemagne"
+   ]
+  },
+  "obedience": {
+   "w": "obedience",
+   "pos": "noun",
+   "def": "doing what you are told by someone with the right to tell you",
+   "ex": "Id-ul-Adha remembers Ibrahim's obedience to God.",
+   "lessons": [
+    "rs_y11_aut2_26_04",
+    "thinker_b2_37_arendt",
+    "ts_montessori_b2",
+    "wp_38_the_social_contract",
+    "rs_y8_aut1_07_06"
+   ]
+  },
+  "id-ul-fitr": {
+   "w": "id-ul-fitr",
+   "pos": "noun",
+   "def": "the Muslim festival of breaking the fast, at the end of Ramadan",
+   "ex": "On Id-ul-Fitr, families share sweets and visit each other.",
+   "lessons": [
+    "rs_y11_aut2_26_05",
+    "rs_y11_aut2_26_06"
+   ]
+  },
+  "zakat-ul-fitr": {
+   "w": "zakat-ul-fitr",
+   "pos": "noun",
+   "def": "a small gift for the poor, given for each person before the Id-ul-Fitr prayers",
+   "ex": "Zakat-ul-fitr means poor families can celebrate Id too.",
+   "lessons": [
+    "rs_y11_aut2_26_05"
+   ]
+  },
+  "muharram": {
+   "w": "muharram",
+   "pos": "noun",
+   "def": "the first month of the Muslim year",
+   "ex": "Shi'a Muslims mourn Husayn for the first ten days of Muharram.",
+   "lessons": [
+    "rs_y11_aut2_26_05"
+   ]
+  },
+  "karbala": {
+   "w": "karbala",
+   "pos": "noun",
+   "def": "the place in Iraq where Husayn was killed in 680 CE, now a shrine city",
+   "ex": "Millions of pilgrims visit Karbala every year.",
+   "lessons": [
+    "rs_y11_aut2_26_05"
+   ]
+  },
+  "mourning": {
+   "w": "mourning",
+   "pos": "noun",
+   "def": "showing deep sadness after someone has died",
+   "ex": "After his death she withdrew from public life and spent decades in deep mourning, dressed in black for the rest of her life.",
+   "lessons": [
+    "rs_y11_aut2_26_05",
+    "short_history_queen_victoria",
+    "wp_21_the_teacher"
+   ]
+  },
+  "procession": {
+   "w": "procession",
+   "pos": "noun",
+   "def": "a group of people walking together slowly, as part of a religious event",
+   "ex": "The mourners walked in a slow procession behind the coffin, all dressed in black.",
+   "lessons": [
+    "rs_y11_aut2_26_05",
+    "short_history_the_olympic_games",
+    "techniques_the_devoted_friend",
+    "techniques_the_emperors_new_clothes",
+    "dewey_palace_architecture"
+   ]
+  },
+  "marriage": {
+   "w": "marriage",
+   "pos": "noun",
+   "def": "a legal and, for believers, holy union between two people, meant to last for life",
+   "ex": "Christians see marriage as a lifelong promise made before God.",
+   "lessons": [
+    "rs_y11_spr1_27_01",
+    "world_sa_marriage_a2",
+    "short_history_the_tudors_a2b1"
+   ]
+  },
+  "vow": {
+   "w": "vow",
+   "pos": "noun",
+   "def": "a serious, solemn promise",
+   "ex": "The couple made a vow to stay together for better, for worse.",
+   "lessons": [
+    "rs_y11_spr1_27_01",
+    "short_history_the_knights_templar",
+    "techniques_romeo_and_juliet",
+    "rs_y7_aut1_01_03",
+    "rs_y8_spr1_09_02",
+    "rs_y8_spr1_09_06"
+   ]
+  },
+  "nikah": {
+   "w": "nikah",
+   "pos": "noun",
+   "def": "a Muslim wedding: a contract that the bride and groom freely agree to",
+   "ex": "Two witnesses were present at the nikah.",
+   "lessons": [
+    "rs_y11_spr1_27_01",
+    "rs_y9_spr2_16_02"
+   ]
+  },
+  "mahr": {
+   "w": "mahr",
+   "pos": "noun",
+   "def": "a gift of money or something valuable that a Muslim groom gives to his bride, which is hers to keep",
+   "ex": "Yusuf gave Aisha a gold necklace as her mahr.",
+   "lessons": [
+    "rs_y11_spr1_27_01",
+    "rs_y8_spr1_09_03"
+   ]
+  },
+  "nuclear family": {
+   "w": "nuclear family",
+   "pos": "noun",
+   "def": "parents and their children living together",
+   "ex": "Many people still think of a nuclear family when they hear the word 'family'.",
+   "lessons": [
+    "rs_y11_spr1_27_01"
+   ]
+  },
+  "extended family": {
+   "w": "extended family",
+   "pos": "noun",
+   "def": "a family that includes grandparents, aunts, uncles or cousins, often living together or close by",
+   "ex": "Yusuf grew up in an extended family with his grandparents upstairs.",
+   "lessons": [
+    "rs_y11_spr1_27_01",
+    "talk_family_and_friends_b2c1",
+    "world_la_family",
+    "qf_falsefriend_italian_parenti"
+   ]
+  },
+  "sex before marriage": {
+   "w": "sex before marriage",
+   "pos": "noun",
+   "def": "a sexual relationship between two people who are not married to each other",
+   "ex": "Muslims believe sex before marriage is forbidden.",
+   "lessons": [
+    "rs_y11_spr1_27_02"
+   ]
+  },
+  "adultery": {
+   "w": "adultery",
+   "pos": "noun",
+   "def": "a sexual relationship between a married person and someone who is not their husband or wife",
+   "ex": "The court accused the queen of adultery, naming several men she was said to have met in secret while still married to the king.",
+   "lessons": [
+    "rs_y11_spr1_27_02",
+    "rs_y11_spr1_27_06",
+    "short_history_anne_boleyn",
+    "short_history_the_tudors",
+    "rs_y7_sum2_06_02",
+    "rs_y11_sum2_30_01"
+   ]
+  },
+  "homosexuality": {
+   "w": "homosexuality",
+   "pos": "noun",
+   "def": "being sexually attracted to people of the same sex",
+   "ex": "Christians have different views about homosexuality.",
+   "lessons": [
+    "rs_y11_spr1_27_02"
+   ]
+  },
+  "heterosexuality": {
+   "w": "heterosexuality",
+   "pos": "noun",
+   "def": "being sexually attracted to people of the opposite sex",
+   "ex": "Traditional teaching says marriage is for a heterosexual couple.",
+   "lessons": [
+    "rs_y11_spr1_27_02"
+   ]
+  },
+  "civil partnership": {
+   "w": "civil partnership",
+   "pos": "noun",
+   "def": "a legal union for a couple, with the same rights as marriage, but without a wedding",
+   "ex": "A law of 2004 created civil partnerships for same-sex couples.",
+   "lessons": [
+    "rs_y11_spr1_27_02"
+   ]
+  },
+  "family planning": {
+   "w": "family planning",
+   "pos": "noun",
+   "def": "choosing when to have children and how many to have",
+   "ex": "The Church of England sees family planning as responsible parenthood.",
+   "lessons": [
+    "rs_y11_spr1_27_02",
+    "rs_y9_spr2_16_05"
+   ]
+  },
+  "contraception": {
+   "w": "contraception",
+   "pos": "noun",
+   "def": "methods used to stop a pregnancy from starting",
+   "ex": "The Catholic Church teaches that artificial contraception is wrong.",
+   "lessons": [
+    "rs_y11_spr1_27_02",
+    "rs_y11_spr1_27_06",
+    "rs_y9_spr2_16_05",
+    "rs_y11_sum2_30_01"
+   ]
+  },
+  "natural family planning": {
+   "w": "natural family planning",
+   "pos": "noun",
+   "def": "avoiding pregnancy by not having sex on the days in the month when a baby is likely",
+   "ex": "Natural family planning is the only method the Catholic Church allows.",
+   "lessons": [
+    "rs_y11_spr1_27_02"
+   ]
+  },
+  "gender equality": {
+   "w": "gender equality",
+   "pos": "noun",
+   "def": "men and women having the same rights, respect and chances",
+   "ex": "Galatians 3:28 is often used to support gender equality.",
+   "lessons": [
+    "rs_y11_spr1_27_03",
+    "rs_y11_spr1_27_06"
+   ]
+  },
+  "image of god": {
+   "w": "image of god",
+   "pos": "noun",
+   "def": "the belief that every human is made to be like God in some way, and so is precious",
+   "ex": "Both men and women are made in the image of God.",
+   "lessons": [
+    "rs_y11_spr1_27_03"
+   ]
+  },
+  "complementary roles": {
+   "w": "complementary roles",
+   "pos": "noun",
+   "def": "different jobs for men and women that fit together, each equally valuable",
+   "ex": "Some Muslims believe in complementary roles at home.",
+   "lessons": [
+    "rs_y11_spr1_27_03"
+   ]
+  },
+  "priest": {
+   "w": "priest",
+   "pos": "noun",
+   "def": "a person given authority to lead worship and the sacraments in a church",
+   "ex": "In the Catholic Church, only men can become a priest.",
+   "lessons": [
+    "rs_y11_spr1_27_03",
+    "behind_the_screen_spotlight_a2b1",
+    "epicurean_25_gassendi_life",
+    "short_history_the_aztecs_a2b1",
+    "short_history_the_maya_a2b1"
+   ]
+  },
+  "sexism": {
+   "w": "sexism",
+   "pos": "noun",
+   "def": "prejudice or discrimination against people because of their sex, usually against women",
+   "ex": "Both Christians and Muslims teach that sexism is wrong.",
+   "lessons": [
+    "rs_y11_spr1_27_03"
+   ]
+  },
+  "big bang theory": {
+   "w": "big bang theory",
+   "pos": "noun",
+   "def": "the scientific idea that the universe began about 13.8 billion years ago from one tiny, hot point and has been spreading out ever since",
+   "ex": "Many Christians accept the Big Bang theory as the way God created.",
+   "lessons": [
+    "rs_y11_spr1_27_04"
+   ]
+  },
+  "dominion": {
+   "w": "dominion",
+   "pos": "noun",
+   "def": "being in charge of the earth and its animals",
+   "ex": "For three centuries the empire held dominion over half the known world — and then, within a single generation, lost everything.",
+   "lessons": [
+    "rs_y11_spr1_27_04",
+    "techniques_the_masque_of_the_red_death",
+    "rs_y11_sum2_30_02"
+   ]
+  },
+  "amanah": {
+   "w": "amanah",
+   "pos": "noun",
+   "def": "a trust: something valuable handed to a person to look after carefully",
+   "ex": "Muslims see the earth as an amanah from God.",
+   "lessons": [
+    "rs_y11_spr1_27_04"
+   ]
+  },
+  "pollution": {
+   "w": "pollution",
+   "pos": "noun",
+   "def": "making air, water or land dirty and harmful",
+   "ex": "Air pollution is a serious problem in several big cities.",
+   "lessons": [
+    "rs_y11_spr1_27_04",
+    "world_sa_cities",
+    "su_a2_77_budget",
+    "b1_32_environmental_reading",
+    "cae_essay_practice_2",
+    "IELTS-Reading-Practice-Test-2",
+    "talk_cars_in_cities_a2b1",
+    "talk_climate_action_a2b1",
+    "talk_plastic_a2b1",
+    "talk_free_public_transport_a2b1"
+   ]
+  },
+  "animal experimentation": {
+   "w": "animal experimentation",
+   "pos": "noun",
+   "def": "testing medicines or products on live animals",
+   "ex": "Most Muslims accept animal experimentation only for necessary medicines.",
+   "lessons": [
+    "rs_y11_spr1_27_04"
+   ]
+  },
+  "sanctity of life": {
+   "w": "sanctity of life",
+   "pos": "noun",
+   "def": "the belief that every human life is holy and precious because it is a gift from God",
+   "ex": "The sanctity of life is a key reason many Christians oppose the death penalty.",
+   "lessons": [
+    "rs_y11_spr1_27_05",
+    "rs_y11_spr1_27_06",
+    "rs_y11_spr2_28_05",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "quality of life": {
+   "w": "quality of life",
+   "pos": "noun",
+   "def": "how good a person's life is, including their happiness, health and freedom from pain",
+   "ex": "Humanists say quality of life should guide decisions about euthanasia.",
+   "lessons": [
+    "rs_y11_spr1_27_05",
+    "rs_y11_spr1_27_06"
+   ]
+  },
+  "abortion": {
+   "w": "abortion",
+   "pos": "noun",
+   "def": "ending a pregnancy on purpose so that it does not lead to the birth of a baby",
+   "ex": "The Abortion Act 1967 made abortion legal in some circumstances.",
+   "lessons": [
+    "rs_y11_spr1_27_05"
+   ]
+  },
+  "pro-life": {
+   "w": "pro-life",
+   "pos": "adjective",
+   "def": "believing that the unborn child has a right to life that must be protected",
+   "ex": "Many Catholics belong to pro-life groups.",
+   "lessons": [
+    "rs_y11_spr1_27_05"
+   ]
+  },
+  "pro-choice": {
+   "w": "pro-choice",
+   "pos": "adjective",
+   "def": "believing that a woman should have the right to decide whether to have an abortion",
+   "ex": "Humanists are generally pro-choice.",
+   "lessons": [
+    "rs_y11_spr1_27_05"
+   ]
+  },
+  "euthanasia": {
+   "w": "euthanasia",
+   "pos": "noun",
+   "def": "ending someone's life on purpose to end their suffering; sometimes called \"mercy killing\"",
+   "ex": "Euthanasia is against the law in the UK.",
+   "lessons": [
+    "rs_y11_spr1_27_05",
+    "rs_y11_spr1_27_06",
+    "rs_y11_sum2_30_02"
+   ]
+  },
+  "hospice": {
+   "w": "hospice",
+   "pos": "noun",
+   "def": "a place that cares for people who are dying, keeping them comfortable and supporting their families",
+   "ex": "Cicely Saunders opened the first modern hospice in 1967.",
+   "lessons": [
+    "rs_y11_spr1_27_05"
+   ]
+  },
+  "humanist": {
+   "w": "humanist",
+   "pos": "noun",
+   "def": "a person who lives a good life without religion, using reason and care for others",
+   "ex": "A humanist believes this life is the only one we have.",
+   "lessons": [
+    "rs_y11_spr1_27_05",
+    "rs_y7_aut1_01_01",
+    "epicurean_24_humanist_epicureans"
+   ]
+  },
+  "peace": {
+   "w": "peace",
+   "pos": "noun",
+   "def": "not only an end to fighting, but harmony, where people trust each other and live well together",
+   "ex": "Isaiah imagined a world of peace where swords become ploughs.",
+   "lessons": [
+    "rs_y11_spr2_28_01",
+    "epicurean_12_ataraxia_aponia",
+    "short_history_nelson_mandela_a2b1"
+   ]
+  },
+  "forgiveness": {
+   "w": "forgiveness",
+   "pos": "noun",
+   "def": "choosing to stop blaming someone and let go of anger towards them for a wrong they did",
+   "ex": "Gee Walker showed forgiveness towards her son's killers.",
+   "lessons": [
+    "rs_y11_spr2_28_01",
+    "rs_y11_spr2_28_05",
+    "rs_y11_spr2_28_06",
+    "techniques_god_sees_the_truth",
+    "ml_13_the_apology",
+    "wp_15_the_garden",
+    "sp_prep_a2_09"
+   ]
+  },
+  "salaam": {
+   "w": "salaam",
+   "pos": "noun",
+   "def": "the Arabic word for peace, from the same root as the word Islam",
+   "ex": "Muslims greet each other with salaam: 'As-salamu alaykum'.",
+   "lessons": [
+    "rs_y11_spr2_28_01"
+   ]
+  },
+  "conflict": {
+   "w": "conflict",
+   "pos": "noun",
+   "def": "a serious disagreement or fight between people, groups or countries",
+   "ex": "There's a conflict between what the workers want and what the managers want.",
+   "lessons": [
+    "rs_y11_spr2_28_01",
+    "thinker_b2_28_hegel",
+    "world_sa_smiles",
+    "world_ssa_safari",
+    "rs_y9_aut2_14_01",
+    "c2_pro_17_organisational_politics",
+    "b2_12_workplace_ethics",
+    "discuss_b2_iran_us_europe_reacts",
+    "qf_pronunciation_noun_verb_stress",
+    "sp_prep_b1_31"
+   ]
+  },
+  "violence": {
+   "w": "violence",
+   "pos": "noun",
+   "def": "using force to hurt people or damage things",
+   "ex": "Most Christians and Muslims believe violence at a protest is wrong.",
+   "lessons": [
+    "rs_y11_spr2_28_01"
+   ]
+  },
+  "protest": {
+   "w": "protest",
+   "pos": "noun",
+   "def": "a public way of showing that you strongly disagree with something, such as a march",
+   "ex": "The coach lodged a protest with the judges, arguing that the result should be changed.",
+   "lessons": [
+    "rs_y11_spr2_28_01",
+    "story_a2b1_dorando_marathon",
+    "story_b2_dorando_marathon",
+    "behind_the_screen_suffragette_a2b1",
+    "short_history_nelson_mandela_a2b1",
+    "short_history_the_boston_tea_party_a2b1",
+    "discuss_a2_taking_to_the_streets",
+    "qf_pronunciation_noun_verb_stress",
+    "short_history_the_suffragettes_a2b1"
+   ]
+  },
+  "just war": {
+   "w": "just war",
+   "pos": "noun",
+   "def": "a war that passes a set of fair rules, such as a good reason, a proper leader and keeping civilians safe",
+   "ex": "St Thomas Aquinas set out rules for a just war.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "holy war": {
+   "w": "holy war",
+   "pos": "noun",
+   "def": "a war fought for a religious reason, which the fighters believe God approves",
+   "ex": "Almost all Christians now reject the Crusades as a holy war.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "pacifism": {
+   "w": "pacifism",
+   "pos": "noun",
+   "def": "the belief that war and violence are always wrong",
+   "ex": "Quakers are known for their pacifism.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_06",
+    "gr_warmup_b2_hot_takes_conflict",
+    "rs_y11_sum2_30_03"
+   ]
+  },
+  "conscientious objector": {
+   "w": "conscientious objector",
+   "pos": "noun",
+   "def": "a person who refuses to fight in a war because they believe it is morally wrong",
+   "ex": "Many conscientious objectors in 1916 were Christians.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y8_spr2_10_02"
+   ]
+  },
+  "civilian": {
+   "w": "civilian",
+   "pos": "noun",
+   "def": "an ordinary person who is not a soldier",
+   "ex": "The rules of war say civilians must be kept safe.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_03",
+    "short_history_hiroshima_a2b1",
+    "ib_lesson_techniques_owl_creek_bridge"
+   ]
+  },
+  "weapons of mass destruction": {
+   "w": "weapons of mass destruction",
+   "pos": "noun",
+   "def": "nuclear, chemical or biological weapons that can kill huge numbers of people at once",
+   "ex": "Most Christians and Muslims believe weapons of mass destruction should never be used.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "deterrence": {
+   "w": "deterrence",
+   "pos": "noun",
+   "def": "putting someone off doing something by making them fear what will happen",
+   "ex": "Some people say nuclear weapons keep the peace through deterrence.",
+   "lessons": [
+    "rs_y11_spr2_28_02",
+    "rs_y11_spr2_28_04",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "victim": {
+   "w": "victim",
+   "pos": "noun",
+   "def": "a person who is harmed by something, such as a war or a crime",
+   "ex": "Refugees are among the victims of war.",
+   "lessons": [
+    "rs_y11_spr2_28_03",
+    "bc_account_of_a_crime_b2c1",
+    "discuss_b2c1_power_and_accountability",
+    "qf_collocation_rob_steal"
+   ]
+  },
+  "peacemaking": {
+   "w": "peacemaking",
+   "pos": "noun",
+   "def": "working to stop conflict and bring enemies together",
+   "ex": "Pastor James and Imam Ashafa are famous for their peacemaking in Nigeria.",
+   "lessons": [
+    "rs_y11_spr2_28_03"
+   ]
+  },
+  "interfaith": {
+   "w": "interfaith",
+   "pos": "adjective",
+   "def": "involving people of different religions working or talking together",
+   "ex": "The mosque and the church held an interfaith meal for peace.",
+   "lessons": [
+    "rs_y11_spr2_28_03"
+   ]
+  },
+  "crime": {
+   "w": "crime",
+   "pos": "noun",
+   "def": "an action that breaks the law of a country",
+   "ex": "Poverty and addiction can both be roots of crime.",
+   "lessons": [
+    "rs_y11_spr2_28_04",
+    "world_sa_marriage_a2",
+    "behind_the_screen_the_imitation_game_a2b1",
+    "short_history_agatha_christie_a2b1",
+    "short_history_the_knights_templar_a2b1",
+    "short_history_the_tudors_a2b1",
+    "lesson_27_past_perfect_continuous",
+    "talk_death_penalty_a2b1"
+   ]
+  },
+  "hate crime": {
+   "w": "hate crime",
+   "pos": "noun",
+   "def": "a crime against someone because of who they are, such as their race, religion, disability or sexuality",
+   "ex": "Christians and Muslims condemn every hate crime.",
+   "lessons": [
+    "rs_y11_spr2_28_04"
+   ]
+  },
+  "punishment": {
+   "w": "punishment",
+   "pos": "noun",
+   "def": "something unpleasant given to a person because they have broken a law or rule",
+   "ex": "Community service is a punishment that helps the local area.",
+   "lessons": [
+    "rs_y11_spr2_28_04",
+    "techniques_the_lumber_room",
+    "techniques_the_lumber_room_a2b1",
+    "short_history_mutiny_on_the_bounty_a2b1",
+    "bc_education_and_training_c1",
+    "talk_death_penalty_a2b1"
+   ]
+  },
+  "retribution": {
+   "w": "retribution",
+   "pos": "noun",
+   "def": "making a criminal suffer in return for the harm they did; paying them back",
+   "ex": "'A life for a life' is an argument for retribution.",
+   "lessons": [
+    "rs_y11_spr2_28_04",
+    "rs_y11_spr2_28_06",
+    "techniques_the_lumber_room",
+    "talk_death_penalty_b2c1"
+   ]
+  },
+  "reformation": {
+   "w": "reformation",
+   "pos": "noun",
+   "def": "helping a criminal to change and become a better person",
+   "ex": "Elizabeth Fry believed in the reformation of prisoners.",
+   "lessons": [
+    "rs_y11_spr2_28_04",
+    "rs_y11_spr2_28_06",
+    "short_history_the_tudors",
+    "techniques_a_retrieved_reformation",
+    "ois_13_henry_viii"
+   ]
+  },
+  "protection": {
+   "w": "protection",
+   "pos": "noun",
+   "def": "keeping the public safe from a dangerous person",
+   "ex": "Prison gives protection, because the criminal cannot harm anyone outside.",
+   "lessons": [
+    "rs_y11_spr2_28_04"
+   ]
+  },
+  "community service": {
+   "w": "community service",
+   "pos": "noun",
+   "def": "unpaid work in the local area given as a punishment",
+   "ex": "He was given 100 hours of community service cleaning up parks.",
+   "lessons": [
+    "rs_y11_spr2_28_04"
+   ]
+  },
+  "corporal punishment": {
+   "w": "corporal punishment",
+   "pos": "noun",
+   "def": "punishing someone by causing them physical pain",
+   "ex": "Corporal punishment is not allowed in the UK.",
+   "lessons": [
+    "rs_y11_spr2_28_04"
+   ]
+  },
+  "shari'ah": {
+   "w": "shari'ah",
+   "pos": "noun",
+   "def": "Islamic law, based on the Qur'an and the teachings of the Prophet Muhammad",
+   "ex": "Shari'ah sets out punishments for some serious crimes.",
+   "lessons": [
+    "rs_y11_spr2_28_04",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "death penalty": {
+   "w": "death penalty",
+   "pos": "noun",
+   "def": "a punishment in which a court orders that a criminal is put to death",
+   "ex": "Britain stopped using the death penalty for murder in 1965.",
+   "lessons": [
+    "rs_y11_spr2_28_05",
+    "gr_warmup_b2_hot_takes_justice",
+    "talk_death_penalty_a2b1"
+   ]
+  },
+  "capital punishment": {
+   "w": "capital punishment",
+   "pos": "noun",
+   "def": "another name for putting a criminal to death as a punishment",
+   "ex": "Some US states still use capital punishment.",
+   "lessons": [
+    "rs_y11_spr2_28_05",
+    "talk_death_penalty_b2c1"
+   ]
+  },
+  "execution": {
+   "w": "execution",
+   "pos": "noun",
+   "def": "the act of killing someone as a legal punishment",
+   "ex": "The last executions in the UK took place in 1964.",
+   "lessons": [
+    "rs_y11_spr2_28_05",
+    "short_history_mary_queen_of_scots",
+    "ois_14_elizabeth_and_the_armada",
+    "rs_y11_sum2_30_04"
+   ]
+  },
+  "diya": {
+   "w": "diya",
+   "pos": "noun",
+   "def": "in Shari'ah, a payment to a victim's family when they forgive the person who caused the death",
+   "ex": "The family chose to accept diya instead of the death penalty.",
+   "lessons": [
+    "rs_y11_spr2_28_05"
    ]
   },
   "relentless": {
@@ -88141,18 +89805,6 @@ window.WORDBANK={
     "techniques_romeo_and_juliet"
    ]
   },
-  "adultery": {
-   "w": "adultery",
-   "pos": "n",
-   "def": "a sexual or romantic affair with someone who is not your husband or wife. e.g. The charges against her included adultery.",
-   "ex": "The court accused the queen of adultery, naming several men she was said to have met in secret while still married to the king.",
-   "lessons": [
-    "short_history_anne_boleyn",
-    "short_history_the_tudors",
-    "rs_y7_sum2_06_02",
-    "rs_y11_sum2_30_01"
-   ]
-  },
   "consort": {
    "w": "consort",
    "pos": "n",
@@ -88715,16 +90367,6 @@ window.WORDBANK={
     "short_history_charlemagne",
     "techniques_the_verger_ielts",
     "talk_books_and_screens_b2c1"
-   ]
-  },
-  "piety": {
-   "w": "piety",
-   "pos": "n",
-   "def": "deep religious devotion, shown in how a person prays, gives and lives. Field: faith. The adjective is pious — you'll meet a king called \"the Pious\" today.",
-   "ex": "",
-   "lessons": [
-    "short_history_charlemagne",
-    "rs_y11_aut2_26_02"
    ]
   },
   "voyage": {
@@ -90292,18 +91934,6 @@ window.WORDBANK={
     "short_history_the_space_race"
    ]
   },
-  "execution": {
-   "w": "execution",
-   "pos": "n",
-   "def": "the killing of a person as a legal punishment. Verb: to execute.",
-   "ex": "",
-   "lessons": [
-    "short_history_mary_queen_of_scots",
-    "rs_y11_spr2_28_05",
-    "ois_14_elizabeth_and_the_armada",
-    "rs_y11_sum2_30_04"
-   ]
-  },
   "implicate": {
    "w": "implicate",
    "pos": "v",
@@ -90677,7 +92307,6 @@ window.WORDBANK={
    "ex": "He trained as a lawyer and spoke of injustice — the daily unfairness written into the country's own laws.",
    "lessons": [
     "short_history_nelson_mandela",
-    "rs_y11_aut2_26_05",
     "rs_y8_spr2_10_05"
    ]
   },
@@ -90756,8 +92385,7 @@ window.WORDBANK={
    "def": "to bring something back into use, memory or popularity after it had long disappeared. (literally: to bring back to life)",
    "ex": "",
    "lessons": [
-    "short_history_nikola_tesla",
-    "rs_y10_sum2_24_01"
+    "short_history_nikola_tesla"
    ]
   },
   "magnate": {
@@ -91066,16 +92694,6 @@ window.WORDBANK={
     "short_history_queen_victoria"
    ]
   },
-  "mourning": {
-   "w": "mourning",
-   "pos": "n",
-   "def": "the expression of deep sorrow after a death, often shown by wearing black.",
-   "ex": "After his death she withdrew from public life and spent decades in deep mourning, dressed in black for the rest of her life.",
-   "lessons": [
-    "short_history_queen_victoria",
-    "wp_21_the_teacher"
-   ]
-  },
   "burgeon": {
    "w": "burgeon",
    "pos": "v",
@@ -91254,7 +92872,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_sparta",
-    "rs_y11_aut2_26_01",
     "b2_68_keeping_fit",
     "b1_01_keeping_fit"
    ]
@@ -91480,7 +93097,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_aztecs",
-    "rs_y11_aut1_25_02",
     "rs_y7_spr2_04_04"
    ]
   },
@@ -92244,8 +93860,7 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_first_stock_market",
-    "short_history_the_gold_rush",
-    "rs_y11_aut2_26_01"
+    "short_history_the_gold_rush"
    ]
   },
   "finance": {
@@ -92445,7 +94060,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_gladiators",
-    "rs_y11_aut2_26_03",
     "rs_y7_sum2_06_04",
     "acad_c2_05_academic_publishing"
    ]
@@ -93244,19 +94858,6 @@ window.WORDBANK={
     "short_history_the_knights_templar"
    ]
   },
-  "vow": {
-   "w": "vow",
-   "pos": "n",
-   "def": "a serious, formal promise, often religious.",
-   "ex": "They wrote their own wedding vows.",
-   "lessons": [
-    "short_history_the_knights_templar",
-    "techniques_romeo_and_juliet",
-    "rs_y7_aut1_01_03",
-    "rs_y8_spr1_09_02",
-    "rs_y8_spr1_09_06"
-   ]
-  },
   "redeem": {
    "w": "redeem",
    "pos": "v",
@@ -93341,7 +94942,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_library_of_alexandria",
     "topic_attention_b2",
-    "rs_y10_sum2_24_03",
     "rs_y7_spr1_03_04",
     "gr_warmup_b2_hot_takes_technology",
     "hobbies_free_time_a2",
@@ -93666,19 +95266,6 @@ window.WORDBANK={
     "world_oce_wildlife"
    ]
   },
-  "procession": {
-   "w": "procession",
-   "pos": "n",
-   "def": "a line of people moving forward together in an orderly, often ceremonial, way.",
-   "ex": "The mourners walked in a slow procession behind the coffin, all dressed in black.",
-   "lessons": [
-    "short_history_the_olympic_games",
-    "techniques_the_devoted_friend",
-    "techniques_the_emperors_new_clothes",
-    "rs_y11_aut2_26_05",
-    "dewey_palace_architecture"
-   ]
-  },
   "revive": {
    "w": "revive",
    "pos": "v",
@@ -93794,7 +95381,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_partition_of_india",
     "world_ssa_food",
-    "rs_y11_aut2_26_04",
     "rp_13_talking_about_the_weather",
     "wp_09_the_just_city"
    ]
@@ -94709,17 +96295,6 @@ window.WORDBANK={
     "short_history_the_world_cup_a2b1",
     "short_history_vincent_van_gogh",
     "short_history_muhammad_ali_a2b1"
-   ]
-  },
-  "reformation": {
-   "w": "reformation",
-   "pos": "n",
-   "def": "the 16th-century religious movement that broke from the Roman Catholic Church and created the Protestant churches.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_tudors",
-    "techniques_a_retrieved_reformation",
-    "ois_13_henry_viii"
    ]
   },
   "courtier": {
@@ -95755,17 +97330,6 @@ window.WORDBANK={
     "acad_b1_01_classroom_english"
    ]
   },
-  "sincere": {
-   "w": "sincere",
-   "pos": "adjective",
-   "def": "really meaning what you say",
-   "ex": "Her apology sounded sincere, so I forgave her.",
-   "lessons": [
-    "speaking_c1_the_tone_desk_home_and_school",
-    "rs_y11_aut1_25_02",
-    "b2_79_making_a_complaint"
-   ]
-  },
   "offend": {
    "w": "offend",
    "pos": "verb",
@@ -95822,22 +97386,6 @@ window.WORDBANK={
    "lessons": [
     "story_a2b1_dorando_marathon",
     "story_b2_dorando_marathon"
-   ]
-  },
-  "protest": {
-   "w": "protest",
-   "pos": "noun",
-   "def": "a formal complaint to the judges of a competition.",
-   "ex": "The coach lodged a protest with the judges, arguing that the result should be changed.",
-   "lessons": [
-    "story_a2b1_dorando_marathon",
-    "story_b2_dorando_marathon",
-    "behind_the_screen_suffragette_a2b1",
-    "short_history_nelson_mandela_a2b1",
-    "short_history_the_boston_tea_party_a2b1",
-    "discuss_a2_taking_to_the_streets",
-    "qf_pronunciation_noun_verb_stress",
-    "short_history_the_suffragettes_a2b1"
    ]
   },
   "occupant": {
@@ -96903,17 +98451,6 @@ window.WORDBANK={
    "ex": "Both our children have flown the nest.",
    "lessons": [
     "talk_family_and_friends_b2c1"
-   ]
-  },
-  "extended family": {
-   "w": "extended family",
-   "pos": "noun",
-   "def": "grandparents, aunts, uncles and cousins as well as parents and children",
-   "ex": "My extended family meets every summer.",
-   "lessons": [
-    "talk_family_and_friends_b2c1",
-    "world_la_family",
-    "qf_falsefriend_italian_parenti"
    ]
   },
   "return the favour": {
@@ -99392,7 +100929,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_a_vendetta_a2b1",
     "techniques_three_questions",
-    "rs_y11_spr2_28_05",
     "behind_the_screen_gladiator_a2b1",
     "behind_the_screen_kill_bill_a2b1",
     "short_history_nelson_mandela_a2b1",
@@ -100279,20 +101815,6 @@ window.WORDBANK={
     "wp_24_the_consolation"
    ]
   },
-  "forgiveness": {
-   "w": "forgiveness",
-   "pos": "",
-   "def": "· forgiven · a forgiving nature. The story's final scenes turn on all three.",
-   "ex": "",
-   "lessons": [
-    "techniques_god_sees_the_truth",
-    "rs_y11_spr2_28_01",
-    "ml_13_the_apology",
-    "wp_15_the_garden",
-    "rs_y11_aut2_26_06",
-    "sp_prep_a2_09"
-   ]
-  },
   "prison camp": {
    "w": "prison camp",
    "pos": "",
@@ -100493,7 +102015,6 @@ window.WORDBANK={
     "techniques_mateo_falcone",
     "thinker_b2_13_augustine",
     "topic_willpower_b2",
-    "rs_y11_aut2_26_03",
     "rs_y8_spr2_10_03",
     "cae_c1_the_ulysses_contract",
     "ielts_b2c1_the_ulysses_contract"
@@ -100676,7 +102197,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_in_a_grove",
-    "rs_y11_aut1_25_05",
     "rs_y9_spr1_15_03",
     "rs_y8_spr2_10_06"
    ]
@@ -101245,7 +102765,6 @@ window.WORDBANK={
     "techniques_kong_yiji",
     "thinker_b2_27_kant",
     "thinker_b2_38_weil",
-    "rs_y11_spr1_27_04",
     "someone_i_admire_b2c1",
     "rs_y9_spr1_15_01",
     "lf_20_being_dumped",
@@ -103640,33 +105159,6 @@ window.WORDBANK={
     "techniques_the_lumber_room"
    ]
   },
-  "retribution": {
-   "w": "retribution",
-   "pos": "n",
-   "def": "punishment that feels morally earned. \"Swift retribution.\" Compare the cooler consequences and the biblical just deserts.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_lumber_room",
-    "rs_y11_spr2_28_01",
-    "rs_y11_spr2_28_04",
-    "talk_death_penalty_b2c1",
-    "rs_y11_spr2_28_06"
-   ]
-  },
-  "punishment": {
-   "w": "punishment",
-   "pos": "n",
-   "def": "· punitive (adj — punitive measures, punitive taxes) · the punishment did not fit the crime.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_lumber_room",
-    "techniques_the_lumber_room_a2b1",
-    "rs_y11_spr2_28_04",
-    "short_history_mutiny_on_the_bounty_a2b1",
-    "bc_education_and_training_c1",
-    "talk_death_penalty_a2b1"
-   ]
-  },
   "break": {
    "w": "break",
    "pos": "n",
@@ -103773,16 +105265,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_masque_of_the_red_death"
-   ]
-  },
-  "dominion": {
-   "w": "dominion",
-   "pos": "n",
-   "def": "total control or sovereign power over a place or people.",
-   "ex": "For three centuries the empire held dominion over half the known world — and then, within a single generation, lost everything.",
-   "lessons": [
-    "techniques_the_masque_of_the_red_death",
-    "rs_y11_sum2_30_02"
    ]
   },
   "illness": {
@@ -104005,8 +105487,7 @@ window.WORDBANK={
    "def": "The act of giving back, repaying or compensating for what was lost or taken.",
    "ex": "The whole of their lives was given over to the restitution of a single debt.",
    "lessons": [
-    "techniques_the_necklace",
-    "rs_y11_spr2_28_04"
+    "techniques_the_necklace"
    ]
   },
   "drudgery": {
@@ -104847,7 +106328,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_spiders_thread_a2b1",
-    "rs_y10_sum2_24_01",
     "rs_y7_sum1_05_04",
     "rs_y7_sum1_05_06"
    ]
@@ -105534,8 +107014,7 @@ window.WORDBANK={
    "ex": "The family eats before dawn.",
    "lessons": [
     "techniques_vanka",
-    "world_mena_ramadan",
-    "rs_y11_aut1_25_06"
+    "world_mena_ramadan"
    ]
   },
   "begged": {
@@ -106528,18 +108007,6 @@ window.WORDBANK={
     "thinker_b2_21_hobbes"
    ]
   },
-  "authority": {
-   "w": "authority",
-   "pos": "n",
-   "def": "the power to give orders and make people follow them",
-   "ex": "The new manager doesn't have the authority to change our holidays.",
-   "lessons": [
-    "thinker_b2_21_hobbes",
-    "rs_y7_spr1_03_06",
-    "c2_pro_01_boardroom_rhetoric",
-    "sp_prep_c1_01"
-   ]
-  },
   "security": {
    "w": "security",
    "pos": "n",
@@ -106637,12 +108104,10 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_23_locke",
     "gr_c1_devils_advocate",
-    "rs_y11_spr2_28_02",
     "rs_y8_spr2_10_03",
     "c2_pro_09_change_management",
     "wk_29_the_front_desk",
     "b2_59_digital_wellbeing",
-    "rs_y11_aut2_26_06",
     "sp_c1_68_devils_advocate"
    ]
   },
@@ -106748,23 +108213,6 @@ window.WORDBANK={
     "thinker_b2_27_kant",
     "c1_pro_26_startup_ecosystem",
     "grammar_b2_18_quantifiers_linking_conventions"
-   ]
-  },
-  "conflict": {
-   "w": "conflict",
-   "pos": "n",
-   "def": "a serious disagreement or fight between people, groups or ideas",
-   "ex": "There's a conflict between what the workers want and what the managers want.",
-   "lessons": [
-    "thinker_b2_28_hegel",
-    "world_sa_smiles",
-    "world_ssa_safari",
-    "rs_y9_aut2_14_01",
-    "c2_pro_17_organisational_politics",
-    "b2_12_workplace_ethics",
-    "discuss_b2_iran_us_europe_reacts",
-    "qf_pronunciation_noun_verb_stress",
-    "sp_prep_b1_31"
    ]
   },
   "tension": {
@@ -107014,20 +108462,6 @@ window.WORDBANK={
     "talk_volunteering_b2c1"
    ]
   },
-  "obedience": {
-   "w": "obedience",
-   "pos": "n",
-   "def": "doing what you are told by a person, a law or a rule",
-   "ex": "The army trains soldiers in strict obedience.",
-   "lessons": [
-    "thinker_b2_37_arendt",
-    "ts_montessori_b2",
-    "rs_y11_aut2_26_04",
-    "wp_38_the_social_contract",
-    "rs_y11_aut2_26_06",
-    "rs_y8_aut1_07_06"
-   ]
-  },
   "attentive": {
    "w": "attentive",
    "pos": "adjective",
@@ -107135,7 +108569,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_blooms_b2",
-    "rs_y10_sum2_24_03",
     "rs_y7_spr1_03_01",
     "b1_59_leaving_again_goodbye",
     "bc_explain_intuitively_c1",
@@ -107717,7 +109150,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_maslow_b2",
-    "rs_y10_sum2_24_01",
     "rs_y8_sum1_11_03",
     "c1_pro_13_employee_engagement"
    ]
@@ -107944,7 +109376,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_pareto_b2",
-    "rs_y11_aut1_25_01",
     "lesson_46_globalization_economics"
    ]
   },
@@ -109959,17 +111390,6 @@ window.WORDBANK={
     "ts_penicillin_b2"
    ]
   },
-  "purify": {
-   "w": "purify",
-   "pos": "v",
-   "def": "to remove everything except the substance you want. Noun: purification. The unglamorous verb on which this entire story actually turns.",
-   "ex": "",
-   "lessons": [
-    "ts_penicillin_b2",
-    "rs_y11_aut1_25_05",
-    "rs_y8_sum2_12_06"
-   ]
-  },
   "compound": {
    "w": "compound",
    "pos": "n",
@@ -110081,7 +111501,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "ts_rubik_cube_b2",
-    "rs_y11_spr1_27_04",
     "rs_y9_aut2_14_03",
     "c1c2_the_ulysses_contract_for_leaders",
     "ielts_lesson_3_body_paragraphs",
@@ -111417,21 +112836,6 @@ window.WORDBANK={
     "bc_ielts_paragraphs_examples_b2c1"
    ]
   },
-  "equality": {
-   "w": "equality",
-   "pos": "n",
-   "def": "the same rights and chances for everyone.",
-   "ex": "Legal equality varies widely across the region.",
-   "lessons": [
-    "world_eu_nordic",
-    "world_eu_nordic_a2",
-    "world_mena_women",
-    "gr_warmup_b2_hot_takes_gender",
-    "epicurean_04_the_garden_community",
-    "rs_y11_aut2_26_06",
-    "rs_y9_spr2_16_06"
-   ]
-  },
   "punctual": {
    "w": "punctual",
    "pos": "adj",
@@ -112280,16 +113684,6 @@ window.WORDBANK={
     "world_mena_oil_a2"
    ]
   },
-  "exempt": {
-   "w": "exempt",
-   "pos": "adj",
-   "def": "free from a duty that others have to follow",
-   "ex": "Young children and sick people are exempt from fasting.",
-   "lessons": [
-    "world_mena_ramadan",
-    "rs_y11_aut1_25_04"
-   ]
-  },
   "souk": {
    "w": "souk",
    "pos": "n",
@@ -112358,8 +113752,7 @@ window.WORDBANK={
    "ex": "Saudi Arabia reduced male guardianship rules in 2019.",
    "lessons": [
     "world_mena_women",
-    "world_oce_maori",
-    "rs_y11_spr1_27_03"
+    "world_oce_maori"
    ]
   },
   "graduate": {
@@ -112707,20 +114100,6 @@ window.WORDBANK={
     "talk_tipping_b2c1"
    ]
   },
-  "obligatory": {
-   "w": "obligatory",
-   "pos": "adj",
-   "def": "required by rule or custom.",
-   "ex": "Tipping feels obligatory.",
-   "lessons": [
-    "world_na_tipping",
-    "rs_y11_aut1_25_01",
-    "rs_y11_aut1_25_05",
-    "rs_y7_spr2_04_02",
-    "rs_y11_aut1_25_06",
-    "gr_b2_stress_shift"
-   ]
-  },
   "screen prompt": {
    "w": "screen prompt",
    "pos": "n",
@@ -113031,8 +114410,6 @@ window.WORDBANK={
    "ex": "An egalitarian culture avoids formal titles and special treatment.",
    "lessons": [
     "world_oce_laidback",
-    "rs_y11_spr1_27_03",
-    "rs_y11_spr1_27_06",
     "talk_school_uniforms_b2c1"
    ]
   },
@@ -113440,23 +114817,6 @@ window.WORDBANK={
     "essay_practice_problem_solution_3"
    ]
   },
-  "pollution": {
-   "w": "pollution",
-   "pos": "n",
-   "def": "dirty or harmful substances in the air, water or land",
-   "ex": "Air pollution is a serious problem in several big cities.",
-   "lessons": [
-    "world_sa_cities",
-    "su_a2_77_budget",
-    "b1_32_environmental_reading",
-    "cae_essay_practice_2",
-    "IELTS-Reading-Practice-Test-2",
-    "talk_cars_in_cities_a2b1",
-    "talk_climate_action_a2b1",
-    "talk_plastic_a2b1",
-    "talk_free_public_transport_a2b1"
-   ]
-  },
   "air": {
    "w": "air",
    "pos": "n",
@@ -113625,16 +114985,6 @@ window.WORDBANK={
     "b2_54_persuasion_at_work"
    ]
   },
-  "marriage": {
-   "w": "marriage",
-   "pos": "n",
-   "def": "the legal union of two people",
-   "ex": "Their marriage was a big family event.",
-   "lessons": [
-    "world_sa_marriage_a2",
-    "short_history_the_tudors_a2b1"
-   ]
-  },
   "introduce": {
    "w": "introduce",
    "pos": "v",
@@ -113645,21 +114995,6 @@ window.WORDBANK={
     "skills_a2_trade_fair_first_contact",
     "a1p_01_introductions",
     "grammar_a2_10_sentence_structure_word_formation"
-   ]
-  },
-  "crime": {
-   "w": "crime",
-   "pos": "n",
-   "def": "something the law says is wrong",
-   "ex": "A forced marriage is a crime.",
-   "lessons": [
-    "world_sa_marriage_a2",
-    "behind_the_screen_the_imitation_game_a2b1",
-    "short_history_agatha_christie_a2b1",
-    "short_history_the_knights_templar_a2b1",
-    "short_history_the_tudors_a2b1",
-    "lesson_27_past_perfect_continuous",
-    "talk_death_penalty_a2b1"
    ]
   },
   "tourism": {
@@ -115140,9 +116475,7 @@ window.WORDBANK={
    "ex": "The magazine receives hundreds of submissions every month.",
    "lessons": [
     "acad_c2_01_journal_writing",
-    "rs_y10_sum2_24_05",
     "rs_y8_aut1_07_04",
-    "rs_y11_aut2_26_06",
     "acad_b1_06_understanding_instructions"
    ]
   },
@@ -116415,1026 +117748,6 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_weather"
    ]
   },
-  "deed": {
-   "w": "deed",
-   "pos": "n",
-   "def": "something good or bad that you do",
-   "ex": "Good deeds will be rewarded on the last day.",
-   "lessons": [
-    "rs_y10_sum2_24_01",
-    "rs_y10_sum2_24_06"
-   ]
-  },
-  "hereafter": {
-   "w": "hereafter",
-   "pos": "n",
-   "def": "the life that comes after death",
-   "ex": "Muslims prepare for the hereafter by living well.",
-   "lessons": [
-    "rs_y10_sum2_24_01",
-    "rs_y7_sum1_05_04"
-   ]
-  },
-  "righteous": {
-   "w": "righteous",
-   "pos": "adj",
-   "def": "morally good and following God's law",
-   "ex": "The Qur'an says the righteous will enter paradise.",
-   "lessons": [
-    "rs_y10_sum2_24_01",
-    "rs_y7_sum1_05_04",
-    "rs_y10_sum2_24_06"
-   ]
-  },
-  "risalah": {
-   "w": "risalah",
-   "pos": "n",
-   "def": "the Islamic belief in prophethood",
-   "ex": "Risalah explains how God guides humanity.",
-   "lessons": [
-    "rs_y10_sum2_24_02"
-   ]
-  },
-  "sinless": {
-   "w": "sinless",
-   "pos": "adj",
-   "def": "never having done anything wrong",
-   "ex": "Some believe that the prophets were sinless.",
-   "lessons": [
-    "rs_y10_sum2_24_02"
-   ]
-  },
-  "trustworthy": {
-   "w": "trustworthy",
-   "pos": "adj",
-   "def": "honest and reliable, so people can depend on you",
-   "ex": "He was known in Makkah as trustworthy.",
-   "lessons": [
-    "rs_y10_sum2_24_02",
-    "c1_people_and_past_times_first_impressions",
-    "skills_a2_trade_fair_your_product",
-    "b2_72_role_of_media"
-   ]
-  },
-  "guidance": {
-   "w": "guidance",
-   "pos": "n",
-   "def": "help and advice about how to live",
-   "ex": "Prophets bring guidance from God to people.",
-   "lessons": [
-    "rs_y10_sum2_24_02",
-    "rs_y7_spr1_03_01",
-    "c2_pro_18_mentoring_language",
-    "acad_b1_08_writing_emails_teachers"
-   ]
-  },
-  "uncorrupted": {
-   "w": "uncorrupted",
-   "pos": "adj",
-   "def": "not changed or damaged from its original form",
-   "ex": "Muslims believe the Qur'an is uncorrupted.",
-   "lessons": [
-    "rs_y10_sum2_24_03",
-    "rs_y8_aut1_07_04"
-   ]
-  },
-  "recitation": {
-   "w": "recitation",
-   "pos": "n",
-   "def": "saying something aloud from memory",
-   "ex": "Qur'an recitation is an important skill.",
-   "lessons": [
-    "rs_y10_sum2_24_03",
-    "rs_y7_spr1_03_03",
-    "rs_y11_sum1_29_04"
-   ]
-  },
-  "hafiz": {
-   "w": "hafiz",
-   "pos": "n",
-   "def": "a person who knows the whole Qur'an by heart",
-   "ex": "Her brother became a hafiz at fifteen.",
-   "lessons": [
-    "rs_y10_sum2_24_03",
-    "rs_y7_spr1_03_03"
-   ]
-  },
-  "authoritative": {
-   "w": "authoritative",
-   "pos": "adj",
-   "def": "trusted and accepted as correct",
-   "ex": "The Qur'an is the most authoritative book in Islam.",
-   "lessons": [
-    "rs_y10_sum2_24_03",
-    "rs_y7_spr1_03_01",
-    "wk_39_the_native_speaker",
-    "sp_b2_41_academic_structure",
-    "bc_academic_reading_phd_c1"
-   ]
-  },
-  "revere": {
-   "w": "revere",
-   "pos": "v",
-   "def": "to respect and admire deeply",
-   "ex": "Muslims revere the Qur'an and handle it carefully.",
-   "lessons": [
-    "rs_y10_sum2_24_03"
-   ]
-  },
-  "alteration": {
-   "w": "alteration",
-   "pos": "n",
-   "def": "a change made to something",
-   "ex": "They believe the text has no alteration.",
-   "lessons": [
-    "rs_y10_sum2_24_03"
-   ]
-  },
-  "imamate": {
-   "w": "imamate",
-   "pos": "n",
-   "def": "the Shi'a belief in leadership by chosen Imams",
-   "ex": "The Imamate is central to Shi'a Islam.",
-   "lessons": [
-    "rs_y10_sum2_24_04"
-   ]
-  },
-  "caliph": {
-   "w": "caliph",
-   "pos": "n",
-   "def": "a Muslim leader after the death of Muhammad",
-   "ex": "Abu Bakr became the first caliph.",
-   "lessons": [
-    "rs_y10_sum2_24_04"
-   ]
-  },
-  "infallible": {
-   "w": "infallible",
-   "pos": "adj",
-   "def": "never making any mistakes at all",
-   "ex": "Shi'a Muslims believe the Imams are infallible.",
-   "lessons": [
-    "rs_y10_sum2_24_04",
-    "rs_y11_sum1_29_03"
-   ]
-  },
-  "appoint": {
-   "w": "appoint",
-   "pos": "v",
-   "def": "to choose someone officially for a job or role",
-   "ex": "Shi'a believe Ali was appointed by the Prophet.",
-   "lessons": [
-    "rs_y10_sum2_24_04",
-    "acad_c2_10_academic_leadership"
-   ]
-  },
-  "occultation": {
-   "w": "occultation",
-   "pos": "n",
-   "def": "the hidden state of the Twelfth Imam in Shi'a belief",
-   "ex": "Twelver Shi'a believe the last Imam is in occultation.",
-   "lessons": [
-    "rs_y10_sum2_24_04"
-   ]
-  },
-  "martyrdom": {
-   "w": "martyrdom",
-   "pos": "n",
-   "def": "death because of your beliefs",
-   "ex": "Muharram remembers the martyrdom of Husayn.",
-   "lessons": [
-    "rs_y10_sum2_24_04",
-    "rs_y11_aut2_26_05",
-    "wp_44_the_leap"
-   ]
-  },
-  "consultation": {
-   "w": "consultation",
-   "pos": "n",
-   "def": "discussing something with others before deciding",
-   "ex": "Sunni leaders were chosen by consultation.",
-   "lessons": [
-    "rs_y10_sum2_24_04",
-    "bc_multicultural_teams_c1",
-    "wk_26_the_consultation"
-   ]
-  },
-  "ummah": {
-   "w": "ummah",
-   "pos": "n",
-   "def": "the worldwide community of Muslims",
-   "ex": "Ramadan unites the ummah across the world.",
-   "lessons": [
-    "rs_y10_sum2_24_05",
-    "rs_y7_spr2_04_02"
-   ]
-  },
-  "honesty": {
-   "w": "honesty",
-   "pos": "n",
-   "def": "telling the truth and not cheating",
-   "ex": "Belief in judgement encourages honesty in business.",
-   "lessons": [
-    "rs_y10_sum2_24_05",
-    "rs_y8_sum1_11_01",
-    "su_a2_49_communication_styles"
-   ]
-  },
-  "materialism": {
-   "w": "materialism",
-   "pos": "n",
-   "def": "caring too much about money and possessions",
-   "ex": "Fasting is a reminder to avoid materialism.",
-   "lessons": [
-    "rs_y10_sum2_24_05",
-    "wp_04_atoms_in_the_void"
-   ]
-  },
-  "ethical": {
-   "w": "ethical",
-   "pos": "adj",
-   "def": "connected with what is right and wrong",
-   "ex": "Islamic beliefs guide many ethical choices in daily life.",
-   "lessons": [
-    "rs_y10_sum2_24_05",
-    "rs_y7_aut1_01_06",
-    "bc_money_ethics_social_c1",
-    "bl_03_placebo_lie_heals",
-    "talk_eating_less_meat_b2c1",
-    "c1_pro_25_sales_techniques",
-    "pets_c1_collocations",
-    "b2_12_workplace_ethics",
-    "bc_current_issues_c1",
-    "IELTS-Reading-Practice-Test-8",
-    "rs_y10_sum2_24_06",
-    "talk_fast_fashion_b2c1"
-   ]
-  },
-  "prostration": {
-   "w": "prostration",
-   "pos": "n",
-   "def": "lying face down to show respect",
-   "ex": "Prostration in prayer shows submission to God.",
-   "lessons": [
-    "rs_y10_sum2_24_05",
-    "rs_y11_aut1_25_03"
-   ]
-  },
-  "pillar": {
-   "w": "pillar",
-   "pos": "n",
-   "def": "a strong post that holds something up, or a key part",
-   "ex": "The Five Pillars support a Muslim's faith.",
-   "lessons": [
-    "rs_y11_aut1_25_01",
-    "memory_arts_p1_03",
-    "rs_y10_sum2_24_06"
-   ]
-  },
-  "zakah": {
-   "w": "zakah",
-   "pos": "n",
-   "def": "the yearly giving of part of your wealth to the poor",
-   "ex": "Zakah is usually two and a half percent of savings.",
-   "lessons": [
-    "rs_y11_aut1_25_01",
-    "rs_y11_aut1_25_05"
-   ]
-  },
-  "fasting": {
-   "w": "fasting",
-   "pos": "n",
-   "def": "not eating or drinking for a period of time",
-   "ex": "Fasting during Ramadan lasts from dawn to sunset.",
-   "lessons": [
-    "rs_y11_aut1_25_01",
-    "rs_y11_aut1_25_04",
-    "rs_y11_aut1_25_06"
-   ]
-  },
-  "intention": {
-   "w": "intention",
-   "pos": "n",
-   "def": "what you plan or mean to do",
-   "ex": "Intention is important in Islamic worship.",
-   "lessons": [
-    "rs_y11_aut1_25_02",
-    "skills_b1b2_trade_fair_networking",
-    "speaking_naturally_mental_toolkit",
-    "rs_y8_sum1_11_05",
-    "wk_25_the_joke",
-    "a1p_47_discussing_future_plans",
-    "a1_going_to_future_plans_interactive",
-    "cpe_read_c2_04_moral_luck",
-    "lesson_07_future_plans",
-    "qf_falsefriend_portuguese_pretender",
-    "sp_prep_a2_09",
-    "grammar_a2_02_future_arrangements"
-   ]
-  },
-  "newborn": {
-   "w": "newborn",
-   "pos": "adj",
-   "def": "very recently born, only hours or days old",
-   "ex": "The words are whispered into a newborn baby's ear.",
-   "lessons": [
-    "rs_y11_aut1_25_02",
-    "rs_y8_spr1_09_03"
-   ]
-  },
-  "recite": {
-   "w": "recite",
-   "pos": "v",
-   "def": "to say aloud from memory",
-   "ex": "Muslims recite these words many times each day.",
-   "lessons": [
-    "rs_y11_aut1_25_02",
-    "rs_y7_aut2_02_03",
-    "lesson-10-number-review",
-    "lesson-22-dates-historical"
-   ]
-  },
-  "salah": {
-   "w": "salah",
-   "pos": "n",
-   "def": "the five daily prayers in Islam",
-   "ex": "Salah is performed at set times each day.",
-   "lessons": [
-    "rs_y11_aut1_25_03",
-    "rs_y7_spr2_04_02"
-   ]
-  },
-  "congregational": {
-   "w": "congregational",
-   "pos": "adj",
-   "def": "done together by a group in a place of worship",
-   "ex": "Friday prayer at the mosque is congregational.",
-   "lessons": [
-    "rs_y11_aut1_25_03",
-    "rs_y7_spr2_04_02"
-   ]
-  },
-  "wudu": {
-   "w": "wudu",
-   "pos": "n",
-   "def": "the washing done before Muslim prayer",
-   "ex": "Wudu includes washing the hands, mouth and feet.",
-   "lessons": [
-    "rs_y11_aut1_25_03"
-   ]
-  },
-  "purification": {
-   "w": "purification",
-   "pos": "n",
-   "def": "making something clean and pure",
-   "ex": "Washing before prayer is a form of purification.",
-   "lessons": [
-    "rs_y11_aut1_25_03",
-    "rs_y9_sum1_17_02",
-    "rs_y11_aut1_25_06"
-   ]
-  },
-  "sawm": {
-   "w": "sawm",
-   "pos": "n",
-   "def": "fasting during the month of Ramadan in Islam",
-   "ex": "Sawm is the fourth of the Five Pillars of Islam.",
-   "lessons": [
-    "rs_y11_aut1_25_04"
-   ]
-  },
-  "self-discipline": {
-   "w": "self-discipline",
-   "pos": "n",
-   "def": "the ability to control what you do and want",
-   "ex": "Fasting helps believers build self-discipline and patience.",
-   "lessons": [
-    "rs_y11_aut1_25_04",
-    "talk_phones_in_schools_b2c1"
-   ]
-  },
-  "pre-dawn": {
-   "w": "pre-dawn",
-   "pos": "adj",
-   "def": "happening in the early hours before the sun rises",
-   "ex": "Families eat a pre-dawn meal before the fast begins.",
-   "lessons": [
-    "rs_y11_aut1_25_04"
-   ]
-  },
-  "backbiting": {
-   "w": "backbiting",
-   "pos": "n",
-   "def": "saying unkind things about someone when they are not there",
-   "ex": "Muslims try to avoid backbiting while they fast.",
-   "lessons": [
-    "rs_y11_aut1_25_04"
-   ]
-  },
-  "recipient": {
-   "w": "recipient",
-   "pos": "n",
-   "def": "a person who receives something",
-   "ex": "The Qur'an lists eight types of recipients.",
-   "lessons": [
-    "rs_y11_aut1_25_05",
-    "c1_pro_01_strategic_emails"
-   ]
-  },
-  "voluntary": {
-   "w": "voluntary",
-   "pos": "adj",
-   "def": "done because you choose to, not because you must",
-   "ex": "Sadaqah is voluntary giving at any time.",
-   "lessons": [
-    "rs_y11_aut1_25_05",
-    "bc_ielts_opinion_essay_b2c1"
-   ]
-  },
-  "hajj": {
-   "w": "hajj",
-   "pos": "n",
-   "def": "the yearly Muslim journey to Makkah",
-   "ex": "Every healthy adult Muslim who can afford it should perform Hajj once.",
-   "lessons": [
-    "rs_y11_aut2_26_01"
-   ]
-  },
-  "able-bodied": {
-   "w": "able-bodied",
-   "pos": "adj",
-   "def": "physically healthy and strong enough to do something",
-   "ex": "Hajj is required of able-bodied Muslims who can afford it.",
-   "lessons": [
-    "rs_y11_aut2_26_01"
-   ]
-  },
-  "lunar": {
-   "w": "lunar",
-   "pos": "adj",
-   "def": "connected with the moon and its changes",
-   "ex": "The Islamic calendar follows a lunar year.",
-   "lessons": [
-    "rs_y11_aut2_26_01",
-    "artemis_return_to_the_moon",
-    "rs_y11_sum1_29_04"
-   ]
-  },
-  "undertake": {
-   "w": "undertake",
-   "pos": "v",
-   "def": "to start doing a big or difficult task",
-   "ex": "Many save for years to undertake the journey.",
-   "lessons": [
-    "rs_y11_aut2_26_01"
-   ]
-  },
-  "unity": {
-   "w": "unity",
-   "pos": "n",
-   "def": "being joined together as one group",
-   "ex": "White clothing shows the unity of all pilgrims.",
-   "lessons": [
-    "rs_y11_aut2_26_01",
-    "rs_y9_sum2_18_03",
-    "acad_b1_04_writing_paragraphs"
-   ]
-  },
-  "ihram": {
-   "w": "ihram",
-   "pos": "n",
-   "def": "the state of purity and the simple white clothes worn on Hajj",
-   "ex": "Men in ihram wear two plain white cloths.",
-   "lessons": [
-    "rs_y11_aut2_26_02"
-   ]
-  },
-  "stoning": {
-   "w": "stoning",
-   "pos": "n",
-   "def": "throwing small stones at something as a ritual act",
-   "ex": "The stoning of the pillars rejects the devil.",
-   "lessons": [
-    "rs_y11_aut2_26_02"
-   ]
-  },
-  "pebble": {
-   "w": "pebble",
-   "pos": "n",
-   "def": "a small, smooth and round stone",
-   "ex": "Pilgrims collect small pebbles at Muzdalifah for the ritual.",
-   "lessons": [
-    "rs_y11_aut2_26_02"
-   ]
-  },
-  "counter-clockwise": {
-   "w": "counter-clockwise",
-   "pos": "adv",
-   "def": "in the opposite direction to the way a watch turns",
-   "ex": "Pilgrims walk counter-clockwise around the Ka'aba seven times.",
-   "lessons": [
-    "rs_y11_aut2_26_02"
-   ]
-  },
-  "jihad": {
-   "w": "jihad",
-   "pos": "n",
-   "def": "struggle or effort, especially to live as God wants",
-   "ex": "Greater jihad is the inner struggle to be a good Muslim.",
-   "lessons": [
-    "rs_y11_aut2_26_03"
-   ]
-  },
-  "strive": {
-   "w": "strive",
-   "pos": "v",
-   "def": "to try very hard to achieve something",
-   "ex": "Muslims strive to resist temptation every day.",
-   "lessons": [
-    "rs_y11_aut2_26_03"
-   ]
-  },
-  "civilian": {
-   "w": "civilian",
-   "pos": "n",
-   "def": "a person who is not a soldier",
-   "ex": "Islamic rules forbid harming civilians in war.",
-   "lessons": [
-    "rs_y11_aut2_26_03",
-    "rs_y11_spr2_28_02",
-    "short_history_hiroshima_a2b1",
-    "rs_y11_spr2_28_06",
-    "ib_lesson_techniques_owl_creek_bridge"
-   ]
-  },
-  "extremism": {
-   "w": "extremism",
-   "pos": "n",
-   "def": "holding very strong views that may lead to violence",
-   "ex": "The vast majority of Muslims strongly reject extremism.",
-   "lessons": [
-    "rs_y11_aut2_26_03"
-   ]
-  },
-  "willingness": {
-   "w": "willingness",
-   "pos": "n",
-   "def": "being ready and happy to do something",
-   "ex": "The festival remembers a father's willingness to obey God.",
-   "lessons": [
-    "rs_y11_aut2_26_04",
-    "c1_pro_30_entrepreneurial_mindset"
-   ]
-  },
-  "needy": {
-   "w": "needy",
-   "pos": "adj",
-   "def": "poor and without enough food or money",
-   "ex": "One third of the meat is given to the needy.",
-   "lessons": [
-    "rs_y11_aut2_26_04"
-   ]
-  },
-  "coincide": {
-   "w": "coincide",
-   "pos": "v",
-   "def": "to happen at the same time",
-   "ex": "The festival coincides with the end of Hajj.",
-   "lessons": [
-    "rs_y11_aut2_26_04"
-   ]
-  },
-  "deliverance": {
-   "w": "deliverance",
-   "pos": "n",
-   "def": "being saved or rescued from danger",
-   "ex": "Sunni Muslims fast on Ashura to remember a story of deliverance.",
-   "lessons": [
-    "rs_y11_aut2_26_05"
-   ]
-  },
-  "gratitude": {
-   "w": "gratitude",
-   "pos": "n",
-   "def": "the feeling of being thankful",
-   "ex": "Id-ul-Fitr is a time of joy and gratitude.",
-   "lessons": [
-    "rs_y11_aut2_26_05",
-    "bc_someone_i_admire_idioms_c1",
-    "wp_16_the_fourfold_cure",
-    "acad_b1_08_writing_emails_teachers"
-   ]
-  },
-  "optional": {
-   "w": "optional",
-   "pos": "adj",
-   "def": "that you can choose to do or not do",
-   "ex": "Fasting on Ashura is optional for Sunni Muslims.",
-   "lessons": [
-    "rs_y11_aut2_26_05",
-    "epicurean_11_classifying_desires",
-    "ielts_lesson_4_time_management",
-    "rs_y8_sum2_12_06",
-    "grammar_a2_04_modals_obligation_request"
-   ]
-  },
-  "procreation": {
-   "w": "procreation",
-   "pos": "n",
-   "def": "the act of having babies and children",
-   "ex": "Procreation is one purpose of marriage in Christian teaching.",
-   "lessons": [
-    "rs_y11_spr1_27_01",
-    "rs_y9_spr2_16_05",
-    "rs_y11_spr1_27_06"
-   ]
-  },
-  "lifelong": {
-   "w": "lifelong",
-   "pos": "adj",
-   "def": "lasting for the whole of your life",
-   "ex": "Marriage is meant to be a lifelong commitment.",
-   "lessons": [
-    "rs_y11_spr1_27_01",
-    "b1_44_travel_stories",
-    "rs_y11_sum2_30_06"
-   ]
-  },
-  "mutual": {
-   "w": "mutual",
-   "pos": "adj",
-   "def": "felt or done by both people equally",
-   "ex": "A good marriage needs mutual respect.",
-   "lessons": [
-    "rs_y11_spr1_27_01",
-    "rs_y11_spr1_27_02",
-    "b1_52_true_friendship",
-    "rs_y11_sum2_30_01",
-    "sp_prep_b2_58"
-   ]
-  },
-  "companionship": {
-   "w": "companionship",
-   "pos": "n",
-   "def": "a friendly relationship with someone you spend time with",
-   "ex": "Marriage offers love, support and companionship.",
-   "lessons": [
-    "rs_y11_spr1_27_01",
-    "bc_charity_b2c1",
-    "rs_y11_sum2_30_01",
-    "talk_pets_b2c1"
-   ]
-  },
-  "contraception": {
-   "w": "contraception",
-   "pos": "n",
-   "def": "methods used to stop a woman becoming pregnant",
-   "ex": "The Catholic Church teaches against artificial contraception.",
-   "lessons": [
-    "rs_y11_spr1_27_02",
-    "rs_y9_spr2_16_05",
-    "rs_y11_sum2_30_01"
-   ]
-  },
-  "premarital": {
-   "w": "premarital",
-   "pos": "adj",
-   "def": "happening before a couple gets married",
-   "ex": "Many religions teach that premarital sex is wrong.",
-   "lessons": [
-    "rs_y11_spr1_27_02"
-   ]
-  },
-  "spouse": {
-   "w": "spouse",
-   "pos": "n",
-   "def": "the husband or wife of someone",
-   "ex": "Faithfulness to your spouse is a key teaching.",
-   "lessons": [
-    "rs_y11_spr1_27_02",
-    "talk_marriage_b2c1"
-   ]
-  },
-  "forbid": {
-   "w": "forbid",
-   "pos": "v",
-   "def": "to say that something must not be done",
-   "ex": "Some traditions forbid sex outside marriage.",
-   "lessons": [
-    "rs_y11_spr1_27_02",
-    "rs_y9_spr2_16_06"
-   ]
-  },
-  "permissible": {
-   "w": "permissible",
-   "pos": "adj",
-   "def": "allowed by the rules of a religion",
-   "ex": "Some scholars say certain methods are permissible.",
-   "lessons": [
-    "rs_y11_spr1_27_02",
-    "rs_y11_spr1_27_06"
-   ]
-  },
-  "gender equality": {
-   "w": "gender equality",
-   "pos": "n",
-   "def": "men and women having the same rights and chances",
-   "ex": "Gender equality is a key issue in many religions.",
-   "lessons": [
-    "rs_y11_spr1_27_03"
-   ]
-  },
-  "patriarchal": {
-   "w": "patriarchal",
-   "pos": "adj",
-   "def": "controlled by men and giving them more power",
-   "ex": "Some say older traditions were patriarchal.",
-   "lessons": [
-    "rs_y11_spr1_27_03"
-   ]
-  },
-  "feminist": {
-   "w": "feminist",
-   "pos": "n",
-   "def": "a person who believes women should have equal rights",
-   "ex": "Many feminists have challenged religious traditions.",
-   "lessons": [
-    "rs_y11_spr1_27_03"
-   ]
-  },
-  "inclusion": {
-   "w": "inclusion",
-   "pos": "n",
-   "def": "making sure everyone can take part",
-   "ex": "The church campaigns for the inclusion of women in leadership.",
-   "lessons": [
-    "rs_y11_spr1_27_03",
-    "rs_y9_spr2_16_04",
-    "prof_c2_07_global_leadership",
-    "bc_company_culture_c1",
-    "epicurean_05_why_controversial",
-    "rs_y9_spr2_16_06"
-   ]
-  },
-  "restriction": {
-   "w": "restriction",
-   "pos": "n",
-   "def": "a rule that limits what you can do",
-   "ex": "Some faiths keep restrictions on who can lead worship.",
-   "lessons": [
-    "rs_y11_spr1_27_03",
-    "wr_b1_persuasive_peel"
-   ]
-  },
-  "cosmology": {
-   "w": "cosmology",
-   "pos": "n",
-   "def": "the science of how the universe began and develops",
-   "ex": "Modern cosmology explains the Big Bang.",
-   "lessons": [
-    "rs_y11_spr1_27_04",
-    "bc_black_holes_cosmology_c1"
-   ]
-  },
-  "literalist": {
-   "w": "literalist",
-   "pos": "n",
-   "def": "a person who believes every word is exactly true",
-   "ex": "A literalist reads Genesis as six real days.",
-   "lessons": [
-    "rs_y11_spr1_27_04"
-   ]
-  },
-  "sanctity": {
-   "w": "sanctity",
-   "pos": "n",
-   "def": "the quality of being holy and very special",
-   "ex": "The sanctity of life shapes many religious views.",
-   "lessons": [
-    "rs_y11_spr1_27_04",
-    "rs_y11_spr1_27_05"
-   ]
-  },
-  "abortion": {
-   "w": "abortion",
-   "pos": "n",
-   "def": "ending a pregnancy so the baby is not born",
-   "ex": "Abortion is a very debated moral issue.",
-   "lessons": [
-    "rs_y11_spr1_27_05"
-   ]
-  },
-  "euthanasia": {
-   "w": "euthanasia",
-   "pos": "n",
-   "def": "ending a person's life to stop their suffering",
-   "ex": "Euthanasia is a deeply debated issue in many countries.",
-   "lessons": [
-    "rs_y11_spr1_27_05",
-    "rs_y11_spr1_27_06",
-    "rs_y11_sum2_30_02"
-   ]
-  },
-  "palliative": {
-   "w": "palliative",
-   "pos": "adj",
-   "def": "reducing pain and discomfort without curing the illness",
-   "ex": "Hospices offer palliative care to dying patients.",
-   "lessons": [
-    "rs_y11_spr1_27_05",
-    "rs_y11_spr1_27_06"
-   ]
-  },
-  "prolong": {
-   "w": "prolong",
-   "pos": "v",
-   "def": "to make something last longer",
-   "ex": "Machines can prolong life for many months.",
-   "lessons": [
-    "rs_y11_spr1_27_05"
-   ]
-  },
-  "personhood": {
-   "w": "personhood",
-   "pos": "n",
-   "def": "the state of being a human with full rights",
-   "ex": "Many people debate when personhood begins.",
-   "lessons": [
-    "rs_y11_spr1_27_05"
-   ]
-  },
-  "pacifism": {
-   "w": "pacifism",
-   "pos": "n",
-   "def": "the belief that all war and violence are wrong",
-   "ex": "Some Christian groups are known for their pacifism.",
-   "lessons": [
-    "rs_y11_spr2_28_01",
-    "gr_warmup_b2_hot_takes_conflict",
-    "rs_y11_spr2_28_06",
-    "rs_y11_sum2_30_03"
-   ]
-  },
-  "self-defence": {
-   "w": "self-defence",
-   "pos": "n",
-   "def": "using force to protect yourself from attack",
-   "ex": "Some religions allow violence in self-defence.",
-   "lessons": [
-    "rs_y11_spr2_28_01"
-   ]
-  },
-  "mass destruction": {
-   "w": "mass destruction",
-   "pos": "n",
-   "def": "huge damage that kills very large numbers of people",
-   "ex": "Nuclear bombs are weapons of mass destruction.",
-   "lessons": [
-    "rs_y11_spr2_28_02"
-   ]
-  },
-  "deterrence": {
-   "w": "deterrence",
-   "pos": "n",
-   "def": "stopping attacks by making people afraid of the result",
-   "ex": "Some argue nuclear weapons work through deterrence.",
-   "lessons": [
-    "rs_y11_spr2_28_02",
-    "rs_y11_spr2_28_04",
-    "rs_y11_spr2_28_06"
-   ]
-  },
-  "aggression": {
-   "w": "aggression",
-   "pos": "n",
-   "def": "angry or violent attacks on others",
-   "ex": "The war began with an act of aggression.",
-   "lessons": [
-    "rs_y11_spr2_28_02",
-    "ml_26_the_holiday_rental",
-    "rs_y11_sum2_30_03"
-   ]
-  },
-  "humanitarian": {
-   "w": "humanitarian",
-   "pos": "adj",
-   "def": "helping people who are suffering",
-   "ex": "Humanitarian groups delivered food and medicine.",
-   "lessons": [
-    "rs_y11_spr2_28_03"
-   ]
-  },
-  "victim": {
-   "w": "victim",
-   "pos": "n",
-   "def": "a person hurt by a crime, war or accident",
-   "ex": "Charities support the victims of war.",
-   "lessons": [
-    "rs_y11_spr2_28_03",
-    "bc_account_of_a_crime_b2c1",
-    "discuss_b2c1_power_and_accountability",
-    "qf_collocation_rob_steal"
-   ]
-  },
-  "interfaith": {
-   "w": "interfaith",
-   "pos": "adj",
-   "def": "between people of different religions",
-   "ex": "Interfaith groups work together for peace.",
-   "lessons": [
-    "rs_y11_spr2_28_03"
-   ]
-  },
-  "coexistence": {
-   "w": "coexistence",
-   "pos": "n",
-   "def": "living together peacefully side by side",
-   "ex": "The project encourages coexistence between communities.",
-   "lessons": [
-    "rs_y11_spr2_28_03",
-    "rs_y8_sum2_12_05",
-    "wp_27_the_decisive_treatise"
-   ]
-  },
-  "disarmament": {
-   "w": "disarmament",
-   "pos": "n",
-   "def": "getting rid of weapons, especially nuclear ones",
-   "ex": "Many churches campaign for nuclear disarmament.",
-   "lessons": [
-    "rs_y11_spr2_28_03"
-   ]
-  },
-  "impartiality": {
-   "w": "impartiality",
-   "pos": "n",
-   "def": "treating all sides equally and fairly",
-   "ex": "The Red Cross is known for its impartiality.",
-   "lessons": [
-    "rs_y11_spr2_28_03"
-   ]
-  },
-  "rehabilitation": {
-   "w": "rehabilitation",
-   "pos": "n",
-   "def": "helping an offender change and return to normal life",
-   "ex": "Education in prison helps rehabilitation and lowers crime.",
-   "lessons": [
-    "rs_y11_spr2_28_04",
-    "Afraid of Computers",
-    "talk_death_penalty_b2c1",
-    "rs_y11_sum2_30_04"
-   ]
-  },
-  "offender": {
-   "w": "offender",
-   "pos": "n",
-   "def": "a person who has committed a crime",
-   "ex": "Young offenders can join special programmes.",
-   "lessons": [
-    "rs_y11_spr2_28_04",
-    "rs_y11_sum2_30_04"
-   ]
-  },
-  "death penalty": {
-   "w": "death penalty",
-   "pos": "n",
-   "def": "being killed by the state as punishment for a crime",
-   "ex": "Britain stopped using the death penalty for murder in 1965.",
-   "lessons": [
-    "rs_y11_spr2_28_05",
-    "gr_warmup_b2_hot_takes_justice",
-    "talk_death_penalty_a2b1"
-   ]
-  },
-  "abolition": {
-   "w": "abolition",
-   "pos": "n",
-   "def": "officially ending a law or system",
-   "ex": "Many churches support the abolition of the death penalty.",
-   "lessons": [
-    "rs_y11_spr2_28_05"
-   ]
-  },
-  "clemency": {
-   "w": "clemency",
-   "pos": "n",
-   "def": "mercy shown in giving a lighter punishment",
-   "ex": "The family asked the judge for clemency.",
-   "lessons": [
-    "rs_y11_spr2_28_05"
-   ]
-  },
-  "imprisonment": {
-   "w": "imprisonment",
-   "pos": "n",
-   "def": "being kept in prison as a punishment",
-   "ex": "Life imprisonment replaced execution in Britain.",
-   "lessons": [
-    "rs_y11_spr2_28_05",
-    "rs_y11_sum1_29_02"
-   ]
-  },
   "worldview": {
    "w": "worldview",
    "pos": "n",
@@ -117465,16 +117778,6 @@ window.WORDBANK={
    "ex": "A theist believes that God is real.",
    "lessons": [
     "rs_y7_aut1_01_01"
-   ]
-  },
-  "humanist": {
-   "w": "humanist",
-   "pos": "n",
-   "def": "a person who lives a good life without religion",
-   "ex": "A humanist believes people can be good without God.",
-   "lessons": [
-    "rs_y7_aut1_01_01",
-    "epicurean_24_humanist_epicureans"
    ]
   },
   "supernatural": {
@@ -117682,6 +117985,24 @@ window.WORDBANK={
     "discuss_b2_who_belongs_here"
    ]
   },
+  "ethical": {
+   "w": "ethical",
+   "pos": "adj",
+   "def": "connected with right and wrong",
+   "ex": "Is it ethical to eat meat?",
+   "lessons": [
+    "rs_y7_aut1_01_06",
+    "bc_money_ethics_social_c1",
+    "bl_03_placebo_lie_heals",
+    "talk_eating_less_meat_b2c1",
+    "c1_pro_25_sales_techniques",
+    "pets_c1_collocations",
+    "b2_12_workplace_ethics",
+    "bc_current_issues_c1",
+    "IELTS-Reading-Practice-Test-8",
+    "talk_fast_fashion_b2c1"
+   ]
+  },
   "experiential": {
    "w": "experiential",
    "pos": "adj",
@@ -117754,6 +118075,17 @@ window.WORDBANK={
    "ex": "Many religions teach that idolatry is a serious wrong.",
    "lessons": [
     "rs_y7_aut2_02_03"
+   ]
+  },
+  "recite": {
+   "w": "recite",
+   "pos": "v",
+   "def": "to say something aloud from memory",
+   "ex": "Children learn to recite short verses from the Qur'an.",
+   "lessons": [
+    "rs_y7_aut2_02_03",
+    "lesson-10-number-review",
+    "lesson-22-dates-historical"
    ]
   },
   "beads": {
@@ -117949,6 +118281,29 @@ window.WORDBANK={
     "rs_y9_sum2_18_01"
    ]
   },
+  "authoritative": {
+   "w": "authoritative",
+   "pos": "adj",
+   "def": "trusted and accepted as true or correct",
+   "ex": "For believers, the holy book is authoritative.",
+   "lessons": [
+    "rs_y7_spr1_03_01",
+    "wk_39_the_native_speaker",
+    "sp_b2_41_academic_structure",
+    "bc_academic_reading_phd_c1"
+   ]
+  },
+  "guidance": {
+   "w": "guidance",
+   "pos": "n",
+   "def": "help and advice about how to act",
+   "ex": "Believers turn to their holy book for guidance.",
+   "lessons": [
+    "rs_y7_spr1_03_01",
+    "c2_pro_18_mentoring_language",
+    "acad_b1_08_writing_emails_teachers"
+   ]
+  },
   "inerrant": {
    "w": "inerrant",
    "pos": "adj",
@@ -117994,6 +118349,16 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_spr1_03_02",
     "rs_y9_sum1_17_03"
+   ]
+  },
+  "recitation": {
+   "w": "recitation",
+   "pos": "n",
+   "def": "saying a text aloud, often from memory",
+   "ex": "Recitation of the Qur'an is a beautiful art.",
+   "lessons": [
+    "rs_y7_spr1_03_03",
+    "rs_y11_sum1_29_04"
    ]
   },
   "preserved": {
@@ -118186,6 +118551,15 @@ window.WORDBANK={
     "rs_y7_spr2_04_01",
     "spark_to_speech",
     "ml_14_bad_news"
+   ]
+  },
+  "congregational": {
+   "w": "congregational",
+   "pos": "adj",
+   "def": "done by a group of people together in worship",
+   "ex": "Friday prayer is a congregational prayer.",
+   "lessons": [
+    "rs_y7_spr2_04_02"
    ]
   },
   "prostrate": {
@@ -118458,6 +118832,24 @@ window.WORDBANK={
     "rs_y7_sum1_05_03"
    ]
   },
+  "hereafter": {
+   "w": "hereafter",
+   "pos": "n",
+   "def": "the life that comes after death",
+   "ex": "Muslims prepare for the hereafter through good deeds.",
+   "lessons": [
+    "rs_y7_sum1_05_04"
+   ]
+  },
+  "righteous": {
+   "w": "righteous",
+   "pos": "adj",
+   "def": "morally good and behaving correctly",
+   "ex": "The righteous are promised a place in paradise.",
+   "lessons": [
+    "rs_y7_sum1_05_04"
+   ]
+  },
   "angel": {
    "w": "angel",
    "pos": "n",
@@ -118609,15 +119001,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "Islamic law based on the Qur'an and the Prophet's example",
    "ex": "Shariah guides many parts of Muslim daily life.",
-   "lessons": [
-    "rs_y7_sum2_06_04"
-   ]
-  },
-  "halal": {
-   "w": "halal",
-   "pos": "adj",
-   "def": "allowed or permitted under Islamic law",
-   "ex": "Halal meat is prepared in a special way.",
    "lessons": [
     "rs_y7_sum2_06_04"
    ]
@@ -118790,6 +119173,16 @@ window.WORDBANK={
    "lessons": [
     "bc_multicultural_teams_c1",
     "talk_traditions_b2c1"
+   ]
+  },
+  "consultation": {
+   "w": "consultation",
+   "pos": "n",
+   "def": "discussing something with others before making a decision",
+   "ex": "The change was made after weeks of consultation with every department.",
+   "lessons": [
+    "bc_multicultural_teams_c1",
+    "wk_26_the_consultation"
    ]
   },
   "collaborate": {
@@ -119854,6 +120247,17 @@ window.WORDBANK={
     "bc_someone_i_admire_idioms_c1"
    ]
   },
+  "gratitude": {
+   "w": "gratitude",
+   "pos": "n",
+   "def": "the feeling of being thankful",
+   "ex": "He sent flowers to show his gratitude for their help.",
+   "lessons": [
+    "bc_someone_i_admire_idioms_c1",
+    "wp_16_the_fourfold_cure",
+    "acad_b1_08_writing_emails_teachers"
+   ]
+  },
   "silent letter": {
    "w": "silent letter",
    "pos": "phr",
@@ -120178,8 +120582,7 @@ window.WORDBANK={
    "def": "connected with giving help or money to people in need",
    "ex": "She left most of her fortune to charitable causes.",
    "lessons": [
-    "bc_the_lottery_c1",
-    "rs_y11_aut1_25_06"
+    "bc_the_lottery_c1"
    ]
   },
   "good cause": {
@@ -124554,6 +124957,25 @@ window.WORDBANK={
     "skills_b1b2_trade_fair_networking"
    ]
   },
+  "intention": {
+   "w": "intention",
+   "pos": "n",
+   "def": "a clear plan or purpose behind an action",
+   "ex": "He follows up with intention, not just out of habit.",
+   "lessons": [
+    "skills_b1b2_trade_fair_networking",
+    "speaking_naturally_mental_toolkit",
+    "rs_y8_sum1_11_05",
+    "wk_25_the_joke",
+    "a1p_47_discussing_future_plans",
+    "a1_going_to_future_plans_interactive",
+    "cpe_read_c2_04_moral_luck",
+    "lesson_07_future_plans",
+    "qf_falsefriend_portuguese_pretender",
+    "sp_prep_a2_09",
+    "grammar_a2_02_future_arrangements"
+   ]
+  },
   "validate": {
    "w": "validate",
    "pos": "v",
@@ -126575,6 +126997,17 @@ window.WORDBANK={
     "su_a2_83_talk_about_travel"
    ]
   },
+  "rehabilitation": {
+   "w": "rehabilitation",
+   "pos": "n",
+   "def": "helping people who broke the law to return to normal life",
+   "ex": "Some prisons focus on rehabilitation through education and job training.",
+   "lessons": [
+    "Afraid of Computers",
+    "talk_death_penalty_b2c1",
+    "rs_y11_sum2_30_04"
+   ]
+  },
   "deterrent": {
    "w": "deterrent",
    "pos": "n",
@@ -127216,6 +127649,15 @@ window.WORDBANK={
     "acad_c2_10_academic_leadership"
    ]
   },
+  "appoint": {
+   "w": "appoint",
+   "pos": "v",
+   "def": "to officially choose someone for a job or role",
+   "ex": "The board appointed a new director last spring.",
+   "lessons": [
+    "acad_c2_10_academic_leadership"
+   ]
+  },
   "committee": {
    "w": "committee",
    "pos": "n",
@@ -127590,6 +128032,16 @@ window.WORDBANK={
    "lessons": [
     "art_museum_heist_c1c2",
     "talk_cash_or_card_b2c1"
+   ]
+  },
+  "lunar": {
+   "w": "lunar",
+   "pos": "adj",
+   "def": "connected with or relating to the moon",
+   "ex": "The lunar surface is covered in fine grey dust.",
+   "lessons": [
+    "artemis_return_to_the_moon",
+    "rs_y11_sum1_29_04"
    ]
   },
   "crater": {
@@ -131487,18 +131939,6 @@ window.WORDBANK={
     "behind_the_screen_spotlight_a2b1"
    ]
   },
-  "priest": {
-   "w": "priest",
-   "pos": "n",
-   "def": "a person who leads religious services in a church",
-   "ex": "The priest visited sick people in the village every week.",
-   "lessons": [
-    "behind_the_screen_spotlight_a2b1",
-    "epicurean_25_gassendi_life",
-    "short_history_the_aztecs_a2b1",
-    "short_history_the_maya_a2b1"
-   ]
-  },
   "find out": {
    "w": "find out",
    "pos": "phr v",
@@ -132120,6 +132560,16 @@ window.WORDBANK={
     "bc_follow_the_rules_c1"
    ]
   },
+  "lifelong": {
+   "w": "lifelong",
+   "pos": "adj",
+   "def": "lasting for the whole of your life",
+   "ex": "They became lifelong friends after meeting on a train.",
+   "lessons": [
+    "b1_44_travel_stories",
+    "rs_y11_sum2_30_06"
+   ]
+  },
   "entertainment": {
    "w": "entertainment",
    "pos": "n",
@@ -132207,6 +132657,17 @@ window.WORDBANK={
    "ex": "I made a playlist for our long car journey.",
    "lessons": [
     "b1_51_music_and_identity"
+   ]
+  },
+  "mutual": {
+   "w": "mutual",
+   "pos": "adj",
+   "def": "felt or done by two or more people towards each other",
+   "ex": "Their mutual respect made them a great team.",
+   "lessons": [
+    "b1_52_true_friendship",
+    "rs_y11_sum2_30_01",
+    "sp_prep_b2_58"
    ]
   },
   "chance meeting": {
@@ -132749,6 +133210,17 @@ window.WORDBANK={
     "grammar_a2_18_word_formation_basics"
    ]
   },
+  "trustworthy": {
+   "w": "trustworthy",
+   "pos": "adj",
+   "def": "able to be relied on as honest",
+   "ex": "We need a trustworthy person to look after the money.",
+   "lessons": [
+    "c1_people_and_past_times_first_impressions",
+    "skills_a2_trade_fair_your_product",
+    "b2_72_role_of_media"
+   ]
+  },
   "snap judgment": {
    "w": "snap judgment",
    "pos": "phr",
@@ -132776,6 +133248,15 @@ window.WORDBANK={
     "c1_pro_01_strategic_emails",
     "sp_prep_b2_58",
     "qf_collocation_sensible_sensitive"
+   ]
+  },
+  "recipient": {
+   "w": "recipient",
+   "pos": "n",
+   "def": "a person who receives something",
+   "ex": "The recipient of the award gave a short speech.",
+   "lessons": [
+    "c1_pro_01_strategic_emails"
    ]
   },
   "document": {
@@ -133801,15 +134282,13 @@ window.WORDBANK={
     "rs_y9_sum2_18_06"
    ]
   },
-  "messenger": {
-   "w": "messenger",
-   "pos": "n",
-   "def": "a person who carries a message to others",
-   "ex": "Muslims believe the final messenger brought the Qur'an.",
+  "uncorrupted": {
+   "w": "uncorrupted",
+   "pos": "adj",
+   "def": "kept pure and not changed in a bad way",
+   "ex": "Muslims believe the Qur'an has stayed uncorrupted over time.",
    "lessons": [
-    "rs_y8_aut1_07_04",
-    "short_history_genghis_khan_a2b1",
-    "rs_y10_sum2_24_06"
+    "rs_y8_aut1_07_04"
    ]
   },
   "supersede": {
@@ -134107,11 +134586,11 @@ window.WORDBANK={
     "rs_y8_spr1_09_02"
    ]
   },
-  "mahr": {
-   "w": "mahr",
+  "newborn": {
+   "w": "newborn",
    "pos": "n",
-   "def": "a gift the groom gives the bride in Islamic marriage",
-   "ex": "The mahr belongs to the bride alone.",
+   "def": "a baby who has just been born",
+   "ex": "The father whispers the call to prayer to the newborn.",
    "lessons": [
     "rs_y8_spr1_09_03"
    ]
@@ -134304,15 +134783,6 @@ window.WORDBANK={
     "rs_y8_spr2_10_02"
    ]
   },
-  "conscientious objector": {
-   "w": "conscientious objector",
-   "pos": "n",
-   "def": "a person who refuses to fight for moral reasons",
-   "ex": "Many conscientious objectors worked as medics instead.",
-   "lessons": [
-    "rs_y8_spr2_10_02"
-   ]
-  },
   "disobedience": {
    "w": "disobedience",
    "pos": "n",
@@ -134322,15 +134792,6 @@ window.WORDBANK={
     "rs_y8_spr2_10_02"
    ]
   },
-  "lesser jihad": {
-   "w": "lesser jihad",
-   "pos": "n",
-   "def": "a physical struggle to defend Islam under strict rules",
-   "ex": "Lesser jihad has strict rules about who can fight.",
-   "lessons": [
-    "rs_y8_spr2_10_03"
-   ]
-  },
   "selfishness": {
    "w": "selfishness",
    "pos": "n",
@@ -134338,16 +134799,6 @@ window.WORDBANK={
    "ex": "Fighting selfishness is part of greater jihad.",
    "lessons": [
     "rs_y8_spr2_10_03"
-   ]
-  },
-  "terrorism": {
-   "w": "terrorism",
-   "pos": "n",
-   "def": "violence used against ordinary people for political aims",
-   "ex": "Islamic scholars around the world strongly condemn terrorism.",
-   "lessons": [
-    "rs_y8_spr2_10_03",
-    "rs_y11_sum2_30_03"
    ]
   },
   "laziness": {
@@ -134458,6 +134909,16 @@ window.WORDBANK={
    "ex": "Utilitarianism judges actions by their results.",
    "lessons": [
     "rs_y8_sum1_11_01"
+   ]
+  },
+  "honesty": {
+   "w": "honesty",
+   "pos": "n",
+   "def": "the quality of telling the truth",
+   "ex": "Honesty is valued in every culture.",
+   "lessons": [
+    "rs_y8_sum1_11_01",
+    "su_a2_49_communication_styles"
    ]
   },
   "middle way": {
@@ -134635,8 +135096,7 @@ window.WORDBANK={
    "def": "a piece of clothing, especially a long or simple one",
    "ex": "Male pilgrims wear two plain white garments.",
    "lessons": [
-    "rs_y8_sum2_12_02",
-    "rs_y11_aut2_26_06"
+    "rs_y8_sum2_12_02"
    ]
   },
   "climax": {
@@ -134776,6 +135236,16 @@ window.WORDBANK={
    "ex": "The river is worshipped as a goddess by Hindus.",
    "lessons": [
     "rs_y8_sum2_12_04"
+   ]
+  },
+  "coexistence": {
+   "w": "coexistence",
+   "pos": "n",
+   "def": "living together peacefully in the same place",
+   "ex": "Many people hope for peaceful coexistence in the city.",
+   "lessons": [
+    "rs_y8_sum2_12_05",
+    "wp_27_the_decisive_treatise"
    ]
   },
   "crucified": {
@@ -135303,15 +135773,6 @@ window.WORDBANK={
     "rs_y11_sum2_30_01"
    ]
   },
-  "nikah": {
-   "w": "nikah",
-   "pos": "n",
-   "def": "the Islamic contract and ceremony of marriage",
-   "ex": "The nikah is signed in front of witnesses.",
-   "lessons": [
-    "rs_y9_spr2_16_02"
-   ]
-  },
   "remarriage": {
    "w": "remarriage",
    "pos": "n",
@@ -135396,6 +135857,19 @@ window.WORDBANK={
     "c1_pro_29_digital_transformation",
     "talk_traditions_b2c1",
     "talk_marriage_b2c1"
+   ]
+  },
+  "inclusion": {
+   "w": "inclusion",
+   "pos": "n",
+   "def": "welcoming everyone into a group without leaving anyone out",
+   "ex": "Inclusion is important in many communities.",
+   "lessons": [
+    "rs_y9_spr2_16_04",
+    "prof_c2_07_global_leadership",
+    "bc_company_culture_c1",
+    "epicurean_05_why_controversial",
+    "rs_y9_spr2_16_06"
    ]
   },
   "just looking": {
@@ -135837,15 +136311,6 @@ window.WORDBANK={
    "ex": "Constant criticism can damage a child's self-esteem.",
    "lessons": [
     "talk_competition_b2c1"
-   ]
-  },
-  "capital punishment": {
-   "w": "capital punishment",
-   "pos": "n",
-   "def": "punishment by death for a serious crime",
-   "ex": "Many countries have ended capital punishment.",
-   "lessons": [
-    "talk_death_penalty_b2c1"
    ]
   },
   "miscarriage of justice": {
@@ -136456,6 +136921,15 @@ window.WORDBANK={
     "cae_essay_practice_3",
     "lesson_48_art_literature_creativity",
     "ielts_lesson_14_paraphrasing_variety"
+   ]
+  },
+  "willingness": {
+   "w": "willingness",
+   "pos": "n",
+   "def": "the state of being ready to do something",
+   "ex": "She showed a willingness to learn new skills.",
+   "lessons": [
+    "c1_pro_30_entrepreneurial_mindset"
    ]
   },
   "side project": {
@@ -138283,6 +138757,18 @@ window.WORDBANK={
     "epicurean_11_classifying_desires"
    ]
   },
+  "optional": {
+   "w": "optional",
+   "pos": "adj",
+   "def": "available to choose but not required",
+   "ex": "Tipping is optional in many countries.",
+   "lessons": [
+    "epicurean_11_classifying_desires",
+    "ielts_lesson_4_time_management",
+    "rs_y8_sum2_12_06",
+    "grammar_a2_04_modals_obligation_request"
+   ]
+  },
   "thrill": {
    "w": "thrill",
    "pos": "n",
@@ -138299,16 +138785,6 @@ window.WORDBANK={
    "ex": "The children could hardly sleep from excitement.",
    "lessons": [
     "epicurean_12_ataraxia_aponia"
-   ]
-  },
-  "peace": {
-   "w": "peace",
-   "pos": "n",
-   "def": "a calm and quiet state without worry or trouble",
-   "ex": "I love the peace of the countryside in the early morning.",
-   "lessons": [
-    "epicurean_12_ataraxia_aponia",
-    "short_history_nelson_mandela_a2b1"
    ]
   },
   "lack": {
@@ -144326,11 +144802,11 @@ window.WORDBANK={
     "sf_a1_17_the_new_colleague"
    ]
   },
-  "family planning": {
-   "w": "family planning",
+  "procreation": {
+   "w": "procreation",
    "pos": "n",
-   "def": "deciding how many children to have and when",
-   "ex": "Many couples use family planning to space out their children.",
+   "def": "the act of producing babies and children",
+   "ex": "Some faiths teach that procreation is a key purpose of sex.",
    "lessons": [
     "rs_y9_spr2_16_05"
    ]
@@ -144432,6 +144908,15 @@ window.WORDBANK={
    "pos": "adj",
    "def": "made perfect and full of divine beauty",
    "ex": "Christians believe the dead will rise with glorified bodies.",
+   "lessons": [
+    "rs_y9_sum1_17_02"
+   ]
+  },
+  "purification": {
+   "w": "purification",
+   "pos": "n",
+   "def": "the process of making something clean and pure",
+   "ex": "Purgatory is described as a time of purification.",
    "lessons": [
     "rs_y9_sum1_17_02"
    ]
@@ -148288,6 +148773,15 @@ window.WORDBANK={
     "wp_04_atoms_in_the_void"
    ]
   },
+  "materialism": {
+   "w": "materialism",
+   "pos": "n",
+   "def": "the belief that only physical matter exists",
+   "ex": "Materialism leaves no room for spirits or ghosts.",
+   "lessons": [
+    "wp_04_atoms_in_the_void"
+   ]
+  },
   "contradictory": {
    "w": "contradictory",
    "pos": "adj",
@@ -149300,6 +149794,15 @@ window.WORDBANK={
    "pos": "n",
    "def": "the act of giving up something you value",
    "ex": "His renunciation of wealth shocked his family.",
+   "lessons": [
+    "wp_44_the_leap"
+   ]
+  },
+  "martyrdom": {
+   "w": "martyrdom",
+   "pos": "n",
+   "def": "suffering or death because of your beliefs",
+   "ex": "The saint's martyrdom is remembered every year.",
    "lessons": [
     "wp_44_the_leap"
    ]
@@ -153298,6 +153801,15 @@ window.WORDBANK={
     "bc_being_green_c1"
    ]
   },
+  "cosmology": {
+   "w": "cosmology",
+   "pos": "n",
+   "def": "the scientific study of the origin of the universe",
+   "ex": "She has a degree in physics and cosmology.",
+   "lessons": [
+    "bc_black_holes_cosmology_c1"
+   ]
+  },
   "cast": {
    "w": "cast",
    "pos": "n",
@@ -153435,6 +153947,17 @@ window.WORDBANK={
    "lessons": [
     "bc_changing_places_c1",
     "talk_extreme_sports_b2c1"
+   ]
+  },
+  "companionship": {
+   "w": "companionship",
+   "pos": "n",
+   "def": "the pleasant feeling of having a friend with you",
+   "ex": "Older people living alone often lack companionship.",
+   "lessons": [
+    "bc_charity_b2c1",
+    "rs_y11_sum2_30_01",
+    "talk_pets_b2c1"
    ]
   },
   "abandoned": {
@@ -159335,6 +159858,15 @@ window.WORDBANK={
     "memory_arts_p1_03"
    ]
   },
+  "pillar": {
+   "w": "pillar",
+   "pos": "n",
+   "def": "a tall upright column that supports a building",
+   "ex": "The roof rests on four stone pillars.",
+   "lessons": [
+    "memory_arts_p1_03"
+   ]
+  },
   "homely": {
    "w": "homely",
    "pos": "adj",
@@ -159771,6 +160303,16 @@ window.WORDBANK={
    "lessons": [
     "ml_26_the_holiday_rental",
     "short_history_pearl_harbor_a2b1"
+   ]
+  },
+  "aggression": {
+   "w": "aggression",
+   "pos": "n",
+   "def": "angry, threatening behaviour towards someone",
+   "ex": "There's no need for aggression in a complaint.",
+   "lessons": [
+    "ml_26_the_holiday_rental",
+    "rs_y11_sum2_30_03"
    ]
   },
   "eager": {
@@ -160830,15 +161372,6 @@ window.WORDBANK={
     "ielts_b2c1_the_ulysses_contract"
    ]
   },
-  "sanctity of life": {
-   "w": "sanctity of life",
-   "pos": "n",
-   "def": "the belief that every human being is holy and must be protected",
-   "ex": "Many believers oppose the plan because of the sanctity of life.",
-   "lessons": [
-    "rs_y11_spr1_27_06"
-   ]
-  },
   "divinity": {
    "w": "divinity",
    "pos": "n",
@@ -160862,6 +161395,15 @@ window.WORDBANK={
    "pos": "n",
    "def": "the process of becoming well again after an illness or injury",
    "ex": "The quiet countryside helped with her healing after the operation.",
+   "lessons": [
+    "rs_y11_sum1_29_02"
+   ]
+  },
+  "imprisonment": {
+   "w": "imprisonment",
+   "pos": "n",
+   "def": "the state of being kept in prison",
+   "ex": "He faced five years of imprisonment for the crime.",
    "lessons": [
     "rs_y11_sum1_29_02"
    ]
@@ -160955,6 +161497,15 @@ window.WORDBANK={
    "ex": "The charity runs peacebuilding projects in border villages.",
    "lessons": [
     "rs_y11_sum2_30_03"
+   ]
+  },
+  "offender": {
+   "w": "offender",
+   "pos": "n",
+   "def": "a person who has committed a crime",
+   "ex": "Young offenders are often given community service.",
+   "lessons": [
+    "rs_y11_sum2_30_04"
    ]
   },
   "reintegrate": {
@@ -161056,6 +161607,15 @@ window.WORDBANK={
     "rs_y8_sum1_11_06"
    ]
   },
+  "forbid": {
+   "w": "forbid",
+   "pos": "v",
+   "def": "to say that someone must not do something",
+   "ex": "My parents forbid phones at the dinner table.",
+   "lessons": [
+    "rs_y9_spr2_16_06"
+   ]
+  },
   "thematic": {
    "w": "thematic",
    "pos": "adj",
@@ -161101,6 +161661,16 @@ window.WORDBANK={
    "ex": "Believers praise God as creator and sustainer of the world.",
    "lessons": [
     "rs_y9_sum2_18_02"
+   ]
+  },
+  "unity": {
+   "w": "unity",
+   "pos": "n",
+   "def": "the state of being joined together as one",
+   "ex": "The leader called for unity after the long dispute.",
+   "lessons": [
+    "rs_y9_sum2_18_03",
+    "acad_b1_04_writing_paragraphs"
    ]
   },
   "mark scheme": {
@@ -167224,6 +167794,15 @@ window.WORDBANK={
     "wr_b1_persuasive_peel"
    ]
   },
+  "restriction": {
+   "w": "restriction",
+   "pos": "n",
+   "def": "a rule that limits what you can do",
+   "ex": "There are restrictions on parking in the city centre.",
+   "lessons": [
+    "wr_b1_persuasive_peel"
+   ]
+  },
   "humankind": {
    "w": "humankind",
    "pos": "n",
@@ -168296,6 +168875,15 @@ window.WORDBANK={
    "pos": "v",
    "def": "to live together as a couple without being married",
    "ex": "More couples now cohabit before they marry.",
+   "lessons": [
+    "talk_marriage_b2c1"
+   ]
+  },
+  "spouse": {
+   "w": "spouse",
+   "pos": "n",
+   "def": "a husband or wife",
+   "ex": "Staff can bring their spouse to the dinner.",
    "lessons": [
     "talk_marriage_b2c1"
    ]
