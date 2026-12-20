@@ -2513,6 +2513,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "bc_who_speaks_for_the_nation_phd",
+   "title": "Who Speaks for the Nation? Brubaker, Anderson and Smith",
+   "level": "",
+   "words": [
+    "groupism",
+    "claim",
+    "mobilisation",
+    "ethno-symbolism",
+    "imagined community",
+    "channel",
+    "contend",
+    "whereas"
+   ]
+  },
+  {
    "id": "bc_wirecard_a2b1",
    "title": "The Company That Wasn't There",
    "level": "A2/B1",
@@ -7640,6 +7655,396 @@ window.WORDBANK={
     "stewardship",
     "incarnation",
     "messiah"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_01",
+   "title": "The Crucifixion: Why Did Jesus Die?",
+   "level": "",
+   "words": [
+    "crucifixion",
+    "holy week",
+    "last supper",
+    "disciple",
+    "blasphemy",
+    "good friday",
+    "crucifix",
+    "sin",
+    "forgive"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_02",
+   "title": "The Resurrection and Ascension of Jesus",
+   "level": "",
+   "words": [
+    "resurrection",
+    "easter sunday",
+    "tomb",
+    "appearance",
+    "ascension",
+    "second coming",
+    "pentecost",
+    "witness"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_03",
+   "title": "Heaven, Hell and Judgement: Christian Beliefs About Life After Death",
+   "level": "",
+   "words": [
+    "afterlife",
+    "eternal life",
+    "soul",
+    "resurrection",
+    "judgement",
+    "second coming",
+    "heaven",
+    "purgatory",
+    "hell"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_04",
+   "title": "Sin and Salvation: What Christians Believe",
+   "level": "",
+   "words": [
+    "sin",
+    "fall",
+    "original sin",
+    "salvation",
+    "grace",
+    "faith",
+    "repentance",
+    "sacrament"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_05",
+   "title": "Atonement: How Christians Believe Jesus Puts Things Right",
+   "level": "",
+   "words": [
+    "atonement",
+    "reconciliation",
+    "mediator",
+    "sacrifice",
+    "substitute",
+    "ransom",
+    "sin",
+    "eucharist"
+   ]
+  },
+  {
+   "id": "rs_y10_aut2_20_06",
+   "title": "Jesus, Salvation and the Afterlife: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "crucifixion",
+    "resurrection",
+    "ascension",
+    "judgement",
+    "heaven",
+    "hell",
+    "purgatory",
+    "sin",
+    "original sin",
+    "salvation",
+    "grace",
+    "atonement"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_01",
+   "title": "How Do Christians Worship? Liturgical, Non-Liturgical and Private Worship",
+   "level": "",
+   "words": [
+    "worship",
+    "denomination",
+    "liturgical worship",
+    "liturgy",
+    "non-liturgical worship",
+    "informal worship",
+    "private worship",
+    "sermon",
+    "icon",
+    "rosary"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_02",
+   "title": "Christian Prayer and the Lord's Prayer",
+   "level": "",
+   "words": [
+    "prayer",
+    "adoration",
+    "confession",
+    "thanksgiving",
+    "supplication",
+    "intercession",
+    "set prayer",
+    "informal prayer",
+    "lord's prayer",
+    "amen"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_03",
+   "title": "Christian Baptism: Infant Baptism and Believers' Baptism",
+   "level": "",
+   "words": [
+    "baptism",
+    "infant baptism",
+    "believers' baptism",
+    "full immersion",
+    "font",
+    "baptistery",
+    "godparent",
+    "original sin",
+    "testimony",
+    "sin"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_04",
+   "title": "The Eucharist (Holy Communion): Christian Beliefs and Practice",
+   "level": "",
+   "words": [
+    "eucharist",
+    "last supper",
+    "passover",
+    "mass",
+    "holy communion",
+    "host",
+    "transubstantiation",
+    "memorial",
+    "grace"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_05",
+   "title": "The Sacraments: Signs of God's Grace in Christianity",
+   "level": "",
+   "words": [
+    "sacrament",
+    "grace",
+    "confirmation",
+    "chrismation",
+    "reconciliation",
+    "anointing",
+    "ordination",
+    "ordinance",
+    "protestant"
+   ]
+  },
+  {
+   "id": "rs_y10_spr1_21_06",
+   "title": "Christian Worship and Sacraments: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "liturgical worship",
+    "non-liturgical worship",
+    "private worship",
+    "prayer",
+    "infant baptism",
+    "believers' baptism",
+    "original sin",
+    "eucharist",
+    "transubstantiation",
+    "sacrament",
+    "grace",
+    "denomination"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_01",
+   "title": "Journeys of Faith: Christian Pilgrimage to Lourdes, Iona and Walsingham",
+   "level": "",
+   "words": [
+    "pilgrimage",
+    "pilgrim",
+    "holy",
+    "shrine",
+    "vision",
+    "grotto",
+    "retreat",
+    "penance",
+    "ecumenical"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_02",
+   "title": "Christmas and Easter: How and Why Christians Celebrate",
+   "level": "",
+   "words": [
+    "festival",
+    "advent",
+    "incarnation",
+    "christingle",
+    "lent",
+    "holy week",
+    "crucifixion",
+    "resurrection",
+    "vigil"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_03",
+   "title": "The Church on Your Street: Food Banks and Street Pastors",
+   "level": "",
+   "words": [
+    "community",
+    "volunteer",
+    "food bank",
+    "agape",
+    "poverty",
+    "debt",
+    "neighbour",
+    "outreach",
+    "campaign"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_04",
+   "title": "Spreading the Good News: Christian Mission and Evangelism",
+   "level": "",
+   "words": [
+    "gospel",
+    "evangelism",
+    "mission",
+    "missionary",
+    "great commission",
+    "convert",
+    "witness",
+    "charity"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_05",
+   "title": "The Worldwide Church: Growth and Persecution",
+   "level": "",
+   "words": [
+    "worldwide church",
+    "persecution",
+    "discrimination",
+    "martyr",
+    "solidarity",
+    "secular",
+    "census",
+    "pentecostal"
+   ]
+  },
+  {
+   "id": "rs_y10_spr2_22_06",
+   "title": "Christian Practices: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "pilgrimage",
+    "shrine",
+    "incarnation",
+    "resurrection",
+    "lent",
+    "agape",
+    "evangelism",
+    "mission",
+    "great commission",
+    "persecution",
+    "martyr",
+    "worldwide church"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_01",
+   "title": "What Do Muslims Believe? The Six Articles and Five Roots",
+   "level": "",
+   "words": [
+    "sunni",
+    "shi'a",
+    "six articles of faith",
+    "usul ad-din",
+    "tawhid",
+    "akhirah",
+    "adalat",
+    "imamah",
+    "prophet"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_02",
+   "title": "Tawhid: Why Muslims Believe God Is One",
+   "level": "",
+   "words": [
+    "tawhid",
+    "shirk",
+    "shahadah",
+    "surah",
+    "allah",
+    "idol",
+    "eternal",
+    "ka'bah"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_03",
+   "title": "What Is God Like in Islam? Powerful, Merciful, Fair, Near and Far",
+   "level": "",
+   "words": [
+    "omnipotent",
+    "beneficent",
+    "merciful",
+    "justice",
+    "transcendent",
+    "immanent",
+    "bismillah",
+    "du'a"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_04",
+   "title": "Angels in Islam: Jibril, Mika'il and the Recording Angels",
+   "level": "",
+   "words": [
+    "malaikah",
+    "jibril",
+    "mika'il",
+    "israfil",
+    "kiraman katibin",
+    "revelation",
+    "laylat al-qadr",
+    "free will"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_05",
+   "title": "Al-Qadr: Does God Decide Everything? Predestination in Islam",
+   "level": "",
+   "words": [
+    "al-qadr",
+    "predestination",
+    "free will",
+    "preserved tablet",
+    "insha'allah",
+    "sabr",
+    "day of judgement",
+    "responsible"
+   ]
+  },
+  {
+   "id": "rs_y10_sum1_23_06",
+   "title": "Muslim Beliefs About God and Angels: Review and Exam Practice",
+   "level": "",
+   "words": [
+    "six articles of faith",
+    "usul ad-din",
+    "imamah",
+    "tawhid",
+    "shirk",
+    "transcendent",
+    "immanent",
+    "adalat",
+    "malaikah",
+    "jibril",
+    "al-qadr",
+    "akhirah"
    ]
   },
   {
@@ -15134,18 +15539,204 @@ window.WORDBANK={
   },
   {
    "id": "toeic_01_meet_the_test",
-   "title": "Meet the TOEIC Test",
+   "title": "Meet the TOEIC Test: All 7 Parts Explained",
    "level": "",
    "words": [
-    "delayed",
-    "cancelled",
-    "pile up",
-    "decision",
-    "decisive",
-    "skim",
-    "scan",
+    "section",
+    "statement",
+    "response",
+    "conversation",
+    "announcement",
+    "passage",
+    "answer sheet",
+    "deadline",
+    "guess",
+    "score"
+   ]
+  },
+  {
+   "id": "toeic_02_photographs",
+   "title": "TOEIC Listening Part 1: Photographs",
+   "level": "",
+   "words": [
+    "arrange",
+    "point",
+    "lean",
+    "stack",
+    "unload",
+    "browse",
+    "examine",
+    "chop",
+    "line up",
+    "hang"
+   ]
+  },
+  {
+   "id": "toeic_03_question_response",
+   "title": "TOEIC Listening Part 2: Question–Response",
+   "level": "",
+   "words": [
+    "in charge of",
+    "due",
+    "postpone",
+    "deliver",
+    "supply room",
+    "agenda",
+    "retire",
+    "available",
+    "productive",
+    "book"
+   ]
+  },
+  {
+   "id": "toeic_04_conversations",
+   "title": "TOEIC Listening Part 3: Conversations",
+   "level": "",
+   "words": [
+    "reservation",
+    "receipt",
+    "exchange",
+    "supplier",
+    "in stock",
+    "trade fair",
+    "equipment",
+    "fill in",
+    "pick up",
+    "employee"
+   ]
+  },
+  {
+   "id": "toeic_05_talks",
+   "title": "TOEIC Listening Part 4: Talks",
+   "level": "",
+   "words": [
+    "appointment",
+    "unfortunately",
+    "departure",
+    "voucher",
+    "schedule",
+    "register",
+    "expense",
+    "volunteer",
+    "forecast",
+    "sold out"
+   ]
+  },
+  {
+   "id": "toeic_06_incomplete_sentences",
+   "title": "TOEIC Reading Part 5: Incomplete Sentences",
+   "level": "",
+   "words": [
+    "distractor",
+    "deadline",
+    "submit",
+    "reliable",
+    "efficient",
+    "register",
+    "responsible",
+    "conveniently",
+    "notice",
+    "despite"
+   ]
+  },
+  {
+   "id": "toeic_07_text_completion",
+   "title": "TOEIC Reading Part 6: Text Completion",
+   "level": "",
+   "words": [
+    "context",
+    "renovation",
+    "install",
+    "discount",
+    "closure",
+    "resident",
+    "stock",
+    "supplier",
+    "apologize",
+    "reserve"
+   ]
+  },
+  {
+   "id": "toeic_08_reading_single",
+   "title": "TOEIC Reading Part 7: Single Passages",
+   "level": "",
+   "words": [
+    "paraphrase",
+    "purpose",
+    "rental",
+    "identification",
+    "volunteer",
+    "device",
+    "confirm",
+    "equipment",
+    "spokesperson",
+    "route"
+   ]
+  },
+  {
+   "id": "toeic_09_reading_multiple",
+   "title": "TOEIC Reading Part 7: Double and Triple Passages",
+   "level": "",
+   "words": [
+    "invoice",
+    "refund",
+    "charge",
+    "register",
+    "participant",
+    "session",
+    "requirement",
+    "duty",
+    "apply",
+    "attach"
+   ]
+  },
+  {
+   "id": "toeic_10_practice_test",
+   "title": "TOEIC Mini Practice Test, Time Plan and Final Week",
+   "level": "",
+   "words": [
+    "checkpoint",
+    "maintenance",
     "inconvenience",
-    "deadline"
+    "warehouse",
+    "refreshments",
+    "proof",
+    "platform",
+    "receipt"
+   ]
+  },
+  {
+   "id": "toeic_11_speaking",
+   "title": "TOEIC Speaking Test: All 11 Questions",
+   "level": "",
+   "words": [
+    "intonation",
+    "stress",
+    "pause",
+    "describe",
+    "colleague",
+    "atmosphere",
+    "registration",
+    "fee",
+    "include",
+    "session"
+   ]
+  },
+  {
+   "id": "toeic_12_writing",
+   "title": "TOEIC Writing Test: All 8 Questions",
+   "level": "",
+   "words": [
+    "relevant",
+    "request",
+    "suggestion",
+    "directions",
+    "stack",
+    "repair",
+    "experienced",
+    "support",
+    "revise",
+    "flexible"
    ]
   },
   {
@@ -18629,261 +19220,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "rs_y10_aut2_20_04",
-   "title": "Sin and Salvation - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "salvation",
-    "original sin",
-    "grace",
-    "disobedience",
-    "inherit",
-    "predestination",
-    "wrongdoing",
-    "rebirth"
-   ]
-  },
-  {
-   "id": "rs_y10_aut2_20_05",
-   "title": "The Role of Christ and Atonement - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "atonement",
-    "reconcile",
-    "mediator",
-    "penalty",
-    "redemption",
-    "theory",
-    "sinful",
-    "alienation"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_01",
-   "title": "Worship: How Do Christians Worship? - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "liturgical",
-    "non-liturgical",
-    "reverence",
-    "spontaneity",
-    "ritual",
-    "hymn",
-    "devotion",
-    "denomination"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_02",
-   "title": "Prayer: Talking to God - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "prayer",
-    "guidance",
-    "temptation",
-    "recite",
-    "confession",
-    "intervention",
-    "unanswered",
-    "hallowed"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_03",
-   "title": "Baptism: Joining the Faith - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "baptism",
-    "infant",
-    "immersion",
-    "godparent",
-    "sacrament",
-    "initiation",
-    "commitment",
-    "cleanse"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_04",
-   "title": "The Eucharist: Remembering Jesus - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "eucharist",
-    "transubstantiation",
-    "remembrance",
-    "symbolic",
-    "communion",
-    "consecration",
-    "sacred",
-    "mystery"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_05",
-   "title": "The Role of the Sacraments - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "sacrament",
-    "grace",
-    "ordination",
-    "anointing",
-    "outward",
-    "inward",
-    "convey",
-    "commemorate"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_01",
-   "title": "Pilgrimage: Journeys of Faith - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "pilgrimage",
-    "pilgrim",
-    "healing",
-    "miracle",
-    "reflection",
-    "renewal",
-    "penance",
-    "monastery"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_02",
-   "title": "Christian Celebrations: Christmas and Easter - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "celebration",
-    "resurrection",
-    "fasting",
-    "secular",
-    "solemn",
-    "joyful",
-    "commercialisation",
-    "preparation"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_03",
-   "title": "The Church in the Local Community - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "food bank",
-    "vulnerable",
-    "poverty",
-    "volunteer",
-    "bereavement",
-    "compassion",
-    "congregation",
-    "mentoring"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_04",
-   "title": "Mission and Evangelism - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "evangelism",
-    "mission",
-    "missionary",
-    "convert",
-    "proselytise",
-    "intrusive",
-    "respectful",
-    "multi-faith"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_05",
-   "title": "The Worldwide Church: Growth and Persecution - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "persecution",
-    "reconciliation",
-    "ecumenism",
-    "dialogue",
-    "adherent",
-    "martyrdom",
-    "decline",
-    "secularisation"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_01",
-   "title": "The Six Articles of Faith and Five Roots - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "article of faith",
-    "prophet",
-    "messenger",
-    "oneness",
-    "angel",
-    "predestination",
-    "foundational",
-    "accountability"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_02",
-   "title": "Tawhid: The Oneness of God - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "tawhid",
-    "shirk",
-    "idolatry",
-    "polytheism",
-    "uniqueness",
-    "monotheism",
-    "intermediary",
-    "superstition"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_03",
-   "title": "The Nature of God in Islam - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "merciful",
-    "mercy",
-    "attribute",
-    "immanence",
-    "hardship",
-    "repentance",
-    "boundless",
-    "contradictory"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_04",
-   "title": "Angels (Malaikah) - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "angel",
-    "revelation",
-    "obedience",
-    "messenger",
-    "deed",
-    "guardian",
-    "archangel",
-    "prostrate"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_05",
-   "title": "Predestination (Al-Qadr) - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "predestination",
-    "free will",
-    "foreknowledge",
-    "predetermined",
-    "accountable",
-    "destiny",
-    "resilience",
-    "strive"
-   ]
-  },
-  {
    "id": "rs_y10_sum2_24_01",
    "title": "Akhirah: Life After Death - Year 10 Religious Studies",
    "level": "",
@@ -22025,51 +22361,6 @@ window.WORDBANK={
     "deliberate",
     "appeal",
     "zone"
-   ]
-  },
-  {
-   "id": "rs_y10_aut2_20_01",
-   "title": "The Crucifixion: Why Did Jesus Die? - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "crucifixion",
-    "sacrifice",
-    "atonement",
-    "prophecy",
-    "blasphemy",
-    "forgiveness",
-    "betray",
-    "sin"
-   ]
-  },
-  {
-   "id": "rs_y10_aut2_20_02",
-   "title": "Resurrection and Ascension - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "resurrection",
-    "ascension",
-    "disciple",
-    "tomb",
-    "spiritual",
-    "miraculous",
-    "transform",
-    "creed"
-   ]
-  },
-  {
-   "id": "rs_y10_aut2_20_03",
-   "title": "Afterlife: Heaven, Hell, and Judgement - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "afterlife",
-    "judgement",
-    "purgatory",
-    "soul",
-    "eternal",
-    "separation",
-    "repentance",
-    "universalism"
    ]
   },
   {
@@ -43265,63 +43556,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "rs_y10_aut2_20_06",
-   "title": "Assessment: Christianity Beliefs Part 2 - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "crucifixion",
-    "resurrection",
-    "salvation",
-    "atonement",
-    "afterlife",
-    "sacrifice",
-    "literal",
-    "metaphorical"
-   ]
-  },
-  {
-   "id": "rs_y10_spr1_21_06",
-   "title": "Assessment: Christianity Practices Part 1 - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "worship",
-    "baptism",
-    "sacrament",
-    "liturgical",
-    "spontaneous",
-    "devotion",
-    "confession"
-   ]
-  },
-  {
-   "id": "rs_y10_spr2_22_06",
-   "title": "Assessment: Christianity Practices (Part 2) - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "pilgrimage",
-    "evangelism",
-    "persecution",
-    "denomination",
-    "bereavement",
-    "missionary",
-    "commemorate"
-   ]
-  },
-  {
-   "id": "rs_y10_sum1_23_06",
-   "title": "Assessment: Islam Beliefs Part 1 - Year 10 Religious Studies",
-   "level": "",
-   "words": [
-    "predestination",
-    "prophet",
-    "revelation",
-    "oneness",
-    "accountability",
-    "foundational",
-    "mercy"
-   ]
-  },
-  {
    "id": "rs_y10_sum2_24_06",
    "title": "Assessment: Islam Beliefs and Teachings (Part 2) - Year 10 Religious Studies",
    "level": "",
@@ -50885,10 +51119,11 @@ window.WORDBANK={
    "w": "request",
    "pos": "noun",
    "def": "something you ask someone to do",
-   "ex": "I have a small request: could you close the door?",
+   "ex": "I have one request: could you send me the timetable?",
    "lessons": [
     "Business-Bootcamp-Lesson1-The-Pitch",
     "speaking_b1_the_tone_desk",
+    "toeic_12_writing",
     "su_a2_43_making_requests",
     "ct_b1_24_clarification_building_blocks",
     "b2_87_organising_event",
@@ -51017,6 +51252,7 @@ window.WORDBANK={
     "duolingo_det_practice_4",
     "interview_ready_2_star_a2b1",
     "toeic_01_meet_the_test",
+    "toeic_06_incomplete_sentences",
     "world_eu_punctuality",
     "world_eu_punctuality_a2",
     "acad_b1_26_time_management",
@@ -51370,9 +51606,10 @@ window.WORDBANK={
    "w": "refund",
    "pos": "noun",
    "def": "money paid back to a customer",
-   "ex": "I gave her a full refund.",
+   "ex": "The shop refunded the cost of the broken chair.",
    "lessons": [
     "Business-Bootcamp-Lesson6-The-Boardroom",
+    "toeic_09_reading_multiple",
     "su_a2_91_online_shopping",
     "ml_25_the_review_they_want_down",
     "rp_09_making_a_complaint",
@@ -51552,9 +51789,10 @@ window.WORDBANK={
    "w": "agenda",
    "pos": "noun",
    "def": "a list of things to talk about in a meeting",
-   "ex": "What's on the agenda?",
+   "ex": "Can you send me the agenda before the meeting?",
    "lessons": [
     "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "toeic_03_question_response",
     "su_a2_68_joining_instructions",
     "c1_pro_10_meeting_facilitation",
     "skills_b1_simple_small_talk_for_work",
@@ -52224,6 +52462,7 @@ window.WORDBANK={
     "duolingo_det_practice_4",
     "talk_travel_and_places_a2b1",
     "techniques_the_bet_a2b1",
+    "toeic_03_question_response",
     "sf_a1_14_the_phone_call",
     "rp_12_at_the_restaurant_a2b1",
     "grammar_a2_02_future_arrangements"
@@ -54276,11 +54515,12 @@ window.WORDBANK={
   },
   "festival": {
    "w": "festival",
-   "pos": "n",
+   "pos": "noun",
    "def": "a big happy town party",
-   "ex": "The festival of Eid al-Fitr ends the month.",
+   "ex": "Easter is the most important Christian festival.",
    "lessons": [
     "a1s_32_festival",
+    "rs_y10_spr2_22_02",
     "world_mena_ramadan",
     "rs_y7_aut1_01_03",
     "su_a2_05_comparing_cultures",
@@ -54632,9 +54872,10 @@ window.WORDBANK={
    "w": "neighbour",
    "pos": "noun",
    "def": "a person who lives near you",
-   "ex": "Canada is a neighbour of the USA.",
+   "ex": "In the story of the Good Samaritan, the stranger turns out to be the true neighbour.",
    "lessons": [
     "a1s_36_walkclub",
+    "rs_y10_spr2_22_03",
     "talk_home_and_neighbours_a2b1",
     "world_na_background",
     "world_na_background_a2",
@@ -55742,11 +55983,12 @@ window.WORDBANK={
   },
   "point": {
    "w": "point",
-   "pos": "",
+   "pos": "verb",
    "def": "when you win one part of the game",
-   "ex": "",
+   "ex": "The guide is pointing at a map.",
    "lessons": [
     "a2_lesson_tennis",
+    "toeic_02_photographs",
     "speaking_naturally_01_agreement_disagreement",
     "sp_a2_18_agreeing_disagreeing"
    ]
@@ -55968,16 +56210,16 @@ window.WORDBANK={
   },
   "persecution": {
    "w": "persecution",
-   "pos": "n",
+   "pos": "noun",
    "def": "cruel or unfair treatment of a person or group, especially because of their beliefs.",
    "ex": "Many left England to escape persecution, because they were punished for worshipping in ways the Church of England forbade.",
    "lessons": [
     "amst_02_colonial_america",
-    "short_history_muhammad_ali",
     "rs_y10_spr2_22_05",
+    "rs_y10_spr2_22_06",
+    "short_history_muhammad_ali",
     "rs_y8_spr2_10_04",
-    "ois_03_roman_britain",
-    "rs_y10_spr2_22_06"
+    "ois_03_roman_britain"
    ]
   },
   "covenant": {
@@ -56372,8 +56614,7 @@ window.WORDBANK={
    "def": "what is believed to be certain to happen in the future, as if planned.",
    "ex": "Many newspapers believed it was America’s destiny to spread across the whole continent.",
    "lessons": [
-    "amst_06_the_frontier_and_the_west",
-    "rs_y10_sum1_23_05"
+    "amst_06_the_frontier_and_the_west"
    ]
   },
   "claim": {
@@ -56384,6 +56625,7 @@ window.WORDBANK={
    "lessons": [
     "amst_06_the_frontier_and_the_west",
     "bc_ai_chatbot_c1",
+    "bc_who_speaks_for_the_nation_phd",
     "odyssey_edward_iii",
     "odyssey_henry_vii",
     "odyssey_ire_ui_neill",
@@ -56671,15 +56913,15 @@ window.WORDBANK={
    "w": "tomb",
    "pos": "noun",
    "def": "A place, usually made of stone, where a dead person is buried.",
-   "ex": "Tourists queue for hours to see the pharaoh's tomb.",
+   "ex": "The women found the stone rolled away from the tomb.",
    "lessons": [
     "b1_47_dream_home",
+    "rs_y10_aut2_20_02",
     "short_history_michelangelo",
     "short_history_the_pyramids",
     "short_history_tutankhamun",
     "techniques_romeo_and_juliet",
     "techniques_romeo_and_juliet_a2b1",
-    "rs_y10_aut2_20_02",
     "short_history_the_pyramids_a2b1",
     "short_history_the_taj_mahal_a2b1",
     "short_history_tutankhamun_a2b1"
@@ -56896,11 +57138,12 @@ window.WORDBANK={
   },
   "vision": {
    "w": "vision",
-   "pos": "n",
+   "pos": "noun",
    "def": "A clear idea of how the future could be.",
-   "ex": "She had a vision of what computers might do.",
+   "ex": "Bernadette said she had a vision of Mary in the cave.",
    "lessons": [
     "bc_ada_lovelace_b1b2",
+    "rs_y10_spr2_22_01",
     "techniques_the_little_match_girl",
     "acad_c2_10_academic_leadership",
     "rs_y8_sum2_12_03",
@@ -57068,9 +57311,7 @@ window.WORDBANK={
     "bc_ai_chatbot_c1",
     "behind_the_screen_first_man",
     "behind_the_screen_the_tree_of_life",
-    "short_history_the_taj_mahal",
-    "rs_y10_spr2_22_03",
-    "rs_y10_spr2_22_06"
+    "short_history_the_taj_mahal"
    ]
   },
   "retroactive": {
@@ -57541,6 +57782,7 @@ window.WORDBANK={
    "lessons": [
     "bc_airace_a2b1",
     "rs_y10_aut1_19_03",
+    "rs_y10_aut2_20_04",
     "techniques_rip_van_winkle",
     "techniques_the_interlopers_a2b1",
     "techniques_the_last_leaf_a2b1",
@@ -57691,11 +57933,12 @@ window.WORDBANK={
   },
   "host": {
    "w": "host",
-   "pos": "n",
+   "pos": "noun",
    "def": "A person who invites other people to stay in their home, or who welcomes guests.",
-   "ex": "The host poured tea before anyone asked.",
+   "ex": "The priest held up the host for everyone to see.",
    "lessons": [
     "bc_airbnb_a2b1",
+    "rs_y10_spr1_21_04",
     "short_history_the_world_cup_a2b1",
     "world_la_time_a2",
     "world_mena_hospitality",
@@ -57909,7 +58152,6 @@ window.WORDBANK={
     "techniques_romeo_and_juliet",
     "techniques_the_interlopers",
     "thinker_b2_16_averroes",
-    "rs_y10_aut2_20_05",
     "rs_y8_aut2_08_03",
     "rs_y9_aut2_14_03",
     "epicurean_24_humanist_epicureans",
@@ -58276,11 +58518,12 @@ window.WORDBANK={
   },
   "discount": {
    "w": "discount",
-   "pos": "n",
+   "pos": "noun",
    "def": "Money taken off the normal price.",
    "ex": "Every shop in the village gives a big discount.",
    "lessons": [
     "bc_bicester_a2b1",
+    "toeic_07_text_completion",
     "su_a2_91_online_shopping",
     "sb_02_giving_a_quote_a2b1",
     "sf_a1_12_a_present_for_carla",
@@ -58478,11 +58721,12 @@ window.WORDBANK={
   },
   "fee": {
    "w": "fee",
-   "pos": "n",
+   "pos": "noun",
    "def": "Money you pay for a service. A late fee is money you pay when you are late.",
    "ex": "Blockbuster charged a late fee if you kept the film too long.",
    "lessons": [
-    "bc_blockbuster_a2b1"
+    "bc_blockbuster_a2b1",
+    "toeic_11_speaking"
    ]
   },
   "customer": {
@@ -58725,13 +58969,15 @@ window.WORDBANK={
   },
   "supplier": {
    "w": "supplier",
-   "pos": "n",
+   "pos": "noun",
    "def": "A company that sells things to another company.",
-   "ex": "We have only one supplier for this part.",
+   "ex": "Our paper supplier has raised its prices.",
    "lessons": [
     "bc_bluebuffalo_a2b1",
     "bc_china_challenge_a2b1",
     "tib_fiveforces_b2",
+    "toeic_04_conversations",
+    "toeic_07_text_completion",
     "c1_pro_22_supply_chain",
     "nq_07_mixed_c1",
     "skills_b1_numbers_deadlines_risks_meetings",
@@ -59776,12 +60022,13 @@ window.WORDBANK={
   },
   "warehouse": {
    "w": "warehouse",
-   "pos": "n",
+   "pos": "noun",
    "def": "A large building where goods are stored before they are sent out.",
    "ex": "The warehouse was full but nothing could leave.",
    "lessons": [
     "bc_golive_a2b1",
     "bc_ikea_a2b1",
+    "toeic_10_practice_test",
     "b2_81_cultural_centre",
     "grammar_c1_08_advanced_relative_clauses"
    ]
@@ -60065,11 +60312,12 @@ window.WORDBANK={
   },
   "unload": {
    "w": "unload",
-   "pos": "v",
+   "pos": "verb",
    "def": "To take goods off a ship or lorry. The opposite is to load.",
    "ex": "Nobody would unload the containers.",
    "lessons": [
-    "bc_hanjin_a2b1"
+    "bc_hanjin_a2b1",
+    "toeic_02_photographs"
    ]
   },
   "buyer": {
@@ -60340,11 +60588,12 @@ window.WORDBANK={
   },
   "solidarity": {
    "w": "solidarity",
-   "pos": "n",
+   "pos": "noun",
    "def": "Unity and mutual support among people with a shared interest.",
    "ex": "The workers stopped work in solidarity with their colleague who had lost his job.",
    "lessons": [
     "bc_ibn_khaldun_c1",
+    "rs_y10_spr2_22_05",
     "short_history_the_match_girls_strike",
     "thinker_b2_38_weil",
     "greenland_tariffs_c1",
@@ -60446,7 +60695,6 @@ window.WORDBANK={
     "bc_ibn_khaldun_c1",
     "bq_07_is_luck_fair_c1",
     "tib_swot_b2",
-    "rs_y10_sum1_23_03",
     "rs_y7_aut2_02_03",
     "bc_ielts_two_part_questions_b2c1"
    ]
@@ -60514,7 +60762,8 @@ window.WORDBANK={
    "lessons": [
     "bc_ikea_a2b1",
     "bc_rivian_ev_a2b1",
-    "end_point_c1"
+    "end_point_c1",
+    "toeic_03_question_response"
    ]
   },
   "instructions": {
@@ -60767,12 +61016,13 @@ window.WORDBANK={
   },
   "repair": {
    "w": "repair",
-   "pos": "v",
+   "pos": "verb",
    "def": "To fix something that is broken or damaged.",
    "ex": "The moment he saw the frown, he repaired it: 'sorry — what I should have said is…'.",
    "lessons": [
     "bc_kintsugi_b2",
     "reading_the_room_c2",
+    "toeic_12_writing",
     "short_history_the_great_wall_of_china_a2b1",
     "aviation_eapt_09",
     "grammar_b1_07_passive_voice_intermediate"
@@ -60977,12 +61227,13 @@ window.WORDBANK={
   },
   "debt": {
    "w": "debt",
-   "pos": "n",
+   "pos": "noun",
    "def": "Money that you owe to somebody else.",
-   "ex": "By 2003 the company's debt was close to a billion dollars.",
+   "ex": "A CAP coach helped the family make a plan to pay off their debt.",
    "lessons": [
     "bc_lego_a2b1",
     "odyssey_george_iv",
+    "rs_y10_spr2_22_03",
     "speaking_naturally_teens_06_generation_vs_parents",
     "behind_the_screen_the_big_short_a2b1",
     "talk_university_worth_it_b2c1"
@@ -61347,7 +61598,6 @@ window.WORDBANK={
     "short_history_nelson_mandela",
     "techniques_the_verger_ielts",
     "world_oce_islands",
-    "rs_y10_sum1_23_05",
     "bc_world_of_tomorrow_c1",
     "gr_warmup_b2_hot_takes_failure",
     "talk_competition_b2c1",
@@ -61450,6 +61700,7 @@ window.WORDBANK={
    "lessons": [
     "bc_marie_curie_c1",
     "bq_04_trolley_c1",
+    "rs_y10_aut2_20_05",
     "short_history_the_suffragettes",
     "story_talk_gift_of_the_magi",
     "techniques_the_bottle_imp",
@@ -61458,11 +61709,9 @@ window.WORDBANK={
     "techniques_the_nightingale_and_the_rose",
     "gr_b2_the_ranking_game",
     "rs_y11_aut2_26_04",
-    "rs_y10_aut2_20_01",
     "Jane_Birdcage_STUDENT",
     "short_history_the_aztecs_a2b1",
-    "general_lesson_38_work_career_interactive",
-    "rs_y10_aut2_20_06"
+    "general_lesson_38_work_career_interactive"
    ]
   },
   "pioneering": {
@@ -62079,14 +62328,14 @@ window.WORDBANK={
   },
   "secular": {
    "w": "secular",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Concerned with the worldly rather than the religious or sacred.",
    "ex": "Modern readers often give him a secular reading, stripping out the Islam.",
    "lessons": [
     "bc_naguib_mahfouz_c1",
     "bc_rumi_c1",
+    "rs_y10_spr2_22_05",
     "short_history_the_renaissance",
-    "rs_y10_spr2_22_02",
     "rs_y7_aut1_01_05",
     "gr_warmup_b2_hot_takes_belief",
     "rs_y9_spr1_15_01",
@@ -62284,6 +62533,7 @@ window.WORDBANK={
    "lessons": [
     "bc_novo_a2b1",
     "htp_b1_06_the_weekend_plan",
+    "toeic_05_talks",
     "c1_pro_22_supply_chain",
     "prof_c2_06_csuite_communication",
     "qf_vocab_economic_economical",
@@ -62938,12 +63188,13 @@ window.WORDBANK={
   },
   "charity": {
    "w": "charity",
-   "pos": "n",
+   "pos": "noun",
    "def": "An organisation that helps people or causes, and does not exist to make profit.",
    "ex": "He had no wish to beg for charity; he would rather earn his shelter, even if that meant earning it the wrong way.",
    "lessons": [
     "bc_patagonia_a2b1",
     "odyssey_charles_iii",
+    "rs_y10_spr2_22_04",
     "techniques_the_cop_and_the_anthem",
     "world_mena_ramadan",
     "rs_y9_spr1_15_05",
@@ -62961,7 +63212,6 @@ window.WORDBANK={
     "bc_patagonia_a2b1",
     "odyssey_rhodri_mawr",
     "topic_money_b2",
-    "rs_y10_aut2_20_04",
     "c2_pro_30_legacy_leadership",
     "wk_38_suddenly_the_boss"
    ]
@@ -62997,12 +63247,13 @@ window.WORDBANK={
   },
   "purpose": {
    "w": "purpose",
-   "pos": "n",
+   "pos": "noun",
    "def": "The reason something exists.",
-   "ex": "He said the company was going purpose, not public.",
+   "ex": "The purpose of the e-mail is to confirm the booking.",
    "lessons": [
     "bc_patagonia_a2b1",
     "discuss_c1_frankl_meaning",
+    "toeic_08_reading_single",
     "su_a2_59_applying_for_a_job",
     "rs_y9_aut2_14_05",
     "short_history_the_colosseum_a2b1",
@@ -63335,6 +63586,7 @@ window.WORDBANK={
    "ex": "Rivian paused its new factory in Georgia.",
    "lessons": [
     "bc_rivian_ev_a2b1",
+    "toeic_11_speaking",
     "Jane_Performance_STUDENT",
     "su_a2_27_creating_a_story",
     "handling_questions_buying_time",
@@ -63415,11 +63667,13 @@ window.WORDBANK={
   },
   "transcendent": {
    "w": "transcendent",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Going beyond ordinary, physical experience; lying above the material world.",
    "ex": "He is reaching for something transcendent — a reality the senses cannot touch.",
    "lessons": [
     "bc_rumi_c1",
+    "rs_y10_sum1_23_03",
+    "rs_y10_sum1_23_06",
     "rs_y7_aut2_02_01",
     "rs_y7_spr2_04_06",
     "rs_y9_aut1_13_01"
@@ -63456,9 +63710,7 @@ window.WORDBANK={
     "bc_rumi_c1",
     "odyssey_elizabeth_ii",
     "short_history_vincent_van_gogh",
-    "rs_y10_spr1_21_01",
-    "rs_y7_spr1_03_05",
-    "rs_y10_spr1_21_06"
+    "rs_y7_spr1_03_05"
    ]
   },
   "ineffable": {
@@ -63963,12 +64215,14 @@ window.WORDBANK={
   },
   "responsible": {
    "w": "responsible",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Having the duty to deal with something, and taking the blame if it goes wrong. The noun is responsibility.",
-   "ex": "Somebody must be responsible for the words.",
+   "ex": "Even though God knows everything, people must answer for their own choices.",
    "lessons": [
     "bc_translation_a2b1",
     "interview_ready_1_about_you_a2b1",
+    "rs_y10_sum1_23_05",
+    "toeic_06_incomplete_sentences",
     "ielts_lesson_10_two_part_questions",
     "ielts_spelling_a_place_of_her_own",
     "talk_climate_action_a2b1"
@@ -63985,7 +64239,6 @@ window.WORDBANK={
     "business_c1_the_tone_desk_for_leaders",
     "discuss_c1_the_steady_voice",
     "thinker_b2_37_arendt",
-    "rs_y10_sum1_23_05",
     "operation_absolute_resolve_lesson",
     "bc_ai_responsibility_c1"
    ]
@@ -64423,6 +64676,80 @@ window.WORDBANK={
     "talk_space_travel_b2c1"
    ]
   },
+  "groupism": {
+   "w": "groupism",
+   "pos": "noun",
+   "def": "the habit of treating a nation or ethnic group as one actor with one will",
+   "ex": "Brubaker warns against groupism in the study of nationalism.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd"
+   ]
+  },
+  "mobilisation": {
+   "w": "mobilisation",
+   "pos": "noun",
+   "def": "getting large numbers of people to act together for a cause",
+   "ex": "The war against ISIS produced mass mobilisation.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd"
+   ]
+  },
+  "ethno-symbolism": {
+   "w": "ethno-symbolism",
+   "pos": "noun",
+   "def": "the view that modern nations are built on older myths, memories and symbols",
+   "ex": "Ethno-symbolism explains the depth of Kurdish feeling.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd"
+   ]
+  },
+  "imagined community": {
+   "w": "imagined community",
+   "pos": "noun",
+   "def": "a large group whose members never meet but feel connected",
+   "ex": "Satellite TV helped build an imagined community across the diaspora.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd"
+   ]
+  },
+  "channel": {
+   "w": "channel",
+   "pos": "verb",
+   "def": "to send energy or feeling in one particular direction",
+   "ex": "National feeling was channelled through two party structures.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd",
+    "short_history_angkor_a2b1",
+    "b2_46_remote_work"
+   ]
+  },
+  "contend": {
+   "w": "contend",
+   "pos": "verb",
+   "def": "to argue that something is true",
+   "ex": "Brubaker contends that nations are better seen as categories than as groups.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd",
+    "acad_b2_15_thesis_statements"
+   ]
+  },
+  "whereas": {
+   "w": "whereas",
+   "pos": "conjunction",
+   "def": "a word that joins two ideas to show a contrast",
+   "ex": "Japan spent the most on housing, whereas the UK spent the most on transport.",
+   "lessons": [
+    "bc_who_speaks_for_the_nation_phd",
+    "ielts_spelling_four_traps",
+    "ielts_task_1_lesson_3_bar_pie",
+    "ts_noise_b2",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "su_a2_82_religious_art_and_history",
+    "cambridge_cae_lesson3_open_cloze",
+    "lv_alevel_01_two_texts_one_essay",
+    "acad_b1_12_comparing_contrasting"
+   ]
+  },
   "payment": {
    "w": "payment",
    "pos": "n",
@@ -64585,11 +64912,12 @@ window.WORDBANK={
   },
   "stock": {
    "w": "stock",
-   "pos": "n",
+   "pos": "noun",
    "def": "The things that a shop has ready to sell.",
-   "ex": "The shop has no more blue shirts in stock.",
+   "ex": "That size is out of stock, but we will have more next week.",
    "lessons": [
     "bc_zara_a2b1",
+    "toeic_07_text_completion",
     "sf_a1_21_the_stock_check"
    ]
   },
@@ -64666,7 +64994,6 @@ window.WORDBANK={
    "ex": "For Zhuangzi, spontaneity is not laziness — it is moving with things instead of against them.",
    "lessons": [
     "bc_zhuangzi_c1",
-    "rs_y10_spr1_21_01",
     "lv_alevel_04_hearing_the_speaker",
     "sp_prep_c1_74"
    ]
@@ -64754,6 +65081,7 @@ window.WORDBANK={
     "behind_the_screen_schindlers_list",
     "persepolis_bc_story",
     "persepolis_truth",
+    "rs_y10_spr1_21_03",
     "short_history_anne_frank",
     "techniques_in_a_grove",
     "wp_37_the_gentle_sceptic",
@@ -65255,13 +65583,15 @@ window.WORDBANK={
    "w": "martyr",
    "pos": "noun",
    "def": "someone who suffers death rather than give up their beliefs, and who is honoured afterward for it.",
-   "ex": "",
+   "ex": "Stephen, the first Christian martyr, forgave the people who killed him.",
    "lessons": [
     "behind_the_screen_braveheart",
     "odyssey_charles_i",
     "odyssey_henry_ii",
     "odyssey_mary_i",
     "persepolis_child",
+    "rs_y10_spr2_22_05",
+    "rs_y10_spr2_22_06",
     "short_history_joan_of_arc",
     "short_history_the_suffragettes",
     "ois_03_roman_britain"
@@ -65342,27 +65672,30 @@ window.WORDBANK={
   },
   "due": {
    "w": "due",
-   "pos": "",
+   "pos": "adjective",
    "def": "due process (n) — the proper legal procedure a state owes anyone it accuses: a hearing, a defence, and the right to see the evidence against you.",
-   "ex": "",
+   "ex": "The report is due on Friday.",
    "lessons": [
-    "behind_the_screen_bridge_of_spies"
+    "behind_the_screen_bridge_of_spies",
+    "toeic_03_question_response"
    ]
   },
   "volunteer": {
    "w": "volunteer",
    "pos": "noun",
    "def": "a volunteer chooses freely. a bargaining chip (n) is a person or thing you hold on to precisely because the other side wants it, so that you can trade it for something you want.",
-   "ex": "Thousands of volunteers patrol the beaches each summer.",
+   "ex": "Every volunteer at the food bank is trained to welcome people kindly.",
    "lessons": [
     "behind_the_screen_bridge_of_spies",
     "duolingo_det_practice_6",
     "magic_lesson_a2b1",
     "magic_lesson_b2c1",
+    "rs_y10_spr2_22_03",
+    "toeic_05_talks",
+    "toeic_08_reading_single",
     "topic_sleep_b2",
     "world_oce_laidback",
     "world_oce_laidback_a2",
-    "rs_y10_spr2_22_03",
     "b1_50_volunteering",
     "talk_volunteering_a2b1"
    ]
@@ -65745,7 +66078,6 @@ window.WORDBANK={
     "behind_the_screen_dune",
     "behind_the_screen_the_last_samurai",
     "techniques_the_gift_of_the_magi",
-    "rs_y10_spr1_21_01",
     "rs_y7_spr1_03_01",
     "rs_y7_spr1_03_05",
     "rs_y8_sum2_12_01"
@@ -66032,7 +66364,6 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_gattaca",
     "bq_06_free_will_c1",
-    "rs_y10_sum1_23_05",
     "wp_47_condemned_to_be_free"
    ]
   },
@@ -66274,7 +66605,6 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_her",
     "tib_johari_b2",
-    "rs_y10_spr2_22_03",
     "rs_y9_spr1_15_02",
     "talk_adult_friendships_b2c1",
     "playing_the_room",
@@ -66400,13 +66730,14 @@ window.WORDBANK={
   },
   "reconciliation": {
    "w": "reconciliation",
-   "pos": "n",
+   "pos": "noun",
    "def": "the process of rebuilding a friendly relationship between people or groups who have hurt each other.",
    "ex": "After thirty years of war, the two villages began the slow work of reconciliation: shared meals, apologies spoken in public, and the first mixed classrooms since anyone could remember.",
    "lessons": [
     "behind_the_screen_invictus",
+    "rs_y10_aut2_20_05",
+    "rs_y10_spr1_21_05",
     "short_history_nelson_mandela",
-    "rs_y10_spr2_22_05",
     "rs_y11_spr2_28_01",
     "rs_y8_spr2_10_02",
     "rs_y8_spr2_10_05",
@@ -66783,7 +67114,6 @@ window.WORDBANK={
     "behind_the_screen_oppenheimer",
     "behind_the_screen_schindlers_list",
     "behind_the_screen_whiplash",
-    "rs_y10_aut2_20_05",
     "Rhetorical Devices in British Literary History",
     "lesson_review_sheet",
     "cpe_read_c2_15_right_to_forget",
@@ -67090,7 +67420,6 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_spotlight",
     "pol_09_checks",
-    "rs_y10_sum1_23_01",
     "rs_y7_sum1_05_04",
     "bc_passion_for_danger_c1",
     "spain_rail_disaster",
@@ -67102,8 +67431,7 @@ window.WORDBANK={
     "rs_y9_sum1_17_03",
     "bc_company_culture_c1",
     "discuss_b2c1_power_and_accountability",
-    "cambridge_cae_lesson5_reading_strategies",
-    "rs_y10_sum1_23_06"
+    "cambridge_cae_lesson5_reading_strategies"
    ]
   },
   "militant": {
@@ -69027,7 +69355,6 @@ window.WORDBANK={
     "end_point_c1",
     "persepolis_words",
     "world_sa_gestures",
-    "rs_y10_spr1_21_05",
     "lesson_48_art_gallery",
     "sp_prep_b1_29"
    ]
@@ -69606,11 +69933,12 @@ window.WORDBANK={
   },
   "proof": {
    "w": "proof",
-   "pos": "n",
+   "pos": "noun",
    "def": "I have no proof. Do you have any proof? The verb is to prove.",
-   "ex": "",
+   "ex": "Keep your ticket as proof of payment.",
    "lessons": [
     "discuss_a2_will_to_believe",
+    "toeic_10_practice_test",
     "ts_semmelweis_b2"
    ]
   },
@@ -69911,7 +70239,6 @@ window.WORDBANK={
     "discuss_c1_frankl_meaning",
     "music_02_blues_b2c1",
     "short_history_the_suffragettes",
-    "rs_y10_sum1_23_03",
     "rs_y8_aut2_08_04",
     "rs_y8_aut2_08_06",
     "essay_practice_opinion_2"
@@ -70619,9 +70946,9 @@ window.WORDBANK={
   },
   "convert": {
    "w": "convert",
-   "pos": "v",
+   "pos": "verb",
    "def": "to change from one form into another",
-   "ex": "A battery converts chemical energy into electrical energy.",
+   "ex": "Christians believe nobody should ever be forced to convert.",
    "lessons": [
     "discuss_c1_what_is_energy",
     "odyssey_background",
@@ -70906,6 +71233,7 @@ window.WORDBANK={
     "discuss_c1_will_to_believe",
     "rs_y10_aut1_19_03",
     "rs_y10_aut1_19_06",
+    "rs_y10_sum1_23_04",
     "rs_y10_sum1_23_05",
     "rs_y8_aut2_08_03"
    ]
@@ -71395,6 +71723,7 @@ window.WORDBANK={
    "ex": "Some empty canvases are leaning against the wall.",
    "lessons": [
     "duolingo_det_practice_6",
+    "toeic_02_photographs",
     "b1_43_healthy_eating"
    ]
   },
@@ -71484,6 +71813,7 @@ window.WORDBANK={
    "lessons": [
     "duolingo_det_practice_7",
     "interview_ready_1_about_you_b2c1",
+    "toeic_12_writing",
     "c1_pro_10_meeting_facilitation",
     "ielts_spelling_finding_her_voice",
     "sp_prep_b1_33"
@@ -71606,6 +71936,7 @@ window.WORDBANK={
    "ex": "Some people are browsing the Christmas trees.",
    "lessons": [
     "duolingo_det_speaking_photo_voice",
+    "toeic_02_photographs",
     "rp_08_buying_clothes"
    ]
   },
@@ -72010,6 +72341,7 @@ window.WORDBANK={
     "ielts_speaking_fluency",
     "ielts_task1_paraphrase_paragraph2",
     "ielts_task1_phrase_cheatsheet",
+    "toeic_08_reading_single",
     "acad_b2_06_referencing",
     "c1_pro_04_active_listening",
     "ct_b1_29_reformulation",
@@ -72392,7 +72724,8 @@ window.WORDBANK={
    "def": "free to do something; not busy",
    "ex": "Are you available on Sunday afternoon?",
    "lessons": [
-    "htp_b1_06_the_weekend_plan"
+    "htp_b1_06_the_weekend_plan",
+    "toeic_03_question_response"
    ]
   },
   "timetable": {
@@ -72412,9 +72745,10 @@ window.WORDBANK={
    "w": "platform",
    "pos": "noun",
    "def": "the place in a station where you get on and off a train",
-   "ex": "Our train leaves from number 4.",
+   "ex": "The train to Bristol leaves from platform seven.",
    "lessons": [
     "htp_b1_06_the_weekend_plan",
+    "toeic_10_practice_test",
     "b1_45_social_media_life",
     "rp_10_at_the_train_station",
     "a1p_38_travel_transport",
@@ -72567,6 +72901,7 @@ window.WORDBANK={
     "psyp_10_who_decides_whats_normal_b2c1",
     "skills_a2_interview_starter",
     "thinker_b2_20_descartes",
+    "toeic_06_incomplete_sentences",
     "topic_willpower_b2",
     "acad_b1_16_finding_information",
     "bl_01_memory_liar",
@@ -72656,6 +72991,8 @@ window.WORDBANK={
     "htp_c1_02_cold_case",
     "persepolis_truth",
     "psy_04_can_you_trust_memory_a2b1",
+    "rs_y10_aut2_20_02",
+    "rs_y10_spr2_22_04",
     "techniques_jekyll_and_hyde_2_a2b1",
     "topic_memory_b2",
     "rs_y11_aut1_25_02",
@@ -72717,9 +73054,10 @@ window.WORDBANK={
    "w": "flexible",
    "pos": "adjective",
    "def": "willing to change your position",
-   "ex": "We're flexible on the dates, but not on the fee.",
+   "ex": "Learning from a colleague is more flexible than a course.",
    "lessons": [
     "htp_c1_03_the_deal",
+    "toeic_12_writing",
     "world_eu_punctuality",
     "world_eu_punctuality_a2",
     "world_la_time",
@@ -73089,14 +73427,13 @@ window.WORDBANK={
    "w": "revelation",
    "pos": "noun",
    "def": "a sudden disclosure of something hidden",
-   "ex": "The revelation arrives one careful step at a time.",
+   "ex": "The first revelation of the Qur'an came in the year 610.",
    "lessons": [
     "ib_poetry_06_timed_poem_commentary",
-    "techniques_the_egg",
     "rs_y10_sum1_23_04",
+    "techniques_the_egg",
     "rs_y10_sum2_24_02",
-    "rs_y7_spr1_03_03",
-    "rs_y10_sum1_23_06"
+    "rs_y7_spr1_03_03"
    ]
   },
   "menace": {
@@ -73464,6 +73801,7 @@ window.WORDBANK={
    "ex": "Put the stress on the second beat: deVELopment.",
    "lessons": [
     "ielts_speaking_pronunciation",
+    "toeic_11_speaking",
     "world_ea_exams_a2",
     "gr_warmup_a2_hot_takes_health",
     "su_a2_46_body_language",
@@ -73507,6 +73845,7 @@ window.WORDBANK={
    "ex": "Falling intonation at the end tells the listener you have finished.",
    "lessons": [
     "ielts_speaking_pronunciation",
+    "toeic_11_speaking",
     "b1_41_giving_presentation",
     "sp_a2_06_active_listening",
     "sp_c1_73_native_expression",
@@ -73590,22 +73929,6 @@ window.WORDBANK={
     "ielts_spelling_four_traps"
    ]
   },
-  "whereas": {
-   "w": "whereas",
-   "pos": "conjunction",
-   "def": "a linking word that puts two different facts side by side",
-   "ex": "Japan spent the most on housing, whereas the UK spent the most on transport.",
-   "lessons": [
-    "ielts_spelling_four_traps",
-    "ielts_task_1_lesson_3_bar_pie",
-    "ts_noise_b2",
-    "writing_academic_english_ch7_comparison_and_contrast_essays",
-    "su_a2_82_religious_art_and_history",
-    "cambridge_cae_lesson3_open_cloze",
-    "lv_alevel_01_two_texts_one_essay",
-    "acad_b1_12_comparing_contrasting"
-   ]
-  },
   "significantly": {
    "w": "significantly",
    "pos": "adv",
@@ -73650,7 +73973,6 @@ window.WORDBANK={
     "odyssey_ire_eoganacht",
     "techniques_a_piece_of_string",
     "techniques_the_yellow_wallpaper",
-    "rs_y10_spr2_22_05",
     "rs_y7_aut1_01_05",
     "bc_tourism_alternative_holidays_b2c1",
     "rp_26_a_wedding_invitation",
@@ -73943,12 +74265,13 @@ window.WORDBANK={
   },
   "apply": {
    "w": "apply",
-   "pos": "v",
+   "pos": "verb",
    "def": "to ask for a job, usually by sending a form or a CV",
-   "ex": "I applied for three jobs last month.",
+   "ex": "She applied for the manager position.",
    "lessons": [
     "interview_ready_1_about_you_a2b1",
     "tib_blooms_b2",
+    "toeic_09_reading_multiple",
     "b1_53_uk_citizenship",
     "epicurean_08_soul_and_death",
     "b2_31_job_interview",
@@ -74034,10 +74357,11 @@ window.WORDBANK={
    "w": "colleague",
    "pos": "noun",
    "def": "a person you work with",
-   "ex": "I asked a colleague to check my work.",
+   "ex": "Four of her colleagues are sitting around the table.",
    "lessons": [
     "interview_ready_2_star_a2b1",
     "talk_working_life_a2b1",
+    "toeic_11_speaking",
     "rp_29_a_leaving_party",
     "rp_30_first_day_at_work_a2b1",
     "b1_20_flexible_communication",
@@ -74905,11 +75229,12 @@ window.WORDBANK={
    "w": "guess",
    "pos": "verb",
    "def": "to give an answer when you are not sure",
-   "ex": "Guess what happens next.",
+   "ex": "If you don't know, guess: an empty answer is always wrong.",
    "lessons": [
     "magic_lesson_a2b1",
     "reading_a2_the_writers_magic_tricks",
     "techniques_the_fortune_teller_a2b1",
+    "toeic_01_meet_the_test",
     "epicurean_25_gassendi_life",
     "lesson_22_defining_relative_clauses"
    ]
@@ -75269,8 +75594,7 @@ window.WORDBANK={
    "lessons": [
     "never_let_me_go_bookclub",
     "odyssey_robert_ii",
-    "short_history_the_stories_we_agree_on",
-    "rs_y10_sum1_23_04"
+    "short_history_the_stories_we_agree_on"
    ]
   },
   "rumour": {
@@ -75343,8 +75667,8 @@ window.WORDBANK={
    "ex": "The school kept the children's paintings to prove that they had souls.",
    "lessons": [
     "never_let_me_go_bookclub",
-    "techniques_the_egg",
     "rs_y10_aut2_20_03",
+    "techniques_the_egg",
     "epicurean_08_soul_and_death",
     "techniques_the_bottle_imp_a2b1",
     "rs_y11_sum1_29_03"
@@ -75392,11 +75716,12 @@ window.WORDBANK={
   },
   "confirm": {
    "w": "confirm",
-   "pos": "",
+   "pos": "verb",
    "def": "to verify (v) means to check that something is true or accurate.",
-   "ex": "",
+   "ex": "Could you confirm the time of the meeting?",
    "lessons": [
     "news_desk_who_said_that",
+    "toeic_08_reading_single",
     "grammar_b2_20_making_plans",
     "deep_space_04_exoplanets",
     "sb_02_giving_a_quote_a2b1",
@@ -75989,7 +76314,6 @@ window.WORDBANK={
     "techniques_mateo_falcone_a2b1",
     "tib_prisoners_b2",
     "gr_warmup_c1_hot_takes_loyalty",
-    "rs_y10_aut2_20_01",
     "short_history_king_arthur_a2b1",
     "short_history_the_gunpowder_plot_a2b1",
     "behind_the_screen_dune_a2b1"
@@ -76293,7 +76617,6 @@ window.WORDBANK={
     "odyssey_athelstan",
     "short_history_the_battle_of_waterloo",
     "techniques_the_boarded_window",
-    "toeic_01_meet_the_test",
     "bc_women_political_leaders_c1",
     "cae_essay_practice_3"
    ]
@@ -76629,9 +76952,9 @@ window.WORDBANK={
   },
   "campaign": {
    "w": "campaign",
-   "pos": "v",
+   "pos": "verb",
    "def": "to work for a cause.",
-   "ex": "The campaign lasted several months.",
+   "ex": "Churches campaign for fairer pay so that fewer families need food banks.",
    "lessons": [
     "odyssey_charles_iii",
     "odyssey_edward_the_elder",
@@ -76639,6 +76962,7 @@ window.WORDBANK={
     "odyssey_henry_v",
     "pol_04_referendum",
     "pol_04_referendum_a2",
+    "rs_y10_spr2_22_03",
     "short_history_charlemagne",
     "short_history_hannibal",
     "short_history_nellie_bly",
@@ -76728,19 +77052,19 @@ window.WORDBANK={
   },
   "pilgrimage": {
    "w": "pilgrimage",
-   "pos": "n",
+   "pos": "noun",
    "def": "a journey to a holy place.",
-   "ex": "",
+   "ex": "Every summer, thousands of young people go on a pilgrimage to Lourdes to help the sick.",
    "lessons": [
     "odyssey_cnut",
     "odyssey_hywel_dda",
     "odyssey_macbeth",
-    "short_history_mansa_musa",
     "rs_y10_spr2_22_01",
+    "rs_y10_spr2_22_06",
+    "short_history_mansa_musa",
     "rs_y11_aut1_25_01",
     "rs_y7_aut1_01_03",
     "rs_y8_sum2_12_02",
-    "rs_y10_spr2_22_06",
     "rs_y8_sum2_12_06"
    ]
   },
@@ -77044,14 +77368,15 @@ window.WORDBANK={
   },
   "ransom": {
    "w": "ransom",
-   "pos": "n",
+   "pos": "noun",
    "def": "money paid to free a prisoner.",
-   "ex": "",
+   "ex": "Jesus said he came to give his life as a ransom for many.",
    "lessons": [
     "odyssey_david_ii",
     "odyssey_edward_iii",
     "odyssey_james_i_scot",
     "odyssey_richard_i",
+    "rs_y10_aut2_20_05",
     "short_history_blackbeard",
     "short_history_ching_shih",
     "short_history_db_cooper",
@@ -77377,7 +77702,6 @@ window.WORDBANK={
     "odyssey_henry_viii",
     "short_history_the_printing_press",
     "short_history_the_vikings",
-    "rs_y10_spr2_22_01",
     "epicurean_22_rediscovery",
     "short_history_the_vikings_a2b1"
    ]
@@ -77403,9 +77727,9 @@ window.WORDBANK={
   },
   "anointing": {
    "w": "anointing",
-   "pos": "n",
+   "pos": "noun",
    "def": "putting holy oil on someone as part of a religious ceremony.",
-   "ex": "",
+   "ex": "The priest's anointing brought the sick woman great peace.",
    "lessons": [
     "odyssey_edgar",
     "rs_y10_spr1_21_05",
@@ -77429,8 +77753,7 @@ window.WORDBANK={
    "def": "representing an idea rather than being practical.",
    "ex": "The boat trip was symbolic: it showed that the other kings accepted his power.",
    "lessons": [
-    "odyssey_edgar",
-    "rs_y10_spr1_21_04"
+    "odyssey_edgar"
    ]
   },
   "stable": {
@@ -77454,9 +77777,7 @@ window.WORDBANK={
    "lessons": [
     "odyssey_edgar",
     "short_history_the_taj_mahal",
-    "rs_y10_spr1_21_05",
-    "rs_y11_aut2_26_04",
-    "rs_y10_spr2_22_06"
+    "rs_y11_aut2_26_04"
    ]
   },
   "five boroughs": {
@@ -78009,15 +78330,16 @@ window.WORDBANK={
   },
   "submit": {
    "w": "submit",
-   "pos": "v",
+   "pos": "verb",
    "def": "to accept someone else's authority.",
-   "ex": "",
+   "ex": "Please submit your application online.",
    "lessons": [
     "odyssey_edward_the_elder",
     "odyssey_ire_dynasties",
     "odyssey_llywelyn_ap_iorwerth",
     "odyssey_malcolm_iii",
     "short_history_sparta",
+    "toeic_06_incomplete_sentences",
     "crowds_and_madness",
     "lesson_35_subjunctive_formal",
     "grammar_c2_04_subjunctive_formal_conditionals"
@@ -78210,18 +78532,18 @@ window.WORDBANK={
     "odyssey_edward_v",
     "short_history_stonehenge",
     "thinker_b2_01_thales",
-    "rs_y10_aut2_20_05",
     "behind_the_screen_everything_everywhere_all_at_once_a2b1",
     "short_history_easter_island_a2b1"
    ]
   },
   "protestant": {
    "w": "protestant",
-   "pos": "adj",
+   "pos": "noun",
    "def": "belonging to the churches that broke from Rome.",
-   "ex": "England became more Protestant.",
+   "ex": "Most Protestants count two sacraments.",
    "lessons": [
-    "odyssey_edward_vi"
+    "odyssey_edward_vi",
+    "rs_y10_spr1_21_05"
    ]
   },
   "prayer book": {
@@ -78385,7 +78707,7 @@ window.WORDBANK={
   },
   "duty": {
    "w": "duty",
-   "pos": "n",
+   "pos": "noun",
    "def": "what you must do.",
    "ex": "In many cultures, looking after elderly parents is seen as a duty.",
    "lessons": [
@@ -78394,6 +78716,7 @@ window.WORDBANK={
     "pol_05_compulsory_a2",
     "thinker_b2_11_marcus",
     "thinker_b2_27_kant",
+    "toeic_09_reading_multiple",
     "world_ea_group_a2",
     "rs_y11_aut1_25_01"
    ]
@@ -79370,9 +79693,9 @@ window.WORDBANK={
   },
   "penance": {
    "w": "penance",
-   "pos": "n",
+   "pos": "noun",
    "def": "an act to show you are sorry.",
-   "ex": "He wore an iron chain as penance.",
+   "ex": "Some pilgrims walk a long, tiring route as a penance.",
    "lessons": [
     "odyssey_henry_ii",
     "odyssey_james_iv_scot",
@@ -79532,8 +79855,7 @@ window.WORDBANK={
     "odyssey_macbeth",
     "short_history_the_aztecs",
     "strange_norrell_bookclub",
-    "rs_y7_spr1_03_02",
-    "rs_y10_aut2_20_01"
+    "rs_y7_spr1_03_02"
    ]
   },
   "uneasy": {
@@ -79638,7 +79960,6 @@ window.WORDBANK={
    "lessons": [
     "odyssey_henry_vi",
     "odyssey_james_v_scot",
-    "rs_y10_spr1_21_03",
     "rs_y8_spr1_09_04",
     "rs_y11_sum1_29_02"
    ]
@@ -80024,7 +80345,6 @@ window.WORDBANK={
     "short_history_the_pyramids",
     "world_sa_gestures",
     "world_sa_temples",
-    "rs_y10_spr1_21_04",
     "rs_y7_aut1_01_04",
     "su_a2_82_religious_art_and_history",
     "qf_pronunciation_ed_adjectives",
@@ -80366,11 +80686,12 @@ window.WORDBANK={
   },
   "hang": {
    "w": "hang",
-   "pos": "v",
+   "pos": "verb",
    "def": "to kill with a rope around the neck.",
-   "ex": "",
+   "ex": "A lamp is hanging over the table.",
    "lessons": [
     "odyssey_james_iii_scot",
+    "toeic_02_photographs",
     "short_history_the_salem_witch_trials_a2b1",
     "discuss_b2c1_animal_trials"
    ]
@@ -80693,11 +81014,12 @@ window.WORDBANK={
   },
   "memorial": {
    "w": "memorial",
-   "pos": "n",
+   "pos": "noun",
    "def": "something that helps people remember.",
-   "ex": "",
+   "ex": "Baptists see the Lord's Supper as a memorial of Jesus' death.",
    "lessons": [
     "odyssey_llywelyn_ap_gruffydd",
+    "rs_y10_spr1_21_04",
     "cpe_read_c2_05_dark_tourism"
    ]
   },
@@ -80712,12 +81034,13 @@ window.WORDBANK={
   },
   "forgive": {
    "w": "forgive",
-   "pos": "v",
+   "pos": "verb",
    "def": "to stop being angry about a wrong.",
-   "ex": "",
+   "ex": "On the cross, Jesus asked God to forgive the soldiers.",
    "lessons": [
     "odyssey_llywelyn_ap_iorwerth",
     "odyssey_richard_i",
+    "rs_y10_aut2_20_01",
     "techniques_the_selfish_giant",
     "tib_prisoners_b2",
     "behind_the_screen_the_imitation_game_a2b1",
@@ -80774,11 +81097,12 @@ window.WORDBANK={
   },
   "install": {
    "w": "install",
-   "pos": "v",
+   "pos": "verb",
    "def": "to put someone in an official position.",
-   "ex": "",
+   "ex": "A technician will install the new printer tomorrow.",
    "lessons": [
-    "odyssey_lulach"
+    "odyssey_lulach",
+    "toeic_07_text_completion"
    ]
   },
   "scarce": {
@@ -81138,6 +81462,7 @@ window.WORDBANK={
    "lessons": [
     "odyssey_richard_iii",
     "poem_charge_of_the_light_brigade",
+    "toeic_09_reading_multiple",
     "su_a2_33_mistakes_and_misadventures",
     "sb_03_handling_a_complaint_a2b1",
     "discuss_b2c1_animal_trials"
@@ -81427,11 +81752,12 @@ window.WORDBANK={
   },
   "census": {
    "w": "census",
-   "pos": "n",
+   "pos": "noun",
    "def": "an official count of people and property.",
-   "ex": "",
+   "ex": "In the 2021 census, fewer than half of people said they were Christian.",
    "lessons": [
     "odyssey_william_i",
+    "rs_y10_spr2_22_05",
     "rs_y7_aut1_01_05"
    ]
   },
@@ -82134,8 +82460,7 @@ window.WORDBANK={
    "ex": "The alienation she felt in the classroom came from being the only one who did not understand the jokes.",
    "lessons": [
     "persepolis_worlds",
-    "thinker_b2_30_marx",
-    "rs_y10_aut2_20_05"
+    "thinker_b2_30_marx"
    ]
   },
   "conformity": {
@@ -82640,7 +82965,6 @@ window.WORDBANK={
     "short_history_the_maya",
     "world_eu_coffee",
     "world_na_friendly",
-    "rs_y10_spr1_21_01",
     "rs_y11_aut2_26_02",
     "rs_y7_aut1_01_03",
     "gr_warmup_b2_hot_takes_belief",
@@ -83314,6 +83638,9 @@ window.WORDBANK={
     "psy_02_invisible_gorilla_b2c1",
     "reading_the_room_c2",
     "speaking_b2c1_the_tone_desk",
+    "toeic_05_talks",
+    "toeic_06_incomplete_sentences",
+    "toeic_09_reading_multiple",
     "gr_b2_the_register",
     "bc_supply_chain_disruptions_c1",
     "rp_34_at_the_town_hall",
@@ -83864,6 +84191,7 @@ window.WORDBANK={
     "techniques_the_last_class",
     "techniques_the_last_class_a2b1",
     "tib_johari_a2b1",
+    "toeic_06_incomplete_sentences",
     "ct_b1_21_complex_questions",
     "first_lesson_b1",
     "the-joy-of-small-things",
@@ -84856,11 +85184,12 @@ window.WORDBANK={
   },
   "participant": {
    "w": "participant",
-   "pos": "n",
+   "pos": "noun",
    "def": "a person who takes part in something, such as a study or a meeting",
    "ex": "Each participant in the meeting got a copy of the plan.",
    "lessons": [
     "psyp_12_whose_psychology_a2b1",
+    "toeic_09_reading_multiple",
     "su_a2_68_joining_instructions",
     "b2_20_sporting_events",
     "sp_b1_37_turn_taking"
@@ -85274,7 +85603,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_01",
     "rs_y10_aut1_19_06",
-    "rs_y10_sum1_23_02",
     "rs_y7_aut2_02_01",
     "rs_y11_sum1_29_03",
     "rs_y9_sum2_18_03"
@@ -85288,6 +85616,7 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_01",
     "rs_y10_aut1_19_06",
+    "rs_y10_sum1_23_03",
     "rs_y7_aut2_02_01",
     "rs_y8_aut2_08_01",
     "rs_y9_aut1_13_01"
@@ -85319,9 +85648,10 @@ window.WORDBANK={
    "w": "justice",
    "pos": "noun",
    "def": "fairness; making sure people get what is right",
-   "ex": "The prophet Amos wanted justice to flow like a river.",
+   "ex": "God's justice means even an atom's weight of good is rewarded.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y10_sum1_23_03",
     "short_history_al_capone",
     "techniques_god_sees_the_truth",
     "rs_y11_spr2_28_01",
@@ -85335,9 +85665,7 @@ window.WORDBANK={
    "ex": "The father in the story showed mercy when he hugged his son.",
    "lessons": [
     "rs_y10_aut1_19_01",
-    "rs_y10_sum1_23_03",
-    "rs_y7_sum1_05_04",
-    "rs_y10_sum1_23_06"
+    "rs_y7_sum1_05_04"
    ]
   },
   "parable": {
@@ -85356,12 +85684,12 @@ window.WORDBANK={
    "w": "worship",
    "pos": "verb",
    "def": "to show deep respect, love and praise to God, for example by praying or singing",
-   "ex": "Christians worship God every Sunday in church.",
+   "ex": "Christian worship can be loud and joyful or completely silent.",
    "lessons": [
     "rs_y10_aut1_19_01",
+    "rs_y10_spr1_21_01",
     "short_history_the_pyramids",
-    "rs_y7_spr2_04_06",
-    "rs_y10_spr1_21_06"
+    "rs_y7_spr2_04_06"
    ]
   },
   "trinity": {
@@ -85406,12 +85734,11 @@ window.WORDBANK={
    "w": "baptism",
    "pos": "noun",
    "def": "a ceremony using water to welcome someone into the Christian faith, as a sign of a fresh start with God",
-   "ex": "At her baptism, the priest poured water on her head three times.",
+   "ex": "Jesus told his followers to carry out baptism in the name of the Father, Son and Holy Spirit.",
    "lessons": [
     "rs_y10_aut1_19_02",
     "rs_y10_spr1_21_03",
-    "rs_y8_spr1_09_04",
-    "rs_y10_spr1_21_06"
+    "rs_y8_spr1_09_04"
    ]
   },
   "creed": {
@@ -85421,7 +85748,6 @@ window.WORDBANK={
    "ex": "The Nicene Creed begins 'We believe in one God'.",
    "lessons": [
     "rs_y10_aut1_19_02",
-    "rs_y10_aut2_20_02",
     "rs_y9_sum2_18_02"
    ]
   },
@@ -85433,7 +85759,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_02",
     "story_b1b2_the_body",
-    "rs_y10_spr1_21_04",
     "rs_y7_aut2_02_02",
     "su_a2_76_films_and_entertainment",
     "short_history_agatha_christie_a2b1",
@@ -85565,8 +85890,7 @@ window.WORDBANK={
     "gr_b2_the_translator",
     "rs_y7_spr1_03_01",
     "talk_ai_and_language_learning_b2c1",
-    "rs_y9_sum1_17_02",
-    "rs_y10_aut2_20_06"
+    "rs_y9_sum1_17_02"
    ]
   },
   "creationist": {
@@ -85594,10 +85918,12 @@ window.WORDBANK={
    "w": "incarnation",
    "pos": "noun",
    "def": "God becoming a human being in Jesus; literally \"coming into flesh\"",
-   "ex": "Christians celebrate the incarnation at Christmas.",
+   "ex": "At Christmas, Christians celebrate the Incarnation.",
    "lessons": [
     "rs_y10_aut1_19_05",
-    "rs_y10_aut1_19_06"
+    "rs_y10_aut1_19_06",
+    "rs_y10_spr2_22_02",
+    "rs_y10_spr2_22_06"
    ]
   },
   "virgin birth": {
@@ -85613,9 +85939,10 @@ window.WORDBANK={
    "w": "gospel",
    "pos": "noun",
    "def": "one of the four books of the Bible (Matthew, Mark, Luke and John) that tell the story of Jesus' life",
-   "ex": "Luke's Gospel tells us about the shepherds.",
+   "ex": "Alpha helps people find out about the gospel.",
    "lessons": [
-    "rs_y10_aut1_19_05"
+    "rs_y10_aut1_19_05",
+    "rs_y10_spr2_22_04"
    ]
   },
   "son of god": {
@@ -85654,7 +85981,6 @@ window.WORDBANK={
    "ex": "Turning water into wine was Jesus' first miracle in John's Gospel.",
    "lessons": [
     "rs_y10_aut1_19_05",
-    "rs_y10_spr2_22_01",
     "rs_y8_sum2_12_03",
     "rs_y9_aut2_14_04",
     "bc_aliens_probability_b2c1",
@@ -85665,10 +85991,14 @@ window.WORDBANK={
    "w": "sin",
    "pos": "noun",
    "def": "a wrong thing done against God's will, which Christians believe separates people from God",
-   "ex": "Jesus shocked people by forgiving a man's sins.",
+   "ex": "Christians believe lying and ignoring people in need are both examples of sin.",
    "lessons": [
     "rs_y10_aut1_19_05",
     "rs_y10_aut2_20_01",
+    "rs_y10_aut2_20_04",
+    "rs_y10_aut2_20_05",
+    "rs_y10_aut2_20_06",
+    "rs_y10_spr1_21_03",
     "rs_y9_sum2_18_02"
    ]
   },
@@ -85680,8 +86010,1221 @@ window.WORDBANK={
    "lessons": [
     "rs_y10_aut1_19_05",
     "rs_y10_aut2_20_04",
-    "rs_y7_sum1_05_03",
+    "rs_y10_aut2_20_06",
+    "rs_y7_sum1_05_03"
+   ]
+  },
+  "crucifixion": {
+   "w": "crucifixion",
+   "pos": "noun",
+   "def": "the Roman way of killing someone by nailing or tying them to a wooden cross; for Christians, the death of Jesus",
+   "ex": "The crucifixion took place at Golgotha, outside Jerusalem.",
+   "lessons": [
+    "rs_y10_aut2_20_01",
+    "rs_y10_aut2_20_06",
+    "rs_y10_spr2_22_02",
+    "rs_y8_aut1_07_03"
+   ]
+  },
+  "holy week": {
+   "w": "holy week",
+   "pos": "noun",
+   "def": "the last week of Jesus' life, from Palm Sunday to Easter, remembered by Christians every year",
+   "ex": "In Holy Week, Christians remember the Last Supper on Thursday and the cross on Friday.",
+   "lessons": [
+    "rs_y10_aut2_20_01",
+    "rs_y10_spr2_22_02"
+   ]
+  },
+  "last supper": {
+   "w": "last supper",
+   "pos": "noun",
+   "def": "the final meal Jesus shared with his disciples, when he gave them bread and wine",
+   "ex": "At the Last Supper Jesus said, 'This do in remembrance of me.'",
+   "lessons": [
+    "rs_y10_aut2_20_01",
+    "rs_y10_spr1_21_04"
+   ]
+  },
+  "disciple": {
+   "w": "disciple",
+   "pos": "noun",
+   "def": "a follower of Jesus; especially one of his twelve closest friends",
+   "ex": "Judas was the disciple who led the soldiers to Jesus.",
+   "lessons": [
+    "rs_y10_aut2_20_01",
+    "rs_y8_aut1_07_03"
+   ]
+  },
+  "blasphemy": {
+   "w": "blasphemy",
+   "pos": "noun",
+   "def": "saying or doing something that insults God",
+   "ex": "The religious leaders accused Jesus of blasphemy for calling himself the Son of God.",
+   "lessons": [
+    "rs_y10_aut2_20_01"
+   ]
+  },
+  "good friday": {
+   "w": "good friday",
+   "pos": "noun",
+   "def": "the day each year when Christians remember the death of Jesus on the cross",
+   "ex": "Many churches have no flowers on Good Friday.",
+   "lessons": [
+    "rs_y10_aut2_20_01"
+   ]
+  },
+  "crucifix": {
+   "w": "crucifix",
+   "pos": "noun",
+   "def": "a cross with a figure of Jesus on it",
+   "ex": "There is a large crucifix above the altar in the Catholic church.",
+   "lessons": [
+    "rs_y10_aut2_20_01"
+   ]
+  },
+  "resurrection": {
+   "w": "resurrection",
+   "pos": "noun",
+   "def": "rising from the dead; for Christians, Jesus coming back to life three days after he died",
+   "ex": "St Paul compared the resurrection of the body to a seed growing into a plant.",
+   "lessons": [
+    "rs_y10_aut2_20_02",
+    "rs_y10_aut2_20_03",
+    "rs_y10_aut2_20_06",
+    "rs_y10_spr2_22_02",
+    "rs_y10_spr2_22_06",
+    "rs_y7_sum1_05_02"
+   ]
+  },
+  "easter sunday": {
+   "w": "easter sunday",
+   "pos": "noun",
+   "def": "the most important Christian festival, when Christians celebrate Jesus rising from the dead",
+   "ex": "Some churches hold a service at sunrise on Easter Sunday.",
+   "lessons": [
+    "rs_y10_aut2_20_02"
+   ]
+  },
+  "appearance": {
+   "w": "appearance",
+   "pos": "noun",
+   "def": "a time when the risen Jesus was seen by his followers",
+   "ex": "Don't judge a restaurant by its appearance; the food might be wonderful.",
+   "lessons": [
+    "rs_y10_aut2_20_02",
+    "thinker_b2_06_plato",
+    "first_lesson_b2c1",
+    "cambridge_cae_lesson4_word_formation",
+    "qf_falsefriend_russian_accurate"
+   ]
+  },
+  "ascension": {
+   "w": "ascension",
+   "pos": "noun",
+   "def": "Jesus going back to God in heaven, 40 days after Easter",
+   "ex": "Acts 1 describes the Ascension, when a cloud hid Jesus from sight.",
+   "lessons": [
+    "rs_y10_aut2_20_02",
+    "rs_y10_aut2_20_06",
+    "rs_y11_sum1_29_01"
+   ]
+  },
+  "second coming": {
+   "w": "second coming",
+   "pos": "noun",
+   "def": "the Christian belief that Jesus will return to earth at the end of time",
+   "ex": "Many Christians believe the final Day of Judgement will happen at the Second Coming.",
+   "lessons": [
+    "rs_y10_aut2_20_02",
+    "rs_y10_aut2_20_03"
+   ]
+  },
+  "pentecost": {
+   "w": "pentecost",
+   "pos": "noun",
+   "def": "the festival when Christians believe the Holy Spirit came to the disciples, ten days after the Ascension",
+   "ex": "At Pentecost, the disciples began to preach about Jesus.",
+   "lessons": [
+    "rs_y10_aut2_20_02"
+   ]
+  },
+  "afterlife": {
+   "w": "afterlife",
+   "pos": "noun",
+   "def": "life after death; what happens to a person once they have died",
+   "ex": "Christians believe in an afterlife with God.",
+   "lessons": [
+    "rs_y10_aut2_20_03",
+    "short_history_the_pyramids",
+    "short_history_the_terracotta_army",
+    "rs_y11_spr1_27_05",
+    "rs_y7_aut2_02_05",
+    "rs_y9_sum1_17_01",
+    "wp_34_god_or_nature",
+    "rs_y10_sum2_24_06",
+    "rs_y7_sum1_05_06"
+   ]
+  },
+  "eternal life": {
+   "w": "eternal life",
+   "pos": "noun",
+   "def": "life with God that never ends",
+   "ex": "Christians believe Jesus offers eternal life to anyone who trusts him.",
+   "lessons": [
+    "rs_y10_aut2_20_03"
+   ]
+  },
+  "judgement": {
+   "w": "judgement",
+   "pos": "noun",
+   "def": "God looking at a person's life and deciding, completely fairly, what happens to them after death",
+   "ex": "Trust your judgement: you know this situation better than anyone.",
+   "lessons": [
+    "rs_y10_aut2_20_03",
+    "rs_y10_aut2_20_06",
+    "thinker_b2_11_marcus",
+    "thinker_b2_37_arendt",
+    "rs_y7_sum1_05_03"
+   ]
+  },
+  "heaven": {
+   "w": "heaven",
+   "pos": "noun",
+   "def": "being with God for ever, with no more pain or sadness; for some Christians a real place, for others a state of being",
+   "ex": "Revelation says that in heaven God will wipe away all tears.",
+   "lessons": [
+    "rs_y10_aut2_20_03",
     "rs_y10_aut2_20_06"
+   ]
+  },
+  "purgatory": {
+   "w": "purgatory",
+   "pos": "noun",
+   "def": "the Catholic belief in a stage after death where souls are made clean and ready for heaven",
+   "ex": "Catholics pray for the dead who may be in purgatory.",
+   "lessons": [
+    "rs_y10_aut2_20_03",
+    "rs_y10_aut2_20_06",
+    "rs_y7_sum1_05_03",
+    "rs_y9_sum1_17_02"
+   ]
+  },
+  "hell": {
+   "w": "hell",
+   "pos": "noun",
+   "def": "being separated from God for ever; pictured by some as a place of punishment",
+   "ex": "Many Christians believe people choose hell by refusing God's love.",
+   "lessons": [
+    "rs_y10_aut2_20_03",
+    "rs_y10_aut2_20_06",
+    "techniques_the_spiders_thread_a2b1"
+   ]
+  },
+  "original sin": {
+   "w": "original sin",
+   "pos": "noun",
+   "def": "the pull towards doing wrong that many Christians believe every human is born with, because of the Fall",
+   "ex": "Many Christians link original sin to the story in Genesis 3.",
+   "lessons": [
+    "rs_y10_aut2_20_04",
+    "rs_y10_aut2_20_06",
+    "rs_y10_spr1_21_03",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "grace": {
+   "w": "grace",
+   "pos": "noun",
+   "def": "God's free love and kindness, which nobody can earn or deserve",
+   "ex": "He had done nothing to earn their kindness, yet it was given anyway — an act of pure grace, free and unasked for.",
+   "lessons": [
+    "rs_y10_aut2_20_04",
+    "rs_y10_aut2_20_06",
+    "rs_y10_spr1_21_04",
+    "rs_y10_spr1_21_05",
+    "rs_y10_spr1_21_06",
+    "techniques_the_selfish_giant"
+   ]
+  },
+  "faith": {
+   "w": "faith",
+   "pos": "noun",
+   "def": "trusting in God and in Jesus",
+   "ex": "Protestants believe people are saved through faith alone.",
+   "lessons": [
+    "rs_y10_aut2_20_04"
+   ]
+  },
+  "repentance": {
+   "w": "repentance",
+   "pos": "noun",
+   "def": "being truly sorry for wrong-doing and turning away from it",
+   "ex": "Repentance means more than saying sorry: it means changing how you live.",
+   "lessons": [
+    "rs_y10_aut2_20_04",
+    "rs_y11_spr2_28_05",
+    "rs_y7_sum1_05_03",
+    "rs_y11_spr2_28_06"
+   ]
+  },
+  "sacrament": {
+   "w": "sacrament",
+   "pos": "noun",
+   "def": "a special church service, such as baptism or Holy Communion, through which Christians believe God gives grace",
+   "ex": "Catholics and Orthodox Christians receive grace through the sacraments.",
+   "lessons": [
+    "rs_y10_aut2_20_04",
+    "rs_y10_spr1_21_05",
+    "rs_y10_spr1_21_06",
+    "rs_y8_spr1_09_04",
+    "rs_y9_spr2_16_02"
+   ]
+  },
+  "atonement": {
+   "w": "atonement",
+   "pos": "noun",
+   "def": "being made \"at one\" with God again; the mending of the friendship between God and people through Jesus' death",
+   "ex": "The lamb is a picture Christians use to explain the atonement.",
+   "lessons": [
+    "rs_y10_aut2_20_05",
+    "rs_y10_aut2_20_06"
+   ]
+  },
+  "mediator": {
+   "w": "mediator",
+   "pos": "noun",
+   "def": "someone who stands between two sides and helps them make peace",
+   "ex": "Christians call Jesus the one mediator between God and humans.",
+   "lessons": [
+    "rs_y10_aut2_20_05",
+    "grammar_c2_08_word_level_mastery"
+   ]
+  },
+  "substitute": {
+   "w": "substitute",
+   "pos": "noun",
+   "def": "someone who takes another person's place",
+   "ex": "Many Christians believe Jesus was a substitute who took the punishment people deserved.",
+   "lessons": [
+    "rs_y10_aut2_20_05",
+    "tib_fiveforces_b2",
+    "sp_prep_b1_29",
+    "lesson-02-vivid-imagery",
+    "grammar_b1_12_pronouns_substitution"
+   ]
+  },
+  "eucharist": {
+   "w": "eucharist",
+   "pos": "noun",
+   "def": "the service where Christians share bread and wine to remember Jesus' death; also called Holy Communion, Mass or the Lord's Supper",
+   "ex": "The word Eucharist comes from a Greek word meaning thank you.",
+   "lessons": [
+    "rs_y10_aut2_20_05",
+    "rs_y10_spr1_21_04",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "denomination": {
+   "w": "denomination",
+   "pos": "noun",
+   "def": "one group or branch of Christianity, with its own way of worshipping",
+   "ex": "Catholics, Baptists and Quakers belong to different denominations.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y10_spr1_21_06",
+    "rs_y7_spr2_04_03"
+   ]
+  },
+  "liturgical worship": {
+   "w": "liturgical worship",
+   "pos": "noun",
+   "def": "church services that follow a set order and use set words every week",
+   "ex": "The Catholic Mass and the Orthodox Divine Liturgy are liturgical worship.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "liturgy": {
+   "w": "liturgy",
+   "pos": "noun",
+   "def": "the fixed pattern of words and actions used in a church service",
+   "ex": "Orthodox Christians call their main service the Divine Liturgy.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y7_spr2_04_03"
+   ]
+  },
+  "non-liturgical worship": {
+   "w": "non-liturgical worship",
+   "pos": "noun",
+   "def": "services with no fixed words, planned fresh each time or left free",
+   "ex": "A Baptist service built around a sermon is non-liturgical worship.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "informal worship": {
+   "w": "informal worship",
+   "pos": "noun",
+   "def": "relaxed, lively worship with no plan, where anyone may pray, sing or speak",
+   "ex": "Clapping and raising hands are common in informal worship.",
+   "lessons": [
+    "rs_y10_spr1_21_01"
+   ]
+  },
+  "private worship": {
+   "w": "private worship",
+   "pos": "noun",
+   "def": "praising and praying to God on your own, away from a church service",
+   "ex": "Reading the Bible alone each morning is private worship.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "sermon": {
+   "w": "sermon",
+   "pos": "noun",
+   "def": "a talk in a service that explains a Bible passage and how to live by it",
+   "ex": "The minister's sermon was about the parable of the lost son.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "rs_y11_aut1_25_03",
+    "rs_y7_spr2_04_03",
+    "memory_arts_p1_08"
+   ]
+  },
+  "icon": {
+   "w": "icon",
+   "pos": "noun",
+   "def": "a holy painting of Jesus, Mary or a saint, used to help people pray",
+   "ex": "Orthodox Christians often light a candle in front of an icon.",
+   "lessons": [
+    "rs_y10_spr1_21_01",
+    "short_history_muhammad_ali"
+   ]
+  },
+  "rosary": {
+   "w": "rosary",
+   "pos": "noun",
+   "def": "a string of beads used by Catholics to count a set of prayers",
+   "ex": "She held her rosary and said a prayer on each bead.",
+   "lessons": [
+    "rs_y10_spr1_21_01"
+   ]
+  },
+  "prayer": {
+   "w": "prayer",
+   "pos": "noun",
+   "def": "talking to God and listening to God, alone or with others",
+   "ex": "The Lord's Prayer is the most famous Christian prayer.",
+   "lessons": [
+    "rs_y10_spr1_21_02",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "adoration": {
+   "w": "adoration",
+   "pos": "noun",
+   "def": "praising God for who God is, out of love and wonder",
+   "ex": "Singing 'How great thou art' is a prayer of adoration.",
+   "lessons": [
+    "rs_y10_spr1_21_02",
+    "rs_y7_spr2_04_01"
+   ]
+  },
+  "confession": {
+   "w": "confession",
+   "pos": "noun",
+   "def": "owning up to the wrong things you have done and asking God to forgive you",
+   "ex": "The service began with a prayer of confession.",
+   "lessons": [
+    "rs_y10_spr1_21_02",
+    "rs_y7_spr2_04_01",
+    "short_history_the_salem_witch_trials_a2b1",
+    "wk_13_the_mistake",
+    "grammar_b1_15_conjunctions_discourse"
+   ]
+  },
+  "thanksgiving": {
+   "w": "thanksgiving",
+   "pos": "noun",
+   "def": "saying thank you to God for good things",
+   "ex": "Saying grace before a meal is a prayer of thanksgiving.",
+   "lessons": [
+    "rs_y10_spr1_21_02"
+   ]
+  },
+  "supplication": {
+   "w": "supplication",
+   "pos": "noun",
+   "def": "asking God for something you need for yourself",
+   "ex": "Her prayer before the exam was a supplication for calm.",
+   "lessons": [
+    "rs_y10_spr1_21_02",
+    "rs_y11_aut2_26_02",
+    "rs_y7_spr2_04_01"
+   ]
+  },
+  "intercession": {
+   "w": "intercession",
+   "pos": "noun",
+   "def": "praying on behalf of other people and their needs",
+   "ex": "The church said prayers of intercession for the victims of the flood.",
+   "lessons": [
+    "rs_y10_spr1_21_02",
+    "rs_y7_spr2_04_01"
+   ]
+  },
+  "set prayer": {
+   "w": "set prayer",
+   "pos": "noun",
+   "def": "a prayer with fixed, written words that people say together or learn by heart",
+   "ex": "The Lord's Prayer is the best-known set prayer.",
+   "lessons": [
+    "rs_y10_spr1_21_02"
+   ]
+  },
+  "informal prayer": {
+   "w": "informal prayer",
+   "pos": "noun",
+   "def": "a prayer in your own words, made up as you go",
+   "ex": "At youth club they finished with an informal prayer for a friend in hospital.",
+   "lessons": [
+    "rs_y10_spr1_21_02"
+   ]
+  },
+  "lord's prayer": {
+   "w": "lord's prayer",
+   "pos": "noun",
+   "def": "the prayer Jesus taught his followers, beginning \"Our Father\"",
+   "ex": "Christians all over the world say the Lord's Prayer.",
+   "lessons": [
+    "rs_y10_spr1_21_02"
+   ]
+  },
+  "amen": {
+   "w": "amen",
+   "pos": "noun",
+   "def": "a word said at the end of a prayer, meaning \"it is true\" or \"so be it\"",
+   "ex": "Everyone said Amen together at the end.",
+   "lessons": [
+    "rs_y10_spr1_21_02"
+   ]
+  },
+  "infant baptism": {
+   "w": "infant baptism",
+   "pos": "noun",
+   "def": "baptising a baby, with parents and godparents making promises for the child",
+   "ex": "Catholics, Anglicans and Methodists practise infant baptism.",
+   "lessons": [
+    "rs_y10_spr1_21_03",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "believers' baptism": {
+   "w": "believers' baptism",
+   "pos": "noun",
+   "def": "baptism only for people old enough to believe in Jesus and choose for themselves",
+   "ex": "Baptist churches practise believers' baptism.",
+   "lessons": [
+    "rs_y10_spr1_21_03",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "full immersion": {
+   "w": "full immersion",
+   "pos": "noun",
+   "def": "putting the whole body under the water",
+   "ex": "Hannah was baptised by full immersion in the church pool.",
+   "lessons": [
+    "rs_y10_spr1_21_03"
+   ]
+  },
+  "font": {
+   "w": "font",
+   "pos": "noun",
+   "def": "the stone bowl or basin in a church that holds water for baptising babies",
+   "ex": "The family gathered around the font near the church door.",
+   "lessons": [
+    "rs_y10_spr1_21_03"
+   ]
+  },
+  "baptistery": {
+   "w": "baptistery",
+   "pos": "noun",
+   "def": "a pool, often in the floor of a church, used for baptising adults",
+   "ex": "The cover was lifted off the baptistery before the service.",
+   "lessons": [
+    "rs_y10_spr1_21_03"
+   ]
+  },
+  "godparent": {
+   "w": "godparent",
+   "pos": "noun",
+   "def": "an adult chosen to help bring a baptised child up as a Christian",
+   "ex": "Her aunt agreed to be a godparent and held the candle.",
+   "lessons": [
+    "rs_y10_spr1_21_03",
+    "world_la_family",
+    "world_la_family_a2",
+    "rs_y8_spr1_09_04"
+   ]
+  },
+  "passover": {
+   "w": "passover",
+   "pos": "noun",
+   "def": "a Jewish festival meal that remembers God rescuing the Israelites from slavery in Egypt",
+   "ex": "Jesus was in Jerusalem to celebrate Passover.",
+   "lessons": [
+    "rs_y10_spr1_21_04"
+   ]
+  },
+  "mass": {
+   "w": "mass",
+   "pos": "noun",
+   "def": "the Catholic name for the service where the bread and wine are shared",
+   "ex": "Catholics are asked to go to Mass every Sunday.",
+   "lessons": [
+    "rs_y10_spr1_21_04",
+    "deep_space_01_stars"
+   ]
+  },
+  "holy communion": {
+   "w": "holy communion",
+   "pos": "noun",
+   "def": "the name Anglicans and Methodists use for the shared bread and wine; it means being joined together",
+   "ex": "She knelt at the rail to receive Holy Communion.",
+   "lessons": [
+    "rs_y10_spr1_21_04"
+   ]
+  },
+  "transubstantiation": {
+   "w": "transubstantiation",
+   "pos": "noun",
+   "def": "the Catholic belief that the bread and wine truly become Jesus' body and blood, while still looking like bread and wine",
+   "ex": "Because of transubstantiation, Catholics kneel before the consecrated bread.",
+   "lessons": [
+    "rs_y10_spr1_21_04",
+    "rs_y10_spr1_21_06"
+   ]
+  },
+  "confirmation": {
+   "w": "confirmation",
+   "pos": "noun",
+   "def": "a service where a person who has been baptised receives the strength of the Holy Spirit, often as a teenager",
+   "ex": "At her confirmation the bishop laid his hand on her head.",
+   "lessons": [
+    "rs_y10_spr1_21_05",
+    "rs_y8_spr1_09_04",
+    "lf_39_the_subscription_trap",
+    "rs_y8_spr1_09_06",
+    "b1_27_semi_formal_letters"
+   ]
+  },
+  "chrismation": {
+   "w": "chrismation",
+   "pos": "noun",
+   "def": "the Orthodox version of confirmation, when holy oil is put on a person straight after baptism",
+   "ex": "The baby received chrismation right after being baptised.",
+   "lessons": [
+    "rs_y10_spr1_21_05"
+   ]
+  },
+  "ordination": {
+   "w": "ordination",
+   "pos": "noun",
+   "def": "the service in which a bishop lays hands on someone to make them a deacon, priest or bishop",
+   "ex": "Her ordination as a priest took place in the cathedral.",
+   "lessons": [
+    "rs_y10_spr1_21_05",
+    "rs_y11_spr1_27_03"
+   ]
+  },
+  "ordinance": {
+   "w": "ordinance",
+   "pos": "noun",
+   "def": "an act Jesus ordered his followers to do, the word Baptists often use instead of sacrament",
+   "ex": "Baptists see the Lord's Supper as an ordinance.",
+   "lessons": [
+    "rs_y10_spr1_21_05"
+   ]
+  },
+  "pilgrim": {
+   "w": "pilgrim",
+   "pos": "noun",
+   "def": "a person who travels to a holy place to pray or worship",
+   "ex": "The pilgrims walked the last mile to Walsingham barefoot.",
+   "lessons": [
+    "rs_y10_spr2_22_01",
+    "short_history_mansa_musa",
+    "short_history_the_crusades",
+    "short_history_the_knights_templar",
+    "world_sa_temples",
+    "rs_y11_aut2_26_01",
+    "short_history_the_knights_templar_a2b1"
+   ]
+  },
+  "holy": {
+   "w": "holy",
+   "pos": "adjective",
+   "def": "special because it is connected with God",
+   "ex": "Christians believe Jerusalem is a holy city because Jesus died and rose again there.",
+   "lessons": [
+    "rs_y10_spr2_22_01"
+   ]
+  },
+  "shrine": {
+   "w": "shrine",
+   "pos": "noun",
+   "def": "a special place of prayer, often built where people believe something holy happened",
+   "ex": "There is a Catholic shrine and an Anglican shrine in Walsingham.",
+   "lessons": [
+    "rs_y10_spr2_22_01",
+    "rs_y10_spr2_22_06",
+    "short_history_machu_picchu",
+    "world_sa_temples",
+    "rs_y7_spr2_04_04"
+   ]
+  },
+  "grotto": {
+   "w": "grotto",
+   "pos": "noun",
+   "def": "a small cave, especially one that is a place of prayer",
+   "ex": "Pilgrims light candles at the grotto in Lourdes.",
+   "lessons": [
+    "rs_y10_spr2_22_01",
+    "rs_y8_sum2_12_03"
+   ]
+  },
+  "retreat": {
+   "w": "retreat",
+   "pos": "noun",
+   "def": "a time spent away from normal life in a quiet place, to pray and think",
+   "ex": "She went on a week's retreat to the island of Iona.",
+   "lessons": [
+    "rs_y10_spr2_22_01",
+    "short_history_napoleon",
+    "short_history_the_battle_of_waterloo",
+    "bc_tourism_alternative_holidays_b2c1",
+    "st_pro_07_the_boardroom_story",
+    "rs_y8_sum2_12_03",
+    "talk_quiet_and_noise_b2c1",
+    "ois_08_1066"
+   ]
+  },
+  "ecumenical": {
+   "w": "ecumenical",
+   "pos": "adjective",
+   "def": "bringing together Christians from different churches",
+   "ex": "The Iona Community is ecumenical: Catholics, Methodists and Anglicans pray there side by side.",
+   "lessons": [
+    "rs_y10_spr2_22_01",
+    "rs_y8_sum2_12_03"
+   ]
+  },
+  "advent": {
+   "w": "advent",
+   "pos": "noun",
+   "def": "the four weeks before Christmas, when Christians get ready to celebrate Jesus' birth",
+   "ex": "Our church lights one more candle each Sunday in Advent.",
+   "lessons": [
+    "rs_y10_spr2_22_02"
+   ]
+  },
+  "christingle": {
+   "w": "christingle",
+   "pos": "noun",
+   "def": "an orange with a candle, a red ribbon and sweets, used to show what Christians believe about Jesus",
+   "ex": "The children held up their Christingles while the church lights were turned off.",
+   "lessons": [
+    "rs_y10_spr2_22_02"
+   ]
+  },
+  "lent": {
+   "w": "lent",
+   "pos": "noun",
+   "def": "the forty days before Easter, when many Christians pray more and give something up",
+   "ex": "She gave up chocolate for Lent and gave the money to a food bank.",
+   "lessons": [
+    "rs_y10_spr2_22_02",
+    "rs_y10_spr2_22_06"
+   ]
+  },
+  "vigil": {
+   "w": "vigil",
+   "pos": "noun",
+   "def": "a time of staying awake at night to pray or wait for something",
+   "ex": "He kept a silent vigil beside the table, watching through the night without sleeping.",
+   "lessons": [
+    "rs_y10_spr2_22_02",
+    "techniques_romeo_and_juliet",
+    "techniques_the_adventure_of_the_speckled_band",
+    "techniques_the_boarded_window"
+   ]
+  },
+  "community": {
+   "w": "community",
+   "pos": "noun",
+   "def": "the people who live in one area, or a group of people who share something",
+   "ex": "The church runs a lunch club for older people in the local community.",
+   "lessons": [
+    "rs_y10_spr2_22_03",
+    "world_ssa_safari",
+    "b1_50_volunteering",
+    "bc_making_world_better_c1",
+    "epicurean_04_the_garden_community",
+    "talk_volunteering_a2b1"
+   ]
+  },
+  "food bank": {
+   "w": "food bank",
+   "pos": "noun",
+   "def": "a place that gives free food to people who cannot afford to buy it",
+   "ex": "Many food banks are run in church halls.",
+   "lessons": [
+    "rs_y10_spr2_22_03",
+    "b1_50_volunteering"
+   ]
+  },
+  "agape": {
+   "w": "agape",
+   "pos": "noun",
+   "def": "the unselfish love Christians try to show to everyone, even strangers and enemies",
+   "ex": "Street Pastors show agape when they help strangers late at night.",
+   "lessons": [
+    "rs_y10_spr2_22_03",
+    "rs_y10_spr2_22_06",
+    "rs_y7_sum2_06_03"
+   ]
+  },
+  "poverty": {
+   "w": "poverty",
+   "pos": "noun",
+   "def": "not having enough money for the basic things people need, such as food, heat and a home",
+   "ex": "The dressmaker was so poverty-stricken that she could not buy medicine, and her thin coat hung on a nail by the cold hearth.",
+   "lessons": [
+    "rs_y10_spr2_22_03",
+    "short_history_the_industrial_revolution",
+    "short_history_the_irish_potato_famine",
+    "techniques_the_happy_prince",
+    "b1_21_cause_and_effect",
+    "rs_y9_spr1_15_03",
+    "short_history_the_great_depression_a2b1",
+    "bc_charity_b2c1"
+   ]
+  },
+  "outreach": {
+   "w": "outreach",
+   "pos": "noun",
+   "def": "work that a church does outside its own building to help people in the wider community",
+   "ex": "The youth club is part of the church's outreach to teenagers.",
+   "lessons": [
+    "rs_y10_spr2_22_03"
+   ]
+  },
+  "evangelism": {
+   "w": "evangelism",
+   "pos": "noun",
+   "def": "telling others the good news about Jesus, hoping they will become Christians",
+   "ex": "The Alpha course is a popular form of evangelism.",
+   "lessons": [
+    "rs_y10_spr2_22_04",
+    "rs_y10_spr2_22_06"
+   ]
+  },
+  "mission": {
+   "w": "mission",
+   "pos": "noun",
+   "def": "the work Christians believe God sends them to do in the world, in both words and actions",
+   "ex": "For Tearfund, mission includes bringing clean water to villages.",
+   "lessons": [
+    "rs_y10_spr2_22_04",
+    "rs_y10_spr2_22_06",
+    "someone_i_admire_b2c1",
+    "su_a2_92_back_to_the_moon",
+    "c2_pro_20_visionary_leadership",
+    "bc_artemis_moon_c1"
+   ]
+  },
+  "missionary": {
+   "w": "missionary",
+   "pos": "noun",
+   "def": "a person sent to another place to spread Christianity and help people there",
+   "ex": "St Columba was a missionary who sailed from Ireland to Iona.",
+   "lessons": [
+    "rs_y10_spr2_22_04"
+   ]
+  },
+  "great commission": {
+   "w": "great commission",
+   "pos": "noun",
+   "def": "Jesus' command to his followers to go and teach all nations (Matthew 28:19–20)",
+   "ex": "Many Christians say the Great Commission is a job for every believer.",
+   "lessons": [
+    "rs_y10_spr2_22_04",
+    "rs_y10_spr2_22_06"
+   ]
+  },
+  "worldwide church": {
+   "w": "worldwide church",
+   "pos": "noun",
+   "def": "all Christians everywhere in the world, of every country and denomination, seen as one family",
+   "ex": "The worldwide Church now has more members in Africa than in Europe.",
+   "lessons": [
+    "rs_y10_spr2_22_05",
+    "rs_y10_spr2_22_06"
+   ]
+  },
+  "discrimination": {
+   "w": "discrimination",
+   "pos": "noun",
+   "def": "treating someone unfairly because of their religion, race or another part of who they are",
+   "ex": "Losing your job for going to church is discrimination.",
+   "lessons": [
+    "rs_y10_spr2_22_05",
+    "behind_the_screen_gattaca_a2b1",
+    "b1_21_cause_and_effect",
+    "rs_y9_spr1_15_04",
+    "cpe_read_c1_12_colour_perception"
+   ]
+  },
+  "pentecostal": {
+   "w": "pentecostal",
+   "pos": "adjective",
+   "def": "describing lively churches that stress the power of the Holy Spirit today, with joyful, energetic worship",
+   "ex": "Pentecostal churches are growing fast in Africa and Latin America.",
+   "lessons": [
+    "rs_y10_spr2_22_05"
+   ]
+  },
+  "sunni": {
+   "w": "sunni",
+   "pos": "noun",
+   "def": "the larger branch of Islam, whose followers believe the Muslim community should choose its leaders",
+   "ex": "Most Muslims in Britain are Sunni.",
+   "lessons": [
+    "rs_y10_sum1_23_01"
+   ]
+  },
+  "shi'a": {
+   "w": "shi'a",
+   "pos": "noun",
+   "def": "the smaller branch of Islam, whose followers believe leadership passed to Ali and then to the Imams from the Prophet's family",
+   "ex": "Many Muslims in Iran are Shi'a.",
+   "lessons": [
+    "rs_y10_sum1_23_01"
+   ]
+  },
+  "six articles of faith": {
+   "w": "six articles of faith",
+   "pos": "noun",
+   "def": "the six main beliefs of Sunni Islam: God, angels, holy books, prophets, the Day of Judgement and God's plan",
+   "ex": "Belief in angels is one of the Six Articles of Faith.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "usul ad-din": {
+   "w": "usul ad-din",
+   "pos": "noun",
+   "def": "the five roots of faith in Shi'a Islam: one God, God's fairness, prophets, the Imams and the Day of Judgement",
+   "ex": "Imamah is one of the roots in Usul ad-Din.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "tawhid": {
+   "w": "tawhid",
+   "pos": "noun",
+   "def": "the belief that God is one and only one",
+   "ex": "Tawhid is on both the Sunni and the Shi'a list.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_02",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "akhirah": {
+   "w": "akhirah",
+   "pos": "noun",
+   "def": "life after death, including the Day of Judgement, paradise and hell",
+   "ex": "Belief in Akhirah reminds Muslims that every action counts.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_06",
+    "rs_y10_sum2_24_01"
+   ]
+  },
+  "adalat": {
+   "w": "adalat",
+   "pos": "noun",
+   "def": "God's complete fairness; a root of faith for Shi'a Muslims",
+   "ex": "Because of Adalat, Shi'a Muslims believe God never punishes anyone unfairly.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "imamah": {
+   "w": "imamah",
+   "pos": "noun",
+   "def": "the Shi'a belief that God chose a line of leaders, called Imams, from the Prophet's family",
+   "ex": "Imamah explains why Ali is so important to Shi'a Muslims.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "prophet": {
+   "w": "prophet",
+   "pos": "noun",
+   "def": "a person chosen by God to pass on God's message to people",
+   "ex": "Muslims believe Muhammad was the last prophet.",
+   "lessons": [
+    "rs_y10_sum1_23_01",
+    "rs_y10_sum2_24_02",
+    "rs_y8_aut1_07_04"
+   ]
+  },
+  "shirk": {
+   "w": "shirk",
+   "pos": "noun",
+   "def": "treating anything as equal to God or as a partner of God; the worst sin in Islam",
+   "ex": "Praying to a statue would be shirk.",
+   "lessons": [
+    "rs_y10_sum1_23_02",
+    "rs_y10_sum1_23_06",
+    "rs_y7_aut2_02_03"
+   ]
+  },
+  "shahadah": {
+   "w": "shahadah",
+   "pos": "noun",
+   "def": "the Muslim statement of faith: there is no god but Allah, and Muhammad is the messenger of Allah",
+   "ex": "The Shahadah is whispered into a newborn baby's ear.",
+   "lessons": [
+    "rs_y10_sum1_23_02",
+    "rs_y11_aut1_25_02"
+   ]
+  },
+  "surah": {
+   "w": "surah",
+   "pos": "noun",
+   "def": "one of the 114 chapters of the Qur'an",
+   "ex": "Surah 112 is only four verses long.",
+   "lessons": [
+    "rs_y10_sum1_23_02",
+    "rs_y7_spr1_03_03"
+   ]
+  },
+  "allah": {
+   "w": "allah",
+   "pos": "noun",
+   "def": "the Arabic word for God, used by Muslims and also by Arabic-speaking Christians",
+   "ex": "Muslims believe Allah is the one creator of everything.",
+   "lessons": [
+    "rs_y10_sum1_23_02"
+   ]
+  },
+  "idol": {
+   "w": "idol",
+   "pos": "noun",
+   "def": "a statue or object that people worship as if it were a god",
+   "ex": "He was the idol of the nation, adored by a whole country.",
+   "lessons": [
+    "rs_y10_sum1_23_02",
+    "techniques_luck"
+   ]
+  },
+  "eternal": {
+   "w": "eternal",
+   "pos": "adjective",
+   "def": "having no beginning and no end; lasting for ever",
+   "ex": "Muslims believe God is eternal: never born and never dying.",
+   "lessons": [
+    "rs_y10_sum1_23_02",
+    "rs_y7_aut2_02_04",
+    "epicurean_26_baptizing_atoms",
+    "rs_y11_sum1_29_01"
+   ]
+  },
+  "ka'bah": {
+   "w": "ka'bah",
+   "pos": "noun",
+   "def": "the cube-shaped building in Makkah that Muslims face when they pray",
+   "ex": "Pilgrims walk seven times around the Ka'bah.",
+   "lessons": [
+    "rs_y10_sum1_23_02"
+   ]
+  },
+  "beneficent": {
+   "w": "beneficent",
+   "pos": "adjective",
+   "def": "completely good and kind, giving people all they need",
+   "ex": "Muslims thank a beneficent God for their food before every meal.",
+   "lessons": [
+    "rs_y10_sum1_23_03"
+   ]
+  },
+  "merciful": {
+   "w": "merciful",
+   "pos": "adjective",
+   "def": "ready to forgive people instead of punishing them",
+   "ex": "Almost every surah begins by calling God merciful.",
+   "lessons": [
+    "rs_y10_sum1_23_03",
+    "rs_y7_aut2_02_03",
+    "rs_y9_sum2_18_03"
+   ]
+  },
+  "immanent": {
+   "w": "immanent",
+   "pos": "adjective",
+   "def": "present and close within the world and in people's lives",
+   "ex": "Qur'an 50:16 shows God is immanent: closer than your jugular vein.",
+   "lessons": [
+    "rs_y10_sum1_23_03",
+    "rs_y10_sum1_23_06",
+    "rs_y7_aut2_02_01",
+    "rs_y9_aut1_13_01"
+   ]
+  },
+  "bismillah": {
+   "w": "bismillah",
+   "pos": "noun",
+   "def": "the words \"In the name of Allah\", said by Muslims before starting things",
+   "ex": "She said the Bismillah before she began eating.",
+   "lessons": [
+    "rs_y10_sum1_23_03"
+   ]
+  },
+  "du'a": {
+   "w": "du'a",
+   "pos": "noun",
+   "def": "a personal prayer to God in a person's own words, at any time",
+   "ex": "Before the exam, he made a quiet du'a for help.",
+   "lessons": [
+    "rs_y10_sum1_23_03"
+   ]
+  },
+  "malaikah": {
+   "w": "malaikah",
+   "pos": "noun",
+   "def": "the Arabic word for angels: beings made by God from light, who always obey God",
+   "ex": "Belief in malaikah is one of the Six Articles of Faith.",
+   "lessons": [
+    "rs_y10_sum1_23_04",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "jibril": {
+   "w": "jibril",
+   "pos": "noun",
+   "def": "the most important angel, who brought God's messages, including the Qur'an, to the prophets",
+   "ex": "Jibril brought the first words of the Qur'an on the Night of Power.",
+   "lessons": [
+    "rs_y10_sum1_23_04",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "mika'il": {
+   "w": "mika'il",
+   "pos": "noun",
+   "def": "the angel who brings rain and food to the earth and is linked with God's mercy",
+   "ex": "Muslims believe Mika'il carries out God's command to send rain.",
+   "lessons": [
+    "rs_y10_sum1_23_04"
+   ]
+  },
+  "israfil": {
+   "w": "israfil",
+   "pos": "noun",
+   "def": "the angel who will blow the horn to begin the Day of Judgement",
+   "ex": "When Israfil blows the horn, the dead will be raised.",
+   "lessons": [
+    "rs_y10_sum1_23_04"
+   ]
+  },
+  "kiraman katibin": {
+   "w": "kiraman katibin",
+   "pos": "noun",
+   "def": "the two noble angels who write down every good and bad deed a person does",
+   "ex": "The Kiraman Katibin remind Muslims that every action counts.",
+   "lessons": [
+    "rs_y10_sum1_23_04"
+   ]
+  },
+  "laylat al-qadr": {
+   "w": "laylat al-qadr",
+   "pos": "noun",
+   "def": "the Night of Power, when the Qur'an was first sent down to the Prophet Muhammad",
+   "ex": "Many Muslims pray all night on Laylat al-Qadr.",
+   "lessons": [
+    "rs_y10_sum1_23_04"
+   ]
+  },
+  "al-qadr": {
+   "w": "al-qadr",
+   "pos": "noun",
+   "def": "the Muslim belief that God knows and decides everything that happens; one of the Sunni Six Articles of Faith",
+   "ex": "Because of al-Qadr, she accepted the bad news calmly.",
+   "lessons": [
+    "rs_y10_sum1_23_05",
+    "rs_y10_sum1_23_06"
+   ]
+  },
+  "predestination": {
+   "w": "predestination",
+   "pos": "noun",
+   "def": "the idea that everything has been planned and decided by God beforehand",
+   "ex": "Qur'an 54:49 teaches that all things were created by God's plan.",
+   "lessons": [
+    "rs_y10_sum1_23_05",
+    "rs_y7_sum1_05_04",
+    "rs_y8_aut2_08_04"
+   ]
+  },
+  "preserved tablet": {
+   "w": "preserved tablet",
+   "pos": "noun",
+   "def": "the heavenly record in which Muslims believe God has written everything that will happen",
+   "ex": "Muslims believe the past, present and future are all known to God and written down.",
+   "lessons": [
+    "rs_y10_sum1_23_05"
+   ]
+  },
+  "insha'allah": {
+   "w": "insha'allah",
+   "pos": "phrase",
+   "def": "Arabic for \"if God wills\", said when talking about the future",
+   "ex": "See you tomorrow, insha'Allah.",
+   "lessons": [
+    "rs_y10_sum1_23_05"
+   ]
+  },
+  "sabr": {
+   "w": "sabr",
+   "pos": "noun",
+   "def": "patience and calm trust in God during hard times",
+   "ex": "When her grandmother died, she tried to show sabr.",
+   "lessons": [
+    "rs_y10_sum1_23_05",
+    "rs_y8_aut2_08_04"
+   ]
+  },
+  "day of judgement": {
+   "w": "day of judgement",
+   "pos": "noun",
+   "def": "the day when God will judge every person on what they did in their life",
+   "ex": "Muslims believe everyone will answer for their choices on that day.",
+   "lessons": [
+    "rs_y10_sum1_23_05"
    ]
   },
   "relentless": {
@@ -88388,11 +89931,12 @@ window.WORDBANK={
   },
   "atmosphere": {
    "w": "atmosphere",
-   "pos": "n",
+   "pos": "noun",
    "def": "the layer of gases surrounding the Earth; the air high above the ground.",
-   "ex": "",
+   "ex": "The atmosphere in a small café is often relaxed.",
    "lessons": [
     "short_history_krakatoa",
+    "toeic_11_speaking",
     "su_a2_78_choosing_a_restaurant",
     "asteroids_b2c1",
     "su_a2_06_memorable_meals",
@@ -88520,17 +90064,6 @@ window.WORDBANK={
     "short_history_machu_picchu"
    ]
   },
-  "shrine": {
-   "w": "shrine",
-   "pos": "n",
-   "def": "a holy place dedicated to a god, a saint or the sacred dead.",
-   "ex": "Small shrines stand outside many homes and shops.",
-   "lessons": [
-    "short_history_machu_picchu",
-    "world_sa_temples",
-    "rs_y7_spr2_04_04"
-   ]
-  },
   "conquest": {
    "w": "conquest",
    "pos": "noun",
@@ -88595,21 +90128,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_magna_carta",
     "wp_34_god_or_nature"
-   ]
-  },
-  "pilgrim": {
-   "w": "pilgrim",
-   "pos": "n",
-   "def": "a person who travels a long way to a holy place for religious reasons.",
-   "ex": "Thousands of pilgrims arrive during the festival.",
-   "lessons": [
-    "short_history_mansa_musa",
-    "short_history_the_crusades",
-    "short_history_the_knights_templar",
-    "world_sa_temples",
-    "rs_y10_spr2_22_01",
-    "rs_y11_aut2_26_01",
-    "short_history_the_knights_templar_a2b1"
    ]
   },
   "bullion": {
@@ -88963,15 +90481,6 @@ window.WORDBANK={
     "epicurean_30_epicureanism_today"
    ]
   },
-  "icon": {
-   "w": "icon",
-   "pos": "n",
-   "def": "a person widely admired and instantly recognised, who stands for something bigger than themselves.",
-   "ex": "",
-   "lessons": [
-    "short_history_muhammad_ali"
-   ]
-  },
   "consignment": {
    "w": "consignment",
    "pos": "n",
@@ -89058,21 +90567,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_napoleon"
-   ]
-  },
-  "retreat": {
-   "w": "retreat",
-   "pos": "n",
-   "def": "a withdrawal of an army away from the enemy, often after a defeat.",
-   "ex": "",
-   "lessons": [
-    "short_history_napoleon",
-    "short_history_the_battle_of_waterloo",
-    "bc_tourism_alternative_holidays_b2c1",
-    "st_pro_07_the_boardroom_story",
-    "rs_y8_sum2_12_03",
-    "talk_quiet_and_noise_b2c1",
-    "ois_08_1066"
    ]
   },
   "gang": {
@@ -90323,8 +91817,7 @@ window.WORDBANK={
     "rs_y7_spr2_04_03",
     "b2_77_cope_with_unexpected",
     "epicurean_07_the_swerve",
-    "lesson_07_future_plans",
-    "rs_y10_spr1_21_06"
+    "lesson_07_future_plans"
    ]
   },
   "parapet": {
@@ -90507,8 +92000,7 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_conquistadors",
-    "short_history_the_silk_road",
-    "rs_y10_sum1_23_02"
+    "short_history_the_silk_road"
    ]
   },
   "citadel": {
@@ -90542,7 +92034,6 @@ window.WORDBANK={
     "techniques_the_monkeys_paw",
     "techniques_the_monkeys_paw_a2b1",
     "world_ea_gifts",
-    "rs_y10_sum1_23_02",
     "b2_85_superstitions"
    ]
   },
@@ -91612,22 +93103,6 @@ window.WORDBANK={
     "sentence_powerups"
    ]
   },
-  "poverty": {
-   "w": "poverty",
-   "pos": "n",
-   "def": "the condition of being extremely poor, without enough for food, warmth and shelter.",
-   "ex": "The dressmaker was so poverty-stricken that she could not buy medicine, and her thin coat hung on a nail by the cold hearth.",
-   "lessons": [
-    "short_history_the_industrial_revolution",
-    "short_history_the_irish_potato_famine",
-    "techniques_the_happy_prince",
-    "rs_y10_spr2_22_03",
-    "b1_21_cause_and_effect",
-    "rs_y9_spr1_15_03",
-    "short_history_the_great_depression_a2b1",
-    "bc_charity_b2c1"
-   ]
-  },
   "mechanise": {
    "w": "mechanise",
    "pos": "v",
@@ -92420,24 +93895,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_pyramids"
-   ]
-  },
-  "afterlife": {
-   "w": "afterlife",
-   "pos": "n",
-   "def": "life believed to continue after death.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_pyramids",
-    "short_history_the_terracotta_army",
-    "rs_y11_spr1_27_05",
-    "rs_y7_aut2_02_05",
-    "rs_y10_aut2_20_03",
-    "rs_y9_sum1_17_01",
-    "wp_34_god_or_nature",
-    "rs_y10_aut2_20_06",
-    "rs_y10_sum2_24_06",
-    "rs_y7_sum1_05_06"
    ]
   },
   "magnitude": {
@@ -93428,7 +94885,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_world_cup_a2b1",
-    "rs_y10_aut2_20_05",
     "rp_40_the_ticket_inspector",
     "c2_pro_22_regulatory_compliance"
    ]
@@ -93875,7 +95331,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "skills_c1_senior_interview_3_clients",
-    "rs_y10_spr2_22_01",
     "rs_y11_sum1_29_02"
    ]
   },
@@ -95879,6 +97334,7 @@ window.WORDBANK={
    "lessons": [
     "talk_health_and_wellbeing_a2b1",
     "techniques_appointment_in_samarra_a2b1",
+    "toeic_05_talks",
     "world_la_time",
     "world_la_time_a2",
     "su_a2_87_at_the_doctor",
@@ -96343,6 +97799,7 @@ window.WORDBANK={
    "ex": "She picked up an accent after a year abroad.",
    "lessons": [
     "talk_language_and_communication_b2c1",
+    "toeic_04_conversations",
     "chatterbox_1_sliding_doors",
     "ielts_task1_phrase_vault_b2",
     "learning_review_sheet"
@@ -97076,9 +98533,10 @@ window.WORDBANK={
    "w": "support",
    "pos": "verb",
    "def": "to like a team and want it to win",
-   "ex": "I support a team from my city.",
+   "ex": "Support your opinion with two reasons.",
    "lessons": [
     "talk_sport_and_fitness_a2b1",
+    "toeic_12_writing",
     "behind_the_screen_invictus_a2b1",
     "b1_54_second_chances",
     "qf_falsefriend_spanish_asistir"
@@ -98829,7 +100287,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_god_sees_the_truth",
     "rs_y11_spr2_28_01",
-    "rs_y10_aut2_20_01",
     "ml_13_the_apology",
     "wp_15_the_garden",
     "rs_y11_aut2_26_06",
@@ -99036,7 +100493,6 @@ window.WORDBANK={
     "techniques_mateo_falcone",
     "thinker_b2_13_augustine",
     "topic_willpower_b2",
-    "rs_y10_spr1_21_02",
     "rs_y11_aut2_26_03",
     "rs_y8_spr2_10_03",
     "cae_c1_the_ulysses_contract",
@@ -99891,15 +101347,6 @@ window.WORDBANK={
     "wp_10_shadows_on_the_wall"
    ]
   },
-  "idol": {
-   "w": "idol",
-   "pos": "n",
-   "def": "A person who is greatly admired, loved or worshipped.",
-   "ex": "He was the idol of the nation, adored by a whole country.",
-   "lessons": [
-    "techniques_luck"
-   ]
-  },
   "confidential": {
    "w": "confidential",
    "pos": "adj",
@@ -100701,17 +102148,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_rip_van_winkle_a2b1"
-   ]
-  },
-  "vigil": {
-   "w": "vigil",
-   "pos": "noun",
-   "def": "a period of staying awake at night to watch or guard",
-   "ex": "He kept a silent vigil beside the table, watching through the night without sleeping.",
-   "lessons": [
-    "techniques_romeo_and_juliet",
-    "techniques_the_adventure_of_the_speckled_band",
-    "techniques_the_boarded_window"
    ]
   },
   "brawl": {
@@ -101908,7 +103344,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_the_happy_prince",
     "thinker_b2_29_schopenhauer",
-    "rs_y10_spr2_22_03",
     "rs_y7_aut1_01_01",
     "rs_y7_spr2_04_05",
     "rs_y8_sum1_11_04",
@@ -102020,7 +103455,6 @@ window.WORDBANK={
    "ex": "He wore the green coat and the black silk cap that came out only for prize days and official inspections, and he stood at the front without moving. The whole occasion was unmistakably solemn.",
    "lessons": [
     "techniques_the_last_class",
-    "rs_y10_spr2_22_02",
     "rs_y7_spr2_04_03",
     "ml_04_back_in_touch"
    ]
@@ -103151,17 +104585,6 @@ window.WORDBANK={
     "techniques_the_selfish_giant"
    ]
   },
-  "grace": {
-   "w": "grace",
-   "pos": "n",
-   "def": "kindness or mercy that is freely given and not earned or deserved.",
-   "ex": "He had done nothing to earn their kindness, yet it was given anyway — an act of pure grace, free and unasked for.",
-   "lessons": [
-    "techniques_the_selfish_giant",
-    "rs_y10_aut2_20_04",
-    "rs_y10_spr1_21_05"
-   ]
-  },
   "linger": {
    "w": "linger",
    "pos": "v",
@@ -103427,15 +104850,6 @@ window.WORDBANK={
     "rs_y10_sum2_24_01",
     "rs_y7_sum1_05_04",
     "rs_y7_sum1_05_06"
-   ]
-  },
-  "hell": {
-   "w": "hell",
-   "pos": "n",
-   "def": "the opposite of Paradise. \"My journey to work was hell!\" = very bad.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_spiders_thread_a2b1"
    ]
   },
   "forestall": {
@@ -104634,7 +106048,6 @@ window.WORDBANK={
     "thinker_b2_02_heraclitus",
     "thinker_b2_32_nietzsche",
     "world_eu_east",
-    "rs_y10_aut2_20_02",
     "books_changed_world_lesson",
     "epicurean_27_gassendi_ethics",
     "b2_66_impact_of_technology",
@@ -104769,11 +106182,12 @@ window.WORDBANK={
   },
   "examine": {
    "w": "examine",
-   "pos": "v",
+   "pos": "verb",
    "def": "to look at or think about something very carefully, to find out the truth",
    "ex": "The doctor examined the X-ray for a long time before she spoke.",
    "lessons": [
     "thinker_b2_05_socrates",
+    "toeic_02_photographs",
     "crime_history_c1_part2",
     "acad_b1_19_writing_introductions"
    ]
@@ -104786,18 +106200,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_05_socrates",
     "b2_60_film_criticism"
-   ]
-  },
-  "appearance": {
-   "w": "appearance",
-   "pos": "n",
-   "def": "the way something or someone seems or looks from the outside",
-   "ex": "Don't judge a restaurant by its appearance; the food might be wonderful.",
-   "lessons": [
-    "thinker_b2_06_plato",
-    "first_lesson_b2c1",
-    "cambridge_cae_lesson4_word_formation",
-    "qf_falsefriend_russian_accurate"
    ]
   },
   "ideal": {
@@ -104910,18 +106312,6 @@ window.WORDBANK={
    "ex": "Try not to dwell on one bad exam result; there will be other chances.",
    "lessons": [
     "thinker_b2_10_zeno"
-   ]
-  },
-  "judgement": {
-   "w": "judgement",
-   "pos": "n",
-   "def": "an opinion you form about something, especially about whether it is good or bad",
-   "ex": "Trust your judgement: you know this situation better than anyone.",
-   "lessons": [
-    "thinker_b2_11_marcus",
-    "thinker_b2_37_arendt",
-    "rs_y7_sum1_05_03",
-    "rs_y10_aut2_20_03"
    ]
   },
   "certainty": {
@@ -105494,7 +106884,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_31_kierkegaard",
     "thinker_b2_35_sartre",
-    "rs_y10_spr1_21_03",
     "gr_warmup_b2_hot_takes_relationships",
     "skills_b1b2_trade_fair_networking",
     "rs_y9_spr2_16_02",
@@ -105563,11 +106952,12 @@ window.WORDBANK={
   },
   "context": {
    "w": "context",
-   "pos": "n",
+   "pos": "noun",
    "def": "the situation or the words around something that help to explain its meaning",
-   "ex": "What counts as polite depends on the context.",
+   "ex": "You can often guess a new word from the context.",
    "lessons": [
     "thinker_b2_34_wittgenstein",
+    "toeic_07_text_completion",
     "world_ea_politeness",
     "b1_42_star_interview_technique",
     "bp_c2_03_why_they_dont_understand_you",
@@ -105632,7 +107022,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_37_arendt",
     "ts_montessori_b2",
-    "rs_y10_sum1_23_04",
     "rs_y11_aut2_26_04",
     "wp_38_the_social_contract",
     "rs_y11_aut2_26_06",
@@ -105706,11 +107095,12 @@ window.WORDBANK={
   },
   "revise": {
    "w": "revise",
-   "pos": "",
+   "pos": "verb",
    "def": "to change a text or plan to improve it. (noun revision; in British English also: to study again before an exam)",
-   "ex": "",
+   "ex": "Leave four minutes to revise your essay.",
    "lessons": [
     "tib_blooms_b2",
+    "toeic_12_writing",
     "acad_c2_11_thesis_defence",
     "writing_poetry_revision",
     "talk_homework_a2b1"
@@ -105810,12 +107200,13 @@ window.WORDBANK={
   },
   "postpone": {
    "w": "postpone",
-   "pos": "",
+   "pos": "verb",
    "def": "to move something to a later time.",
    "ex": "The storm was so bad that the generals had to postpone the attack by twenty-four hours.",
    "lessons": [
     "tib_eisenhower_a2b1",
     "tib_eisenhower_b2",
+    "toeic_03_question_response",
     "rp_25_at_the_vet",
     "grammar_b2_21_what_went_wrong",
     "lesson_35_subjunctive",
@@ -105850,12 +107241,11 @@ window.WORDBANK={
   },
   "decision": {
    "w": "decision",
-   "pos": "noun",
+   "pos": "",
    "def": "“It was a difficult decision.”",
-   "ex": "The decision was made at the meeting.",
+   "ex": "",
    "lessons": [
     "tib_eisenhower_a2b1",
-    "toeic_01_meet_the_test",
     "discuss_b2c1_dealing_with_uncertainty",
     "a1p_47_discussing_future_plans",
     "lesson_01_past_simple_life_stories",
@@ -105943,18 +107333,6 @@ window.WORDBANK={
     "tib_fiveforces_b2",
     "gr_c1_the_negotiator",
     "prof_c2_05_advanced_negotiation"
-   ]
-  },
-  "substitute": {
-   "w": "substitute",
-   "pos": "",
-   "def": "something used instead of another thing. (also a verb: substitute X for Y)",
-   "ex": "Honey can be used as a substitute for sugar in most recipes.",
-   "lessons": [
-    "tib_fiveforces_b2",
-    "sp_prep_b1_29",
-    "lesson-02-vivid-imagery",
-    "grammar_b1_12_pronouns_substitution"
    ]
   },
   "profitability": {
@@ -106623,12 +108001,11 @@ window.WORDBANK={
   },
   "scan": {
    "w": "scan",
-   "pos": "verb",
+   "pos": "",
    "def": "to look carefully over an area, or quickly through a text, to find something. (noun a scan; environmental scanning)",
    "ex": "The fishermen scan the sky every morning for signs of a storm.",
    "lessons": [
     "tib_pestle_b2",
-    "toeic_01_meet_the_test",
     "ielts_reading_lesson_2_reading_skills",
     "acad_b1_03_reading_textbooks"
    ]
@@ -106849,60 +108226,640 @@ window.WORDBANK={
     "tib_venn_b2"
    ]
   },
-  "delayed": {
-   "w": "delayed",
-   "pos": "adjective",
-   "def": "later than the time that was planned",
-   "ex": "The 9:40 train to Paris is delayed by 20 minutes.",
+  "section": {
+   "w": "section",
+   "pos": "noun",
+   "def": "one of the big pieces something is divided into",
+   "ex": "The test has two sections: Listening and Reading.",
    "lessons": [
     "toeic_01_meet_the_test",
-    "sf_a1_06_the_airport",
-    "qf_vocab_possibility_opportunity",
-    "grammar_a2_06_reported_speech_tags"
+    "aviation_eapt_06",
+    "lesson-26-speeches-performance",
+    "lesson-27-books-articles"
    ]
   },
-  "cancelled": {
-   "w": "cancelled",
-   "pos": "adjective",
-   "def": "stopped, it will not happen",
-   "ex": "The 10:05 to Lille has been cancelled.",
+  "statement": {
+   "w": "statement",
+   "pos": "noun",
+   "def": "a sentence that says something is true; not a question",
+   "ex": "In Part 1, you hear four statements about a photo.",
    "lessons": [
     "toeic_01_meet_the_test",
-    "rp_10_at_the_train_station_a2b1"
+    "gr_a2_two_truths",
+    "rp_36_giving_a_statement",
+    "discuss_b2_iran_us_europe_reacts",
+    "lesson_21_reported_questions_commands"
    ]
   },
-  "pile up": {
-   "w": "pile up",
-   "pos": "phrasal verb",
-   "def": "to put many things on top of each other",
-   "ex": "The boxes have been piled up in the corner.",
+  "response": {
+   "w": "response",
+   "pos": "noun",
+   "def": "an answer or reply",
+   "ex": "Choose the best response to the question.",
    "lessons": [
     "toeic_01_meet_the_test"
    ]
   },
-  "skim": {
-   "w": "skim",
-   "pos": "verb",
-   "def": "to read quickly to get the main idea",
-   "ex": "Skim the email before you read the questions.",
+  "conversation": {
+   "w": "conversation",
+   "pos": "noun",
+   "def": "a talk between two or more people",
+   "ex": "The conversation is between a customer and a shop assistant.",
    "lessons": [
     "toeic_01_meet_the_test",
-    "bc_reading_habits_c1",
-    "talk_books_and_screens_b2c1",
-    "c1_pro_09_business_writing",
-    "ielts_reading_lesson_2_reading_skills",
-    "lesson-27-books-articles",
-    "acad_b1_03_reading_textbooks"
+    "a1p_35_review_social_skills",
+    "qf_collocation_do_have_experience"
+   ]
+  },
+  "announcement": {
+   "w": "announcement",
+   "pos": "noun",
+   "def": "something said to a lot of people at once to give them news",
+   "ex": "There was an announcement about a delay.",
+   "lessons": [
+    "toeic_01_meet_the_test"
+   ]
+  },
+  "passage": {
+   "w": "passage",
+   "pos": "noun",
+   "def": "a short piece of writing, taken from a longer text or complete in itself",
+   "ex": "Read the passage and answer the questions.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "rs_y7_spr1_03_02",
+    "ielts_reading_lesson_1_test_overview"
+   ]
+  },
+  "answer sheet": {
+   "w": "answer sheet",
+   "pos": "noun",
+   "def": "the paper where you mark your answers in a test",
+   "ex": "Fill in one circle for each question on the answer sheet.",
+   "lessons": [
+    "toeic_01_meet_the_test"
+   ]
+  },
+  "score": {
+   "w": "score",
+   "pos": "noun",
+   "def": "the number of points you get in a test",
+   "ex": "She needs a score of 800 for the new job.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "behind_the_screen_invictus_a2b1",
+    "rp_22_talking_about_sport_a2b1"
+   ]
+  },
+  "arrange": {
+   "w": "arrange",
+   "pos": "verb",
+   "def": "put things in a neat or useful order",
+   "ex": "She's arranging flowers in a vase.",
+   "lessons": [
+    "toeic_02_photographs",
+    "su_a2_65_presentation_structure",
+    "su_a2_10_planning_the_future",
+    "skills_b1_weekends_holidays_and_plans"
+   ]
+  },
+  "stack": {
+   "w": "stack",
+   "pos": "verb",
+   "def": "put things on top of each other in a neat pile",
+   "ex": "A shop worker is stacking tins on a shelf.",
+   "lessons": [
+    "toeic_02_photographs",
+    "toeic_12_writing"
+   ]
+  },
+  "chop": {
+   "w": "chop",
+   "pos": "verb",
+   "def": "cut food into small pieces with a knife",
+   "ex": "The cook is chopping onions.",
+   "lessons": [
+    "toeic_02_photographs",
+    "su_a2_88_cooking_at_home",
+    "food_cooking_a2b1"
+   ]
+  },
+  "line up": {
+   "w": "line up",
+   "pos": "phrasal verb",
+   "def": "stand or be put in a row, one next to another",
+   "ex": "Bottles are lined up on the shelf.",
+   "lessons": [
+    "toeic_02_photographs"
+   ]
+  },
+  "in charge of": {
+   "w": "in charge of",
+   "pos": "phrase",
+   "def": "the person who controls or manages something",
+   "ex": "Ms. Kim is in charge of the training session.",
+   "lessons": [
+    "toeic_03_question_response"
+   ]
+  },
+  "supply room": {
+   "w": "supply room",
+   "pos": "noun",
+   "def": "a room where an office keeps paper, pens and other things it needs",
+   "ex": "There's more paper in the supply room.",
+   "lessons": [
+    "toeic_03_question_response"
+   ]
+  },
+  "retire": {
+   "w": "retire",
+   "pos": "verb",
+   "def": "stop working, usually because of age",
+   "ex": "Mr. Lopez will retire after thirty years at the company.",
+   "lessons": [
+    "toeic_03_question_response",
+    "lesson_28_future_perfect",
+    "su_a2_22_dream_retirement",
+    "talk_retirement_age_a2b1",
+    "talk_caring_for_older_parents_a2b1"
+   ]
+  },
+  "productive": {
+   "w": "productive",
+   "pos": "adjective",
+   "def": "getting a lot of useful work done",
+   "ex": "It was a very productive meeting.",
+   "lessons": [
+    "toeic_03_question_response",
+    "su_a2_44_working_smarter",
+    "c1_pro_15_time_management",
+    "closing_meetings_following_up",
+    "daily_routines_a2",
+    "b2_50_leading_meetings",
+    "cambridge_cae_lesson5_reading_strategies",
+    "lesson_38_work_career",
+    "sp_a2_03_simple_opinions",
+    "talk_working_from_home_a2b1",
+    "grammar_b1_comparative_language",
+    "talk_four_day_week_a2b1"
+   ]
+  },
+  "reservation": {
+   "w": "reservation",
+   "pos": "noun",
+   "def": "an arrangement to keep a table, room or seat for you",
+   "ex": "I have a reservation for two at eight o'clock.",
+   "lessons": [
+    "toeic_04_conversations",
+    "su_a2_83_talk_about_travel",
+    "rp_04_checking_into_a_hotel",
+    "sf_a1_08_the_hotel",
+    "sp_b1_39_degrees_certainty"
+   ]
+  },
+  "receipt": {
+   "w": "receipt",
+   "pos": "noun",
+   "def": "a piece of paper that shows you paid for something",
+   "ex": "Please keep your receipt if you want to return it.",
+   "lessons": [
+    "toeic_04_conversations",
+    "toeic_10_practice_test",
+    "rp_08_buying_clothes",
+    "sf_a1_07_welcome_to_london",
+    "rp_09_making_a_complaint_a2b1",
+    "ielts_spelling_finding_her_feet",
+    "grammar_b2_03_modal_deduction",
+    "talk_cash_or_card_a2b1"
+   ]
+  },
+  "exchange": {
+   "w": "exchange",
+   "pos": "verb",
+   "def": "give something back to a shop and get a different one",
+   "ex": "Can I exchange this shirt for a larger size?",
+   "lessons": [
+    "toeic_04_conversations",
+    "su_a2_91_online_shopping",
+    "skills_a2_trade_fair_contacts",
+    "b2_32_living_without_money",
+    "b2c1_the_art_of_questioning",
+    "behind_the_screen_bridge_of_spies_a2b1"
+   ]
+  },
+  "in stock": {
+   "w": "in stock",
+   "pos": "phrase",
+   "def": "there in the shop and ready to sell",
+   "ex": "Sorry, that model isn't in stock right now.",
+   "lessons": [
+    "toeic_04_conversations"
+   ]
+  },
+  "trade fair": {
+   "w": "trade fair",
+   "pos": "noun",
+   "def": "a big event where companies show their products",
+   "ex": "We have a stand at the trade fair in May.",
+   "lessons": [
+    "toeic_04_conversations",
+    "bc_organising_client_events_c1"
+   ]
+  },
+  "equipment": {
+   "w": "equipment",
+   "pos": "noun",
+   "def": "the machines and tools you need for a job",
+   "ex": "The office equipment includes two printers and a projector.",
+   "lessons": [
+    "toeic_04_conversations",
+    "toeic_08_reading_single",
+    "ts_montessori_b2",
+    "ielts_spelling_a_place_of_her_own",
+    "talk_extreme_sports_a2b1"
+   ]
+  },
+  "fill in": {
+   "w": "fill in",
+   "pos": "phrasal verb",
+   "def": "write the information needed in a form",
+   "ex": "Please fill in this form and sign at the bottom.",
+   "lessons": [
+    "toeic_04_conversations"
+   ]
+  },
+  "employee": {
+   "w": "employee",
+   "pos": "noun",
+   "def": "a person who works for a company",
+   "ex": "The company has 200 employees.",
+   "lessons": [
+    "toeic_04_conversations",
+    "b2_27_appraisal_meeting",
+    "qf_vocab_actually_currently"
+   ]
+  },
+  "unfortunately": {
+   "w": "unfortunately",
+   "pos": "adverb",
+   "def": "a word you use before bad news",
+   "ex": "Unfortunately, the concert has been cancelled.",
+   "lessons": [
+    "toeic_05_talks",
+    "su_a2_80_surprising_stories",
+    "ielts_spelling_a_place_of_her_own"
+   ]
+  },
+  "departure": {
+   "w": "departure",
+   "pos": "noun",
+   "def": "the time when a plane, train or bus leaves",
+   "ex": "The departure time is 4:15.",
+   "lessons": [
+    "toeic_05_talks",
+    "bc_theoretical_framing_phd",
+    "c2_pro_30_legacy_leadership"
+   ]
+  },
+  "voucher": {
+   "w": "voucher",
+   "pos": "noun",
+   "def": "a piece of paper you can use instead of money",
+   "ex": "Passengers can get a meal voucher at the desk.",
+   "lessons": [
+    "toeic_05_talks",
+    "rp_05_at_the_airport",
+    "wk_29_the_front_desk",
+    "ml_08_the_delivery_gone_wrong"
+   ]
+  },
+  "schedule": {
+   "w": "schedule",
+   "pos": "noun",
+   "def": "a plan that shows when things will happen",
+   "ex": "There's a change to today's schedule.",
+   "lessons": [
+    "toeic_05_talks",
+    "su_a2_10_planning_the_future",
+    "b1_39_joining_a_club",
+    "lesson_08_future_arrangements"
+   ]
+  },
+  "expense": {
+   "w": "expense",
+   "pos": "noun",
+   "def": "money you spend, often for work, that the company pays back",
+   "ex": "Send your travel expenses to the accounting team.",
+   "lessons": [
+    "toeic_05_talks",
+    "grammar_c1_12_prepositions_abstract"
+   ]
+  },
+  "sold out": {
+   "w": "sold out",
+   "pos": "adjective",
+   "def": "all have been sold, so there are none left",
+   "ex": "The tickets were sold out in an hour.",
+   "lessons": [
+    "toeic_05_talks",
+    "rp_23_buying_tickets_for_a_show"
+   ]
+  },
+  "distractor": {
+   "w": "distractor",
+   "pos": "noun",
+   "def": "a wrong answer that is made to look right, so it pulls you away from the correct one",
+   "ex": "Two of the four answers were clever distractors.",
+   "lessons": [
+    "toeic_06_incomplete_sentences",
+    "cambridge_cae_listening_strategies"
+   ]
+  },
+  "efficient": {
+   "w": "efficient",
+   "pos": "adjective",
+   "def": "working well without wasting time, money or energy",
+   "ex": "The new machine is quieter and more efficient.",
+   "lessons": [
+    "toeic_06_incomplete_sentences",
+    "b1_04_technology_friend_or_foe",
+    "bc_cycling_c1"
+   ]
+  },
+  "conveniently": {
+   "w": "conveniently",
+   "pos": "adverb",
+   "def": "in a way that is easy and useful for you",
+   "ex": "The office is conveniently located next to the station.",
+   "lessons": [
+    "toeic_06_incomplete_sentences"
+   ]
+  },
+  "despite": {
+   "w": "despite",
+   "pos": "preposition",
+   "def": "even though something happens; used before a thing, not a full sentence",
+   "ex": "Despite the rain, the event went ahead.",
+   "lessons": [
+    "toeic_06_incomplete_sentences",
+    "writing_academic_english_ch7_comparison_and_contrast_essays",
+    "su_a2_69_acts_of_bravery",
+    "cambridge_cae_lesson3_open_cloze"
+   ]
+  },
+  "renovation": {
+   "w": "renovation",
+   "pos": "noun",
+   "def": "work to repair a building or room and make it like new",
+   "ex": "The hotel is closed for renovation until June.",
+   "lessons": [
+    "toeic_07_text_completion"
+   ]
+  },
+  "closure": {
+   "w": "closure",
+   "pos": "noun",
+   "def": "a time when a place or road is closed",
+   "ex": "The road closure will last two days.",
+   "lessons": [
+    "toeic_07_text_completion",
+    "ib_lesson_04_pacer_framework"
+   ]
+  },
+  "resident": {
+   "w": "resident",
+   "pos": "noun",
+   "def": "a person who lives in a particular building or area",
+   "ex": "All residents received a letter about the repairs.",
+   "lessons": [
+    "toeic_07_text_completion"
+   ]
+  },
+  "apologize": {
+   "w": "apologize",
+   "pos": "verb",
+   "def": "say that you are sorry for something",
+   "ex": "We apologize for the late delivery.",
+   "lessons": [
+    "toeic_07_text_completion",
+    "b2_36_awkward_situations"
+   ]
+  },
+  "reserve": {
+   "w": "reserve",
+   "pos": "verb",
+   "def": "ask for a place, seat or room to be kept for you",
+   "ex": "I reserved two seats at the front.",
+   "lessons": [
+    "toeic_07_text_completion",
+    "rp_20_at_the_library"
+   ]
+  },
+  "rental": {
+   "w": "rental",
+   "pos": "noun",
+   "def": "paying money to use something for a time, such as a car or a bike",
+   "ex": "Car rental is cheaper if you book early.",
+   "lessons": [
+    "toeic_08_reading_single"
+   ]
+  },
+  "identification": {
+   "w": "identification",
+   "pos": "noun",
+   "def": "an official document that shows who you are, like a passport",
+   "ex": "Please bring photo identification to the test.",
+   "lessons": [
+    "toeic_08_reading_single"
+   ]
+  },
+  "device": {
+   "w": "device",
+   "pos": "noun",
+   "def": "a small machine, such as a phone, tablet or laptop",
+   "ex": "Please switch off all devices during the test.",
+   "lessons": [
+    "toeic_08_reading_single",
+    "su_a2_72_mobile_phones",
+    "b2_08_great_achievements"
+   ]
+  },
+  "spokesperson": {
+   "w": "spokesperson",
+   "pos": "noun",
+   "def": "a person who speaks to the public or the news for a company",
+   "ex": "A spokesperson for the airline said the flights were full.",
+   "lessons": [
+    "toeic_08_reading_single",
+    "wk_37_the_pay_rise"
+   ]
+  },
+  "route": {
+   "w": "route",
+   "pos": "noun",
+   "def": "the way a bus, train or plane regularly travels from one place to another",
+   "ex": "This is the busiest route in the country.",
+   "lessons": [
+    "toeic_08_reading_single",
+    "lesson-24-palace-architecture"
+   ]
+  },
+  "invoice": {
+   "w": "invoice",
+   "pos": "noun",
+   "def": "a paper or e-mail that lists things you bought and how much you must pay",
+   "ex": "Please pay the invoice within 30 days.",
+   "lessons": [
+    "toeic_09_reading_multiple",
+    "ml_34_the_bad_recommendation",
+    "wk_12_the_changing_brief",
+    "gr_b1_speed_definitions",
+    "grammar_c1_02_advanced_aspect"
+   ]
+  },
+  "session": {
+   "w": "session",
+   "pos": "noun",
+   "def": "a period of time used for one activity, like a talk or a class",
+   "ex": "The afternoon session starts at two.",
+   "lessons": [
+    "toeic_09_reading_multiple",
+    "toeic_11_speaking",
+    "ielts-spelling-gym"
+   ]
+  },
+  "requirement": {
+   "w": "requirement",
+   "pos": "noun",
+   "def": "something that is needed or that you must have",
+   "ex": "Two years of experience is a requirement for this job.",
+   "lessons": [
+    "toeic_09_reading_multiple",
+    "b1_53_uk_citizenship",
+    "lesson_35_subjunctive_formal",
+    "IELTS-Reading-Practice-Test-3",
+    "ielts_lesson_15_common_mistakes"
+   ]
+  },
+  "attach": {
+   "w": "attach",
+   "pos": "verb",
+   "def": "add a file to an e-mail",
+   "ex": "I have attached my CV to this e-mail.",
+   "lessons": [
+    "toeic_09_reading_multiple",
+    "lesson-03-body-pegs"
+   ]
+  },
+  "checkpoint": {
+   "w": "checkpoint",
+   "pos": "noun",
+   "def": "a planned point where you stop to check that everything is going well",
+   "ex": "My first checkpoint is question 131 at ten minutes.",
+   "lessons": [
+    "toeic_10_practice_test"
+   ]
+  },
+  "maintenance": {
+   "w": "maintenance",
+   "pos": "noun",
+   "def": "work that keeps a machine or building in good condition",
+   "ex": "The lift is closed for maintenance today.",
+   "lessons": [
+    "toeic_10_practice_test",
+    "b2_91_ielts_spelling_mnemonics"
    ]
   },
   "inconvenience": {
    "w": "inconvenience",
    "pos": "noun",
-   "def": "a small problem that makes things difficult",
-   "ex": "We apologise for any inconvenience.",
+   "def": "a small problem that makes things harder for people",
+   "ex": "We apologize for any inconvenience.",
    "lessons": [
-    "toeic_01_meet_the_test",
+    "toeic_10_practice_test",
     "wk_33_the_deadline"
+   ]
+  },
+  "refreshments": {
+   "w": "refreshments",
+   "pos": "noun",
+   "def": "small amounts of food and drink, at an event or on a journey",
+   "ex": "Refreshments will be served after the talk.",
+   "lessons": [
+    "toeic_10_practice_test"
+   ]
+  },
+  "describe": {
+   "w": "describe",
+   "pos": "verb",
+   "def": "say what someone or something is like, or what is happening",
+   "ex": "Describe the picture in as much detail as you can.",
+   "lessons": [
+    "toeic_11_speaking",
+    "rp_16_reporting_something_lost_a2b1",
+    "ct_b1_29_reformulation",
+    "explore_a2_harry_potter",
+    "skills_a2_trade_fair_your_product",
+    "a1p_10_review_unit1",
+    "lesson_22_defining_relative_clauses",
+    "qf_falsefriend_russian_sympathetic",
+    "sp_a2_17_simple_narratives"
+   ]
+  },
+  "registration": {
+   "w": "registration",
+   "pos": "noun",
+   "def": "the time when you arrive and give your name, so the organisers know you are there",
+   "ex": "Registration starts at nine o'clock.",
+   "lessons": [
+    "toeic_11_speaking",
+    "b1_39_joining_a_club",
+    "lf_55_the_car_park_scrape"
+   ]
+  },
+  "include": {
+   "w": "include",
+   "pos": "verb",
+   "def": "have something as one part of the whole",
+   "ex": "The price includes lunch and coffee.",
+   "lessons": [
+    "toeic_11_speaking",
+    "sb_02_giving_a_quote_a2b1"
+   ]
+  },
+  "suggestion": {
+   "w": "suggestion",
+   "pos": "noun",
+   "def": "an idea or plan that you offer to someone",
+   "ex": "My suggestion is to put a coffee machine in the kitchen.",
+   "lessons": [
+    "toeic_12_writing",
+    "b1_28_study_advice",
+    "giving_opinions_suggestions",
+    "problems_and_solutions",
+    "b2_86_email_problems",
+    "a1p_29_making_suggestions",
+    "a1_making_suggestions_interactive",
+    "grammar_b1_05_possibility_hypothetical"
+   ]
+  },
+  "directions": {
+   "w": "directions",
+   "pos": "noun",
+   "def": "the words that tell you what to do in a task",
+   "ex": "Read the directions and count the tasks.",
+   "lessons": [
+    "toeic_12_writing",
+    "su_a2_03_getting_around_town"
+   ]
+  },
+  "experienced": {
+   "w": "experienced",
+   "pos": "adj",
+   "def": "having done a job or activity for a long time, so you know it well",
+   "ex": "An experienced colleague showed me the booking system.",
+   "lessons": [
+    "toeic_12_writing"
    ]
   },
   "variable reward": {
@@ -107919,17 +109876,6 @@ window.WORDBANK={
    "lessons": [
     "ts_montessori_b2",
     "lesson_37_education_learning_interactive"
-   ]
-  },
-  "equipment": {
-   "w": "equipment",
-   "pos": "",
-   "def": "(n, uncountable) — in her schools: child-sized furniture (a revolution in 1907), sandpaper letters, counting beads — materials a child could choose, use and put back alone.",
-   "ex": "",
-   "lessons": [
-    "ts_montessori_b2",
-    "ielts_spelling_a_place_of_her_own",
-    "talk_extreme_sports_a2b1"
    ]
   },
   "sentence": {
@@ -109725,18 +111671,6 @@ window.WORDBANK={
    "lessons": [
     "world_la_dead",
     "ib_lesson_techniques_open_window"
-   ]
-  },
-  "godparent": {
-   "w": "godparent",
-   "pos": "n",
-   "def": "a person who promises to support a child.",
-   "ex": "My godparent gave me a gift.",
-   "lessons": [
-    "world_la_family",
-    "world_la_family_a2",
-    "rs_y10_spr1_21_03",
-    "rs_y8_spr1_09_04"
    ]
   },
   "birth rate": {
@@ -111766,7 +113700,6 @@ window.WORDBANK={
    "ex": "Quiet voices and modest clothes are respectful.",
    "lessons": [
     "world_sa_temples",
-    "rs_y10_spr2_22_04",
     "ct_b1_27_acknowledging_views",
     "a1p_35_review_social_skills"
    ]
@@ -112145,19 +114078,6 @@ window.WORDBANK={
     "world_ssa_safari"
    ]
   },
-  "community": {
-   "w": "community",
-   "pos": "n",
-   "def": "the people who live in a particular place",
-   "ex": "The local community receives a share of the park fees.",
-   "lessons": [
-    "world_ssa_safari",
-    "b1_50_volunteering",
-    "bc_making_world_better_c1",
-    "epicurean_04_the_garden_community",
-    "talk_volunteering_a2b1"
-   ]
-  },
   "elephant": {
    "w": "elephant",
    "pos": "n",
@@ -112323,17 +114243,6 @@ window.WORDBANK={
    "ex": "Doctors must protect patients' secrets; likewise, lawyers must protect clients'.",
    "lessons": [
     "writing_academic_english_ch7_comparison_and_contrast_essays"
-   ]
-  },
-  "despite": {
-   "w": "despite",
-   "pos": "prep",
-   "def": "without being stopped by something; even with",
-   "ex": "Despite the rain, the match went ahead.",
-   "lessons": [
-    "writing_academic_english_ch7_comparison_and_contrast_essays",
-    "su_a2_69_acts_of_bravery",
-    "cambridge_cae_lesson3_open_cloze"
    ]
   },
   "constructive criticism": {
@@ -113356,18 +115265,6 @@ window.WORDBANK={
    "ex": "Can you spot the mistake in this sentence?",
    "lessons": [
     "gr_a2_two_truths"
-   ]
-  },
-  "statement": {
-   "w": "statement",
-   "pos": "n",
-   "def": "something that you say or write as a fact",
-   "ex": "Only one statement on the list is false.",
-   "lessons": [
-    "gr_a2_two_truths",
-    "rp_36_giving_a_statement",
-    "discuss_b2_iran_us_europe_reacts",
-    "lesson_21_reported_questions_commands"
    ]
   },
   "detail": {
@@ -114518,791 +116415,14 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_weather"
    ]
   },
-  "original sin": {
-   "w": "original sin",
-   "pos": "n",
-   "def": "the belief that all humans are born with a tendency to do wrong",
-   "ex": "The idea of original sin comes from the story of Adam and Eve.",
-   "lessons": [
-    "rs_y10_aut2_20_04"
-   ]
-  },
-  "disobedience": {
-   "w": "disobedience",
-   "pos": "n",
-   "def": "refusing to do what you are told",
-   "ex": "The story describes the first act of disobedience in the garden.",
-   "lessons": [
-    "rs_y10_aut2_20_04",
-    "rs_y8_spr2_10_02"
-   ]
-  },
-  "predestination": {
-   "w": "predestination",
-   "pos": "n",
-   "def": "the belief that God has already decided what will happen",
-   "ex": "Some Protestant churches have long taught predestination.",
-   "lessons": [
-    "rs_y10_aut2_20_04",
-    "rs_y10_sum1_23_01",
-    "rs_y10_sum1_23_05",
-    "rs_y7_sum1_05_04",
-    "rs_y8_aut2_08_04",
-    "rs_y10_sum1_23_06"
-   ]
-  },
-  "wrongdoing": {
-   "w": "wrongdoing",
-   "pos": "n",
-   "def": "actions that are bad, illegal or not moral",
-   "ex": "He admitted his wrongdoing and asked for help.",
-   "lessons": [
-    "rs_y10_aut2_20_04",
-    "rs_y7_spr2_04_01",
-    "rs_y11_sum2_30_04"
-   ]
-  },
-  "rebirth": {
-   "w": "rebirth",
-   "pos": "n",
-   "def": "a new start, like being born again",
-   "ex": "Baptism is seen as a kind of spiritual rebirth.",
-   "lessons": [
-    "rs_y10_aut2_20_04",
-    "rs_y7_sum1_05_02",
-    "wp_31_the_renaissance_mind",
-    "rs_y9_sum1_17_06"
-   ]
-  },
-  "atonement": {
-   "w": "atonement",
-   "pos": "n",
-   "def": "repairing the broken relationship between God and people",
-   "ex": "The cross is the main Christian symbol of atonement.",
-   "lessons": [
-    "rs_y10_aut2_20_05",
-    "rs_y10_aut2_20_01",
-    "rs_y10_aut2_20_06"
-   ]
-  },
-  "mediator": {
-   "w": "mediator",
-   "pos": "n",
-   "def": "a person who helps two sides come together",
-   "ex": "Jesus is described as a mediator between God and humanity.",
-   "lessons": [
-    "rs_y10_aut2_20_05",
-    "grammar_c2_08_word_level_mastery"
-   ]
-  },
-  "sinful": {
-   "w": "sinful",
-   "pos": "adj",
-   "def": "wrong according to religious or moral laws",
-   "ex": "Christians believe all people have a sinful nature.",
-   "lessons": [
-    "rs_y10_aut2_20_05"
-   ]
-  },
-  "liturgical": {
-   "w": "liturgical",
-   "pos": "adj",
-   "def": "following a fixed set order of prayers and actions",
-   "ex": "Catholic Mass is an example of liturgical worship.",
-   "lessons": [
-    "rs_y10_spr1_21_01",
-    "rs_y10_spr1_21_06",
-    "rs_y11_sum1_29_02"
-   ]
-  },
-  "non-liturgical": {
-   "w": "non-liturgical",
-   "pos": "adj",
-   "def": "without a fixed set order, more free and simple",
-   "ex": "Some churches prefer non-liturgical services with open prayer.",
-   "lessons": [
-    "rs_y10_spr1_21_01"
-   ]
-  },
-  "hymn": {
-   "w": "hymn",
-   "pos": "n",
-   "def": "a religious song praising God",
-   "ex": "The choir sang a well-known hymn.",
-   "lessons": [
-    "rs_y10_spr1_21_01",
-    "rs_y7_spr1_03_02"
-   ]
-  },
-  "denomination": {
-   "w": "denomination",
-   "pos": "n",
-   "def": "a separate group within a religion",
-   "ex": "Methodists and Baptists are different denominations.",
-   "lessons": [
-    "rs_y10_spr1_21_01",
-    "rs_y7_spr2_04_03",
-    "rs_y10_spr2_22_06"
-   ]
-  },
-  "prayer": {
-   "w": "prayer",
-   "pos": "n",
-   "def": "words spoken or thought to communicate with God",
-   "ex": "She says a short prayer before every meal.",
-   "lessons": [
-    "rs_y10_spr1_21_02"
-   ]
-  },
-  "guidance": {
-   "w": "guidance",
-   "pos": "n",
-   "def": "help and advice about what to do",
-   "ex": "Many people pray for guidance before big decisions.",
-   "lessons": [
-    "rs_y10_spr1_21_02",
-    "rs_y10_sum2_24_02",
-    "rs_y7_spr1_03_01",
-    "c2_pro_18_mentoring_language",
-    "acad_b1_08_writing_emails_teachers"
-   ]
-  },
-  "recite": {
-   "w": "recite",
-   "pos": "v",
-   "def": "to say something aloud from memory",
-   "ex": "Children recite the prayer together each morning.",
-   "lessons": [
-    "rs_y10_spr1_21_02",
-    "rs_y11_aut1_25_02",
-    "rs_y7_aut2_02_03",
-    "lesson-10-number-review",
-    "lesson-22-dates-historical"
-   ]
-  },
-  "confession": {
-   "w": "confession",
-   "pos": "n",
-   "def": "admitting that you have done wrong",
-   "ex": "Confession is followed by asking for forgiveness.",
-   "lessons": [
-    "rs_y10_spr1_21_02",
-    "rs_y7_spr2_04_01",
-    "short_history_the_salem_witch_trials_a2b1",
-    "wk_13_the_mistake",
-    "rs_y10_spr1_21_06",
-    "grammar_b1_15_conjunctions_discourse"
-   ]
-  },
-  "intervention": {
-   "w": "intervention",
-   "pos": "n",
-   "def": "getting involved to change what happens",
-   "ex": "Some pray for God's intervention when someone is ill.",
-   "lessons": [
-    "rs_y10_spr1_21_02",
-    "b2_57_medical_ethics",
-    "cpe_read_c1_10_gut_brain"
-   ]
-  },
-  "unanswered": {
-   "w": "unanswered",
-   "pos": "adj",
-   "def": "not given a reply or response",
-   "ex": "How do believers explain unanswered prayers?",
-   "lessons": [
-    "rs_y10_spr1_21_02"
-   ]
-  },
-  "hallowed": {
-   "w": "hallowed",
-   "pos": "adj",
-   "def": "holy and greatly respected by people",
-   "ex": "The prayer begins by calling God's name hallowed.",
-   "lessons": [
-    "rs_y10_spr1_21_02"
-   ]
-  },
-  "immersion": {
-   "w": "immersion",
-   "pos": "n",
-   "def": "putting someone completely under water",
-   "ex": "Baptists use full immersion for adult believers.",
-   "lessons": [
-    "rs_y10_spr1_21_03",
-    "rs_y8_spr1_09_04",
-    "talk_ai_and_language_learning_b2c1",
-    "bc_academic_reading_phd_c1"
-   ]
-  },
-  "sacrament": {
-   "w": "sacrament",
-   "pos": "n",
-   "def": "an important Christian ceremony seen as a sign of grace",
-   "ex": "Baptism is a sacrament in most churches.",
-   "lessons": [
-    "rs_y10_spr1_21_03",
-    "rs_y10_spr1_21_05",
-    "rs_y8_spr1_09_04",
-    "rs_y9_spr2_16_02",
-    "rs_y10_spr1_21_06"
-   ]
-  },
-  "initiation": {
-   "w": "initiation",
-   "pos": "n",
-   "def": "the ceremony of officially joining a group",
-   "ex": "Baptism is a rite of initiation into the Church.",
-   "lessons": [
-    "rs_y10_spr1_21_03"
-   ]
-  },
-  "cleanse": {
-   "w": "cleanse",
-   "pos": "v",
-   "def": "to wash away dirt so that something is pure",
-   "ex": "The water is a symbol that sins are cleansed.",
-   "lessons": [
-    "rs_y10_spr1_21_03",
-    "rs_y8_spr1_09_04"
-   ]
-  },
-  "eucharist": {
-   "w": "eucharist",
-   "pos": "n",
-   "def": "the Christian ceremony of sharing bread and wine",
-   "ex": "The Eucharist is celebrated every Sunday in this church.",
-   "lessons": [
-    "rs_y10_spr1_21_04"
-   ]
-  },
-  "transubstantiation": {
-   "w": "transubstantiation",
-   "pos": "n",
-   "def": "the Catholic belief that bread and wine become Christ's body and blood",
-   "ex": "Transubstantiation is a key Catholic teaching.",
-   "lessons": [
-    "rs_y10_spr1_21_04"
-   ]
-  },
-  "remembrance": {
-   "w": "remembrance",
-   "pos": "n",
-   "def": "the act of keeping an important person or event in mind",
-   "ex": "Protestants often see the meal as an act of remembrance.",
-   "lessons": [
-    "rs_y10_spr1_21_04"
-   ]
-  },
-  "communion": {
-   "w": "communion",
-   "pos": "n",
-   "def": "sharing the bread and wine in a church service",
-   "ex": "She took communion for the first time at twelve.",
-   "lessons": [
-    "rs_y10_spr1_21_04"
-   ]
-  },
-  "consecration": {
-   "w": "consecration",
-   "pos": "n",
-   "def": "making something holy in a religious ceremony",
-   "ex": "The priest says prayers of consecration over the bread.",
-   "lessons": [
-    "rs_y10_spr1_21_04"
-   ]
-  },
-  "ordination": {
-   "w": "ordination",
-   "pos": "n",
-   "def": "the ceremony that makes someone a priest or minister",
-   "ex": "His ordination took place in the cathedral.",
-   "lessons": [
-    "rs_y10_spr1_21_05",
-    "rs_y11_spr1_27_03"
-   ]
-  },
-  "outward": {
-   "w": "outward",
-   "pos": "adj",
-   "def": "able to be seen from the outside",
-   "ex": "Water is the outward sign in baptism.",
-   "lessons": [
-    "rs_y10_spr1_21_05"
-   ]
-  },
-  "inward": {
-   "w": "inward",
-   "pos": "adj",
-   "def": "inside, in the mind or spirit",
-   "ex": "The inward change cannot be seen.",
-   "lessons": [
-    "rs_y10_spr1_21_05"
-   ]
-  },
-  "healing": {
-   "w": "healing",
-   "pos": "n",
-   "def": "becoming healthy again after illness",
-   "ex": "Some visit the site hoping for healing.",
-   "lessons": [
-    "rs_y10_spr2_22_01",
-    "rs_y11_sum1_29_02"
-   ]
-  },
-  "reflection": {
-   "w": "reflection",
-   "pos": "n",
-   "def": "careful and quiet thought about something",
-   "ex": "A quiet place is good for prayer and reflection.",
-   "lessons": [
-    "rs_y10_spr2_22_01",
-    "lesson_50_mastery_celebration_finale"
-   ]
-  },
-  "celebration": {
-   "w": "celebration",
-   "pos": "n",
-   "def": "a special event to mark something happy",
-   "ex": "Christmas is a major Christian celebration.",
-   "lessons": [
-    "rs_y10_spr2_22_02",
-    "su_a2_39_my_celebrations",
-    "family_celebrations_interactive",
-    "skills_b1_weekends_holidays_and_plans",
-    "sp_a2_02_describing_photos",
-    "b1_37_cultural_events",
-    "ote_speaking_standard"
-   ]
-  },
-  "resurrection": {
-   "w": "resurrection",
-   "pos": "n",
-   "def": "coming back to life after death",
-   "ex": "Easter Sunday celebrates the resurrection of Jesus.",
-   "lessons": [
-    "rs_y10_spr2_22_02",
-    "rs_y7_sum1_05_02",
-    "rs_y10_aut2_20_02",
-    "rs_y10_aut2_20_06"
-   ]
-  },
-  "fasting": {
-   "w": "fasting",
-   "pos": "n",
-   "def": "not eating for a time, often for religious reasons",
-   "ex": "Some Christians practise fasting during Lent.",
-   "lessons": [
-    "rs_y10_spr2_22_02",
-    "rs_y11_aut1_25_01",
-    "rs_y11_aut1_25_04",
-    "rs_y11_aut1_25_06"
-   ]
-  },
-  "joyful": {
-   "w": "joyful",
-   "pos": "adj",
-   "def": "very happy and full of joy",
-   "ex": "The Easter service was loud and joyful.",
-   "lessons": [
-    "rs_y10_spr2_22_02"
-   ]
-  },
-  "commercialisation": {
-   "w": "commercialisation",
-   "pos": "n",
-   "def": "focusing on making money from something",
-   "ex": "Many complain about the commercialization of Christmas.",
-   "lessons": [
-    "rs_y10_spr2_22_02",
-    "talk_gift_giving_b2c1"
-   ]
-  },
-  "preparation": {
-   "w": "preparation",
-   "pos": "n",
-   "def": "getting ready for an event",
-   "ex": "Advent is a time of preparation.",
-   "lessons": [
-    "rs_y10_spr2_22_02",
-    "ielts_speaking_part2",
-    "sp_a2_16b_the_keyword_method"
-   ]
-  },
-  "food bank": {
-   "w": "food bank",
-   "pos": "n",
-   "def": "a place that gives free meals and groceries to people in need",
-   "ex": "The church runs a food bank on Tuesdays.",
-   "lessons": [
-    "rs_y10_spr2_22_03",
-    "b1_50_volunteering"
-   ]
-  },
-  "congregation": {
-   "w": "congregation",
-   "pos": "n",
-   "def": "the people who attend a church service",
-   "ex": "The congregation raised money for the shelter.",
-   "lessons": [
-    "rs_y10_spr2_22_03"
-   ]
-  },
-  "mentoring": {
-   "w": "mentoring",
-   "pos": "n",
-   "def": "giving advice and support to someone younger",
-   "ex": "The mentoring scheme helps young people find jobs.",
-   "lessons": [
-    "rs_y10_spr2_22_03",
-    "acad_b1_19_writing_introductions"
-   ]
-  },
-  "evangelism": {
-   "w": "evangelism",
-   "pos": "n",
-   "def": "spreading the Christian message to other people",
-   "ex": "Evangelism can be done through words and actions.",
-   "lessons": [
-    "rs_y10_spr2_22_04",
-    "rs_y10_spr2_22_06"
-   ]
-  },
-  "mission": {
-   "w": "mission",
-   "pos": "n",
-   "def": "work done by a church to spread faith or help others",
-   "ex": "They went on mission to build a school.",
-   "lessons": [
-    "rs_y10_spr2_22_04",
-    "someone_i_admire_b2c1",
-    "su_a2_92_back_to_the_moon",
-    "c2_pro_20_visionary_leadership",
-    "bc_artemis_moon_c1"
-   ]
-  },
-  "missionary": {
-   "w": "missionary",
-   "pos": "n",
-   "def": "a person sent to spread a religion or help others",
-   "ex": "The missionary worked in a hospital abroad.",
-   "lessons": [
-    "rs_y10_spr2_22_04",
-    "rs_y10_spr2_22_06"
-   ]
-  },
-  "proselytise": {
-   "w": "proselytise",
-   "pos": "v",
-   "def": "to try hard to persuade others to join your religion",
-   "ex": "Some feel it is wrong to proselytise aggressively.",
-   "lessons": [
-    "rs_y10_spr2_22_04"
-   ]
-  },
-  "intrusive": {
-   "w": "intrusive",
-   "pos": "adj",
-   "def": "getting involved where you are not wanted",
-   "ex": "Knocking on doors can feel intrusive.",
-   "lessons": [
-    "rs_y10_spr2_22_04",
-    "talk_quiet_and_noise_b2c1",
-    "pron_c1_03_consonant_signatures"
-   ]
-  },
-  "multi-faith": {
-   "w": "multi-faith",
-   "pos": "adj",
-   "def": "involving people of many different religions",
-   "ex": "We live in a multi-faith society.",
-   "lessons": [
-    "rs_y10_spr2_22_04"
-   ]
-  },
-  "ecumenism": {
-   "w": "ecumenism",
-   "pos": "n",
-   "def": "different Christian churches working together",
-   "ex": "Ecumenism brings different churches closer together in one town.",
-   "lessons": [
-    "rs_y10_spr2_22_05"
-   ]
-  },
-  "dialogue": {
-   "w": "dialogue",
-   "pos": "n",
-   "def": "a serious discussion between groups to understand each other",
-   "ex": "Interfaith dialogue helps build peace between communities.",
-   "lessons": [
-    "rs_y10_spr2_22_05",
-    "lego_quest",
-    "a1p_34_questions",
-    "rs_y9_aut2_14_06"
-   ]
-  },
-  "adherent": {
-   "w": "adherent",
-   "pos": "n",
-   "def": "a person who follows a religion or idea",
-   "ex": "Christianity has billions of adherents worldwide.",
-   "lessons": [
-    "rs_y10_spr2_22_05"
-   ]
-  },
-  "martyrdom": {
-   "w": "martyrdom",
-   "pos": "n",
-   "def": "dying because of your beliefs",
-   "ex": "Early Christians faced martyrdom for their faith.",
-   "lessons": [
-    "rs_y10_spr2_22_05",
-    "rs_y10_sum2_24_04",
-    "rs_y11_aut2_26_05",
-    "wp_44_the_leap"
-   ]
-  },
-  "secularisation": {
-   "w": "secularisation",
-   "pos": "n",
-   "def": "religion becoming less important in society",
-   "ex": "Secularization has changed life in many countries.",
-   "lessons": [
-    "rs_y10_spr2_22_05"
-   ]
-  },
-  "article of faith": {
-   "w": "article of faith",
-   "pos": "n",
-   "def": "a key belief that a religion holds to be true",
-   "ex": "Sunni Muslims have six articles of faith.",
-   "lessons": [
-    "rs_y10_sum1_23_01"
-   ]
-  },
-  "prophet": {
-   "w": "prophet",
-   "pos": "n",
-   "def": "a person believed to bring a message from God",
-   "ex": "Muslims believe Muhammad was the final prophet.",
-   "lessons": [
-    "rs_y10_sum1_23_01",
-    "rs_y10_sum2_24_02",
-    "rs_y8_aut1_07_04",
-    "rs_y10_sum1_23_06"
-   ]
-  },
-  "messenger": {
-   "w": "messenger",
-   "pos": "n",
-   "def": "a person who carries a message from someone else",
-   "ex": "Muslims believe God sent many messengers to humanity.",
-   "lessons": [
-    "rs_y10_sum1_23_01",
-    "rs_y10_sum1_23_04",
-    "rs_y8_aut1_07_04",
-    "short_history_genghis_khan_a2b1",
-    "rs_y10_sum2_24_06"
-   ]
-  },
-  "oneness": {
-   "w": "oneness",
-   "pos": "n",
-   "def": "the state of being one, not many",
-   "ex": "The oneness of God is central to Islam.",
-   "lessons": [
-    "rs_y10_sum1_23_01",
-    "rs_y7_aut2_02_03",
-    "rs_y10_sum1_23_06"
-   ]
-  },
-  "angel": {
-   "w": "angel",
-   "pos": "n",
-   "def": "a spiritual being believed to serve God",
-   "ex": "Muslims believe angels carry messages from God.",
-   "lessons": [
-    "rs_y10_sum1_23_01",
-    "rs_y10_sum1_23_04",
-    "rs_y7_sum1_05_04"
-   ]
-  },
-  "foundational": {
-   "w": "foundational",
-   "pos": "adj",
-   "def": "forming the base of something",
-   "ex": "These beliefs are foundational for all Muslims.",
-   "lessons": [
-    "rs_y10_sum1_23_01",
-    "rs_y7_spr1_03_06",
-    "bc_theoretical_framing_phd",
-    "bc_humour_in_presentations_c1",
-    "rs_y10_sum1_23_06"
-   ]
-  },
-  "tawhid": {
-   "w": "tawhid",
-   "pos": "n",
-   "def": "the Islamic belief in the oneness of God",
-   "ex": "Tawhid is the most important belief in Islam.",
-   "lessons": [
-    "rs_y10_sum1_23_02"
-   ]
-  },
-  "shirk": {
-   "w": "shirk",
-   "pos": "n",
-   "def": "the sin of treating anything as equal to God",
-   "ex": "Muslims consider shirk the gravest sin.",
-   "lessons": [
-    "rs_y10_sum1_23_02",
-    "rs_y7_aut2_02_03"
-   ]
-  },
-  "idolatry": {
-   "w": "idolatry",
-   "pos": "n",
-   "def": "worshipping statues or objects as gods",
-   "ex": "Islam strictly forbids any form of idolatry.",
-   "lessons": [
-    "rs_y10_sum1_23_02",
-    "rs_y7_aut2_02_03"
-   ]
-  },
-  "polytheism": {
-   "w": "polytheism",
-   "pos": "n",
-   "def": "the belief that there are many gods",
-   "ex": "Ancient Greek religion was a form of polytheism.",
-   "lessons": [
-    "rs_y10_sum1_23_02",
-    "rs_y7_aut2_02_01"
-   ]
-  },
-  "uniqueness": {
-   "w": "uniqueness",
-   "pos": "n",
-   "def": "being the only one of its kind",
-   "ex": "Surah 112 stresses the uniqueness of God.",
-   "lessons": [
-    "rs_y10_sum1_23_02",
-    "passion_for_danger_b2c1",
-    "rs_y11_sum1_29_03"
-   ]
-  },
-  "merciful": {
-   "w": "merciful",
-   "pos": "adj",
-   "def": "kind and willing to forgive",
-   "ex": "Muslims describe God as the most merciful.",
-   "lessons": [
-    "rs_y10_sum1_23_03",
-    "rs_y7_aut2_02_03",
-    "rs_y9_sum2_18_03"
-   ]
-  },
-  "immanence": {
-   "w": "immanence",
-   "pos": "n",
-   "def": "being close and present in the world",
-   "ex": "The Qur'an says God is closer than a jugular vein, showing immanence.",
-   "lessons": [
-    "rs_y10_sum1_23_03"
-   ]
-  },
-  "repentance": {
-   "w": "repentance",
-   "pos": "n",
-   "def": "feeling sorry for wrong and promising to change",
-   "ex": "Sincere repentance can lead to God's forgiveness.",
-   "lessons": [
-    "rs_y10_sum1_23_03",
-    "rs_y11_spr2_28_05",
-    "rs_y7_sum1_05_03",
-    "rs_y10_aut2_20_03",
-    "rs_y11_spr2_28_06"
-   ]
-  },
-  "boundless": {
-   "w": "boundless",
-   "pos": "adj",
-   "def": "without any limit at all",
-   "ex": "God's knowledge is described as boundless.",
-   "lessons": [
-    "rs_y10_sum1_23_03",
-    "wp_01_the_birth_of_wonder"
-   ]
-  },
-  "contradictory": {
-   "w": "contradictory",
-   "pos": "adj",
-   "def": "opposite and seeming unable to be true together",
-   "ex": "Justice and mercy can seem contradictory.",
-   "lessons": [
-    "rs_y10_sum1_23_03",
-    "wp_04_atoms_in_the_void",
-    "acad_b2_12_literature_reviews",
-    "essay_practice_opinion_3"
-   ]
-  },
   "deed": {
    "w": "deed",
    "pos": "n",
-   "def": "something that someone does, good or bad",
-   "ex": "Angels are said to record every deed.",
+   "def": "something good or bad that you do",
+   "ex": "Good deeds will be rewarded on the last day.",
    "lessons": [
-    "rs_y10_sum1_23_04",
     "rs_y10_sum2_24_01",
     "rs_y10_sum2_24_06"
-   ]
-  },
-  "archangel": {
-   "w": "archangel",
-   "pos": "n",
-   "def": "an angel of the highest rank",
-   "ex": "Jibril is one of the archangels.",
-   "lessons": [
-    "rs_y10_sum1_23_04",
-    "rs_y11_sum1_29_03"
-   ]
-  },
-  "prostrate": {
-   "w": "prostrate",
-   "pos": "v",
-   "def": "to lie face down as a sign of respect",
-   "ex": "In the story, the angels prostrated before Adam.",
-   "lessons": [
-    "rs_y10_sum1_23_04",
-    "rs_y7_spr2_04_02"
-   ]
-  },
-  "foreknowledge": {
-   "w": "foreknowledge",
-   "pos": "n",
-   "def": "knowing about something before it happens",
-   "ex": "God's foreknowledge does not force our choices.",
-   "lessons": [
-    "rs_y10_sum1_23_05",
-    "wp_24_the_consolation"
-   ]
-  },
-  "strive": {
-   "w": "strive",
-   "pos": "v",
-   "def": "to try very hard to achieve something",
-   "ex": "Muslims strive to do good every day.",
-   "lessons": [
-    "rs_y10_sum1_23_05",
-    "rs_y11_aut2_26_03"
-   ]
-  },
-  "akhirah": {
-   "w": "akhirah",
-   "pos": "n",
-   "def": "the Islamic belief in life after death",
-   "ex": "Akhirah gives meaning to daily choices.",
-   "lessons": [
-    "rs_y10_sum2_24_01"
    ]
   },
   "hereafter": {
@@ -115354,6 +116474,18 @@ window.WORDBANK={
     "c1_people_and_past_times_first_impressions",
     "skills_a2_trade_fair_your_product",
     "b2_72_role_of_media"
+   ]
+  },
+  "guidance": {
+   "w": "guidance",
+   "pos": "n",
+   "def": "help and advice about how to live",
+   "ex": "Prophets bring guidance from God to people.",
+   "lessons": [
+    "rs_y10_sum2_24_02",
+    "rs_y7_spr1_03_01",
+    "c2_pro_18_mentoring_language",
+    "acad_b1_08_writing_emails_teachers"
    ]
   },
   "uncorrupted": {
@@ -115465,6 +116597,17 @@ window.WORDBANK={
     "rs_y10_sum2_24_04"
    ]
   },
+  "martyrdom": {
+   "w": "martyrdom",
+   "pos": "n",
+   "def": "death because of your beliefs",
+   "ex": "Muharram remembers the martyrdom of Husayn.",
+   "lessons": [
+    "rs_y10_sum2_24_04",
+    "rs_y11_aut2_26_05",
+    "wp_44_the_leap"
+   ]
+  },
   "consultation": {
    "w": "consultation",
    "pos": "n",
@@ -115558,13 +116701,15 @@ window.WORDBANK={
     "rs_y11_aut1_25_05"
    ]
   },
-  "shahadah": {
-   "w": "shahadah",
+  "fasting": {
+   "w": "fasting",
    "pos": "n",
-   "def": "the Muslim declaration that there is one God",
-   "ex": "The Shahadah is the first pillar of Islam.",
+   "def": "not eating or drinking for a period of time",
+   "ex": "Fasting during Ramadan lasts from dawn to sunset.",
    "lessons": [
-    "rs_y11_aut1_25_02"
+    "rs_y11_aut1_25_01",
+    "rs_y11_aut1_25_04",
+    "rs_y11_aut1_25_06"
    ]
   },
   "intention": {
@@ -115597,6 +116742,18 @@ window.WORDBANK={
     "rs_y8_spr1_09_03"
    ]
   },
+  "recite": {
+   "w": "recite",
+   "pos": "v",
+   "def": "to say aloud from memory",
+   "ex": "Muslims recite these words many times each day.",
+   "lessons": [
+    "rs_y11_aut1_25_02",
+    "rs_y7_aut2_02_03",
+    "lesson-10-number-review",
+    "lesson-22-dates-historical"
+   ]
+  },
   "salah": {
    "w": "salah",
    "pos": "n",
@@ -115615,17 +116772,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y11_aut1_25_03",
     "rs_y7_spr2_04_02"
-   ]
-  },
-  "sermon": {
-   "w": "sermon",
-   "pos": "n",
-   "def": "a religious talk given to a group",
-   "ex": "The imam gave a short sermon.",
-   "lessons": [
-    "rs_y11_aut1_25_03",
-    "rs_y7_spr2_04_03",
-    "memory_arts_p1_08"
    ]
   },
   "wudu": {
@@ -115790,21 +116936,20 @@ window.WORDBANK={
     "rs_y11_aut2_26_02"
    ]
   },
-  "supplication": {
-   "w": "supplication",
-   "pos": "n",
-   "def": "a humble prayer asking God for something",
-   "ex": "The day at Arafat is spent in supplication.",
-   "lessons": [
-    "rs_y11_aut2_26_02",
-    "rs_y7_spr2_04_01"
-   ]
-  },
   "jihad": {
    "w": "jihad",
    "pos": "n",
    "def": "struggle or effort, especially to live as God wants",
    "ex": "Greater jihad is the inner struggle to be a good Muslim.",
+   "lessons": [
+    "rs_y11_aut2_26_03"
+   ]
+  },
+  "strive": {
+   "w": "strive",
+   "pos": "v",
+   "def": "to try very hard to achieve something",
+   "ex": "Muslims strive to resist temptation every day.",
    "lessons": [
     "rs_y11_aut2_26_03"
    ]
@@ -116546,6 +117691,15 @@ window.WORDBANK={
     "rs_y7_aut1_01_06"
    ]
   },
+  "polytheism": {
+   "w": "polytheism",
+   "pos": "n",
+   "def": "the belief that there are many gods",
+   "ex": "Hinduism is sometimes described as polytheism.",
+   "lessons": [
+    "rs_y7_aut2_02_01"
+   ]
+  },
   "pantheism": {
    "w": "pantheism",
    "pos": "n",
@@ -116553,16 +117707,6 @@ window.WORDBANK={
    "ex": "Pantheism says God and the universe are the same.",
    "lessons": [
     "rs_y7_aut2_02_01"
-   ]
-  },
-  "immanent": {
-   "w": "immanent",
-   "pos": "adj",
-   "def": "present and active within the world",
-   "ex": "An immanent God is close to people.",
-   "lessons": [
-    "rs_y7_aut2_02_01",
-    "rs_y9_aut1_13_01"
    ]
   },
   "unknowable": {
@@ -116592,6 +117736,24 @@ window.WORDBANK={
    "ex": "The Holy Spirit is shown as a dove.",
    "lessons": [
     "rs_y7_aut2_02_02"
+   ]
+  },
+  "oneness": {
+   "w": "oneness",
+   "pos": "n",
+   "def": "the state of being a single, united whole",
+   "ex": "Muslims believe strongly in the oneness of God.",
+   "lessons": [
+    "rs_y7_aut2_02_03"
+   ]
+  },
+  "idolatry": {
+   "w": "idolatry",
+   "pos": "n",
+   "def": "worshipping statues or objects as if they were gods",
+   "ex": "Many religions teach that idolatry is a serious wrong.",
+   "lessons": [
+    "rs_y7_aut2_02_03"
    ]
   },
   "beads": {
@@ -116667,18 +117829,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_aut2_02_04",
     "horror_history_c1_part2"
-   ]
-  },
-  "eternal": {
-   "w": "eternal",
-   "pos": "adj",
-   "def": "lasting forever, without beginning or end",
-   "ex": "Hindus believe Brahman is eternal and unchanging.",
-   "lessons": [
-    "rs_y7_aut2_02_04",
-    "rs_y10_aut2_20_03",
-    "epicurean_26_baptizing_atoms",
-    "rs_y11_sum1_29_01"
    ]
   },
   "indescribable": {
@@ -116808,16 +117958,6 @@ window.WORDBANK={
     "rs_y7_spr1_03_02"
    ]
   },
-  "passage": {
-   "w": "passage",
-   "pos": "n",
-   "def": "a short section of a book",
-   "ex": "The priest read a passage from the Bible.",
-   "lessons": [
-    "rs_y7_spr1_03_02",
-    "ielts_reading_lesson_1_test_overview"
-   ]
-  },
   "theology": {
    "w": "theology",
    "pos": "n",
@@ -116837,6 +117977,15 @@ window.WORDBANK={
     "rs_y7_sum2_06_06"
    ]
   },
+  "hymn": {
+   "w": "hymn",
+   "pos": "n",
+   "def": "a religious song of praise",
+   "ex": "The congregation stood up to sing a hymn.",
+   "lessons": [
+    "rs_y7_spr1_03_02"
+   ]
+  },
   "symbolically": {
    "w": "symbolically",
    "pos": "adv",
@@ -116845,15 +117994,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_spr1_03_02",
     "rs_y9_sum1_17_03"
-   ]
-  },
-  "surah": {
-   "w": "surah",
-   "pos": "n",
-   "def": "a chapter of the Qur'an",
-   "ex": "The first surah is often recited in prayer.",
-   "lessons": [
-    "rs_y7_spr1_03_03"
    ]
   },
   "preserved": {
@@ -117006,6 +118146,17 @@ window.WORDBANK={
     "rs_y7_spr1_03_06"
    ]
   },
+  "foundational": {
+   "w": "foundational",
+   "pos": "adj",
+   "def": "forming the base of something",
+   "ex": "The holy book is foundational to the faith.",
+   "lessons": [
+    "rs_y7_spr1_03_06",
+    "bc_theoretical_framing_phd",
+    "bc_humour_in_presentations_c1"
+   ]
+  },
   "unchangeable": {
    "w": "unchangeable",
    "pos": "adj",
@@ -117016,22 +118167,14 @@ window.WORDBANK={
     "wp_34_god_or_nature"
    ]
   },
-  "adoration": {
-   "w": "adoration",
+  "wrongdoing": {
+   "w": "wrongdoing",
    "pos": "n",
-   "def": "deep love and respect, often for God",
-   "ex": "Prayers of adoration praise the greatness of God.",
+   "def": "bad, unfair or illegal behaviour",
+   "ex": "They asked forgiveness for their wrongdoing.",
    "lessons": [
-    "rs_y7_spr2_04_01"
-   ]
-  },
-  "intercession": {
-   "w": "intercession",
-   "pos": "n",
-   "def": "praying to God on behalf of other people",
-   "ex": "Intercession means praying for people in need.",
-   "lessons": [
-    "rs_y7_spr2_04_01"
+    "rs_y7_spr2_04_01",
+    "rs_y11_sum2_30_04"
    ]
   },
   "comforting": {
@@ -117045,6 +118188,15 @@ window.WORDBANK={
     "ml_14_bad_news"
    ]
   },
+  "prostrate": {
+   "w": "prostrate",
+   "pos": "v",
+   "def": "to lie face down as a sign of worship",
+   "ex": "Muslims prostrate with their forehead on the ground.",
+   "lessons": [
+    "rs_y7_spr2_04_02"
+   ]
+  },
   "cleanliness": {
    "w": "cleanliness",
    "pos": "n",
@@ -117053,15 +118205,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_spr2_04_02",
     "b2_78_bad_restaurant"
-   ]
-  },
-  "liturgy": {
-   "w": "liturgy",
-   "pos": "n",
-   "def": "a fixed set of words and actions used in worship",
-   "ex": "The liturgy is the same each Sunday.",
-   "lessons": [
-    "rs_y7_spr2_04_03"
    ]
   },
   "vestments": {
@@ -117235,8 +118378,7 @@ window.WORDBANK={
    "ex": "Many read the creation story as metaphorical.",
    "lessons": [
     "rs_y7_sum1_05_01",
-    "rs_y9_aut2_14_02",
-    "rs_y10_aut2_20_06"
+    "rs_y9_aut2_14_02"
    ]
   },
   "physicist": {
@@ -117247,6 +118389,17 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_sum1_05_01",
     "behind_the_screen_interstellar_a2b1"
+   ]
+  },
+  "rebirth": {
+   "w": "rebirth",
+   "pos": "n",
+   "def": "being born again into a new life",
+   "ex": "Buddhists believe in rebirth after death.",
+   "lessons": [
+    "rs_y7_sum1_05_02",
+    "wp_31_the_renaissance_mind",
+    "rs_y9_sum1_17_06"
    ]
   },
   "karma": {
@@ -117296,17 +118449,6 @@ window.WORDBANK={
     "rs_y7_sum1_05_02"
    ]
   },
-  "purgatory": {
-   "w": "purgatory",
-   "pos": "n",
-   "def": "a place where Catholics believe souls are cleansed before heaven",
-   "ex": "Catholics pray for the souls in purgatory.",
-   "lessons": [
-    "rs_y7_sum1_05_03",
-    "rs_y10_aut2_20_03",
-    "rs_y9_sum1_17_02"
-   ]
-  },
   "universalist": {
    "w": "universalist",
    "pos": "n",
@@ -117314,6 +118456,15 @@ window.WORDBANK={
    "ex": "A universalist believes all people reach heaven.",
    "lessons": [
     "rs_y7_sum1_05_03"
+   ]
+  },
+  "angel": {
+   "w": "angel",
+   "pos": "n",
+   "def": "a spiritual being who serves God",
+   "ex": "Muslims believe angels record every deed.",
+   "lessons": [
+    "rs_y7_sum1_05_04"
    ]
   },
   "answerable": {
@@ -117422,15 +118573,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_sum2_06_02",
     "b2_09_happiness"
-   ]
-  },
-  "agape": {
-   "w": "agape",
-   "pos": "n",
-   "def": "selfless love for all people",
-   "ex": "Agape is the highest form of Christian love.",
-   "lessons": [
-    "rs_y7_sum2_06_03"
    ]
   },
   "nonviolence": {
@@ -117851,15 +118993,6 @@ window.WORDBANK={
    "lessons": [
     "bc_organising_client_events_c1",
     "skills_b2c1_compliance_manager_role"
-   ]
-  },
-  "trade fair": {
-   "w": "trade fair",
-   "pos": "phr",
-   "def": "a large event where companies show and sell their products",
-   "ex": "We met three new suppliers at the trade fair in Milan.",
-   "lessons": [
-    "bc_organising_client_events_c1"
    ]
   },
   "thorough": {
@@ -118372,6 +119505,20 @@ window.WORDBANK={
    "ex": "I flipped through the magazine while waiting at the dentist.",
    "lessons": [
     "bc_reading_habits_c1"
+   ]
+  },
+  "skim": {
+   "w": "skim",
+   "pos": "v",
+   "def": "to read quickly to get the main ideas",
+   "ex": "I usually skim the news headlines before breakfast.",
+   "lessons": [
+    "bc_reading_habits_c1",
+    "talk_books_and_screens_b2c1",
+    "c1_pro_09_business_writing",
+    "ielts_reading_lesson_2_reading_skills",
+    "lesson-27-books-articles",
+    "acad_b1_03_reading_textbooks"
    ]
   },
   "read up on": {
@@ -119065,16 +120212,6 @@ window.WORDBANK={
     "bc_the_lottery_grants_b2c1"
    ]
   },
-  "departure": {
-   "w": "departure",
-   "pos": "n",
-   "def": "a change from what is usual or expected",
-   "ex": "This chapter marks a departure from earlier economic models.",
-   "lessons": [
-    "bc_theoretical_framing_phd",
-    "c2_pro_30_legacy_leadership"
-   ]
-  },
   "getaway": {
    "w": "getaway",
    "pos": "n",
@@ -119664,18 +120801,6 @@ window.WORDBANK={
     "qf_collocation_sensible_sensitive"
    ]
   },
-  "discrimination": {
-   "w": "discrimination",
-   "pos": "n",
-   "def": "treating someone unfairly because of who they are",
-   "ex": "The new law protects workers from discrimination at work.",
-   "lessons": [
-    "behind_the_screen_gattaca_a2b1",
-    "b1_21_cause_and_effect",
-    "rs_y9_spr1_15_04",
-    "cpe_read_c1_12_colour_perception"
-   ]
-  },
   "embryo": {
    "w": "embryo",
    "pos": "n",
@@ -119788,16 +120913,6 @@ window.WORDBANK={
     "behind_the_screen_invictus_a2b1",
     "short_history_mutiny_on_the_bounty_a2b1",
     "short_history_the_mary_celeste_a2b1"
-   ]
-  },
-  "score": {
-   "w": "score",
-   "pos": "n",
-   "def": "the number of points each team has in a game",
-   "ex": "The score was two each at half time.",
-   "lessons": [
-    "behind_the_screen_invictus_a2b1",
-    "rp_22_talking_about_sport_a2b1"
    ]
   },
   "final": {
@@ -121883,22 +122998,6 @@ window.WORDBANK={
     "ielts_spelling_under_the_weather"
    ]
   },
-  "describe": {
-   "w": "describe",
-   "pos": "v",
-   "def": "to say what something or someone is like",
-   "ex": "Can you describe the bag for me?",
-   "lessons": [
-    "rp_16_reporting_something_lost_a2b1",
-    "ct_b1_29_reformulation",
-    "explore_a2_harry_potter",
-    "skills_a2_trade_fair_your_product",
-    "a1p_10_review_unit1",
-    "lesson_22_defining_relative_clauses",
-    "qf_falsefriend_russian_sympathetic",
-    "sp_a2_17_simple_narratives"
-   ]
-  },
   "jumper": {
    "w": "jumper",
    "pos": "n",
@@ -122129,15 +123228,6 @@ window.WORDBANK={
     "memory_arts_part1"
    ]
   },
-  "reserve": {
-   "w": "reserve",
-   "pos": "v",
-   "def": "to ask for something to be kept for you",
-   "ex": "I reserved the new novel, and it arrived today.",
-   "lessons": [
-    "rp_20_at_the_library"
-   ]
-  },
   "defuse": {
    "w": "defuse",
    "pos": "v",
@@ -122241,15 +123331,6 @@ window.WORDBANK={
    "lessons": [
     "rp_22_talking_about_sport_a2b1",
     "grammar_a1_11_comparatives_superlatives"
-   ]
-  },
-  "sold out": {
-   "w": "sold out",
-   "pos": "adj",
-   "def": "with no more tickets left to buy",
-   "ex": "The concert was sold out in an hour.",
-   "lessons": [
-    "rp_23_buying_tickets_for_a_show"
    ]
   },
   "latecomer": {
@@ -123359,83 +124440,6 @@ window.WORDBANK={
    "ex": "My ticket only covers zones one and two.",
    "lessons": [
     "rp_40_the_ticket_inspector"
-   ]
-  },
-  "crucifixion": {
-   "w": "crucifixion",
-   "pos": "n",
-   "def": "killing someone by fixing them to a cross",
-   "ex": "The crucifixion of Jesus is remembered on Good Friday.",
-   "lessons": [
-    "rs_y10_aut2_20_01",
-    "rs_y8_aut1_07_03",
-    "rs_y10_aut2_20_06"
-   ]
-  },
-  "blasphemy": {
-   "w": "blasphemy",
-   "pos": "n",
-   "def": "words or actions that insult God",
-   "ex": "He was accused of blasphemy by the leaders.",
-   "lessons": [
-    "rs_y10_aut2_20_01"
-   ]
-  },
-  "ascension": {
-   "w": "ascension",
-   "pos": "n",
-   "def": "rising up into heaven, in Christian belief",
-   "ex": "Christians believe the Ascension happened forty days after Easter.",
-   "lessons": [
-    "rs_y10_aut2_20_02",
-    "rs_y11_sum1_29_01"
-   ]
-  },
-  "disciple": {
-   "w": "disciple",
-   "pos": "n",
-   "def": "a close follower of a religious leader",
-   "ex": "The disciples found the tomb empty.",
-   "lessons": [
-    "rs_y10_aut2_20_02",
-    "rs_y8_aut1_07_03"
-   ]
-  },
-  "spiritual": {
-   "w": "spiritual",
-   "pos": "adj",
-   "def": "connected to the soul, not the physical body",
-   "ex": "Some see the event as a spiritual experience.",
-   "lessons": [
-    "rs_y10_aut2_20_02"
-   ]
-  },
-  "miraculous": {
-   "w": "miraculous",
-   "pos": "adj",
-   "def": "amazing and impossible to explain naturally",
-   "ex": "Believers say the recovery was miraculous.",
-   "lessons": [
-    "rs_y10_aut2_20_02"
-   ]
-  },
-  "separation": {
-   "w": "separation",
-   "pos": "n",
-   "def": "being apart from someone or something",
-   "ex": "Some describe hell as separation from God.",
-   "lessons": [
-    "rs_y10_aut2_20_03"
-   ]
-  },
-  "universalism": {
-   "w": "universalism",
-   "pos": "n",
-   "def": "the belief that everyone will be saved in the end",
-   "ex": "Universalism is not accepted by all Christians.",
-   "lessons": [
-    "rs_y10_aut2_20_03",
-    "rs_y9_sum1_17_02"
    ]
   },
   "feature": {
@@ -124848,17 +125852,6 @@ window.WORDBANK={
     "su_a2_65_presentation_structure"
    ]
   },
-  "arrange": {
-   "w": "arrange",
-   "pos": "v",
-   "def": "to put things in a particular order",
-   "ex": "Arrange your ideas from most to least important.",
-   "lessons": [
-    "su_a2_65_presentation_structure",
-    "su_a2_10_planning_the_future",
-    "skills_b1_weekends_holidays_and_plans"
-   ]
-  },
   "smoothly": {
    "w": "smoothly",
    "pos": "adv",
@@ -125157,16 +126150,6 @@ window.WORDBANK={
     "su_a2_72_mobile_phones"
    ]
   },
-  "device": {
-   "w": "device",
-   "pos": "n",
-   "def": "a piece of equipment made for a special purpose",
-   "ex": "Please turn off all devices during the film.",
-   "lessons": [
-    "su_a2_72_mobile_phones",
-    "b2_08_great_achievements"
-   ]
-  },
   "staff": {
    "w": "staff",
    "pos": "n",
@@ -125430,16 +126413,6 @@ window.WORDBANK={
     "su_a2_80_surprising_stories"
    ]
   },
-  "unfortunately": {
-   "w": "unfortunately",
-   "pos": "adv",
-   "def": "used when saying something sad or disappointing",
-   "ex": "Unfortunately, the museum was closed on Monday.",
-   "lessons": [
-    "su_a2_80_surprising_stories",
-    "ielts_spelling_a_place_of_her_own"
-   ]
-  },
   "carefully": {
    "w": "carefully",
    "pos": "adv",
@@ -125591,18 +126564,6 @@ window.WORDBANK={
    "ex": "Always try local food when you travel.",
    "lessons": [
     "su_a2_83_talk_about_travel"
-   ]
-  },
-  "reservation": {
-   "w": "reservation",
-   "pos": "n",
-   "def": "an arrangement to keep a room or table for you",
-   "ex": "I have a reservation for two nights.",
-   "lessons": [
-    "su_a2_83_talk_about_travel",
-    "rp_04_checking_into_a_hotel",
-    "sf_a1_08_the_hotel",
-    "sp_b1_39_degrees_certainty"
    ]
   },
   "attraction": {
@@ -126905,16 +127866,6 @@ window.WORDBANK={
     "grammar_b1_18_complex_structure_word_formation"
    ]
   },
-  "efficient": {
-   "w": "efficient",
-   "pos": "adj",
-   "def": "working well without wasting time, money or energy",
-   "ex": "The new heating system is much more efficient.",
-   "lessons": [
-    "b1_04_technology_friend_or_foe",
-    "bc_cycling_c1"
-   ]
-  },
   "advance": {
    "w": "advance",
    "pos": "v",
@@ -127450,21 +128401,6 @@ window.WORDBANK={
    "ex": "A good listener does not interrupt or change the subject.",
    "lessons": [
     "b1_28_study_advice"
-   ]
-  },
-  "suggestion": {
-   "w": "suggestion",
-   "pos": "n",
-   "def": "an idea about what someone could do",
-   "ex": "Do you have any suggestions for a birthday present?",
-   "lessons": [
-    "b1_28_study_advice",
-    "giving_opinions_suggestions",
-    "problems_and_solutions",
-    "b2_86_email_problems",
-    "a1p_29_making_suggestions",
-    "a1_making_suggestions_interactive",
-    "grammar_b1_05_possibility_hypothetical"
    ]
   },
   "modal": {
@@ -128801,15 +129737,6 @@ window.WORDBANK={
     "su_a2_85_getting_around_city"
    ]
   },
-  "directions": {
-   "w": "directions",
-   "pos": "n",
-   "def": "instructions that tell you how to get to a place",
-   "ex": "Could you give me directions to the museum?",
-   "lessons": [
-    "su_a2_03_getting_around_town"
-   ]
-  },
   "landscape": {
    "w": "landscape",
    "pos": "n",
@@ -129019,17 +129946,6 @@ window.WORDBANK={
    "ex": "I like to plan ahead for long trips.",
    "lessons": [
     "su_a2_10_planning_the_future"
-   ]
-  },
-  "schedule": {
-   "w": "schedule",
-   "pos": "n",
-   "def": "a plan that shows when things will happen",
-   "ex": "My schedule is very busy this week.",
-   "lessons": [
-    "su_a2_10_planning_the_future",
-    "b1_39_joining_a_club",
-    "lesson_08_future_arrangements"
    ]
   },
   "save time": {
@@ -130026,6 +130942,20 @@ window.WORDBANK={
     "sp_prep_b1_28"
    ]
   },
+  "celebration": {
+   "w": "celebration",
+   "pos": "n",
+   "def": "a special event or party for an important occasion",
+   "ex": "There was a big celebration when my brother graduated.",
+   "lessons": [
+    "su_a2_39_my_celebrations",
+    "family_celebrations_interactive",
+    "skills_b1_weekends_holidays_and_plans",
+    "sp_a2_02_describing_photos",
+    "b1_37_cultural_events",
+    "ote_speaking_standard"
+   ]
+  },
   "owe": {
    "w": "owe",
    "pos": "v",
@@ -130137,25 +131067,6 @@ window.WORDBANK={
     "su_a2_44_working_smarter",
     "sp_a2_03_simple_opinions",
     "talk_sleep_b2c1"
-   ]
-  },
-  "productive": {
-   "w": "productive",
-   "pos": "adj",
-   "def": "getting a lot of useful work done",
-   "ex": "I feel more productive in the morning.",
-   "lessons": [
-    "su_a2_44_working_smarter",
-    "c1_pro_15_time_management",
-    "closing_meetings_following_up",
-    "daily_routines_a2",
-    "b2_50_leading_meetings",
-    "cambridge_cae_lesson5_reading_strategies",
-    "lesson_38_work_career",
-    "sp_a2_03_simple_opinions",
-    "talk_working_from_home_a2b1",
-    "grammar_b1_comparative_language",
-    "talk_four_day_week_a2b1"
    ]
   },
   "presentation": {
@@ -131103,16 +132014,6 @@ window.WORDBANK={
     "talk_cooking_at_home_b2c1"
    ]
   },
-  "registration": {
-   "w": "registration",
-   "pos": "n",
-   "def": "the process of officially signing up for something",
-   "ex": "Registration for the course closes on the first of the month.",
-   "lessons": [
-    "b1_39_joining_a_club",
-    "lf_55_the_car_park_scrape"
-   ]
-  },
   "nutritionist": {
    "w": "nutritionist",
    "pos": "n",
@@ -131325,18 +132226,6 @@ window.WORDBANK={
    "lessons": [
     "b1_53_uk_citizenship",
     "bc_citizenship_test_c1"
-   ]
-  },
-  "requirement": {
-   "w": "requirement",
-   "pos": "n",
-   "def": "something that you must have or do",
-   "ex": "A valid passport is a requirement for this job.",
-   "lessons": [
-    "b1_53_uk_citizenship",
-    "lesson_35_subjunctive_formal",
-    "IELTS-Reading-Practice-Test-3",
-    "ielts_lesson_15_common_mistakes"
    ]
   },
   "pass mark": {
@@ -132912,6 +133801,17 @@ window.WORDBANK={
     "rs_y9_sum2_18_06"
    ]
   },
+  "messenger": {
+   "w": "messenger",
+   "pos": "n",
+   "def": "a person who carries a message to others",
+   "ex": "Muslims believe the final messenger brought the Qur'an.",
+   "lessons": [
+    "rs_y8_aut1_07_04",
+    "short_history_genghis_khan_a2b1",
+    "rs_y10_sum2_24_06"
+   ]
+  },
   "supersede": {
    "w": "supersede",
    "pos": "v",
@@ -133079,15 +133979,6 @@ window.WORDBANK={
     "rs_y8_aut2_08_03"
    ]
   },
-  "sabr": {
-   "w": "sabr",
-   "pos": "n",
-   "def": "patience and steady faith during difficult times",
-   "ex": "Muslims are taught to show sabr when life is hard.",
-   "lessons": [
-    "rs_y8_aut2_08_04"
-   ]
-  },
   "befall": {
    "w": "befall",
    "pos": "v",
@@ -133243,16 +134134,15 @@ window.WORDBANK={
     "rs_y8_spr1_09_03"
    ]
   },
-  "confirmation": {
-   "w": "confirmation",
+  "immersion": {
+   "w": "immersion",
    "pos": "n",
-   "def": "a ceremony where a young Christian affirms their faith",
-   "ex": "She chose to be confirmed at fourteen.",
+   "def": "putting someone completely under water",
+   "ex": "Some churches baptise by full immersion.",
    "lessons": [
     "rs_y8_spr1_09_04",
-    "lf_39_the_subscription_trap",
-    "rs_y8_spr1_09_06",
-    "b1_27_semi_formal_letters"
+    "talk_ai_and_language_learning_b2c1",
+    "bc_academic_reading_phd_c1"
    ]
   },
   "sprinkle": {
@@ -133260,6 +134150,15 @@ window.WORDBANK={
    "pos": "v",
    "def": "to scatter small drops of liquid over something",
    "ex": "The priest sprinkled water on the baby's head.",
+   "lessons": [
+    "rs_y8_spr1_09_04"
+   ]
+  },
+  "cleanse": {
+   "w": "cleanse",
+   "pos": "v",
+   "def": "to wash away dirt and make pure",
+   "ex": "Christians believe the water can cleanse from sin.",
    "lessons": [
     "rs_y8_spr1_09_04"
    ]
@@ -133410,6 +134309,15 @@ window.WORDBANK={
    "pos": "n",
    "def": "a person who refuses to fight for moral reasons",
    "ex": "Many conscientious objectors worked as medics instead.",
+   "lessons": [
+    "rs_y8_spr2_10_02"
+   ]
+  },
+  "disobedience": {
+   "w": "disobedience",
+   "pos": "n",
+   "def": "refusing to obey rules or orders",
+   "ex": "Peaceful disobedience can change unjust laws.",
    "lessons": [
     "rs_y8_spr2_10_02"
    ]
@@ -133786,24 +134694,6 @@ window.WORDBANK={
    "ex": "The Ka'aba is a large cube-shaped building in Makkah.",
    "lessons": [
     "rs_y8_sum2_12_02"
-   ]
-  },
-  "grotto": {
-   "w": "grotto",
-   "pos": "n",
-   "def": "a small cave, often used as a holy place",
-   "ex": "Pilgrims light candles near the grotto at Lourdes.",
-   "lessons": [
-    "rs_y8_sum2_12_03"
-   ]
-  },
-  "ecumenical": {
-   "w": "ecumenical",
-   "pos": "adj",
-   "def": "bringing together different Christian churches",
-   "ex": "The island community is ecumenical and welcomes all Christians.",
-   "lessons": [
-    "rs_y8_sum2_12_03"
    ]
   },
   "contemplation": {
@@ -134629,16 +135519,6 @@ window.WORDBANK={
     "su_a2_87_at_the_doctor"
    ]
   },
-  "chop": {
-   "w": "chop",
-   "pos": "v",
-   "def": "to cut food into small pieces with a knife",
-   "ex": "Chop the onions and garlic very finely.",
-   "lessons": [
-    "su_a2_88_cooking_at_home",
-    "food_cooking_a2b1"
-   ]
-  },
   "stir": {
    "w": "stir",
    "pos": "v",
@@ -134725,19 +135605,6 @@ window.WORDBANK={
    "ex": "Go to the checkout to pay for your shoes.",
    "lessons": [
     "su_a2_91_online_shopping"
-   ]
-  },
-  "exchange": {
-   "w": "exchange",
-   "pos": "v",
-   "def": "to give something back and get a different one",
-   "ex": "Can I exchange this shirt for a bigger size?",
-   "lessons": [
-    "su_a2_91_online_shopping",
-    "skills_a2_trade_fair_contacts",
-    "b2_32_living_without_money",
-    "b2c1_the_art_of_questioning",
-    "behind_the_screen_bridge_of_spies_a2b1"
    ]
   },
   "electronics": {
@@ -135028,6 +135895,15 @@ window.WORDBANK={
     "talk_gift_giving_a2b1"
    ]
   },
+  "commercialisation": {
+   "w": "commercialisation",
+   "pos": "n",
+   "def": "making something mainly about earning money",
+   "ex": "Many complain about the commercialisation of holidays.",
+   "lessons": [
+    "talk_gift_giving_b2c1"
+   ]
+  },
   "independent learning": {
    "w": "independent learning",
    "pos": "n",
@@ -135192,6 +136068,16 @@ window.WORDBANK={
    "lessons": [
     "talk_quiet_and_noise_b2c1",
     "cpe_read_c2_12_boredom"
+   ]
+  },
+  "intrusive": {
+   "w": "intrusive",
+   "pos": "adj",
+   "def": "annoying because it disturbs you or your privacy",
+   "ex": "The neighbours' music was loud and intrusive.",
+   "lessons": [
+    "talk_quiet_and_noise_b2c1",
+    "pron_c1_03_consonant_signatures"
    ]
   },
   "sound pollution": {
@@ -137198,15 +138084,6 @@ window.WORDBANK={
     "dating_apps_c1_vocabulary"
    ]
   },
-  "mass": {
-   "w": "mass",
-   "pos": "n",
-   "def": "the amount of matter something contains",
-   "ex": "The mass of the moon is much less than the earth's.",
-   "lessons": [
-    "deep_space_01_stars"
-   ]
-  },
   "lifetime": {
    "w": "lifetime",
    "pos": "n",
@@ -138863,6 +139740,17 @@ window.WORDBANK={
     "qf_writing_comma_splices",
     "sp_c1_73_native_expression",
     "acad_b2_01_academic_reading"
+   ]
+  },
+  "dialogue": {
+   "w": "dialogue",
+   "pos": "n",
+   "def": "the words that characters say to each other",
+   "ex": "The dialogue in this comic is very funny.",
+   "lessons": [
+    "lego_quest",
+    "a1p_34_questions",
+    "rs_y9_aut2_14_06"
    ]
   },
   "mutter": {
@@ -140727,18 +141615,6 @@ window.WORDBANK={
     "ml_34_the_bad_recommendation"
    ]
   },
-  "invoice": {
-   "w": "invoice",
-   "pos": "n",
-   "def": "a document listing goods or work and the money owed",
-   "ex": "The plumber sent an invoice the day after the job.",
-   "lessons": [
-    "ml_34_the_bad_recommendation",
-    "wk_12_the_changing_brief",
-    "gr_b1_speed_definitions",
-    "grammar_c1_02_advanced_aspect"
-   ]
-  },
   "worktops": {
    "w": "worktops",
    "pos": "n",
@@ -141641,6 +142517,16 @@ window.WORDBANK={
    "ex": "My brother is a computer geek who builds his own machines.",
    "lessons": [
     "passion_for_danger_b2c1"
+   ]
+  },
+  "uniqueness": {
+   "w": "uniqueness",
+   "pos": "n",
+   "def": "the quality of being unlike anything or anyone else",
+   "ex": "The uniqueness of the design won the competition.",
+   "lessons": [
+    "passion_for_danger_b2c1",
+    "rs_y11_sum1_29_03"
    ]
   },
   "warned": {
@@ -143138,17 +144024,6 @@ window.WORDBANK={
     "rp_05_at_the_airport"
    ]
   },
-  "voucher": {
-   "w": "voucher",
-   "pos": "n",
-   "def": "a paper that can be used instead of money",
-   "ex": "The airline gave us a voucher for a free meal.",
-   "lessons": [
-    "rp_05_at_the_airport",
-    "wk_29_the_front_desk",
-    "ml_08_the_delivery_gone_wrong"
-   ]
-  },
   "these things happen": {
    "w": "these things happen",
    "pos": "phr",
@@ -143275,20 +144150,6 @@ window.WORDBANK={
     "rp_08_buying_clothes"
    ]
   },
-  "receipt": {
-   "w": "receipt",
-   "pos": "n",
-   "def": "a paper showing what you paid for",
-   "ex": "Keep the receipt in case you want to return it.",
-   "lessons": [
-    "rp_08_buying_clothes",
-    "sf_a1_07_welcome_to_london",
-    "rp_09_making_a_complaint_a2b1",
-    "ielts_spelling_finding_her_feet",
-    "grammar_b2_03_modal_deduction",
-    "talk_cash_or_card_a2b1"
-   ]
-  },
   "tags": {
    "w": "tags",
    "pos": "n",
@@ -143379,6 +144240,15 @@ window.WORDBANK={
    "ex": "What is the cheapest way to get to the coast?",
    "lessons": [
     "rp_10_at_the_train_station"
+   ]
+  },
+  "cancelled": {
+   "w": "cancelled",
+   "pos": "adj",
+   "def": "stopped and will not happen",
+   "ex": "The concert was cancelled because of the storm.",
+   "lessons": [
+    "rp_10_at_the_train_station_a2b1"
    ]
   },
   "on time": {
@@ -143544,6 +144414,15 @@ window.WORDBANK={
    "pos": "n",
    "def": "being sent to hell forever as punishment",
    "ex": "Some preachers warned of eternal damnation.",
+   "lessons": [
+    "rs_y9_sum1_17_02"
+   ]
+  },
+  "universalism": {
+   "w": "universalism",
+   "pos": "n",
+   "def": "the belief that all people will finally be saved",
+   "ex": "Universalism teaches that God's love reaches everyone in the end.",
    "lessons": [
     "rs_y9_sum1_17_02"
    ]
@@ -143771,15 +144650,6 @@ window.WORDBANK={
     "sb_01_the_first_enquiry_a2b1",
     "skills_b1b2_being_a_landlord",
     "grammar_b1_10_relative_clauses_extended"
-   ]
-  },
-  "include": {
-   "w": "include",
-   "pos": "v",
-   "def": "to have something as a part of the whole",
-   "ex": "The price includes the kitchen and the bathrooms.",
-   "lessons": [
-    "sb_02_giving_a_quote_a2b1"
    ]
   },
   "extra": {
@@ -144027,6 +144897,17 @@ window.WORDBANK={
     "sf_a1_05_the_weekend"
    ]
   },
+  "delayed": {
+   "w": "delayed",
+   "pos": "adj",
+   "def": "late and not at the planned time",
+   "ex": "The flight to London is delayed by one hour.",
+   "lessons": [
+    "sf_a1_06_the_airport",
+    "qf_vocab_possibility_opportunity",
+    "grammar_a2_06_reported_speech_tags"
+   ]
+  },
   "shower": {
    "w": "shower",
    "pos": "n",
@@ -144110,16 +144991,6 @@ window.WORDBANK={
    "ex": "I will send you the photos tomorrow.",
    "lessons": [
     "sf_a1_14_the_phone_call"
-   ]
-  },
-  "channel": {
-   "w": "channel",
-   "pos": "n",
-   "def": "a long, narrow way made for water to move along",
-   "ex": "They dug channels to carry water to the fields.",
-   "lessons": [
-    "short_history_angkor_a2b1",
-    "b2_46_remote_work"
    ]
   },
   "powerful": {
@@ -147149,15 +148020,6 @@ window.WORDBANK={
     "wk_37_the_pay_rise"
    ]
   },
-  "spokesperson": {
-   "w": "spokesperson",
-   "pos": "n",
-   "def": "a person chosen to speak officially for others",
-   "ex": "A spokesperson for the hospital answered questions.",
-   "lessons": [
-    "wk_37_the_pay_rise"
-   ]
-  },
   "responsibilities": {
    "w": "responsibilities",
    "pos": "n",
@@ -147335,6 +148197,15 @@ window.WORDBANK={
     "wp_01_the_birth_of_wonder"
    ]
   },
+  "boundless": {
+   "w": "boundless",
+   "pos": "adj",
+   "def": "having no limits or end in amount",
+   "ex": "Children seem to have boundless energy.",
+   "lessons": [
+    "wp_01_the_birth_of_wonder"
+   ]
+  },
   "condensation": {
    "w": "condensation",
    "pos": "n",
@@ -147415,6 +148286,17 @@ window.WORDBANK={
    "ex": "These cheap plastic toys seem almost indestructible.",
    "lessons": [
     "wp_04_atoms_in_the_void"
+   ]
+  },
+  "contradictory": {
+   "w": "contradictory",
+   "pos": "adj",
+   "def": "opposite and unable to both be true",
+   "ex": "The two witnesses gave completely contradictory accounts of the crash.",
+   "lessons": [
+    "wp_04_atoms_in_the_void",
+    "acad_b2_12_literature_reviews",
+    "essay_practice_opinion_3"
    ]
   },
   "sophistry": {
@@ -147978,6 +148860,15 @@ window.WORDBANK={
    "pos": "adj",
    "def": "officially taken away as a punishment",
    "ex": "The confiscated phones were returned at the end of the day.",
+   "lessons": [
+    "wp_24_the_consolation"
+   ]
+  },
+  "foreknowledge": {
+   "w": "foreknowledge",
+   "pos": "n",
+   "def": "knowledge of something before it happens",
+   "ex": "Nobody had foreknowledge of the coming storm.",
    "lessons": [
     "wp_24_the_consolation"
    ]
@@ -149498,16 +150389,6 @@ window.WORDBANK={
     "b2_27_appraisal_meeting"
    ]
   },
-  "employee": {
-   "w": "employee",
-   "pos": "n",
-   "def": "a person who is paid to work for a company",
-   "ex": "The company has over two hundred employees.",
-   "lessons": [
-    "b2_27_appraisal_meeting",
-    "qf_vocab_actually_currently"
-   ]
-  },
   "disadvantage": {
    "w": "disadvantage",
    "pos": "n",
@@ -149658,15 +150539,6 @@ window.WORDBANK={
    "ex": "Free lunch is one of the perks of working here.",
    "lessons": [
     "b2_34_ethics_in_the_workplace"
-   ]
-  },
-  "apologize": {
-   "w": "apologize",
-   "pos": "v",
-   "def": "to say that you are sorry for something",
-   "ex": "You should apologize for being so late.",
-   "lessons": [
-    "b2_36_awkward_situations"
    ]
   },
   "soap opera": {
@@ -150017,6 +150889,16 @@ window.WORDBANK={
    "ex": "Planning meals helps reduce food waste at home.",
    "lessons": [
     "b2_56_food_sustainability"
+   ]
+  },
+  "intervention": {
+   "w": "intervention",
+   "pos": "n",
+   "def": "action taken to improve or change a situation",
+   "ex": "Early medical intervention saved her life.",
+   "lessons": [
+    "b2_57_medical_ethics",
+    "cpe_read_c1_10_gut_brain"
    ]
   },
   "thrill seeker": {
@@ -153568,16 +154450,6 @@ window.WORDBANK={
     "qf_vocab_possibility_opportunity"
    ]
   },
-  "conversation": {
-   "w": "conversation",
-   "pos": "n",
-   "def": "a talk between two or more people",
-   "ex": "We had a long conversation about our families.",
-   "lessons": [
-    "a1p_35_review_social_skills",
-    "qf_collocation_do_have_experience"
-   ]
-  },
   "freezing": {
    "w": "freezing",
    "pos": "adj",
@@ -153873,17 +154745,6 @@ window.WORDBANK={
    "lessons": [
     "aviation_eapt_06",
     "grammar_b2_17_pronouns_compounds_dummy_it"
-   ]
-  },
-  "section": {
-   "w": "section",
-   "pos": "n",
-   "def": "one of the parts that something is divided into",
-   "ex": "The second section of the test is about radio messages.",
-   "lessons": [
-    "aviation_eapt_06",
-    "lesson-26-speeches-performance",
-    "lesson-27-books-articles"
    ]
   },
   "advise": {
@@ -154575,15 +155436,6 @@ window.WORDBANK={
    "ex": "Reading every word twice is slow and inefficient.",
    "lessons": [
     "cambridge_cae_lesson5_reading_strategies"
-   ]
-  },
-  "distractor": {
-   "w": "distractor",
-   "pos": "n",
-   "def": "a wrong option made to look like the right answer",
-   "ex": "That option is a distractor because the speaker changes her mind.",
-   "lessons": [
-    "cambridge_cae_listening_strategies"
    ]
   },
   "gist": {
@@ -156337,18 +157189,6 @@ window.WORDBANK={
     "lesson_25_b1_review_fluency"
    ]
   },
-  "retire": {
-   "w": "retire",
-   "pos": "v",
-   "def": "to stop working because of age",
-   "ex": "My father plans to retire at sixty.",
-   "lessons": [
-    "lesson_28_future_perfect",
-    "su_a2_22_dream_retirement",
-    "talk_retirement_age_a2b1",
-    "talk_caring_for_older_parents_a2b1"
-   ]
-  },
   "reach": {
    "w": "reach",
    "pos": "v",
@@ -156724,6 +157564,15 @@ window.WORDBANK={
     "sp_b2_41_academic_structure"
    ]
   },
+  "reflection": {
+   "w": "reflection",
+   "pos": "n",
+   "def": "careful thought about past experiences",
+   "ex": "A short reflection at the end helps you learn.",
+   "lessons": [
+    "lesson_50_mastery_celebration_finale"
+   ]
+  },
   "native": {
    "w": "native",
    "pos": "adj",
@@ -156926,15 +157775,6 @@ window.WORDBANK={
    "lessons": [
     "Ielts1",
     "essay_practice_opinion_3"
-   ]
-  },
-  "maintenance": {
-   "w": "maintenance",
-   "pos": "n",
-   "def": "work done to keep something in good condition",
-   "ex": "The lift is closed for maintenance today.",
-   "lessons": [
-    "b2_91_ielts_spelling_mnemonics"
    ]
   },
   "questionnaire": {
@@ -157193,15 +158033,6 @@ window.WORDBANK={
     "ielts-spelling-gym",
     "rs_y11_sum2_30_05",
     "lesson-21-speed-memorization"
-   ]
-  },
-  "session": {
-   "w": "session",
-   "pos": "n",
-   "def": "a period of time spent on one activity",
-   "ex": "Each practice session lasts ten minutes.",
-   "lessons": [
-    "ielts-spelling-gym"
    ]
   },
   "run-on": {
@@ -157640,6 +158471,16 @@ window.WORDBANK={
    "ex": "I always dry up when someone asks me to tell a joke.",
    "lessons": [
     "ielts_speaking_part2"
+   ]
+  },
+  "preparation": {
+   "w": "preparation",
+   "pos": "n",
+   "def": "the work done to get ready for something",
+   "ex": "Good preparation makes presentations much less stressful.",
+   "lessons": [
+    "ielts_speaking_part2",
+    "sp_a2_16b_the_keyword_method"
    ]
   },
   "planning": {
@@ -160007,11 +160848,38 @@ window.WORDBANK={
     "rs_y11_sum1_29_01"
    ]
   },
+  "liturgical": {
+   "w": "liturgical",
+   "pos": "adj",
+   "def": "following a fixed, formal pattern of religious service",
+   "ex": "The choir sang liturgical music at the evening service.",
+   "lessons": [
+    "rs_y11_sum1_29_02"
+   ]
+  },
+  "healing": {
+   "w": "healing",
+   "pos": "n",
+   "def": "the process of becoming well again after an illness or injury",
+   "ex": "The quiet countryside helped with her healing after the operation.",
+   "lessons": [
+    "rs_y11_sum1_29_02"
+   ]
+  },
   "prophethood": {
    "w": "prophethood",
    "pos": "n",
    "def": "the role or state of being a prophet",
    "ex": "The idea of prophethood is a key part of the faith.",
+   "lessons": [
+    "rs_y11_sum1_29_03"
+   ]
+  },
+  "archangel": {
+   "w": "archangel",
+   "pos": "n",
+   "def": "an angel of the highest rank",
+   "ex": "The painting shows an archangel with huge golden wings.",
    "lessons": [
     "rs_y11_sum1_29_03"
    ]
@@ -162495,15 +163363,6 @@ window.WORDBANK={
     "lesson-03-body-pegs"
    ]
   },
-  "attach": {
-   "w": "attach",
-   "pos": "v",
-   "def": "to fix or join one thing to another",
-   "ex": "Attach the label to the front of the box.",
-   "lessons": [
-    "lesson-03-body-pegs"
-   ]
-  },
   "memory palace": {
    "w": "memory palace",
    "pos": "n",
@@ -162862,15 +163721,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a metal object on a door that visitors bang to announce themselves",
    "ex": "The heavy brass knocker made a loud bang.",
-   "lessons": [
-    "lesson-24-palace-architecture"
-   ]
-  },
-  "route": {
-   "w": "route",
-   "pos": "n",
-   "def": "a fixed path you follow from one place to another",
-   "ex": "My mental route starts at the front door and ends in the garden.",
    "lessons": [
     "lesson-24-palace-architecture"
    ]
@@ -163602,6 +164452,15 @@ window.WORDBANK={
     "acad_b1_18_listening_lectures"
    ]
   },
+  "mentoring": {
+   "w": "mentoring",
+   "pos": "n",
+   "def": "advice and support given by someone with more experience",
+   "ex": "The company offers mentoring to all new staff.",
+   "lessons": [
+    "acad_b1_19_writing_introductions"
+   ]
+  },
   "multi-faceted": {
    "w": "multi-faceted",
    "pos": "adj",
@@ -163773,15 +164632,6 @@ window.WORDBANK={
    "ex": "Her seminal paper changed how we study memory.",
    "lessons": [
     "acad_b2_12_literature_reviews"
-   ]
-  },
-  "contend": {
-   "w": "contend",
-   "pos": "v",
-   "def": "to state strongly that something is true",
-   "ex": "Critics contend that the tax is unfair.",
-   "lessons": [
-    "acad_b2_15_thesis_statements"
    ]
   },
   "filibuster": {
@@ -165832,15 +166682,6 @@ window.WORDBANK={
     "grammar_c1_12_prepositions_abstract"
    ]
   },
-  "expense": {
-   "w": "expense",
-   "pos": "n",
-   "def": "the money spent on something",
-   "ex": "They redecorated the house at great expense.",
-   "lessons": [
-    "grammar_c1_12_prepositions_abstract"
-   ]
-  },
   "financially": {
    "w": "financially",
    "pos": "adv",
@@ -166119,15 +166960,6 @@ window.WORDBANK={
    "ex": "Dark lighting heightens the fear in the scene.",
    "lessons": [
     "ib_lesson_03_effect_on_reader"
-   ]
-  },
-  "closure": {
-   "w": "closure",
-   "pos": "n",
-   "def": "a feeling that something has ended in a satisfying way",
-   "ex": "The final scene gives the audience a sense of closure.",
-   "lessons": [
-    "ib_lesson_04_pacer_framework"
    ]
   },
   "passer-by": {
