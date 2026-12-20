@@ -15133,6 +15133,22 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "toeic_01_meet_the_test",
+   "title": "Meet the TOEIC Test",
+   "level": "",
+   "words": [
+    "delayed",
+    "cancelled",
+    "pile up",
+    "decision",
+    "decisive",
+    "skim",
+    "scan",
+    "inconvenience",
+    "deadline"
+   ]
+  },
+  {
    "id": "topic_attention_b2",
    "title": "The Battle for Your Attention",
    "level": "",
@@ -49133,7 +49149,7 @@ window.WORDBANK={
   {
    "id": "ib_lesson_05_comparing_not_stapling",
    "title": "IB Lesson 5 — Comparing, Not Stapling",
-   "level": "",
+   "level": "B2",
    "words": [
     "integrated",
     "hinge",
@@ -51000,6 +51016,7 @@ window.WORDBANK={
     "bc_golive_a2b1",
     "duolingo_det_practice_4",
     "interview_ready_2_star_a2b1",
+    "toeic_01_meet_the_test",
     "world_eu_punctuality",
     "world_eu_punctuality_a2",
     "acad_b1_26_time_management",
@@ -76276,6 +76293,7 @@ window.WORDBANK={
     "odyssey_athelstan",
     "short_history_the_battle_of_waterloo",
     "techniques_the_boarded_window",
+    "toeic_01_meet_the_test",
     "bc_women_political_leaders_c1",
     "cae_essay_practice_3"
    ]
@@ -105832,11 +105850,12 @@ window.WORDBANK={
   },
   "decision": {
    "w": "decision",
-   "pos": "",
+   "pos": "noun",
    "def": "“It was a difficult decision.”",
-   "ex": "",
+   "ex": "The decision was made at the meeting.",
    "lessons": [
     "tib_eisenhower_a2b1",
+    "toeic_01_meet_the_test",
     "discuss_b2c1_dealing_with_uncertainty",
     "a1p_47_discussing_future_plans",
     "lesson_01_past_simple_life_stories",
@@ -106604,11 +106623,12 @@ window.WORDBANK={
   },
   "scan": {
    "w": "scan",
-   "pos": "",
+   "pos": "verb",
    "def": "to look carefully over an area, or quickly through a text, to find something. (noun a scan; environmental scanning)",
    "ex": "The fishermen scan the sky every morning for signs of a storm.",
    "lessons": [
     "tib_pestle_b2",
+    "toeic_01_meet_the_test",
     "ielts_reading_lesson_2_reading_skills",
     "acad_b1_03_reading_textbooks"
    ]
@@ -106827,6 +106847,62 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_venn_b2"
+   ]
+  },
+  "delayed": {
+   "w": "delayed",
+   "pos": "adjective",
+   "def": "later than the time that was planned",
+   "ex": "The 9:40 train to Paris is delayed by 20 minutes.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "sf_a1_06_the_airport",
+    "qf_vocab_possibility_opportunity",
+    "grammar_a2_06_reported_speech_tags"
+   ]
+  },
+  "cancelled": {
+   "w": "cancelled",
+   "pos": "adjective",
+   "def": "stopped, it will not happen",
+   "ex": "The 10:05 to Lille has been cancelled.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "rp_10_at_the_train_station_a2b1"
+   ]
+  },
+  "pile up": {
+   "w": "pile up",
+   "pos": "phrasal verb",
+   "def": "to put many things on top of each other",
+   "ex": "The boxes have been piled up in the corner.",
+   "lessons": [
+    "toeic_01_meet_the_test"
+   ]
+  },
+  "skim": {
+   "w": "skim",
+   "pos": "verb",
+   "def": "to read quickly to get the main idea",
+   "ex": "Skim the email before you read the questions.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "bc_reading_habits_c1",
+    "talk_books_and_screens_b2c1",
+    "c1_pro_09_business_writing",
+    "ielts_reading_lesson_2_reading_skills",
+    "lesson-27-books-articles",
+    "acad_b1_03_reading_textbooks"
+   ]
+  },
+  "inconvenience": {
+   "w": "inconvenience",
+   "pos": "noun",
+   "def": "a small problem that makes things difficult",
+   "ex": "We apologise for any inconvenience.",
+   "lessons": [
+    "toeic_01_meet_the_test",
+    "wk_33_the_deadline"
    ]
   },
   "variable reward": {
@@ -118296,20 +118372,6 @@ window.WORDBANK={
    "ex": "I flipped through the magazine while waiting at the dentist.",
    "lessons": [
     "bc_reading_habits_c1"
-   ]
-  },
-  "skim": {
-   "w": "skim",
-   "pos": "v",
-   "def": "to read quickly to get the main ideas",
-   "ex": "I usually skim the news headlines before breakfast.",
-   "lessons": [
-    "bc_reading_habits_c1",
-    "talk_books_and_screens_b2c1",
-    "c1_pro_09_business_writing",
-    "ielts_reading_lesson_2_reading_skills",
-    "lesson-27-books-articles",
-    "acad_b1_03_reading_textbooks"
    ]
   },
   "read up on": {
@@ -143319,15 +143381,6 @@ window.WORDBANK={
     "rp_10_at_the_train_station"
    ]
   },
-  "cancelled": {
-   "w": "cancelled",
-   "pos": "adj",
-   "def": "stopped and will not happen",
-   "ex": "The concert was cancelled because of the storm.",
-   "lessons": [
-    "rp_10_at_the_train_station_a2b1"
-   ]
-  },
   "on time": {
    "w": "on time",
    "pos": "phr",
@@ -143972,17 +144025,6 @@ window.WORDBANK={
    "ex": "I am a slow runner, but I love it.",
    "lessons": [
     "sf_a1_05_the_weekend"
-   ]
-  },
-  "delayed": {
-   "w": "delayed",
-   "pos": "adj",
-   "def": "late and not at the planned time",
-   "ex": "The flight to London is delayed by one hour.",
-   "lessons": [
-    "sf_a1_06_the_airport",
-    "qf_vocab_possibility_opportunity",
-    "grammar_a2_06_reported_speech_tags"
    ]
   },
   "shower": {
@@ -146977,15 +147019,6 @@ window.WORDBANK={
    "ex": "A local tradesman fixed our leaking pipes.",
    "lessons": [
     "wk_32_the_repair_counter"
-   ]
-  },
-  "inconvenience": {
-   "w": "inconvenience",
-   "pos": "n",
-   "def": "a small problem or difficulty that causes trouble",
-   "ex": "We apologise for any inconvenience caused by the roadworks.",
-   "lessons": [
-    "wk_33_the_deadline"
    ]
   },
   "squirming": {
