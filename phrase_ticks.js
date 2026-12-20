@@ -17,7 +17,10 @@
     '.ptk-count{color:#6f8f5f;font-weight:700}' +
     '.ptk-clear{font:14px Georgia,serif;background:#fff;border:1px solid #d9cfba;border-radius:999px;padding:3px 12px;cursor:pointer;color:#2a2824}' +
     '.ptk-bingo{margin-top:8px;font:700 15px Georgia,serif;color:#b4472f;display:none}' +
-    '.ptk-bingo.show{display:block}';
+    '.ptk-bingo.show{display:block}' +
+    '.ptk-mean{margin-top:10px}.ptk-mean summary{cursor:pointer;font:600 15px Georgia,serif;color:#3d5a80}' +
+    '.ptk-mean ul{margin:8px 0 0;padding-left:18px}.ptk-mean li{margin:0 0 8px;font:15px/1.45 Georgia,serif;color:#2a2824}' +
+    '.ptk-mean .ex{display:block;color:#6b665c;font-style:italic}';
   document.head.appendChild(css);
 
   var note = document.createElement('div');
@@ -46,6 +49,28 @@
     b.textContent = 'Bingo! You used every phrase on this card.';
     g.parentNode.insertBefore(b, g.nextSibling);
     g._bingo = b;
+    var withM = g.querySelectorAll('span[data-m]');
+    if (withM.length) {
+      var d = document.createElement('details');
+      d.className = 'ptk-mean';
+      var sm = document.createElement('summary');
+      sm.textContent = 'What do these phrases mean?';
+      d.appendChild(sm);
+      var ul = document.createElement('ul');
+      withM.forEach(function (s) {
+        var li = document.createElement('li');
+        var bb = document.createElement('b'); bb.textContent = s.textContent;
+        li.appendChild(bb);
+        li.appendChild(document.createTextNode(': ' + s.getAttribute('data-m')));
+        if (s.getAttribute('data-ex')) {
+          var ex = document.createElement('span'); ex.className = 'ex';
+          ex.textContent = 'For example: ' + s.getAttribute('data-ex'); li.appendChild(ex);
+        }
+        ul.appendChild(li);
+      });
+      d.appendChild(ul);
+      b.parentNode.insertBefore(d, b.nextSibling);
+    }
     g.querySelectorAll('span').forEach(function (s) {
       s.setAttribute('role', 'button');
       s.setAttribute('tabindex', '0');
