@@ -1,6 +1,118 @@
 window.WORDBANK={
  "lessons": [
   {
+   "id": "Business-Bootcamp-Lesson1-The-Pitch",
+   "title": "Chapter 1: Explaining an Idea",
+   "level": "",
+   "words": [
+    "explain",
+    "persuade",
+    "surplus",
+    "curse of knowledge",
+    "jargon",
+    "credible",
+    "request"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson2-The-Negotiation",
+   "title": "Chapter 2: Negotiating",
+   "level": "",
+   "words": [
+    "negotiate",
+    "position",
+    "interest",
+    "alternative",
+    "anchoring",
+    "compromise",
+    "deal"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson3-The-Project-Manager",
+   "title": "Chapter 3: Working as a Team",
+   "level": "",
+   "words": [
+    "deadline",
+    "disagree",
+    "speak up",
+    "admit",
+    "role",
+    "psychological safety",
+    "rota"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson4-The-Numbers",
+   "title": "Chapter 4: Talking about Numbers",
+   "level": "",
+   "words": [
+    "cost",
+    "price",
+    "profit",
+    "loss",
+    "break-even",
+    "margin",
+    "value"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+   "title": "Chapter 5: Customers and Reputation",
+   "level": "",
+   "words": [
+    "brand",
+    "reputation",
+    "review",
+    "word of mouth",
+    "slogan",
+    "recommend",
+    "gut feeling"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson6-The-Boardroom",
+   "title": "Chapter 6: When Things Go Wrong",
+   "level": "",
+   "words": [
+    "complaint",
+    "apologise",
+    "excuse",
+    "refund",
+    "recall",
+    "take responsibility",
+    "reputation"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson7-The-Business-Plan",
+   "title": "Chapter 7: Planning and Goals",
+   "level": "",
+   "words": [
+    "goal",
+    "realistic",
+    "risk",
+    "measurable",
+    "responsible for",
+    "fallacy",
+    "expand"
+   ]
+  },
+  {
+   "id": "Business-Bootcamp-Lesson8-The-Final-Interview",
+   "title": "Chapter 8: Running a Meeting",
+   "level": "",
+   "words": [
+    "meeting",
+    "chair",
+    "agenda",
+    "on track",
+    "sum up",
+    "action",
+    "memo"
+   ]
+  },
+  {
    "id": "a1_my_house_furniture_popup",
    "title": "My House: rooms and furniture",
    "level": "",
@@ -10770,6 +10882,38 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_art_and_creativity_a2b1",
+   "title": "Art and Creativity",
+   "level": "A2/B1",
+   "words": [
+    "proud",
+    "museum",
+    "street art",
+    "beautiful",
+    "boring",
+    "instrument",
+    "free time",
+    "idea",
+    "opinion",
+    "real"
+   ]
+  },
+  {
+   "id": "talk_art_and_creativity_b2c1",
+   "title": "Art and Creativity",
+   "level": "B2/C1",
+   "words": [
+    "from scratch",
+    "lose track of time",
+    "brighten up",
+    "cross the line",
+    "miss the point",
+    "out of practice",
+    "think outside the box",
+    "human touch"
+   ]
+  },
+  {
    "id": "talk_books_films_music_a2b1",
    "title": "Books, Films and Music",
    "level": "A2/B1",
@@ -10834,6 +10978,25 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_end_of_year_teens",
+   "title": "End of the Year (Teens)",
+   "level": "",
+   "words": [
+    "fly by",
+    "let-down",
+    "turn out",
+    "go along with",
+    "fear of missing out",
+    "my go-to",
+    "mouth-watering",
+    "acquired taste",
+    "doom-scrolling",
+    "chill out",
+    "stick to it",
+    "keep yourself motivated"
+   ]
+  },
+  {
    "id": "talk_family_and_friends_a2b1",
    "title": "Family and Friends",
    "level": "A2/B1",
@@ -10858,7 +11021,7 @@ window.WORDBANK={
     "bring up",
     "take after",
     "drift apart",
-    "hit it off",
+    "let someone down",
     "fair-weather friend",
     "keep in touch",
     "fly the nest",
@@ -10872,13 +11035,13 @@ window.WORDBANK={
    "level": "A2/B1",
    "words": [
     "delicious",
-    "recipe",
+    "special",
     "order",
     "eat out",
     "polite",
     "rude",
     "throw away",
-    "taste",
+    "famous",
     "strange",
     "meal"
    ]
@@ -10906,7 +11069,7 @@ window.WORDBANK={
    "words": [
     "hobby",
     "used to",
-    "relax",
+    "free time",
     "stay at home",
     "go out",
     "get up",
@@ -10924,11 +11087,10 @@ window.WORDBANK={
     "lose track of time",
     "lie-in",
     "recharge your batteries",
-    "potter about",
+    "go with the flow",
     "hit it off",
-    "kindred spirit",
     "binge-watch",
-    "guilty pleasure",
+    "eat into",
     "side hustle",
     "get round to"
    ]
@@ -10958,6 +11120,7 @@ window.WORDBANK={
     "run wild",
     "make your own fun",
     "take after",
+    "set a good example",
     "sibling rivalry",
     "bring up",
     "wrap in cotton wool",
@@ -11023,12 +11186,12 @@ window.WORDBANK={
     "move house",
     "cramped",
     "stone's throw from",
-    "make yourself at home",
+    "home from home",
     "put down roots",
     "keep yourself to yourself",
     "last straw",
     "price someone out",
-    "up sticks"
+    "make a fresh start"
    ]
   },
   {
@@ -11037,7 +11200,7 @@ window.WORDBANK={
    "level": "B2/C1",
    "words": [
     "be stretched thin",
-    "breathing space",
+    "badge of honour",
     "come round to",
     "dig your heels in",
     "track record",
@@ -11045,6 +11208,40 @@ window.WORDBANK={
     "zone out",
     "lucky break",
     "against the odds"
+   ]
+  },
+  {
+   "id": "talk_language_and_communication_a2b1",
+   "title": "Language and Communication",
+   "level": "A2/B1",
+   "words": [
+    "first language",
+    "accent",
+    "mean",
+    "embarrassed",
+    "laugh",
+    "shake hands",
+    "polite",
+    "emoji",
+    "prefer",
+    "useful"
+   ]
+  },
+  {
+   "id": "talk_language_and_communication_b2c1",
+   "title": "Language and Communication",
+   "level": "B2/C1",
+   "words": [
+    "mother tongue",
+    "equivalent",
+    "give away",
+    "tone it down",
+    "pick up",
+    "get the wrong idea",
+    "learn the hard way",
+    "personal space",
+    "leave someone on read",
+    "die out"
    ]
   },
   {
@@ -11070,7 +11267,7 @@ window.WORDBANK={
    "level": "B2/C1",
    "words": [
     "learn by heart",
-    "play truant",
+    "skip classes",
     "trial and error",
     "click",
     "pick something up",
@@ -11103,11 +11300,44 @@ window.WORDBANK={
     "in hindsight",
     "mixed bag",
     "come off",
-    "overplay your hand",
+    "blessing in disguise",
     "run on empty",
     "ease back in",
     "token gesture",
     "pan out"
+   ]
+  },
+  {
+   "id": "talk_luck_and_superstitions_a2b1",
+   "title": "Luck, Dreams and Superstitions",
+   "level": "A2/B1",
+   "words": [
+    "lucky",
+    "bad luck",
+    "nightmare",
+    "remember",
+    "by chance",
+    "it's a small world",
+    "believe in",
+    "work hard",
+    "ghost",
+    "scared"
+   ]
+  },
+  {
+   "id": "talk_luck_and_superstitions_b2c1",
+   "title": "Luck, Dreams and Superstitions",
+   "level": "B2/C1",
+   "words": [
+    "bring good luck",
+    "keep your fingers crossed",
+    "knock on wood",
+    "recurring dream",
+    "read too much into",
+    "out of the blue",
+    "meant to be",
+    "lucky break",
+    "keep an open mind"
    ]
   },
   {
@@ -11138,7 +11368,7 @@ window.WORDBANK={
     "impulse buy",
     "shop around",
     "sleep on it",
-    "pay over the odds",
+    "built to last",
     "split the bill",
     "touchy subject"
    ]
@@ -11168,12 +11398,78 @@ window.WORDBANK={
     "come rain or shine",
     "stretch your legs",
     "blow away the cobwebs",
-    "endangered species",
+    "draw the line at",
     "green fingers",
     "concrete jungle",
     "recharge your batteries",
     "cooped up",
     "do your bit"
+   ]
+  },
+  {
+   "id": "talk_science_and_inventions_a2b1",
+   "title": "Science and Inventions",
+   "level": "A2/B1",
+   "words": [
+    "invention",
+    "machine",
+    "scientist",
+    "experiment",
+    "by accident",
+    "mistake",
+    "medicine",
+    "trust",
+    "believe",
+    "robot"
+   ]
+  },
+  {
+   "id": "talk_science_and_inventions_b2c1",
+   "title": "Science and Inventions",
+   "level": "B2/C1",
+   "words": [
+    "take it for granted",
+    "game-changer",
+    "double-edged sword",
+    "go over my head",
+    "hands-on",
+    "stumble across",
+    "keep an open mind",
+    "far-fetched"
+   ]
+  },
+  {
+   "id": "talk_sport_and_fitness_a2b1",
+   "title": "Sport and Fitness",
+   "level": "A2/B1",
+   "words": [
+    "support",
+    "stadium",
+    "gym",
+    "healthy",
+    "team",
+    "on my own",
+    "cheat",
+    "fair",
+    "prize",
+    "opinion"
+   ]
+  },
+  {
+   "id": "talk_sport_and_fitness_b2c1",
+   "title": "Sport and Fitness",
+   "level": "B2/C1",
+   "words": [
+    "sporty",
+    "take up",
+    "glued to the screen",
+    "keep it up",
+    "can't be bothered",
+    "pull together",
+    "die-hard fan",
+    "get carried away",
+    "sore loser",
+    "level the playing field"
    ]
   },
   {
@@ -11219,7 +11515,7 @@ window.WORDBANK={
     "get on well with",
     "take a break",
     "skill",
-    "earn",
+    "more important than",
     "team",
     "dream job",
     "free time",
@@ -11235,6 +11531,7 @@ window.WORDBANK={
     "stumble into",
     "drag on",
     "pull your weight",
+    "clear the air",
     "means to an end",
     "make ends meet",
     "be made redundant",
@@ -22602,116 +22899,6 @@ window.WORDBANK={
     "coercion",
     "leniency",
     "sway"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson1-The-Pitch",
-   "title": "The Boardroom: Lesson 1 - The Pitch",
-   "level": "",
-   "words": [
-    "pitch",
-    "ramble",
-    "jargon",
-    "proposition",
-    "traction",
-    "equity",
-    "edge"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson2-The-Negotiation",
-   "title": "The Boardroom: Lesson 2 - The Negotiation",
-   "level": "",
-   "words": [
-    "negotiate",
-    "haggle",
-    "supplier",
-    "walk-away point",
-    "rapport",
-    "concession",
-    "credible"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson3-The-Project-Manager",
-   "title": "The Boardroom: Lesson 3 - The Project Manager",
-   "level": "",
-   "words": [
-    "accountable",
-    "decisive",
-    "delegate",
-    "buy-in",
-    "inexperienced",
-    "slip through the cracks",
-    "verdict"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson4-The-Numbers",
-   "title": "The Boardroom: Lesson 4 - The Numbers",
-   "level": "",
-   "words": [
-    "revenue",
-    "profit",
-    "margin",
-    "fixed costs",
-    "variable costs",
-    "cash flow",
-    "turnover"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-   "title": "The Boardroom: Lesson 5 - The Branding Challenge",
-   "level": "",
-   "words": [
-    "tagline",
-    "positioning",
-    "memorable",
-    "connotation",
-    "recognisable",
-    "generic"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson6-The-Boardroom",
-   "title": "Business Bootcamp Lesson 6: The Boardroom",
-   "level": "",
-   "words": [
-    "scrutinize",
-    "composure",
-    "defensive",
-    "accountability",
-    "falter",
-    "anticipate",
-    "credibility"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson7-The-Business-Plan",
-   "title": "The Boardroom: Lesson 7 - The Business Plan",
-   "level": "",
-   "words": [
-    "executive summary",
-    "roadmap",
-    "competitive edge",
-    "projection",
-    "target market",
-    "secure funding",
-    "in a nutshell"
-   ]
-  },
-  {
-   "id": "Business-Bootcamp-Lesson8-The-Final-Interview",
-   "title": "Business Bootcamp Lesson 8: The Final Interview",
-   "level": "",
-   "words": [
-    "business acumen",
-    "executive presence",
-    "scrutiny",
-    "alignment",
-    "articulate",
-    "intangible"
    ]
   },
   {
@@ -50589,6 +50776,815 @@ window.WORDBANK={
   }
  ],
  "words": {
+  "explain": {
+   "w": "explain",
+   "pos": "verb",
+   "def": "to make something clear and easy to understand",
+   "ex": "Can you explain how the app works?",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "skills_c1_leading_a_discussion",
+    "talk_learning_for_life_a2b1",
+    "christmas_would_you_rather",
+    "explore_a2_garden_plans",
+    "a1p_21_right_now"
+   ]
+  },
+  "persuade": {
+   "w": "persuade",
+   "pos": "verb",
+   "def": "to make someone agree with you or do something",
+   "ex": "The salesman couldn't persuade her, but her sister did in five minutes.",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "speaking_c1_the_tone_desk_home_and_school",
+    "tib_diffusion_b2",
+    "gr_b2_the_pressure_cooker",
+    "bc_powerful_presentations_c1",
+    "st_pro_08_stories_that_change_minds",
+    "su_a2_75_presentation_structure",
+    "b1_41_giving_presentation",
+    "c1_pro_09_business_writing",
+    "cambridge_cae_writing_reports_proposals",
+    "ielts_spelling_results_day",
+    "sp_prep_b2_57",
+    "lesson-13-presentations",
+    "grammar_b2_08_reporting_verbs_patterns"
+   ]
+  },
+  "surplus": {
+   "w": "surplus",
+   "pos": "",
+   "def": "(noun / adjective) — more than is needed",
+   "ex": "Cafés often have surplus bread at the end of the day.",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "rs_y11_aut1_25_05"
+   ]
+  },
+  "curse of knowledge": {
+   "w": "curse of knowledge",
+   "pos": "noun phrase",
+   "def": "when you know something so well that you forget what it's like not to know it",
+   "ex": "Half of bad teaching is just the curse of knowledge wearing a lab coat.",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "the_curse_of_knowledge_c2"
+   ]
+  },
+  "jargon": {
+   "w": "jargon",
+   "pos": "noun (often pejorative)",
+   "def": "special words used by experts that other people don't understand",
+   "ex": "Strip out the jargon and you often find the idea underneath is perfectly simple.",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "the_curse_of_knowledge_c2",
+    "rp_25_at_the_vet",
+    "c1_pro_07_cross_functional",
+    "scenario-lessons",
+    "skills_b1b2_trade_fair_elevator_pitch",
+    "IELTS Writing Quick Reference Guides",
+    "sp_c1_67_technical_explanation",
+    "acad_b2_01_academic_reading"
+   ]
+  },
+  "credible": {
+   "w": "credible",
+   "pos": "adjective",
+   "def": "easy to believe or trust",
+   "ex": "A credible witness is someone you can believe because they have no reason to lie and their details fit together.",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "persepolis_bc_story",
+    "persepolis_truth",
+    "psy_04_can_you_trust_memory_b2c1",
+    "acad_b1_16_finding_information",
+    "the_art_of_the_impression",
+    "b2_51_presenting_data",
+    "sp_prep_b2_57"
+   ]
+  },
+  "request": {
+   "w": "request",
+   "pos": "noun",
+   "def": "something you ask someone to do",
+   "ex": "I have a small request: could you close the door?",
+   "lessons": [
+    "Business-Bootcamp-Lesson1-The-Pitch",
+    "speaking_b1_the_tone_desk",
+    "su_a2_43_making_requests",
+    "ct_b1_24_clarification_building_blocks",
+    "b2_87_organising_event",
+    "a1p_16_can_you_help",
+    "aviation_eapt_07",
+    "lesson_21_reported_questions_commands",
+    "qf_falsefriend_french_demander"
+   ]
+  },
+  "negotiate": {
+   "w": "negotiate",
+   "pos": "verb",
+   "def": "to talk with someone to reach an agreement",
+   "ex": "He negotiated a higher salary and an extra week of holiday.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "interview_ready_4_mock_b2c1",
+    "odyssey_david_ii",
+    "short_history_ching_shih",
+    "short_history_the_partition_of_india",
+    "techniques_the_ransom_of_red_chief",
+    "books_changed_world_lesson",
+    "grammar_b2_20_making_plans",
+    "b2_anchoring",
+    "lf_06_the_house",
+    "b2_35_getting_a_pay_rise"
+   ]
+  },
+  "position": {
+   "w": "position",
+   "pos": "noun",
+   "def": "what someone says they want in a negotiation",
+   "ex": "The calm tone positions the reader to feel uneasy.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "ib_poetry_01_reading_an_unseen_poem",
+    "bestiary_discourse_position",
+    "a1p_09_where_is_it",
+    "Ielts1",
+    "ielts_lesson_1_academic_paragraphs",
+    "qf_vocab_job_work"
+   ]
+  },
+  "interest": {
+   "w": "interest",
+   "pos": "noun",
+   "def": "the reason or need behind what someone wants",
+   "ex": "His real interest was job security.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "first_lesson_assessment"
+   ]
+  },
+  "alternative": {
+   "w": "alternative",
+   "pos": "noun",
+   "def": "another choice you can make",
+   "ex": "Our alternative is to find a new supplier.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "su_a2_54_managing_time_with_others",
+    "a1p_44_making_invitations",
+    "lesson_30_modals_criticism_advice"
+   ]
+  },
+  "anchoring": {
+   "w": "anchoring",
+   "pos": "noun",
+   "def": "when the first number you hear affects what you think next",
+   "ex": "The high starting price was anchoring.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "prof_c2_05_advanced_negotiation",
+    "b2_anchoring",
+    "cpe_read_c2_02_cognitive_biases"
+   ]
+  },
+  "compromise": {
+   "w": "compromise",
+   "pos": "noun",
+   "def": "an agreement where each side gives up something",
+   "ex": "Ten o'clock at weekends was a good compromise.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "odyssey_stephen",
+    "pol_03_parties",
+    "pol_03_parties_a2",
+    "speaking_c1_the_tone_desk_home_and_school",
+    "gr_b2_the_pressure_cooker",
+    "gr_c1_the_negotiator",
+    "bc_negotiating_c1",
+    "acad_b1_09_working_in_pairs",
+    "b1_25_career_development",
+    "c2_pro_19_conflict_transformation",
+    "epicurean_29_legacy_tensions",
+    "prof_c2_10_future_of_work",
+    "skills_b1_sharing_opinions_politely",
+    "b2_24_clarity_is_key",
+    "sp_c1_64_negotiation",
+    "sp_prep_b1_31",
+    "b2_35_getting_a_pay_rise"
+   ]
+  },
+  "deal": {
+   "w": "deal",
+   "pos": "noun",
+   "def": "an agreement, especially in business",
+   "ex": "The deal cost Disney about 7.4 billion dollars.",
+   "lessons": [
+    "Business-Bootcamp-Lesson2-The-Negotiation",
+    "bc_disneypixar_a2b1",
+    "techniques_how_much_land_a2b1",
+    "breaking_news_netflix_warner_bros_jan_2026",
+    "first_impressions_small_talk"
+   ]
+  },
+  "deadline": {
+   "w": "deadline",
+   "pos": "noun",
+   "def": "the time by which something must be finished",
+   "ex": "The deadline shaped every decision about the plane.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "bc_boeing_a2b1",
+    "bc_golive_a2b1",
+    "duolingo_det_practice_4",
+    "interview_ready_2_star_a2b1",
+    "world_eu_punctuality",
+    "world_eu_punctuality_a2",
+    "acad_b1_26_time_management",
+    "rp_37_at_the_consulate",
+    "b1_25_career_development",
+    "su_a2_44_working_smarter",
+    "c1_pro_03_delivering_bad_news",
+    "skills_b1_numbers_deadlines_risks_meetings",
+    "sp_b1_24_clarification",
+    "talk_homework_a2b1",
+    "grammar_b1_04_modals_obligation_deduction",
+    "qf_collocation_remember_remind"
+   ]
+  },
+  "disagree": {
+   "w": "disagree",
+   "pos": "verb",
+   "def": "to have a different opinion",
+   "ex": "I disagree with Sam about the weekend.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "gr_warmup_a2_hot_takes_animals",
+    "gr_warmup_a2_hot_takes_books",
+    "gr_warmup_a2_hot_takes_cities",
+    "gr_warmup_a2_hot_takes_clothes",
+    "gr_warmup_a2_hot_takes_family",
+    "gr_warmup_a2_hot_takes_films",
+    "gr_warmup_a2_hot_takes_food",
+    "gr_warmup_a2_hot_takes_friends",
+    "gr_warmup_a2_hot_takes_health",
+    "gr_warmup_a2_hot_takes_hobbies",
+    "gr_warmup_a2_hot_takes_holidays",
+    "gr_warmup_a2_hot_takes_money",
+    "gr_warmup_a2_hot_takes_music",
+    "gr_warmup_a2_hot_takes_school",
+    "gr_warmup_a2_hot_takes_shopping",
+    "gr_warmup_a2_hot_takes_sleep",
+    "gr_warmup_a2_hot_takes_sport",
+    "gr_warmup_a2_hot_takes_technology",
+    "gr_warmup_a2_hot_takes_transport",
+    "gr_warmup_a2_hot_takes_weather",
+    "rp_22_talking_about_sport",
+    "bp_c2_02_the_language_of_not_knowing",
+    "skills_b1_sharing_opinions_politely",
+    "a1p_23_giving_opinions",
+    "qf_vocab_actually_currently",
+    "sp_a2_18_agreeing_disagreeing",
+    "sp_prep_a2_18"
+   ]
+  },
+  "speak up": {
+   "w": "speak up",
+   "pos": "phrasal verb",
+   "def": "to say what you think, especially when it is difficult",
+   "ex": "Engineers no longer felt able to speak up.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "bc_boeing_a2b1",
+    "bc_confident_meetings_c1"
+   ]
+  },
+  "admit": {
+   "w": "admit",
+   "pos": "verb — admitted",
+   "def": "to say that something bad is true, often about yourself",
+   "ex": "He asks to be admitted, and is told that he cannot be — not yet.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "bc_vw_a2b1",
+    "psyp_10_who_decides_whats_normal_a2b1",
+    "techniques_before_the_law",
+    "tib_johari_a2b1",
+    "ml_18_the_thing_you_shared"
+   ]
+  },
+  "role": {
+   "w": "role",
+   "pos": "noun",
+   "def": "the job or part that a person has in a group",
+   "ex": "That's why this role caught my eye.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "interview_ready_1_about_you_b2c1",
+    "epicurean_13_virtues_as_means"
+   ]
+  },
+  "psychological safety": {
+   "w": "psychological safety",
+   "pos": "phrase",
+   "def": "the feeling that you can speak up or admit a mistake without being punished or laughed at",
+   "ex": "What changed in that room was not the numbers. It was that people stopped believing they would be punished for saying something was wrong. Researchers have a name for that belief: psychological safety.",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "work_story_first_person_to_say_red"
+   ]
+  },
+  "rota": {
+   "w": "rota",
+   "pos": "noun",
+   "def": "a list of who does which job, and when",
+   "ex": "Who is on the rota for Saturday?",
+   "lessons": [
+    "Business-Bootcamp-Lesson3-The-Project-Manager",
+    "lf_33_the_washing_up"
+   ]
+  },
+  "cost": {
+   "w": "cost",
+   "pos": "noun",
+   "def": "money you must pay to run a business or make something",
+   "ex": "Fuel is our biggest cost.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "rp_07_at_the_bank_a2b1",
+    "a1p_13_going_shopping"
+   ]
+  },
+  "price": {
+   "w": "price",
+   "pos": "noun",
+   "def": "the money a customer pays",
+   "ex": "The price fell by three quarters.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "bc_airace_a2b1",
+    "world_mena_souk_a2",
+    "sf_a1_11_the_meeting",
+    "short_history_the_great_depression_a2b1",
+    "techniques_the_bottle_imp_a2b1",
+    "a1p_13_going_shopping",
+    "talk_junk_food_tax_a2b1",
+    "sf_a1_20_three_offers"
+   ]
+  },
+  "profit": {
+   "w": "profit",
+   "pos": "noun",
+   "def": "money left after all the costs are paid",
+   "ex": "The café made a small profit in its first year.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "bc_alphabet_a2b1",
+    "bc_apple1997_a2b1",
+    "bc_kodak_a2b1",
+    "thinker_b2_30_marx",
+    "b2_30_a_good_investment"
+   ]
+  },
+  "loss": {
+   "w": "loss",
+   "pos": "noun",
+   "def": "when costs are bigger than the money that comes in",
+   "ex": "The loss in 1997 was about one billion dollars.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "bc_apple1997_a2b1",
+    "bc_openai_agi_a2b1",
+    "bc_wework_a2b1",
+    "behind_the_screen_the_tree_of_life_a2b1"
+   ]
+  },
+  "break-even": {
+   "w": "break-even",
+   "pos": "noun",
+   "def": "the point where the money coming in equals the costs",
+   "ex": "We break even at 1,500 bags.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers"
+   ]
+  },
+  "margin": {
+   "w": "margin",
+   "pos": "noun",
+   "def": "the part of the price you keep, often as a percentage",
+   "ex": "Our margin is 30%.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "bc_kodak_c1",
+    "grammar_c1_17_counterfactual_conditionals",
+    "say_number_c1",
+    "tib_fiveforces_b2",
+    "gr_b2_the_upgrade",
+    "skills_b1b2_trade_fair_negotiating",
+    "may_might_could_professional",
+    "acad_b1_02_taking_notes"
+   ]
+  },
+  "value": {
+   "w": "value",
+   "pos": "noun",
+   "def": "how useful or good something is for the money",
+   "ex": "Honesty and kindness are the values my grandparents gave me.",
+   "lessons": [
+    "Business-Bootcamp-Lesson4-The-Numbers",
+    "bc_patagonia_a2b1",
+    "thinker_b2_32_nietzsche",
+    "gr_warmup_c1_hot_takes_iceberg"
+   ]
+  },
+  "brand": {
+   "w": "brand",
+   "pos": "noun",
+   "def": "the name and look of a business, and the feeling people have about it",
+   "ex": "Tylenol was the most popular painkiller brand in America.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "bc_tylenol_a2b1",
+    "bc_zara_a2b1",
+    "bc_building_your_brand_c1"
+   ]
+  },
+  "reputation": {
+   "w": "reputation",
+   "pos": "noun",
+   "def": "what people generally think about someone or something",
+   "ex": "The hotel's reputation was so good that it was fully booked for a year.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "odyssey_duncan_i",
+    "odyssey_eadwig",
+    "odyssey_richard_iii",
+    "techniques_luck",
+    "techniques_tobermory",
+    "tib_fishbone_b2",
+    "acad_b2_06_referencing",
+    "wk_33_the_deadline",
+    "b2_47_handling_complaints",
+    "bc_building_your_brand_c1",
+    "editor_dilemmas_game"
+   ]
+  },
+  "review": {
+   "w": "review",
+   "pos": "noun",
+   "def": "a short opinion, often online, about a product or service",
+   "ex": "The restaurant has very good reviews online.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "bc_airbnb_a2b1",
+    "talk_books_films_music_a2b1",
+    "su_a2_32_places_i_have_visited",
+    "c1_the_quarterly_story_for_leaders",
+    "skills_a2_trade_fair_simulation",
+    "a1p_05_review_foundation",
+    "lesson_10_a2_review_fluency_challenge",
+    "lesson-20-learning-review"
+   ]
+  },
+  "word of mouth": {
+   "w": "word of mouth",
+   "pos": "phrase",
+   "def": "when people tell other people about something",
+   "ex": "Most of our customers come by word of mouth.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge"
+   ]
+  },
+  "slogan": {
+   "w": "slogan",
+   "pos": "noun",
+   "def": "a short, memorable phrase used by a business",
+   "ex": "Their slogan is easy to remember.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "persepolis_bc_revolution"
+   ]
+  },
+  "recommend": {
+   "w": "recommend",
+   "pos": "verb",
+   "def": "to tell someone that something is good",
+   "ex": "I'd recommend this app to anyone.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "su_a2_05_comparing_cultures",
+    "pet_food_speaking_a2",
+    "travel_adventures",
+    "b2_93_talking_about_books",
+    "a1p_48_giving_advice",
+    "a1_food_eating_out_interactive",
+    "lesson_22_defining_relative_clauses",
+    "lesson_35_subjunctive_formal_structures",
+    "ielts_spelling_master_v2",
+    "grammar_c2_04_subjunctive_formal_conditionals"
+   ]
+  },
+  "gut feeling": {
+   "w": "gut feeling",
+   "pos": "phrase",
+   "def": "a feeling you can't fully explain",
+   "ex": "My gut feeling is that they're honest.",
+   "lessons": [
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "gr_b2_time_auction",
+    "bp_c2_02_the_language_of_not_knowing",
+    "bc_creative_decision_making_b2c1"
+   ]
+  },
+  "complaint": {
+   "w": "complaint",
+   "pos": "noun",
+   "def": "when someone says they are unhappy about something",
+   "ex": "We had three complaints this week.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "tib_pareto_a2b1",
+    "su_a2_42_travel_problems",
+    "c1_pro_03_delivering_bad_news",
+    "sb_03_handling_a_complaint_a2b1",
+    "b2_47_handling_complaints",
+    "rp_09_making_a_complaint_a2b1",
+    "qf_grammar_wish_would",
+    "grammar_b2_18_quantifiers_linking_conventions"
+   ]
+  },
+  "apologise": {
+   "w": "apologise",
+   "pos": "verb — apologised",
+   "def": "to say sorry",
+   "ex": "The company apologised to its customers.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "bc_menufoods_a2b1",
+    "speaking_b1_the_tone_desk",
+    "world_na_canadians",
+    "lf_45_the_late_friend",
+    "skills_a2_trade_fair_problems",
+    "wk_16_the_client_who_shouts",
+    "b2_79_making_a_complaint",
+    "lf_09_christmas_at_ours",
+    "grammar_a2_05_conditional_basic_passive"
+   ]
+  },
+  "excuse": {
+   "w": "excuse",
+   "pos": "noun",
+   "def": "a reason you give to avoid blame",
+   "ex": "Don't start with excuses.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "thinker_b2_35_sartre",
+    "ml_13_the_apology",
+    "b2_19_awkward_situations",
+    "lesson_27_past_perfect_continuous",
+    "qf_vocab_actual_current",
+    "talk_white_lies_a2b1"
+   ]
+  },
+  "refund": {
+   "w": "refund",
+   "pos": "noun",
+   "def": "money paid back to a customer",
+   "ex": "I gave her a full refund.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "su_a2_91_online_shopping",
+    "ml_25_the_review_they_want_down",
+    "rp_09_making_a_complaint",
+    "sb_03_handling_a_complaint_a2b1",
+    "b2_47_handling_complaints",
+    "ml_22_the_bad_seller",
+    "qf_pronunciation_noun_verb_stress",
+    "grammar_b1_06_conditionals"
+   ]
+  },
+  "recall": {
+   "w": "recall",
+   "pos": "verb",
+   "def": "when a company asks for products to be returned because they may be unsafe",
+   "ex": "The manufacturer issued a recall and asked every customer who had bought the product to return it.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "bc_menufoods_a2b1",
+    "bc_tylenol_a2b1",
+    "bc_vw_dieselgate_c1",
+    "nq_01_should_we_c1",
+    "persepolis_truth",
+    "skills_c1_leading_a_discussion",
+    "tib_blooms_b2",
+    "topic_memory_b2",
+    "acad_b2_13_exam_strategies",
+    "gr_c1_spotting_the_spin",
+    "bestiary",
+    "food_tech_quality_innovation",
+    "bc_climate_change_b2c1",
+    "epicurean_02_tetrapharmakos",
+    "a1p_30_review_unit3_complete",
+    "ielts_task1_phrase_flip_b2",
+    "qf_vocab_remember_remind_ext",
+    "lesson-04-memory-palace",
+    "lesson-20-learning-review",
+    "pron_c1_06_full_picture"
+   ]
+  },
+  "take responsibility": {
+   "w": "take responsibility",
+   "pos": "phrase",
+   "def": "to accept that something is your job to fix",
+   "ex": "The manager took responsibility for the delay.",
+   "lessons": [
+    "Business-Bootcamp-Lesson6-The-Boardroom",
+    "st_pro_09_the_crisis_story"
+   ]
+  },
+  "goal": {
+   "w": "goal",
+   "pos": "noun",
+   "def": "something you want to achieve",
+   "ex": "My goal is to work in a big hotel.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "interview_ready_1_about_you_a2b1",
+    "skills_a2_interview_starter",
+    "lesson_07_future_plans"
+   ]
+  },
+  "realistic": {
+   "w": "realistic",
+   "pos": "adjective",
+   "def": "possible to do; sensible",
+   "ex": "Is that deadline realistic?",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "topic_optimism_b2",
+    "b1_12_life_coaching",
+    "b1_25_career_development",
+    "bc_ielts_problem_solution_b2c1",
+    "ielts_lesson_9_problem_solution"
+   ]
+  },
+  "risk": {
+   "w": "risk",
+   "pos": "n",
+   "def": "the chance that a hazard causes harm",
+   "ex": "The risk of a fall from height is high.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "bc_alphabet_a2b1",
+    "bc_china_challenge_a2b1",
+    "bc_hanjin_a2b1",
+    "bc_intel_foundry_a2b1",
+    "bc_marvel_a2b1",
+    "bc_orsted_bet_the_company_a2",
+    "bc_translation_a2b1",
+    "nq_04_what_if_c1",
+    "tib_riskmatrix_b2",
+    "skills_b1_numbers_deadlines_risks_meetings",
+    "b2_07_is_tv_bad_for_us",
+    "b2_96_engineering_safety_concerns",
+    "discuss_b2c1_dealing_with_uncertainty",
+    "talk_extreme_sports_a2b1"
+   ]
+  },
+  "measurable": {
+   "w": "measurable",
+   "pos": "adjective",
+   "def": "possible to count or measure",
+   "ex": "Always try to give a measurable result, such as time or money saved.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "interview_ready_2_star_b2c1",
+    "bc_planning_priorities_c1",
+    "rs_y9_aut2_14_05",
+    "prof_c2_08_ethical_leadership",
+    "ielts_lesson_17_timed_practice_2",
+    "acad_b1_24_giving_examples"
+   ]
+  },
+  "responsible for": {
+   "w": "responsible for",
+   "pos": "phrase",
+   "def": "having the job of making something happen",
+   "ex": "Sam is responsible for the app.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan"
+   ]
+  },
+  "fallacy": {
+   "w": "fallacy",
+   "pos": "noun",
+   "def": "an idea that many people believe, but which is wrong",
+   "ex": "It is a fallacy that plans always work.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "gr_b2_the_conspiracy",
+    "acad_b1_22_understanding_arguments",
+    "native_speakerism_c1",
+    "sp_prep_c1_02"
+   ]
+  },
+  "expand": {
+   "w": "expand",
+   "pos": "verb",
+   "def": "to grow bigger",
+   "ex": "They want to expand into a second town.",
+   "lessons": [
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "su_a2_71_a_new_office",
+    "deep_space_03_universe"
+   ]
+  },
+  "meeting": {
+   "w": "meeting",
+   "pos": "noun",
+   "def": "when people come together to talk and decide things",
+   "ex": "We have a team meeting every Monday.",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "world_eu_directness_a2",
+    "behind_the_screen_thirteen_days_a2b1",
+    "sf_a1_04_a_working_day",
+    "qf_falsefriend_french_attendre",
+    "sf_a1_18_a_busy_day_at_the_office"
+   ]
+  },
+  "chair": {
+   "w": "chair",
+   "pos": "noun",
+   "def": "the person who leads a meeting",
+   "ex": "The chair is in the kitchen.",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "a1_my_house_furniture_popup",
+    "a1_the_little_boat_popup",
+    "a1s_47_toomuch",
+    "wk_08_chairing_the_meeting",
+    "sp_c1_72_chairing_discussions",
+    "sp_prep_c1_72"
+   ]
+  },
+  "agenda": {
+   "w": "agenda",
+   "pos": "noun",
+   "def": "a list of things to talk about in a meeting",
+   "ex": "What's on the agenda?",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "su_a2_68_joining_instructions",
+    "c1_pro_10_meeting_facilitation",
+    "skills_b1_simple_small_talk_for_work",
+    "wk_08_chairing_the_meeting"
+   ]
+  },
+  "on track": {
+   "w": "on track",
+   "pos": "phrase",
+   "def": "doing what was planned",
+   "ex": "Let's keep the meeting on track.",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "c1_pro_12_project_management",
+    "ml_09_the_comparison_trap"
+   ]
+  },
+  "sum up": {
+   "w": "sum up",
+   "pos": "phrasal verb",
+   "def": "to say the main points again, briefly",
+   "ex": "Can you sum up what we decided?",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "su_a2_45_presentation_skills",
+    "grammar_c1_10_advanced_pronouns_reference"
+   ]
+  },
+  "action": {
+   "w": "action",
+   "pos": "noun",
+   "def": "a job someone agrees to do after a meeting",
+   "ex": "Sam has two actions this week.",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview",
+    "lesson-09-pao-system"
+   ]
+  },
+  "memo": {
+   "w": "memo",
+   "pos": "noun",
+   "def": "a short written document for people at work",
+   "ex": "She wrote a two-page memo.",
+   "lessons": [
+    "Business-Bootcamp-Lesson8-The-Final-Interview"
+   ]
+  },
   "bed": {
    "w": "bed",
    "pos": "noun",
@@ -50654,20 +51650,6 @@ window.WORDBANK={
    "ex": "The table is in the kitchen.",
    "lessons": [
     "a1_my_house_furniture_popup"
-   ]
-  },
-  "chair": {
-   "w": "chair",
-   "pos": "noun",
-   "def": "a seat for one person",
-   "ex": "The chair is in the kitchen.",
-   "lessons": [
-    "a1_my_house_furniture_popup",
-    "a1_the_little_boat_popup",
-    "a1s_47_toomuch",
-    "wk_08_chairing_the_meeting",
-    "sp_c1_72_chairing_discussions",
-    "sp_prep_c1_72"
    ]
   },
   "fridge": {
@@ -52687,12 +53669,13 @@ window.WORDBANK={
   },
   "prize": {
    "w": "prize",
-   "pos": "v",
+   "pos": "noun",
    "def": "you win it for being very good",
-   "ex": "",
+   "ex": "The winner got a big prize.",
    "lessons": [
     "a1s_25_best",
     "a1s_48_quiz",
+    "talk_sport_and_fitness_a2b1",
     "techniques_the_gift_of_the_magi",
     "su_a2_41_my_past_story",
     "behind_the_screen_the_theory_of_everything_a2b1",
@@ -52763,6 +53746,7 @@ window.WORDBANK={
     "a1s_25_best",
     "a1s_50_home",
     "interview_ready_1_about_you_a2b1",
+    "talk_art_and_creativity_a2b1",
     "techniques_desirees_baby_a2b1",
     "techniques_the_remarkable_rocket_a2b1",
     "techniques_the_two_labyrinths_a2b1",
@@ -52991,9 +53975,11 @@ window.WORDBANK={
    "w": "free time",
    "pos": "noun",
    "def": "time when you don't work",
-   "ex": "In my free time I read.",
+   "ex": "I read a lot in my free time.",
    "lessons": [
     "a1s_28_hobbies",
+    "talk_art_and_creativity_a2b1",
+    "talk_free_time_a2b1",
     "talk_working_life_a2b1",
     "hobbies_free_time_a2",
     "su_a2_90_weekend_activities",
@@ -53152,6 +54138,7 @@ window.WORDBANK={
     "pol_06_nordics",
     "pol_06_nordics_a2",
     "talk_family_and_friends_a2b1",
+    "talk_science_and_inventions_a2b1",
     "techniques_jekyll_and_hyde_1_a2b1",
     "tib_johari_a2b1",
     "world_eu_nordic",
@@ -53169,12 +54156,13 @@ window.WORDBANK={
   },
   "machine": {
    "w": "machine",
-   "pos": "n",
+   "pos": "noun",
    "def": "it does a job for you",
    "ex": "This machine may help doctors in the future.",
    "lessons": [
     "a1s_30_work",
     "bc_may_might_could_a2",
+    "talk_science_and_inventions_a2b1",
     "behind_the_screen_the_imitation_game_a2b1",
     "explore_b1_need_for_speed",
     "short_history_leonardo_da_vinci_a2b1",
@@ -54480,10 +55468,11 @@ window.WORDBANK={
    "w": "team",
    "pos": "noun",
    "def": "a group who play together",
-   "ex": "I like working in a small team.",
+   "ex": "There are eleven players in a football team.",
    "lessons": [
     "a1s_48_quiz",
     "skills_a2_interview_starter",
+    "talk_sport_and_fitness_a2b1",
     "talk_working_life_a2b1",
     "world_oce_sport_a2",
     "rp_22_talking_about_sport_a2b1",
@@ -54563,6 +55552,7 @@ window.WORDBANK={
     "a1s_49_year",
     "talk_growing_up_a2b1",
     "talk_learning_for_life_a2b1",
+    "talk_luck_and_superstitions_a2b1",
     "techniques_eveline_a2b1",
     "qf_vocab_remember_remind_ext",
     "qf_collocation_remember_remind"
@@ -55163,7 +56153,6 @@ window.WORDBANK={
     "odyssey_robert_ii",
     "tib_eisenhower_b2",
     "bc_team_leader_delegation_c1",
-    "Business-Bootcamp-Lesson3-The-Project-Manager",
     "b1_25_career_development",
     "su_a2_44_working_smarter",
     "c1_pro_11_delegation",
@@ -56047,7 +57036,6 @@ window.WORDBANK={
     "bc_ada_lovelace_c1",
     "discuss_c1_time_travellers_argument",
     "tib_pestle_b2",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "dinosaur_heist",
     "cambridge_cae_test_paper_3",
     "sp_prep_b2_47",
@@ -56363,7 +57351,6 @@ window.WORDBANK={
     "news_desk_who_said_that",
     "bc_off_to_a_great_start_c1",
     "bc_rhetorical_devices_c1",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "acad_c2_04_teaching_english",
     "bp_c2_04_the_power_of_imprecision",
     "presenting_your_business",
@@ -56505,11 +57492,12 @@ window.WORDBANK={
   },
   "medicine": {
    "w": "medicine",
-   "pos": "n",
+   "pos": "noun",
    "def": "Something you take to get better when you are ill.",
    "ex": "Prozac is a medicine for depression.",
    "lessons": [
     "bc_airace_a2b1",
+    "talk_science_and_inventions_a2b1",
     "techniques_jekyll_and_hyde_3_a2b1",
     "rp_14_at_the_pharmacy_a2b1",
     "behind_the_screen_shutter_island_a2b1",
@@ -56526,22 +57514,6 @@ window.WORDBANK={
     "bc_airace_a2b1",
     "bc_zara_a2b1",
     "short_history_the_library_of_alexandria_a2b1"
-   ]
-  },
-  "price": {
-   "w": "price",
-   "pos": "n",
-   "def": "The money you pay to buy something.",
-   "ex": "The price fell by three quarters.",
-   "lessons": [
-    "bc_airace_a2b1",
-    "world_mena_souk_a2",
-    "sf_a1_11_the_meeting",
-    "short_history_the_great_depression_a2b1",
-    "techniques_the_bottle_imp_a2b1",
-    "a1p_13_going_shopping",
-    "talk_junk_food_tax_a2b1",
-    "sf_a1_20_three_offers"
    ]
   },
   "fall": {
@@ -56642,8 +57614,7 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "bc_airace_c1",
-    "skills_b1b2_trade_fair_followup",
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge"
+    "skills_b1b2_trade_fair_followup"
    ]
   },
   "pricing power": {
@@ -56765,22 +57736,6 @@ window.WORDBANK={
     "rp_06_asking_for_directions_a2b1",
     "grammar_a1_10_can_ability",
     "grammar_b1_09_reported_speech_advanced"
-   ]
-  },
-  "review": {
-   "w": "review",
-   "pos": "noun",
-   "def": "A short text where a customer says what they think about a hotel, a shop or a product.",
-   "ex": "The restaurant has very good reviews online.",
-   "lessons": [
-    "bc_airbnb_a2b1",
-    "talk_books_films_music_a2b1",
-    "su_a2_32_places_i_have_visited",
-    "c1_the_quarterly_story_for_leaders",
-    "skills_a2_trade_fair_simulation",
-    "a1p_05_review_foundation",
-    "lesson_10_a2_review_fluency_challenge",
-    "lesson-20-learning-review"
    ]
   },
   "investor": {
@@ -56968,20 +57923,6 @@ window.WORDBANK={
     "skills_a2_trade_fair_first_contact"
    ]
   },
-  "profit": {
-   "w": "profit",
-   "pos": "n",
-   "def": "The money you keep after you pay all your costs.",
-   "ex": "The café made a small profit in its first year.",
-   "lessons": [
-    "bc_alphabet_a2b1",
-    "bc_apple1997_a2b1",
-    "bc_kodak_a2b1",
-    "thinker_b2_30_marx",
-    "Business-Bootcamp-Lesson4-The-Numbers",
-    "b2_30_a_good_investment"
-   ]
-  },
   "invest": {
    "w": "invest",
    "pos": "verb — invested",
@@ -57008,28 +57949,6 @@ window.WORDBANK={
     "bc_intel_foundry_a2b1",
     "bc_lego_a2b1",
     "bc_rivian_ev_a2b1"
-   ]
-  },
-  "risk": {
-   "w": "risk",
-   "pos": "n",
-   "def": "the chance that a hazard causes harm",
-   "ex": "The risk of a fall from height is high.",
-   "lessons": [
-    "bc_alphabet_a2b1",
-    "bc_china_challenge_a2b1",
-    "bc_hanjin_a2b1",
-    "bc_intel_foundry_a2b1",
-    "bc_marvel_a2b1",
-    "bc_orsted_bet_the_company_a2",
-    "bc_translation_a2b1",
-    "nq_04_what_if_c1",
-    "tib_riskmatrix_b2",
-    "skills_b1_numbers_deadlines_risks_meetings",
-    "b2_07_is_tv_bad_for_us",
-    "b2_96_engineering_safety_concerns",
-    "discuss_b2c1_dealing_with_uncertainty",
-    "talk_extreme_sports_a2b1"
    ]
   },
   "grow": {
@@ -57209,18 +58128,6 @@ window.WORDBANK={
     "bc_lego_a2b1",
     "techniques_the_gift_of_the_magi_a2b1",
     "tib_foodpyramid_b2"
-   ]
-  },
-  "loss": {
-   "w": "loss",
-   "pos": "n",
-   "def": "When a company spends more money than it earns. The opposite of a profit.",
-   "ex": "The loss in 1997 was about one billion dollars.",
-   "lessons": [
-    "bc_apple1997_a2b1",
-    "bc_openai_agi_a2b1",
-    "bc_wework_a2b1",
-    "behind_the_screen_the_tree_of_life_a2b1"
    ]
   },
   "focus": {
@@ -57808,7 +58715,6 @@ window.WORDBANK={
     "bc_bluebuffalo_a2b1",
     "bc_china_challenge_a2b1",
     "tib_fiveforces_b2",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
     "c1_pro_22_supply_chain",
     "nq_07_mixed_c1",
     "skills_b1_numbers_deadlines_risks_meetings",
@@ -57843,7 +58749,7 @@ window.WORDBANK={
   },
   "mistake": {
    "w": "mistake",
-   "pos": "n",
+   "pos": "noun",
    "def": "Something you do wrong, but you did not want to.",
    "ex": "He made a silly mistake.\" / \"Sorry, that was my mistake.",
    "lessons": [
@@ -57852,6 +58758,7 @@ window.WORDBANK={
     "bc_postit_a2b1",
     "interview_ready_2_star_a2b1",
     "psy_03_follow_the_crowd_a2b1",
+    "talk_science_and_inventions_a2b1",
     "techniques_dr_heideggers_experiment_a2b1",
     "techniques_luck_a2b1",
     "behind_the_screen_moneyball_a2b1",
@@ -57863,30 +58770,6 @@ window.WORDBANK={
     "sp_prep_a2_09",
     "talk_ai_and_language_learning_a2b1",
     "qf_collocation_do_take_exam"
-   ]
-  },
-  "deadline": {
-   "w": "deadline",
-   "pos": "noun",
-   "def": "The date when something must be finished.",
-   "ex": "The deadline shaped every decision about the plane.",
-   "lessons": [
-    "bc_boeing_a2b1",
-    "bc_golive_a2b1",
-    "duolingo_det_practice_4",
-    "interview_ready_2_star_a2b1",
-    "world_eu_punctuality",
-    "world_eu_punctuality_a2",
-    "acad_b1_26_time_management",
-    "rp_37_at_the_consulate",
-    "b1_25_career_development",
-    "su_a2_44_working_smarter",
-    "c1_pro_03_delivering_bad_news",
-    "skills_b1_numbers_deadlines_risks_meetings",
-    "sp_b1_24_clarification",
-    "talk_homework_a2b1",
-    "grammar_b1_04_modals_obligation_deduction",
-    "qf_collocation_remember_remind"
    ]
   },
   "sensor": {
@@ -57983,16 +58866,6 @@ window.WORDBANK={
     "su_a2_05_comparing_cultures",
     "c1_pro_18_onboarding",
     "talk_ai_and_language_learning_a2b1"
-   ]
-  },
-  "speak up": {
-   "w": "speak up",
-   "pos": "phr v",
-   "def": "To say what you think, especially when it is difficult or unpopular.",
-   "ex": "Engineers no longer felt able to speak up.",
-   "lessons": [
-    "bc_boeing_a2b1",
-    "bc_confident_meetings_c1"
    ]
   },
   "derivative": {
@@ -58405,11 +59278,12 @@ window.WORDBANK={
   },
   "by chance": {
    "w": "by chance",
-   "pos": "phr",
+   "pos": "phrase",
    "def": "By accident; not planned.",
    "ex": "We met completely by chance, at an airport.",
    "lessons": [
-    "bc_connecting_the_dots_b2"
+    "bc_connecting_the_dots_b2",
+    "talk_luck_and_superstitions_a2b1"
    ]
   },
   "look back": {
@@ -58563,18 +59437,6 @@ window.WORDBANK={
    "ex": "Finding Nemo was a huge hit.",
    "lessons": [
     "bc_disneypixar_a2b1"
-   ]
-  },
-  "deal": {
-   "w": "deal",
-   "pos": "n",
-   "def": "An agreement to buy, sell or work together.",
-   "ex": "The deal cost Disney about 7.4 billion dollars.",
-   "lessons": [
-    "bc_disneypixar_a2b1",
-    "techniques_how_much_land_a2b1",
-    "breaking_news_netflix_warner_bros_jan_2026",
-    "first_impressions_small_talk"
    ]
   },
   "leader": {
@@ -59984,12 +60846,13 @@ window.WORDBANK={
   },
   "invention": {
    "w": "invention",
-   "pos": "n",
+   "pos": "noun",
    "def": "A new thing that nobody made before. The verb is to invent.",
    "ex": "The digital camera was a Kodak invention.",
    "lessons": [
     "bc_kodak_a2b1",
     "short_history_the_renaissance",
+    "talk_science_and_inventions_a2b1",
     "gr_b2_time_auction",
     "gr_warmup_a2_hot_takes_technology",
     "behind_the_screen_oppenheimer_a2b1",
@@ -60062,23 +60925,6 @@ window.WORDBANK={
    "lessons": [
     "bc_kodak_c1",
     "lesson_space_advanced_EXPANDED"
-   ]
-  },
-  "margin": {
-   "w": "margin",
-   "pos": "n",
-   "def": "gross / operating / net margin; high-margin, thin-margin. Film earned extraordinarily high margins; digital hardware earned almost none — that asymmetry is the whole case.",
-   "ex": "",
-   "lessons": [
-    "bc_kodak_c1",
-    "grammar_c1_17_counterfactual_conditionals",
-    "say_number_c1",
-    "tib_fiveforces_b2",
-    "gr_b2_the_upgrade",
-    "skills_b1b2_trade_fair_negotiating",
-    "Business-Bootcamp-Lesson4-The-Numbers",
-    "may_might_could_professional",
-    "acad_b1_02_taking_notes"
    ]
   },
   "patent": {
@@ -60732,11 +61578,12 @@ window.WORDBANK={
   },
   "famous": {
    "w": "famous",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Known by very many people.",
    "ex": "He is a famous man.\" / \"Paris is a famous city.",
    "lessons": [
     "bc_marvel_a2b1",
+    "talk_food_and_eating_a2b1",
     "techniques_luck_a2b1",
     "world_ssa_music_a2",
     "short_history_vincent_van_gogh_a2b1",
@@ -60745,12 +61592,11 @@ window.WORDBANK={
   },
   "earn": {
    "w": "earn",
-   "pos": "verb",
+   "pos": "v",
    "def": "To get money for your work or from selling something.",
    "ex": "The film earned about 585 million dollars.",
    "lessons": [
     "bc_marvel_a2b1",
-    "talk_working_life_a2b1",
     "gr_warmup_a2_hot_takes_money",
     "gr_warmup_a2_hot_takes_sport",
     "su_a2_41_my_past_story",
@@ -60863,11 +61709,12 @@ window.WORDBANK={
   },
   "robot": {
    "w": "robot",
-   "pos": "n",
+   "pos": "noun",
    "def": "A machine that can move and do jobs, sometimes like a person.",
    "ex": "A robot could clean my house one day!",
    "lessons": [
     "bc_may_might_could_a2",
+    "talk_science_and_inventions_a2b1",
     "world_ea_technology_a2",
     "behind_the_screen_blade_runner_a2b1",
     "su_a2_48_solving_problems",
@@ -60911,34 +61758,6 @@ window.WORDBANK={
     "sf_a1_07_welcome_to_london",
     "a1p_13_going_shopping",
     "a1p_46_used_to"
-   ]
-  },
-  "recall": {
-   "w": "recall",
-   "pos": "verb",
-   "def": "When a company asks customers to bring a product back because it is not safe.",
-   "ex": "The manufacturer issued a recall and asked every customer who had bought the product to return it.",
-   "lessons": [
-    "bc_menufoods_a2b1",
-    "bc_tylenol_a2b1",
-    "bc_vw_dieselgate_c1",
-    "nq_01_should_we_c1",
-    "persepolis_truth",
-    "skills_c1_leading_a_discussion",
-    "tib_blooms_b2",
-    "topic_memory_b2",
-    "acad_b2_13_exam_strategies",
-    "gr_c1_spotting_the_spin",
-    "bestiary",
-    "food_tech_quality_innovation",
-    "bc_climate_change_b2c1",
-    "epicurean_02_tetrapharmakos",
-    "a1p_30_review_unit3_complete",
-    "ielts_task1_phrase_flip_b2",
-    "qf_vocab_remember_remind_ext",
-    "lesson-04-memory-palace",
-    "lesson-20-learning-review",
-    "pron_c1_06_full_picture"
    ]
   },
   "protein": {
@@ -60997,23 +61816,6 @@ window.WORDBANK={
     "short_history_marie_antoinette_a2b1",
     "short_history_easter_island_a2b1",
     "grammar_b2_11_cleft_sentences_emphasis"
-   ]
-  },
-  "apologise": {
-   "w": "apologise",
-   "pos": "verb — apologised",
-   "def": "To say sorry.",
-   "ex": "The company apologised to its customers.",
-   "lessons": [
-    "bc_menufoods_a2b1",
-    "speaking_b1_the_tone_desk",
-    "world_na_canadians",
-    "lf_45_the_late_friend",
-    "skills_a2_trade_fair_problems",
-    "wk_16_the_client_who_shouts",
-    "b2_79_making_a_complaint",
-    "lf_09_christmas_at_ours",
-    "grammar_a2_05_conditional_basic_passive"
    ]
   },
   "check": {
@@ -62159,17 +62961,6 @@ window.WORDBANK={
     "talk_volunteering_a2b1"
    ]
   },
-  "value": {
-   "w": "value",
-   "pos": "n",
-   "def": "A belief about what is right and important. Usually plural: values.",
-   "ex": "Honesty and kindness are the values my grandparents gave me.",
-   "lessons": [
-    "bc_patagonia_a2b1",
-    "thinker_b2_32_nietzsche",
-    "gr_warmup_c1_hot_takes_iceberg"
-   ]
-  },
   "tax": {
    "w": "tax",
    "pos": "n",
@@ -62310,11 +63101,12 @@ window.WORDBANK={
   },
   "scientist": {
    "w": "scientist",
-   "pos": "n",
+   "pos": "noun",
    "def": "A person who studies the world with tests and careful work.",
    "ex": "A scientist found a new kind of plastic.",
    "lessons": [
     "bc_postit_a2b1",
+    "talk_science_and_inventions_a2b1",
     "techniques_jekyll_and_hyde_4_a2b1",
     "short_history_marie_curie_a2b1"
    ]
@@ -63177,7 +63969,6 @@ window.WORDBANK={
     "discuss_c1_the_steady_voice",
     "thinker_b2_37_arendt",
     "rs_y10_sum1_23_05",
-    "Business-Bootcamp-Lesson3-The-Project-Manager",
     "operation_absolute_resolve_lesson",
     "bc_ai_responsibility_c1"
    ]
@@ -63298,17 +64089,6 @@ window.WORDBANK={
     "odyssey_john"
    ]
   },
-  "brand": {
-   "w": "brand",
-   "pos": "n",
-   "def": "The name a company gives to its product, so people know it.",
-   "ex": "Tylenol was the most popular painkiller brand in America.",
-   "lessons": [
-    "bc_tylenol_a2b1",
-    "bc_zara_a2b1",
-    "bc_building_your_brand_c1"
-   ]
-  },
   "copycat": {
    "w": "copycat",
    "pos": "",
@@ -63405,25 +64185,13 @@ window.WORDBANK={
   },
   "cheat": {
    "w": "cheat",
-   "pos": "v",
+   "pos": "verb",
    "def": "To break the rules secretly so that you win.",
    "ex": "The software cheated in the emissions test.",
    "lessons": [
     "bc_vw_a2b1",
+    "talk_sport_and_fitness_a2b1",
     "techniques_the_emperors_new_clothes_a2b1"
-   ]
-  },
-  "admit": {
-   "w": "admit",
-   "pos": "verb — admitted",
-   "def": "To say that something bad is true.",
-   "ex": "He asks to be admitted, and is told that he cannot be — not yet.",
-   "lessons": [
-    "bc_vw_a2b1",
-    "psyp_10_who_decides_whats_normal_a2b1",
-    "techniques_before_the_law",
-    "tib_johari_a2b1",
-    "ml_18_the_thing_you_shared"
    ]
   },
   "scandal": {
@@ -65075,7 +65843,6 @@ window.WORDBANK={
     "discuss_c1_when_the_story_stops_holding",
     "news_desk_who_said_that",
     "short_history_the_berlin_wall",
-    "Business-Bootcamp-Lesson8-The-Final-Interview",
     "bp_c2_04_the_power_of_imprecision",
     "talk_fame_and_privacy_b2c1"
    ]
@@ -65233,7 +66000,6 @@ window.WORDBANK={
     "thinker_b2_10_zeno",
     "world_sa_smiles",
     "gr_c1_the_press_conference",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "bestiary_discourse_frame",
     "wk_18_made_redundant",
     "wk_27_breaking_the_news",
@@ -66311,7 +67077,6 @@ window.WORDBANK={
     "rs_y7_sum1_05_04",
     "bc_passion_for_danger_c1",
     "spain_rail_disaster",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "c1_pro_11_delegation",
     "cancel_culture_proper",
     "leading_under_pressure",
@@ -67524,7 +68289,6 @@ window.WORDBANK={
     "techniques_in_a_grove",
     "gr_b2_the_courtroom",
     "gr_b2_the_dilemma",
-    "Business-Bootcamp-Lesson3-The-Project-Manager",
     "lf_01_the_car_keys",
     "bc_conspiracy_theories_b2c1",
     "bc_ethics_of_ai_c1",
@@ -68072,9 +68836,10 @@ window.WORDBANK={
    "w": "level the playing field",
    "pos": "phrase",
    "def": "to remove unfair advantages so that everyone competes on equal terms.",
-   "ex": "",
+   "ex": "Video replays level the playing field for small teams.",
    "lessons": [
-    "bq_07_is_luck_fair_c1"
+    "bq_07_is_luck_fair_c1",
+    "talk_sport_and_fitness_b2c1"
    ]
   },
   "privileged": {
@@ -68703,7 +69468,6 @@ window.WORDBANK={
     "rp_20_at_the_library",
     "rp_24_a_noisy_neighbour",
     "skills_b1b2_trade_fair_objections",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "everyday_echoes_phrase_bank",
     "wk_03_the_presentation",
     "wk_25_the_joke",
@@ -71042,7 +71806,6 @@ window.WORDBANK={
    "ex": "If you ramble, your listeners stop asking what you mean and start wondering when you will finish.",
    "lessons": [
     "end_point_c1",
-    "Business-Bootcamp-Lesson1-The-Pitch",
     "presenting_your_business",
     "sp_c1_74_impromptu_speaking"
    ]
@@ -71899,7 +72662,6 @@ window.WORDBANK={
     "gr_c1_devils_advocate",
     "bc_negotiating_c1",
     "skills_c1_trade_fair_closing_deals",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
     "prof_c1_02_negotiation_tactics",
     "wk_05_negotiating",
     "cae_essay_practice_1",
@@ -72046,20 +72808,6 @@ window.WORDBANK={
    "lessons": [
     "ib_poetry_01_reading_an_unseen_poem",
     "writing_poetry_revision"
-   ]
-  },
-  "position": {
-   "w": "position",
-   "pos": "verb",
-   "def": "to guide how the reader responds to something",
-   "ex": "The calm tone positions the reader to feel uneasy.",
-   "lessons": [
-    "ib_poetry_01_reading_an_unseen_poem",
-    "bestiary_discourse_position",
-    "a1p_09_where_is_it",
-    "Ielts1",
-    "ielts_lesson_1_academic_paragraphs",
-    "qf_vocab_job_work"
    ]
   },
   "image cluster": {
@@ -72658,6 +73406,7 @@ window.WORDBANK={
    "lessons": [
     "ielts_speaking_pronunciation",
     "pron_c1_00_rp_guide",
+    "talk_language_and_communication_a2b1",
     "topic_english_language_b2",
     "world_la_language",
     "world_la_language_a2",
@@ -73201,27 +73950,6 @@ window.WORDBANK={
     "b1_49_mental_health"
    ]
   },
-  "goal": {
-   "w": "goal",
-   "pos": "n",
-   "def": "something you want to do in the future",
-   "ex": "My goal is to work in a big hotel.",
-   "lessons": [
-    "interview_ready_1_about_you_a2b1",
-    "skills_a2_interview_starter",
-    "lesson_07_future_plans"
-   ]
-  },
-  "role": {
-   "w": "role",
-   "pos": "n",
-   "def": "a job and the part it plays in an organisation",
-   "ex": "That's why this role caught my eye.",
-   "lessons": [
-    "interview_ready_1_about_you_b2c1",
-    "epicurean_13_virtues_as_means"
-   ]
-  },
   "step up": {
    "w": "step up",
    "pos": "n",
@@ -73368,20 +74096,6 @@ window.WORDBANK={
     "acad_b1_14_exam_preparation",
     "su_a2_44_working_smarter",
     "cae_essay_practice_3"
-   ]
-  },
-  "measurable": {
-   "w": "measurable",
-   "pos": "adj",
-   "def": "able to be shown clearly in numbers",
-   "ex": "Always try to give a measurable result, such as time or money saved.",
-   "lessons": [
-    "interview_ready_2_star_b2c1",
-    "bc_planning_priorities_c1",
-    "rs_y9_aut2_14_05",
-    "prof_c2_08_ethical_leadership",
-    "ielts_lesson_17_timed_practice_2",
-    "acad_b1_24_giving_examples"
    ]
   },
   "strength": {
@@ -73557,6 +74271,7 @@ window.WORDBANK={
     "pol_07_debate_a2",
     "speaking_b1_the_tone_desk",
     "talk_food_and_eating_a2b1",
+    "talk_language_and_communication_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "tib_tuckman_b2",
     "world_ea_politeness_a2",
@@ -73626,32 +74341,12 @@ window.WORDBANK={
     "skills_c1_interview_starter",
     "world_mena_souk",
     "bc_negotiating_c1",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
     "b1_23_business_travel_socialising",
     "business_meetings_course_guide",
     "talk_adult_friendships_b2c1",
     "bc_build_relationships_writing_c1",
     "sp_b1_27_acknowledging_views",
     "sp_c1_71_humor_wordplay"
-   ]
-  },
-  "negotiate": {
-   "w": "negotiate",
-   "pos": "v",
-   "def": "to discuss something in order to reach an agreement both sides accept",
-   "ex": "He negotiated a higher salary and an extra week of holiday.",
-   "lessons": [
-    "interview_ready_4_mock_b2c1",
-    "odyssey_david_ii",
-    "short_history_ching_shih",
-    "short_history_the_partition_of_india",
-    "techniques_the_ransom_of_red_chief",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
-    "books_changed_world_lesson",
-    "grammar_b2_20_making_plans",
-    "b2_anchoring",
-    "lf_06_the_house",
-    "b2_35_getting_a_pay_rise"
    ]
   },
   "package": {
@@ -74356,7 +75051,6 @@ window.WORDBANK={
    "lessons": [
     "meet_the_family",
     "talk_books_films_music_b2c1",
-    "talk_free_time_b2c1",
     "chatterbox_2_show_me_your_weird",
     "crime_history_c1_part1"
    ]
@@ -75583,7 +76277,6 @@ window.WORDBANK={
     "short_history_the_battle_of_waterloo",
     "techniques_the_boarded_window",
     "bc_women_political_leaders_c1",
-    "Business-Bootcamp-Lesson3-The-Project-Manager",
     "cae_essay_practice_3"
    ]
   },
@@ -76489,25 +77182,6 @@ window.WORDBANK={
    "lessons": [
     "odyssey_duncan_i",
     "odyssey_elizabeth_i"
-   ]
-  },
-  "reputation": {
-   "w": "reputation",
-   "pos": "n",
-   "def": "what people believe about someone.",
-   "ex": "The hotel's reputation was so good that it was fully booked for a year.",
-   "lessons": [
-    "odyssey_duncan_i",
-    "odyssey_eadwig",
-    "odyssey_richard_iii",
-    "techniques_luck",
-    "techniques_tobermory",
-    "tib_fishbone_b2",
-    "acad_b2_06_referencing",
-    "wk_33_the_deadline",
-    "b2_47_handling_complaints",
-    "bc_building_your_brand_c1",
-    "editor_dilemmas_game"
    ]
   },
   "frail": {
@@ -80585,31 +81259,6 @@ window.WORDBANK={
     "odyssey_stephen"
    ]
   },
-  "compromise": {
-   "w": "compromise",
-   "pos": "noun",
-   "def": "an agreement where both sides give something.",
-   "ex": "Ten o'clock at weekends was a good compromise.",
-   "lessons": [
-    "odyssey_stephen",
-    "pol_03_parties",
-    "pol_03_parties_a2",
-    "speaking_c1_the_tone_desk_home_and_school",
-    "gr_b2_the_pressure_cooker",
-    "gr_c1_the_negotiator",
-    "bc_negotiating_c1",
-    "acad_b1_09_working_in_pairs",
-    "b1_25_career_development",
-    "c2_pro_19_conflict_transformation",
-    "epicurean_29_legacy_tensions",
-    "prof_c2_10_future_of_work",
-    "skills_b1_sharing_opinions_politely",
-    "b2_24_clarity_is_key",
-    "sp_c1_64_negotiation",
-    "sp_prep_b1_31",
-    "b2_35_getting_a_pay_rise"
-   ]
-  },
   "adopt": {
    "w": "adopt",
    "pos": "v",
@@ -81239,15 +81888,6 @@ window.WORDBANK={
     "persepolis_bc_revolution"
    ]
   },
-  "slogan": {
-   "w": "slogan",
-   "pos": "noun",
-   "def": "a short, memorable phrase used to promote a cause, a product or a political idea.",
-   "ex": "",
-   "lessons": [
-    "persepolis_bc_revolution"
-   ]
-  },
   "fervour": {
    "w": "fervour",
    "pos": "noun",
@@ -81276,22 +81916,6 @@ window.WORDBANK={
    "lessons": [
     "persepolis_bc_story",
     "cpe_read_c1_07_false_memories"
-   ]
-  },
-  "credible": {
-   "w": "credible",
-   "pos": "adjective",
-   "def": "able to be believed; trustworthy.",
-   "ex": "A credible witness is someone you can believe because they have no reason to lie and their details fit together.",
-   "lessons": [
-    "persepolis_bc_story",
-    "persepolis_truth",
-    "psy_04_can_you_trust_memory_b2c1",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
-    "acad_b1_16_finding_information",
-    "the_art_of_the_impression",
-    "b2_51_presenting_data",
-    "sp_prep_b2_57"
    ]
   },
   "selective": {
@@ -82167,12 +82791,14 @@ window.WORDBANK={
   },
   "opinion": {
    "w": "opinion",
-   "pos": "n",
+   "pos": "noun",
    "def": "a belief or view that is not necessarily based on fact.",
-   "ex": "What is your opinion?",
+   "ex": "In my opinion, chess is a sport.",
    "lessons": [
     "piranesi_bc_meaning",
     "pol_07_debate_a2",
+    "talk_art_and_creativity_a2b1",
+    "talk_sport_and_fitness_a2b1",
     "gr_warmup_a2_hot_takes_animals",
     "gr_warmup_a2_hot_takes_books",
     "gr_warmup_a2_hot_takes_cities",
@@ -82909,12 +83535,13 @@ window.WORDBANK={
   },
   "fair": {
    "w": "fair",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "right for everyone, with no favourite",
    "ex": "A good law is fair to everyone.",
    "lessons": [
     "pol_08_news_a2",
     "pol_09_checks_a2",
+    "talk_sport_and_fitness_a2b1",
     "techniques_idgah_a2b1",
     "world_oce_laidback_a2",
     "ml_19_the_comment_row",
@@ -83037,12 +83664,13 @@ window.WORDBANK={
   },
   "experiment": {
    "w": "experiment",
-   "pos": "n",
+   "pos": "noun",
    "def": "a careful test that scientists do to learn something new",
    "ex": "We did a small experiment at home: no phones at dinner for a week.",
    "lessons": [
     "psy_01_marshmallow_a2b1",
     "psy_03_follow_the_crowd_a2b1",
+    "talk_science_and_inventions_a2b1",
     "techniques_dr_heideggers_experiment",
     "techniques_dr_heideggers_experiment_a2b1",
     "general_listening_b2_pitch_drop_interactive",
@@ -84487,7 +85115,6 @@ window.WORDBANK={
     "bc_passion_for_food_b2c1",
     "skills_c1_trade_fair_strategic_pitch",
     "su_a2_66_more_than_words",
-    "Business-Bootcamp-Lesson1-The-Pitch",
     "business_meetings_course_guide",
     "c1_pro_08_internal_pitching",
     "wk_31_the_sceptical_client",
@@ -88055,7 +88682,6 @@ window.WORDBANK={
     "techniques_idgah",
     "techniques_the_gift_of_the_magi",
     "rp_17_haggling_at_a_market",
-    "Business-Bootcamp-Lesson2-The-Negotiation",
     "ml_28_selling_your_sofa"
    ]
   },
@@ -88102,9 +88728,10 @@ window.WORDBANK={
    "w": "double-edged sword",
    "pos": "idiom",
    "def": "something that has both a good side and a dangerous or harmful side.",
-   "ex": "",
+   "ex": "Social media is a double-edged sword.",
    "lessons": [
-    "short_history_marie_curie"
+    "short_history_marie_curie",
+    "talk_science_and_inventions_b2c1"
    ]
   },
   "mobilise": {
@@ -89801,7 +90428,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_conquest_of_everest",
     "techniques_the_gift_of_the_magi",
-    "Business-Bootcamp-Lesson6-The-Boardroom",
     "cae_essay_practice_3"
    ]
   },
@@ -90017,7 +90643,6 @@ window.WORDBANK={
     "short_history_the_east_india_company",
     "world_ssa_safari",
     "st_pro_05_the_reframe",
-    "Business-Bootcamp-Lesson4-The-Numbers",
     "discuss_c1_advice_industry"
    ]
   },
@@ -91926,11 +92551,12 @@ window.WORDBANK={
   },
   "scared": {
    "w": "scared",
-   "pos": "",
+   "pos": "adjective",
    "def": "means the same. afraid = feeling fear. \"At night he was afraid of the strange sounds.\"",
-   "ex": "",
+   "ex": "My little brother is scared of the dark.",
    "lessons": [
     "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_luck_and_superstitions_a2b1",
     "behind_the_screen_the_truman_show_a2b1",
     "sp_prep_a2_13"
    ]
@@ -93021,11 +93647,12 @@ window.WORDBANK={
   },
   "hands-on": {
    "w": "hands-on",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "directly involved in doing the practical work, not only directing it",
    "ex": "The course was very hands-on: we spent most of the day building things.",
    "lessons": [
     "skills_c1_interview_starter",
+    "talk_science_and_inventions_b2c1",
     "tib_kolb_b2",
     "st_pro_04_show_dont_tell",
     "Learning Experiences",
@@ -93042,7 +93669,6 @@ window.WORDBANK={
     "gr_warmup_c1_hot_takes_iceberg",
     "st_pro_08_stories_that_change_minds",
     "st_pro_11_thought_leadership",
-    "Business-Bootcamp-Lesson8-The-Final-Interview",
     "c2_pro_10_public_speaking",
     "curious_conversations_language_shapes_thought",
     "sp_b2_43_sophisticated_stalling",
@@ -93057,19 +93683,6 @@ window.WORDBANK={
    "lessons": [
     "skills_c1_interview_starter",
     "gr_warmup_b2_hot_takes_failure"
-   ]
-  },
-  "explain": {
-   "w": "explain",
-   "pos": "verb",
-   "def": "it asks for reasons.",
-   "ex": "She explains grammar very clearly.",
-   "lessons": [
-    "skills_c1_leading_a_discussion",
-    "talk_learning_for_life_a2b1",
-    "christmas_would_you_rather",
-    "explore_a2_garden_plans",
-    "a1p_21_right_now"
    ]
   },
   "connect": {
@@ -93157,8 +93770,7 @@ window.WORDBANK={
    "lessons": [
     "skills_c1_senior_interview_2_leadership",
     "work_story_first_person_to_say_red",
-    "bc_solar_uptake_schemes_c1",
-    "Business-Bootcamp-Lesson3-The-Project-Manager"
+    "bc_solar_uptake_schemes_c1"
    ]
   },
   "dependency": {
@@ -93433,22 +94045,6 @@ window.WORDBANK={
     "qf_falsefriend_polish_sympathyczny"
    ]
   },
-  "request": {
-   "w": "request",
-   "pos": "noun",
-   "def": "the act of asking for something politely",
-   "ex": "I have a small request: could you close the door?",
-   "lessons": [
-    "speaking_b1_the_tone_desk",
-    "su_a2_43_making_requests",
-    "ct_b1_24_clarification_building_blocks",
-    "b2_87_organising_event",
-    "a1p_16_can_you_help",
-    "aviation_eapt_07",
-    "lesson_21_reported_questions_commands",
-    "qf_falsefriend_french_demander"
-   ]
-  },
   "overboard": {
    "w": "overboard",
    "pos": "adverb",
@@ -93674,27 +94270,6 @@ window.WORDBANK={
    "ex": "Stop being so bossy with your little sister.",
    "lessons": [
     "speaking_c1_the_tone_desk_home_and_school"
-   ]
-  },
-  "persuade": {
-   "w": "persuade",
-   "pos": "verb",
-   "def": "make somebody agree to do something by giving good reasons",
-   "ex": "The salesman couldn't persuade her, but her sister did in five minutes.",
-   "lessons": [
-    "speaking_c1_the_tone_desk_home_and_school",
-    "tib_diffusion_b2",
-    "gr_b2_the_pressure_cooker",
-    "bc_powerful_presentations_c1",
-    "st_pro_08_stories_that_change_minds",
-    "su_a2_75_presentation_structure",
-    "b1_41_giving_presentation",
-    "c1_pro_09_business_writing",
-    "cambridge_cae_writing_reports_proposals",
-    "ielts_spelling_results_day",
-    "sp_prep_b2_57",
-    "lesson-13-presentations",
-    "grammar_b2_08_reporting_verbs_patterns"
    ]
   },
   "considerate": {
@@ -94181,6 +94756,161 @@ window.WORDBANK={
     "strange_norrell_bookclub"
    ]
   },
+  "museum": {
+   "w": "museum",
+   "pos": "noun",
+   "def": "a building where you can look at art or old and interesting things",
+   "ex": "We went to the museum on Sunday.",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "gr_warmup_a2_hot_takes_holidays",
+    "short_history_the_rosetta_stone_a2b1"
+   ]
+  },
+  "street art": {
+   "w": "street art",
+   "pos": "noun",
+   "def": "pictures painted on walls and buildings outside",
+   "ex": "There is a lot of street art in my city.",
+   "lessons": [
+    "talk_art_and_creativity_a2b1"
+   ]
+  },
+  "beautiful": {
+   "w": "beautiful",
+   "pos": "adjective",
+   "def": "very nice to look at or listen to",
+   "ex": "That painting is beautiful.",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "techniques_winter_dreams_a2b1",
+    "a1p_19_describing_things"
+   ]
+  },
+  "boring": {
+   "w": "boring",
+   "pos": "adjective",
+   "def": "not interesting at all",
+   "ex": "The film was long and boring.",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "talk_books_films_music_a2b1",
+    "explore_a2_gardening",
+    "a1p_19_describing_things",
+    "grammar_a1_11_comparatives_superlatives"
+   ]
+  },
+  "instrument": {
+   "w": "instrument",
+   "pos": "noun",
+   "def": "a thing you use to play music, like a guitar or piano",
+   "ex": "Can you play an instrument?",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "talk_books_films_music_a2b1",
+    "gr_warmup_a2_hot_takes_music",
+    "lesson_11_can_could_be_able_to",
+    "lesson_11_can_could_be_able_to_1",
+    "grammar_b1_02_past_tense_mastery"
+   ]
+  },
+  "idea": {
+   "w": "idea",
+   "pos": "noun",
+   "def": "a new thought or plan in your head",
+   "ex": "Albert had a good idea.\" / \"I have an idea — let's open a shop!",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "techniques_the_verger_a2b1",
+    "a1p_25_review_expressing_ideas"
+   ]
+  },
+  "real": {
+   "w": "real",
+   "pos": "adjective",
+   "def": "true, not copied or pretend",
+   "ex": "The necklace was not real — it was cheap glass.",
+   "lessons": [
+    "talk_art_and_creativity_a2b1",
+    "techniques_the_necklace_a2b1",
+    "talk_influencers_a2b1"
+   ]
+  },
+  "from scratch": {
+   "w": "from scratch",
+   "pos": "phrase",
+   "def": "from the very beginning, without using anything ready-made",
+   "ex": "She built the table from scratch.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1",
+    "c1c2_the_ulysses_contract_for_leaders",
+    "talk_cooking_at_home_b2c1"
+   ]
+  },
+  "lose track of time": {
+   "w": "lose track of time",
+   "pos": "idiom",
+   "def": "to be so busy or happy that you forget what time it is",
+   "ex": "When I paint, I completely lose track of time.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1",
+    "talk_free_time_b2c1"
+   ]
+  },
+  "brighten up": {
+   "w": "brighten up",
+   "pos": "phrasal verb",
+   "def": "to make a place more colourful and cheerful",
+   "ex": "The new mural really brightens up the station.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
+  "cross the line": {
+   "w": "cross the line",
+   "pos": "idiom",
+   "def": "to go further than is acceptable",
+   "ex": "Painting on someone's front door crosses the line.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
+  "miss the point": {
+   "w": "miss the point",
+   "pos": "idiom",
+   "def": "to not understand the most important part of something",
+   "ex": "If you only ask what it cost, you miss the point.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
+  "out of practice": {
+   "w": "out of practice",
+   "pos": "phrase",
+   "def": "not as good as before because you have not done it for a long time",
+   "ex": "I used to play piano, but I am out of practice.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
+  "think outside the box": {
+   "w": "think outside the box",
+   "pos": "idiom",
+   "def": "to have new and unusual ideas instead of the usual ones",
+   "ex": "Our teacher told us to think outside the box.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
+  "human touch": {
+   "w": "human touch",
+   "pos": "noun",
+   "def": "the warm, personal quality that comes from a person and not a machine",
+   "ex": "AI pictures are clever, but they lack the human touch.",
+   "lessons": [
+    "talk_art_and_creativity_b2c1"
+   ]
+  },
   "listen to": {
    "w": "listen to",
    "pos": "phrasal verb",
@@ -94204,26 +94934,14 @@ window.WORDBANK={
     "qf_collocation_remember_remind"
    ]
   },
-  "instrument": {
-   "w": "instrument",
-   "pos": "noun",
-   "def": "a thing you play to make music, like a guitar or a piano",
-   "ex": "Can you play an instrument?",
-   "lessons": [
-    "talk_books_films_music_a2b1",
-    "gr_warmup_a2_hot_takes_music",
-    "lesson_11_can_could_be_able_to",
-    "lesson_11_can_could_be_able_to_1",
-    "grammar_b1_02_past_tense_mastery"
-   ]
-  },
   "prefer": {
    "w": "prefer",
    "pos": "verb",
    "def": "to like one thing more than another",
-   "ex": "I prefer books to films.",
+   "ex": "I prefer to call my friends.",
    "lessons": [
     "talk_books_films_music_a2b1",
+    "talk_language_and_communication_a2b1",
     "explore_a2_harry_potter",
     "a1p_23_giving_opinions",
     "a1_who_do_you_do_it_with_interactive",
@@ -94238,19 +94956,8 @@ window.WORDBANK={
    "ex": "I like going to the cinema on my own.",
    "lessons": [
     "talk_books_films_music_a2b1",
+    "talk_sport_and_fitness_a2b1",
     "su_a2_55_memorable_events"
-   ]
-  },
-  "boring": {
-   "w": "boring",
-   "pos": "adjective",
-   "def": "not interesting",
-   "ex": "The film was long and boring.",
-   "lessons": [
-    "talk_books_films_music_a2b1",
-    "explore_a2_gardening",
-    "a1p_19_describing_things",
-    "grammar_a1_11_comparatives_superlatives"
    ]
   },
   "pay for": {
@@ -94340,10 +95047,9 @@ window.WORDBANK={
    "w": "recipe",
    "pos": "noun",
    "def": "the instructions for cooking a dish",
-   "ex": "Can I have your recipe for this soup?",
+   "ex": "This is my grandmother's recipe.",
    "lessons": [
     "talk_end_of_year_a2b1",
-    "talk_food_and_eating_a2b1",
     "b1_48_street_food",
     "business_heist_a2b1",
     "su_a2_88_cooking_at_home",
@@ -94423,16 +95129,18 @@ window.WORDBANK={
    "def": "to pass very quickly (time)",
    "ex": "This year has really flown by.",
    "lessons": [
-    "talk_end_of_year_b2c1"
+    "talk_end_of_year_b2c1",
+    "talk_end_of_year_teens"
    ]
   },
   "out of the blue": {
    "w": "out of the blue",
    "pos": "idiom",
    "def": "suddenly, with no warning",
-   "ex": "The call came completely out of the blue.",
+   "ex": "An old school friend called me out of the blue.",
    "lessons": [
-    "talk_end_of_year_b2c1"
+    "talk_end_of_year_b2c1",
+    "talk_luck_and_superstitions_b2c1"
    ]
   },
   "deep-rooted": {
@@ -94508,10 +95216,115 @@ window.WORDBANK={
     "talk_end_of_year_b2c1"
    ]
   },
+  "let-down": {
+   "w": "let-down",
+   "pos": "noun",
+   "def": "something that is not as good as you hoped",
+   "ex": "The concert was a bit of a let-down.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "turn out": {
+   "w": "turn out",
+   "pos": "phrasal verb",
+   "def": "to happen or end in a particular way",
+   "ex": "The trip turned out better than I expected.",
+   "lessons": [
+    "talk_end_of_year_teens",
+    "b2_13_organising_a_dinner",
+    "discuss_c1_endings_and_fresh_starts",
+    "sp_prep_a2_17"
+   ]
+  },
+  "go along with": {
+   "w": "go along with",
+   "pos": "phrasal verb",
+   "def": "to accept an idea or plan, even if you are not sure about it",
+   "ex": "I go along with it because it makes my grandma happy.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "fear of missing out": {
+   "w": "fear of missing out",
+   "pos": "noun",
+   "def": "the worry that other people are having fun without you",
+   "ex": "I went to the party because of FOMO, not because I wanted to.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "my go-to": {
+   "w": "my go-to",
+   "pos": "informal",
+   "def": "the thing you always choose because you like it best",
+   "ex": "Hot chocolate is my go-to drink in winter.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "mouth-watering": {
+   "w": "mouth-watering",
+   "pos": "adjective",
+   "def": "looking or smelling so good that you want to eat it now",
+   "ex": "The kitchen smelled mouth-watering.",
+   "lessons": [
+    "talk_end_of_year_teens",
+    "beat_the_clock_writing_full"
+   ]
+  },
+  "acquired taste": {
+   "w": "acquired taste",
+   "pos": "phrase",
+   "def": "something you only start to like after trying it a few times",
+   "ex": "Strong blue cheese is an acquired taste.",
+   "lessons": [
+    "talk_end_of_year_teens",
+    "talk_food_and_eating_b2c1",
+    "curious_conversations_05_food_crimes"
+   ]
+  },
+  "doom-scrolling": {
+   "w": "doom-scrolling",
+   "pos": "noun",
+   "def": "reading bad news or posts on your phone for a long time, even though it makes you feel worse",
+   "ex": "I lost an hour last night doom-scrolling.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "chill out": {
+   "w": "chill out",
+   "pos": "phrasal verb",
+   "def": "to relax and stop feeling stressed",
+   "ex": "After exams I just want to chill out with my friends.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "stick to it": {
+   "w": "stick to it",
+   "pos": "phrase",
+   "def": "to keep doing something and not give up",
+   "ex": "It is easy to make a plan but hard to stick to it.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
+  "keep yourself motivated": {
+   "w": "keep yourself motivated",
+   "pos": "phrase",
+   "def": "to find ways to keep wanting to do something",
+   "ex": "I keep myself motivated by ticking things off a list.",
+   "lessons": [
+    "talk_end_of_year_teens"
+   ]
+  },
   "best friend": {
    "w": "best friend",
    "pos": "noun",
-   "def": "the person you like most of all your friends",
+   "def": "the person you like most and feel closest to",
    "ex": "My best friend lives in Madrid.",
    "lessons": [
     "talk_family_and_friends_a2b1",
@@ -94579,15 +95392,13 @@ window.WORDBANK={
     "talk_growing_up_b2c1"
    ]
   },
-  "hit it off": {
-   "w": "hit it off",
-   "pos": "idiom",
-   "def": "to like each other at once, from the first meeting",
-   "ex": "We hit it off on the first day of the course.",
+  "let someone down": {
+   "w": "let someone down",
+   "pos": "phrasal verb",
+   "def": "to fail to do what someone hoped or trusted you would do",
+   "ex": "He promised to help me move, but he let me down.",
    "lessons": [
-    "talk_family_and_friends_b2c1",
-    "talk_free_time_b2c1",
-    "gr_warmup_b2_hot_takes_relationships"
+    "talk_family_and_friends_b2c1"
    ]
   },
   "fair-weather friend": {
@@ -94655,6 +95466,15 @@ window.WORDBANK={
     "a1p_19_describing_things"
    ]
   },
+  "special": {
+   "w": "special",
+   "pos": "adjective",
+   "def": "different from usual and more important",
+   "ex": "On my birthday we have a special dinner.",
+   "lessons": [
+    "talk_food_and_eating_a2b1"
+   ]
+  },
   "eat out": {
    "w": "eat out",
    "pos": "phrasal verb",
@@ -94663,16 +95483,6 @@ window.WORDBANK={
    "lessons": [
     "talk_food_and_eating_a2b1",
     "b2_13_organising_a_dinner"
-   ]
-  },
-  "taste": {
-   "w": "taste",
-   "pos": "verb",
-   "def": "to have a flavour, or to try a little food",
-   "ex": "It tastes sweet.",
-   "lessons": [
-    "talk_food_and_eating_a2b1",
-    "a1_food_eating_out_interactive"
    ]
   },
   "meal": {
@@ -94696,20 +95506,10 @@ window.WORDBANK={
     "talk_food_and_eating_b2c1"
    ]
   },
-  "acquired taste": {
-   "w": "acquired taste",
-   "pos": "idiom",
-   "def": "something you only start to like after trying it a few times",
-   "ex": "Strong blue cheese is an acquired taste.",
-   "lessons": [
-    "talk_food_and_eating_b2c1",
-    "curious_conversations_05_food_crimes"
-   ]
-  },
   "comfort food": {
    "w": "comfort food",
    "pos": "noun",
-   "def": "simple, warm food that makes you feel better",
+   "def": "simple, warm dishes that make you feel better",
    "ex": "On a cold night I want comfort food, not a salad.",
    "lessons": [
     "talk_food_and_eating_b2c1",
@@ -94728,7 +95528,7 @@ window.WORDBANK={
   "linger over": {
    "w": "linger over",
    "pos": "phrasal verb",
-   "def": "to take a long, slow time over a meal or drink because you enjoy it",
+   "def": "to take a long, slow time with a meal or drink because you enjoy it",
    "ex": "We lingered over coffee until midnight.",
    "lessons": [
     "talk_food_and_eating_b2c1"
@@ -94785,21 +95585,6 @@ window.WORDBANK={
     "a1p_46_used_to"
    ]
   },
-  "relax": {
-   "w": "relax",
-   "pos": "verb",
-   "def": "to rest and feel calm",
-   "ex": "I relax with a book in the evening.",
-   "lessons": [
-    "talk_free_time_a2b1",
-    "talk_health_and_wellbeing_a2b1",
-    "talk_nature_and_seasons_a2b1",
-    "a1_when_do_you_do_it_part2_interactive",
-    "ielts_speaking_part1",
-    "talk_books_and_screens_a2b1",
-    "talk_video_games_a2b1"
-   ]
-  },
   "stay at home": {
    "w": "stay at home",
    "pos": "phrase",
@@ -94848,15 +95633,6 @@ window.WORDBANK={
     "rp_18_joining_a_gym_a2b1"
    ]
   },
-  "lose track of time": {
-   "w": "lose track of time",
-   "pos": "idiom",
-   "def": "to be so busy or happy that you do not notice how many hours have passed",
-   "ex": "We lost track of time and missed the last bus.",
-   "lessons": [
-    "talk_free_time_b2c1"
-   ]
-  },
   "lie-in": {
    "w": "lie-in",
    "pos": "noun",
@@ -94876,23 +95652,32 @@ window.WORDBANK={
     "talk_nature_and_seasons_b2c1"
    ]
   },
-  "potter about": {
-   "w": "potter about",
-   "pos": "phrasal verb",
-   "def": "to do small, easy jobs in a slow, relaxed way",
-   "ex": "I spent Saturday pottering about in the garden.",
+  "go with the flow": {
+   "w": "go with the flow",
+   "pos": "idiom",
+   "def": "to accept what happens and not try to plan or control it",
+   "ex": "On a free day I just go with the flow.",
    "lessons": [
     "talk_free_time_b2c1"
    ]
   },
-  "kindred spirit": {
-   "w": "kindred spirit",
-   "pos": "noun",
-   "def": "someone who thinks and feels the same way you do",
-   "ex": "In the book club I found a kindred spirit.",
+  "hit it off": {
+   "w": "hit it off",
+   "pos": "idiom",
+   "def": "to like each other straight away",
+   "ex": "We hit it off at the first rehearsal.",
    "lessons": [
     "talk_free_time_b2c1",
-    "gr_warmup_b2_hot_takes_loneliness"
+    "gr_warmup_b2_hot_takes_relationships"
+   ]
+  },
+  "eat into": {
+   "w": "eat into",
+   "pos": "phrasal verb",
+   "def": "to slowly use up part of something, like time or money",
+   "ex": "My long journey to work eats into my evenings.",
+   "lessons": [
+    "talk_free_time_b2c1"
    ]
   },
   "side hustle": {
@@ -95012,6 +95797,15 @@ window.WORDBANK={
     "talk_growing_up_b2c1"
    ]
   },
+  "set a good example": {
+   "w": "set a good example",
+   "pos": "phrase",
+   "def": "to behave in a way that others, especially children, can copy",
+   "ex": "Parents should set a good example at the table.",
+   "lessons": [
+    "talk_growing_up_b2c1"
+   ]
+  },
   "sibling rivalry": {
    "w": "sibling rivalry",
    "pos": "noun",
@@ -95032,11 +95826,12 @@ window.WORDBANK={
   },
   "learn the hard way": {
    "w": "learn the hard way",
-   "pos": "idiom",
+   "pos": "phrase",
    "def": "to understand something only after making a painful mistake",
-   "ex": "I learned the hard way that money runs out.",
+   "ex": "I learned the hard way that my phone corrects my spelling.",
    "lessons": [
     "talk_growing_up_b2c1",
+    "talk_language_and_communication_b2c1",
     "speaking_naturally_advanced_success_failure"
    ]
   },
@@ -95115,13 +95910,28 @@ window.WORDBANK={
     "talk_four_day_week_a2b1"
    ]
   },
+  "relax": {
+   "w": "relax",
+   "pos": "verb",
+   "def": "to rest and feel calm",
+   "ex": "I relax with a book in the evening.",
+   "lessons": [
+    "talk_health_and_wellbeing_a2b1",
+    "talk_nature_and_seasons_a2b1",
+    "a1_when_do_you_do_it_part2_interactive",
+    "ielts_speaking_part1",
+    "talk_books_and_screens_a2b1",
+    "talk_video_games_a2b1"
+   ]
+  },
   "healthy": {
    "w": "healthy",
    "pos": "adjective",
    "def": "good for your body, or not ill",
-   "ex": "Fruit is healthy.",
+   "ex": "Walking every day keeps me healthy.",
    "lessons": [
     "talk_health_and_wellbeing_a2b1",
+    "talk_sport_and_fitness_a2b1",
     "gr_warmup_a2_hot_takes_food",
     "daily_routines_a2",
     "pet_food_speaking_a2",
@@ -95274,11 +96084,11 @@ window.WORDBANK={
     "talk_home_and_neighbours_b2c1"
    ]
   },
-  "make yourself at home": {
-   "w": "make yourself at home",
-   "pos": "phrase",
-   "def": "relax and act as if this place were yours; said to a guest",
-   "ex": "Come in and make yourself at home.",
+  "home from home": {
+   "w": "home from home",
+   "pos": "idiom",
+   "def": "a place where you feel as comfortable and relaxed as in the place you live",
+   "ex": "After a month there, the hotel felt like a home from home.",
    "lessons": [
     "talk_home_and_neighbours_b2c1"
    ]
@@ -95321,11 +96131,11 @@ window.WORDBANK={
     "talk_home_and_neighbours_b2c1"
    ]
   },
-  "up sticks": {
-   "w": "up sticks",
-   "pos": "idiom",
-   "def": "to leave the place where you live and go to live somewhere else",
-   "ex": "They upped sticks and moved to the coast.",
+  "make a fresh start": {
+   "w": "make a fresh start",
+   "pos": "phrase",
+   "def": "to begin a new life somewhere or in a new way, leaving the past behind",
+   "ex": "They sold the flat and made a fresh start by the coast.",
    "lessons": [
     "talk_home_and_neighbours_b2c1"
    ]
@@ -95339,11 +96149,11 @@ window.WORDBANK={
     "talk_how_we_live_now_b2c1"
    ]
   },
-  "breathing space": {
-   "w": "breathing space",
-   "pos": "phrase",
-   "def": "a short time to rest and think before you go on",
-   "ex": "The holiday gave me a breathing space.",
+  "badge of honour": {
+   "w": "badge of honour",
+   "pos": "idiom",
+   "def": "something people are proud of and like to show to others",
+   "ex": "Some people wear being busy like a badge of honour.",
    "lessons": [
     "talk_how_we_live_now_b2c1"
    ]
@@ -95379,9 +96189,10 @@ window.WORDBANK={
    "w": "lucky break",
    "pos": "noun",
    "def": "a chance that comes by luck and helps you succeed",
-   "ex": "Meeting that editor was her lucky break.",
+   "ex": "Her lucky break came when a famous singer heard her play.",
    "lessons": [
     "talk_how_we_live_now_b2c1",
+    "talk_luck_and_superstitions_b2c1",
     "chatterbox_1_sliding_doors"
    ]
   },
@@ -95392,6 +96203,172 @@ window.WORDBANK={
    "ex": "Against the odds, the small team won the contract.",
    "lessons": [
     "talk_how_we_live_now_b2c1"
+   ]
+  },
+  "first language": {
+   "w": "first language",
+   "pos": "noun",
+   "def": "the language you spoke first, as a small child",
+   "ex": "My first language is Arabic.",
+   "lessons": [
+    "talk_language_and_communication_a2b1"
+   ]
+  },
+  "mean": {
+   "w": "mean",
+   "pos": "verb",
+   "def": "to have an idea or message; what a word tells you",
+   "ex": "What does this word mean?",
+   "lessons": [
+    "talk_language_and_communication_a2b1"
+   ]
+  },
+  "embarrassed": {
+   "w": "embarrassed",
+   "pos": "adjective",
+   "def": "feeling silly and a little shy because other people saw your mistake",
+   "ex": "I felt embarrassed when I said the wrong name.",
+   "lessons": [
+    "talk_language_and_communication_a2b1",
+    "su_a2_16_surprising_tales",
+    "b1_35_effective_anecdotes",
+    "grammar_b1_05_possibility_hypothetical",
+    "qf_falsefriend_spanish_embarazada"
+   ]
+  },
+  "laugh": {
+   "w": "laugh",
+   "pos": "verb",
+   "def": "to make a happy sound because something is funny",
+   "ex": "We laughed at the joke for a long time.",
+   "lessons": [
+    "talk_language_and_communication_a2b1"
+   ]
+  },
+  "shake hands": {
+   "w": "shake hands",
+   "pos": "phrase",
+   "def": "to hold another person's hand and move it up and down when you meet",
+   "ex": "We shake hands when we meet new people.",
+   "lessons": [
+    "talk_language_and_communication_a2b1"
+   ]
+  },
+  "emoji": {
+   "w": "emoji",
+   "pos": "noun",
+   "def": "a small picture, like a smiling face, that you put in a message",
+   "ex": "She sent me a heart emoji.",
+   "lessons": [
+    "talk_language_and_communication_a2b1"
+   ]
+  },
+  "useful": {
+   "w": "useful",
+   "pos": "adjective",
+   "def": "good for doing something; it helps you",
+   "ex": "Cooking is a useful thing to learn.",
+   "lessons": [
+    "talk_language_and_communication_a2b1",
+    "talk_learning_for_life_a2b1",
+    "rp_30_first_day_at_work_a2b1"
+   ]
+  },
+  "mother tongue": {
+   "w": "mother tongue",
+   "pos": "noun",
+   "def": "the first language you learn as a baby",
+   "ex": "For many people in North Africa, an Amazigh language is their mother tongue.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "techniques_the_last_class",
+    "word_thieves",
+    "world_mena_languages",
+    "world_ssa_languages"
+   ]
+  },
+  "equivalent": {
+   "w": "equivalent",
+   "pos": "noun",
+   "def": "a word or thing that means or does the same as another",
+   "ex": "There is no real equivalent of that word in English.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "skills_b2c1_compliance_manager_role",
+    "cpe_read_c2_13_translation",
+    "curious_conversations_language_shapes_thought"
+   ]
+  },
+  "give away": {
+   "w": "give away",
+   "pos": "phrasal verb",
+   "def": "to show something that someone wanted to keep hidden or did not mean to show",
+   "ex": "My accent always gives away where I grew up.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "bl_02_honest_truth_lying"
+   ]
+  },
+  "tone it down": {
+   "w": "tone it down",
+   "pos": "phrase",
+   "def": "to make something less strong or less noticeable",
+   "ex": "I tone it down a little when I speak at work.",
+   "lessons": [
+    "talk_language_and_communication_b2c1"
+   ]
+  },
+  "pick up": {
+   "w": "pick up",
+   "pos": "phrasal verb",
+   "def": "to start to have a habit, accent or skill without really trying",
+   "ex": "She picked up an accent after a year abroad.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "chatterbox_1_sliding_doors",
+    "ielts_task1_phrase_vault_b2",
+    "learning_review_sheet"
+   ]
+  },
+  "get the wrong idea": {
+   "w": "get the wrong idea",
+   "pos": "phrase",
+   "def": "to understand something in a way that is not true",
+   "ex": "Don't get the wrong idea: I was only joking.",
+   "lessons": [
+    "talk_language_and_communication_b2c1"
+   ]
+  },
+  "personal space": {
+   "w": "personal space",
+   "pos": "noun",
+   "def": "the area around your body that you do not want others to come into",
+   "ex": "He stood so close that I needed more personal space.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "world_eu_greetings",
+    "world_la_warmth",
+    "curious_conversations_03_cultural_quirks"
+   ]
+  },
+  "leave someone on read": {
+   "w": "leave someone on read",
+   "pos": "phrase",
+   "def": "to see someone's message and not answer it",
+   "ex": "She left me on read for two days.",
+   "lessons": [
+    "talk_language_and_communication_b2c1"
+   ]
+  },
+  "die out": {
+   "w": "die out",
+   "pos": "phrasal verb",
+   "def": "to slowly stop existing until nothing is left",
+   "ex": "Many small languages could die out this century.",
+   "lessons": [
+    "talk_language_and_communication_b2c1",
+    "behind_the_screen_jurassic_park_a2b1",
+    "bc_de_extinction_c1"
    ]
   },
   "subject": {
@@ -95423,16 +96400,6 @@ window.WORDBANK={
     "a1_adjectives_describing_things_interactive"
    ]
   },
-  "useful": {
-   "w": "useful",
-   "pos": "adjective",
-   "def": "good for doing something; it helps you",
-   "ex": "Cooking is a useful thing to learn.",
-   "lessons": [
-    "talk_learning_for_life_a2b1",
-    "rp_30_first_day_at_work_a2b1"
-   ]
-  },
   "language": {
    "w": "language",
    "pos": "noun",
@@ -95462,11 +96429,11 @@ window.WORDBANK={
     "talk_learning_for_life_b2c1"
    ]
   },
-  "play truant": {
-   "w": "play truant",
-   "pos": "idiom",
-   "def": "to stay away from school without permission",
-   "ex": "He played truant to go to the beach.",
+  "skip classes": {
+   "w": "skip classes",
+   "pos": "phrase",
+   "def": "to stay away from lessons on purpose, without permission",
+   "ex": "He skipped classes to go to the beach.",
    "lessons": [
     "talk_learning_for_life_b2c1"
    ]
@@ -95593,13 +96560,14 @@ window.WORDBANK={
     "talk_looking_back_on_the_year_b2c1"
    ]
   },
-  "overplay your hand": {
-   "w": "overplay your hand",
+  "blessing in disguise": {
+   "w": "blessing in disguise",
    "pos": "idiom",
-   "def": "to push too hard and lose your advantage",
-   "ex": "I think we overplayed our hand in the negotiation.",
+   "def": "something that seems bad at first but later brings something good",
+   "ex": "Losing that job was a blessing in disguise: I found a better one.",
    "lessons": [
-    "talk_looking_back_on_the_year_b2c1"
+    "talk_looking_back_on_the_year_b2c1",
+    "techniques_the_verger_ielts"
    ]
   },
   "run on empty": {
@@ -95636,6 +96604,145 @@ window.WORDBANK={
    "ex": "Let's see how the new year pans out.",
    "lessons": [
     "talk_looking_back_on_the_year_b2c1"
+   ]
+  },
+  "lucky": {
+   "w": "lucky",
+   "pos": "adjective",
+   "def": "having good things happen by chance",
+   "ex": "I found ten euros in the street. I was lucky!",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1",
+    "techniques_the_rocking_horse_winner",
+    "world_ea_gifts_a2"
+   ]
+  },
+  "bad luck": {
+   "w": "bad luck",
+   "pos": "noun",
+   "def": "bad things that happen by chance",
+   "ex": "In many countries, a broken mirror is bad luck.",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1"
+   ]
+  },
+  "nightmare": {
+   "w": "nightmare",
+   "pos": "noun",
+   "def": "a very bad, scary dream",
+   "ex": "I had a nightmare about a big dog.",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1",
+    "bc_worst_holiday_c1",
+    "grammar_b2_19_catching_up",
+    "curious_conversations_09_dreams",
+    "grammar_b2_14_complex_prepositions_cohesion"
+   ]
+  },
+  "it's a small world": {
+   "w": "it's a small world",
+   "pos": "phrase",
+   "def": "something people say when they meet someone they know in a surprising place",
+   "ex": "You know my cousin too? It's a small world!",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1"
+   ]
+  },
+  "believe in": {
+   "w": "believe in",
+   "pos": "phrasal verb",
+   "def": "to think that something is real or true",
+   "ex": "Do you believe in ghosts?",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1",
+    "epicurean_09_epicurean_gods"
+   ]
+  },
+  "work hard": {
+   "w": "work hard",
+   "pos": "phrase",
+   "def": "to put a lot of time and effort into something",
+   "ex": "She works hard every day.",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1"
+   ]
+  },
+  "ghost": {
+   "w": "ghost",
+   "pos": "noun",
+   "def": "in stories, a dead person who comes back and walks around",
+   "ex": "People say there is a ghost in the old house.",
+   "lessons": [
+    "talk_luck_and_superstitions_a2b1",
+    "techniques_in_a_grove_a2b1",
+    "techniques_the_open_window_a2b1",
+    "techniques_the_queen_of_spades_a2b1",
+    "ib_lesson_techniques_overcoat",
+    "talk_online_dating_b2c1"
+   ]
+  },
+  "bring good luck": {
+   "w": "bring good luck",
+   "pos": "phrase",
+   "def": "to make good things more likely to happen, so people believe",
+   "ex": "In many places, a horseshoe on the door is said to bring good luck.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "keep your fingers crossed": {
+   "w": "keep your fingers crossed",
+   "pos": "idiom",
+   "def": "to hope that something will go well",
+   "ex": "My exam is tomorrow, so keep your fingers crossed for me.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "knock on wood": {
+   "w": "knock on wood",
+   "pos": "idiom",
+   "def": "something people say (often touching a table or door) so that their good luck does not end",
+   "ex": "I've never broken a bone, knock on wood.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "recurring dream": {
+   "w": "recurring dream",
+   "pos": "noun",
+   "def": "a dream that you have again and again",
+   "ex": "I have a recurring dream about missing a train.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "read too much into": {
+   "w": "read too much into",
+   "pos": "phrasal verb",
+   "def": "to think something has a bigger meaning than it really has",
+   "ex": "It was only a dream, so don't read too much into it.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "meant to be": {
+   "w": "meant to be",
+   "pos": "phrase",
+   "def": "planned by fate, so it had to happen",
+   "ex": "We met on a delayed train. It was meant to be.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1"
+   ]
+  },
+  "keep an open mind": {
+   "w": "keep an open mind",
+   "pos": "phrase",
+   "def": "to be ready to listen to new ideas before you decide",
+   "ex": "I don't believe in ghosts, but I try to keep an open mind.",
+   "lessons": [
+    "talk_luck_and_superstitions_b2c1",
+    "talk_science_and_inventions_b2c1"
    ]
   },
   "pay back": {
@@ -95728,11 +96835,11 @@ window.WORDBANK={
     "bc_creative_decision_making_b2c1"
    ]
   },
-  "pay over the odds": {
-   "w": "pay over the odds",
-   "pos": "idiom",
-   "def": "to give more money for something than it is really worth",
-   "ex": "Tourists often pay over the odds for taxis.",
+  "built to last": {
+   "w": "built to last",
+   "pos": "phrase",
+   "def": "made strongly so it keeps working for many years",
+   "ex": "My grandmother's sewing machine was built to last.",
    "lessons": [
     "talk_money_and_spending_b2c1"
    ]
@@ -95834,14 +96941,13 @@ window.WORDBANK={
     "talk_nature_and_seasons_b2c1"
    ]
   },
-  "endangered species": {
-   "w": "endangered species",
-   "pos": "noun",
-   "def": "a kind of animal or plant that may soon disappear for ever",
-   "ex": "The tiger is an endangered species.",
+  "draw the line at": {
+   "w": "draw the line at",
+   "pos": "idiom",
+   "def": "to refuse to go further than a certain point, because it feels wrong",
+   "ex": "I eat fish, but I draw the line at eating rabbit.",
    "lessons": [
-    "talk_nature_and_seasons_b2c1",
-    "b1_32_environmental_reading"
+    "talk_nature_and_seasons_b2c1"
    ]
   },
   "green fingers": {
@@ -95878,6 +96984,188 @@ window.WORDBANK={
    "ex": "Everyone can do their bit for the planet.",
    "lessons": [
     "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "by accident": {
+   "w": "by accident",
+   "pos": "phrase",
+   "def": "not planned; happening by chance",
+   "ex": "I deleted the photo by accident.",
+   "lessons": [
+    "talk_science_and_inventions_a2b1"
+   ]
+  },
+  "believe": {
+   "w": "believe",
+   "pos": "verb",
+   "def": "to think that something is true",
+   "ex": "The people did not believe him.\" / \"I believe you.",
+   "lessons": [
+    "talk_science_and_inventions_a2b1",
+    "techniques_a_piece_of_string_a2b1",
+    "techniques_the_fortune_teller_a2b1"
+   ]
+  },
+  "take it for granted": {
+   "w": "take it for granted",
+   "pos": "phrase",
+   "def": "to stop noticing how lucky you are to have something because you always have it",
+   "ex": "We take clean water for granted until it stops.",
+   "lessons": [
+    "talk_science_and_inventions_b2c1"
+   ]
+  },
+  "game-changer": {
+   "w": "game-changer",
+   "pos": "noun",
+   "def": "something new that completely changes the way people do things",
+   "ex": "The smartphone was a real game-changer.",
+   "lessons": [
+    "talk_science_and_inventions_b2c1"
+   ]
+  },
+  "go over my head": {
+   "w": "go over my head",
+   "pos": "idiom",
+   "def": "to be too difficult for me to understand",
+   "ex": "Most of the physics lessons went over my head.",
+   "lessons": [
+    "talk_science_and_inventions_b2c1"
+   ]
+  },
+  "stumble across": {
+   "w": "stumble across",
+   "pos": "phrasal verb",
+   "def": "to find something by chance when you were not looking for it",
+   "ex": "I stumbled across an old photo in a drawer.",
+   "lessons": [
+    "talk_science_and_inventions_b2c1"
+   ]
+  },
+  "far-fetched": {
+   "w": "far-fetched",
+   "pos": "adjective",
+   "def": "very hard to believe; unlikely to be true or to happen",
+   "ex": "His idea was interesting, but the second part was a bit far-fetched.",
+   "lessons": [
+    "talk_science_and_inventions_b2c1",
+    "thinker_b2_18_ockham",
+    "two_dinners",
+    "discuss_c1_ai_future_humanity"
+   ]
+  },
+  "support": {
+   "w": "support",
+   "pos": "verb",
+   "def": "to like a team and want it to win",
+   "ex": "I support a team from my city.",
+   "lessons": [
+    "talk_sport_and_fitness_a2b1",
+    "behind_the_screen_invictus_a2b1",
+    "b1_54_second_chances",
+    "qf_falsefriend_spanish_asistir"
+   ]
+  },
+  "stadium": {
+   "w": "stadium",
+   "pos": "noun",
+   "def": "a very big place with seats where people watch sport",
+   "ex": "The stadium was full.",
+   "lessons": [
+    "talk_sport_and_fitness_a2b1",
+    "short_history_the_colosseum_a2b1",
+    "short_history_the_olympic_games_a2b1"
+   ]
+  },
+  "gym": {
+   "w": "gym",
+   "pos": "noun",
+   "def": "a room or building with machines for exercise",
+   "ex": "I go to the gym after work.",
+   "lessons": [
+    "talk_sport_and_fitness_a2b1"
+   ]
+  },
+  "sporty": {
+   "w": "sporty",
+   "pos": "adjective",
+   "def": "liking sport and being good at it",
+   "ex": "My sister was always the sporty type.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "take up": {
+   "w": "take up",
+   "pos": "phrasal verb",
+   "def": "to start doing a new hobby or activity",
+   "ex": "I took up tennis when I was forty.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1",
+    "b2_28_taking_up_a_sport"
+   ]
+  },
+  "glued to the screen": {
+   "w": "glued to the screen",
+   "pos": "idiom",
+   "def": "watching something so closely that you cannot look away",
+   "ex": "He was glued to the screen for the whole final.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "keep it up": {
+   "w": "keep it up",
+   "pos": "phrasal verb",
+   "def": "to continue doing something good without stopping",
+   "ex": "I started running in January, but I couldn't keep it up.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "can't be bothered": {
+   "w": "can't be bothered",
+   "pos": "phrase",
+   "def": "too lazy or tired to want to do something",
+   "ex": "Some evenings I can't be bothered to go to the gym.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "pull together": {
+   "w": "pull together",
+   "pos": "phrasal verb",
+   "def": "to work hard as a group to get through a difficult time",
+   "ex": "The team pulled together after a bad start.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "die-hard fan": {
+   "w": "die-hard fan",
+   "pos": "noun",
+   "def": "a supporter who is very loyal and never gives up on their team",
+   "ex": "My dad is a die-hard fan; he hasn't missed a match in years.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "get carried away": {
+   "w": "get carried away",
+   "pos": "phrasal verb",
+   "def": "to become so excited that you lose control",
+   "ex": "Some fans get carried away and start fights.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "sore loser": {
+   "w": "sore loser",
+   "pos": "noun",
+   "def": "someone who gets angry or upset when they lose",
+   "ex": "Don't play cards with him; he's a sore loser.",
+   "lessons": [
+    "talk_sport_and_fitness_b2c1"
    ]
   },
   "sightseeing": {
@@ -96006,6 +97294,15 @@ window.WORDBANK={
     "talk_working_life_a2b1"
    ]
   },
+  "more important than": {
+   "w": "more important than",
+   "pos": "phrase",
+   "def": "matters more than something else",
+   "ex": "For me, a nice team is more important than a big salary.",
+   "lessons": [
+    "talk_working_life_a2b1"
+   ]
+  },
   "dream job": {
    "w": "dream job",
    "pos": "noun",
@@ -96061,6 +97358,15 @@ window.WORDBANK={
    "lessons": [
     "talk_working_life_b2c1",
     "talk_sharing_housework_b2c1"
+   ]
+  },
+  "clear the air": {
+   "w": "clear the air",
+   "pos": "idiom",
+   "def": "to talk openly about a problem so that bad feelings go away",
+   "ex": "We had a coffee together to clear the air after the argument.",
+   "lessons": [
+    "talk_working_life_b2c1"
    ]
   },
   "means to an end": {
@@ -96437,16 +97743,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_a_piece_of_string_a2b1",
     "grammar_a2_08_pronouns_adjectives"
-   ]
-  },
-  "believe": {
-   "w": "believe",
-   "pos": "v",
-   "def": "To think that something is true.",
-   "ex": "The people did not believe him.\" / \"I believe you.",
-   "lessons": [
-    "techniques_a_piece_of_string_a2b1",
-    "techniques_the_fortune_teller_a2b1"
    ]
   },
   "tell": {
@@ -97944,19 +99240,6 @@ window.WORDBANK={
     "fantasy_history_c1_part2",
     "lesson_19_passive_advanced",
     "grammar_a2_12_passive_intro"
-   ]
-  },
-  "ghost": {
-   "w": "ghost",
-   "pos": "n",
-   "def": ". At the end, the dead man's ghost tells his story.",
-   "ex": "",
-   "lessons": [
-    "techniques_in_a_grove_a2b1",
-    "techniques_the_open_window_a2b1",
-    "techniques_the_queen_of_spades_a2b1",
-    "ib_lesson_techniques_overcoat",
-    "talk_online_dating_b2c1"
    ]
   },
   "trample": {
@@ -100724,18 +102007,6 @@ window.WORDBANK={
     "ml_04_back_in_touch"
    ]
   },
-  "mother tongue": {
-   "w": "mother tongue",
-   "pos": "noun",
-   "def": "also native language, first language. Related: a minority language, to pass a language on, language loss.",
-   "ex": "For many people in North Africa, an Amazigh language is their mother tongue.",
-   "lessons": [
-    "techniques_the_last_class",
-    "word_thieves",
-    "world_mena_languages",
-    "world_ssa_languages"
-   ]
-  },
   "regrettable": {
    "w": "regrettable",
    "pos": "adj",
@@ -101316,16 +102587,6 @@ window.WORDBANK={
     "techniques_the_necklace_a2b1"
    ]
   },
-  "real": {
-   "w": "real",
-   "pos": "adj",
-   "def": "True; not fake. A real diamond is a true diamond, not glass.",
-   "ex": "The necklace was not real — it was cheap glass.",
-   "lessons": [
-    "techniques_the_necklace_a2b1",
-    "talk_influencers_a2b1"
-   ]
-  },
   "nightingale": {
    "w": "nightingale",
    "pos": "n",
@@ -101731,16 +102992,6 @@ window.WORDBANK={
     "lesson_35_subjunctive_formal",
     "ml_14_bad_news",
     "grammar_c1_06_reported_speech_nuance"
-   ]
-  },
-  "lucky": {
-   "w": "lucky",
-   "pos": "adj",
-   "def": "· unlucky · luckily. The story turns on one sentence: \"Then I am lucky.\" Keep the whole family ready.",
-   "ex": "Red is a lucky colour.",
-   "lessons": [
-    "techniques_the_rocking_horse_winner",
-    "world_ea_gifts_a2"
    ]
   },
   "rocking-horse": {
@@ -102454,16 +103705,6 @@ window.WORDBANK={
     "world_mena_languages_a2"
    ]
   },
-  "idea": {
-   "w": "idea",
-   "pos": "n",
-   "def": "A new thought or plan in your mind.",
-   "ex": "Albert had a good idea.\" / \"I have an idea — let's open a shop!",
-   "lessons": [
-    "techniques_the_verger_a2b1",
-    "a1p_25_review_expressing_ideas"
-   ]
-  },
   "manager": {
    "w": "manager",
    "pos": "n",
@@ -102507,15 +103748,6 @@ window.WORDBANK={
    "pos": "collocation",
    "def": "To act quickly and decisively to use a chance when it appears.",
    "ex": "He seized an opportunity that his own misfortune had created.",
-   "lessons": [
-    "techniques_the_verger_ielts"
-   ]
-  },
-  "blessing in disguise": {
-   "w": "blessing in disguise",
-   "pos": "idiom",
-   "def": "Something that seems unfortunate at first but proves beneficial.",
-   "ex": "His dismissal turned out to be a blessing in disguise.",
    "lessons": [
     "techniques_the_verger_ielts"
    ]
@@ -102761,7 +103993,6 @@ window.WORDBANK={
    "ex": "Nothing on the trail had changed that you could point to, yet an intangible sense of menace hung over the silent forest — felt rather than seen.",
    "lessons": [
     "techniques_to_build_a_fire",
-    "Business-Bootcamp-Lesson8-The-Final-Interview",
     "sp_b1_26_abstract_concepts"
    ]
   },
@@ -103031,16 +104262,6 @@ window.WORDBANK={
     "qf_collocation_get_married"
    ]
   },
-  "beautiful": {
-   "w": "beautiful",
-   "pos": "adj",
-   "def": ". Judy Jones was the most beautiful girl on the lake.",
-   "ex": "",
-   "lessons": [
-    "techniques_winter_dreams_a2b1",
-    "a1p_19_describing_things"
-   ]
-  },
   "senseless": {
    "w": "senseless",
    "pos": "adj",
@@ -103217,32 +104438,6 @@ window.WORDBANK={
    "ex": "Comparing a national budget to a household one is a tidy false equivalence.",
    "lessons": [
     "the_art_of_the_analogy_c2"
-   ]
-  },
-  "curse of knowledge": {
-   "w": "curse of knowledge",
-   "pos": "noun phrase",
-   "def": "The cognitive bias by which, once you know something, you can no longer imagine not knowing it — making experts poor at gauging what others understand.",
-   "ex": "Half of bad teaching is just the curse of knowledge wearing a lab coat.",
-   "lessons": [
-    "the_curse_of_knowledge_c2"
-   ]
-  },
-  "jargon": {
-   "w": "jargon",
-   "pos": "noun (often pejorative)",
-   "def": "Specialised vocabulary used within a field — efficient among insiders, a wall to everyone else.",
-   "ex": "Strip out the jargon and you often find the idea underneath is perfectly simple.",
-   "lessons": [
-    "the_curse_of_knowledge_c2",
-    "rp_25_at_the_vet",
-    "Business-Bootcamp-Lesson1-The-Pitch",
-    "c1_pro_07_cross_functional",
-    "scenario-lessons",
-    "skills_b1b2_trade_fair_elevator_pitch",
-    "IELTS Writing Quick Reference Guides",
-    "sp_c1_67_technical_explanation",
-    "acad_b2_01_academic_reading"
    ]
   },
   "nominalisation": {
@@ -103888,17 +105083,6 @@ window.WORDBANK={
     "sp_prep_b1_38"
    ]
   },
-  "far-fetched": {
-   "w": "far-fetched",
-   "pos": "adjective",
-   "def": "very unlikely to be true, and difficult to believe",
-   "ex": "His idea was interesting, but the second part was a bit far-fetched.",
-   "lessons": [
-    "thinker_b2_18_ockham",
-    "two_dinners",
-    "discuss_c1_ai_future_humanity"
-   ]
-  },
   "pragmatic": {
    "w": "pragmatic",
    "pos": "adj",
@@ -104398,20 +105582,6 @@ window.WORDBANK={
     "qf_vocab_actually_currently",
     "sp_b2_59_self_monitoring",
     "b2_06_cultural_differences"
-   ]
-  },
-  "excuse": {
-   "w": "excuse",
-   "pos": "n",
-   "def": "a reason you give to explain why you did something wrong, often not the real reason.  is his excuse every single time.\"",
-   "ex": "\"The bus was late",
-   "lessons": [
-    "thinker_b2_35_sartre",
-    "ml_13_the_apology",
-    "b2_19_awkward_situations",
-    "lesson_27_past_perfect_continuous",
-    "qf_vocab_actual_current",
-    "talk_white_lies_a2b1"
    ]
   },
   "meaningless": {
@@ -105352,22 +106522,6 @@ window.WORDBANK={
     "qf_spelling_necessary"
    ]
   },
-  "complaint": {
-   "w": "complaint",
-   "pos": "",
-   "def": "“The café had ten complaints about slow service.”",
-   "ex": "",
-   "lessons": [
-    "tib_pareto_a2b1",
-    "su_a2_42_travel_problems",
-    "c1_pro_03_delivering_bad_news",
-    "sb_03_handling_a_complaint_a2b1",
-    "b2_47_handling_complaints",
-    "rp_09_making_a_complaint_a2b1",
-    "qf_grammar_wish_would",
-    "grammar_b2_18_quantifiers_linking_conventions"
-   ]
-  },
   "most": {
    "w": "most",
    "pos": "",
@@ -106169,19 +107323,6 @@ window.WORDBANK={
    "ex": "The dog lay on the floor and did nothing. It couldn't change what was happening to it, and it felt helpless.",
    "lessons": [
     "topic_optimism_b2"
-   ]
-  },
-  "realistic": {
-   "w": "realistic",
-   "pos": "adj",
-   "def": "a realistic plan; realistic expectations. The opposite is unrealistic.",
-   "ex": "",
-   "lessons": [
-    "topic_optimism_b2",
-    "b1_12_life_coaching",
-    "b1_25_career_development",
-    "bc_ielts_problem_solution_b2c1",
-    "ielts_lesson_9_problem_solution"
    ]
   },
   "outlook": {
@@ -107393,15 +108534,6 @@ window.WORDBANK={
     "bc_consulting_reset_expectations_c1"
    ]
   },
-  "psychological safety": {
-   "w": "psychological safety",
-   "pos": "n",
-   "def": "a shared belief that the team is safe for taking interpersonal risks: asking a question, admitting a mistake, disagreeing. Coined in this sense by Amy Edmondson. Note what it is not: it is not comfort, and it is not lowered standards.",
-   "ex": "What changed in that room was not the numbers. It was that people stopped believing they would be punished for saying something was wrong. Researchers have a name for that belief: psychological safety.",
-   "lessons": [
-    "work_story_first_person_to_say_red"
-   ]
-  },
   "hit the ground running": {
    "w": "hit the ground running",
    "pos": "",
@@ -108116,19 +109248,6 @@ window.WORDBANK={
     "gr_b2_stress_shift"
    ]
   },
-  "meeting": {
-   "w": "meeting",
-   "pos": "n",
-   "def": "a time when people talk about work",
-   "ex": "The meeting starts at nine.",
-   "lessons": [
-    "world_eu_directness_a2",
-    "behind_the_screen_thirteen_days_a2b1",
-    "sf_a1_04_a_working_day",
-    "qf_falsefriend_french_attendre",
-    "sf_a1_18_a_busy_day_at_the_office"
-   ]
-  },
   "iron curtain": {
    "w": "iron curtain",
    "pos": "n",
@@ -108202,17 +109321,6 @@ window.WORDBANK={
    "ex": "La bise is the French cheek kiss.",
    "lessons": [
     "world_eu_greetings"
-   ]
-  },
-  "personal space": {
-   "w": "personal space",
-   "pos": "n",
-   "def": "the distance you like to keep from others.",
-   "ex": "Personal space is smaller in some cultures.",
-   "lessons": [
-    "world_eu_greetings",
-    "world_la_warmth",
-    "curious_conversations_03_cultural_quirks"
    ]
   },
   "intimate": {
@@ -111859,7 +112967,6 @@ window.WORDBANK={
    "ex": "Give the audience a roadmap of your three main sections.",
    "lessons": [
     "acad_c1_05_conference_presentations",
-    "Business-Bootcamp-Lesson7-The-Business-Plan",
     "present_with_impact",
     "ielts_lesson_19_feedback_analysis",
     "diagnostic-assessment-lesson"
@@ -112090,7 +113197,6 @@ window.WORDBANK={
    "lessons": [
     "acad_c2_01_journal_writing",
     "gr_warmup_b2_hot_takes_ai",
-    "Business-Bootcamp-Lesson8-The-Final-Interview",
     "c2_pro_04_stakeholder_influence",
     "b2_50_leading_meetings"
    ]
@@ -112417,18 +113523,6 @@ window.WORDBANK={
     "bc_conspiracy_theories_b2c1"
    ]
   },
-  "fallacy": {
-   "w": "fallacy",
-   "pos": "n",
-   "def": "a mistaken idea or a weak argument that seems true",
-   "ex": "It is a fallacy that expensive always means better.",
-   "lessons": [
-    "gr_b2_the_conspiracy",
-    "acad_b1_22_understanding_arguments",
-    "native_speakerism_c1",
-    "sp_prep_c1_02"
-   ]
-  },
   "cherry-picking": {
    "w": "cherry-picking",
    "pos": "n",
@@ -112662,7 +113756,6 @@ window.WORDBANK={
    "ex": "Our sales projections for next year look strong.",
    "lessons": [
     "gr_b2_the_upgrade",
-    "Business-Bootcamp-Lesson7-The-Business-Plan",
     "sp_c1_62_expert_hedging",
     "sp_prep_c1_04"
    ]
@@ -112735,17 +113828,6 @@ window.WORDBANK={
     "sp_b1_33_justifying_examples",
     "acad_b1_24_giving_examples",
     "grammar_c1_07_questions_for_effect"
-   ]
-  },
-  "gut feeling": {
-   "w": "gut feeling",
-   "pos": "phr",
-   "def": "a strong belief that you cannot fully explain",
-   "ex": "I had a gut feeling that something was wrong.",
-   "lessons": [
-    "gr_b2_time_auction",
-    "bp_c2_02_the_language_of_not_knowing",
-    "bc_creative_decision_making_b2c1"
    ]
   },
   "play devils advocate": {
@@ -112999,41 +114081,6 @@ window.WORDBANK={
     "b1_19_giving_a_presentation"
    ]
   },
-  "disagree": {
-   "w": "disagree",
-   "pos": "v",
-   "def": "to think differently from another person about something",
-   "ex": "I disagree with my brother about most films.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_animals",
-    "gr_warmup_a2_hot_takes_books",
-    "gr_warmup_a2_hot_takes_cities",
-    "gr_warmup_a2_hot_takes_clothes",
-    "gr_warmup_a2_hot_takes_family",
-    "gr_warmup_a2_hot_takes_films",
-    "gr_warmup_a2_hot_takes_food",
-    "gr_warmup_a2_hot_takes_friends",
-    "gr_warmup_a2_hot_takes_health",
-    "gr_warmup_a2_hot_takes_hobbies",
-    "gr_warmup_a2_hot_takes_holidays",
-    "gr_warmup_a2_hot_takes_money",
-    "gr_warmup_a2_hot_takes_music",
-    "gr_warmup_a2_hot_takes_school",
-    "gr_warmup_a2_hot_takes_shopping",
-    "gr_warmup_a2_hot_takes_sleep",
-    "gr_warmup_a2_hot_takes_sport",
-    "gr_warmup_a2_hot_takes_technology",
-    "gr_warmup_a2_hot_takes_transport",
-    "gr_warmup_a2_hot_takes_weather",
-    "rp_22_talking_about_sport",
-    "bp_c2_02_the_language_of_not_knowing",
-    "skills_b1_sharing_opinions_politely",
-    "a1p_23_giving_opinions",
-    "qf_vocab_actually_currently",
-    "sp_a2_18_agreeing_disagreeing",
-    "sp_prep_a2_18"
-   ]
-  },
   "zoo": {
    "w": "zoo",
    "pos": "n",
@@ -113247,16 +114294,6 @@ window.WORDBANK={
     "gr_warmup_a2_hot_takes_holidays",
     "su_a2_89_holiday_planning",
     "grammar_b1_20_meaning_change_verbs"
-   ]
-  },
-  "museum": {
-   "w": "museum",
-   "pos": "n",
-   "def": "a building where you can see old or important things",
-   "ex": "We visited a science museum in London.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_holidays",
-    "short_history_the_rosetta_stone_a2b1"
    ]
   },
   "travel alone": {
@@ -114570,15 +115607,6 @@ window.WORDBANK={
    "ex": "Muslims try to avoid backbiting while they fast.",
    "lessons": [
     "rs_y11_aut1_25_04"
-   ]
-  },
-  "surplus": {
-   "w": "surplus",
-   "pos": "n",
-   "def": "an amount that is extra, more than you need",
-   "ex": "The tax is paid on surplus wealth, not on daily needs.",
-   "lessons": [
-    "rs_y11_aut1_25_05"
    ]
   },
   "recipient": {
@@ -118293,18 +119321,6 @@ window.WORDBANK={
     "bc_worst_holiday_c1"
    ]
   },
-  "nightmare": {
-   "w": "nightmare",
-   "pos": "n",
-   "def": "a very difficult or unpleasant experience",
-   "ex": "Getting through the airport with three children was a nightmare.",
-   "lessons": [
-    "bc_worst_holiday_c1",
-    "grammar_b2_19_catching_up",
-    "curious_conversations_09_dreams",
-    "grammar_b2_14_complex_prepositions_cohesion"
-   ]
-  },
   "prove": {
    "w": "prove",
    "pos": "v",
@@ -118731,17 +119747,6 @@ window.WORDBANK={
     "behind_the_screen_invictus_a2b1"
    ]
   },
-  "support": {
-   "w": "support",
-   "pos": "v",
-   "def": "to like a team and want it to win",
-   "ex": "I have supported the same club since I was six.",
-   "lessons": [
-    "behind_the_screen_invictus_a2b1",
-    "b1_54_second_chances",
-    "qf_falsefriend_spanish_asistir"
-   ]
-  },
   "dinosaur": {
    "w": "dinosaur",
    "pos": "n",
@@ -118758,16 +119763,6 @@ window.WORDBANK={
    "ex": "A mosquito kept me awake all night.",
    "lessons": [
     "behind_the_screen_jurassic_park_a2b1"
-   ]
-  },
-  "die out": {
-   "w": "die out",
-   "pos": "phr v",
-   "def": "to stop existing completely, so none are left",
-   "ex": "Some old traditions have died out in the countryside.",
-   "lessons": [
-    "behind_the_screen_jurassic_park_a2b1",
-    "bc_de_extinction_c1"
    ]
   },
   "composer": {
@@ -119432,7 +120427,6 @@ window.WORDBANK={
    "ex": "Equity sometimes means extra support for some groups.",
    "lessons": [
     "gr_warmup_b2_hot_takes_gender",
-    "Business-Bootcamp-Lesson1-The-Pitch",
     "c1_pro_20_diversity_inclusion",
     "b2_57_medical_ethics"
    ]
@@ -119584,6 +120578,15 @@ window.WORDBANK={
    "pos": "phr",
    "def": "kept at a distance and not allowed to get close",
    "ex": "She keeps new colleagues at arms length.",
+   "lessons": [
+    "gr_warmup_b2_hot_takes_loneliness"
+   ]
+  },
+  "kindred spirit": {
+   "w": "kindred spirit",
+   "pos": "n",
+   "def": "someone who thinks and feels very much like you",
+   "ex": "I met a kindred spirit at the book club.",
    "lessons": [
     "gr_warmup_b2_hot_takes_loneliness"
    ]
@@ -122583,17 +123586,6 @@ window.WORDBANK={
     "skills_b2c1_compliance_manager_role"
    ]
   },
-  "equivalent": {
-   "w": "equivalent",
-   "pos": "n",
-   "def": "something that has the same value, purpose or meaning",
-   "ex": "Is there a local equivalent of this qualification?",
-   "lessons": [
-    "skills_b2c1_compliance_manager_role",
-    "cpe_read_c2_13_translation",
-    "curious_conversations_language_shapes_thought"
-   ]
-  },
   "diction": {
    "w": "diction",
    "pos": "n",
@@ -123188,7 +124180,6 @@ window.WORDBANK={
    "ex": "Use one memorable number, not twenty.",
    "lessons": [
     "st_pro_06_numbers_that_breathe",
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
     "b1_06_a_memorable_holiday",
     "st_pro_01_architecture_of_story",
     "su_a2_06_memorable_meals",
@@ -123286,15 +124277,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "an amount that is less than what was needed or expected",
    "ex": "There is a shortfall of two million in the budget.",
-   "lessons": [
-    "st_pro_09_the_crisis_story"
-   ]
-  },
-  "take responsibility": {
-   "w": "take responsibility",
-   "pos": "phr",
-   "def": "to accept that something is your duty or your fault",
-   "ex": "The manager took responsibility for the mistake.",
    "lessons": [
     "st_pro_09_the_crisis_story"
    ]
@@ -123909,18 +124891,6 @@ window.WORDBANK={
     "grammar_c2_05_advanced_passive_reporting"
    ]
   },
-  "agenda": {
-   "w": "agenda",
-   "pos": "n",
-   "def": "a list of topics to discuss at a meeting",
-   "ex": "The first item on the agenda is the budget.",
-   "lessons": [
-    "su_a2_68_joining_instructions",
-    "c1_pro_10_meeting_facilitation",
-    "skills_b1_simple_small_talk_for_work",
-    "wk_08_chairing_the_meeting"
-   ]
-  },
   "conference": {
    "w": "conference",
    "pos": "n",
@@ -124075,16 +125045,6 @@ window.WORDBANK={
    "lessons": [
     "su_a2_71_a_new_office",
     "acad_c2_13_methodology"
-   ]
-  },
-  "expand": {
-   "w": "expand",
-   "pos": "v",
-   "def": "to grow or become bigger",
-   "ex": "The café expanded into the shop next door.",
-   "lessons": [
-    "su_a2_71_a_new_office",
-    "deep_space_03_universe"
    ]
   },
   "dedication": {
@@ -124628,216 +125588,6 @@ window.WORDBANK={
    "ex": "The judge showed leniency because it was his first offence.",
    "lessons": [
     "Afraid of Computers"
-   ]
-  },
-  "proposition": {
-   "w": "proposition",
-   "pos": "n",
-   "def": "an idea or offer that is put forward for people to consider",
-   "ex": "Their business proposition was simple and easy to understand.",
-   "lessons": [
-    "Business-Bootcamp-Lesson1-The-Pitch",
-    "wp_48_the_limits_of_language"
-   ]
-  },
-  "traction": {
-   "w": "traction",
-   "pos": "n",
-   "def": "early proof that people want and are using a product",
-   "ex": "The app gained traction quickly after the first month.",
-   "lessons": [
-    "Business-Bootcamp-Lesson1-The-Pitch"
-   ]
-  },
-  "edge": {
-   "w": "edge",
-   "pos": "n",
-   "def": "an advantage that makes you better than others",
-   "ex": "Fast delivery gives the small shop an edge over bigger stores.",
-   "lessons": [
-    "Business-Bootcamp-Lesson1-The-Pitch",
-    "deep_space_03_universe"
-   ]
-  },
-  "walk-away point": {
-   "w": "walk-away point",
-   "pos": "n",
-   "def": "the limit at which you stop talking and refuse the deal",
-   "ex": "Know your walk-away point before you start talking about money.",
-   "lessons": [
-    "Business-Bootcamp-Lesson2-The-Negotiation",
-    "prof_c1_02_negotiation_tactics"
-   ]
-  },
-  "inexperienced": {
-   "w": "inexperienced",
-   "pos": "adj",
-   "def": "having little practice or knowledge of something",
-   "ex": "The new staff were inexperienced, so the manager gave clear instructions.",
-   "lessons": [
-    "Business-Bootcamp-Lesson3-The-Project-Manager"
-   ]
-  },
-  "slip through the cracks": {
-   "w": "slip through the cracks",
-   "pos": "phr",
-   "def": "to be forgotten or missed because nobody is checking",
-   "ex": "Small tasks can slip through the cracks when everyone is busy.",
-   "lessons": [
-    "Business-Bootcamp-Lesson3-The-Project-Manager"
-   ]
-  },
-  "fixed costs": {
-   "w": "fixed costs",
-   "pos": "n",
-   "def": "business spending that stays the same however much you sell",
-   "ex": "Rent and insurance are fixed costs for most shops.",
-   "lessons": [
-    "Business-Bootcamp-Lesson4-The-Numbers"
-   ]
-  },
-  "variable costs": {
-   "w": "variable costs",
-   "pos": "n",
-   "def": "spending that goes up or down depending on how much you sell",
-   "ex": "Packaging and delivery are variable costs for an online store.",
-   "lessons": [
-    "Business-Bootcamp-Lesson4-The-Numbers"
-   ]
-  },
-  "cash flow": {
-   "w": "cash flow",
-   "pos": "n",
-   "def": "the movement of money into and out of a business",
-   "ex": "Many small firms close because of poor cash flow, not low sales.",
-   "lessons": [
-    "Business-Bootcamp-Lesson4-The-Numbers",
-    "c1_pro_22_supply_chain"
-   ]
-  },
-  "turnover": {
-   "w": "turnover",
-   "pos": "n",
-   "def": "the total value of sales a company makes in a period",
-   "ex": "The shop has a turnover of several thousand pounds a month.",
-   "lessons": [
-    "Business-Bootcamp-Lesson4-The-Numbers",
-    "c1_pro_14_talent_retention"
-   ]
-  },
-  "tagline": {
-   "w": "tagline",
-   "pos": "n",
-   "def": "a short memorable phrase linked to a company or product",
-   "ex": "The new tagline is short, clear and easy to remember.",
-   "lessons": [
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-    "chatterbox_4_ridiculous_ventures"
-   ]
-  },
-  "positioning": {
-   "w": "positioning",
-   "pos": "n",
-   "def": "how a company wants customers to see it compared with others",
-   "ex": "Their positioning as a cheap, friendly airline worked well.",
-   "lessons": [
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-    "prof_c1_06_strategic_thinking"
-   ]
-  },
-  "connotation": {
-   "w": "connotation",
-   "pos": "n",
-   "def": "a feeling or idea that a word suggests beyond its basic meaning",
-   "ex": "The word cheap can have a negative connotation for some buyers.",
-   "lessons": [
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-    "bc_data_and_information_c1"
-   ]
-  },
-  "recognisable": {
-   "w": "recognisable",
-   "pos": "adj",
-   "def": "easy to identify because you have seen it before",
-   "ex": "Their red logo is recognisable all over the world.",
-   "lessons": [
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-    "b2c1_the_art_of_questioning"
-   ]
-  },
-  "scrutinize": {
-   "w": "scrutinize",
-   "pos": "v",
-   "def": "to look at or examine something very carefully",
-   "ex": "The board will scrutinize every figure in your report.",
-   "lessons": [
-    "Business-Bootcamp-Lesson6-The-Boardroom"
-   ]
-  },
-  "executive summary": {
-   "w": "executive summary",
-   "pos": "n",
-   "def": "a short opening section that explains the main points of a plan",
-   "ex": "Investors often read only the executive summary, so keep it strong.",
-   "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan",
-    "c1_pro_02_executive_summaries"
-   ]
-  },
-  "competitive edge": {
-   "w": "competitive edge",
-   "pos": "n",
-   "def": "something that makes a business better than its rivals",
-   "ex": "Excellent customer service is their main competitive edge.",
-   "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan"
-   ]
-  },
-  "target market": {
-   "w": "target market",
-   "pos": "n",
-   "def": "the group of people a business most wants to sell to",
-   "ex": "Their target market is busy parents with young children.",
-   "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan"
-   ]
-  },
-  "secure funding": {
-   "w": "secure funding",
-   "pos": "phr",
-   "def": "to succeed in getting money for a project or business",
-   "ex": "It took the founders a year to secure funding for their idea.",
-   "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan"
-   ]
-  },
-  "in a nutshell": {
-   "w": "in a nutshell",
-   "pos": "phr",
-   "def": "in a very short and simple way",
-   "ex": "In a nutshell, we help small farms sell food online.",
-   "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan",
-    "sp_prep_b2_51"
-   ]
-  },
-  "business acumen": {
-   "w": "business acumen",
-   "pos": "n",
-   "def": "the ability to understand business situations and make good decisions",
-   "ex": "Her business acumen helped the company avoid a costly mistake.",
-   "lessons": [
-    "Business-Bootcamp-Lesson8-The-Final-Interview"
-   ]
-  },
-  "executive presence": {
-   "w": "executive presence",
-   "pos": "n",
-   "def": "a calm, confident manner that makes people see you as a leader",
-   "ex": "He has strong executive presence and people listen when he speaks.",
-   "lessons": [
-    "Business-Bootcamp-Lesson8-The-Final-Interview",
-    "b2_76_creating_connections"
    ]
   },
   "alliteration": {
@@ -128008,24 +128758,6 @@ window.WORDBANK={
     "rs_y8_sum2_12_01"
    ]
   },
-  "recommend": {
-   "w": "recommend",
-   "pos": "v",
-   "def": "to say that something is good and someone should try it",
-   "ex": "I recommend the old town if you visit my city.",
-   "lessons": [
-    "su_a2_05_comparing_cultures",
-    "pet_food_speaking_a2",
-    "travel_adventures",
-    "b2_93_talking_about_books",
-    "a1p_48_giving_advice",
-    "a1_food_eating_out_interactive",
-    "lesson_22_defining_relative_clauses",
-    "lesson_35_subjunctive_formal_structures",
-    "ielts_spelling_master_v2",
-    "grammar_c2_04_subjunctive_formal_conditionals"
-   ]
-  },
   "not as cold as": {
    "w": "not as cold as",
    "pos": "phr",
@@ -128480,18 +129212,6 @@ window.WORDBANK={
    "lessons": [
     "su_a2_16_surprising_tales",
     "grammar_a2_19_catching_up"
-   ]
-  },
-  "embarrassed": {
-   "w": "embarrassed",
-   "pos": "adj",
-   "def": "feeling silly or uncomfortable in front of others",
-   "ex": "I was so embarrassed when I fell on the stairs.",
-   "lessons": [
-    "su_a2_16_surprising_tales",
-    "b1_35_effective_anecdotes",
-    "grammar_b1_05_possibility_hypothetical",
-    "qf_falsefriend_spanish_embarazada"
    ]
   },
   "purchase": {
@@ -129406,16 +130126,6 @@ window.WORDBANK={
     "su_a2_45_presentation_skills"
    ]
   },
-  "sum up": {
-   "w": "sum up",
-   "pos": "phr",
-   "def": "used to give a short summary at the end",
-   "ex": "To sum up, the project was a big success.",
-   "lessons": [
-    "su_a2_45_presentation_skills",
-    "grammar_c1_10_advanced_pronouns_reference"
-   ]
-  },
   "in conclusion": {
    "w": "in conclusion",
    "pos": "phr",
@@ -129684,17 +130394,6 @@ window.WORDBANK={
    "ex": "Turn off your phone to stay focused.",
    "lessons": [
     "su_a2_54_managing_time_with_others"
-   ]
-  },
-  "alternative": {
-   "w": "alternative",
-   "pos": "n",
-   "def": "another option or possible choice",
-   "ex": "If Friday is bad, can you suggest an alternative?",
-   "lessons": [
-    "su_a2_54_managing_time_with_others",
-    "a1p_44_making_invitations",
-    "lesson_30_modals_criticism_advice"
    ]
   },
   "weak form": {
@@ -130206,6 +130905,15 @@ window.WORDBANK={
    "lessons": [
     "bestiary_discourse_qualify",
     "sp_prep_b2_59"
+   ]
+  },
+  "endangered species": {
+   "w": "endangered species",
+   "pos": "n",
+   "def": "a type of animal or plant that may soon disappear completely",
+   "ex": "The tiger is an endangered species in many countries.",
+   "lessons": [
+    "b1_32_environmental_reading"
    ]
   },
   "landfill": {
@@ -130827,15 +131535,6 @@ window.WORDBANK={
     "wp_32_i_think_therefore"
    ]
   },
-  "give away": {
-   "w": "give away",
-   "pos": "phr v",
-   "def": "to show something secret without meaning to",
-   "ex": "Her red face gave away that she was nervous.",
-   "lessons": [
-    "bl_02_honest_truth_lying"
-   ]
-  },
   "cure": {
    "w": "cure",
    "pos": "v",
@@ -131137,6 +131836,15 @@ window.WORDBANK={
     "c1_pro_01_strategic_emails",
     "rs_y9_spr2_16_02",
     "qf_vocab_historic_historical"
+   ]
+  },
+  "executive summary": {
+   "w": "executive summary",
+   "pos": "phr",
+   "def": "a short section at the start of a report giving its main points",
+   "ex": "Read the executive summary before the board meeting.",
+   "lessons": [
+    "c1_pro_02_executive_summaries"
    ]
   },
   "courtesy": {
@@ -133957,22 +134665,6 @@ window.WORDBANK={
     "su_a2_91_online_shopping"
    ]
   },
-  "refund": {
-   "w": "refund",
-   "pos": "n",
-   "def": "money that is paid back when you return something",
-   "ex": "The shop gave me a full refund for the broken lamp.",
-   "lessons": [
-    "su_a2_91_online_shopping",
-    "ml_25_the_review_they_want_down",
-    "rp_09_making_a_complaint",
-    "sb_03_handling_a_complaint_a2b1",
-    "b2_47_handling_complaints",
-    "ml_22_the_bad_seller",
-    "qf_pronunciation_noun_verb_stress",
-    "grammar_b1_06_conditionals"
-   ]
-  },
   "exchange": {
    "w": "exchange",
    "pos": "v",
@@ -134503,16 +135195,6 @@ window.WORDBANK={
     "c1_pro_12_project_management"
    ]
   },
-  "on track": {
-   "w": "on track",
-   "pos": "phr",
-   "def": "making progress as planned and expected to finish on time",
-   "ex": "The building work is on track to finish in May.",
-   "lessons": [
-    "c1_pro_12_project_management",
-    "ml_09_the_comparison_trap"
-   ]
-  },
   "scope": {
    "w": "scope",
    "pos": "n",
@@ -134553,6 +135235,15 @@ window.WORDBANK={
    "lessons": [
     "c1_pro_13_employee_engagement",
     "cambridge_cae_speaking_complete"
+   ]
+  },
+  "turnover": {
+   "w": "turnover",
+   "pos": "n",
+   "def": "the rate at which workers leave and are replaced",
+   "ex": "High staff turnover is expensive for small businesses.",
+   "lessons": [
+    "c1_pro_14_talent_retention"
    ]
   },
   "recruiting": {
@@ -134701,6 +135392,15 @@ window.WORDBANK={
    "lessons": [
     "c1_pro_22_supply_chain",
     "b2_103_logistics_late_delivery"
+   ]
+  },
+  "cash flow": {
+   "w": "cash flow",
+   "pos": "phr",
+   "def": "the movement of money into and out of a business",
+   "ex": "Late payments caused serious cash flow problems.",
+   "lessons": [
+    "c1_pro_22_supply_chain"
    ]
   },
   "interaction": {
@@ -134938,16 +135638,6 @@ window.WORDBANK={
    "ex": "The judge stepped down because of a conflict of interest.",
    "lessons": [
     "c1c2_the_ulysses_contract_for_leaders"
-   ]
-  },
-  "from scratch": {
-   "w": "from scratch",
-   "pos": "phr",
-   "def": "from the very beginning, without using earlier work",
-   "ex": "We had to rewrite the report from scratch.",
-   "lessons": [
-    "c1c2_the_ulysses_contract_for_leaders",
-    "talk_cooking_at_home_b2c1"
    ]
   },
   "at face value": {
@@ -135759,17 +136449,6 @@ window.WORDBANK={
     "talk_adult_friendships_a2b1"
    ]
   },
-  "pick up": {
-   "w": "pick up",
-   "pos": "phr v",
-   "def": "to start doing a hobby or learning a skill casually",
-   "ex": "I picked up knitting during the long winter.",
-   "lessons": [
-    "chatterbox_1_sliding_doors",
-    "ielts_task1_phrase_vault_b2",
-    "learning_review_sheet"
-   ]
-  },
   "quirk": {
    "w": "quirk",
    "pos": "n",
@@ -135860,6 +136539,15 @@ window.WORDBANK={
    "pos": "adj",
    "def": "very shocking, unusual or unreasonable",
    "ex": "The prices at the airport were outrageous.",
+   "lessons": [
+    "chatterbox_4_ridiculous_ventures"
+   ]
+  },
+  "tagline": {
+   "w": "tagline",
+   "pos": "n",
+   "def": "a short memorable phrase used in advertising",
+   "ex": "The film's tagline appeared on every poster in town.",
    "lessons": [
     "chatterbox_4_ridiculous_ventures"
    ]
@@ -136525,6 +137213,15 @@ window.WORDBANK={
     "deep_space_03_universe"
    ]
   },
+  "edge": {
+   "w": "edge",
+   "pos": "n",
+   "def": "the outer part or limit of something",
+   "ex": "Don't stand too close to the edge of the cliff.",
+   "lessons": [
+    "deep_space_03_universe"
+   ]
+  },
   "glare": {
    "w": "glare",
    "pos": "n",
@@ -136596,15 +137293,6 @@ window.WORDBANK={
    "ex": "The new bridge officially opens next week.",
    "lessons": [
     "deep_space_06_spaceflight"
-   ]
-  },
-  "believe in": {
-   "w": "believe in",
-   "pos": "phr v",
-   "def": "to feel sure that something exists or is real",
-   "ex": "Do you believe in ghosts, or is that just a story?",
-   "lessons": [
-    "epicurean_09_epicurean_gods"
    ]
   },
   "birth": {
@@ -137380,15 +138068,6 @@ window.WORDBANK={
     "passion_for_danger_b2c1",
     "curious_conversations_05_food_crimes",
     "sp_b1_39_degrees_certainty"
-   ]
-  },
-  "interest": {
-   "w": "interest",
-   "pos": "n",
-   "def": "something you enjoy doing or learning about",
-   "ex": "His main interests are hiking and history.",
-   "lessons": [
-    "first_lesson_assessment"
    ]
   },
   "fixed": {
@@ -139123,15 +139802,6 @@ window.WORDBANK={
    "pos": "phr v",
    "def": "to start acting annoyed or unfriendly towards someone",
    "ex": "I did not want to get funny with my flatmate about the noise.",
-   "lessons": [
-    "lf_33_the_washing_up"
-   ]
-  },
-  "rota": {
-   "w": "rota",
-   "pos": "n",
-   "def": "a list showing who does which job and when",
-   "ex": "We made a cleaning rota for the shared kitchen.",
    "lessons": [
     "lf_33_the_washing_up"
    ]
@@ -141282,6 +141952,15 @@ window.WORDBANK={
     "workplace_conflict_resolution_interactive"
    ]
   },
+  "walk-away point": {
+   "w": "walk-away point",
+   "pos": "n",
+   "def": "the limit beyond which you will end a negotiation",
+   "ex": "Know your walk-away point before you start talking.",
+   "lessons": [
+    "prof_c1_02_negotiation_tactics"
+   ]
+  },
   "tactics": {
    "w": "tactics",
    "pos": "n",
@@ -141341,6 +142020,15 @@ window.WORDBANK={
    "pos": "n",
    "def": "making a product clearly different from competing ones",
    "ex": "Good service is our main point of differentiation.",
+   "lessons": [
+    "prof_c1_06_strategic_thinking"
+   ]
+  },
+  "positioning": {
+   "w": "positioning",
+   "pos": "n",
+   "def": "how a brand is presented compared with rivals",
+   "ex": "The positioning of the car is luxury at a fair price.",
    "lessons": [
     "prof_c1_06_strategic_thinking"
    ]
@@ -141692,17 +142380,6 @@ window.WORDBANK={
    "ex": "The writer receives a royalty for every book sold.",
    "lessons": [
     "prof_c2_05_advanced_negotiation"
-   ]
-  },
-  "anchoring": {
-   "w": "anchoring",
-   "pos": "n",
-   "def": "setting a first number that influences later offers",
-   "ex": "Anchoring high gave the seller room to negotiate.",
-   "lessons": [
-    "prof_c2_05_advanced_negotiation",
-    "b2_anchoring",
-    "cpe_read_c2_02_cognitive_biases"
    ]
   },
   "earnings": {
@@ -142507,16 +143184,6 @@ window.WORDBANK={
    "ex": "I paid for lunch with my card.",
    "lessons": [
     "rp_07_at_the_bank_a2b1"
-   ]
-  },
-  "cost": {
-   "w": "cost",
-   "pos": "n",
-   "def": "the money needed to pay for something",
-   "ex": "What is the cost of a new passport?",
-   "lessons": [
-    "rp_07_at_the_bank_a2b1",
-    "a1p_13_going_shopping"
    ]
   },
   "next size up": {
@@ -143825,16 +144492,6 @@ window.WORDBANK={
    "ex": "They broke open hundreds of crates.",
    "lessons": [
     "short_history_the_boston_tea_party_a2b1"
-   ]
-  },
-  "stadium": {
-   "w": "stadium",
-   "pos": "n",
-   "def": "a large place where people watch sports",
-   "ex": "It was like a modern football stadium.",
-   "lessons": [
-    "short_history_the_colosseum_a2b1",
-    "short_history_the_olympic_games_a2b1"
    ]
   },
   "fewer": {
@@ -147831,6 +148488,15 @@ window.WORDBANK={
     "wp_48_the_limits_of_language"
    ]
   },
+  "proposition": {
+   "w": "proposition",
+   "pos": "n",
+   "def": "a statement that can be true or false",
+   "ex": "Each proposition in the argument must be checked.",
+   "lessons": [
+    "wp_48_the_limits_of_language"
+   ]
+  },
   "forgiven": {
    "w": "forgiven",
    "pos": "adj",
@@ -148518,17 +149184,6 @@ window.WORDBANK={
     "b2_13_organising_a_dinner"
    ]
   },
-  "turn out": {
-   "w": "turn out",
-   "pos": "phr v",
-   "def": "to happen or end in a particular way",
-   "ex": "The cake turned out better than I expected.",
-   "lessons": [
-    "b2_13_organising_a_dinner",
-    "discuss_c1_endings_and_fresh_starts",
-    "sp_prep_a2_17"
-   ]
-  },
   "parkour": {
    "w": "parkour",
    "pos": "n",
@@ -148840,15 +149495,6 @@ window.WORDBANK={
    "ex": "The company offers training for career development.",
    "lessons": [
     "b2_27_appraisal_meeting"
-   ]
-  },
-  "take up": {
-   "w": "take up",
-   "pos": "phr v",
-   "def": "to start doing a new activity or hobby",
-   "ex": "Many people take up golf after they retire.",
-   "lessons": [
-    "b2_28_taking_up_a_sport"
    ]
   },
   "past perfect": {
@@ -149739,6 +150385,15 @@ window.WORDBANK={
     "b2_76_creating_connections"
    ]
   },
+  "executive presence": {
+   "w": "executive presence",
+   "pos": "n",
+   "def": "the confident manner expected of a senior leader",
+   "ex": "She has strong executive presence in meetings.",
+   "lessons": [
+    "b2_76_creating_connections"
+   ]
+  },
   "anagram": {
    "w": "anagram",
    "pos": "n",
@@ -150268,6 +150923,15 @@ window.WORDBANK={
     "b2c1_the_art_of_questioning"
    ]
   },
+  "recognisable": {
+   "w": "recognisable",
+   "pos": "adj",
+   "def": "easy to identify because you have seen it before",
+   "ex": "Her voice is instantly recognisable on the radio.",
+   "lessons": [
+    "b2c1_the_art_of_questioning"
+   ]
+  },
   "questioning": {
    "w": "questioning",
    "pos": "n",
@@ -150540,6 +151204,15 @@ window.WORDBANK={
    "ex": "The bus is the cheapest means of transport here.",
    "lessons": [
     "bc_cycling_c1"
+   ]
+  },
+  "connotation": {
+   "w": "connotation",
+   "pos": "n",
+   "def": "a feeling or idea suggested by a word beyond its meaning",
+   "ex": "The word cheap has a negative connotation.",
+   "lessons": [
+    "bc_data_and_information_c1"
    ]
   },
   "functionality": {
@@ -153330,6 +154003,15 @@ window.WORDBANK={
    "pos": "adj",
    "def": "becoming ill when you eat or touch a certain thing",
    "ex": "I am allergic to nuts, so I cannot eat this cake.",
+   "lessons": [
+    "a1_food_eating_out_interactive"
+   ]
+  },
+  "taste": {
+   "w": "taste",
+   "pos": "v",
+   "def": "to have a certain flavour in your mouth",
+   "ex": "This sauce tastes a little sweet.",
    "lessons": [
     "a1_food_eating_out_interactive"
    ]
@@ -160736,6 +161418,15 @@ window.WORDBANK={
     "sp_prep_b2_51"
    ]
   },
+  "in a nutshell": {
+   "w": "in a nutshell",
+   "pos": "phr",
+   "def": "in a very short and clear way",
+   "ex": "In a nutshell, the project failed because of poor planning.",
+   "lessons": [
+    "sp_prep_b2_51"
+   ]
+  },
   "evade": {
    "w": "evade",
    "pos": "v",
@@ -161868,15 +162559,6 @@ window.WORDBANK={
    "ex": "Please shuffle the cards before you deal them.",
    "lessons": [
     "lesson-08-dominic-system"
-   ]
-  },
-  "action": {
-   "w": "action",
-   "pos": "n",
-   "def": "something that a person does",
-   "ex": "Choose an action, such as kicking or painting, for each number.",
-   "lessons": [
-    "lesson-09-pao-system"
    ]
   },
   "personalised": {
@@ -163327,15 +164009,6 @@ window.WORDBANK={
    "pos": "v",
    "def": "to say something suddenly and loudly from strong feeling",
    "ex": "What a view, she exclaimed from the window.",
-   "lessons": [
-    "beat_the_clock_writing_full"
-   ]
-  },
-  "mouth-watering": {
-   "w": "mouth-watering",
-   "pos": "adj",
-   "def": "looking or smelling so good that you want to eat it",
-   "ex": "The bakery on the corner sells mouth-watering cakes every morning.",
    "lessons": [
     "beat_the_clock_writing_full"
    ]
