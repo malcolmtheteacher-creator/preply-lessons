@@ -12381,6 +12381,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_sylvia_plath",
+   "title": "Sylvia Plath",
+   "level": "",
+   "words": [
+    "scholarship",
+    "ambition",
+    "breakdown",
+    "prolific",
+    "pseudonym",
+    "posthumously",
+    "confessional",
+    "legacy"
+   ]
+  },
+  {
    "id": "talk_travel_and_places_a2b1",
    "title": "Travel and Places",
    "level": "A2/B1",
@@ -61803,7 +61818,7 @@ window.WORDBANK={
   },
   "legacy": {
    "w": "legacy",
-   "pos": "n",
+   "pos": "noun",
    "def": "What someone leaves behind that continues to matter after them.",
    "ex": "The old scientist died poor, but her legacy lived on in the students she taught and the discoveries they went on to make.",
    "lessons": [
@@ -61835,6 +61850,7 @@ window.WORDBANK={
     "short_history_the_space_race",
     "short_history_the_wild_west",
     "short_history_the_world_cup",
+    "talk_sylvia_plath",
     "c2_pro_30_legacy_leadership",
     "concorso_british_empire_ab24",
     "rs_y9_sum1_17_01",
@@ -62409,12 +62425,13 @@ window.WORDBANK={
   },
   "prolific": {
    "w": "prolific",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Producing a great deal of work, often steadily over a long time.",
    "ex": "The most prolific artists seem unable to stop, filling canvas after canvas as if a new picture were burning to get out of them.",
    "lessons": [
     "bc_naguib_mahfouz_c1",
-    "short_history_vincent_van_gogh"
+    "short_history_vincent_van_gogh",
+    "talk_sylvia_plath"
    ]
   },
   "phone company": {
@@ -71212,13 +71229,14 @@ window.WORDBANK={
   },
   "breakdown": {
    "w": "breakdown",
-   "pos": "n",
+   "pos": "noun",
    "def": "a period when you are so ill or stressed that you cannot cope with normal life. A nervous breakdown; to have a breakdown. Also used for machines and talks: a breakdown in negotiations.",
-   "ex": "",
+   "ex": "After the summer in New York, she had a breakdown.",
    "lessons": [
     "discuss_c1_will_to_believe",
     "odyssey_henry_vi",
     "short_history_vincent_van_gogh",
+    "talk_sylvia_plath",
     "bp_c2_03_why_they_dont_understand_you",
     "skills_b1_numbers_deadlines_risks_meetings",
     "ielts_writing_guides"
@@ -91371,13 +91389,14 @@ window.WORDBANK={
   },
   "ambition": {
    "w": "ambition",
-   "pos": "n",
+   "pos": "noun",
    "def": "a strong desire to achieve power, success or fame.",
    "ex": "He was eaten up by ambition: not content with wealth or a fine house, he wanted to climb higher than any man before him, whatever it cost and whoever stood in his way.",
    "lessons": [
     "short_history_julius_caesar",
     "short_history_napoleon",
     "short_history_the_roman_republic",
+    "talk_sylvia_plath",
     "thinker_b2_19_machiavelli",
     "gr_warmup_c1_hot_takes_ambition",
     "ois_10_edward_wales_scotland",
@@ -91832,12 +91851,13 @@ window.WORDBANK={
   },
   "scholarship": {
    "w": "scholarship",
-   "pos": "n",
+   "pos": "noun",
    "def": "serious academic study and learning; the world of scholars and their work.",
    "ex": "Timbuktu became a centre of scholarship, drawing scholars, books and teachers from across the Muslim world.",
    "lessons": [
     "short_history_mansa_musa",
     "short_history_the_renaissance",
+    "talk_sylvia_plath",
     "grammar_c1_04_inverted_formal_conditionals"
    ]
   },
@@ -100179,6 +100199,34 @@ window.WORDBANK={
    "ex": "Don't play cards with him; he's a sore loser.",
    "lessons": [
     "talk_sport_and_fitness_b2c1"
+   ]
+  },
+  "pseudonym": {
+   "w": "pseudonym",
+   "pos": "noun",
+   "def": "a false name that a writer uses instead of their real name",
+   "ex": "The Bell Jar first came out under a pseudonym, Victoria Lucas.",
+   "lessons": [
+    "talk_sylvia_plath",
+    "wp_44_the_leap"
+   ]
+  },
+  "posthumously": {
+   "w": "posthumously",
+   "pos": "adverb",
+   "def": "after a person has died",
+   "ex": "She won the Pulitzer Prize posthumously, nineteen years after her death.",
+   "lessons": [
+    "talk_sylvia_plath"
+   ]
+  },
+  "confessional": {
+   "w": "confessional",
+   "pos": "adjective",
+   "def": "openly telling your private feelings and experiences",
+   "ex": "Her confessional poems talk about her father, her marriage and her illness.",
+   "lessons": [
+    "talk_sylvia_plath"
    ]
   },
   "sightseeing": {
@@ -149803,15 +149851,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "suffering or death because of your beliefs",
    "ex": "The saint's martyrdom is remembered every year.",
-   "lessons": [
-    "wp_44_the_leap"
-   ]
-  },
-  "pseudonym": {
-   "w": "pseudonym",
-   "pos": "n",
-   "def": "a false name used instead of your real one",
-   "ex": "She published her first novel under a pseudonym.",
    "lessons": [
     "wp_44_the_leap"
    ]
