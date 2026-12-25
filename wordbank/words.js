@@ -51096,6 +51096,81 @@ window.WORDBANK={
     "order",
     "count"
    ]
+  },
+  {
+   "id": "amst_08_boom_and_bust",
+   "title": "Boom and Bust",
+   "level": "",
+   "words": [
+    "gilded",
+    "monopoly",
+    "speculation",
+    "plunge",
+    "unemployment",
+    "drought",
+    "relief",
+    "reform"
+   ]
+  },
+  {
+   "id": "amst_09_world_wars_and_cold_war",
+   "title": "The World Wars and the Cold War",
+   "level": "",
+   "words": [
+    "isolationism",
+    "mobilise",
+    "turning point",
+    "internment",
+    "superpower",
+    "containment",
+    "standoff",
+    "proxy war"
+   ]
+  },
+  {
+   "id": "amst_10_civil_rights",
+   "title": "Civil Rights",
+   "level": "",
+   "words": [
+    "segregation",
+    "boycott",
+    "non-violent",
+    "desegregate",
+    "sit-in",
+    "franchise",
+    "grassroots",
+    "legislation"
+   ]
+  },
+  {
+   "id": "amst_11_the_beats_and_the_sixties",
+   "title": "The Beats and the Sixties",
+   "level": "",
+   "words": [
+    "conformity",
+    "counterculture",
+    "spontaneous",
+    "censorship",
+    "ballad",
+    "anti-establishment",
+    "commercialise",
+    "legacy"
+   ]
+  },
+  {
+   "id": "amst_12_presidents_and_power",
+   "title": "Presidents and Power",
+   "level": "",
+   "words": [
+    "precedent",
+    "executive order",
+    "veto",
+    "commander-in-chief",
+    "bully pulpit",
+    "impeachment",
+    "gridlock",
+    "peaceful transfer"
+   ]
   }
  ],
  "words": {
@@ -56412,7 +56487,8 @@ window.WORDBANK={
     "short_history_nelson_mandela",
     "short_history_the_boston_tea_party",
     "rs_y8_spr2_10_02",
-    "cancel_culture_interactive"
+    "cancel_culture_interactive",
+    "amst_10_civil_rights"
    ]
   },
   "allegiance": {
@@ -56516,7 +56592,8 @@ window.WORDBANK={
    "def": "to officially refuse to approve a proposed law.",
    "ex": "The president can veto a bill, refusing to sign it so that it cannot become law unless Congress overrides him.",
    "lessons": [
-    "amst_04_the_constitution"
+    "amst_04_the_constitution",
+    "amst_12_presidents_and_power"
    ]
   },
   "enact": {
@@ -59322,7 +59399,8 @@ window.WORDBANK={
     "duolingo_det_practice_7",
     "odyssey_harold_ii",
     "st_pro_05_the_reframe",
-    "prof_c1_11_corporate_storytelling"
+    "prof_c1_11_corporate_storytelling",
+    "amst_09_world_wars_and_cold_war"
    ]
   },
   "mindset": {
@@ -61856,7 +61934,8 @@ window.WORDBANK={
     "rs_y9_sum1_17_01",
     "short_history_marco_polo_a2b1",
     "rs_y8_aut1_07_06",
-    "short_history_marie_curie_a2b1"
+    "short_history_marie_curie_a2b1",
+    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "comic": {
@@ -62010,7 +62089,8 @@ window.WORDBANK={
    "lessons": [
     "bc_marvel_c1",
     "behind_the_screen_suffragette",
-    "talk_voting_at_16_b2c1"
+    "talk_voting_at_16_b2c1",
+    "amst_10_civil_rights"
    ]
   },
   "second-tier": {
@@ -66204,7 +66284,8 @@ window.WORDBANK={
     "althist_history_c1_part1",
     "b2_25_magic_tricks",
     "bc_looking_ahead_c1",
-    "lesson_40_b2_review_fluency_challenge"
+    "lesson_40_b2_review_fluency_challenge",
+    "amst_08_boom_and_bust"
    ]
   },
   "mundane": {
@@ -66864,7 +66945,8 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_jurassic_park",
     "wk_13_the_mistake",
-    "ib_lesson_05_comparing_not_stapling"
+    "ib_lesson_05_comparing_not_stapling",
+    "amst_09_world_wars_and_cold_war"
    ]
   },
   "havoc": {
@@ -74884,7 +74966,8 @@ window.WORDBANK={
     "short_history_the_printing_press",
     "short_history_the_spanish_flu",
     "wp_09_the_just_city",
-    "lesson_48_art_literature_creativity"
+    "lesson_48_art_literature_creativity",
+    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "consideration": {
@@ -74998,7 +75081,8 @@ window.WORDBANK={
     "bc_supervisor_communication_phd",
     "skills_b1b2_trade_fair_negotiating",
     "operation_absolute_resolve_lesson",
-    "bc_legal_unwelcome_advice_c1"
+    "bc_legal_unwelcome_advice_c1",
+    "amst_12_presidents_and_power"
    ]
   },
   "duty of care": {
@@ -77407,7 +77491,8 @@ window.WORDBANK={
     "short_history_florence_nightingale",
     "world_ea_exams",
     "world_na_english",
-    "bc_four_day_week_c1"
+    "bc_four_day_week_c1",
+    "amst_08_boom_and_bust"
    ]
   },
   "knight": {
@@ -82527,7 +82612,8 @@ window.WORDBANK={
    "ex": "In some societies, conformity is rewarded: everyone is expected to dress, speak and think in the same way.",
    "lessons": [
     "persepolis_worlds",
-    "talk_school_uniforms_b2c1"
+    "talk_school_uniforms_b2c1",
+    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "repress": {
@@ -90669,7 +90755,8 @@ window.WORDBANK={
     "short_history_cuban_missile_crisis",
     "lesson_15_second_conditional",
     "sp_b1_38_hypotheticals",
-    "grammar_b1_06_conditionals"
+    "grammar_b1_06_conditionals",
+    "amst_09_world_wars_and_cold_war"
    ]
   },
   "warhead": {
@@ -91940,7 +92027,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_marie_curie",
     "short_history_pearl_harbor",
-    "rs_y9_spr1_15_05"
+    "rs_y9_spr1_15_05",
+    "amst_09_world_wars_and_cold_war"
    ]
   },
   "toll": {
@@ -93247,7 +93335,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_berlin_wall",
-    "short_history_the_boston_tea_party"
+    "short_history_the_boston_tea_party",
+    "amst_09_world_wars_and_cold_war"
    ]
   },
   "reunification": {
@@ -93453,7 +93542,8 @@ window.WORDBANK={
     "rs_y7_spr2_04_03",
     "b2_77_cope_with_unexpected",
     "epicurean_07_the_swerve",
-    "lesson_07_future_plans"
+    "lesson_07_future_plans",
+    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "parapet": {
@@ -93766,7 +93856,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_east_india_company",
     "short_history_the_silk_road",
-    "c2_pro_24_intellectual_property"
+    "c2_pro_24_intellectual_property",
+    "amst_08_boom_and_bust"
    ]
   },
   "lucrative": {
@@ -94260,7 +94351,8 @@ window.WORDBANK={
     "short_history_the_panama_canal",
     "tib_diffusion_b2",
     "lesson_extreme_weather_interactive",
-    "short_history_the_maya_a2b1"
+    "short_history_the_maya_a2b1",
+    "amst_08_boom_and_bust"
    ]
   },
   "relief": {
@@ -94274,7 +94366,8 @@ window.WORDBANK={
     "techniques_rikki_tikki_tavi",
     "thinker_b2_29_schopenhauer",
     "qf_vocab_eventually_finally",
-    "ib_lesson_techniques_story_of_an_hour"
+    "ib_lesson_techniques_story_of_an_hour",
+    "amst_08_boom_and_bust"
    ]
   },
   "lifeline": {
@@ -94343,7 +94436,8 @@ window.WORDBANK={
    "lessons": [
     "short_history_the_great_smog",
     "tib_pestle_b2",
-    "world_mena_women"
+    "world_mena_women",
+    "amst_10_civil_rights"
    ]
   },
   "death toll": {
@@ -94734,7 +94828,8 @@ window.WORDBANK={
     "short_history_the_great_depression_a2b1",
     "qf_vocab_economic_economical",
     "b1_33_cause_and_effect",
-    "sentence_powerups"
+    "sentence_powerups",
+    "amst_08_boom_and_bust"
    ]
   },
   "mechanise": {
@@ -104871,7 +104966,8 @@ window.WORDBANK={
    "def": "covered with a thin layer of gold, or of something that looks like gold.",
    "ex": "The whole surface of the figure was covered in thin sheets of gilded metal, so that it shone like solid gold in the sun.",
    "lessons": [
-    "techniques_the_happy_prince"
+    "techniques_the_happy_prince",
+    "amst_08_boom_and_bust"
    ]
   },
   "ruby": {
@@ -114652,7 +114748,8 @@ window.WORDBANK={
    "lessons": [
     "world_oce_sport",
     "talk_volunteering_b2c1",
-    "talk_sports_stars_pay_b2c1"
+    "talk_sports_stars_pay_b2c1",
+    "amst_10_civil_rights"
    ]
   },
   "participation": {
@@ -135695,7 +135792,8 @@ window.WORDBANK={
    "def": "keeping groups of people apart by law",
    "ex": "Segregation kept people apart by race.",
    "lessons": [
-    "rs_y9_spr1_15_04"
+    "rs_y9_spr1_15_04",
+    "amst_10_civil_rights"
    ]
   },
   "exclusion": {
@@ -146404,7 +146502,8 @@ window.WORDBANK={
    "def": "to change something so it mainly makes money",
    "ex": "The festival has become too commercialised in recent years.",
    "lessons": [
-    "talk_tourism_b2c1"
+    "talk_tourism_b2c1",
+    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "footprint": {
@@ -169033,6 +169132,150 @@ window.WORDBANK={
    "ex": "Count the boxes on the shelves.",
    "lessons": [
     "sf_a1_21_the_stock_check"
+   ]
+  },
+  "plunge": {
+   "w": "plunge",
+   "pos": "v",
+   "def": "to fall suddenly, steeply and by a large amount.",
+   "ex": "In October 1929, stock prices began to plunge, wiping out billions of dollars in a matter of days.",
+   "lessons": [
+    "amst_08_boom_and_bust"
+   ]
+  },
+  "isolationism": {
+   "w": "isolationism",
+   "pos": "n",
+   "def": "a policy of staying apart from the political affairs and wars of other countries.",
+   "ex": "After 1918, many Americans favoured isolationism, wanting their country to stay out of European conflicts.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "internment": {
+   "w": "internment",
+   "pos": "n",
+   "def": "the imprisonment or confinement of people, usually during a war, without a criminal trial.",
+   "ex": "During the war, the federal government ordered the forced internment of roughly 120,000 Japanese Americans, most of them US citizens.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "proxy war": {
+   "w": "proxy war",
+   "pos": "n",
+   "def": "a conflict fought between regional groups or countries that are funded, armed or supported by larger rival powers.",
+   "ex": "Rather than fighting each other directly, the two superpowers backed opposite sides in proxy wars in Korea and Vietnam.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "non-violent": {
+   "w": "non-violent",
+   "pos": "adj",
+   "def": "using peaceful methods such as marches, sit-ins and boycotts rather than physical force.",
+   "ex": "Activists trained carefully in non-violent protest, refusing to strike back even when attacked.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "desegregate": {
+   "w": "desegregate",
+   "pos": "v",
+   "def": "to end the policy of separating people by race in schools, transport or public facilities.",
+   "ex": "In 1954, the Supreme Court ordered public schools to desegregate, ending the “separate but equal” rule.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "sit-in": {
+   "w": "sit-in",
+   "pos": "n",
+   "def": "a peaceful protest in which people sit in a place and refuse to leave until their demands are heard.",
+   "ex": "Four Black college students in Greensboro launched a sit-in at a whites-only lunch counter, inspiring protests across the South.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "counterculture": {
+   "w": "counterculture",
+   "pos": "n",
+   "def": "a way of life and set of values that deliberately rejects and opposes those of mainstream society.",
+   "ex": "By the late 1960s, a vibrant counterculture had emerged around folk and rock music, anti-war protest and alternative lifestyles.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "ballad": {
+   "w": "ballad",
+   "pos": "n",
+   "def": "a simple song or poem that tells a story, often passed down in popular or folk tradition.",
+   "ex": "Woody Guthrie turned Dust Bowl hardship into plain-spoken folk ballads that ordinary workers could sing together.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "anti-establishment": {
+   "w": "anti-establishment",
+   "pos": "adj",
+   "def": "opposing the traditional political, social and cultural institutions that hold power.",
+   "ex": "Campus protests and underground newspapers gave the decade a fiercely anti-establishment tone.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "executive order": {
+   "w": "executive order",
+   "pos": "n",
+   "def": "an official directive issued by the US president to manage the federal government, without needing a vote in Congress.",
+   "ex": "When Congress is deadlocked, presidents often rely on an executive order to direct federal agencies — though courts or the next president can overturn it.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "commander-in-chief": {
+   "w": "commander-in-chief",
+   "pos": "n",
+   "def": "the supreme leader of a nation’s armed forces.",
+   "ex": "Article II names the president commander-in-chief of the armed forces, while reserving the power to declare war for Congress.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "bully pulpit": {
+   "w": "bully pulpit",
+   "pos": "n",
+   "def": "a prominent public position that gives its holder a unique chance to speak out and shape public opinion.",
+   "ex": "Theodore Roosevelt called the presidency a bully pulpit — a matchless platform from which to persuade the public.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "impeachment": {
+   "w": "impeachment",
+   "pos": "n",
+   "def": "the formal process by which a legislature charges a public official with serious misconduct, leading to a trial for possible removal.",
+   "ex": "The Constitution gives the House of Representatives the power of impeachment — formally charging a president with serious misconduct.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "gridlock": {
+   "w": "gridlock",
+   "pos": "n",
+   "def": "a political stalemate in which opposing sides block each other so that little or no action can be taken.",
+   "ex": "When different parties control the White House and Congress, sharp partisan gridlock can stall major legislation for years.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "peaceful transfer": {
+   "w": "peaceful transfer",
+   "pos": "n",
+   "def": "the orderly, lawful handover of government authority from an outgoing leader to an elected successor.",
+   "ex": "Historians regard the peaceful transfer of power after an election as one of the defining tests of any republic.",
+   "lessons": [
+    "amst_12_presidents_and_power"
    ]
   }
  }
