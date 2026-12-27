@@ -1020,6 +1020,81 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "amst_08_boom_and_bust",
+   "title": "Boom and Bust",
+   "level": "",
+   "words": [
+    "gilded",
+    "monopoly",
+    "speculation",
+    "plunge",
+    "unemployment",
+    "drought",
+    "relief",
+    "reform"
+   ]
+  },
+  {
+   "id": "amst_09_world_wars_and_cold_war",
+   "title": "The World Wars and the Cold War",
+   "level": "",
+   "words": [
+    "isolationism",
+    "mobilise",
+    "turning point",
+    "internment",
+    "superpower",
+    "containment",
+    "standoff",
+    "proxy war"
+   ]
+  },
+  {
+   "id": "amst_10_civil_rights",
+   "title": "Civil Rights",
+   "level": "",
+   "words": [
+    "segregation",
+    "boycott",
+    "non-violent",
+    "desegregate",
+    "sit-in",
+    "franchise",
+    "grassroots",
+    "legislation"
+   ]
+  },
+  {
+   "id": "amst_11_the_beats_and_the_sixties",
+   "title": "The Beats and the Sixties",
+   "level": "",
+   "words": [
+    "conformity",
+    "counterculture",
+    "spontaneous",
+    "censorship",
+    "ballad",
+    "anti-establishment",
+    "commercialise",
+    "legacy"
+   ]
+  },
+  {
+   "id": "amst_12_presidents_and_power",
+   "title": "Presidents and Power",
+   "level": "",
+   "words": [
+    "precedent",
+    "executive order",
+    "veto",
+    "commander-in-chief",
+    "bully pulpit",
+    "impeachment",
+    "gridlock",
+    "peaceful transfer"
+   ]
+  },
+  {
    "id": "b1_26_ielts_speaking_practice",
    "title": "Speaking Under Pressure",
    "level": "",
@@ -11852,6 +11927,65 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_choices_and_second_chances_a2b1",
+   "title": "Choices and Second Chances",
+   "level": "A2/B1",
+   "words": [
+    "choice",
+    "decide",
+    "advice",
+    "mistake",
+    "fault",
+    "by accident",
+    "give up",
+    "change your mind"
+   ]
+  },
+  {
+   "id": "talk_choices_and_second_chances_b2c1",
+   "title": "Choices and Second Chances",
+   "level": "B2/C1",
+   "words": [
+    "crossroads",
+    "weigh up",
+    "take the plunge",
+    "get cold feet",
+    "gut feeling",
+    "hindsight",
+    "own up",
+    "clean slate"
+   ]
+  },
+  {
+   "id": "talk_clothes_and_style_a2b1",
+   "title": "Clothes and Style",
+   "level": "A2/B1",
+   "words": [
+    "comfortable",
+    "suit",
+    "fit",
+    "try on",
+    "dress up",
+    "old-fashioned",
+    "casual",
+    "sale"
+   ]
+  },
+  {
+   "id": "talk_clothes_and_style_b2c1",
+   "title": "Clothes and Style",
+   "level": "B2/C1",
+   "words": [
+    "go-to",
+    "sentimental value",
+    "hand down",
+    "impulse buy",
+    "bargain",
+    "stand out",
+    "overdressed"
+   ]
+  },
+  {
    "id": "talk_end_of_year_a2b1",
    "title": "End of the Year",
    "level": "A2/B1",
@@ -11938,6 +12072,35 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_feelings_and_personality_a2b1",
+   "title": "Feelings and Personality",
+   "level": "A2/B1",
+   "words": [
+    "shy",
+    "mood",
+    "cheer up",
+    "annoy",
+    "argument",
+    "nervous",
+    "hide",
+    "patient"
+   ]
+  },
+  {
+   "id": "talk_feelings_and_personality_b2c1",
+   "title": "Feelings and Personality",
+   "level": "B2/C1",
+   "words": [
+    "come across as",
+    "bottle up",
+    "open up",
+    "lose your temper",
+    "pet hate",
+    "grudge",
+    "comfort zone"
+   ]
+  },
+  {
    "id": "talk_food_and_eating_a2b1",
    "title": "Food and Eating",
    "level": "A2/B1",
@@ -11968,6 +12131,36 @@ window.WORDBANK={
     "frowned upon",
     "put me off",
     "step too far"
+   ]
+  },
+  {
+   "id": "talk_football_a2b1",
+   "title": "Football",
+   "level": "A2/B1",
+   "words": [
+    "football",
+    "match",
+    "score",
+    "goalkeeper",
+    "referee",
+    "foul",
+    "crowd",
+    "support"
+   ]
+  },
+  {
+   "id": "talk_football_b2c1",
+   "title": "Football",
+   "level": "B2/C1",
+   "words": [
+    "die-hard",
+    "underdog",
+    "nail-biter",
+    "own goal",
+    "move the goalposts",
+    "level playing field",
+    "hold your nerve",
+    "jump on the bandwagon"
    ]
   },
   {
@@ -12249,6 +12442,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_mishaps_and_funny_stories_a2b1",
+   "title": "Mishaps and Funny Stories",
+   "level": "A2/B1",
+   "words": [
+    "go wrong",
+    "lost",
+    "forget",
+    "embarrassing",
+    "suddenly",
+    "fall over",
+    "laugh",
+    "luckily"
+   ]
+  },
+  {
+   "id": "talk_mishaps_and_funny_stories_b2c1",
+   "title": "Mishaps and Funny Stories",
+   "level": "B2/C1",
+   "words": [
+    "mishap",
+    "go pear-shaped",
+    "end up",
+    "mortified",
+    "cringe",
+    "havoc",
+    "punchline",
+    "in stitches"
+   ]
+  },
+  {
    "id": "talk_money_and_spending_a2b1",
    "title": "Money and Spending",
    "level": "A2/B1",
@@ -12312,6 +12535,36 @@ window.WORDBANK={
     "recharge your batteries",
     "cooped up",
     "do your bit"
+   ]
+  },
+  {
+   "id": "talk_rules_and_manners_a2b1",
+   "title": "Rules and Manners",
+   "level": "A2/B1",
+   "words": [
+    "polite",
+    "rude",
+    "allowed",
+    "rule",
+    "custom",
+    "guest",
+    "small talk",
+    "apologise"
+   ]
+  },
+  {
+   "id": "talk_rules_and_manners_b2c1",
+   "title": "Rules and Manners",
+   "level": "B2/C1",
+   "words": [
+    "courtesy",
+    "jump the queue",
+    "break the ice",
+    "awkward",
+    "turn a blind eye",
+    "frown upon",
+    "take offence",
+    "speak up"
    ]
   },
   {
@@ -51096,81 +51349,6 @@ window.WORDBANK={
     "order",
     "count"
    ]
-  },
-  {
-   "id": "amst_08_boom_and_bust",
-   "title": "Boom and Bust",
-   "level": "",
-   "words": [
-    "gilded",
-    "monopoly",
-    "speculation",
-    "plunge",
-    "unemployment",
-    "drought",
-    "relief",
-    "reform"
-   ]
-  },
-  {
-   "id": "amst_09_world_wars_and_cold_war",
-   "title": "The World Wars and the Cold War",
-   "level": "",
-   "words": [
-    "isolationism",
-    "mobilise",
-    "turning point",
-    "internment",
-    "superpower",
-    "containment",
-    "standoff",
-    "proxy war"
-   ]
-  },
-  {
-   "id": "amst_10_civil_rights",
-   "title": "Civil Rights",
-   "level": "",
-   "words": [
-    "segregation",
-    "boycott",
-    "non-violent",
-    "desegregate",
-    "sit-in",
-    "franchise",
-    "grassroots",
-    "legislation"
-   ]
-  },
-  {
-   "id": "amst_11_the_beats_and_the_sixties",
-   "title": "The Beats and the Sixties",
-   "level": "",
-   "words": [
-    "conformity",
-    "counterculture",
-    "spontaneous",
-    "censorship",
-    "ballad",
-    "anti-establishment",
-    "commercialise",
-    "legacy"
-   ]
-  },
-  {
-   "id": "amst_12_presidents_and_power",
-   "title": "Presidents and Power",
-   "level": "",
-   "words": [
-    "precedent",
-    "executive order",
-    "veto",
-    "commander-in-chief",
-    "bully pulpit",
-    "impeachment",
-    "gridlock",
-    "peaceful transfer"
-   ]
   }
  ],
  "words": {
@@ -51459,6 +51637,7 @@ window.WORDBANK={
    "lessons": [
     "Business-Bootcamp-Lesson3-The-Project-Manager",
     "bc_boeing_a2b1",
+    "talk_rules_and_manners_b2c1",
     "bc_confident_meetings_c1"
    ]
   },
@@ -51695,6 +51874,7 @@ window.WORDBANK={
    "ex": "My gut feeling is that they're honest.",
    "lessons": [
     "Business-Bootcamp-Lesson5-The-Branding-Challenge",
+    "talk_choices_and_second_chances_b2c1",
     "gr_b2_time_auction",
     "bp_c2_02_the_language_of_not_knowing",
     "bc_creative_decision_making_b2c1"
@@ -51726,6 +51906,7 @@ window.WORDBANK={
     "Business-Bootcamp-Lesson6-The-Boardroom",
     "bc_menufoods_a2b1",
     "speaking_b1_the_tone_desk",
+    "talk_rules_and_manners_a2b1",
     "world_na_canadians",
     "lf_45_the_late_friend",
     "skills_a2_trade_fair_problems",
@@ -53263,11 +53444,12 @@ window.WORDBANK={
   },
   "try on": {
    "w": "try on",
-   "pos": "",
+   "pos": "phrasal verb",
    "def": "put clothes on to see if they are good for you",
-   "ex": "",
+   "ex": "I tried on three jackets.",
    "lessons": [
     "a1s_14_clothes",
+    "talk_clothes_and_style_a2b1",
     "sf_a1_12_a_present_for_carla"
    ]
   },
@@ -54245,11 +54427,12 @@ window.WORDBANK={
   },
   "lost": {
    "w": "lost",
-   "pos": "",
+   "pos": "adjective",
    "def": "you don't know where you are",
-   "ex": "",
+   "ex": "We were lost for two hours.",
    "lessons": [
     "a1s_26_lost",
+    "talk_mishaps_and_funny_stories_a2b1",
     "epicurean_03_primary_sources"
    ]
   },
@@ -55286,7 +55469,7 @@ window.WORDBANK={
   },
   "rule": {
    "w": "rule",
-   "pos": "n",
+   "pos": "noun",
    "def": "something you must do or not do",
    "ex": "Some people want the same rules for every company.",
    "lessons": [
@@ -55295,6 +55478,7 @@ window.WORDBANK={
     "bc_airbnb_a2b1",
     "bc_lego_a2b1",
     "bc_menufoods_a2b1",
+    "talk_rules_and_manners_a2b1",
     "techniques_the_dolls_house_a2b1",
     "tib_foodpyramid_b2",
     "behind_the_screen_fight_club_a2b1",
@@ -55327,12 +55511,13 @@ window.WORDBANK={
   },
   "nervous": {
    "w": "nervous",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "a little afraid before something",
    "ex": "Before the meeting his hands were shaking and he could not eat anything. He was very nervous.",
    "lessons": [
     "a1s_40_inspection",
     "interview_ready_4_mock_a2b1",
+    "talk_feelings_and_personality_a2b1",
     "techniques_hands_a2b1",
     "techniques_the_open_window_a2b1",
     "rp_30_first_day_at_work_a2b1",
@@ -55742,12 +55927,13 @@ window.WORDBANK={
   },
   "referee": {
    "w": "referee",
-   "pos": "n",
+   "pos": "noun",
    "def": "the person who runs a game",
-   "ex": "",
+   "ex": "The referee stopped the game.",
    "lessons": [
     "a1s_46_race",
     "short_history_the_world_cup_a2b1",
+    "talk_football_a2b1",
     "rp_22_talking_about_sport_a2b1",
     "wk_19_the_reference"
    ]
@@ -56118,6 +56304,7 @@ window.WORDBANK={
    "lessons": [
     "a2_lesson_tennis",
     "psyp_10_who_decides_whats_normal_a2b1",
+    "talk_football_a2b1",
     "techniques_the_little_match_girl",
     "techniques_the_model_millionaire",
     "techniques_to_build_a_fire_a2b1",
@@ -56484,11 +56671,11 @@ window.WORDBANK={
    "ex": "Merchants in several cities organised a boycott, refusing to buy British goods until the taxes were removed.",
    "lessons": [
     "amst_03_revolution",
+    "amst_10_civil_rights",
     "short_history_nelson_mandela",
     "short_history_the_boston_tea_party",
     "rs_y8_spr2_10_02",
-    "cancel_culture_interactive",
-    "amst_10_civil_rights"
+    "cancel_culture_interactive"
    ]
   },
   "allegiance": {
@@ -56590,7 +56777,7 @@ window.WORDBANK={
    "w": "veto",
    "pos": "v",
    "def": "to officially refuse to approve a proposed law.",
-   "ex": "The president can veto a bill, refusing to sign it so that it cannot become law unless Congress overrides him.",
+   "ex": "The president can use a veto to reject a bill passed by Congress, unless two-thirds of both chambers vote to override it.",
    "lessons": [
     "amst_04_the_constitution",
     "amst_12_presidents_and_power"
@@ -56905,6 +57092,472 @@ window.WORDBANK={
     "amst_07_finding_an_american_voice",
     "su_a2_01_discussing_restaurants",
     "a1p_48_giving_advice"
+   ]
+  },
+  "gilded": {
+   "w": "gilded",
+   "pos": "adj",
+   "def": "covered with a thin layer of gold; looking wealthy on the surface while hiding serious problems underneath.",
+   "ex": "The whole surface of the figure was covered in thin sheets of gilded metal, so that it shone like solid gold in the sun.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "techniques_the_happy_prince"
+   ]
+  },
+  "monopoly": {
+   "w": "monopoly",
+   "pos": "n",
+   "def": "complete control of an industry or market by one company, leaving little or no competition.",
+   "ex": "Standard Oil bought up its rivals until it held a near-total monopoly over American oil refining.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "short_history_the_east_india_company",
+    "short_history_the_silk_road",
+    "c2_pro_24_intellectual_property"
+   ]
+  },
+  "speculation": {
+   "w": "speculation",
+   "pos": "n",
+   "def": "buying shares, property or goods hoping to sell them quickly at a higher price, despite high risk.",
+   "ex": "Over the years the true account was buried under speculation — endless guesses, wild theories and invented \"facts\" that no one could prove.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "behind_the_screen_escape_from_alcatraz",
+    "short_history_the_first_stock_market",
+    "short_history_the_great_depression",
+    "short_history_the_mary_celeste",
+    "althist_history_c1_part1",
+    "b2_25_magic_tricks",
+    "bc_looking_ahead_c1",
+    "lesson_40_b2_review_fluency_challenge"
+   ]
+  },
+  "plunge": {
+   "w": "plunge",
+   "pos": "v",
+   "def": "to fall suddenly, steeply and by a large amount.",
+   "ex": "In October 1929, stock prices began to plunge, wiping out billions of dollars in a matter of days.",
+   "lessons": [
+    "amst_08_boom_and_bust"
+   ]
+  },
+  "unemployment": {
+   "w": "unemployment",
+   "pos": "n",
+   "def": "the state of being without a paid job, or the percentage of working-age people without work.",
+   "ex": "By 1933, unemployment had reached roughly a quarter of the American workforce.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "short_history_the_industrial_revolution",
+    "su_a2_77_budget",
+    "short_history_the_great_depression_a2b1",
+    "qf_vocab_economic_economical",
+    "b1_33_cause_and_effect",
+    "sentence_powerups"
+   ]
+  },
+  "drought": {
+   "w": "drought",
+   "pos": "n",
+   "def": "a long period with little or no rain, causing crops to fail and water supplies to dry up.",
+   "ex": "Years of severe drought turned the dry topsoil of the Great Plains into choking clouds of dust.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "short_history_the_great_depression",
+    "short_history_the_maya",
+    "short_history_the_panama_canal",
+    "tib_diffusion_b2",
+    "lesson_extreme_weather_interactive",
+    "short_history_the_maya_a2b1"
+   ]
+  },
+  "relief": {
+   "w": "relief",
+   "pos": "n",
+   "def": "money, food or practical help given to people suffering from poverty or disaster.",
+   "ex": "After the earthquake, lorries of relief rolled into the ruined villages, handing out blankets, hot meals and clean water to families who had lost everything.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "short_history_the_great_depression",
+    "short_history_the_irish_potato_famine",
+    "techniques_rikki_tikki_tavi",
+    "thinker_b2_29_schopenhauer",
+    "qf_vocab_eventually_finally",
+    "ib_lesson_techniques_story_of_an_hour"
+   ]
+  },
+  "reform": {
+   "w": "reform",
+   "pos": "n/v",
+   "def": "a deliberate change made to a law, system or institution in order to improve it and prevent future harm.",
+   "ex": "Banking reform insured ordinary savings so that one failed bank would not ruin an entire town.",
+   "lessons": [
+    "amst_08_boom_and_bust",
+    "odyssey_david_i",
+    "odyssey_edgar",
+    "odyssey_ire_seven",
+    "odyssey_william_iv",
+    "short_history_catherine_the_great",
+    "short_history_florence_nightingale",
+    "world_ea_exams",
+    "world_na_english",
+    "bc_four_day_week_c1"
+   ]
+  },
+  "isolationism": {
+   "w": "isolationism",
+   "pos": "n",
+   "def": "a policy of staying apart from the political affairs and wars of other countries.",
+   "ex": "After 1918, many Americans favoured isolationism, wanting their country to stay out of European conflicts.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "mobilise": {
+   "w": "mobilise",
+   "pos": "v",
+   "def": "to organise and prepare people, industry or armed forces rapidly for war or urgent action.",
+   "ex": "Within months of Pearl Harbor, the United States managed to mobilise millions of troops and convert car factories into aircraft plants.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war",
+    "short_history_marie_curie",
+    "short_history_pearl_harbor",
+    "rs_y9_spr1_15_05"
+   ]
+  },
+  "turning point": {
+   "w": "turning point",
+   "pos": "noun",
+   "def": "a moment when a situation changes sharply and permanently in a new direction.",
+   "ex": "The Battle of Midway in June 1942 was a decisive turning point in the Pacific war.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war",
+    "bc_breaking_the_barrier_b2",
+    "bc_connecting_the_dots_b2",
+    "duolingo_det_practice_7",
+    "odyssey_harold_ii",
+    "st_pro_05_the_reframe",
+    "prof_c1_11_corporate_storytelling"
+   ]
+  },
+  "internment": {
+   "w": "internment",
+   "pos": "n",
+   "def": "the imprisonment or confinement of people, usually during a war, without a criminal trial.",
+   "ex": "During the war, the federal government ordered the forced internment of roughly 120,000 Japanese Americans, most of them US citizens.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "superpower": {
+   "w": "superpower",
+   "pos": "n",
+   "def": "a country with dominant global military, economic and political power.",
+   "ex": "By 1945, only two nations — the United States and the Soviet Union — possessed the wealth and weapons of a superpower.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war",
+    "short_history_cuban_missile_crisis",
+    "lesson_15_second_conditional",
+    "sp_b1_38_hypotheticals",
+    "grammar_b1_06_conditionals"
+   ]
+  },
+  "containment": {
+   "w": "containment",
+   "pos": "n",
+   "def": "a foreign policy aimed at preventing a rival power or ideology from expanding further.",
+   "ex": "After the chemical leak, engineers built a second wall around the tank, hoping this simple containment would stop the poison from ever reaching the river.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war",
+    "behind_the_screen_jurassic_park",
+    "wk_13_the_mistake",
+    "ib_lesson_05_comparing_not_stapling"
+   ]
+  },
+  "standoff": {
+   "w": "standoff",
+   "pos": "n",
+   "def": "a tense deadlock in which neither side will back down or make the first move.",
+   "ex": "For thirteen days in October 1962, the Cuban Missile Crisis locked Washington and Moscow in a nuclear standoff.",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war",
+    "short_history_the_berlin_wall",
+    "short_history_the_boston_tea_party"
+   ]
+  },
+  "proxy war": {
+   "w": "proxy war",
+   "pos": "n",
+   "def": "a conflict fought between regional groups or countries that are funded, armed or supported by larger rival powers.",
+   "ex": "",
+   "lessons": [
+    "amst_09_world_wars_and_cold_war"
+   ]
+  },
+  "segregation": {
+   "w": "segregation",
+   "pos": "n",
+   "def": "the enforced separation of people by race, especially in public places and schools.",
+   "ex": "Under Jim Crow laws, legal segregation kept Black and white citizens apart in schools, buses, libraries and restaurants.",
+   "lessons": [
+    "amst_10_civil_rights",
+    "rs_y9_spr1_15_04"
+   ]
+  },
+  "non-violent": {
+   "w": "non-violent",
+   "pos": "adj",
+   "def": "using peaceful methods such as marches, sit-ins and boycotts rather than physical force.",
+   "ex": "Activists trained carefully in non-violent protest, refusing to strike back even when attacked.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "desegregate": {
+   "w": "desegregate",
+   "pos": "v",
+   "def": "to end the policy of separating people by race in schools, transport or public facilities.",
+   "ex": "In 1954, the Supreme Court ordered public schools to desegregate, ending the “separate but equal” rule.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "sit-in": {
+   "w": "sit-in",
+   "pos": "n",
+   "def": "a peaceful protest in which people sit in a place and refuse to leave until their demands are heard.",
+   "ex": "Four Black college students in Greensboro launched a sit-in at a whites-only lunch counter, inspiring protests across the South.",
+   "lessons": [
+    "amst_10_civil_rights"
+   ]
+  },
+  "franchise": {
+   "w": "franchise",
+   "pos": "n",
+   "def": "the legal right to vote in public elections.",
+   "ex": "Poll taxes and unfair literacy tests were used to deny Black citizens the franchise across much of the South.",
+   "lessons": [
+    "amst_10_civil_rights",
+    "bc_marvel_c1",
+    "behind_the_screen_suffragette",
+    "talk_voting_at_16_b2c1"
+   ]
+  },
+  "grassroots": {
+   "w": "grassroots",
+   "pos": "adj",
+   "def": "started and driven by ordinary local people rather than national leaders or institutions.",
+   "ex": "Although Dr. King became its most famous voice, Civil Rights was built by grassroots organisers in churches, colleges and small towns.",
+   "lessons": [
+    "amst_10_civil_rights",
+    "world_oce_sport",
+    "talk_volunteering_b2c1",
+    "talk_sports_stars_pay_b2c1"
+   ]
+  },
+  "legislation": {
+   "w": "legislation",
+   "pos": "n",
+   "def": "laws made and passed by a parliament or congress.",
+   "ex": "Years of marches and legal battles finally produced landmark federal legislation in 1964 and 1965.",
+   "lessons": [
+    "amst_10_civil_rights",
+    "short_history_the_great_smog",
+    "tib_pestle_b2",
+    "world_mena_women"
+   ]
+  },
+  "conformity": {
+   "w": "conformity",
+   "pos": "noun",
+   "def": "behaviour that follows the accepted rules, habits and expectations of society rather than individuality.",
+   "ex": "In the suburban 1950s, many young writers felt trapped by social conformity — identical houses, safe jobs and unspoken rules.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties",
+    "persepolis_worlds",
+    "talk_school_uniforms_b2c1"
+   ]
+  },
+  "counterculture": {
+   "w": "counterculture",
+   "pos": "n",
+   "def": "a way of life and set of values that deliberately rejects and opposes those of mainstream society.",
+   "ex": "By the late 1960s, a vibrant counterculture had emerged around folk and rock music, anti-war protest and alternative lifestyles.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "spontaneous": {
+   "w": "spontaneous",
+   "pos": "adj",
+   "def": "happening naturally and impulsively, without careful advance planning or rigid structure.",
+   "ex": "The gesture was entirely spontaneous — no general had ordered it, and no plan lay behind it; it simply happened, all along the line at once.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties",
+    "short_history_the_christmas_truce",
+    "rs_y7_spr2_04_03",
+    "b2_77_cope_with_unexpected",
+    "epicurean_07_the_swerve",
+    "lesson_07_future_plans"
+   ]
+  },
+  "censorship": {
+   "w": "censorship",
+   "pos": "noun",
+   "def": "the official suppression or banning of books, films, music or speech considered offensive or dangerous.",
+   "ex": "The government allowed no bad news to reach the public; under wartime censorship, every newspaper report of falling morale or rising deaths was quietly cut.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties",
+    "lady_chatterley_bookclub",
+    "persepolis_bc_revolution",
+    "short_history_the_printing_press",
+    "short_history_the_spanish_flu",
+    "wp_09_the_just_city",
+    "lesson_48_art_literature_creativity"
+   ]
+  },
+  "ballad": {
+   "w": "ballad",
+   "pos": "n",
+   "def": "a simple song or poem that tells a story, often passed down in popular or folk tradition.",
+   "ex": "",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "anti-establishment": {
+   "w": "anti-establishment",
+   "pos": "adj",
+   "def": "opposing the traditional political, social and cultural institutions that hold power.",
+   "ex": "Campus protests and underground newspapers gave the decade a fiercely anti-establishment tone.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties"
+   ]
+  },
+  "commercialise": {
+   "w": "commercialise",
+   "pos": "v",
+   "def": "to turn a cultural movement, art form or idea into a product aimed mainly at making money.",
+   "ex": "Critics noted how quickly big record labels learned to commercialise rebellion and sell it back to teenagers.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties",
+    "talk_tourism_b2c1"
+   ]
+  },
+  "legacy": {
+   "w": "legacy",
+   "pos": "noun",
+   "def": "something — ideas, habits or changes — left behind by an earlier period that continues to shape the present.",
+   "ex": "The old scientist died poor, but her legacy lived on in the students she taught and the discoveries they went on to make.",
+   "lessons": [
+    "amst_11_the_beats_and_the_sixties",
+    "bc_marie_curie_c1",
+    "behind_the_screen_interstellar",
+    "odyssey_alfred",
+    "short_history_agatha_christie",
+    "short_history_alexander_the_great",
+    "short_history_boudica",
+    "short_history_catherine_the_great",
+    "short_history_christopher_columbus",
+    "short_history_florence_nightingale",
+    "short_history_hannibal",
+    "short_history_julius_caesar",
+    "short_history_leonardo_da_vinci",
+    "short_history_mansa_musa",
+    "short_history_marco_polo",
+    "short_history_muhammad_ali",
+    "short_history_nelson_mandela",
+    "short_history_pearl_harbor",
+    "short_history_the_aztecs",
+    "short_history_the_black_death",
+    "short_history_the_colosseum",
+    "short_history_the_crusades",
+    "short_history_the_library_of_alexandria",
+    "short_history_the_olympic_games",
+    "short_history_the_partition_of_india",
+    "short_history_the_scramble_for_africa",
+    "short_history_the_space_race",
+    "short_history_the_wild_west",
+    "short_history_the_world_cup",
+    "talk_sylvia_plath",
+    "c2_pro_30_legacy_leadership",
+    "concorso_british_empire_ab24",
+    "rs_y9_sum1_17_01",
+    "short_history_marco_polo_a2b1",
+    "rs_y8_aut1_07_06",
+    "short_history_marie_curie_a2b1"
+   ]
+  },
+  "precedent": {
+   "w": "precedent",
+   "pos": "n",
+   "def": "an earlier case that guides current decisions",
+   "ex": "There is no precedent for this approach.",
+   "lessons": [
+    "amst_12_presidents_and_power",
+    "lw_donoghue_c1",
+    "nq_06_is_it_right_c1",
+    "short_history_magna_carta",
+    "short_history_queen_victoria",
+    "bc_supervisor_communication_phd",
+    "skills_b1b2_trade_fair_negotiating",
+    "operation_absolute_resolve_lesson",
+    "bc_legal_unwelcome_advice_c1"
+   ]
+  },
+  "executive order": {
+   "w": "executive order",
+   "pos": "n",
+   "def": "an official directive issued by the US president to manage the federal government, without needing a vote in Congress.",
+   "ex": "When Congress is deadlocked, presidents often rely on an executive order to direct federal agencies — though courts or the next president can overturn it.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "commander-in-chief": {
+   "w": "commander-in-chief",
+   "pos": "n",
+   "def": "the supreme leader of a nation’s armed forces.",
+   "ex": "Article II names the president commander-in-chief of the armed forces, while reserving the power to declare war for Congress.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "bully pulpit": {
+   "w": "bully pulpit",
+   "pos": "n",
+   "def": "a prominent public position that gives its holder a unique chance to speak out and shape public opinion.",
+   "ex": "Theodore Roosevelt called the presidency a bully pulpit — a matchless platform from which to persuade the public.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "impeachment": {
+   "w": "impeachment",
+   "pos": "n",
+   "def": "the formal process by which a legislature charges a public official with serious misconduct, leading to a trial for possible removal.",
+   "ex": "The Constitution gives the House of Representatives the power of impeachment — formally charging a president with serious misconduct.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "gridlock": {
+   "w": "gridlock",
+   "pos": "n",
+   "def": "a political stalemate in which opposing sides block each other so that little or no action can be taken.",
+   "ex": "When different parties control the White House and Congress, sharp partisan gridlock can stall major legislation for years.",
+   "lessons": [
+    "amst_12_presidents_and_power"
+   ]
+  },
+  "peaceful transfer": {
+   "w": "peaceful transfer",
+   "pos": "n",
+   "def": "the orderly, lawful handover of government authority from an outgoing leader to an elected successor.",
+   "ex": "Historians regard the peaceful transfer of power after an election as one of the defining tests of any republic.",
+   "lessons": [
+    "amst_12_presidents_and_power"
    ]
   },
   "linking word": {
@@ -58094,12 +58747,13 @@ window.WORDBANK={
   },
   "guest": {
    "w": "guest",
-   "pos": "n",
+   "pos": "noun",
    "def": "A person who stays in someone’s home or in a hotel.",
    "ex": "The hotel has room for two hundred guests.",
    "lessons": [
     "bc_airbnb_a2b1",
     "bc_bicester_a2b1",
+    "talk_rules_and_manners_a2b1",
     "techniques_dr_heideggers_experiment_a2b1",
     "world_mena_hospitality_a2",
     "su_a2_19_a_special_occasion",
@@ -58727,11 +59381,12 @@ window.WORDBANK={
   },
   "crowd": {
    "w": "crowd",
-   "pos": "n",
+   "pos": "noun",
    "def": "A large group of people in one place.",
    "ex": "A woman pushed me in the crowd.\" / \"There was a big crowd at the station.",
    "lessons": [
     "bc_bicester_a2b1",
+    "talk_football_a2b1",
     "techniques_a_chameleon_a2b1",
     "techniques_appointment_in_samarra_a2b1",
     "topic_dreams_a2b1",
@@ -58972,6 +59627,7 @@ window.WORDBANK={
     "bc_breaking_the_barrier_b2",
     "bc_marie_curie_b1b2",
     "bc_sisu_b2",
+    "talk_choices_and_second_chances_a2b1",
     "talk_looking_back_on_the_year_a2b1",
     "stoicism_lesson_1_dichotomy_of_control",
     "su_a2_02_lifestyle_changes",
@@ -59168,6 +59824,7 @@ window.WORDBANK={
     "bc_postit_a2b1",
     "interview_ready_2_star_a2b1",
     "psy_03_follow_the_crowd_a2b1",
+    "talk_choices_and_second_chances_a2b1",
     "talk_science_and_inventions_a2b1",
     "techniques_dr_heideggers_experiment_a2b1",
     "techniques_luck_a2b1",
@@ -59253,12 +59910,13 @@ window.WORDBANK={
   },
   "fault": {
    "w": "fault",
-   "pos": "n",
+   "pos": "noun",
    "def": "Something wrong in a machine; or responsibility for something bad.",
    "ex": "A faulty sensor started the first crash.",
    "lessons": [
     "bc_boeing_a2b1",
     "bc_tylenol_a2b1",
+    "talk_choices_and_second_chances_a2b1",
     "christmas_conversations_compass_teens",
     "rp_09_making_a_complaint_a2b1"
    ]
@@ -59386,21 +60044,6 @@ window.WORDBANK={
    "lessons": [
     "bc_breaking_the_barrier_b2",
     "gr_warmup_b2_hot_takes_health"
-   ]
-  },
-  "turning point": {
-   "w": "turning point",
-   "pos": "noun",
-   "def": "A moment when an important change begins.",
-   "ex": "That day was a turning point — after it, everything felt possible.",
-   "lessons": [
-    "bc_breaking_the_barrier_b2",
-    "bc_connecting_the_dots_b2",
-    "duolingo_det_practice_7",
-    "odyssey_harold_ii",
-    "st_pro_05_the_reframe",
-    "prof_c1_11_corporate_storytelling",
-    "amst_09_world_wars_and_cold_war"
    ]
   },
   "mindset": {
@@ -60886,6 +61529,7 @@ window.WORDBANK={
    "ex": "These files do not fit on the old laptop.",
    "lessons": [
     "bc_ikea_a2b1",
+    "talk_clothes_and_style_a2b1",
     "tib_acculturation_b2"
    ]
   },
@@ -61894,50 +62538,6 @@ window.WORDBANK={
     "bc_marie_curie_c1"
    ]
   },
-  "legacy": {
-   "w": "legacy",
-   "pos": "noun",
-   "def": "What someone leaves behind that continues to matter after them.",
-   "ex": "The old scientist died poor, but her legacy lived on in the students she taught and the discoveries they went on to make.",
-   "lessons": [
-    "bc_marie_curie_c1",
-    "behind_the_screen_interstellar",
-    "odyssey_alfred",
-    "short_history_agatha_christie",
-    "short_history_alexander_the_great",
-    "short_history_boudica",
-    "short_history_catherine_the_great",
-    "short_history_christopher_columbus",
-    "short_history_florence_nightingale",
-    "short_history_hannibal",
-    "short_history_julius_caesar",
-    "short_history_leonardo_da_vinci",
-    "short_history_mansa_musa",
-    "short_history_marco_polo",
-    "short_history_muhammad_ali",
-    "short_history_nelson_mandela",
-    "short_history_pearl_harbor",
-    "short_history_the_aztecs",
-    "short_history_the_black_death",
-    "short_history_the_colosseum",
-    "short_history_the_crusades",
-    "short_history_the_library_of_alexandria",
-    "short_history_the_olympic_games",
-    "short_history_the_partition_of_india",
-    "short_history_the_scramble_for_africa",
-    "short_history_the_space_race",
-    "short_history_the_wild_west",
-    "short_history_the_world_cup",
-    "talk_sylvia_plath",
-    "c2_pro_30_legacy_leadership",
-    "concorso_british_empire_ab24",
-    "rs_y9_sum1_17_01",
-    "short_history_marco_polo_a2b1",
-    "rs_y8_aut1_07_06",
-    "short_history_marie_curie_a2b1",
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
   "comic": {
    "w": "comic",
    "pos": "n",
@@ -62079,18 +62679,6 @@ window.WORDBANK={
    "lessons": [
     "bc_marvel_c1",
     "topic_horror_films_b2"
-   ]
-  },
-  "franchise": {
-   "w": "franchise",
-   "pos": "n",
-   "def": "in entertainment, a series that can be extended again and again. Careful: in retail, a franchise is a licence to run a business under another company's brand, like a fast-food restaurant.",
-   "ex": "",
-   "lessons": [
-    "bc_marvel_c1",
-    "behind_the_screen_suffragette",
-    "talk_voting_at_16_b2c1",
-    "amst_10_civil_rights"
    ]
   },
   "second-tier": {
@@ -62666,12 +63254,13 @@ window.WORDBANK={
   },
   "patient": {
    "w": "patient",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "A person who is receiving medical treatment.",
    "ex": "He was patient and calm for many years, and he never got angry.",
    "lessons": [
     "bc_novo_a2b1",
     "interview_ready_3_strengths_a2b1",
+    "talk_feelings_and_personality_a2b1",
     "techniques_before_the_law_a2b1",
     "behind_the_screen_shutter_island_a2b1",
     "rp_03_at_the_doctors_a2b1"
@@ -63185,6 +63774,7 @@ window.WORDBANK={
     "persepolis_child",
     "short_history_the_first_stock_market",
     "speaking_b2c1_the_lifeboat",
+    "talk_choices_and_second_chances_b2c1",
     "ts_thinking_in_bets_b2",
     "lesson_world_war_2_speaking",
     "curious_conversations_04_best_advice",
@@ -66271,23 +66861,6 @@ window.WORDBANK={
     "epicurean_27_gassendi_ethics"
    ]
   },
-  "speculation": {
-   "w": "speculation",
-   "pos": "n",
-   "def": "speculation (n) — guessing and theorising about something without evidence. The verb is to speculate.",
-   "ex": "Over the years the true account was buried under speculation — endless guesses, wild theories and invented \"facts\" that no one could prove.",
-   "lessons": [
-    "behind_the_screen_escape_from_alcatraz",
-    "short_history_the_first_stock_market",
-    "short_history_the_great_depression",
-    "short_history_the_mary_celeste",
-    "althist_history_c1_part1",
-    "b2_25_magic_tricks",
-    "bc_looking_ahead_c1",
-    "lesson_40_b2_review_fluency_challenge",
-    "amst_08_boom_and_bust"
-   ]
-  },
   "mundane": {
    "w": "mundane",
    "pos": "adj",
@@ -66937,25 +67510,14 @@ window.WORDBANK={
     "behind_the_screen_invictus"
    ]
   },
-  "containment": {
-   "w": "containment",
-   "pos": "n",
-   "def": "the act of keeping something, especially something dangerous, controlled and prevented from spreading or escaping.",
-   "ex": "After the chemical leak, engineers built a second wall around the tank, hoping this simple containment would stop the poison from ever reaching the river.",
-   "lessons": [
-    "behind_the_screen_jurassic_park",
-    "wk_13_the_mistake",
-    "ib_lesson_05_comparing_not_stapling",
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
   "havoc": {
    "w": "havoc",
-   "pos": "n",
+   "pos": "noun",
    "def": "great confusion, disorder or widespread destruction.",
    "ex": "Within minutes of the fire alarm, chairs were knocked over, papers scattered everywhere, and the whole office was thrown into total havoc.",
    "lessons": [
-    "behind_the_screen_jurassic_park"
+    "behind_the_screen_jurassic_park",
+    "talk_mishaps_and_funny_stories_b2c1"
    ]
   },
   "unforeseen": {
@@ -72924,6 +73486,7 @@ window.WORDBANK={
    "ex": "Does two o'clock suit you?",
    "lessons": [
     "htp_b1_06_the_weekend_plan",
+    "talk_clothes_and_style_a2b1",
     "lesson-12-playing-cards"
    ]
   },
@@ -74764,6 +75327,7 @@ window.WORDBANK={
     "speaking_b1_the_tone_desk",
     "talk_food_and_eating_a2b1",
     "talk_language_and_communication_a2b1",
+    "talk_rules_and_manners_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "tib_tuckman_b2",
     "world_ea_politeness_a2",
@@ -74955,21 +75519,6 @@ window.WORDBANK={
     "lady_chatterley_bookclub"
    ]
   },
-  "censorship": {
-   "w": "censorship",
-   "pos": "noun",
-   "def": "when a government or another authority stops people from reading, seeing or hearing something it does not approve of",
-   "ex": "The government allowed no bad news to reach the public; under wartime censorship, every newspaper report of falling morale or rising deaths was quietly cut.",
-   "lessons": [
-    "lady_chatterley_bookclub",
-    "persepolis_bc_revolution",
-    "short_history_the_printing_press",
-    "short_history_the_spanish_flu",
-    "wp_09_the_just_city",
-    "lesson_48_art_literature_creativity",
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
   "consideration": {
    "w": "consideration",
    "pos": "n",
@@ -75066,23 +75615,6 @@ window.WORDBANK={
    "lessons": [
     "lw_donoghue_c1",
     "techniques_a_chameleon"
-   ]
-  },
-  "precedent": {
-   "w": "precedent",
-   "pos": "n",
-   "def": "an earlier case that guides current decisions",
-   "ex": "There is no precedent for this approach.",
-   "lessons": [
-    "lw_donoghue_c1",
-    "nq_06_is_it_right_c1",
-    "short_history_magna_carta",
-    "short_history_queen_victoria",
-    "bc_supervisor_communication_phd",
-    "skills_b1b2_trade_fair_negotiating",
-    "operation_absolute_resolve_lesson",
-    "bc_legal_unwelcome_advice_c1",
-    "amst_12_presidents_and_power"
    ]
   },
   "duty of care": {
@@ -75357,6 +75889,7 @@ window.WORDBANK={
    "lessons": [
     "magic_lesson_a2b1",
     "reading_a2_the_writers_magic_tricks",
+    "talk_feelings_and_personality_a2b1",
     "techniques_a_jury_of_her_peers_a2b1",
     "techniques_hands_a2b1",
     "techniques_mateo_falcone_a2b1",
@@ -77475,24 +78008,6 @@ window.WORDBANK={
    "lessons": [
     "odyssey_david_i",
     "odyssey_edward_the_confessor"
-   ]
-  },
-  "reform": {
-   "w": "reform",
-   "pos": "n/v",
-   "def": "to improve by changing.",
-   "ex": "reform — from The SuffragettesName a reform your country has seen.",
-   "lessons": [
-    "odyssey_david_i",
-    "odyssey_edgar",
-    "odyssey_ire_seven",
-    "odyssey_william_iv",
-    "short_history_catherine_the_great",
-    "short_history_florence_nightingale",
-    "world_ea_exams",
-    "world_na_english",
-    "bc_four_day_week_c1",
-    "amst_08_boom_and_bust"
    ]
   },
   "knight": {
@@ -82605,17 +83120,6 @@ window.WORDBANK={
     "thinker_b2_30_marx"
    ]
   },
-  "conformity": {
-   "w": "conformity",
-   "pos": "noun",
-   "def": "behaving in line with the rules or expectations of a group.",
-   "ex": "In some societies, conformity is rewarded: everyone is expected to dress, speak and think in the same way.",
-   "lessons": [
-    "persepolis_worlds",
-    "talk_school_uniforms_b2c1",
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
   "repress": {
    "w": "repress",
    "pos": "verb",
@@ -83249,11 +83753,12 @@ window.WORDBANK={
   },
   "argument": {
    "w": "argument",
-   "pos": "n",
+   "pos": "noun",
    "def": "a set of reasons offered to show that something is true or false.",
-   "ex": "",
+   "ex": "We had an argument about the car.",
    "lessons": [
     "piranesi_bc_meaning",
+    "talk_feelings_and_personality_a2b1",
     "techniques_the_garden_party_a2b1",
     "rs_y9_aut1_13_05",
     "ct_b1_23_structuring_arguments",
@@ -84787,11 +85292,12 @@ window.WORDBANK={
   },
   "mood": {
    "w": "mood",
-   "pos": "n",
+   "pos": "noun",
    "def": "the way you feel at one time, for example happy, sad or angry",
    "ex": "I'm in a good mood today because the sun is shining.",
    "lessons": [
     "psy_06_does_money_buy_happiness_a2b1",
+    "talk_feelings_and_personality_a2b1",
     "gr_warmup_a2_hot_takes_music",
     "gr_warmup_a2_hot_takes_weather",
     "qf_pronunciation_would_wood"
@@ -90746,19 +91252,6 @@ window.WORDBANK={
     "world_eu_east"
    ]
   },
-  "superpower": {
-   "w": "superpower",
-   "pos": "n",
-   "def": "an extremely powerful country with worldwide influence, especially militarily.",
-   "ex": "",
-   "lessons": [
-    "short_history_cuban_missile_crisis",
-    "lesson_15_second_conditional",
-    "sp_b1_38_hypotheticals",
-    "grammar_b1_06_conditionals",
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
   "warhead": {
    "w": "warhead",
    "pos": "n",
@@ -91229,15 +91722,16 @@ window.WORDBANK={
   },
   "grudge": {
    "w": "grudge",
-   "pos": "n",
+   "pos": "noun",
    "def": "a feeling of resentment held against someone for a long time after a wrong.",
-   "ex": "",
+   "ex": "He still holds a grudge about it.",
    "lessons": [
     "short_history_hiroshima",
     "short_history_the_maya",
     "short_history_the_salem_witch_trials",
     "short_history_the_spanish_flu",
     "short_history_the_trojan_war",
+    "talk_feelings_and_personality_b2c1",
     "ml_15_the_big_favour",
     "wk_14_taking_credit"
    ]
@@ -92017,18 +92511,6 @@ window.WORDBANK={
    "lessons": [
     "short_history_marie_curie",
     "talk_science_and_inventions_b2c1"
-   ]
-  },
-  "mobilise": {
-   "w": "mobilise",
-   "pos": "v",
-   "def": "to organise people or resources and put them into active service, especially in wartime.",
-   "ex": "",
-   "lessons": [
-    "short_history_marie_curie",
-    "short_history_pearl_harbor",
-    "rs_y9_spr1_15_05",
-    "amst_09_world_wars_and_cold_war"
    ]
   },
   "toll": {
@@ -93328,17 +93810,6 @@ window.WORDBANK={
     "short_history_the_battle_of_waterloo"
    ]
   },
-  "standoff": {
-   "w": "standoff",
-   "pos": "n",
-   "def": "a situation in which two opposing sides face each other and neither will give way.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_berlin_wall",
-    "short_history_the_boston_tea_party",
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
   "reunification": {
    "w": "reunification",
    "pos": "n",
@@ -93530,20 +94001,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_christmas_truce"
-   ]
-  },
-  "spontaneous": {
-   "w": "spontaneous",
-   "pos": "adj",
-   "def": "happening naturally and suddenly, without being planned or ordered.",
-   "ex": "The gesture was entirely spontaneous — no general had ordered it, and no plan lay behind it; it simply happened, all along the line at once.",
-   "lessons": [
-    "short_history_the_christmas_truce",
-    "rs_y7_spr2_04_03",
-    "b2_77_cope_with_unexpected",
-    "epicurean_07_the_swerve",
-    "lesson_07_future_plans",
-    "amst_11_the_beats_and_the_sixties"
    ]
   },
   "parapet": {
@@ -93846,18 +94303,6 @@ window.WORDBANK={
     "techniques_god_sees_the_truth_a2b1",
     "short_history_marco_polo_a2b1",
     "short_history_petra_a2b1"
-   ]
-  },
-  "monopoly": {
-   "w": "monopoly",
-   "pos": "n",
-   "def": "complete control of a trade or of the supply of a good, with no competitor allowed in.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_east_india_company",
-    "short_history_the_silk_road",
-    "c2_pro_24_intellectual_property",
-    "amst_08_boom_and_bust"
    ]
   },
   "lucrative": {
@@ -94340,36 +94785,6 @@ window.WORDBANK={
     "short_history_the_great_depression"
    ]
   },
-  "drought": {
-   "w": "drought",
-   "pos": "n",
-   "def": "a long period with little or no rain, often ruining crops.",
-   "ex": "After months without rain, the drought destroyed most of the crops.",
-   "lessons": [
-    "short_history_the_great_depression",
-    "short_history_the_maya",
-    "short_history_the_panama_canal",
-    "tib_diffusion_b2",
-    "lesson_extreme_weather_interactive",
-    "short_history_the_maya_a2b1",
-    "amst_08_boom_and_bust"
-   ]
-  },
-  "relief": {
-   "w": "relief",
-   "pos": "n",
-   "def": "money, food or work given by the state to help people in hardship.",
-   "ex": "After the earthquake, lorries of relief rolled into the ruined villages, handing out blankets, hot meals and clean water to families who had lost everything.",
-   "lessons": [
-    "short_history_the_great_depression",
-    "short_history_the_irish_potato_famine",
-    "techniques_rikki_tikki_tavi",
-    "thinker_b2_29_schopenhauer",
-    "qf_vocab_eventually_finally",
-    "ib_lesson_techniques_story_of_an_hour",
-    "amst_08_boom_and_bust"
-   ]
-  },
   "lifeline": {
    "w": "lifeline",
    "pos": "n",
@@ -94426,18 +94841,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "short_history_the_great_serum_run_a2b1"
-   ]
-  },
-  "legislation": {
-   "w": "legislation",
-   "pos": "n",
-   "def": "laws as a group; what a parliament passes. A single one is an Act.",
-   "ex": "New legislation in several countries has changed family law.",
-   "lessons": [
-    "short_history_the_great_smog",
-    "tib_pestle_b2",
-    "world_mena_women",
-    "amst_10_civil_rights"
    ]
   },
   "death toll": {
@@ -94815,21 +95218,6 @@ window.WORDBANK={
    "ex": "The footage of the burning ship was shown in cinemas around the world, and the moving images did what no newspaper could.",
    "lessons": [
     "short_history_the_hindenburg"
-   ]
-  },
-  "unemployment": {
-   "w": "unemployment",
-   "pos": "n",
-   "def": "the state of having no paid work; the number of people without a job.",
-   "ex": "unemployment — from The Great DepressionName one thing that can cause it.",
-   "lessons": [
-    "short_history_the_industrial_revolution",
-    "su_a2_77_budget",
-    "short_history_the_great_depression_a2b1",
-    "qf_vocab_economic_economical",
-    "b1_33_cause_and_effect",
-    "sentence_powerups",
-    "amst_08_boom_and_bust"
    ]
   },
   "mechanise": {
@@ -97136,6 +97524,7 @@ window.WORDBANK={
    "lessons": [
     "speaking_b1_the_tone_desk",
     "talk_food_and_eating_a2b1",
+    "talk_rules_and_manners_a2b1",
     "world_ssa_greetings",
     "su_a2_32_places_i_have_visited",
     "ct_b1_24_clarification_building_blocks",
@@ -97272,6 +97661,7 @@ window.WORDBANK={
    "ex": "She weighed up the pros and cons before accepting the offer.",
    "lessons": [
     "speaking_b2c1_the_scales",
+    "talk_choices_and_second_chances_b2c1",
     "discuss_b2_taking_to_the_streets",
     "sp_prep_b1_21",
     "explore_b2_would_you_rather"
@@ -97875,6 +98265,7 @@ window.WORDBANK={
    "ex": "The bargain sounded generous, but it had a deadline built into it.",
    "lessons": [
     "strange_norrell_bookclub",
+    "talk_clothes_and_style_b2c1",
     "techniques_how_much_land",
     "techniques_the_bottle_imp",
     "techniques_the_ransom_of_red_chief",
@@ -98161,20 +98552,265 @@ window.WORDBANK={
     "talk_books_films_music_b2c1"
    ]
   },
-  "get together": {
-   "w": "get together",
-   "pos": "phrasal verb",
-   "def": "to meet as a group",
-   "ex": "We get together every December.",
+  "choice": {
+   "w": "choice",
+   "pos": "noun",
+   "def": "when you can pick one thing or another",
+   "ex": "Many women wear a headscarf by choice.",
    "lessons": [
-    "talk_end_of_year_a2b1"
+    "talk_choices_and_second_chances_a2b1",
+    "world_mena_women_a2",
+    "behind_the_screen_everything_everywhere_all_at_once_a2b1",
+    "b1_34_food_and_drink",
+    "christmas_would_you_rather",
+    "curious_conversations_science_of_love",
+    "sp_prep_a2_14",
+    "talk_eating_less_meat_a2b1"
+   ]
+  },
+  "decide": {
+   "w": "decide",
+   "pos": "verb",
+   "def": "to choose what to do",
+   "ex": "I decided to stay at home.",
+   "lessons": [
+    "talk_choices_and_second_chances_a2b1",
+    "first_lesson_v3",
+    "a1p_14_making_plans"
+   ]
+  },
+  "advice": {
+   "w": "advice",
+   "pos": "noun",
+   "def": "what someone tells you when they think it will help you",
+   "ex": "My doctor gave me some good advice.",
+   "lessons": [
+    "talk_choices_and_second_chances_a2b1",
+    "talk_health_and_wellbeing_a2b1",
+    "rp_14_at_the_pharmacy_a2b1",
+    "b1_28_study_advice",
+    "b2_83_changing_jobs",
+    "a1p_25_review_expressing_ideas",
+    "a1p_48_giving_advice",
+    "qf_vocab_advice_advise"
+   ]
+  },
+  "by accident": {
+   "w": "by accident",
+   "pos": "phrase",
+   "def": "not because you wanted to",
+   "ex": "I deleted the photo by accident.",
+   "lessons": [
+    "talk_choices_and_second_chances_a2b1",
+    "talk_science_and_inventions_a2b1"
+   ]
+  },
+  "change your mind": {
+   "w": "change your mind",
+   "pos": "phrase",
+   "def": "to make a different choice from before",
+   "ex": "You can change your mind later.",
+   "lessons": [
+    "talk_choices_and_second_chances_a2b1",
+    "techniques_a_chameleon_a2b1",
+    "gr_warmup_a2_hot_takes_animals",
+    "gr_warmup_a2_hot_takes_books",
+    "gr_warmup_a2_hot_takes_cities",
+    "gr_warmup_a2_hot_takes_clothes",
+    "gr_warmup_a2_hot_takes_family",
+    "gr_warmup_a2_hot_takes_films",
+    "gr_warmup_a2_hot_takes_food",
+    "gr_warmup_a2_hot_takes_friends",
+    "gr_warmup_a2_hot_takes_health",
+    "gr_warmup_a2_hot_takes_hobbies",
+    "gr_warmup_a2_hot_takes_holidays",
+    "gr_warmup_a2_hot_takes_money",
+    "gr_warmup_a2_hot_takes_music",
+    "gr_warmup_a2_hot_takes_school",
+    "gr_warmup_a2_hot_takes_shopping",
+    "gr_warmup_a2_hot_takes_sleep",
+    "gr_warmup_a2_hot_takes_sport",
+    "gr_warmup_a2_hot_takes_technology",
+    "gr_warmup_a2_hot_takes_transport",
+    "gr_warmup_a2_hot_takes_weather",
+    "ct_b1_33_justifying_opinions",
+    "epicurean_16_truth_and_error"
+   ]
+  },
+  "crossroads": {
+   "w": "crossroads",
+   "pos": "noun",
+   "def": "a point where you must make an important choice",
+   "ex": "The region has always been a crossroads between Africa, Asia and Europe.",
+   "lessons": [
+    "talk_choices_and_second_chances_b2c1",
+    "world_mena_background",
+    "curious_conversations_nietzsche_metamorphoses"
+   ]
+  },
+  "take the plunge": {
+   "w": "take the plunge",
+   "pos": "idiom",
+   "def": "to do something big after thinking about it for a while",
+   "ex": "They took the plunge and got married.",
+   "lessons": [
+    "talk_choices_and_second_chances_b2c1"
+   ]
+  },
+  "get cold feet": {
+   "w": "get cold feet",
+   "pos": "idiom",
+   "def": "to become too nervous to do what you planned",
+   "ex": "I got cold feet and cancelled the trip.",
+   "lessons": [
+    "talk_choices_and_second_chances_b2c1"
+   ]
+  },
+  "own up": {
+   "w": "own up",
+   "pos": "phrasal verb",
+   "def": "to admit that you did something wrong",
+   "ex": "Nobody owned up to eating the cake.",
+   "lessons": [
+    "talk_choices_and_second_chances_b2c1"
+   ]
+  },
+  "clean slate": {
+   "w": "clean slate",
+   "pos": "noun",
+   "def": "a new start with past problems forgotten",
+   "ex": "The new year is a clean slate.",
+   "lessons": [
+    "talk_choices_and_second_chances_b2c1"
+   ]
+  },
+  "comfortable": {
+   "w": "comfortable",
+   "pos": "adjective",
+   "def": "nice and easy to wear",
+   "ex": "These old shoes are very comfortable.",
+   "lessons": [
+    "talk_clothes_and_style_a2b1",
+    "gr_warmup_a2_hot_takes_clothes",
+    "gr_warmup_a2_hot_takes_sleep",
+    "rp_26_a_wedding_invitation_a2b1",
+    "business_meetings_course_guide",
+    "a1_adjectives_describing_things_interactive",
+    "talk_school_uniforms_a2b1"
    ]
   },
   "dress up": {
    "w": "dress up",
    "pos": "phrasal verb",
-   "def": "to wear special, smart clothes",
+   "def": "to put on smart or special clothes",
    "ex": "Everyone dresses up for the party.",
+   "lessons": [
+    "talk_clothes_and_style_a2b1",
+    "talk_end_of_year_a2b1"
+   ]
+  },
+  "old-fashioned": {
+   "w": "old-fashioned",
+   "pos": "adjective",
+   "def": "in a style from the past",
+   "ex": "His hat is a bit old-fashioned.",
+   "lessons": [
+    "talk_clothes_and_style_a2b1",
+    "su_a2_70_fashion_through_the_years"
+   ]
+  },
+  "casual": {
+   "w": "casual",
+   "pos": "adjective",
+   "def": "relaxed, not formal",
+   "ex": "I wear casual clothes at the weekend.",
+   "lessons": [
+    "talk_clothes_and_style_a2b1",
+    "acad_b1_28_formal_vs_informal",
+    "gr_b2_the_register",
+    "su_a2_43_making_requests",
+    "skills_a2_trade_fair_simulation",
+    "b2_18_dealing_with_problems",
+    "a1p_01_introductions",
+    "su_a2_13_talking_about_fashion",
+    "grammar_b1_12_pronouns_substitution"
+   ]
+  },
+  "sale": {
+   "w": "sale",
+   "pos": "noun",
+   "def": "a time when a shop sells things at lower prices",
+   "ex": "I bought this coat in the sale.",
+   "lessons": [
+    "talk_clothes_and_style_a2b1"
+   ]
+  },
+  "go-to": {
+   "w": "go-to",
+   "pos": "adjective",
+   "def": "chosen first because it always works",
+   "ex": "This is my go-to jacket for work.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1"
+   ]
+  },
+  "sentimental value": {
+   "w": "sentimental value",
+   "pos": "noun",
+   "def": "importance that comes from memories, not money",
+   "ex": "The ring has great sentimental value.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1",
+    "the_things_we_leave_behind"
+   ]
+  },
+  "hand down": {
+   "w": "hand down",
+   "pos": "phrasal verb",
+   "def": "to give something to a younger person in the family",
+   "ex": "This watch was handed down to me.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1"
+   ]
+  },
+  "impulse buy": {
+   "w": "impulse buy",
+   "pos": "noun",
+   "def": "something bought suddenly, without a plan",
+   "ex": "The boots were an impulse buy.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1",
+    "talk_money_and_spending_b2c1",
+    "talk_fast_fashion_b2c1"
+   ]
+  },
+  "stand out": {
+   "w": "stand out",
+   "pos": "phrasal verb",
+   "def": "to be easy to notice because of being different",
+   "ex": "Her yellow coat stands out in a crowd.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1",
+    "world_na_canadians",
+    "b2_20_sporting_events",
+    "bc_broadening_horizons_b2c1",
+    "lesson-02-vivid-imagery"
+   ]
+  },
+  "overdressed": {
+   "w": "overdressed",
+   "pos": "adjective",
+   "def": "wearing clothes that are too smart for the place",
+   "ex": "I felt overdressed at the picnic.",
+   "lessons": [
+    "talk_clothes_and_style_b2c1"
+   ]
+  },
+  "get together": {
+   "w": "get together",
+   "pos": "phrasal verb",
+   "def": "to meet as a group",
+   "ex": "We get together every December.",
    "lessons": [
     "talk_end_of_year_a2b1"
    ]
@@ -98577,6 +99213,98 @@ window.WORDBANK={
     "talk_family_and_friends_b2c1"
    ]
   },
+  "shy": {
+   "w": "shy",
+   "pos": "adjective",
+   "def": "nervous with people you do not know well",
+   "ex": "He was very shy. He did not like to talk to people, and he looked at the floor when they spoke to him.",
+   "lessons": [
+    "talk_feelings_and_personality_a2b1",
+    "techniques_araby_a2b1",
+    "techniques_hands_a2b1",
+    "tib_johari_a2b1",
+    "world_eu_nordic_a2",
+    "talk_adult_friendships_a2b1"
+   ]
+  },
+  "cheer up": {
+   "w": "cheer up",
+   "pos": "phrasal verb",
+   "def": "to make someone feel happier",
+   "ex": "Her card cheered me up.",
+   "lessons": [
+    "talk_feelings_and_personality_a2b1",
+    "spark_to_speech"
+   ]
+  },
+  "annoy": {
+   "w": "annoy",
+   "pos": "verb",
+   "def": "to make someone a little angry",
+   "ex": "Loud phones annoy me.",
+   "lessons": [
+    "talk_feelings_and_personality_a2b1",
+    "su_a2_62_raising_an_issue",
+    "discuss_b1_french_elections",
+    "lesson_33_cleft_sentences",
+    "qf_falsefriend_italian_annoiare"
+   ]
+  },
+  "come across as": {
+   "w": "come across as",
+   "pos": "phrasal verb",
+   "def": "to seem a certain way to other people",
+   "ex": "He comes across as very serious.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1"
+   ]
+  },
+  "bottle up": {
+   "w": "bottle up",
+   "pos": "phrasal verb",
+   "def": "to keep strong feelings inside",
+   "ex": "She bottles up her worries.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1"
+   ]
+  },
+  "open up": {
+   "w": "open up",
+   "pos": "phrasal verb",
+   "def": "to start talking about private feelings",
+   "ex": "He finally opened up to a friend.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1"
+   ]
+  },
+  "lose your temper": {
+   "w": "lose your temper",
+   "pos": "idiom",
+   "def": "to suddenly become very angry",
+   "ex": "I lost my temper with the machine.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1"
+   ]
+  },
+  "pet hate": {
+   "w": "pet hate",
+   "pos": "noun",
+   "def": "a small thing that someone finds very annoying",
+   "ex": "Late trains are my pet hate.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1"
+   ]
+  },
+  "comfort zone": {
+   "w": "comfort zone",
+   "pos": "noun",
+   "def": "the situations in which you feel safe and relaxed",
+   "ex": "Travelling alone took me out of my comfort zone.",
+   "lessons": [
+    "talk_feelings_and_personality_b2c1",
+    "speaking_naturally_03_why_we_stay"
+   ]
+  },
   "delicious": {
    "w": "delicious",
    "pos": "adjective",
@@ -98693,6 +99421,131 @@ window.WORDBANK={
    "ex": "Insects for dinner? That is a step too far for me.",
    "lessons": [
     "talk_food_and_eating_b2c1"
+   ]
+  },
+  "football": {
+   "w": "football",
+   "pos": "noun",
+   "def": "a game in which two teams of eleven kick a ball. Americans call it soccer",
+   "ex": "We play football on Sundays.",
+   "lessons": [
+    "talk_football_a2b1"
+   ]
+  },
+  "score": {
+   "w": "score",
+   "pos": "verb",
+   "def": "to get a goal or a point",
+   "ex": "She needs a score of 800 for the new job.",
+   "lessons": [
+    "talk_football_a2b1",
+    "toeic_01_meet_the_test",
+    "behind_the_screen_invictus_a2b1",
+    "rp_22_talking_about_sport_a2b1"
+   ]
+  },
+  "goalkeeper": {
+   "w": "goalkeeper",
+   "pos": "noun",
+   "def": "the player who stops the ball going into the net",
+   "ex": "The goalkeeper jumped the wrong way.",
+   "lessons": [
+    "talk_football_a2b1"
+   ]
+  },
+  "foul": {
+   "w": "foul",
+   "pos": "noun",
+   "def": "something a player does that is against the rules",
+   "ex": "The referee did not see the foul.",
+   "lessons": [
+    "talk_football_a2b1"
+   ]
+  },
+  "support": {
+   "w": "support",
+   "pos": "verb",
+   "def": "to like a team and want it to win",
+   "ex": "Support your opinion with two reasons.",
+   "lessons": [
+    "talk_football_a2b1",
+    "talk_sport_and_fitness_a2b1",
+    "toeic_12_writing",
+    "behind_the_screen_invictus_a2b1",
+    "b1_54_second_chances",
+    "qf_falsefriend_spanish_asistir"
+   ]
+  },
+  "die-hard": {
+   "w": "die-hard",
+   "pos": "adjective",
+   "def": "supporting something strongly, whatever happens",
+   "ex": "Only the die-hard fans stayed in the rain.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "underdog": {
+   "w": "underdog",
+   "pos": "noun",
+   "def": "the person or team that is expected to lose",
+   "ex": "Everyone loves it when the underdog wins.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "nail-biter": {
+   "w": "nail-biter",
+   "pos": "noun",
+   "def": "a very close and exciting game",
+   "ex": "The final was a real nail-biter.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "own goal": {
+   "w": "own goal",
+   "pos": "noun",
+   "def": "a goal scored by accident for the other team",
+   "ex": "He scored an own goal in the first minute.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "move the goalposts": {
+   "w": "move the goalposts",
+   "pos": "idiom",
+   "def": "to change the rules unfairly after something has started",
+   "ex": "My boss keeps moving the goalposts.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "level playing field": {
+   "w": "level playing field",
+   "pos": "idiom",
+   "def": "a situation that is fair for everyone",
+   "ex": "Small shops want a level playing field.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "hold your nerve": {
+   "w": "hold your nerve",
+   "pos": "phrase",
+   "def": "to stay calm in a difficult moment",
+   "ex": "Hold your nerve and wait for a better offer.",
+   "lessons": [
+    "talk_football_b2c1"
+   ]
+  },
+  "jump on the bandwagon": {
+   "w": "jump on the bandwagon",
+   "pos": "idiom",
+   "def": "to join something only because it is popular",
+   "ex": "Every company jumped on the bandwagon.",
+   "lessons": [
+    "talk_football_b2c1"
    ]
   },
   "used to": {
@@ -98994,21 +99847,6 @@ window.WORDBANK={
     "a1p_32_phone_calls",
     "lesson_08_future_arrangements",
     "ielts_spelling_under_the_weather"
-   ]
-  },
-  "advice": {
-   "w": "advice",
-   "pos": "noun",
-   "def": "words that tell you what you should do",
-   "ex": "My doctor gave me some good advice.",
-   "lessons": [
-    "talk_health_and_wellbeing_a2b1",
-    "rp_14_at_the_pharmacy_a2b1",
-    "b1_28_study_advice",
-    "b2_83_changing_jobs",
-    "a1p_25_review_expressing_ideas",
-    "a1p_48_giving_advice",
-    "qf_vocab_advice_advise"
    ]
   },
   "online": {
@@ -99368,7 +100206,8 @@ window.WORDBANK={
    "def": "to make a happy sound because something is funny",
    "ex": "We laughed at the joke for a long time.",
    "lessons": [
-    "talk_language_and_communication_a2b1"
+    "talk_language_and_communication_a2b1",
+    "talk_mishaps_and_funny_stories_a2b1"
    ]
   },
   "shake hands": {
@@ -99872,6 +100711,148 @@ window.WORDBANK={
     "talk_science_and_inventions_b2c1"
    ]
   },
+  "go wrong": {
+   "w": "go wrong",
+   "pos": "phrase",
+   "def": "to not happen the way you wanted",
+   "ex": "The dinner went wrong.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "ielts_speaking_part3"
+   ]
+  },
+  "forget": {
+   "w": "forget",
+   "pos": "verb",
+   "def": "to not remember something",
+   "ex": "Don't forget your passport.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "behind_the_screen_memento_a2b1",
+    "rp_13_talking_about_the_weather_a2b1",
+    "lesson_26_past_perfect"
+   ]
+  },
+  "embarrassing": {
+   "w": "embarrassing",
+   "pos": "adjective",
+   "def": "making you feel shy and silly",
+   "ex": "I forgot his name. It was embarrassing.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "su_a2_79_mistakes_and_misadventures",
+    "lesson_01_past_simple_life_stories",
+    "qf_falsefriend_italian_preservativo",
+    "qf_falsefriend_spanish_constipated"
+   ]
+  },
+  "suddenly": {
+   "w": "suddenly",
+   "pos": "adverb",
+   "def": "quickly, when nobody expects it",
+   "ex": "Suddenly, the dog jumped up.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "su_a2_38_interesting_stories",
+    "su_a2_86_interesting_narratives",
+    "explore_b2_total_eclipse",
+    "a1p_12_yesterdays_story",
+    "qf_falsefriend_polish_realizowac",
+    "sp_prep_a2_04"
+   ]
+  },
+  "fall over": {
+   "w": "fall over",
+   "pos": "phrasal verb",
+   "def": "to go down to the ground by accident",
+   "ex": "I fell over on the ice.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "short_history_easter_island_a2b1"
+   ]
+  },
+  "luckily": {
+   "w": "luckily",
+   "pos": "adverb",
+   "def": "because of good luck",
+   "ex": "Luckily, nobody was hurt.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "su_a2_80_surprising_stories"
+   ]
+  },
+  "mishap": {
+   "w": "mishap",
+   "pos": "noun",
+   "def": "a small accident or piece of bad luck",
+   "ex": "We arrived safely after one small mishap.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1"
+   ]
+  },
+  "go pear-shaped": {
+   "w": "go pear-shaped",
+   "pos": "idiom",
+   "def": "to go wrong",
+   "ex": "The plan went pear-shaped by lunchtime.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1",
+    "bc_passion_for_food_b2c1"
+   ]
+  },
+  "end up": {
+   "w": "end up",
+   "pos": "phrasal verb",
+   "def": "to finally be in a place or situation you did not plan",
+   "ex": "We ended up eating in the car.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1",
+    "su_a2_02_lifestyle_changes",
+    "lf_04_telling_mum"
+   ]
+  },
+  "mortified": {
+   "w": "mortified",
+   "pos": "adjective",
+   "def": "very embarrassed",
+   "ex": "I was mortified when I spilled the soup.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1",
+    "speaking_naturally_02_storytelling_anecdotes",
+    "b1_35_effective_anecdotes",
+    "ml_11_the_neighbours_noise",
+    "b1_38_telling_effective_anecdotes"
+   ]
+  },
+  "cringe": {
+   "w": "cringe",
+   "pos": "verb",
+   "def": "to feel embarrassed when you see or remember something",
+   "ex": "That photo makes me cringe.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1"
+   ]
+  },
+  "punchline": {
+   "w": "punchline",
+   "pos": "noun",
+   "def": "the funny last line of a joke or story",
+   "ex": "She laughed before the punchline.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1",
+    "limerick_laboratory",
+    "writers_weapons"
+   ]
+  },
+  "in stitches": {
+   "w": "in stitches",
+   "pos": "idiom",
+   "def": "laughing a lot",
+   "ex": "The film had us in stitches.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_b2c1"
+   ]
+  },
   "pay back": {
    "w": "pay back",
    "pos": "phrasal verb",
@@ -99930,16 +100911,6 @@ window.WORDBANK={
    "ex": "We splashed out on a nice hotel.",
    "lessons": [
     "talk_money_and_spending_b2c1"
-   ]
-  },
-  "impulse buy": {
-   "w": "impulse buy",
-   "pos": "noun",
-   "def": "something you buy suddenly, without planning or thinking",
-   "ex": "The jacket was an impulse buy.",
-   "lessons": [
-    "talk_money_and_spending_b2c1",
-    "talk_fast_fashion_b2c1"
    ]
   },
   "shop around": {
@@ -100113,13 +101084,132 @@ window.WORDBANK={
     "talk_nature_and_seasons_b2c1"
    ]
   },
-  "by accident": {
-   "w": "by accident",
-   "pos": "phrase",
-   "def": "not planned; happening by chance",
-   "ex": "I deleted the photo by accident.",
+  "allowed": {
+   "w": "allowed",
+   "pos": "adjective",
+   "def": "OK by the rules",
+   "ex": "Dogs are not allowed here.",
    "lessons": [
-    "talk_science_and_inventions_a2b1"
+    "talk_rules_and_manners_a2b1"
+   ]
+  },
+  "custom": {
+   "w": "custom",
+   "pos": "noun",
+   "def": "something people in a place usually do",
+   "ex": "Taking off your shoes is a custom in many homes and temples.",
+   "lessons": [
+    "talk_rules_and_manners_a2b1",
+    "world_eu_coffee",
+    "world_eu_coffee_a2",
+    "world_mena_hospitality",
+    "world_sa_gestures",
+    "su_a2_39_my_celebrations",
+    "b1_46_family_traditions",
+    "b2_52_cross_cultural_business",
+    "curious_conversations_christmas_special",
+    "talk_traditions_a2b1"
+   ]
+  },
+  "small talk": {
+   "w": "small talk",
+   "pos": "noun",
+   "def": "friendly talk about easy things",
+   "ex": "Small talk is less common in Finland.",
+   "lessons": [
+    "talk_rules_and_manners_a2b1",
+    "topic_strangers_b2",
+    "world_eu_nordic",
+    "world_na_friendly",
+    "world_na_friendly_a2",
+    "b1_17_casual_conversation",
+    "b1_23_business_travel_socialising",
+    "speaking_naturally_04_small_talk_fillers",
+    "business_meetings_course_guide",
+    "first_impressions_small_talk",
+    "skills_a2_trade_fair_small_talk",
+    "wk_02_working_the_room",
+    "a1p_36_weather",
+    "rp_21_taking_a_taxi_a2b1"
+   ]
+  },
+  "courtesy": {
+   "w": "courtesy",
+   "pos": "noun",
+   "def": "polite behaviour",
+   "ex": "He had the courtesy to call first.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1",
+    "c1_pro_02_executive_summaries",
+    "curious_conversations_12_social_rules"
+   ]
+  },
+  "jump the queue": {
+   "w": "jump the queue",
+   "pos": "idiom",
+   "def": "to go in front of people who were waiting",
+   "ex": "Someone always jumps the queue.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1"
+   ]
+  },
+  "break the ice": {
+   "w": "break the ice",
+   "pos": "idiom",
+   "def": "to help people relax when they first meet",
+   "ex": "A silly game broke the ice.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1",
+    "b1_23_business_travel_socialising"
+   ]
+  },
+  "awkward": {
+   "w": "awkward",
+   "pos": "adjective",
+   "def": "uncomfortable and a little embarrassing",
+   "ex": "A missed cheek kiss feels awkward.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1",
+    "topic_strangers_b2",
+    "world_eu_greetings",
+    "acad_b1_25_understanding_feedback",
+    "speaking_naturally_04_small_talk_fillers",
+    "skills_a2_trade_fair_small_talk",
+    "wk_14_taking_credit",
+    "b2_19_awkward_situations",
+    "bc_confident_meetings_c1",
+    "lf_12_what_are_we",
+    "sp_a2_01_buying_time",
+    "b1_38_telling_effective_anecdotes",
+    "qf_falsefriend_spanish_embarazada"
+   ]
+  },
+  "turn a blind eye": {
+   "w": "turn a blind eye",
+   "pos": "idiom",
+   "def": "to act as if you have not noticed something wrong",
+   "ex": "The teacher turned a blind eye.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1"
+   ]
+  },
+  "frown upon": {
+   "w": "frown upon",
+   "pos": "phrasal verb",
+   "def": "to think that something is not acceptable",
+   "ex": "Loud calls are frowned upon here.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1"
+   ]
+  },
+  "take offence": {
+   "w": "take offence",
+   "pos": "phrase",
+   "def": "to feel hurt by what someone said or did",
+   "ex": "He takes offence easily.",
+   "lessons": [
+    "talk_rules_and_manners_b2c1",
+    "gr_c1_the_difficult_conversation"
    ]
   },
   "believe": {
@@ -100179,19 +101269,6 @@ window.WORDBANK={
     "thinker_b2_18_ockham",
     "two_dinners",
     "discuss_c1_ai_future_humanity"
-   ]
-  },
-  "support": {
-   "w": "support",
-   "pos": "verb",
-   "def": "to like a team and want it to win",
-   "ex": "Support your opinion with two reasons.",
-   "lessons": [
-    "talk_sport_and_fitness_a2b1",
-    "toeic_12_writing",
-    "behind_the_screen_invictus_a2b1",
-    "b1_54_second_chances",
-    "qf_falsefriend_spanish_asistir"
    ]
   },
   "stadium": {
@@ -100650,37 +101727,6 @@ window.WORDBANK={
     "behind_the_screen_gladiator_a2b1",
     "short_history_hannibal_a2b1",
     "qf_grammar_zero_article"
-   ]
-  },
-  "change your mind": {
-   "w": "change your mind",
-   "pos": "",
-   "def": "= have a new opinion or decision. decide → a decision: \"to make a decision\" (not do a decision).",
-   "ex": "",
-   "lessons": [
-    "techniques_a_chameleon_a2b1",
-    "gr_warmup_a2_hot_takes_animals",
-    "gr_warmup_a2_hot_takes_books",
-    "gr_warmup_a2_hot_takes_cities",
-    "gr_warmup_a2_hot_takes_clothes",
-    "gr_warmup_a2_hot_takes_family",
-    "gr_warmup_a2_hot_takes_films",
-    "gr_warmup_a2_hot_takes_food",
-    "gr_warmup_a2_hot_takes_friends",
-    "gr_warmup_a2_hot_takes_health",
-    "gr_warmup_a2_hot_takes_hobbies",
-    "gr_warmup_a2_hot_takes_holidays",
-    "gr_warmup_a2_hot_takes_money",
-    "gr_warmup_a2_hot_takes_music",
-    "gr_warmup_a2_hot_takes_school",
-    "gr_warmup_a2_hot_takes_shopping",
-    "gr_warmup_a2_hot_takes_sleep",
-    "gr_warmup_a2_hot_takes_sport",
-    "gr_warmup_a2_hot_takes_technology",
-    "gr_warmup_a2_hot_takes_transport",
-    "gr_warmup_a2_hot_takes_weather",
-    "ct_b1_33_justifying_opinions",
-    "epicurean_16_truth_and_error"
    ]
   },
   "accusation": {
@@ -101448,19 +102494,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_araby"
-   ]
-  },
-  "shy": {
-   "w": "shy",
-   "pos": "adj",
-   "def": "\"He was too shy to say hello.\"",
-   "ex": "He was very shy. He did not like to talk to people, and he looked at the floor when they spoke to him.",
-   "lessons": [
-    "techniques_araby_a2b1",
-    "techniques_hands_a2b1",
-    "tib_johari_a2b1",
-    "world_eu_nordic_a2",
-    "talk_adult_friendships_a2b1"
    ]
   },
   "darkness": {
@@ -104958,16 +105991,6 @@ window.WORDBANK={
    "ex": "Combs are beautiful things for a woman's hair. You put them in long hair to hold it and make it pretty.",
    "lessons": [
     "techniques_the_gift_of_the_magi_a2b1"
-   ]
-  },
-  "gilded": {
-   "w": "gilded",
-   "pos": "adj",
-   "def": "covered with a thin layer of gold, or of something that looks like gold.",
-   "ex": "The whole surface of the figure was covered in thin sheets of gilded metal, so that it shone like solid gold in the sun.",
-   "lessons": [
-    "techniques_the_happy_prince",
-    "amst_08_boom_and_bust"
    ]
   },
   "ruby": {
@@ -109875,17 +110898,6 @@ window.WORDBANK={
     "toeic_01_meet_the_test"
    ]
   },
-  "score": {
-   "w": "score",
-   "pos": "noun",
-   "def": "the number of points you get in a test",
-   "ex": "She needs a score of 800 for the new job.",
-   "lessons": [
-    "toeic_01_meet_the_test",
-    "behind_the_screen_invictus_a2b1",
-    "rp_22_talking_about_sport_a2b1"
-   ]
-  },
   "arrange": {
    "w": "arrange",
    "pos": "verb",
@@ -110999,47 +112011,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "topic_strangers_b2"
-   ]
-  },
-  "awkward": {
-   "w": "awkward",
-   "pos": "adj",
-   "def": "an awkward silence; an awkward question; I felt awkward.",
-   "ex": "A missed cheek kiss feels awkward.",
-   "lessons": [
-    "topic_strangers_b2",
-    "world_eu_greetings",
-    "acad_b1_25_understanding_feedback",
-    "speaking_naturally_04_small_talk_fillers",
-    "skills_a2_trade_fair_small_talk",
-    "wk_14_taking_credit",
-    "b2_19_awkward_situations",
-    "bc_confident_meetings_c1",
-    "lf_12_what_are_we",
-    "sp_a2_01_buying_time",
-    "b1_38_telling_effective_anecdotes",
-    "qf_falsefriend_spanish_embarazada"
-   ]
-  },
-  "small talk": {
-   "w": "small talk",
-   "pos": "n",
-   "def": "to make small talk. Many people say they hate it — but the story suggests it can lead somewhere big.",
-   "ex": "Small talk is less common in Finland.",
-   "lessons": [
-    "topic_strangers_b2",
-    "world_eu_nordic",
-    "world_na_friendly",
-    "world_na_friendly_a2",
-    "b1_17_casual_conversation",
-    "b1_23_business_travel_socialising",
-    "speaking_naturally_04_small_talk_fillers",
-    "business_meetings_course_guide",
-    "first_impressions_small_talk",
-    "skills_a2_trade_fair_small_talk",
-    "wk_02_working_the_room",
-    "a1p_36_weather",
-    "rp_21_taking_a_taxi_a2b1"
    ]
   },
   "grapevine": {
@@ -112721,23 +113692,6 @@ window.WORDBANK={
     "b1_39_joining_a_club"
    ]
   },
-  "custom": {
-   "w": "custom",
-   "pos": "n",
-   "def": "a traditional way of doing things.",
-   "ex": "Taking off your shoes is a custom in many homes and temples.",
-   "lessons": [
-    "world_eu_coffee",
-    "world_eu_coffee_a2",
-    "world_mena_hospitality",
-    "world_sa_gestures",
-    "su_a2_39_my_celebrations",
-    "b1_46_family_traditions",
-    "b2_52_cross_cultural_business",
-    "curious_conversations_christmas_special",
-    "talk_traditions_a2b1"
-   ]
-  },
   "frown on": {
    "w": "frown on",
    "pos": "phr v",
@@ -113582,16 +114536,6 @@ window.WORDBANK={
     "world_la_warmth_a2"
    ]
   },
-  "crossroads": {
-   "w": "crossroads",
-   "pos": "n",
-   "def": "a place where different routes, people or ideas meet",
-   "ex": "The region has always been a crossroads between Africa, Asia and Europe.",
-   "lessons": [
-    "world_mena_background",
-    "curious_conversations_nietzsche_metamorphoses"
-   ]
-  },
   "cradle": {
    "w": "cradle",
    "pos": "n",
@@ -113920,21 +114864,6 @@ window.WORDBANK={
     "world_mena_women"
    ]
   },
-  "choice": {
-   "w": "choice",
-   "pos": "n",
-   "def": "a decision between two or more things",
-   "ex": "Many women wear a headscarf by choice.",
-   "lessons": [
-    "world_mena_women_a2",
-    "behind_the_screen_everything_everywhere_all_at_once_a2b1",
-    "b1_34_food_and_drink",
-    "christmas_would_you_rather",
-    "curious_conversations_science_of_love",
-    "sp_prep_a2_14",
-    "talk_eating_less_meat_a2b1"
-   ]
-  },
   "federation": {
    "w": "federation",
    "pos": "n",
@@ -113997,18 +114926,6 @@ window.WORDBANK={
    "lessons": [
     "world_na_background_a2",
     "bc_de_extinction_c1"
-   ]
-  },
-  "stand out": {
-   "w": "stand out",
-   "pos": "phr v",
-   "def": "to be very noticeable.",
-   "ex": "",
-   "lessons": [
-    "world_na_canadians",
-    "b2_20_sporting_events",
-    "bc_broadening_horizons_b2c1",
-    "lesson-02-vivid-imagery"
    ]
   },
   "self-deprecating": {
@@ -114738,18 +115655,6 @@ window.WORDBANK={
    "lessons": [
     "world_oce_sport",
     "world_oce_sport_a2"
-   ]
-  },
-  "grassroots": {
-   "w": "grassroots",
-   "pos": "adj",
-   "def": "involving ordinary people in local communities rather than professionals",
-   "ex": "Grassroots clubs give children their first chance to play.",
-   "lessons": [
-    "world_oce_sport",
-    "talk_volunteering_b2c1",
-    "talk_sports_stars_pay_b2c1",
-    "amst_10_civil_rights"
    ]
   },
   "participation": {
@@ -115811,22 +116716,6 @@ window.WORDBANK={
    "ex": "They made a substantial donation to the local hospital.",
    "lessons": [
     "acad_b1_28_formal_vs_informal"
-   ]
-  },
-  "casual": {
-   "w": "casual",
-   "pos": "adj",
-   "def": "relaxed, friendly and not formal at all",
-   "ex": "We had a casual chat over coffee before the meeting.",
-   "lessons": [
-    "acad_b1_28_formal_vs_informal",
-    "gr_b2_the_register",
-    "su_a2_43_making_requests",
-    "skills_a2_trade_fair_simulation",
-    "b2_18_dealing_with_problems",
-    "a1p_01_introductions",
-    "su_a2_13_talking_about_fashion",
-    "grammar_b1_12_pronouns_substitution"
    ]
   },
   "accommodation": {
@@ -117462,15 +118351,6 @@ window.WORDBANK={
     "sp_c1_64_negotiation"
    ]
   },
-  "take offence": {
-   "w": "take offence",
-   "pos": "phr",
-   "def": "to feel upset or insulted by what someone says",
-   "ex": "Please do not take offence, but I disagree.",
-   "lessons": [
-    "gr_c1_the_difficult_conversation"
-   ]
-  },
   "nosy": {
    "w": "nosy",
    "pos": "adj",
@@ -117592,20 +118472,6 @@ window.WORDBANK={
    "lessons": [
     "gr_warmup_a2_hot_takes_cities",
     "grammar_a2_18_word_formation_basics"
-   ]
-  },
-  "comfortable": {
-   "w": "comfortable",
-   "pos": "adj",
-   "def": "pleasant to wear, so your body feels relaxed",
-   "ex": "These old shoes are very comfortable for walking.",
-   "lessons": [
-    "gr_warmup_a2_hot_takes_clothes",
-    "gr_warmup_a2_hot_takes_sleep",
-    "rp_26_a_wedding_invitation_a2b1",
-    "business_meetings_course_guide",
-    "a1_adjectives_describing_things_interactive",
-    "talk_school_uniforms_a2b1"
    ]
   },
   "silly": {
@@ -119607,15 +120473,6 @@ window.WORDBANK={
     "bc_passion_for_food_b2c1"
    ]
   },
-  "go pear-shaped": {
-   "w": "go pear-shaped",
-   "pos": "phr",
-   "def": "to go wrong or fail",
-   "ex": "Our holiday plans went pear-shaped when the flight was cancelled.",
-   "lessons": [
-    "bc_passion_for_food_b2c1"
-   ]
-  },
   "apple of your eye": {
    "w": "apple of your eye",
    "pos": "phr",
@@ -121498,17 +122355,6 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_kill_bill_a2b1",
     "su_a2_12_musicians"
-   ]
-  },
-  "forget": {
-   "w": "forget",
-   "pos": "v",
-   "def": "to not remember something you knew or should do",
-   "ex": "I always forget my keys when I am in a hurry.",
-   "lessons": [
-    "behind_the_screen_memento_a2b1",
-    "rp_13_talking_about_the_weather_a2b1",
-    "lesson_26_past_perfect"
    ]
   },
   "tattoo": {
@@ -125736,15 +126582,6 @@ window.WORDBANK={
     "spark_to_speech"
    ]
   },
-  "cheer up": {
-   "w": "cheer up",
-   "pos": "phr v",
-   "def": "to make someone feel happier",
-   "ex": "A message from an old friend really cheered me up.",
-   "lessons": [
-    "spark_to_speech"
-   ]
-  },
   "logline": {
    "w": "logline",
    "pos": "n",
@@ -126320,18 +127157,6 @@ window.WORDBANK={
     "su_a2_62_raising_an_issue"
    ]
   },
-  "annoy": {
-   "w": "annoy",
-   "pos": "v",
-   "def": "to make someone a little angry",
-   "ex": "Loud phone calls annoy everyone in the office.",
-   "lessons": [
-    "su_a2_62_raising_an_issue",
-    "discuss_b1_french_elections",
-    "lesson_33_cleft_sentences",
-    "qf_falsefriend_italian_annoiare"
-   ]
-  },
   "customer journey": {
    "w": "customer journey",
    "pos": "n",
@@ -126587,15 +127412,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "fashionable and popular at the moment",
    "ex": "She always wears trendy clothes to parties.",
-   "lessons": [
-    "su_a2_70_fashion_through_the_years"
-   ]
-  },
-  "old-fashioned": {
-   "w": "old-fashioned",
-   "pos": "adj",
-   "def": "not modern; from the past",
-   "ex": "My grandad wears an old-fashioned hat.",
    "lessons": [
     "su_a2_70_fashion_through_the_years"
    ]
@@ -126937,18 +127753,6 @@ window.WORDBANK={
     "aviation_eapt_02"
    ]
   },
-  "embarrassing": {
-   "w": "embarrassing",
-   "pos": "adj",
-   "def": "making you feel silly or uncomfortable",
-   "ex": "It was embarrassing when I forgot her name.",
-   "lessons": [
-    "su_a2_79_mistakes_and_misadventures",
-    "lesson_01_past_simple_life_stories",
-    "qf_falsefriend_italian_preservativo",
-    "qf_falsefriend_spanish_constipated"
-   ]
-  },
   "department": {
    "w": "department",
    "pos": "n",
@@ -126969,15 +127773,6 @@ window.WORDBANK={
     "wk_23_the_truce",
     "curious_conversations_10_polite_lies",
     "ml_04_back_in_touch"
-   ]
-  },
-  "luckily": {
-   "w": "luckily",
-   "pos": "adv",
-   "def": "because of good luck; fortunately for you",
-   "ex": "Luckily, we found a taxi in the rain.",
-   "lessons": [
-    "su_a2_80_surprising_stories"
    ]
   },
   "carefully": {
@@ -128902,15 +129697,6 @@ window.WORDBANK={
     "b1_22_childhood_experiences"
    ]
   },
-  "break the ice": {
-   "w": "break the ice",
-   "pos": "phr",
-   "def": "to say or do something to make people feel relaxed",
-   "ex": "He told a funny story to break the ice.",
-   "lessons": [
-    "b1_23_business_travel_socialising"
-   ]
-  },
   "professional": {
    "w": "professional",
    "pos": "adj",
@@ -129115,18 +129901,6 @@ window.WORDBANK={
     "sp_a2_04_telling_stories"
    ]
   },
-  "mortified": {
-   "w": "mortified",
-   "pos": "adj",
-   "def": "feeling extremely embarrassed or ashamed about something",
-   "ex": "I was mortified when I called my boss by the wrong name.",
-   "lessons": [
-    "speaking_naturally_02_storytelling_anecdotes",
-    "b1_35_effective_anecdotes",
-    "ml_11_the_neighbours_noise",
-    "b1_38_telling_effective_anecdotes"
-   ]
-  },
   "over the moon": {
    "w": "over the moon",
    "pos": "phr",
@@ -129226,15 +130000,6 @@ window.WORDBANK={
    "lessons": [
     "speaking_naturally_03_why_we_stay",
     "ml_01_the_group_chat"
-   ]
-  },
-  "comfort zone": {
-   "w": "comfort zone",
-   "pos": "n",
-   "def": "a situation where you feel safe and nothing is difficult",
-   "ex": "Moving abroad pushed me far out of my comfort zone.",
-   "lessons": [
-    "speaking_naturally_03_why_we_stay"
    ]
   },
   "weight had been lifted": {
@@ -130283,16 +131048,6 @@ window.WORDBANK={
    "lessons": [
     "su_a2_02_lifestyle_changes",
     "ml_07_working_from_home"
-   ]
-  },
-  "end up": {
-   "w": "end up",
-   "pos": "phr v",
-   "def": "to finally be in a place or situation you did not plan",
-   "ex": "We got lost and ended up in a small village.",
-   "lessons": [
-    "su_a2_02_lifestyle_changes",
-    "lf_04_telling_mum"
    ]
   },
   "run out": {
@@ -131512,20 +132267,6 @@ window.WORDBANK={
    "ex": "Really? Tell me what happened next at the party.",
    "lessons": [
     "su_a2_38_interesting_stories"
-   ]
-  },
-  "suddenly": {
-   "w": "suddenly",
-   "pos": "adv",
-   "def": "very quickly and when you do not expect it",
-   "ex": "Suddenly the door opened and a cat ran in.",
-   "lessons": [
-    "su_a2_38_interesting_stories",
-    "su_a2_86_interesting_narratives",
-    "explore_b2_total_eclipse",
-    "a1p_12_yesterdays_story",
-    "qf_falsefriend_polish_realizowac",
-    "sp_prep_a2_04"
    ]
   },
   "advantage": {
@@ -133422,16 +134163,6 @@ window.WORDBANK={
    "ex": "Read the executive summary before the board meeting.",
    "lessons": [
     "c1_pro_02_executive_summaries"
-   ]
-  },
-  "courtesy": {
-   "w": "courtesy",
-   "pos": "n",
-   "def": "polite behaviour that shows respect for others",
-   "ex": "They called us as a courtesy before changing the plan.",
-   "lessons": [
-    "c1_pro_02_executive_summaries",
-    "curious_conversations_12_social_rules"
    ]
   },
   "time-constrained": {
@@ -135784,16 +136515,6 @@ window.WORDBANK={
     "techniques_the_brazilian_cat",
     "talk_money_and_happiness_a2b1",
     "grammar_b2_07_impersonal_reporting_passive"
-   ]
-  },
-  "segregation": {
-   "w": "segregation",
-   "pos": "n",
-   "def": "keeping groups of people apart by law",
-   "ex": "Segregation kept people apart by race.",
-   "lessons": [
-    "rs_y9_spr1_15_04",
-    "amst_10_civil_rights"
    ]
   },
   "exclusion": {
@@ -139701,16 +140422,6 @@ window.WORDBANK={
     "first_lesson_v4"
    ]
   },
-  "decide": {
-   "w": "decide",
-   "pos": "v",
-   "def": "to make a choice after thinking about it",
-   "ex": "We decided to stay at home tonight.",
-   "lessons": [
-    "first_lesson_v3",
-    "a1p_14_making_plans"
-   ]
-  },
   "seconds": {
    "w": "seconds",
    "pos": "n",
@@ -141441,16 +142152,6 @@ window.WORDBANK={
    "ex": "My nephew wrote a silly limerick about a cat.",
    "lessons": [
     "limerick_laboratory"
-   ]
-  },
-  "punchline": {
-   "w": "punchline",
-   "pos": "n",
-   "def": "the last part of a joke that makes it funny",
-   "ex": "Everyone laughed loudly at the punchline.",
-   "lessons": [
-    "limerick_laboratory",
-    "writers_weapons"
    ]
   },
   "bouncy": {
@@ -146496,16 +147197,6 @@ window.WORDBANK={
     "talk_free_public_transport_b2c1"
    ]
   },
-  "commercialise": {
-   "w": "commercialise",
-   "pos": "v",
-   "def": "to change something so it mainly makes money",
-   "ex": "The festival has become too commercialised in recent years.",
-   "lessons": [
-    "talk_tourism_b2c1",
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
   "footprint": {
    "w": "footprint",
    "pos": "n",
@@ -147319,15 +148010,6 @@ window.WORDBANK={
    "ex": "As a maximizer, she reads every review before buying.",
    "lessons": [
     "the_paradox_of_choice"
-   ]
-  },
-  "sentimental value": {
-   "w": "sentimental value",
-   "pos": "n",
-   "def": "importance something has because of memories, not money",
-   "ex": "This cheap ring has huge sentimental value for me.",
-   "lessons": [
-    "the_things_we_leave_behind"
    ]
   },
   "lucky escape": {
@@ -159171,15 +159853,6 @@ window.WORDBANK={
     "ielts_speaking_part3"
    ]
   },
-  "go wrong": {
-   "w": "go wrong",
-   "pos": "phr v",
-   "def": "to stop working correctly or have a bad result",
-   "ex": "Everything went wrong on the first day of our holiday.",
-   "lessons": [
-    "ielts_speaking_part3"
-   ]
-  },
   "embarrass": {
    "w": "embarrass",
    "pos": "v",
@@ -161855,15 +162528,6 @@ window.WORDBANK={
    "ex": "The old power station by the river was closed last year.",
    "lessons": [
     "short_history_chernobyl_a2b1"
-   ]
-  },
-  "fall over": {
-   "w": "fall over",
-   "pos": "phr v",
-   "def": "to drop to the ground from an upright position",
-   "ex": "The tall vase might fall over if the children run past it.",
-   "lessons": [
-    "short_history_easter_island_a2b1"
    ]
   },
   "surprise attack": {
@@ -169132,150 +169796,6 @@ window.WORDBANK={
    "ex": "Count the boxes on the shelves.",
    "lessons": [
     "sf_a1_21_the_stock_check"
-   ]
-  },
-  "plunge": {
-   "w": "plunge",
-   "pos": "v",
-   "def": "to fall suddenly, steeply and by a large amount.",
-   "ex": "In October 1929, stock prices began to plunge, wiping out billions of dollars in a matter of days.",
-   "lessons": [
-    "amst_08_boom_and_bust"
-   ]
-  },
-  "isolationism": {
-   "w": "isolationism",
-   "pos": "n",
-   "def": "a policy of staying apart from the political affairs and wars of other countries.",
-   "ex": "After 1918, many Americans favoured isolationism, wanting their country to stay out of European conflicts.",
-   "lessons": [
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
-  "internment": {
-   "w": "internment",
-   "pos": "n",
-   "def": "the imprisonment or confinement of people, usually during a war, without a criminal trial.",
-   "ex": "During the war, the federal government ordered the forced internment of roughly 120,000 Japanese Americans, most of them US citizens.",
-   "lessons": [
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
-  "proxy war": {
-   "w": "proxy war",
-   "pos": "n",
-   "def": "a conflict fought between regional groups or countries that are funded, armed or supported by larger rival powers.",
-   "ex": "Rather than fighting each other directly, the two superpowers backed opposite sides in proxy wars in Korea and Vietnam.",
-   "lessons": [
-    "amst_09_world_wars_and_cold_war"
-   ]
-  },
-  "non-violent": {
-   "w": "non-violent",
-   "pos": "adj",
-   "def": "using peaceful methods such as marches, sit-ins and boycotts rather than physical force.",
-   "ex": "Activists trained carefully in non-violent protest, refusing to strike back even when attacked.",
-   "lessons": [
-    "amst_10_civil_rights"
-   ]
-  },
-  "desegregate": {
-   "w": "desegregate",
-   "pos": "v",
-   "def": "to end the policy of separating people by race in schools, transport or public facilities.",
-   "ex": "In 1954, the Supreme Court ordered public schools to desegregate, ending the “separate but equal” rule.",
-   "lessons": [
-    "amst_10_civil_rights"
-   ]
-  },
-  "sit-in": {
-   "w": "sit-in",
-   "pos": "n",
-   "def": "a peaceful protest in which people sit in a place and refuse to leave until their demands are heard.",
-   "ex": "Four Black college students in Greensboro launched a sit-in at a whites-only lunch counter, inspiring protests across the South.",
-   "lessons": [
-    "amst_10_civil_rights"
-   ]
-  },
-  "counterculture": {
-   "w": "counterculture",
-   "pos": "n",
-   "def": "a way of life and set of values that deliberately rejects and opposes those of mainstream society.",
-   "ex": "By the late 1960s, a vibrant counterculture had emerged around folk and rock music, anti-war protest and alternative lifestyles.",
-   "lessons": [
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
-  "ballad": {
-   "w": "ballad",
-   "pos": "n",
-   "def": "a simple song or poem that tells a story, often passed down in popular or folk tradition.",
-   "ex": "Woody Guthrie turned Dust Bowl hardship into plain-spoken folk ballads that ordinary workers could sing together.",
-   "lessons": [
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
-  "anti-establishment": {
-   "w": "anti-establishment",
-   "pos": "adj",
-   "def": "opposing the traditional political, social and cultural institutions that hold power.",
-   "ex": "Campus protests and underground newspapers gave the decade a fiercely anti-establishment tone.",
-   "lessons": [
-    "amst_11_the_beats_and_the_sixties"
-   ]
-  },
-  "executive order": {
-   "w": "executive order",
-   "pos": "n",
-   "def": "an official directive issued by the US president to manage the federal government, without needing a vote in Congress.",
-   "ex": "When Congress is deadlocked, presidents often rely on an executive order to direct federal agencies — though courts or the next president can overturn it.",
-   "lessons": [
-    "amst_12_presidents_and_power"
-   ]
-  },
-  "commander-in-chief": {
-   "w": "commander-in-chief",
-   "pos": "n",
-   "def": "the supreme leader of a nation’s armed forces.",
-   "ex": "Article II names the president commander-in-chief of the armed forces, while reserving the power to declare war for Congress.",
-   "lessons": [
-    "amst_12_presidents_and_power"
-   ]
-  },
-  "bully pulpit": {
-   "w": "bully pulpit",
-   "pos": "n",
-   "def": "a prominent public position that gives its holder a unique chance to speak out and shape public opinion.",
-   "ex": "Theodore Roosevelt called the presidency a bully pulpit — a matchless platform from which to persuade the public.",
-   "lessons": [
-    "amst_12_presidents_and_power"
-   ]
-  },
-  "impeachment": {
-   "w": "impeachment",
-   "pos": "n",
-   "def": "the formal process by which a legislature charges a public official with serious misconduct, leading to a trial for possible removal.",
-   "ex": "The Constitution gives the House of Representatives the power of impeachment — formally charging a president with serious misconduct.",
-   "lessons": [
-    "amst_12_presidents_and_power"
-   ]
-  },
-  "gridlock": {
-   "w": "gridlock",
-   "pos": "n",
-   "def": "a political stalemate in which opposing sides block each other so that little or no action can be taken.",
-   "ex": "When different parties control the White House and Congress, sharp partisan gridlock can stall major legislation for years.",
-   "lessons": [
-    "amst_12_presidents_and_power"
-   ]
-  },
-  "peaceful transfer": {
-   "w": "peaceful transfer",
-   "pos": "n",
-   "def": "the orderly, lawful handover of government authority from an outgoing leader to an elected successor.",
-   "ex": "Historians regard the peaceful transfer of power after an election as one of the defining tests of any republic.",
-   "lessons": [
-    "amst_12_presidents_and_power"
    ]
   }
  }
