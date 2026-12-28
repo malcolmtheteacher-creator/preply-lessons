@@ -3592,6 +3592,24 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "brave_new_world_bookclub",
+   "title": "Brave New World by Aldous Huxley",
+   "level": "",
+   "words": [
+    "stability",
+    "caste",
+    "conditioning",
+    "consume",
+    "numb",
+    "escapism",
+    "content",
+    "dignity",
+    "outsider",
+    "exile",
+    "disgusted"
+   ]
+  },
+  {
    "id": "business_c1_the_tone_desk_for_leaders",
    "title": "The Tone Desk for Leaders: say the hard thing well",
    "level": "",
@@ -5035,6 +5053,24 @@ window.WORDBANK={
     "confirm",
     "credibility",
     "bias"
+   ]
+  },
+  {
+   "id": "nineteen_eighty_four_bookclub",
+   "title": "1984 by George Orwell",
+   "level": "",
+   "words": [
+    "regime",
+    "propaganda",
+    "surveillance",
+    "censor",
+    "rebel",
+    "betray",
+    "loyal",
+    "brainwash",
+    "contradict",
+    "torture",
+    "conform"
    ]
   },
   {
@@ -67006,11 +67042,12 @@ window.WORDBANK={
   },
   "numb": {
    "w": "numb",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "unable to feel physical sensation or emotion; deadened.",
    "ex": "After the accident she felt strangely numb — no fear, no sadness, just a flat grey silence where her feelings should have been.",
    "lessons": [
-    "behind_the_screen_fight_club"
+    "behind_the_screen_fight_club",
+    "brave_new_world_bookclub"
    ]
   },
   "charismatic": {
@@ -68662,11 +68699,12 @@ window.WORDBANK={
   },
   "surveillance": {
    "w": "surveillance",
-   "pos": "n",
+   "pos": "noun",
    "def": "the close, continuous watching of a person or place, often using cameras or other equipment.",
    "ex": "Living under constant surveillance, people learned to watch their words: the state was listening, and a careless sentence could cost you your job.",
    "lessons": [
     "behind_the_screen_the_truman_show",
+    "nineteen_eighty_four_bookclub",
     "short_history_the_berlin_wall",
     "short_history_watergate",
     "ts_smallpox_b2",
@@ -70015,6 +70053,140 @@ window.WORDBANK={
     "discuss_c1_the_steady_voice",
     "acad_c1_09_hedging_in_academia",
     "cae_essay_practice_5"
+   ]
+  },
+  "stability": {
+   "w": "stability",
+   "pos": "noun",
+   "def": "a situation where nothing changes suddenly and there is no trouble",
+   "ex": "After ten years of war, people wanted stability more than anything.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "bc_economic_issues_c1"
+   ]
+  },
+  "caste": {
+   "w": "caste",
+   "pos": "noun",
+   "def": "a fixed level in society that you are born into and cannot leave",
+   "ex": "People from the lowest caste did the hardest jobs.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "short_history_the_samurai",
+    "rs_y7_sum2_06_05"
+   ]
+  },
+  "conditioning": {
+   "w": "conditioning",
+   "pos": "noun",
+   "def": "training that makes a person or animal react in a certain way without thinking",
+   "ex": "It was years of conditioning: when the bell rang, they all stood up.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "psychology-intro-lesson"
+   ]
+  },
+  "consume": {
+   "w": "consume",
+   "pos": "verb",
+   "def": "to buy, use, eat or drink something",
+   "ex": "We consume far more plastic than our grandparents did.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "c1_pro_15_time_management"
+   ]
+  },
+  "escapism": {
+   "w": "escapism",
+   "pos": "noun",
+   "def": "doing something pleasant to avoid thinking about real problems",
+   "ex": "For him, video games were pure escapism after a hard day.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "wp_19_the_suspension_of_judgement",
+    "talk_video_games_b2c1"
+   ]
+  },
+  "content": {
+   "w": "content",
+   "pos": "adjective",
+   "def": "happy enough with what you have, and not wanting anything more",
+   "ex": "He doesn't earn much, but he's content with his quiet life by the sea.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "thinker_b2_09_epicurus"
+   ]
+  },
+  "dignity": {
+   "w": "dignity",
+   "pos": "noun",
+   "def": "the quality that makes a person deserve respect, from others and from themselves",
+   "ex": "Every worker deserves to be treated with dignity.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "techniques_kong_yiji",
+    "thinker_b2_27_kant",
+    "thinker_b2_38_weil",
+    "someone_i_admire_b2c1",
+    "rs_y9_spr1_15_01",
+    "lf_20_being_dumped",
+    "ois_15_stuarts_and_civil_war",
+    "wp_40_the_moral_law",
+    "cpe_read_c2_15_right_to_forget",
+    "rs_y9_spr1_15_06",
+    "ib_adichie_analysis_lesson",
+    "talk_basic_income_b2c1",
+    "talk_caring_for_older_parents_b2c1"
+   ]
+  },
+  "outsider": {
+   "w": "outsider",
+   "pos": "noun",
+   "def": "a person who is not accepted as part of a group",
+   "ex": "At school she was always the outsider: the one who looked and sounded different from everyone else.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "persepolis_bc_home",
+    "techniques_the_country_of_the_blind",
+    "ts_erikson_b2",
+    "rs_y7_sum2_06_03",
+    "c1_pro_28_consulting_frameworks",
+    "techniques_the_country_of_the_blind_a2b1"
+   ]
+  },
+  "exile": {
+   "w": "exile",
+   "pos": "verb",
+   "def": "to send someone away from their own country or home as a punishment",
+   "ex": "When the president seized total power, the poet called him a traitor and left the country. Years later he was offered the chance to come home quietly — and refused. He preferred to stay in exile.",
+   "lessons": [
+    "brave_new_world_bookclub",
+    "odyssey_edmund_i",
+    "odyssey_edward_iv",
+    "odyssey_edward_the_confessor",
+    "odyssey_edward_viii",
+    "odyssey_harold_harefoot",
+    "odyssey_malcolm_iii",
+    "odyssey_rhodri_mawr",
+    "persepolis_worlds",
+    "short_history_hadrians_wall",
+    "short_history_hannibal",
+    "short_history_mary_queen_of_scots",
+    "short_history_napoleon",
+    "short_history_the_haitian_revolution",
+    "thinker_b2_18_ockham",
+    "topic_dreams_a2b1",
+    "topic_dreams_b2c1",
+    "short_history_the_battle_of_waterloo_a2b1"
+   ]
+  },
+  "disgusted": {
+   "w": "disgusted",
+   "pos": "adjective",
+   "def": "feeling a very strong dislike, almost as if you were going to be sick",
+   "ex": "She was disgusted by the way they laughed at the old man.",
+   "lessons": [
+    "brave_new_world_bookclub"
    ]
   },
   "euphemism": {
@@ -76416,6 +76588,154 @@ window.WORDBANK={
     "sp_prep_b1_24"
    ]
   },
+  "regime": {
+   "w": "regime",
+   "pos": "noun",
+   "def": "a government, especially one that people did not choose and that controls them strictly",
+   "ex": "People feared the new regime, because it controlled how they dressed, what they read and who they met.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "persepolis_bc_revolution",
+    "persepolis_child",
+    "short_history_anne_frank"
+   ]
+  },
+  "propaganda": {
+   "w": "propaganda",
+   "pos": "noun",
+   "def": "information, often false or one-sided, that a government spreads to make people think in a certain way",
+   "ex": "By morning the city walls were covered in posters and pamphlets, all of them propaganda painting the general as a hero and his enemy as a monster.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "odyssey_harold_harefoot",
+    "odyssey_macbeth",
+    "odyssey_mary_i",
+    "odyssey_richard_iii",
+    "persepolis_child",
+    "short_history_cleopatra",
+    "short_history_the_space_race",
+    "soft_power_hard_world",
+    "lesson_world_war_2_speaking",
+    "short_history_cleopatra_a2b1",
+    "lesson_45_media_manipulation"
+   ]
+  },
+  "censor": {
+   "w": "censor",
+   "pos": "verb",
+   "def": "to remove parts of a book, film or newspaper because you do not want people to see them",
+   "ex": "They censored his letters before his family could read them.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub"
+   ]
+  },
+  "rebel": {
+   "w": "rebel",
+   "pos": "noun",
+   "def": "a person who refuses to obey the people in power",
+   "ex": "She was a secret rebel: she smiled in public and broke the rules at night.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "odyssey_edward_vi",
+    "odyssey_henry_ii",
+    "odyssey_henry_iii",
+    "odyssey_henry_iv",
+    "odyssey_richard_ii",
+    "odyssey_william_i",
+    "short_history_mutiny_on_the_bounty",
+    "speaking_naturally_teens_bonus_camus_absurd_hero"
+   ]
+  },
+  "betray": {
+   "w": "betray",
+   "pos": "verb",
+   "def": "to hurt someone who trusted you, for example by telling their secret to an enemy",
+   "ex": "He betrayed his best friend to save himself.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "odyssey_aethelred",
+    "odyssey_gruffydd_ap_llywelyn",
+    "odyssey_ire_end",
+    "odyssey_richard_iii",
+    "short_history_julius_caesar",
+    "short_history_napoleon",
+    "short_history_the_gunpowder_plot",
+    "short_history_watergate",
+    "techniques_mateo_falcone",
+    "techniques_mateo_falcone_a2b1",
+    "tib_prisoners_b2",
+    "gr_warmup_c1_hot_takes_loyalty",
+    "short_history_king_arthur_a2b1",
+    "short_history_the_gunpowder_plot_a2b1",
+    "behind_the_screen_dune_a2b1"
+   ]
+  },
+  "loyal": {
+   "w": "loyal",
+   "pos": "adjective",
+   "def": "always supporting a person, group or idea, even when it is difficult",
+   "ex": "She stayed loyal to her friends when everyone else left.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "techniques_rikki_tikki_tavi",
+    "short_history_genghis_khan_a2b1",
+    "short_history_the_kray_twins_a2b1",
+    "grammar_b2_12_articles_in_depth"
+   ]
+  },
+  "brainwash": {
+   "w": "brainwash",
+   "pos": "verb",
+   "def": "to make someone believe something by repeating it or using force, until they cannot think for themselves",
+   "ex": "The group brainwashed its new members, and they stopped talking to their families.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub"
+   ]
+  },
+  "contradict": {
+   "w": "contradict",
+   "pos": "verb",
+   "def": "to say the opposite of something, or to show that it cannot be true",
+   "ex": "The two reports contradict each other: one says ten people came, and the other says fifty.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "reading_b2c1_the_unreliable_narrator",
+    "techniques_the_emperors_new_clothes",
+    "thinker_b2_16_averroes",
+    "gr_b2_the_courtroom",
+    "rs_y9_aut2_14_01",
+    "epicurean_23_lorenzo_valla",
+    "rs_y9_aut2_14_06",
+    "grammar_b1_15_conjunctions_discourse"
+   ]
+  },
+  "torture": {
+   "w": "torture",
+   "pos": "verb",
+   "def": "to cause someone terrible pain in order to punish them or make them talk",
+   "ex": "The soldiers tortured the prisoner, but he told them nothing.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "odyssey_james_i_england",
+    "short_history_the_gunpowder_plot",
+    "rs_y9_spr1_15_01",
+    "christmas_conversations_compass_teens"
+   ]
+  },
+  "conform": {
+   "w": "conform",
+   "pos": "verb",
+   "def": "to behave and think like everyone else in your group",
+   "ex": "New employees often conform to the office dress code without anyone telling them to.",
+   "lessons": [
+    "nineteen_eighty_four_bookclub",
+    "psy_03_follow_the_crowd_b2c1",
+    "thinker_b2_08_diogenes",
+    "thinker_b2_32_nietzsche",
+    "world_ea_group",
+    "wp_39_the_starry_heavens"
+   ]
+  },
   "oeuvre": {
    "w": "oeuvre",
    "pos": "noun",
@@ -76980,29 +77300,6 @@ window.WORDBANK={
     "odyssey_aethelred",
     "odyssey_cromwell",
     "short_history_the_crusades_a2b1"
-   ]
-  },
-  "betray": {
-   "w": "betray",
-   "pos": "verb",
-   "def": "to be disloyal to someone who trusts you.",
-   "ex": "",
-   "lessons": [
-    "odyssey_aethelred",
-    "odyssey_gruffydd_ap_llywelyn",
-    "odyssey_ire_end",
-    "odyssey_richard_iii",
-    "short_history_julius_caesar",
-    "short_history_napoleon",
-    "short_history_the_gunpowder_plot",
-    "short_history_watergate",
-    "techniques_mateo_falcone",
-    "techniques_mateo_falcone_a2b1",
-    "tib_prisoners_b2",
-    "gr_warmup_c1_hot_takes_loyalty",
-    "short_history_king_arthur_a2b1",
-    "short_history_the_gunpowder_plot_a2b1",
-    "behind_the_screen_dune_a2b1"
    ]
   },
   "flee": {
@@ -78456,31 +78753,6 @@ window.WORDBANK={
     "odyssey_edmund_i"
    ]
   },
-  "exile": {
-   "w": "exile",
-   "pos": "noun",
-   "def": "a person forced to live away from their home or country.",
-   "ex": "When the president seized total power, the poet called him a traitor and left the country. Years later he was offered the chance to come home quietly — and refused. He preferred to stay in exile.",
-   "lessons": [
-    "odyssey_edmund_i",
-    "odyssey_edward_iv",
-    "odyssey_edward_the_confessor",
-    "odyssey_edward_viii",
-    "odyssey_harold_harefoot",
-    "odyssey_malcolm_iii",
-    "odyssey_rhodri_mawr",
-    "persepolis_worlds",
-    "short_history_hadrians_wall",
-    "short_history_hannibal",
-    "short_history_mary_queen_of_scots",
-    "short_history_napoleon",
-    "short_history_the_haitian_revolution",
-    "thinker_b2_18_ockham",
-    "topic_dreams_a2b1",
-    "topic_dreams_b2c1",
-    "short_history_the_battle_of_waterloo_a2b1"
-   ]
-  },
   "feast": {
    "w": "feast",
    "pos": "n",
@@ -79220,22 +79492,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_edward_vi"
-   ]
-  },
-  "rebel": {
-   "w": "rebel",
-   "pos": "v",
-   "def": "to fight authority.",
-   "ex": "",
-   "lessons": [
-    "odyssey_edward_vi",
-    "odyssey_henry_ii",
-    "odyssey_henry_iii",
-    "odyssey_henry_iv",
-    "odyssey_richard_ii",
-    "odyssey_william_i",
-    "short_history_mutiny_on_the_bounty",
-    "speaking_naturally_teens_bonus_camus_absurd_hero"
    ]
   },
   "tuberculosis": {
@@ -80092,25 +80348,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_harold_harefoot"
-   ]
-  },
-  "propaganda": {
-   "w": "propaganda",
-   "pos": "noun",
-   "def": "information used to promote a particular view.",
-   "ex": "By morning the city walls were covered in posters and pamphlets, all of them propaganda painting the general as a hero and his enemy as a monster.",
-   "lessons": [
-    "odyssey_harold_harefoot",
-    "odyssey_macbeth",
-    "odyssey_mary_i",
-    "odyssey_richard_iii",
-    "persepolis_child",
-    "short_history_cleopatra",
-    "short_history_the_space_race",
-    "soft_power_hard_world",
-    "lesson_world_war_2_speaking",
-    "short_history_cleopatra_a2b1",
-    "lesson_45_media_manipulation"
    ]
   },
   "oath": {
@@ -81117,18 +81354,6 @@ window.WORDBANK={
    "lessons": [
     "odyssey_james_i_england",
     "short_history_the_gunpowder_plot"
-   ]
-  },
-  "torture": {
-   "w": "torture",
-   "pos": "v",
-   "def": "to cause great pain to get information.",
-   "ex": "",
-   "lessons": [
-    "odyssey_james_i_england",
-    "short_history_the_gunpowder_plot",
-    "rs_y9_spr1_15_01",
-    "christmas_conversations_compass_teens"
    ]
   },
   "translation": {
@@ -82690,20 +82915,6 @@ window.WORDBANK={
     "ielts_b2c1_the_lost_art_of_wayfinding"
    ]
   },
-  "outsider": {
-   "w": "outsider",
-   "pos": "noun",
-   "def": "a person who does not belong to a particular group or community.",
-   "ex": "At school she was always the outsider: the one who looked and sounded different from everyone else.",
-   "lessons": [
-    "persepolis_bc_home",
-    "techniques_the_country_of_the_blind",
-    "ts_erikson_b2",
-    "rs_y7_sum2_06_03",
-    "c1_pro_28_consulting_frameworks",
-    "techniques_the_country_of_the_blind_a2b1"
-   ]
-  },
   "culture shock": {
    "w": "culture shock",
    "pos": "noun",
@@ -82857,17 +83068,6 @@ window.WORDBANK={
    "ex": "I would wholeheartedly recommend it, even to people who think they don't like comics.",
    "lessons": [
     "persepolis_bc_pictures"
-   ]
-  },
-  "regime": {
-   "w": "regime",
-   "pos": "noun",
-   "def": "a government, especially a strict one that people did not freely choose.",
-   "ex": "People feared the new regime, because it controlled how they dressed, what they read and who they met.",
-   "lessons": [
-    "persepolis_bc_revolution",
-    "persepolis_child",
-    "short_history_anne_frank"
    ]
   },
   "repression": {
@@ -84951,19 +85151,6 @@ window.WORDBANK={
     "b2_67_making_a_decision"
    ]
   },
-  "conform": {
-   "w": "conform",
-   "pos": "v",
-   "def": "to behave or think in the same way as the people around you, or as a rule expects",
-   "ex": "New employees often conform to the office dress code without anyone telling them to.",
-   "lessons": [
-    "psy_03_follow_the_crowd_b2c1",
-    "thinker_b2_08_diogenes",
-    "thinker_b2_32_nietzsche",
-    "world_ea_group",
-    "wp_39_the_starry_heavens"
-   ]
-  },
   "consensus": {
    "w": "consensus",
    "pos": "n",
@@ -86008,22 +86195,6 @@ window.WORDBANK={
     "lesson_35_subjunctive",
     "qf_falsefriend_french_demander",
     "grammar_b2_08_reporting_verbs_patterns"
-   ]
-  },
-  "contradict": {
-   "w": "contradict",
-   "pos": "verb",
-   "def": "say or show the opposite of something, so that both cannot be true",
-   "ex": "The witness's story contradicts what the driver told the police.",
-   "lessons": [
-    "reading_b2c1_the_unreliable_narrator",
-    "techniques_the_emperors_new_clothes",
-    "thinker_b2_16_averroes",
-    "gr_b2_the_courtroom",
-    "rs_y9_aut2_14_01",
-    "epicurean_23_lorenzo_valla",
-    "rs_y9_aut2_14_06",
-    "grammar_b1_15_conjunctions_discourse"
    ]
   },
   "infer": {
@@ -96253,16 +96424,6 @@ window.WORDBANK={
     "short_history_the_salem_witch_trials"
    ]
   },
-  "caste": {
-   "w": "caste",
-   "pos": "n",
-   "def": "a fixed social class that you are born into and cannot easily leave; the samurai were a hereditary warrior caste.",
-   "ex": "",
-   "lessons": [
-    "short_history_the_samurai",
-    "rs_y7_sum2_06_05"
-   ]
-  },
   "loyalty": {
    "w": "loyalty",
    "pos": "n",
@@ -103932,27 +104093,6 @@ window.WORDBANK={
     "techniques_kong_yiji"
    ]
   },
-  "dignity": {
-   "w": "dignity",
-   "pos": "n",
-   "def": "a calm, serious manner that deserves respect; self-respect.",
-   "ex": "Every worker deserves to be treated with dignity.",
-   "lessons": [
-    "techniques_kong_yiji",
-    "thinker_b2_27_kant",
-    "thinker_b2_38_weil",
-    "someone_i_admire_b2c1",
-    "rs_y9_spr1_15_01",
-    "lf_20_being_dumped",
-    "ois_15_stuarts_and_civil_war",
-    "wp_40_the_moral_law",
-    "cpe_read_c2_15_right_to_forget",
-    "rs_y9_spr1_15_06",
-    "ib_adichie_analysis_lesson",
-    "talk_basic_income_b2c1",
-    "talk_caring_for_older_parents_b2c1"
-   ]
-  },
   "slate": {
    "w": "slate",
    "pos": "n",
@@ -104658,18 +104798,6 @@ window.WORDBANK={
     "ml_10_the_holiday_budget",
     "grammar_c2_04_subjunctive_formal_conditionals",
     "talk_renting_or_buying_b2c1"
-   ]
-  },
-  "loyal": {
-   "w": "loyal",
-   "pos": "adj",
-   "def": "faithful and devoted; someone who stands by the people they care about.",
-   "ex": "",
-   "lessons": [
-    "techniques_rikki_tikki_tavi",
-    "short_history_genghis_khan_a2b1",
-    "short_history_the_kray_twins_a2b1",
-    "grammar_b2_12_articles_in_depth"
    ]
   },
   "threat": {
@@ -108911,15 +109039,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_08_diogenes",
     "techniques_the_machine_stops"
-   ]
-  },
-  "content": {
-   "w": "content",
-   "pos": "adj",
-   "def": "happy and satisfied with what you have",
-   "ex": "He doesn't earn much, but he's content with his quiet life by the sea.",
-   "lessons": [
-    "thinker_b2_09_epicurus"
    ]
   },
   "indulge": {
@@ -137554,15 +137673,6 @@ window.WORDBANK={
     "c1_pro_15_time_management"
    ]
   },
-  "consume": {
-   "w": "consume",
-   "pos": "v",
-   "def": "to use up time, energy or resources",
-   "ex": "Emails consume a large part of my working day.",
-   "lessons": [
-    "c1_pro_15_time_management"
-   ]
-  },
   "move the needle": {
    "w": "move the needle",
    "pos": "phr",
@@ -144887,15 +144997,6 @@ window.WORDBANK={
     "psychology-intro-lesson"
    ]
   },
-  "conditioning": {
-   "w": "conditioning",
-   "pos": "n",
-   "def": "learning to react in a set way through repeated experience",
-   "ex": "Through conditioning, the dog learned to sit at the bell.",
-   "lessons": [
-    "psychology-intro-lesson"
-   ]
-  },
   "impostor syndrome": {
    "w": "impostor syndrome",
    "pos": "n",
@@ -150078,16 +150179,6 @@ window.WORDBANK={
     "wp_19_the_suspension_of_judgement"
    ]
   },
-  "escapism": {
-   "w": "escapism",
-   "pos": "n",
-   "def": "activities that help you forget everyday problems",
-   "ex": "Fantasy novels are a form of escapism for me.",
-   "lessons": [
-    "wp_19_the_suspension_of_judgement",
-    "talk_video_games_b2c1"
-   ]
-  },
   "emanate": {
    "w": "emanate",
    "pos": "v",
@@ -153547,15 +153638,6 @@ window.WORDBANK={
    "lessons": [
     "bc_economic_issues_c1",
     "qf_falsefriend_french_actual"
-   ]
-  },
-  "stability": {
-   "w": "stability",
-   "pos": "n",
-   "def": "a situation that is calm and not likely to change",
-   "ex": "Investors usually look for political stability before spending money.",
-   "lessons": [
-    "bc_economic_issues_c1"
    ]
   },
   "economically": {
