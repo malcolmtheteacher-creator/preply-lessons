@@ -19103,6 +19103,19 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "writing_academic_english_start_say_show_explain",
+   "title": "How to Support an Opinion: Say It, Show It, Explain It",
+   "level": "",
+   "words": [
+    "claim",
+    "evidence",
+    "convincing",
+    "vague",
+    "specific",
+    "reveal"
+   ]
+  },
+  {
    "id": "acad_b1_25_understanding_feedback",
    "title": "Understanding Teacher Feedback",
    "level": "B1",
@@ -57021,6 +57034,7 @@ window.WORDBANK={
     "short_history_the_battle_of_hastings",
     "short_history_the_gold_rush",
     "tib_swot_b2",
+    "writing_academic_english_start_say_show_explain",
     "acad_b1_22_understanding_arguments",
     "ct_b1_33_justifying_opinions",
     "epicurean_10_pleasure_highest_good",
@@ -60713,6 +60727,7 @@ window.WORDBANK={
     "thinker_b2_33_james",
     "tib_kolb_b2",
     "tib_swot_b2",
+    "writing_academic_english_start_say_show_explain",
     "gr_b2_the_courtroom",
     "bc_money_ethics_social_c1",
     "acad_b1_22_understanding_arguments",
@@ -107103,12 +107118,13 @@ window.WORDBANK={
   },
   "reveal": {
    "w": "reveal",
-   "pos": "",
+   "pos": "verb",
    "def": "a secret · break a promise · lose your mind. All three happen in tonight's story — in that order.",
-   "ex": "",
+   "ex": "One small mistake can reveal the truth.",
    "lessons": [
     "techniques_the_queen_of_spades",
     "tib_johari_b2",
+    "writing_academic_english_start_say_show_explain",
     "gr_a2_two_truths",
     "discuss_b2_who_belongs_here"
    ]
@@ -116804,6 +116820,55 @@ window.WORDBANK={
     "writing_academic_english_ch7_comparison_and_contrast_essays"
    ]
   },
+  "convincing": {
+   "w": "convincing",
+   "pos": "adjective",
+   "def": "able to make people believe something",
+   "ex": "He gave three convincing reasons, and we changed our plan.",
+   "lessons": [
+    "writing_academic_english_start_say_show_explain",
+    "gr_b2_alibi",
+    "rs_y9_aut1_13_06",
+    "sp_a2_08_giving_reasons"
+   ]
+  },
+  "vague": {
+   "w": "vague",
+   "pos": "adjective",
+   "def": "not clear, because it gives no details",
+   "ex": "His answer was so vague that nobody knew what to do next.",
+   "lessons": [
+    "writing_academic_english_start_say_show_explain",
+    "acad_b2_14_academic_emails",
+    "gr_c1_spotting_the_spin",
+    "st_pro_04_show_dont_tell",
+    "interview_essentials",
+    "c2_pro_20_visionary_leadership",
+    "ct_a2_19_explaining_processes",
+    "lf_31_the_broken_boiler",
+    "new_year_plans_lesson",
+    "pss_lesson_02_asking_precise_questions",
+    "lesson_22_defining_relative_clauses",
+    "rs_y11_sum1_29_06",
+    "grammar_c2_01_register_style_shifting"
+   ]
+  },
+  "specific": {
+   "w": "specific",
+   "pos": "adjective",
+   "def": "exact and full of detail",
+   "ex": "Can you be more specific? Which day, and what time?",
+   "lessons": [
+    "writing_academic_english_start_say_show_explain",
+    "b1_42_star_interview_technique",
+    "ct_b1_28_advantages_disadvantages",
+    "b2_90_lost_in_translation",
+    "a1p_02_where_are_you_from",
+    "a1p_43_present_perfect_vs_past",
+    "lesson_06_present_perfect_vs_past_simple",
+    "qf_grammar_zero_article"
+   ]
+  },
   "constructive criticism": {
    "w": "constructive criticism",
    "pos": "n",
@@ -117292,26 +117357,6 @@ window.WORDBANK={
     "sp_b1_24_clarification",
     "b1_19_giving_a_presentation",
     "acad_b1_01_classroom_english"
-   ]
-  },
-  "vague": {
-   "w": "vague",
-   "pos": "adj",
-   "def": "not clear or detailed enough",
-   "ex": "His instructions were so vague that nobody knew what to do.",
-   "lessons": [
-    "acad_b2_14_academic_emails",
-    "gr_c1_spotting_the_spin",
-    "st_pro_04_show_dont_tell",
-    "interview_essentials",
-    "c2_pro_20_visionary_leadership",
-    "ct_a2_19_explaining_processes",
-    "lf_31_the_broken_boiler",
-    "new_year_plans_lesson",
-    "pss_lesson_02_asking_precise_questions",
-    "lesson_22_defining_relative_clauses",
-    "rs_y11_sum1_29_06",
-    "grammar_c2_01_register_style_shifting"
    ]
   },
   "subject line": {
@@ -117843,17 +117888,6 @@ window.WORDBANK={
    "lessons": [
     "gr_b2_alibi",
     "lf_18_i_m_fine"
-   ]
-  },
-  "convincing": {
-   "w": "convincing",
-   "pos": "adj",
-   "def": "making people believe that something is true",
-   "ex": "She gave a very convincing reason for being late.",
-   "lessons": [
-    "gr_b2_alibi",
-    "rs_y9_aut1_13_06",
-    "sp_a2_08_giving_reasons"
    ]
   },
   "inconsistency": {
@@ -133575,21 +133609,6 @@ window.WORDBANK={
     "a1p_41_conversation_management",
     "ielts_spelling_vocabulary_lesson.Gabriel",
     "sp_a2_16b_the_keyword_method"
-   ]
-  },
-  "specific": {
-   "w": "specific",
-   "pos": "adj",
-   "def": "clear, exact and detailed rather than general",
-   "ex": "Please give a specific example of your leadership skills.",
-   "lessons": [
-    "b1_42_star_interview_technique",
-    "ct_b1_28_advantages_disadvantages",
-    "b2_90_lost_in_translation",
-    "a1p_02_where_are_you_from",
-    "a1p_43_present_perfect_vs_past",
-    "lesson_06_present_perfect_vs_past_simple",
-    "qf_grammar_zero_article"
    ]
   },
   "balanced diet": {
