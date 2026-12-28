@@ -12160,21 +12160,6 @@ window.WORDBANK={
    ]
   },
   {
-   "id": "talk_eight_ideas_about_the_mind_b2c1",
-   "title": "Eight Big Ideas About the Mind",
-   "level": "B2/C1",
-   "words": [
-    "people-pleaser",
-    "late bloomer",
-    "jump to conclusions",
-    "take something for granted",
-    "hit on something",
-    "second nature",
-    "fall for something",
-    "clear the air"
-   ]
-  },
-  {
    "id": "talk_end_of_year_a2b1",
    "title": "End of the Year",
    "level": "A2/B1",
@@ -12542,6 +12527,36 @@ window.WORDBANK={
     "last straw",
     "price someone out",
     "make a fresh start"
+   ]
+  },
+  {
+   "id": "talk_how_the_mind_works_a2b1",
+   "title": "How the Mind Works",
+   "level": "A2/B1",
+   "words": [
+    "mistake",
+    "voice",
+    "seller",
+    "different",
+    "crowd",
+    "bored",
+    "strange",
+    "enough"
+   ]
+  },
+  {
+   "id": "talk_how_the_mind_works_b2c1",
+   "title": "How the Mind Works",
+   "level": "B2/C1",
+   "words": [
+    "beat yourself up",
+    "talk someone into",
+    "give in",
+    "spitting image of",
+    "peer pressure",
+    "toe the line",
+    "engrossed",
+    "lose its shine"
    ]
   },
   {
@@ -56614,6 +56629,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_45_ifitrains",
     "a1s_47_toomuch",
+    "talk_how_the_mind_works_a2b1",
     "techniques_how_much_land_a2b1",
     "sf_a1_21_the_stock_check"
    ]
@@ -60108,6 +60124,7 @@ window.WORDBANK={
    "lessons": [
     "bc_bicester_a2b1",
     "talk_football_a2b1",
+    "talk_how_the_mind_works_a2b1",
     "techniques_a_chameleon_a2b1",
     "techniques_appointment_in_samarra_a2b1",
     "topic_dreams_a2b1",
@@ -60549,6 +60566,7 @@ window.WORDBANK={
     "interview_ready_2_star_a2b1",
     "psy_03_follow_the_crowd_a2b1",
     "talk_choices_and_second_chances_a2b1",
+    "talk_how_the_mind_works_a2b1",
     "talk_science_and_inventions_a2b1",
     "talk_truth_lies_and_secrets_a2b1",
     "techniques_dr_heideggers_experiment_a2b1",
@@ -65595,6 +65613,7 @@ window.WORDBANK={
     "bc_stanislaw_lem_b1b2",
     "talk_crime_and_mysteries_a2b1",
     "talk_food_and_eating_a2b1",
+    "talk_how_the_mind_works_a2b1",
     "behind_the_screen_2001_a_space_odyssey_a2b1",
     "b1_58_back_home_reunions",
     "short_history_rasputin_a2b1",
@@ -85748,7 +85767,8 @@ window.WORDBANK={
    "def": "to stop resisting something and do what you were trying not to do",
    "ex": "I was trying not to buy chocolate, but at the checkout I gave in.",
    "lessons": [
-    "psy_01_marshmallow_b2c1"
+    "psy_01_marshmallow_b2c1",
+    "talk_how_the_mind_works_b2c1"
    ]
   },
   "hold out": {
@@ -100076,12 +100096,11 @@ window.WORDBANK={
   },
   "jump to conclusions": {
    "w": "jump to conclusions",
-   "pos": "phrase",
+   "pos": "idiom",
    "def": "to decide something before you know the facts",
-   "ex": "Don’t jump to conclusions. Maybe the train was late.",
+   "ex": "Let's not jump to conclusions.",
    "lessons": [
-    "talk_countries_and_cultures_b2c1",
-    "talk_eight_ideas_about_the_mind_b2c1"
+    "talk_countries_and_cultures_b2c1"
    ]
   },
   "fish out of water": {
@@ -100202,74 +100221,6 @@ window.WORDBANK={
    "ex": "Can you shed light on what happened?",
    "lessons": [
     "talk_crime_and_mysteries_b2c1"
-   ]
-  },
-  "people-pleaser": {
-   "w": "people-pleaser",
-   "pos": "noun",
-   "def": "someone who always tries to make others happy, even when it is bad for them",
-   "ex": "I was a people-pleaser until I learned to say no.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1"
-   ]
-  },
-  "late bloomer": {
-   "w": "late bloomer",
-   "pos": "noun",
-   "def": "a person who finds success or confidence later in life than others",
-   "ex": "My aunt was a late bloomer: she wrote her first book at sixty.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1",
-    "talk_success_and_ambition_b2c1"
-   ]
-  },
-  "take something for granted": {
-   "w": "take something for granted",
-   "pos": "phrase",
-   "def": "to forget how lucky you are to have something",
-   "ex": "We took clean water for granted until the pipes broke.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1"
-   ]
-  },
-  "hit on something": {
-   "w": "hit on something",
-   "pos": "phrasal verb",
-   "def": "to suddenly think of a good idea",
-   "ex": "She hit on the answer in the shower.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1"
-   ]
-  },
-  "second nature": {
-   "w": "second nature",
-   "pos": "noun",
-   "def": "something you do so often that it feels completely natural",
-   "ex": "After ten years, driving is second nature to me.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1",
-    "Learning Experiences",
-    "curious_conversations_03_cultural_quirks",
-    "learning_review_sheet"
-   ]
-  },
-  "fall for something": {
-   "w": "fall for something",
-   "pos": "phrasal verb",
-   "def": "to believe a trick or a lie",
-   "ex": "I can’t believe I fell for that old trick.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1"
-   ]
-  },
-  "clear the air": {
-   "w": "clear the air",
-   "pos": "phrase",
-   "def": "to talk honestly so that bad feelings go away",
-   "ex": "We had a coffee together to clear the air after the argument.",
-   "lessons": [
-    "talk_eight_ideas_about_the_mind_b2c1",
-    "talk_working_life_b2c1"
    ]
   },
   "get together": {
@@ -101791,6 +101742,123 @@ window.WORDBANK={
    "ex": "They sold the flat and made a fresh start by the coast.",
    "lessons": [
     "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "voice": {
+   "w": "voice",
+   "pos": "noun",
+   "def": "the sound you make when you speak",
+   "ex": "She has a quiet voice.",
+   "lessons": [
+    "talk_how_the_mind_works_a2b1",
+    "techniques_jekyll_and_hyde_3_a2b1",
+    "techniques_metamorphosis_1_a2b1",
+    "skills_c1_analysing_poetry",
+    "short_history_joan_of_arc_a2b1"
+   ]
+  },
+  "seller": {
+   "w": "seller",
+   "pos": "noun",
+   "def": "a person who wants you to buy something",
+   "ex": "The seller was very friendly.",
+   "lessons": [
+    "talk_how_the_mind_works_a2b1",
+    "techniques_the_cabuliwallah_a2b1",
+    "rp_17_haggling_at_a_market_a2b1"
+   ]
+  },
+  "different": {
+   "w": "different",
+   "pos": "adjective",
+   "def": "not the same",
+   "ex": "The three countries are very different.",
+   "lessons": [
+    "talk_how_the_mind_works_a2b1",
+    "world_ea_background_a2",
+    "world_eu_background_a2",
+    "world_la_background_a2"
+   ]
+  },
+  "bored": {
+   "w": "bored",
+   "pos": "adjective",
+   "def": "not interested, because there is nothing good to do",
+   "ex": "The children were bored in the car.",
+   "lessons": [
+    "talk_how_the_mind_works_a2b1",
+    "talk_time_and_daily_life_a2b1",
+    "su_a2_26_first_times",
+    "skills_b1_simple_small_talk_for_work",
+    "a1_making_suggestions_interactive",
+    "qf_falsefriend_italian_annoiare"
+   ]
+  },
+  "beat yourself up": {
+   "w": "beat yourself up",
+   "pos": "phrasal verb",
+   "def": "to blame yourself too much",
+   "ex": "It was an accident, so don't beat yourself up.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1"
+   ]
+  },
+  "talk someone into": {
+   "w": "talk someone into",
+   "pos": "phrasal verb",
+   "def": "to persuade a person to do something",
+   "ex": "He talked us into staying for dinner.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1"
+   ]
+  },
+  "spitting image of": {
+   "w": "spitting image of",
+   "pos": "idiom",
+   "def": "someone who looks exactly like another person",
+   "ex": "You are the spitting image of your aunt.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1"
+   ]
+  },
+  "peer pressure": {
+   "w": "peer pressure",
+   "pos": "noun",
+   "def": "the feeling that you must do what your group does",
+   "ex": "He started smoking because of peer pressure.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1",
+    "bc_solar_uptake_schemes_c1",
+    "talk_school_uniforms_b2c1",
+    "talk_social_media_children_b2c1"
+   ]
+  },
+  "toe the line": {
+   "w": "toe the line",
+   "pos": "idiom",
+   "def": "to do what the group or the boss wants, even if you do not agree",
+   "ex": "New workers usually toe the line.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1"
+   ]
+  },
+  "engrossed": {
+   "w": "engrossed",
+   "pos": "adjective",
+   "def": "giving all your attention to something",
+   "ex": "They were engrossed in the film.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1",
+    "b2_105_the_flow_state"
+   ]
+  },
+  "lose its shine": {
+   "w": "lose its shine",
+   "pos": "idiom",
+   "def": "to stop being exciting after a while",
+   "ex": "The big house quickly lost its shine.",
+   "lessons": [
+    "talk_how_the_mind_works_b2c1"
    ]
   },
   "be stretched thin": {
@@ -103644,6 +103712,15 @@ window.WORDBANK={
     "rp_04_checking_into_a_hotel"
    ]
   },
+  "late bloomer": {
+   "w": "late bloomer",
+   "pos": "noun",
+   "def": "a person who becomes successful later in life",
+   "ex": "Many great writers were late bloomers.",
+   "lessons": [
+    "talk_success_and_ambition_b2c1"
+   ]
+  },
   "miss the boat": {
    "w": "miss the boat",
    "pos": "idiom",
@@ -104268,19 +104345,6 @@ window.WORDBANK={
     "rp_10_at_the_train_station_a2b1"
    ]
   },
-  "bored": {
-   "w": "bored",
-   "pos": "adjective",
-   "def": "unhappy because nothing is interesting",
-   "ex": "The children were bored in the car.",
-   "lessons": [
-    "talk_time_and_daily_life_a2b1",
-    "su_a2_26_first_times",
-    "skills_b1_simple_small_talk_for_work",
-    "a1_making_suggestions_interactive",
-    "qf_falsefriend_italian_annoiare"
-   ]
-  },
   "run out of": {
    "w": "run out of",
    "pos": "phrasal verb",
@@ -104669,6 +104733,15 @@ window.WORDBANK={
    "lessons": [
     "talk_working_life_b2c1",
     "talk_sharing_housework_b2c1"
+   ]
+  },
+  "clear the air": {
+   "w": "clear the air",
+   "pos": "idiom",
+   "def": "to talk openly about a problem so that bad feelings go away",
+   "ex": "We had a coffee together to clear the air after the argument.",
+   "lessons": [
+    "talk_working_life_b2c1"
    ]
   },
   "means to an end": {
@@ -106644,18 +106717,6 @@ window.WORDBANK={
     "techniques_jekyll_and_hyde_3"
    ]
   },
-  "voice": {
-   "w": "voice",
-   "pos": "n",
-   "def": "the sound a person makes when they speak or sing. a loud voice, a quiet voice, a deep voice.",
-   "ex": "",
-   "lessons": [
-    "techniques_jekyll_and_hyde_3_a2b1",
-    "techniques_metamorphosis_1_a2b1",
-    "skills_c1_analysing_poetry",
-    "short_history_joan_of_arc_a2b1"
-   ]
-  },
   "knock": {
    "w": "knock",
    "pos": "v",
@@ -108161,16 +108222,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_cabuliwallah"
-   ]
-  },
-  "seller": {
-   "w": "seller",
-   "pos": "n",
-   "def": "a person who sells things. a fruit-seller",
-   "ex": "",
-   "lessons": [
-    "techniques_the_cabuliwallah_a2b1",
-    "rp_17_haggling_at_a_market_a2b1"
    ]
   },
   "chatter": {
@@ -115917,17 +115968,6 @@ window.WORDBANK={
    "lessons": [
     "world_ea_background_a2",
     "lesson-18-alphabet-pegs"
-   ]
-  },
-  "different": {
-   "w": "different",
-   "pos": "adj",
-   "def": "not the same",
-   "ex": "The three countries are very different.",
-   "lessons": [
-    "world_ea_background_a2",
-    "world_eu_background_a2",
-    "world_la_background_a2"
    ]
   },
   "competitive": {
@@ -123797,17 +123837,6 @@ window.WORDBANK={
     "bc_solar_uptake_schemes_c1"
    ]
   },
-  "peer pressure": {
-   "w": "peer pressure",
-   "pos": "phr",
-   "def": "influence from people around you to behave like them",
-   "ex": "Peer pressure persuaded many neighbours to join the recycling scheme.",
-   "lessons": [
-    "bc_solar_uptake_schemes_c1",
-    "talk_school_uniforms_b2c1",
-    "talk_social_media_children_b2c1"
-   ]
-  },
   "nanoscale": {
    "w": "nanoscale",
    "pos": "n",
@@ -130529,6 +130558,17 @@ window.WORDBANK={
    "ex": "It took me a week to get the hang of the new phone.",
    "lessons": [
     "Learning Experiences",
+    "learning_review_sheet"
+   ]
+  },
+  "second nature": {
+   "w": "second nature",
+   "pos": "n",
+   "def": "something you do so often that you do it without thinking",
+   "ex": "After years of practice, typing fast is second nature to her.",
+   "lessons": [
+    "Learning Experiences",
+    "curious_conversations_03_cultural_quirks",
     "learning_review_sheet"
    ]
   },
@@ -167408,15 +167448,6 @@ window.WORDBANK={
    "ex": "I had to resit two papers last summer.",
    "lessons": [
     "b1_56_acca_exam_prep"
-   ]
-  },
-  "engrossed": {
-   "w": "engrossed",
-   "pos": "adj",
-   "def": "so interested in something that you notice nothing else",
-   "ex": "He was so engrossed in his book that he missed his stop.",
-   "lessons": [
-    "b2_105_the_flow_state"
    ]
   },
   "absorbed": {
