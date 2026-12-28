@@ -12160,6 +12160,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_eight_ideas_about_the_mind_b2c1",
+   "title": "Eight Big Ideas About the Mind",
+   "level": "B2/C1",
+   "words": [
+    "people-pleaser",
+    "late bloomer",
+    "jump to conclusions",
+    "take something for granted",
+    "hit on something",
+    "second nature",
+    "fall for something",
+    "clear the air"
+   ]
+  },
+  {
    "id": "talk_end_of_year_a2b1",
    "title": "End of the Year",
    "level": "A2/B1",
@@ -100061,11 +100076,12 @@ window.WORDBANK={
   },
   "jump to conclusions": {
    "w": "jump to conclusions",
-   "pos": "idiom",
+   "pos": "phrase",
    "def": "to decide something before you know the facts",
-   "ex": "Let's not jump to conclusions.",
+   "ex": "Don’t jump to conclusions. Maybe the train was late.",
    "lessons": [
-    "talk_countries_and_cultures_b2c1"
+    "talk_countries_and_cultures_b2c1",
+    "talk_eight_ideas_about_the_mind_b2c1"
    ]
   },
   "fish out of water": {
@@ -100186,6 +100202,74 @@ window.WORDBANK={
    "ex": "Can you shed light on what happened?",
    "lessons": [
     "talk_crime_and_mysteries_b2c1"
+   ]
+  },
+  "people-pleaser": {
+   "w": "people-pleaser",
+   "pos": "noun",
+   "def": "someone who always tries to make others happy, even when it is bad for them",
+   "ex": "I was a people-pleaser until I learned to say no.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1"
+   ]
+  },
+  "late bloomer": {
+   "w": "late bloomer",
+   "pos": "noun",
+   "def": "a person who finds success or confidence later in life than others",
+   "ex": "My aunt was a late bloomer: she wrote her first book at sixty.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1",
+    "talk_success_and_ambition_b2c1"
+   ]
+  },
+  "take something for granted": {
+   "w": "take something for granted",
+   "pos": "phrase",
+   "def": "to forget how lucky you are to have something",
+   "ex": "We took clean water for granted until the pipes broke.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1"
+   ]
+  },
+  "hit on something": {
+   "w": "hit on something",
+   "pos": "phrasal verb",
+   "def": "to suddenly think of a good idea",
+   "ex": "She hit on the answer in the shower.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1"
+   ]
+  },
+  "second nature": {
+   "w": "second nature",
+   "pos": "noun",
+   "def": "something you do so often that it feels completely natural",
+   "ex": "After ten years, driving is second nature to me.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1",
+    "Learning Experiences",
+    "curious_conversations_03_cultural_quirks",
+    "learning_review_sheet"
+   ]
+  },
+  "fall for something": {
+   "w": "fall for something",
+   "pos": "phrasal verb",
+   "def": "to believe a trick or a lie",
+   "ex": "I can’t believe I fell for that old trick.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1"
+   ]
+  },
+  "clear the air": {
+   "w": "clear the air",
+   "pos": "phrase",
+   "def": "to talk honestly so that bad feelings go away",
+   "ex": "We had a coffee together to clear the air after the argument.",
+   "lessons": [
+    "talk_eight_ideas_about_the_mind_b2c1",
+    "talk_working_life_b2c1"
    ]
   },
   "get together": {
@@ -103560,15 +103644,6 @@ window.WORDBANK={
     "rp_04_checking_into_a_hotel"
    ]
   },
-  "late bloomer": {
-   "w": "late bloomer",
-   "pos": "noun",
-   "def": "a person who becomes successful later in life",
-   "ex": "Many great writers were late bloomers.",
-   "lessons": [
-    "talk_success_and_ambition_b2c1"
-   ]
-  },
   "miss the boat": {
    "w": "miss the boat",
    "pos": "idiom",
@@ -104594,15 +104669,6 @@ window.WORDBANK={
    "lessons": [
     "talk_working_life_b2c1",
     "talk_sharing_housework_b2c1"
-   ]
-  },
-  "clear the air": {
-   "w": "clear the air",
-   "pos": "idiom",
-   "def": "to talk openly about a problem so that bad feelings go away",
-   "ex": "We had a coffee together to clear the air after the argument.",
-   "lessons": [
-    "talk_working_life_b2c1"
    ]
   },
   "means to an end": {
@@ -130463,17 +130529,6 @@ window.WORDBANK={
    "ex": "It took me a week to get the hang of the new phone.",
    "lessons": [
     "Learning Experiences",
-    "learning_review_sheet"
-   ]
-  },
-  "second nature": {
-   "w": "second nature",
-   "pos": "n",
-   "def": "something you do so often that you do it without thinking",
-   "ex": "After years of practice, typing fast is second nature to her.",
-   "lessons": [
-    "Learning Experiences",
-    "curious_conversations_03_cultural_quirks",
     "learning_review_sheet"
    ]
   },
