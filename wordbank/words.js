@@ -11919,6 +11919,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_animals_and_us_a2b1",
+   "title": "Animals and Us",
+   "level": "A2/B1",
+   "words": [
+    "pet",
+    "feed",
+    "train",
+    "wild",
+    "afraid",
+    "bite",
+    "farm",
+    "cruel"
+   ]
+  },
+  {
+   "id": "talk_animals_and_us_b2c1",
+   "title": "Animals and Us",
+   "level": "B2/C1",
+   "words": [
+    "creature of habit",
+    "rule the roost",
+    "give me the creeps",
+    "irrational",
+    "fend for yourself",
+    "extinction",
+    "double standards",
+    "free-range"
+   ]
+  },
+  {
    "id": "talk_art_and_creativity_a2b1",
    "title": "Art and Creativity",
    "level": "A2/B1",
@@ -12037,6 +12067,36 @@ window.WORDBANK={
     "bargain",
     "stand out",
     "overdressed"
+   ]
+  },
+  {
+   "id": "talk_crime_and_mysteries_a2b1",
+   "title": "Crime and Mysteries",
+   "level": "A2/B1",
+   "words": [
+    "crime",
+    "thief",
+    "steal",
+    "police",
+    "prison",
+    "solve",
+    "strange",
+    "fine"
+   ]
+  },
+  {
+   "id": "talk_crime_and_mysteries_b2c1",
+   "title": "Crime and Mysteries",
+   "level": "B2/C1",
+   "words": [
+    "whodunnit",
+    "red herring",
+    "plot twist",
+    "con artist",
+    "rip off",
+    "get off lightly",
+    "shed light on",
+    "grey area"
    ]
   },
   {
@@ -12248,6 +12308,36 @@ window.WORDBANK={
     "eat into",
     "side hustle",
     "get round to"
+   ]
+  },
+  {
+   "id": "talk_getting_around_a2b1",
+   "title": "Getting Around",
+   "level": "A2/B1",
+   "words": [
+    "journey",
+    "traffic",
+    "rush hour",
+    "on foot",
+    "get off",
+    "park",
+    "lane",
+    "seat"
+   ]
+  },
+  {
+   "id": "talk_getting_around_b2c1",
+   "title": "Getting Around",
+   "level": "B2/C1",
+   "words": [
+    "bumper to bumper",
+    "road rage",
+    "standstill",
+    "strike up a conversation",
+    "back-seat driver",
+    "close shave",
+    "itchy feet",
+    "bottleneck"
    ]
   },
   {
@@ -12463,6 +12553,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_love_and_relationships_a2b1",
+   "title": "Love and Relationships",
+   "level": "A2/B1",
+   "words": [
+    "fall in love",
+    "date",
+    "nervous",
+    "bride",
+    "argue",
+    "miss",
+    "trust",
+    "ask out"
+   ]
+  },
+  {
+   "id": "talk_love_and_relationships_b2c1",
+   "title": "Love and Relationships",
+   "level": "B2/C1",
+   "words": [
+    "crush",
+    "red flag",
+    "tie the knot",
+    "elope",
+    "get on my nerves",
+    "grow apart",
+    "on the same wavelength",
+    "give and take"
+   ]
+  },
+  {
    "id": "talk_luck_and_superstitions_a2b1",
    "title": "Luck, Dreams and Superstitions",
    "level": "A2/B1",
@@ -12493,6 +12613,35 @@ window.WORDBANK={
     "meant to be",
     "lucky break",
     "keep an open mind"
+   ]
+  },
+  {
+   "id": "talk_memory_and_the_past_a2b1",
+   "title": "Memory and the Past",
+   "level": "A2/B1",
+   "words": [
+    "remember",
+    "forget",
+    "remind",
+    "childhood",
+    "smell",
+    "museum",
+    "history",
+    "long time ago"
+   ]
+  },
+  {
+   "id": "talk_memory_and_the_past_b2c1",
+   "title": "Memory and the Past",
+   "level": "B2/C1",
+   "words": [
+    "blur",
+    "ring a bell",
+    "jog your memory",
+    "bittersweet",
+    "beyond recognition",
+    "turning point",
+    "water under the bridge"
    ]
   },
   {
@@ -12589,6 +12738,36 @@ window.WORDBANK={
     "recharge your batteries",
     "cooped up",
     "do your bit"
+   ]
+  },
+  {
+   "id": "talk_news_and_gossip_a2b1",
+   "title": "News and Gossip",
+   "level": "A2/B1",
+   "words": [
+    "news",
+    "newspaper",
+    "find out",
+    "fake",
+    "believe",
+    "gossip",
+    "secret",
+    "famous"
+   ]
+  },
+  {
+   "id": "talk_news_and_gossip_b2c1",
+   "title": "News and Gossip",
+   "level": "B2/C1",
+   "words": [
+    "out of the loop",
+    "numb",
+    "perspective",
+    "clickbait",
+    "fall for",
+    "grapevine",
+    "spill the beans",
+    "in the public eye"
    ]
   },
   {
@@ -12700,6 +12879,125 @@ window.WORDBANK={
     "posthumously",
     "confessional",
     "legacy"
+   ]
+  },
+  {
+   "id": "talk_technology_in_daily_life_a2b1",
+   "title": "Technology in Daily Life",
+   "level": "A2/B1",
+   "words": [
+    "charge",
+    "battery",
+    "download",
+    "password",
+    "click",
+    "screen",
+    "turn off",
+    "on silent"
+   ]
+  },
+  {
+   "id": "talk_technology_in_daily_life_b2c1",
+   "title": "Technology in Daily Life",
+   "level": "B2/C1",
+   "words": [
+    "glitch",
+    "on the blink",
+    "tech-savvy",
+    "digital footprint",
+    "small print",
+    "undivided attention",
+    "off the grid",
+    "withdrawal symptoms"
+   ]
+  },
+  {
+   "id": "talk_the_world_of_tomorrow_a2b1",
+   "title": "The World of Tomorrow",
+   "level": "A2/B1",
+   "words": [
+    "future",
+    "hope",
+    "robot",
+    "planet",
+    "space",
+    "dangerous",
+    "tall",
+    "go wrong"
+   ]
+  },
+  {
+   "id": "talk_the_world_of_tomorrow_b2c1",
+   "title": "The World of Tomorrow",
+   "level": "B2/C1",
+   "words": [
+    "play it by ear",
+    "pipe dream",
+    "on the horizon",
+    "self-sufficient",
+    "substitute",
+    "pass the buck",
+    "time capsule",
+    "legacy"
+   ]
+  },
+  {
+   "id": "talk_things_we_own_a2b1",
+   "title": "Things We Own",
+   "level": "A2/B1",
+   "words": [
+    "own",
+    "second-hand",
+    "mend",
+    "tidy",
+    "brand new",
+    "condition",
+    "look for",
+    "give back"
+   ]
+  },
+  {
+   "id": "talk_things_we_own_b2c1",
+   "title": "Things We Own",
+   "level": "B2/C1",
+   "words": [
+    "heirloom",
+    "priceless",
+    "hoarder",
+    "come in handy",
+    "retrace your steps",
+    "beyond repair",
+    "irreplaceable",
+    "novelty"
+   ]
+  },
+  {
+   "id": "talk_time_and_daily_life_a2b1",
+   "title": "Time and Daily Life",
+   "level": "A2/B1",
+   "words": [
+    "hurry",
+    "on time",
+    "waste",
+    "spend",
+    "bored",
+    "run out of",
+    "rest",
+    "as soon as"
+   ]
+  },
+  {
+   "id": "talk_time_and_daily_life_b2c1",
+   "title": "Time and Daily Life",
+   "level": "B2/C1",
+   "words": [
+    "early bird",
+    "night owl",
+    "on autopilot",
+    "cut it fine",
+    "potter about",
+    "at a loose end",
+    "at the expense of"
    ]
   },
   {
@@ -53007,11 +53305,12 @@ window.WORDBANK={
   },
   "park": {
    "w": "park",
-   "pos": "noun",
+   "pos": "verb",
    "def": "a green place with trees and grass",
    "ex": "She goes to the park every Sunday.\" / \"The children play in the park.",
    "lessons": [
     "a1s_08_town",
+    "talk_getting_around_a2b1",
     "talk_nature_and_seasons_a2b1",
     "techniques_miss_brill_a2b1",
     "world_ssa_safari_a2",
@@ -53591,10 +53890,11 @@ window.WORDBANK={
    "w": "train",
    "pos": "a program",
    "def": "it takes you from town to town",
-   "ex": "The fast train was on time.",
+   "ex": "You can train a dog to sit.",
    "lessons": [
     "a1s_15_sister",
     "bc_ai_screening_c1",
+    "talk_animals_and_us_a2b1",
     "techniques_a_vendetta_a2b1",
     "techniques_araby_a2b1",
     "techniques_hills_like_white_elephants_a2b1",
@@ -54354,12 +54654,13 @@ window.WORDBANK={
   },
   "newspaper": {
    "w": "newspaper",
-   "pos": "n",
+   "pos": "noun",
    "def": "you read the news in it",
    "ex": "He reads the newspaper every morning.",
    "lessons": [
     "a1s_25_best",
     "pol_08_news_a2",
+    "talk_news_and_gossip_a2b1",
     "behind_the_screen_spotlight_a2b1"
    ]
   },
@@ -54719,11 +55020,12 @@ window.WORDBANK={
   },
   "hope": {
    "w": "hope",
-   "pos": "",
+   "pos": "verb",
    "def": "to want something good to happen",
-   "ex": "",
+   "ex": "I hope to see you again.",
    "lessons": [
-    "a1s_29_wish"
+    "a1s_29_wish",
+    "talk_the_world_of_tomorrow_a2b1"
    ]
   },
   "would like to": {
@@ -54792,6 +55094,7 @@ window.WORDBANK={
     "pol_06_nordics",
     "pol_06_nordics_a2",
     "talk_family_and_friends_a2b1",
+    "talk_love_and_relationships_a2b1",
     "talk_science_and_inventions_a2b1",
     "techniques_jekyll_and_hyde_1_a2b1",
     "tib_johari_a2b1",
@@ -55171,6 +55474,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_35_because",
     "psy_02_invisible_gorilla_a2b1",
+    "talk_love_and_relationships_a2b1",
     "talk_travel_and_places_a2b1",
     "techniques_araby",
     "techniques_romeo_and_juliet_a2b1",
@@ -55353,12 +55657,13 @@ window.WORDBANK={
   },
   "afraid": {
    "w": "afraid",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "when you feel fear",
    "ex": "He was very afraid. His hands shook and he could not sleep at night.",
    "lessons": [
     "a1s_37_noise",
     "discuss_a2_will_to_believe",
+    "talk_animals_and_us_a2b1",
     "techniques_appointment_in_samarra_a2b1",
     "techniques_eveline_a2b1",
     "techniques_jekyll_and_hyde_1_a2b1",
@@ -55501,11 +55806,12 @@ window.WORDBANK={
   },
   "rest": {
    "w": "rest",
-   "pos": "verb",
+   "pos": "noun",
    "def": "to stop and relax",
-   "ex": "",
+   "ex": "You need a rest.",
    "lessons": [
     "a1s_39_sick",
+    "talk_time_and_daily_life_a2b1",
     "techniques_the_yellow_wallpaper_a2b1",
     "rp_03_at_the_doctors_a2b1",
     "qf_falsefriend_french_rester",
@@ -55585,6 +55891,7 @@ window.WORDBANK={
     "a1s_40_inspection",
     "interview_ready_4_mock_a2b1",
     "talk_feelings_and_personality_a2b1",
+    "talk_love_and_relationships_a2b1",
     "techniques_hands_a2b1",
     "techniques_the_open_window_a2b1",
     "rp_30_first_day_at_work_a2b1",
@@ -56211,6 +56518,7 @@ window.WORDBANK={
     "talk_growing_up_a2b1",
     "talk_learning_for_life_a2b1",
     "talk_luck_and_superstitions_a2b1",
+    "talk_memory_and_the_past_a2b1",
     "techniques_eveline_a2b1",
     "qf_vocab_remember_remind_ext",
     "qf_collocation_remember_remind"
@@ -57305,6 +57613,7 @@ window.WORDBANK={
     "bc_connecting_the_dots_b2",
     "duolingo_det_practice_7",
     "odyssey_harold_ii",
+    "talk_memory_and_the_past_b2c1",
     "st_pro_05_the_reframe",
     "prof_c1_11_corporate_storytelling"
    ]
@@ -57549,6 +57858,7 @@ window.WORDBANK={
     "short_history_the_wild_west",
     "short_history_the_world_cup",
     "talk_sylvia_plath",
+    "talk_the_world_of_tomorrow_b2c1",
     "c2_pro_30_legacy_leadership",
     "concorso_british_empire_ab24",
     "rs_y9_sum1_17_01",
@@ -57674,6 +57984,7 @@ window.WORDBANK={
    "ex": "I bought a second-hand bike for fifty euros.",
    "lessons": [
     "b1_26_ielts_speaking_practice",
+    "talk_things_we_own_a2b1",
     "wk_32_the_repair_counter",
     "talk_fast_fashion_a2b1"
    ]
@@ -58222,11 +58533,12 @@ window.WORDBANK={
   },
   "pass the buck": {
    "w": "pass the buck",
-   "pos": "",
+   "pos": "idiom",
    "def": "The airline tried to pass the buck to its own chatbot.",
-   "ex": "",
+   "ex": "Stop passing the buck!",
    "lessons": [
-    "bc_ai_chatbot_c1"
+    "bc_ai_chatbot_c1",
+    "talk_the_world_of_tomorrow_b2c1"
    ]
   },
   "take reasonable care": {
@@ -58676,7 +58988,7 @@ window.WORDBANK={
   },
   "dangerous": {
    "w": "dangerous",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Able to hurt people or cause big problems.",
    "ex": "Don't swim here! The water is very deep and cold, and there are rocks. It's dangerous.",
    "lessons": [
@@ -58684,6 +58996,7 @@ window.WORDBANK={
     "short_history_the_gold_that_came_home_a2b1",
     "short_history_the_manhattan_project_a2b1",
     "short_history_the_match_girls_strike_a2b1",
+    "talk_the_world_of_tomorrow_a2b1",
     "techniques_jekyll_and_hyde_4_a2b1",
     "behind_the_screen_kill_bill_a2b1",
     "news_desk_who_said_that_a2b1",
@@ -59435,6 +59748,7 @@ window.WORDBANK={
    "ex": "The journey from London takes about an hour.",
    "lessons": [
     "bc_bicester_a2b1",
+    "talk_getting_around_a2b1",
     "talk_travel_and_places_a2b1",
     "behind_the_screen_interstellar_a2b1",
     "su_a2_81_travel_plans",
@@ -59477,6 +59791,7 @@ window.WORDBANK={
     "bc_bicester_a2b1",
     "bc_openai_agi_a2b1",
     "talk_money_and_spending_a2b1",
+    "talk_time_and_daily_life_a2b1",
     "techniques_idgah_a2b1",
     "rp_19_planning_a_holiday_a2b1",
     "talk_cash_or_card_a2b1"
@@ -60542,11 +60857,12 @@ window.WORDBANK={
   },
   "argue": {
    "w": "argue",
-   "pos": "v",
+   "pos": "verb",
    "def": "To speak angrily to someone because you do not agree.",
    "ex": "The families argued about the forest for years.",
    "lessons": [
     "bc_disneypixar_a2b1",
+    "talk_love_and_relationships_a2b1",
     "techniques_the_interlopers_a2b1",
     "behind_the_screen_ex_machina_a2b1",
     "ct_b1_31_diplomatic_disagreement",
@@ -62671,6 +62987,7 @@ window.WORDBANK={
    "lessons": [
     "bc_marvel_a2b1",
     "talk_food_and_eating_a2b1",
+    "talk_news_and_gossip_a2b1",
     "techniques_luck_a2b1",
     "world_ssa_music_a2",
     "short_history_vincent_van_gogh_a2b1",
@@ -62773,11 +63090,12 @@ window.WORDBANK={
   },
   "future": {
    "w": "future",
-   "pos": "n",
+   "pos": "noun",
    "def": "The time that has not happened yet — tomorrow, next year, in 50 years.",
    "ex": "She thought about her future.\" / \"In the future, I want to travel.",
    "lessons": [
     "bc_may_might_could_a2",
+    "talk_the_world_of_tomorrow_a2b1",
     "techniques_the_story_of_an_hour_a2b1",
     "world_mena_oil_a2",
     "a1p_14_making_plans"
@@ -62791,6 +63109,7 @@ window.WORDBANK={
    "lessons": [
     "bc_may_might_could_a2",
     "talk_science_and_inventions_a2b1",
+    "talk_the_world_of_tomorrow_a2b1",
     "world_ea_technology_a2",
     "behind_the_screen_blade_runner_a2b1",
     "su_a2_48_solving_problems",
@@ -63886,6 +64205,7 @@ window.WORDBANK={
     "bc_zhuangzi_c1",
     "persepolis_child",
     "short_history_the_renaissance",
+    "talk_news_and_gossip_b2c1",
     "thinker_b2_06_plato",
     "thinker_b2_11_marcus",
     "thinker_b2_38_weil",
@@ -63990,11 +64310,12 @@ window.WORDBANK={
   },
   "own": {
    "w": "own",
-   "pos": "v",
+   "pos": "verb",
    "def": "To have something as your property. The person is the owner; the noun is ownership.",
    "ex": "Who owns the company after the founder dies?",
    "lessons": [
     "bc_patagonia_a2b1",
+    "talk_things_we_own_a2b1",
     "the-power-of-accents",
     "talk_renting_or_buying_a2b1"
    ]
@@ -64922,6 +65243,7 @@ window.WORDBANK={
    "ex": "Something very strange started to happen.",
    "lessons": [
     "bc_stanislaw_lem_b1b2",
+    "talk_crime_and_mysteries_a2b1",
     "talk_food_and_eating_a2b1",
     "behind_the_screen_2001_a_space_odyssey_a2b1",
     "b1_58_back_home_reunions",
@@ -65298,7 +65620,7 @@ window.WORDBANK={
   },
   "fine": {
    "w": "fine",
-   "pos": "n",
+   "pos": "noun",
    "def": "Money you must pay as a punishment.",
    "ex": "There is a small fine if you do not vote.",
    "lessons": [
@@ -65307,6 +65629,7 @@ window.WORDBANK={
     "pol_05_compulsory",
     "pol_05_compulsory_a2",
     "short_history_the_match_girls_strike_a2b1",
+    "talk_crime_and_mysteries_a2b1",
     "rp_20_at_the_library"
    ]
   },
@@ -65766,12 +66089,13 @@ window.WORDBANK={
   },
   "waste": {
    "w": "waste",
-   "pos": "n",
+   "pos": "verb",
    "def": "Things that you throw away because you do not need them.",
    "ex": "We make too much food waste at home.",
    "lessons": [
     "bc_zara_a2b1",
     "physics_a2b1_05_electricity",
+    "talk_time_and_daily_life_a2b1",
     "techniques_the_last_class_a2b1",
     "tib_eisenhower_a2b1",
     "b1_13_the_green_workplace",
@@ -66847,6 +67171,7 @@ window.WORDBANK={
     "behind_the_screen_dune",
     "magic_lesson_a2b1",
     "short_history_the_manhattan_project_a2b1",
+    "talk_news_and_gossip_a2b1",
     "techniques_a_white_heron_a2b1",
     "techniques_desirees_baby_a2b1",
     "techniques_god_sees_the_truth_a2b1",
@@ -67083,7 +67408,8 @@ window.WORDBANK={
    "ex": "After the accident she felt strangely numb — no fear, no sadness, just a flat grey silence where her feelings should have been.",
    "lessons": [
     "behind_the_screen_fight_club",
-    "brave_new_world_bookclub"
+    "brave_new_world_bookclub",
+    "talk_news_and_gossip_b2c1"
    ]
   },
   "charismatic": {
@@ -70408,11 +70734,12 @@ window.WORDBANK={
   },
   "novelty": {
    "w": "novelty",
-   "pos": "",
+   "pos": "noun",
    "def": "the quality of being new or unfamiliar — the brain pays close attention to it",
-   "ex": "",
+   "ex": "The novelty of the game soon wore off.",
    "lessons": [
     "c1_why_time_speeds_up",
+    "talk_things_we_own_b2c1",
     "wp_46_the_will_to_believe",
     "cpe_read_c1_11_time_perception"
    ]
@@ -70897,11 +71224,12 @@ window.WORDBANK={
   },
   "time capsule": {
    "w": "time capsule",
-   "pos": "n",
+   "pos": "noun",
    "def": "to bury a time capsule. Some schools make one every ten years.",
-   "ex": "",
+   "ex": "We found a time capsule under the floor.",
    "lessons": [
-    "discuss_b2c1_golden_record"
+    "discuss_b2c1_golden_record",
+    "talk_the_world_of_tomorrow_b2c1"
    ]
   },
   "represent": {
@@ -71987,6 +72315,7 @@ window.WORDBANK={
    "lessons": [
     "discuss_c1_when_the_story_stops_holding",
     "htp_b2_01_the_hiring_panel",
+    "talk_love_and_relationships_b2c1",
     "c1_pro_17_recruitment",
     "when_yes_doesnt_mean_yes_c1",
     "bc_legal_unwelcome_advice_c1"
@@ -72218,11 +72547,12 @@ window.WORDBANK={
   },
   "fake": {
    "w": "fake",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "not real, but made to look real",
    "ex": "Some of the words in Read and Select are fake.",
    "lessons": [
     "duolingo_det_practice",
+    "talk_news_and_gossip_a2b1",
     "words_of_the_year_2026_a2b1",
     "world_na_friendly_a2",
     "behind_the_screen_the_matrix_a2b1",
@@ -73982,7 +74312,8 @@ window.WORDBANK={
    "lessons": [
     "htp_c1_02_cold_case",
     "nq_05_why_c1",
-    "reading_c1_the_writers_magic_tricks"
+    "reading_c1_the_writers_magic_tricks",
+    "talk_crime_and_mysteries_b2c1"
    ]
   },
   "witness": {
@@ -75346,11 +75677,12 @@ window.WORDBANK={
   },
   "solve": {
    "w": "solve",
-   "pos": "v",
+   "pos": "verb",
    "def": "to find the answer to a problem",
    "ex": "I solved the problem in fifteen minutes.",
    "lessons": [
     "interview_ready_2_star_a2b1",
+    "talk_crime_and_mysteries_a2b1",
     "short_history_cuban_missile_crisis_a2b1",
     "parts_of_speech_complete_interactive"
    ]
@@ -77057,6 +77389,7 @@ window.WORDBANK={
    "ex": "The build system is the main bottleneck.",
    "lessons": [
     "nq_03_what_first_c1",
+    "talk_getting_around_b2c1",
     "bc_software_technical_debt_c1",
     "scenario-lessons",
     "lesson-21-speed-memorization",
@@ -77333,11 +77666,12 @@ window.WORDBANK={
   },
   "grey area": {
    "w": "grey area",
-   "pos": "",
+   "pos": "noun",
    "def": "The law on sharing health data in advertising is still a grey area.",
-   "ex": "",
+   "ex": "Tax rules are full of grey areas.",
    "lessons": [
     "nq_06_is_it_right_c1",
+    "talk_crime_and_mysteries_b2c1",
     "bc_business_rules_innovation_c1"
    ]
   },
@@ -80889,11 +81223,12 @@ window.WORDBANK={
   },
   "crush": {
    "w": "crush",
-   "pos": "v",
+   "pos": "noun",
    "def": "to defeat completely.",
-   "ex": "",
+   "ex": "It was only a teenage crush.",
    "lessons": [
     "odyssey_henry_iv",
+    "talk_love_and_relationships_b2c1",
     "techniques_araby_a2b1",
     "grammar_b2_09_negative_adverbials_inversion"
    ]
@@ -82451,6 +82786,7 @@ window.WORDBANK={
    "lessons": [
     "odyssey_richard_iii",
     "poem_charge_of_the_light_brigade",
+    "talk_technology_in_daily_life_a2b1",
     "toeic_09_reading_multiple",
     "su_a2_33_mistakes_and_misadventures",
     "sb_03_handling_a_complaint_a2b1",
@@ -83753,11 +84089,12 @@ window.WORDBANK={
   },
   "battery": {
    "w": "battery",
-   "pos": "n",
+   "pos": "noun",
    "def": "a small thing that stores electricity",
    "ex": "The torch needs a new battery.",
    "lessons": [
     "physics_a2b1_05_electricity",
+    "talk_technology_in_daily_life_a2b1",
     "su_a2_72_mobile_phones",
     "b1_10_comparing_situations"
    ]
@@ -84467,12 +84804,13 @@ window.WORDBANK={
   },
   "seat": {
    "w": "seat",
-   "pos": "n",
+   "pos": "noun",
    "def": "a place in parliament won by a party",
    "ex": "The party gained ten seats at the last election.",
    "lessons": [
     "pol_03_parties",
     "pol_03_parties_a2",
+    "talk_getting_around_a2b1",
     "rp_23_buying_tickets_for_a_show_a2b1"
    ]
   },
@@ -87230,6 +87568,7 @@ window.WORDBANK={
    "ex": "Many Christians believe Jesus was a substitute who took the punishment people deserved.",
    "lessons": [
     "rs_y10_aut2_20_05",
+    "talk_the_world_of_tomorrow_b2c1",
     "tib_fiveforces_b2",
     "sp_prep_b1_29",
     "lesson-02-vivid-imagery",
@@ -89640,6 +89979,7 @@ window.WORDBANK={
    "ex": "Poverty and addiction can both be roots of crime.",
    "lessons": [
     "rs_y11_spr2_28_04",
+    "talk_crime_and_mysteries_a2b1",
     "world_sa_marriage_a2",
     "behind_the_screen_the_imitation_game_a2b1",
     "short_history_agatha_christie_a2b1",
@@ -90315,11 +90655,12 @@ window.WORDBANK={
   },
   "prison": {
    "w": "prison",
-   "pos": "n",
+   "pos": "noun",
    "def": "a building where criminals must stay as a punishment. \"He went to prison for many years.\"",
    "ex": "The man went to prison for ten years.\" / \"Life in prison is hard.",
    "lessons": [
     "short_history_al_capone_a2b1",
+    "talk_crime_and_mysteries_a2b1",
     "techniques_the_bet_a2b1",
     "techniques_the_cabuliwallah_a2b1",
     "techniques_the_three_strangers_a2b1",
@@ -96356,6 +96697,7 @@ window.WORDBANK={
    "ex": "Have you ever seen a wild bear?",
    "lessons": [
     "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_animals_and_us_a2b1",
     "talk_nature_and_seasons_a2b1",
     "talk_zoos_a2b1"
    ]
@@ -98538,6 +98880,136 @@ window.WORDBANK={
     "strange_norrell_bookclub"
    ]
   },
+  "pet": {
+   "w": "pet",
+   "pos": "noun",
+   "def": "an animal that lives with people at home",
+   "ex": "My pet is a white rabbit.",
+   "lessons": [
+    "talk_animals_and_us_a2b1",
+    "talk_nature_and_seasons_a2b1",
+    "talk_pets_a2b1"
+   ]
+  },
+  "feed": {
+   "w": "feed",
+   "pos": "verb",
+   "def": "to give food to a person or an animal",
+   "ex": "I feed the birds in winter.",
+   "lessons": [
+    "talk_animals_and_us_a2b1",
+    "rp_25_at_the_vet_a2b1"
+   ]
+  },
+  "bite": {
+   "w": "bite",
+   "pos": "verb",
+   "def": "to cut or hurt with teeth",
+   "ex": "Does your dog bite?",
+   "lessons": [
+    "talk_animals_and_us_a2b1",
+    "techniques_a_chameleon_a2b1",
+    "behind_the_screen_dracula_a2b1"
+   ]
+  },
+  "farm": {
+   "w": "farm",
+   "pos": "noun",
+   "def": "a place where people grow food and keep animals",
+   "ex": "They have fifty cows on the farm.",
+   "lessons": [
+    "talk_animals_and_us_a2b1",
+    "talk_eating_less_meat_a2b1"
+   ]
+  },
+  "cruel": {
+   "w": "cruel",
+   "pos": "adjective",
+   "def": "very unkind and happy to hurt others",
+   "ex": "He was cruel to his horse.",
+   "lessons": [
+    "talk_animals_and_us_a2b1",
+    "behind_the_screen_whiplash_a2b1",
+    "short_history_boudica_a2b1",
+    "short_history_emperor_nero_a2b1",
+    "short_history_vlad_the_impaler_a2b1"
+   ]
+  },
+  "creature of habit": {
+   "w": "creature of habit",
+   "pos": "noun",
+   "def": "someone who does the same things every day",
+   "ex": "I am a creature of habit: tea at four.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
+  "rule the roost": {
+   "w": "rule the roost",
+   "pos": "idiom",
+   "def": "to be the one in charge at home",
+   "ex": "Grandma rules the roost.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
+  "give me the creeps": {
+   "w": "give me the creeps",
+   "pos": "idiom",
+   "def": "to make me feel fear or disgust",
+   "ex": "That old doll gives me the creeps.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
+  "irrational": {
+   "w": "irrational",
+   "pos": "adjective",
+   "def": "not based on good reasons",
+   "ex": "My fear of birds is irrational.",
+   "lessons": [
+    "talk_animals_and_us_b2c1",
+    "chatterbox_2_show_me_your_weird"
+   ]
+  },
+  "fend for yourself": {
+   "w": "fend for yourself",
+   "pos": "phrase",
+   "def": "to live without help from anyone",
+   "ex": "At sixteen he had to fend for himself.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
+  "extinction": {
+   "w": "extinction",
+   "pos": "noun",
+   "def": "when the last animal of one kind has died",
+   "ex": "The rhino is close to extinction.",
+   "lessons": [
+    "talk_animals_and_us_b2c1",
+    "talk_zoos_b2c1",
+    "cpe_read_c1_09_language_death"
+   ]
+  },
+  "double standards": {
+   "w": "double standards",
+   "pos": "noun",
+   "def": "different rules for two things that should have the same rule",
+   "ex": "She accused him of double standards.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
+  "free-range": {
+   "w": "free-range",
+   "pos": "adjective",
+   "def": "from animals that can walk around outside",
+   "ex": "Free-range eggs cost more.",
+   "lessons": [
+    "talk_animals_and_us_b2c1"
+   ]
+  },
   "museum": {
    "w": "museum",
    "pos": "noun",
@@ -98545,6 +99017,7 @@ window.WORDBANK={
    "ex": "We went to the museum on Sunday.",
    "lessons": [
     "talk_art_and_creativity_a2b1",
+    "talk_memory_and_the_past_a2b1",
     "gr_warmup_a2_hot_takes_holidays",
     "short_history_the_rosetta_stone_a2b1"
    ]
@@ -98709,6 +99182,7 @@ window.WORDBANK={
    "ex": "This song reminds me of my school.",
    "lessons": [
     "talk_books_films_music_a2b1",
+    "talk_memory_and_the_past_a2b1",
     "b1_51_music_and_identity",
     "qf_vocab_remember_remind_ext",
     "sp_a2_02_describing_photos",
@@ -99059,6 +99533,97 @@ window.WORDBANK={
    "ex": "I felt overdressed at the picnic.",
    "lessons": [
     "talk_clothes_and_style_b2c1"
+   ]
+  },
+  "thief": {
+   "w": "thief",
+   "pos": "noun",
+   "def": "a person who takes things that are not theirs",
+   "ex": "The thief took my phone.",
+   "lessons": [
+    "talk_crime_and_mysteries_a2b1",
+    "techniques_in_a_grove_a2b1",
+    "fantasy_history_c1_part2",
+    "lesson_19_passive_advanced",
+    "grammar_a2_12_passive_intro"
+   ]
+  },
+  "steal": {
+   "w": "steal",
+   "pos": "verb",
+   "def": "to take something that is not yours",
+   "ex": "Did he steal the car?",
+   "lessons": [
+    "talk_crime_and_mysteries_a2b1",
+    "techniques_kong_yiji_a2b1",
+    "anansi_and_the_moss_covered_rock",
+    "lesson_29_modal_perfects",
+    "qf_collocation_rob_steal",
+    "talk_cash_or_card_a2b1"
+   ]
+  },
+  "police": {
+   "w": "police",
+   "pos": "noun",
+   "def": "the people whose job is to stop crime",
+   "ex": "The police came in five minutes.",
+   "lessons": [
+    "talk_crime_and_mysteries_a2b1"
+   ]
+  },
+  "whodunnit": {
+   "w": "whodunnit",
+   "pos": "noun",
+   "def": "a story in which you guess who did the crime",
+   "ex": "The play is a classic whodunnit.",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1"
+   ]
+  },
+  "plot twist": {
+   "w": "plot twist",
+   "pos": "noun",
+   "def": "a sudden surprise that changes a story",
+   "ex": "Nobody saw the plot twist coming.",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1",
+    "su_a2_86_interesting_narratives"
+   ]
+  },
+  "con artist": {
+   "w": "con artist",
+   "pos": "noun",
+   "def": "a person who tricks people to get their money",
+   "ex": "The con artist sold a bridge he did not own.",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1"
+   ]
+  },
+  "rip off": {
+   "w": "rip off",
+   "pos": "phrasal verb",
+   "def": "to cheat someone by charging too much",
+   "ex": "That shop rips off tourists.",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1"
+   ]
+  },
+  "get off lightly": {
+   "w": "get off lightly",
+   "pos": "phrase",
+   "def": "to receive only a small punishment",
+   "ex": "The driver got off lightly.",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1"
+   ]
+  },
+  "shed light on": {
+   "w": "shed light on",
+   "pos": "idiom",
+   "def": "to help people understand something",
+   "ex": "Can you shed light on what happened?",
+   "lessons": [
+    "talk_crime_and_mysteries_b2c1"
    ]
   },
   "get together": {
@@ -99932,6 +100497,129 @@ window.WORDBANK={
     "talk_free_time_b2c1"
    ]
   },
+  "traffic": {
+   "w": "traffic",
+   "pos": "noun",
+   "def": "all the cars, buses and bikes on the road",
+   "ex": "Traffic in big cities causes delays.",
+   "lessons": [
+    "talk_getting_around_a2b1",
+    "world_la_time",
+    "world_la_time_a2",
+    "world_mena_desert_a2",
+    "world_sa_cities_a2",
+    "world_ssa_cities_a2",
+    "sf_a1_04_a_working_day",
+    "talk_city_or_countryside_a2b1",
+    "qf_collocation_heavy_strong_rain",
+    "talk_driverless_cars_a2b1",
+    "talk_free_public_transport_a2b1"
+   ]
+  },
+  "rush hour": {
+   "w": "rush hour",
+   "pos": "noun",
+   "def": "the busy time when people travel to or from work",
+   "ex": "The buses are full in the rush hour.",
+   "lessons": [
+    "talk_getting_around_a2b1"
+   ]
+  },
+  "on foot": {
+   "w": "on foot",
+   "pos": "phrase",
+   "def": "walking",
+   "ex": "We went there on foot.",
+   "lessons": [
+    "talk_getting_around_a2b1",
+    "rp_06_asking_for_directions_a2b1"
+   ]
+  },
+  "get off": {
+   "w": "get off",
+   "pos": "phrasal verb",
+   "def": "to leave a bus or a train",
+   "ex": "Get off at the museum.",
+   "lessons": [
+    "talk_getting_around_a2b1",
+    "su_a2_03_getting_around_town",
+    "su_a2_85_getting_around_city"
+   ]
+  },
+  "lane": {
+   "w": "lane",
+   "pos": "noun",
+   "def": "one part of a wide road",
+   "ex": "Stay in this lane.",
+   "lessons": [
+    "talk_getting_around_a2b1",
+    "techniques_the_garden_party",
+    "techniques_the_garden_party_a2b1"
+   ]
+  },
+  "bumper to bumper": {
+   "w": "bumper to bumper",
+   "pos": "phrase",
+   "def": "with cars so close that they almost touch",
+   "ex": "Traffic was bumper to bumper.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "road rage": {
+   "w": "road rage",
+   "pos": "noun",
+   "def": "violent anger between drivers",
+   "ex": "The fight was a case of road rage.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "standstill": {
+   "w": "standstill",
+   "pos": "noun",
+   "def": "a state when nothing moves",
+   "ex": "The motorway came to a standstill.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "strike up a conversation": {
+   "w": "strike up a conversation",
+   "pos": "phrase",
+   "def": "to start talking to someone you do not know",
+   "ex": "He strikes up a conversation with everyone.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "back-seat driver": {
+   "w": "back-seat driver",
+   "pos": "noun",
+   "def": "a passenger who keeps telling the driver what to do",
+   "ex": "Stop being a back-seat driver!",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "close shave": {
+   "w": "close shave",
+   "pos": "noun",
+   "def": "a moment when you nearly had an accident",
+   "ex": "We had a close shave on the ice.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
+  "itchy feet": {
+   "w": "itchy feet",
+   "pos": "idiom",
+   "def": "a strong wish to travel",
+   "ex": "Spring gives me itchy feet.",
+   "lessons": [
+    "talk_getting_around_b2c1"
+   ]
+  },
   "childhood": {
    "w": "childhood",
    "pos": "noun",
@@ -99939,6 +100627,7 @@ window.WORDBANK={
    "ex": "I had a happy childhood by the sea.",
    "lessons": [
     "talk_growing_up_a2b1",
+    "talk_memory_and_the_past_a2b1",
     "gr_warmup_a2_hot_takes_friends",
     "su_a2_21_being_nostalgic",
     "su_a2_55_memorable_events",
@@ -100677,6 +101366,7 @@ window.WORDBANK={
    "ex": "Fractions never clicked for me at school.",
    "lessons": [
     "talk_learning_for_life_b2c1",
+    "talk_technology_in_daily_life_a2b1",
     "bc_explain_intuitively_c1"
    ]
   },
@@ -100827,6 +101517,103 @@ window.WORDBANK={
     "talk_looking_back_on_the_year_b2c1"
    ]
   },
+  "fall in love": {
+   "w": "fall in love",
+   "pos": "phrase",
+   "def": "to begin to have very strong, warm feelings for someone",
+   "ex": "He fell in love with his neighbour.",
+   "lessons": [
+    "talk_love_and_relationships_a2b1",
+    "behind_the_screen_her_a2b1"
+   ]
+  },
+  "date": {
+   "w": "date",
+   "pos": "noun",
+   "def": "a time when two people go out together because they like each other",
+   "ex": "The host offers a date and coffee.",
+   "lessons": [
+    "talk_love_and_relationships_a2b1",
+    "world_mena_hospitality_a2",
+    "sf_a1_14_the_phone_call",
+    "talk_online_dating_a2b1"
+   ]
+  },
+  "bride": {
+   "w": "bride",
+   "pos": "noun",
+   "def": "a woman on the day she gets married",
+   "ex": "Everyone looked at the bride.",
+   "lessons": [
+    "talk_love_and_relationships_a2b1",
+    "rs_y8_spr1_09_03"
+   ]
+  },
+  "ask out": {
+   "w": "ask out",
+   "pos": "phrasal verb",
+   "def": "to invite someone on a date",
+   "ex": "She asked him out.",
+   "lessons": [
+    "talk_love_and_relationships_a2b1"
+   ]
+  },
+  "tie the knot": {
+   "w": "tie the knot",
+   "pos": "idiom",
+   "def": "to get married",
+   "ex": "When are you two tying the knot?",
+   "lessons": [
+    "talk_love_and_relationships_b2c1",
+    "talk_marriage_b2c1"
+   ]
+  },
+  "elope": {
+   "w": "elope",
+   "pos": "verb",
+   "def": "to run away and marry in secret",
+   "ex": "They eloped to Scotland.",
+   "lessons": [
+    "talk_love_and_relationships_b2c1"
+   ]
+  },
+  "get on my nerves": {
+   "w": "get on my nerves",
+   "pos": "idiom",
+   "def": "to annoy me",
+   "ex": "That song gets on my nerves.",
+   "lessons": [
+    "talk_love_and_relationships_b2c1"
+   ]
+  },
+  "grow apart": {
+   "w": "grow apart",
+   "pos": "phrasal verb",
+   "def": "to slowly become less close",
+   "ex": "The two friends grew apart.",
+   "lessons": [
+    "talk_love_and_relationships_b2c1",
+    "speaking_naturally_04_friendship_breakup"
+   ]
+  },
+  "on the same wavelength": {
+   "w": "on the same wavelength",
+   "pos": "idiom",
+   "def": "thinking and feeling in the same way",
+   "ex": "My boss and I are on the same wavelength.",
+   "lessons": [
+    "talk_love_and_relationships_b2c1"
+   ]
+  },
+  "give and take": {
+   "w": "give and take",
+   "pos": "noun",
+   "def": "when both people help and both accept a little less",
+   "ex": "Marriage needs give and take.",
+   "lessons": [
+    "talk_love_and_relationships_b2c1"
+   ]
+  },
   "lucky": {
    "w": "lucky",
    "pos": "adjective",
@@ -100966,26 +101753,117 @@ window.WORDBANK={
     "talk_science_and_inventions_b2c1"
    ]
   },
-  "go wrong": {
-   "w": "go wrong",
-   "pos": "phrase",
-   "def": "to not happen the way you wanted",
-   "ex": "The dinner went wrong.",
-   "lessons": [
-    "talk_mishaps_and_funny_stories_a2b1",
-    "ielts_speaking_part3"
-   ]
-  },
   "forget": {
    "w": "forget",
    "pos": "verb",
-   "def": "to not remember something",
+   "def": "to not keep something in your mind",
    "ex": "Don't forget your passport.",
    "lessons": [
+    "talk_memory_and_the_past_a2b1",
     "talk_mishaps_and_funny_stories_a2b1",
     "behind_the_screen_memento_a2b1",
     "rp_13_talking_about_the_weather_a2b1",
     "lesson_26_past_perfect"
+   ]
+  },
+  "smell": {
+   "w": "smell",
+   "pos": "noun",
+   "def": "what you notice with your nose",
+   "ex": "I love the smell of coffee.",
+   "lessons": [
+    "talk_memory_and_the_past_a2b1",
+    "techniques_the_furnished_room_a2b1",
+    "explore_a2_gardening"
+   ]
+  },
+  "history": {
+   "w": "history",
+   "pos": "noun",
+   "def": "the study of things that happened in the past",
+   "ex": "New Zealand has a long history.",
+   "lessons": [
+    "talk_memory_and_the_past_a2b1",
+    "world_oce_maori_a2",
+    "world_ssa_background_a2"
+   ]
+  },
+  "long time ago": {
+   "w": "long time ago",
+   "pos": "phrase",
+   "def": "many years before now",
+   "ex": "Kings lived here a long time ago.",
+   "lessons": [
+    "talk_memory_and_the_past_a2b1"
+   ]
+  },
+  "blur": {
+   "w": "blur",
+   "pos": "noun",
+   "def": "something you cannot see or remember clearly",
+   "ex": "The whole week is a blur.",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1",
+    "curious_conversations_11_time_perception",
+    "sp_b1_28_advantages_disadvantages",
+    "sp_b2_60b_the_keyword_method"
+   ]
+  },
+  "ring a bell": {
+   "w": "ring a bell",
+   "pos": "idiom",
+   "def": "to sound familiar",
+   "ex": "Does this address ring a bell?",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1"
+   ]
+  },
+  "jog your memory": {
+   "w": "jog your memory",
+   "pos": "phrase",
+   "def": "to help you remember",
+   "ex": "Maybe this map will jog your memory.",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1"
+   ]
+  },
+  "bittersweet": {
+   "w": "bittersweet",
+   "pos": "adjective",
+   "def": "happy and sad at the same time",
+   "ex": "Leaving was bittersweet.",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1",
+    "komorebi_07_the_tyranny_of_nostalgia"
+   ]
+  },
+  "beyond recognition": {
+   "w": "beyond recognition",
+   "pos": "phrase",
+   "def": "so much that you do not know it any more",
+   "ex": "The village has changed beyond recognition.",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1"
+   ]
+  },
+  "water under the bridge": {
+   "w": "water under the bridge",
+   "pos": "idiom",
+   "def": "something that is past and not important now",
+   "ex": "Forget it. It is water under the bridge.",
+   "lessons": [
+    "talk_memory_and_the_past_b2c1"
+   ]
+  },
+  "go wrong": {
+   "w": "go wrong",
+   "pos": "phrase",
+   "def": "to not happen the way you wanted",
+   "ex": "Something went wrong with the lift.",
+   "lessons": [
+    "talk_mishaps_and_funny_stories_a2b1",
+    "talk_the_world_of_tomorrow_a2b1",
+    "ielts_speaking_part3"
    ]
   },
   "embarrassing": {
@@ -101243,16 +102121,6 @@ window.WORDBANK={
     "grammar_a1_11_comparatives_superlatives"
    ]
   },
-  "pet": {
-   "w": "pet",
-   "pos": "noun",
-   "def": "an animal that lives with you in your home",
-   "ex": "Our cat is a lovely pet.",
-   "lessons": [
-    "talk_nature_and_seasons_a2b1",
-    "talk_pets_a2b1"
-   ]
-  },
   "recycle": {
    "w": "recycle",
    "pos": "verb",
@@ -101337,6 +102205,109 @@ window.WORDBANK={
    "ex": "Everyone can do their bit for the planet.",
    "lessons": [
     "talk_nature_and_seasons_b2c1"
+   ]
+  },
+  "news": {
+   "w": "news",
+   "pos": "noun",
+   "def": "information about things that have just happened",
+   "ex": "I have some good news!\" / \"She heard the news on the radio.",
+   "lessons": [
+    "talk_news_and_gossip_a2b1",
+    "techniques_the_story_of_an_hour_a2b1"
+   ]
+  },
+  "find out": {
+   "w": "find out",
+   "pos": "phrasal verb",
+   "def": "to learn something you did not know",
+   "ex": "How did you find out?",
+   "lessons": [
+    "talk_news_and_gossip_a2b1",
+    "behind_the_screen_spotlight_a2b1"
+   ]
+  },
+  "believe": {
+   "w": "believe",
+   "pos": "verb",
+   "def": "to think that something is true",
+   "ex": "The people did not believe him.\" / \"I believe you.",
+   "lessons": [
+    "talk_news_and_gossip_a2b1",
+    "talk_science_and_inventions_a2b1",
+    "techniques_a_piece_of_string_a2b1",
+    "techniques_the_fortune_teller_a2b1"
+   ]
+  },
+  "gossip": {
+   "w": "gossip",
+   "pos": "noun",
+   "def": "talk about other people's private lives",
+   "ex": "There is a lot of gossip in a small town.",
+   "lessons": [
+    "talk_news_and_gossip_a2b1",
+    "techniques_the_dolls_house",
+    "techniques_tobermory",
+    "ml_13_the_apology",
+    "lesson_20_reported_speech",
+    "su_a2_31_social_networking",
+    "grammar_b2_07_impersonal_reporting_passive"
+   ]
+  },
+  "out of the loop": {
+   "w": "out of the loop",
+   "pos": "idiom",
+   "def": "not knowing what other people know",
+   "ex": "Nobody told me. I am out of the loop.",
+   "lessons": [
+    "talk_news_and_gossip_b2c1"
+   ]
+  },
+  "clickbait": {
+   "w": "clickbait",
+   "pos": "noun",
+   "def": "an exciting headline made to get people to open a page",
+   "ex": "I never open clickbait.",
+   "lessons": [
+    "talk_news_and_gossip_b2c1",
+    "social_media_digital_ethics_interactive"
+   ]
+  },
+  "fall for": {
+   "w": "fall for",
+   "pos": "phrasal verb",
+   "def": "to believe a trick or a lie",
+   "ex": "I fell for his story.",
+   "lessons": [
+    "talk_news_and_gossip_b2c1"
+   ]
+  },
+  "grapevine": {
+   "w": "grapevine",
+   "pos": "noun",
+   "def": "the way news passes from person to person",
+   "ex": "I heard it on the grapevine.",
+   "lessons": [
+    "talk_news_and_gossip_b2c1",
+    "topic_strangers_b2"
+   ]
+  },
+  "spill the beans": {
+   "w": "spill the beans",
+   "pos": "idiom",
+   "def": "to tell a secret",
+   "ex": "Come on, spill the beans!",
+   "lessons": [
+    "talk_news_and_gossip_b2c1"
+   ]
+  },
+  "in the public eye": {
+   "w": "in the public eye",
+   "pos": "phrase",
+   "def": "well known and often seen in the media",
+   "ex": "Life in the public eye is hard.",
+   "lessons": [
+    "talk_news_and_gossip_b2c1"
    ]
   },
   "allowed": {
@@ -101465,17 +102436,6 @@ window.WORDBANK={
    "lessons": [
     "talk_rules_and_manners_b2c1",
     "gr_c1_the_difficult_conversation"
-   ]
-  },
-  "believe": {
-   "w": "believe",
-   "pos": "verb",
-   "def": "to think that something is true",
-   "ex": "The people did not believe him.\" / \"I believe you.",
-   "lessons": [
-    "talk_science_and_inventions_a2b1",
-    "techniques_a_piece_of_string_a2b1",
-    "techniques_the_fortune_teller_a2b1"
    ]
   },
   "take it for granted": {
@@ -101654,6 +102614,455 @@ window.WORDBANK={
    "ex": "Her confessional poems talk about her father, her marriage and her illness.",
    "lessons": [
     "talk_sylvia_plath"
+   ]
+  },
+  "download": {
+   "w": "download",
+   "pos": "verb",
+   "def": "to get something from the internet onto your phone or computer",
+   "ex": "Download the map before you go.",
+   "lessons": [
+    "talk_technology_in_daily_life_a2b1",
+    "su_a2_35_online_learning"
+   ]
+  },
+  "password": {
+   "w": "password",
+   "pos": "noun",
+   "def": "a secret word that opens your phone, email or account",
+   "ex": "Never share your password.",
+   "lessons": [
+    "talk_technology_in_daily_life_a2b1",
+    "rp_30_first_day_at_work_a2b1",
+    "su_a2_57_investigating_a_problem",
+    "sf_a1_08_the_hotel"
+   ]
+  },
+  "screen": {
+   "w": "screen",
+   "pos": "noun",
+   "def": "the flat part of a phone or a TV that shows pictures",
+   "ex": "My screen is broken.",
+   "lessons": [
+    "talk_technology_in_daily_life_a2b1",
+    "ts_tu_youyou_b2",
+    "talk_books_and_screens_a2b1",
+    "talk_sleep_a2b1"
+   ]
+  },
+  "turn off": {
+   "w": "turn off",
+   "pos": "phrasal verb",
+   "def": "to stop a machine or a light",
+   "ex": "Turn off the computer.",
+   "lessons": [
+    "talk_technology_in_daily_life_a2b1"
+   ]
+  },
+  "on silent": {
+   "w": "on silent",
+   "pos": "phrase",
+   "def": "making no sound",
+   "ex": "Is your phone on silent?",
+   "lessons": [
+    "talk_technology_in_daily_life_a2b1"
+   ]
+  },
+  "glitch": {
+   "w": "glitch",
+   "pos": "noun",
+   "def": "a small problem that stops something working for a short time",
+   "ex": "It was only a glitch.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1",
+    "talk_driverless_cars_b2c1"
+   ]
+  },
+  "on the blink": {
+   "w": "on the blink",
+   "pos": "idiom",
+   "def": "not working properly",
+   "ex": "The heating is on the blink.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "tech-savvy": {
+   "w": "tech-savvy",
+   "pos": "adjective",
+   "def": "good at using computers and phones",
+   "ex": "You don't need to be tech-savvy to use it.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "digital footprint": {
+   "w": "digital footprint",
+   "pos": "noun",
+   "def": "the information about you that stays online",
+   "ex": "Think about your digital footprint before you post.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1",
+    "gr_warmup_b2_hot_takes_technology",
+    "social_media_digital_ethics_interactive"
+   ]
+  },
+  "small print": {
+   "w": "small print",
+   "pos": "noun",
+   "def": "the details in an agreement that people often miss",
+   "ex": "It was all in the small print.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "undivided attention": {
+   "w": "undivided attention",
+   "pos": "noun",
+   "def": "when you listen to one person and do nothing else",
+   "ex": "Children need our undivided attention.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "off the grid": {
+   "w": "off the grid",
+   "pos": "phrase",
+   "def": "not connected to electricity, phones or the internet",
+   "ex": "We spent a week off the grid.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "withdrawal symptoms": {
+   "w": "withdrawal symptoms",
+   "pos": "noun",
+   "def": "bad feelings when you stop something you are used to",
+   "ex": "Giving up sugar gave me withdrawal symptoms.",
+   "lessons": [
+    "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "planet": {
+   "w": "planet",
+   "pos": "noun",
+   "def": "a very big round thing in space, like the Earth",
+   "ex": "Mars is a small planet.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_a2b1",
+    "behind_the_screen_interstellar_a2b1",
+    "talk_space_travel_a2b1"
+   ]
+  },
+  "space": {
+   "w": "space",
+   "pos": "noun",
+   "def": "the place outside the Earth, where the stars are",
+   "ex": "Please give me some space.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_a2b1",
+    "world_eu_greetings_a2",
+    "behind_the_screen_titanic_a2b1"
+   ]
+  },
+  "tall": {
+   "w": "tall",
+   "pos": "adjective",
+   "def": "measuring a lot from the bottom to the top",
+   "ex": "It is a tall tower.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_a2b1",
+    "a1p_22_bigger_better",
+    "qf_collocation_high_tall"
+   ]
+  },
+  "play it by ear": {
+   "w": "play it by ear",
+   "pos": "idiom",
+   "def": "to decide as you go, without a plan",
+   "ex": "Let's play it by ear on Saturday.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_b2c1"
+   ]
+  },
+  "pipe dream": {
+   "w": "pipe dream",
+   "pos": "noun",
+   "def": "a hope that will almost certainly never happen",
+   "ex": "A life without work is a pipe dream.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_b2c1"
+   ]
+  },
+  "on the horizon": {
+   "w": "on the horizon",
+   "pos": "phrase",
+   "def": "likely to happen soon",
+   "ex": "A new job is on the horizon.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_b2c1"
+   ]
+  },
+  "self-sufficient": {
+   "w": "self-sufficient",
+   "pos": "adjective",
+   "def": "able to make everything you need without help",
+   "ex": "The family grows its own vegetables and is almost self-sufficient.",
+   "lessons": [
+    "talk_the_world_of_tomorrow_b2c1",
+    "thinker_b2_08_diogenes",
+    "techniques_the_machine_stops"
+   ]
+  },
+  "mend": {
+   "w": "mend",
+   "pos": "verb",
+   "def": "to make something broken work again",
+   "ex": "Can you mend this chair?",
+   "lessons": [
+    "talk_things_we_own_a2b1"
+   ]
+  },
+  "tidy": {
+   "w": "tidy",
+   "pos": "adjective",
+   "def": "with everything in the right place",
+   "ex": "Her desk is always tidy.",
+   "lessons": [
+    "talk_things_we_own_a2b1",
+    "world_eu_swiss_a2",
+    "rp_28_at_the_hairdressers_a2b1",
+    "grammar_a1_12_conjunctions_basic",
+    "talk_sharing_housework_a2b1"
+   ]
+  },
+  "brand new": {
+   "w": "brand new",
+   "pos": "adjective",
+   "def": "just made or just bought, and never used",
+   "ex": "He has a brand new phone.",
+   "lessons": [
+    "talk_things_we_own_a2b1"
+   ]
+  },
+  "condition": {
+   "w": "condition",
+   "pos": "noun",
+   "def": "how good or bad something is, for example clean, old or broken",
+   "ex": "The bike is in good condition.",
+   "lessons": [
+    "talk_things_we_own_a2b1",
+    "techniques_a_vendetta",
+    "techniques_the_bottle_imp",
+    "c2_pro_11_coaching_conversations",
+    "a1p_33_first_conditional",
+    "sp_prep_b1_38"
+   ]
+  },
+  "look for": {
+   "w": "look for",
+   "pos": "phrasal verb",
+   "def": "to try to find something",
+   "ex": "I am looking for my other shoe.",
+   "lessons": [
+    "talk_things_we_own_a2b1"
+   ]
+  },
+  "give back": {
+   "w": "give back",
+   "pos": "phrasal verb",
+   "def": "to return something to a person",
+   "ex": "Please give back my pen.",
+   "lessons": [
+    "talk_things_we_own_a2b1",
+    "talk_volunteering_b2c1"
+   ]
+  },
+  "heirloom": {
+   "w": "heirloom",
+   "pos": "noun",
+   "def": "a special object that a family passes down for many years",
+   "ex": "The clock is an heirloom from my great-grandmother.",
+   "lessons": [
+    "talk_things_we_own_b2c1",
+    "techniques_the_gift_of_the_magi"
+   ]
+  },
+  "priceless": {
+   "w": "priceless",
+   "pos": "adjective",
+   "def": "so special that no money could replace it",
+   "ex": "The photos are priceless.",
+   "lessons": [
+    "talk_things_we_own_b2c1",
+    "ielts-spelling-diagnostic",
+    "qf_collocation_rob_steal"
+   ]
+  },
+  "hoarder": {
+   "w": "hoarder",
+   "pos": "noun",
+   "def": "a person who keeps far too many things",
+   "ex": "I am a bit of a hoarder when it comes to books.",
+   "lessons": [
+    "talk_things_we_own_b2c1"
+   ]
+  },
+  "come in handy": {
+   "w": "come in handy",
+   "pos": "idiom",
+   "def": "to be useful at some time",
+   "ex": "A torch always comes in handy.",
+   "lessons": [
+    "talk_things_we_own_b2c1"
+   ]
+  },
+  "retrace your steps": {
+   "w": "retrace your steps",
+   "pos": "phrase",
+   "def": "to go back the way you came",
+   "ex": "Retrace your steps and you may find it.",
+   "lessons": [
+    "talk_things_we_own_b2c1"
+   ]
+  },
+  "beyond repair": {
+   "w": "beyond repair",
+   "pos": "phrase",
+   "def": "too badly broken to be mended",
+   "ex": "The roof was beyond repair.",
+   "lessons": [
+    "talk_things_we_own_b2c1"
+   ]
+  },
+  "irreplaceable": {
+   "w": "irreplaceable",
+   "pos": "adjective",
+   "def": "too special for another one to take its place",
+   "ex": "My grandmother's recipes are irreplaceable.",
+   "lessons": [
+    "talk_things_we_own_b2c1",
+    "essay_practice_discussion"
+   ]
+  },
+  "hurry": {
+   "w": "hurry",
+   "pos": "noun",
+   "def": "a situation when you need to do things fast",
+   "ex": "I am in a hurry this morning.",
+   "lessons": [
+    "talk_time_and_daily_life_a2b1",
+    "grammar_a2_05_conditional_basic_passive"
+   ]
+  },
+  "on time": {
+   "w": "on time",
+   "pos": "phrase",
+   "def": "not early and not late",
+   "ex": "Please be on time.",
+   "lessons": [
+    "talk_time_and_daily_life_a2b1",
+    "rp_10_at_the_train_station_a2b1"
+   ]
+  },
+  "bored": {
+   "w": "bored",
+   "pos": "adjective",
+   "def": "unhappy because nothing is interesting",
+   "ex": "The children were bored in the car.",
+   "lessons": [
+    "talk_time_and_daily_life_a2b1",
+    "su_a2_26_first_times",
+    "skills_b1_simple_small_talk_for_work",
+    "a1_making_suggestions_interactive",
+    "qf_falsefriend_italian_annoiare"
+   ]
+  },
+  "run out of": {
+   "w": "run out of",
+   "pos": "phrasal verb",
+   "def": "to have no more of something",
+   "ex": "We ran out of milk.",
+   "lessons": [
+    "talk_time_and_daily_life_a2b1",
+    "ct_b1_23_structuring_arguments"
+   ]
+  },
+  "as soon as": {
+   "w": "as soon as",
+   "pos": "phrase",
+   "def": "just after something happens",
+   "ex": "Call me as soon as you arrive.",
+   "lessons": [
+    "talk_time_and_daily_life_a2b1"
+   ]
+  },
+  "early bird": {
+   "w": "early bird",
+   "pos": "noun",
+   "def": "a person who likes to get up at the start of the morning",
+   "ex": "Early birds get the best seats.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1"
+   ]
+  },
+  "night owl": {
+   "w": "night owl",
+   "pos": "noun",
+   "def": "a person who likes to stay up late",
+   "ex": "Night owls hate breakfast meetings.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1",
+    "su_a2_44_working_smarter",
+    "sp_a2_03_simple_opinions",
+    "talk_sleep_b2c1"
+   ]
+  },
+  "on autopilot": {
+   "w": "on autopilot",
+   "pos": "phrase",
+   "def": "without thinking about what you are doing",
+   "ex": "I drove home on autopilot.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1",
+    "komorebi_01_the_myth_of_multitasking",
+    "acad_b2_08_lecture_skills"
+   ]
+  },
+  "cut it fine": {
+   "w": "cut it fine",
+   "pos": "idiom",
+   "def": "to leave yourself almost no time",
+   "ex": "We cut it fine, but we caught the plane.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1"
+   ]
+  },
+  "potter about": {
+   "w": "potter about",
+   "pos": "phrasal verb",
+   "def": "to do small, pleasant jobs without hurrying",
+   "ex": "Dad is pottering about in the shed.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1"
+   ]
+  },
+  "at a loose end": {
+   "w": "at a loose end",
+   "pos": "idiom",
+   "def": "with nothing to do",
+   "ex": "I was at a loose end, so I baked a cake.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1"
+   ]
+  },
+  "at the expense of": {
+   "w": "at the expense of",
+   "pos": "phrase",
+   "def": "in a way that harms something else",
+   "ex": "Speed came at the expense of quality.",
+   "lessons": [
+    "talk_time_and_daily_life_b2c1"
    ]
   },
   "sightseeing": {
@@ -101948,16 +103357,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_a_chameleon_a2b1",
     "beat_the_clock_writing_full"
-   ]
-  },
-  "bite": {
-   "w": "bite",
-   "pos": "v",
-   "def": "bite, bit, bitten: to cut something with your teeth. Noun: a bite — \"a dog bite\".",
-   "ex": "",
-   "lessons": [
-    "techniques_a_chameleon_a2b1",
-    "behind_the_screen_dracula_a2b1"
    ]
   },
   "stray": {
@@ -102322,19 +103721,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_a_vendetta",
     "techniques_the_brazilian_cat"
-   ]
-  },
-  "condition": {
-   "w": "condition",
-   "pos": "v",
-   "def": "to train a person or animal, through repetition and reward or deprivation, to react in a fixed, automatic way.",
-   "ex": "",
-   "lessons": [
-    "techniques_a_vendetta",
-    "techniques_the_bottle_imp",
-    "c2_pro_11_coaching_conversations",
-    "a1p_33_first_conditional",
-    "sp_prep_b1_38"
    ]
   },
   "dummy": {
@@ -103655,18 +105041,6 @@ window.WORDBANK={
     "short_history_the_samurai_a2b1"
    ]
   },
-  "thief": {
-   "w": "thief",
-   "pos": "n",
-   "def": ". Plural: thieves. Tajōmaru was a famous thief.",
-   "ex": "",
-   "lessons": [
-    "techniques_in_a_grove_a2b1",
-    "fantasy_history_c1_part2",
-    "lesson_19_passive_advanced",
-    "grammar_a2_12_passive_intro"
-   ]
-  },
   "trample": {
    "w": "trample",
    "pos": "v",
@@ -104221,19 +105595,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_kong_yiji_a2b1"
-   ]
-  },
-  "steal": {
-   "w": "steal",
-   "pos": "v",
-   "def": "to take something that is not yours. steal – stole – stolen",
-   "ex": "",
-   "lessons": [
-    "techniques_kong_yiji_a2b1",
-    "anansi_and_the_moss_covered_rock",
-    "lesson_29_modal_perfects",
-    "qf_collocation_rob_steal",
-    "talk_cash_or_card_a2b1"
    ]
   },
   "beans": {
@@ -105709,20 +107070,6 @@ window.WORDBANK={
     "techniques_the_dolls_house"
    ]
   },
-  "gossip": {
-   "w": "gossip",
-   "pos": "n, v",
-   "def": "\"The mothers traded gossip about the washerwoman and her daughters.\"",
-   "ex": "office gossip",
-   "lessons": [
-    "techniques_the_dolls_house",
-    "techniques_tobermory",
-    "ml_13_the_apology",
-    "lesson_20_reported_speech",
-    "su_a2_31_social_networking",
-    "grammar_b2_07_impersonal_reporting_passive"
-   ]
-  },
   "dare": {
    "w": "dare",
    "pos": "v",
@@ -106087,16 +107434,6 @@ window.WORDBANK={
     "skills_b1b2_being_a_landlord"
    ]
   },
-  "smell": {
-   "w": "smell",
-   "pos": "n",
-   "def": ", to smell (v) — \"The room smelled of flowers.\" A nice smell is also a scent or perfume.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_furnished_room_a2b1",
-    "explore_a2_gardening"
-   ]
-  },
   "drawer": {
    "w": "drawer",
    "pos": "n",
@@ -106115,16 +107452,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_garden_party"
-   ]
-  },
-  "lane": {
-   "w": "lane",
-   "pos": "n",
-   "def": "a narrow road or small street, usually in the country or between houses.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_garden_party",
-    "techniques_the_garden_party_a2b1"
    ]
   },
   "tactless": {
@@ -106167,15 +107494,6 @@ window.WORDBANK={
    "lessons": [
     "techniques_the_gift_of_the_magi",
     "techniques_the_verger"
-   ]
-  },
-  "heirloom": {
-   "w": "heirloom",
-   "pos": "n",
-   "def": "a valued object passed down through a family over generations.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_gift_of_the_magi"
    ]
   },
   "meagre": {
@@ -107777,15 +109095,6 @@ window.WORDBANK={
     "techniques_the_story_of_an_hour"
    ]
   },
-  "news": {
-   "w": "news",
-   "pos": "n",
-   "def": "New information about something that happened.",
-   "ex": "I have some good news!\" / \"She heard the news on the radio.",
-   "lessons": [
-    "techniques_the_story_of_an_hour_a2b1"
-   ]
-  },
   "gently": {
    "w": "gently",
    "pos": "adv",
@@ -109114,16 +110423,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_08_diogenes",
     "b2_106_status_games"
-   ]
-  },
-  "self-sufficient": {
-   "w": "self-sufficient",
-   "pos": "adj",
-   "def": "able to get everything you need without help from other people",
-   "ex": "The family grows its own vegetables and is almost self-sufficient.",
-   "lessons": [
-    "thinker_b2_08_diogenes",
-    "techniques_the_machine_stops"
    ]
   },
   "indulge": {
@@ -112203,15 +113502,6 @@ window.WORDBANK={
     "topic_strangers_b2"
    ]
   },
-  "grapevine": {
-   "w": "grapevine",
-   "pos": "",
-   "def": "to hear something through the grapevine = to hear news informally, from person to person.",
-   "ex": "",
-   "lessons": [
-    "topic_strangers_b2"
-   ]
-  },
   "rough estimate": {
    "w": "rough estimate",
    "pos": "n",
@@ -113068,17 +114358,6 @@ window.WORDBANK={
    "lessons": [
     "ts_tu_youyou_b2",
     "prof_c1_04_influencing_without_authority"
-   ]
-  },
-  "screen": {
-   "w": "screen",
-   "pos": "",
-   "def": "screen texts, candidates, samples. A screening programme. Sample number 191 is the number to remember.",
-   "ex": "",
-   "lessons": [
-    "ts_tu_youyou_b2",
-    "talk_books_and_screens_a2b1",
-    "talk_sleep_a2b1"
    ]
   },
   "hold forth": {
@@ -114081,16 +115360,6 @@ window.WORDBANK={
     "rp_17_haggling_at_a_market"
    ]
   },
-  "space": {
-   "w": "space",
-   "pos": "n",
-   "def": "the area around you",
-   "ex": "Please give me some space.",
-   "lessons": [
-    "world_eu_greetings_a2",
-    "behind_the_screen_titanic_a2b1"
-   ]
-  },
   "reserved": {
    "w": "reserved",
    "pos": "adj",
@@ -114254,18 +115523,6 @@ window.WORDBANK={
     "world_la_background_a2",
     "bc_andy_burnham_c1",
     "bc_black_holes_cosmology_c1"
-   ]
-  },
-  "tidy": {
-   "w": "tidy",
-   "pos": "adj",
-   "def": "clean and in good order",
-   "ex": "My room is always tidy.",
-   "lessons": [
-    "world_eu_swiss_a2",
-    "rp_28_at_the_hairdressers_a2b1",
-    "grammar_a1_12_conjunctions_basic",
-    "talk_sharing_housework_a2b1"
    ]
   },
   "descent": {
@@ -114643,24 +115900,6 @@ window.WORDBANK={
     "world_la_time"
    ]
   },
-  "traffic": {
-   "w": "traffic",
-   "pos": "n",
-   "def": "vehicles on the road.",
-   "ex": "Traffic in big cities causes delays.",
-   "lessons": [
-    "world_la_time",
-    "world_la_time_a2",
-    "world_mena_desert_a2",
-    "world_sa_cities_a2",
-    "world_ssa_cities_a2",
-    "sf_a1_04_a_working_day",
-    "talk_city_or_countryside_a2b1",
-    "qf_collocation_heavy_strong_rain",
-    "talk_driverless_cars_a2b1",
-    "talk_free_public_transport_a2b1"
-   ]
-  },
   "keep someone waiting": {
    "w": "keep someone waiting",
    "pos": "phr",
@@ -114805,17 +116044,6 @@ window.WORDBANK={
    "ex": "Cairo and Dubai both have a metro.",
    "lessons": [
     "world_mena_desert"
-   ]
-  },
-  "date": {
-   "w": "date",
-   "pos": "n",
-   "def": "a small, sweet brown fruit",
-   "ex": "The host offers a date and coffee.",
-   "lessons": [
-    "world_mena_hospitality_a2",
-    "sf_a1_14_the_phone_call",
-    "talk_online_dating_a2b1"
    ]
   },
   "shoes": {
@@ -115773,16 +117001,6 @@ window.WORDBANK={
    "ex": "The rugby players did a haka.",
    "lessons": [
     "world_oce_maori_a2"
-   ]
-  },
-  "history": {
-   "w": "history",
-   "pos": "n",
-   "def": "the story of the past",
-   "ex": "New Zealand has a long history.",
-   "lessons": [
-    "world_oce_maori_a2",
-    "world_ssa_background_a2"
    ]
   },
   "abbreviation": {
@@ -122461,15 +123679,6 @@ window.WORDBANK={
     "behind_the_screen_her_a2b1"
    ]
   },
-  "fall in love": {
-   "w": "fall in love",
-   "pos": "phr",
-   "def": "to start to love someone in a romantic way",
-   "ex": "They fell in love on a train in Italy.",
-   "lessons": [
-    "behind_the_screen_her_a2b1"
-   ]
-  },
   "chatbot": {
    "w": "chatbot",
    "pos": "n",
@@ -122495,16 +123704,6 @@ window.WORDBANK={
    "ex": "We were shocked by the high price of the tickets.",
    "lessons": [
     "behind_the_screen_her_a2b1"
-   ]
-  },
-  "planet": {
-   "w": "planet",
-   "pos": "n",
-   "def": "a very large round object that moves around a star",
-   "ex": "Mars is the planet next to the Earth.",
-   "lessons": [
-    "behind_the_screen_interstellar_a2b1",
-    "talk_space_travel_a2b1"
    ]
   },
   "spaceship": {
@@ -123623,16 +124822,6 @@ window.WORDBANK={
    "ex": "Three referees were arrested for match-fixing.",
    "lessons": [
     "gr_warmup_b2_hot_takes_sport"
-   ]
-  },
-  "digital footprint": {
-   "w": "digital footprint",
-   "pos": "n",
-   "def": "the trail of information you leave behind online",
-   "ex": "Think about your digital footprint before posting photos.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_technology",
-    "social_media_digital_ethics_interactive"
    ]
   },
   "echo chamber": {
@@ -125135,15 +126324,6 @@ window.WORDBANK={
     "rp_25_at_the_vet_a2b1"
    ]
   },
-  "feed": {
-   "w": "feed",
-   "pos": "v",
-   "def": "to give food to a person or animal",
-   "ex": "I feed my dog twice a day.",
-   "lessons": [
-    "rp_25_at_the_vet_a2b1"
-   ]
-  },
   "thrilled": {
    "w": "thrilled",
    "pos": "adj",
@@ -125534,17 +126714,6 @@ window.WORDBANK={
    "ex": "My desk is next to the window.",
    "lessons": [
     "rp_30_first_day_at_work_a2b1"
-   ]
-  },
-  "password": {
-   "w": "password",
-   "pos": "n",
-   "def": "a secret word you use to open a computer",
-   "ex": "I forgot my password on the first morning.",
-   "lessons": [
-    "rp_30_first_day_at_work_a2b1",
-    "su_a2_57_investigating_a_problem",
-    "sf_a1_08_the_hotel"
    ]
   },
   "handbook": {
@@ -126601,15 +127770,6 @@ window.WORDBANK={
     "sp_b1_23_three_part_structure",
     "b1_33_cause_and_effect",
     "acad_b1_27_cause_and_effect"
-   ]
-  },
-  "clickbait": {
-   "w": "clickbait",
-   "pos": "n",
-   "def": "headlines made to get clicks, often misleading",
-   "ex": "That headline is pure clickbait with no real story.",
-   "lessons": [
-    "social_media_digital_ethics_interactive"
    ]
   },
   "privacy": {
@@ -130228,15 +131388,6 @@ window.WORDBANK={
     "speaking_naturally_03_why_we_stay"
    ]
   },
-  "grow apart": {
-   "w": "grow apart",
-   "pos": "phr v",
-   "def": "to slowly become less close to someone over time",
-   "ex": "We grew apart after she moved to another country.",
-   "lessons": [
-    "speaking_naturally_04_friendship_breakup"
-   ]
-  },
   "draining": {
    "w": "draining",
    "pos": "adj",
@@ -131268,16 +132419,6 @@ window.WORDBANK={
     "ielts_speaking_part2"
    ]
   },
-  "get off": {
-   "w": "get off",
-   "pos": "phr v",
-   "def": "to leave a bus, train or plane",
-   "ex": "Get off the train at the second station.",
-   "lessons": [
-    "su_a2_03_getting_around_town",
-    "su_a2_85_getting_around_city"
-   ]
-  },
   "turn left": {
    "w": "turn left",
    "pos": "phr",
@@ -132119,18 +133260,6 @@ window.WORDBANK={
     "su_a2_25_important_events"
    ]
   },
-  "bored": {
-   "w": "bored",
-   "pos": "adj",
-   "def": "tired and unhappy because nothing interesting is happening",
-   "ex": "The kids were bored during the long car journey.",
-   "lessons": [
-    "su_a2_26_first_times",
-    "skills_b1_simple_small_talk_for_work",
-    "a1_making_suggestions_interactive",
-    "qf_falsefriend_italian_annoiare"
-   ]
-  },
   "secondary school": {
    "w": "secondary school",
    "pos": "n",
@@ -132335,15 +133464,6 @@ window.WORDBANK={
    "ex": "It is easier to explain the problem face to face.",
    "lessons": [
     "su_a2_34_getting_the_right_information"
-   ]
-  },
-  "download": {
-   "w": "download",
-   "pos": "v",
-   "def": "to copy a file from the internet to your device",
-   "ex": "You can download the book as a PDF.",
-   "lessons": [
-    "su_a2_35_online_learning"
    ]
   },
   "make notes": {
@@ -132602,17 +133722,6 @@ window.WORDBANK={
    "lessons": [
     "su_a2_44_working_smarter",
     "c1_pro_10_meeting_facilitation"
-   ]
-  },
-  "night owl": {
-   "w": "night owl",
-   "pos": "n",
-   "def": "a person who likes staying awake late at night",
-   "ex": "I'm a night owl, so I work best after dinner.",
-   "lessons": [
-    "su_a2_44_working_smarter",
-    "sp_a2_03_simple_opinions",
-    "talk_sleep_b2c1"
    ]
   },
   "presentation": {
@@ -133033,15 +134142,6 @@ window.WORDBANK={
     "behind_the_screen_spotlight_a2b1"
    ]
   },
-  "find out": {
-   "w": "find out",
-   "pos": "phr v",
-   "def": "to learn a fact or piece of information",
-   "ex": "I want to find out why the shop was closed today.",
-   "lessons": [
-    "behind_the_screen_spotlight_a2b1"
-   ]
-  },
   "fight for": {
    "w": "fight for",
    "pos": "phr v",
@@ -133267,18 +134367,6 @@ window.WORDBANK={
    "ex": "The drummer kept a strong beat through the whole song.",
    "lessons": [
     "behind_the_screen_whiplash_a2b1"
-   ]
-  },
-  "cruel": {
-   "w": "cruel",
-   "pos": "adj",
-   "def": "making people or animals suffer on purpose",
-   "ex": "It is cruel to leave a dog in a hot car.",
-   "lessons": [
-    "behind_the_screen_whiplash_a2b1",
-    "short_history_boudica_a2b1",
-    "short_history_emperor_nero_a2b1",
-    "short_history_vlad_the_impaler_a2b1"
    ]
   },
   "threaten": {
@@ -135664,15 +136752,6 @@ window.WORDBANK={
     "rs_y8_spr1_09_03"
    ]
   },
-  "bride": {
-   "w": "bride",
-   "pos": "n",
-   "def": "a woman who is getting married",
-   "ex": "The bride wore a beautiful red dress.",
-   "lessons": [
-    "rs_y8_spr1_09_03"
-   ]
-  },
   "feasting": {
    "w": "feasting",
    "pos": "n",
@@ -137033,15 +138112,6 @@ window.WORDBANK={
     "su_a2_86_interesting_narratives",
     "discuss_b2c1_dealing_with_uncertainty",
     "sp_a2_13_describing_experiences"
-   ]
-  },
-  "plot twist": {
-   "w": "plot twist",
-   "pos": "n",
-   "def": "a surprising change in what happens in a story",
-   "ex": "The plot twist at the end shocked everyone.",
-   "lessons": [
-    "su_a2_86_interesting_narratives"
    ]
   },
   "sore throat": {
@@ -138960,15 +140030,6 @@ window.WORDBANK={
     "curious_conversations_10_polite_lies"
    ]
   },
-  "irrational": {
-   "w": "irrational",
-   "pos": "adj",
-   "def": "not based on clear thinking or reason",
-   "ex": "I have an irrational fear of butterflies.",
-   "lessons": [
-    "chatterbox_2_show_me_your_weird"
-   ]
-  },
   "knock down": {
    "w": "knock down",
    "pos": "phr v",
@@ -139379,15 +140440,6 @@ window.WORDBANK={
     "a1p_45_review_advanced_integration",
     "ielts_lesson_12_complex_sentences",
     "sp_prep_b1_21"
-   ]
-  },
-  "run out of": {
-   "w": "run out of",
-   "pos": "phr v",
-   "def": "to use all of something so nothing is left",
-   "ex": "Try not to run out of time before the last question.",
-   "lessons": [
-    "ct_b1_23_structuring_arguments"
    ]
   },
   "in addition": {
@@ -140746,16 +141798,6 @@ window.WORDBANK={
     "b2_105_the_flow_state"
    ]
   },
-  "on autopilot": {
-   "w": "on autopilot",
-   "pos": "phr",
-   "def": "doing something automatically without really noticing",
-   "ex": "I drove home on autopilot and forgot the shopping.",
-   "lessons": [
-    "komorebi_01_the_myth_of_multitasking",
-    "acad_b2_08_lecture_skills"
-   ]
-  },
   "compartmentalise": {
    "w": "compartmentalise",
    "pos": "v",
@@ -141046,15 +142088,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "unable to move on because you focus on earlier times",
    "ex": "My uncle is stuck in the past and hates every new song.",
-   "lessons": [
-    "komorebi_07_the_tyranny_of_nostalgia"
-   ]
-  },
-  "bittersweet": {
-   "w": "bittersweet",
-   "pos": "adj",
-   "def": "pleasant and sad at the same time",
-   "ex": "Leaving my first flat was a bittersweet moment.",
    "lessons": [
     "komorebi_07_the_tyranny_of_nostalgia"
    ]
@@ -145740,15 +146773,6 @@ window.WORDBANK={
     "rp_10_at_the_train_station_a2b1"
    ]
   },
-  "on time": {
-   "w": "on time",
-   "pos": "phr",
-   "def": "at the planned hour, not late",
-   "ex": "The bus arrived on time this morning.",
-   "lessons": [
-    "rp_10_at_the_train_station_a2b1"
-   ]
-  },
   "by way of background": {
    "w": "by way of background",
    "pos": "phr",
@@ -147381,15 +148405,6 @@ window.WORDBANK={
     "talk_volunteering_b2c1"
    ]
   },
-  "give back": {
-   "w": "give back",
-   "pos": "phr v",
-   "def": "to do good for others in return for what you received",
-   "ex": "He coaches young players to give back to the club.",
-   "lessons": [
-    "talk_volunteering_b2c1"
-   ]
-  },
   "collaboration": {
    "w": "collaboration",
    "pos": "n",
@@ -147409,16 +148424,6 @@ window.WORDBANK={
    "ex": "A breeding programme saved the rare bird from extinction.",
    "lessons": [
     "talk_zoos_b2c1"
-   ]
-  },
-  "extinction": {
-   "w": "extinction",
-   "pos": "n",
-   "def": "the situation when a species no longer exists",
-   "ex": "Many frogs are close to extinction.",
-   "lessons": [
-    "talk_zoos_b2c1",
-    "cpe_read_c1_09_language_death"
    ]
   },
   "reintroduce": {
@@ -155781,16 +156786,6 @@ window.WORDBANK={
     "a1p_22_bigger_better"
    ]
   },
-  "tall": {
-   "w": "tall",
-   "pos": "adj",
-   "def": "high from the bottom to the top",
-   "ex": "My brother is taller than my father.",
-   "lessons": [
-    "a1p_22_bigger_better",
-    "qf_collocation_high_tall"
-   ]
-  },
   "worst": {
    "w": "worst",
    "pos": "adj",
@@ -158159,17 +159154,6 @@ window.WORDBANK={
     "curious_conversations_10_polite_lies"
    ]
   },
-  "blur": {
-   "w": "blur",
-   "pos": "n",
-   "def": "something you cannot see or remember clearly",
-   "ex": "The whole wedding day was a happy blur.",
-   "lessons": [
-    "curious_conversations_11_time_perception",
-    "sp_b1_28_advantages_disadvantages",
-    "sp_b2_60b_the_keyword_method"
-   ]
-  },
   "blink": {
    "w": "blink",
    "pos": "n",
@@ -158250,15 +159234,6 @@ window.WORDBANK={
    "ex": "I feel a pain in my chest when I breathe.",
    "lessons": [
     "rp_03_at_the_doctors_a2b1"
-   ]
-  },
-  "on foot": {
-   "w": "on foot",
-   "pos": "phr",
-   "def": "walking, not using a car or bus",
-   "ex": "The museum is ten minutes away on foot.",
-   "lessons": [
-    "rp_06_asking_for_directions_a2b1"
    ]
   },
   "assistant": {
@@ -159475,16 +160450,6 @@ window.WORDBANK={
    "ex": "Leave five minutes for proofreading at the end.",
    "lessons": [
     "ielts-spelling-diagnostic"
-   ]
-  },
-  "priceless": {
-   "w": "priceless",
-   "pos": "adj",
-   "def": "so valuable that no price can be put on it",
-   "ex": "The old family photos are priceless to me.",
-   "lessons": [
-    "ielts-spelling-diagnostic",
-    "qf_collocation_rob_steal"
    ]
   },
   "occasional": {
@@ -164639,15 +165604,6 @@ window.WORDBANK={
     "talk_climate_action_a2b1"
    ]
   },
-  "farm": {
-   "w": "farm",
-   "pos": "n",
-   "def": "land where people grow food or keep animals",
-   "ex": "My uncle has a small farm with cows and chickens.",
-   "lessons": [
-    "talk_eating_less_meat_a2b1"
-   ]
-  },
   "foreigner": {
    "w": "foreigner",
    "pos": "n",
@@ -166652,15 +167608,6 @@ window.WORDBANK={
     "essay_practice_discussion"
    ]
   },
-  "irreplaceable": {
-   "w": "irreplaceable",
-   "pos": "adj",
-   "def": "too special or valuable to be replaced",
-   "ex": "Old family photos are irreplaceable if they get lost.",
-   "lessons": [
-    "essay_practice_discussion"
-   ]
-  },
   "self-paced": {
    "w": "self-paced",
    "pos": "adj",
@@ -167317,15 +168264,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a person whose job is to fix machines or equipment",
    "ex": "A technician came to repair the printer.",
-   "lessons": [
-    "grammar_a2_05_conditional_basic_passive"
-   ]
-  },
-  "hurry": {
-   "w": "hurry",
-   "pos": "v",
-   "def": "to move or do something quickly",
-   "ex": "We need to hurry or we will miss the train.",
    "lessons": [
     "grammar_a2_05_conditional_basic_passive"
    ]
@@ -169313,15 +170251,6 @@ window.WORDBANK={
     "talk_driverless_cars_b2c1"
    ]
   },
-  "glitch": {
-   "w": "glitch",
-   "pos": "n",
-   "def": "a small, sudden fault in a machine or computer program",
-   "ex": "A software glitch made the car stop suddenly.",
-   "lessons": [
-    "talk_driverless_cars_b2c1"
-   ]
-  },
   "mobility": {
    "w": "mobility",
    "pos": "n",
@@ -169824,15 +170753,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a husband or wife",
    "ex": "Staff can bring their spouse to the dinner.",
-   "lessons": [
-    "talk_marriage_b2c1"
-   ]
-  },
-  "tie the knot": {
-   "w": "tie the knot",
-   "pos": "idiom",
-   "def": "to get married",
-   "ex": "They finally tied the knot after twelve years together.",
    "lessons": [
     "talk_marriage_b2c1"
    ]
