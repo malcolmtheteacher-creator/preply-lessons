@@ -11919,6 +11919,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_a_good_life_a2b1",
+   "title": "A Good Life",
+   "level": "A2/B1",
+   "words": [
+    "need",
+    "reason",
+    "safe",
+    "brave",
+    "curious",
+    "choose",
+    "energy",
+    "mood"
+   ]
+  },
+  {
+   "id": "talk_a_good_life_b2c1",
+   "title": "A Good Life",
+   "level": "B2/C1",
+   "words": [
+    "sense of purpose",
+    "rat race",
+    "hidden talent",
+    "agonise over",
+    "settle for",
+    "put yourself down",
+    "out of sorts",
+    "pick-me-up"
+   ]
+  },
+  {
    "id": "talk_animals_and_us_a2b1",
    "title": "Animals and Us",
    "level": "A2/B1",
@@ -12273,6 +12303,36 @@ window.WORDBANK={
     "daredevil",
     "worst-case scenario",
     "conviction"
+   ]
+  },
+  {
+   "id": "talk_feeling_better_a2b1",
+   "title": "Feeling Better",
+   "level": "A2/B1",
+   "words": [
+    "listen",
+    "advice",
+    "calm",
+    "lonely",
+    "perfect",
+    "illness",
+    "better",
+    "story"
+   ]
+  },
+  {
+   "id": "talk_feeling_better_b2c1",
+   "title": "Feeling Better",
+   "level": "B2/C1",
+   "words": [
+    "sounding board",
+    "take stock",
+    "lend an ear",
+    "perfectionist",
+    "get worked up",
+    "rough patch",
+    "hit rock bottom",
+    "food for thought"
    ]
   },
   {
@@ -12698,6 +12758,36 @@ window.WORDBANK={
     "pick something up",
     "lost in translation",
     "teach to the test"
+   ]
+  },
+  {
+   "id": "talk_living_with_other_people_a2b1",
+   "title": "Living with Other People",
+   "level": "A2/B1",
+   "words": [
+    "hug",
+    "soft",
+    "couple",
+    "argue",
+    "private",
+    "together",
+    "surprised",
+    "cruel"
+   ]
+  },
+  {
+   "id": "talk_living_with_other_people_b2c1",
+   "title": "Living with Other People",
+   "level": "B2/C1",
+   "words": [
+    "tough love",
+    "on the rocks",
+    "cross purposes",
+    "bury the hatchet",
+    "sweeping statement",
+    "hardwired",
+    "taboo",
+    "broach"
    ]
   },
   {
@@ -13152,6 +13242,66 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_the_amazing_brain_a2b1",
+   "title": "The Amazing Brain",
+   "level": "A2/B1",
+   "words": [
+    "idea",
+    "habit",
+    "brain",
+    "pain",
+    "hole",
+    "decide",
+    "face",
+    "hungry"
+   ]
+  },
+  {
+   "id": "talk_the_amazing_brain_b2c1",
+   "title": "The Amazing Brain",
+   "level": "B2/C1",
+   "words": [
+    "brainwave",
+    "snap decision",
+    "misjudge",
+    "kick the habit",
+    "pins and needles",
+    "knee-jerk reaction",
+    "mistake for",
+    "little by little"
+   ]
+  },
+  {
+   "id": "talk_the_hidden_mind_a2b1",
+   "title": "The Hidden Mind",
+   "level": "A2/B1",
+   "words": [
+    "dream",
+    "excuse",
+    "hero",
+    "thankful",
+    "shout",
+    "hide",
+    "win",
+    "secretly"
+   ]
+  },
+  {
+   "id": "talk_the_hidden_mind_b2c1",
+   "title": "The Hidden Mind",
+   "level": "B2/C1",
+   "words": [
+    "in denial",
+    "kid yourself",
+    "father figure",
+    "sour grapes",
+    "people pleaser",
+    "stand your ground",
+    "show off",
+    "villain"
+   ]
+  },
+  {
    "id": "talk_the_night_a2b1",
    "title": "The Night",
    "level": "A2/B1",
@@ -13359,6 +13509,66 @@ window.WORDBANK={
     "smell a rat",
     "cut corners",
     "whistle-blower"
+   ]
+  },
+  {
+   "id": "talk_who_am_i_a2b1",
+   "title": "Who Am I?",
+   "level": "A2/B1",
+   "words": [
+    "quiet",
+    "outgoing",
+    "plan",
+    "teenager",
+    "adult",
+    "clever",
+    "opposite",
+    "believe"
+   ]
+  },
+  {
+   "id": "talk_who_am_i_b2c1",
+   "title": "Who Am I?",
+   "level": "B2/C1",
+   "words": [
+    "stickler",
+    "low profile",
+    "identity crisis",
+    "milestone",
+    "midlife crisis",
+    "street-wise",
+    "common sense",
+    "rebel"
+   ]
+  },
+  {
+   "id": "talk_who_is_in_control_a2b1",
+   "title": "Who Is in Control?",
+   "level": "A2/B1",
+   "words": [
+    "boss",
+    "danger",
+    "polite",
+    "refuse",
+    "ordinary",
+    "power",
+    "present",
+    "alarm"
+   ]
+  },
+  {
+   "id": "talk_who_is_in_control_b2c1",
+   "title": "Who Is in Control?",
+   "level": "B2/C1",
+   "words": [
+    "carrot and stick",
+    "hooked on",
+    "guilt trip",
+    "walk on eggshells",
+    "hidden agenda",
+    "steer clear of",
+    "fly off the handle",
+    "read the room"
    ]
   },
   {
@@ -52614,9 +52824,10 @@ window.WORDBANK={
    "w": "excuse",
    "pos": "noun",
    "def": "a reason you give to avoid blame",
-   "ex": "Don't start with excuses.",
+   "ex": "That is not a good excuse.",
    "lessons": [
     "Business-Bootcamp-Lesson6-The-Boardroom",
+    "talk_the_hidden_mind_a2b1",
     "thinker_b2_35_sartre",
     "ml_13_the_apology",
     "b2_19_awkward_situations",
@@ -53018,7 +53229,8 @@ window.WORDBANK={
    "ex": "I am thirsty. I need water.",
    "lessons": [
     "a1_the_little_boat_popup",
-    "a1s_45_ifitrains"
+    "a1s_45_ifitrains",
+    "talk_a_good_life_a2b1"
    ]
   },
   "heavy": {
@@ -54111,12 +54323,13 @@ window.WORDBANK={
   },
   "together": {
    "w": "together",
-   "pos": "",
+   "pos": "adverb",
    "def": "with other people, not alone",
-   "ex": "",
+   "ex": "We live together.",
    "lessons": [
     "a1s_13_party",
-    "short_history_the_real_robinson_crusoe_a2b1"
+    "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_living_with_other_people_a2b1"
    ]
   },
   "clothes": {
@@ -54195,11 +54408,12 @@ window.WORDBANK={
   },
   "perfect": {
    "w": "perfect",
-   "pos": "",
+   "pos": "adjective",
    "def": "100% good — not too big, not too small",
-   "ex": "",
+   "ex": "Nobody is perfect.",
    "lessons": [
     "a1s_14_clothes",
+    "talk_feeling_better_a2b1",
     "techniques_the_dolls_house_a2b1",
     "topic_expertise_b2",
     "gr_warmup_a2_hot_takes_sleep",
@@ -54267,11 +54481,12 @@ window.WORDBANK={
   },
   "hug": {
    "w": "hug",
-   "pos": "n",
+   "pos": "verb",
    "def": "you put your arms around someone",
-   "ex": "He gave me a big hug.",
+   "ex": "She hugged her son at the airport.",
    "lessons": [
     "a1s_15_sister",
+    "talk_living_with_other_people_a2b1",
     "world_la_warmth_a2"
    ]
   },
@@ -54320,7 +54535,7 @@ window.WORDBANK={
   },
   "plan": {
    "w": "plan",
-   "pos": "n",
+   "pos": "noun",
    "def": "your idea for what to do",
    "ex": "They had a plan, but it did not survive the first hour.",
    "lessons": [
@@ -54329,6 +54544,7 @@ window.WORDBANK={
     "bc_intel_foundry_a2b1",
     "bc_maersk_a2b1",
     "behind_the_screen_thirteen_days",
+    "talk_who_am_i_a2b1",
     "techniques_a_vendetta_a2b1",
     "techniques_the_ransom_of_red_chief_a2b1",
     "behind_the_screen_parasite_a2b1",
@@ -54904,12 +55120,13 @@ window.WORDBANK={
   },
   "better": {
    "w": "better",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "more good",
    "ex": "Johnsy got better.\" / \"I feel much better today.",
    "lessons": [
     "a1s_24_compare",
     "a1s_39_sick",
+    "talk_feeling_better_a2b1",
     "techniques_the_last_leaf_a2b1"
    ]
   },
@@ -54935,7 +55152,7 @@ window.WORDBANK={
   },
   "choose": {
    "w": "choose",
-   "pos": "v",
+   "pos": "verb",
    "def": "to pick the one you want",
    "ex": "Young people can choose their partner.",
    "lessons": [
@@ -54943,6 +55160,7 @@ window.WORDBANK={
     "a1s_42_gift",
     "discuss_a2_will_to_believe",
     "pol_02_pm_president_a2",
+    "talk_a_good_life_a2b1",
     "world_sa_marriage_a2",
     "talk_school_uniforms_a2b1",
     "sf_a1_20_three_offers"
@@ -55296,10 +55514,11 @@ window.WORDBANK={
    "w": "dream",
    "pos": "noun",
    "def": "something you hope to do one day",
-   "ex": "Her dream is to travel.",
+   "ex": "I had a strange dream last night.",
    "lessons": [
     "a1s_29_wish",
     "talk_success_and_ambition_a2b1",
+    "talk_the_hidden_mind_a2b1",
     "gr_warmup_a2_hot_takes_sleep",
     "techniques_the_little_match_girl_a2b1"
    ]
@@ -55799,12 +56018,13 @@ window.WORDBANK={
   },
   "alarm": {
    "w": "alarm",
-   "pos": "n",
+   "pos": "noun",
    "def": "it wakes you in the morning",
-   "ex": "",
+   "ex": "The alarm went off at six.",
    "lessons": [
     "a1s_35_because",
     "nq_04_what_if_c1",
+    "talk_who_is_in_control_a2b1",
     "techniques_there_will_come_soft_rains_a2b1",
     "lesson_26_past_perfect",
     "grammar_a2_16_conjunctions_time_contrast"
@@ -55830,12 +56050,13 @@ window.WORDBANK={
   },
   "reason": {
    "w": "reason",
-   "pos": "",
+   "pos": "noun",
    "def": "why something happens",
-   "ex": "",
+   "ex": "Tell me the reason.",
    "lessons": [
     "a1s_35_because",
     "discuss_a2_frankl_meaning",
+    "talk_a_good_life_a2b1",
     "rs_y8_sum1_11_03",
     "b2_83_changing_jobs",
     "a1p_32_phone_calls"
@@ -56048,12 +56269,13 @@ window.WORDBANK={
   },
   "power": {
    "w": "power",
-   "pos": "n",
+   "pos": "noun",
    "def": "the electricity for lights",
    "ex": "Too much power in one place is dangerous.",
    "lessons": [
     "a1s_38_storm",
-    "pol_09_checks_a2"
+    "pol_09_checks_a2",
+    "talk_who_is_in_control_a2b1"
    ]
   },
   "cards": {
@@ -56430,11 +56652,12 @@ window.WORDBANK={
   },
   "story": {
    "w": "story",
-   "pos": "",
+   "pos": "noun",
    "def": "a tale someone tells you",
-   "ex": "",
+   "ex": "Tell me a story about your town.",
    "lessons": [
     "a1s_43_ever",
+    "talk_feeling_better_a2b1",
     "first_lesson_v4",
     "a1p_12_yesterdays_story",
     "sp_prep_a2_04"
@@ -56844,6 +57067,7 @@ window.WORDBANK={
     "a2_lesson_tennis",
     "pol_03_parties_a2",
     "talk_success_and_ambition_a2b1",
+    "talk_the_hidden_mind_a2b1",
     "topic_free_time_b2",
     "ts_marie_curie_b2"
    ]
@@ -59365,6 +59589,7 @@ window.WORDBANK={
     "bc_airace_a2b1",
     "discuss_a2_will_to_believe",
     "short_history_the_great_serum_run_a2b1",
+    "talk_a_good_life_a2b1",
     "techniques_a_retrieved_reformation",
     "techniques_jekyll_and_hyde_2_a2b1",
     "world_eu_swiss_a2",
@@ -60325,6 +60550,7 @@ window.WORDBANK={
    "lessons": [
     "bc_blockbuster_a2b1",
     "book_jury_a2b1",
+    "talk_who_is_in_control_a2b1",
     "ts_montessori_b2",
     "world_ea_politeness",
     "world_ea_politeness_a2",
@@ -61222,6 +61448,7 @@ window.WORDBANK={
    "ex": "The families argued about the forest for years.",
    "lessons": [
     "bc_disneypixar_a2b1",
+    "talk_living_with_other_people_a2b1",
     "talk_love_and_relationships_a2b1",
     "techniques_the_interlopers_a2b1",
     "behind_the_screen_ex_machina_a2b1",
@@ -61442,7 +61669,8 @@ window.WORDBANK={
    "def": "A subject or action forbidden or strongly disapproved of by social custom.",
    "ex": "Writing openly about female desire was a profound taboo in her society.",
    "lessons": [
-    "bc_forough_farrokhzad_c1"
+    "bc_forough_farrokhzad_c1",
+    "talk_living_with_other_people_b2c1"
    ]
   },
   "authenticity": {
@@ -63598,6 +63826,7 @@ window.WORDBANK={
    "lessons": [
     "bc_microsoft_a2b1",
     "talk_leaders_and_heroes_a2b1",
+    "talk_who_is_in_control_a2b1",
     "techniques_the_verger_a2b1",
     "talk_four_day_week_a2b1"
    ]
@@ -63748,12 +63977,13 @@ window.WORDBANK={
   },
   "ordinary": {
    "w": "ordinary",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Normal, not special or famous.",
    "ex": "The carbon in your body is the same as the carbon in a cheap pencil — completely ordinary.",
    "lessons": [
     "bc_naguib_mahfouz_b1b2",
     "story_b1b2_the_body",
+    "talk_who_is_in_control_a2b1",
     "chatterbox_1_sliding_doors",
     "explore_b2_spiderman",
     "bc_life_on_mars_b2c1",
@@ -64199,12 +64429,13 @@ window.WORDBANK={
   },
   "private": {
    "w": "private",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Only for you; not for other people to see. The noun is privacy.",
    "ex": "People believed the conversations were completely private.",
    "lessons": [
     "bc_onlinetherapy_a2b1",
     "pol_06_nordics_a2",
+    "talk_living_with_other_people_a2b1",
     "talk_fame_and_privacy_a2b1"
    ]
   },
@@ -64354,6 +64585,7 @@ window.WORDBANK={
     "bc_orsted_bet_the_company_a2",
     "discuss_c1_what_is_energy",
     "story_a2b1_dorando_marathon",
+    "talk_a_good_life_a2b1",
     "behind_the_screen_the_matrix_a2b1",
     "talk_climate_action_a2b1"
    ]
@@ -69773,6 +70005,7 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_troy",
     "short_history_the_great_serum_run",
+    "talk_a_good_life_a2b1",
     "talk_fear_and_courage_a2b1",
     "behind_the_screen_braveheart_a2b1",
     "short_history_boudica_a2b1",
@@ -70331,11 +70564,12 @@ window.WORDBANK={
   },
   "settle for": {
    "w": "settle for",
-   "pos": "",
+   "pos": "phrasal verb",
    "def": "something (v) — to accept something less good than you wanted.",
-   "ex": "",
+   "ex": "Never settle for a job you hate.",
    "lessons": [
     "bq_03_plug_in_c1",
+    "talk_a_good_life_b2c1",
     "what_really_drives_us_v3"
    ]
   },
@@ -71170,12 +71404,13 @@ window.WORDBANK={
   },
   "milestone": {
    "w": "milestone",
-   "pos": "n",
+   "pos": "noun",
    "def": "a significant event or stage in a life or process",
-   "ex": "",
+   "ex": "The first word is a milestone for every parent.",
    "lessons": [
     "c1_why_time_speeds_up",
     "short_history_apollo_11",
+    "talk_who_am_i_b2c1",
     "c1_pro_12_project_management",
     "chatterbox_1_sliding_doors",
     "explore_comic_book_history",
@@ -71881,11 +72116,12 @@ window.WORDBANK={
   },
   "face": {
    "w": "face",
-   "pos": "n",
+   "pos": "noun",
    "def": "face the truth / a challenge / the future. Also: face up to something you would rather avoid.",
    "ex": "Giving a generous but modest gift helps both people keep face.",
    "lessons": [
     "discuss_c1_frankl_meaning",
+    "talk_the_amazing_brain_a2b1",
     "tib_fiveforces_b2",
     "world_ea_gifts",
     "ml_03_the_honest_review"
@@ -73401,6 +73637,7 @@ window.WORDBANK={
    "lessons": [
     "duolingo_det_practice_6",
     "talk_health_and_wellbeing_a2b1",
+    "talk_the_amazing_brain_a2b1",
     "thinker_b2_07_aristotle",
     "thinker_b2_25_hume",
     "thinker_b2_33_james",
@@ -73726,11 +73963,12 @@ window.WORDBANK={
   },
   "stand your ground": {
    "w": "stand your ground",
-   "pos": "",
+   "pos": "idiom",
    "def": "Everyone told her to give way, but she stood her ground. In practice: Pushing Back on an Unrealistic Deadline.",
-   "ex": "",
+   "ex": "Be polite, but stand your ground.",
    "lessons": [
     "end_hold_c1",
+    "talk_the_hidden_mind_b2c1",
     "everyday_echoes_phrase_bank",
     "ml_22_the_bad_seller"
    ]
@@ -74235,6 +74473,7 @@ window.WORDBANK={
    "lessons": [
     "fahrenheit_451_bookclub",
     "odyssey_james_iv_scot",
+    "talk_a_good_life_a2b1",
     "explore_all_first_lesson_intro",
     "short_history_leonardo_da_vinci_a2b1",
     "lesson_21_reported_questions_commands"
@@ -76195,6 +76434,7 @@ window.WORDBANK={
    "lessons": [
     "interview_ready_3_strengths_a2b1",
     "second_arrow_a2b1",
+    "talk_feeling_better_a2b1",
     "talk_nature_and_seasons_a2b1",
     "world_sa_smiles",
     "world_sa_smiles_a2",
@@ -76325,6 +76565,7 @@ window.WORDBANK={
     "talk_food_and_eating_a2b1",
     "talk_language_and_communication_a2b1",
     "talk_rules_and_manners_a2b1",
+    "talk_who_is_in_control_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "tib_tuckman_b2",
     "world_ea_politeness_a2",
@@ -76887,6 +77128,7 @@ window.WORDBANK={
     "magic_lesson_a2b1",
     "reading_a2_the_writers_magic_tricks",
     "talk_feelings_and_personality_a2b1",
+    "talk_the_hidden_mind_a2b1",
     "techniques_a_jury_of_her_peers_a2b1",
     "techniques_hands_a2b1",
     "techniques_mateo_falcone_a2b1",
@@ -77219,7 +77461,8 @@ window.WORDBANK={
    "def": "to reach the lowest and worst point of a difficult time",
    "ex": "She says she had to hit rock bottom before she could start again.",
    "lessons": [
-    "music_02_blues_b2c1"
+    "music_02_blues_b2c1",
+    "talk_feeling_better_b2c1"
    ]
   },
   "pay your dues": {
@@ -77468,6 +77711,7 @@ window.WORDBANK={
     "odyssey_richard_ii",
     "odyssey_william_i",
     "short_history_mutiny_on_the_bounty",
+    "talk_who_am_i_b2c1",
     "speaking_naturally_teens_bonus_camus_absurd_hero"
    ]
   },
@@ -83131,11 +83375,12 @@ window.WORDBANK={
   },
   "villain": {
    "w": "villain",
-   "pos": "n",
+   "pos": "noun",
    "def": "an evil character.",
-   "ex": "",
+   "ex": "The villain has the best clothes in the film.",
    "lessons": [
     "odyssey_richard_iii",
+    "talk_the_hidden_mind_b2c1",
     "epicurean_20_epicurus_as_villain",
     "lego_quest"
    ]
@@ -84380,11 +84625,12 @@ window.WORDBANK={
   },
   "quiet": {
    "w": "quiet",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "with little or no sound",
    "ex": "He spoke in a quiet voice.\" / \"The room was very quiet.",
    "lessons": [
     "physics_a2b1_04_sound",
+    "talk_who_am_i_a2b1",
     "techniques_the_egg_a2b1",
     "world_eu_nordic_a2",
     "world_sa_temples_a2",
@@ -84644,11 +84890,12 @@ window.WORDBANK={
   },
   "take stock": {
    "w": "take stock",
-   "pos": "",
+   "pos": "idiom",
    "def": "At the end of the year she took stock of what she had learned.",
-   "ex": "",
+   "ex": "On my birthday I always take stock.",
    "lessons": [
-    "piranesi_bc_house"
+    "piranesi_bc_house",
+    "talk_feeling_better_b2c1"
    ]
   },
   "keep track of": {
@@ -85488,11 +85735,12 @@ window.WORDBANK={
   },
   "shout": {
    "w": "shout",
-   "pos": "v",
+   "pos": "verb",
    "def": "to say something very loudly",
    "ex": "They shouted loudly for help.\" / \"Please do not shout at me.",
    "lessons": [
     "pol_07_debate_a2",
+    "talk_the_hidden_mind_a2b1",
     "techniques_the_interlopers_a2b1",
     "short_history_the_alamo_a2b1"
    ]
@@ -86310,6 +86558,7 @@ window.WORDBANK={
    "ex": "I'm in a good mood today because the sun is shining.",
    "lessons": [
     "psy_06_does_money_buy_happiness_a2b1",
+    "talk_a_good_life_a2b1",
     "talk_feelings_and_personality_a2b1",
     "gr_warmup_a2_hot_takes_music",
     "gr_warmup_a2_hot_takes_weather",
@@ -86717,6 +86966,7 @@ window.WORDBANK={
    "lessons": [
     "psyp_10_who_decides_whats_normal_b2c1",
     "talk_celebrations_and_parties_a2b1",
+    "talk_who_is_in_control_a2b1",
     "epicurean_17_lucretius",
     "sf_a1_12_a_present_for_carla",
     "techniques_the_model_millionaire_a2b1",
@@ -99270,6 +99520,71 @@ window.WORDBANK={
     "strange_norrell_bookclub"
    ]
   },
+  "sense of purpose": {
+   "w": "sense of purpose",
+   "pos": "noun",
+   "def": "the feeling that your life has an aim",
+   "ex": "Volunteering gave him a sense of purpose.",
+   "lessons": [
+    "talk_a_good_life_b2c1",
+    "b2_09_happiness",
+    "talk_retirement_age_b2c1"
+   ]
+  },
+  "rat race": {
+   "w": "rat race",
+   "pos": "noun",
+   "def": "a life of work and competition with no rest",
+   "ex": "Many people dream of leaving the rat race.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
+  "hidden talent": {
+   "w": "hidden talent",
+   "pos": "noun",
+   "def": "something you do well that people do not know about",
+   "ex": "Dancing is my hidden talent.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
+  "agonise over": {
+   "w": "agonise over",
+   "pos": "phrasal verb",
+   "def": "to spend a long time worrying about a choice",
+   "ex": "Do not agonise over the menu.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
+  "put yourself down": {
+   "w": "put yourself down",
+   "pos": "idiom",
+   "def": "to say bad things about yourself",
+   "ex": "You always put yourself down in meetings.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
+  "out of sorts": {
+   "w": "out of sorts",
+   "pos": "idiom",
+   "def": "a little sad, tired or ill without a clear reason",
+   "ex": "The baby is out of sorts today.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
+  "pick-me-up": {
+   "w": "pick-me-up",
+   "pos": "noun",
+   "def": "something small that gives you energy",
+   "ex": "Tea is the perfect pick-me-up.",
+   "lessons": [
+    "talk_a_good_life_b2c1"
+   ]
+  },
   "pet": {
    "w": "pet",
    "pos": "noun",
@@ -99319,6 +99634,7 @@ window.WORDBANK={
    "ex": "He was cruel to his horse.",
    "lessons": [
     "talk_animals_and_us_a2b1",
+    "talk_living_with_other_people_a2b1",
     "behind_the_screen_whiplash_a2b1",
     "short_history_boudica_a2b1",
     "short_history_emperor_nero_a2b1",
@@ -99466,6 +99782,7 @@ window.WORDBANK={
    "ex": "Albert had a good idea.\" / \"I have an idea — let's open a shop!",
    "lessons": [
     "talk_art_and_creativity_a2b1",
+    "talk_the_amazing_brain_a2b1",
     "techniques_the_verger_a2b1",
     "a1p_25_review_expressing_ideas"
    ]
@@ -99764,9 +100081,10 @@ window.WORDBANK={
    "w": "decide",
    "pos": "verb",
    "def": "to choose what to do",
-   "ex": "I decided to stay at home.",
+   "ex": "I can't decide what to wear.",
    "lessons": [
     "talk_choices_and_second_chances_a2b1",
+    "talk_the_amazing_brain_a2b1",
     "first_lesson_v3",
     "a1p_14_making_plans"
    ]
@@ -99778,6 +100096,7 @@ window.WORDBANK={
    "ex": "My doctor gave me some good advice.",
    "lessons": [
     "talk_choices_and_second_chances_a2b1",
+    "talk_feeling_better_a2b1",
     "talk_health_and_wellbeing_a2b1",
     "rp_14_at_the_pharmacy_a2b1",
     "b1_28_study_advice",
@@ -100728,6 +101047,109 @@ window.WORDBANK={
     "talk_fear_and_courage_b2c1"
    ]
   },
+  "listen": {
+   "w": "listen",
+   "pos": "verb",
+   "def": "to give attention to a sound or a voice",
+   "ex": "Please listen to me.",
+   "lessons": [
+    "talk_feeling_better_a2b1",
+    "a1p_11_what_did_you_do",
+    "qf_vocab_listen_hear",
+    "qf_collocation_pay_attention"
+   ]
+  },
+  "lonely": {
+   "w": "lonely",
+   "pos": "adjective",
+   "def": "sad because you have nobody with you",
+   "ex": "He lives alone. He has no family near him and his friends never visit. He feels very lonely.",
+   "lessons": [
+    "talk_feeling_better_a2b1",
+    "techniques_a_jury_of_her_peers_a2b1",
+    "techniques_hands_a2b1",
+    "techniques_jekyll_and_hyde_3_a2b1",
+    "tib_maslow_a2b1",
+    "behind_the_screen_fight_club_a2b1",
+    "are_we_forgetting_how_to_be_friends",
+    "short_history_queen_victoria_a2b1",
+    "talk_working_from_home_a2b1",
+    "talk_online_dating_a2b1",
+    "talk_caring_for_older_parents_a2b1"
+   ]
+  },
+  "illness": {
+   "w": "illness",
+   "pos": "noun",
+   "def": "a health problem",
+   "ex": "She stayed at home because of an illness.",
+   "lessons": [
+    "talk_feeling_better_a2b1",
+    "techniques_the_masque_of_the_red_death_a2b1",
+    "behind_the_screen_contagion_a2b1",
+    "short_history_the_aztecs_a2b1",
+    "short_history_the_spanish_flu_a2b1",
+    "short_history_vincent_van_gogh_a2b1",
+    "behind_the_screen_a_beautiful_mind_a2b1"
+   ]
+  },
+  "sounding board": {
+   "w": "sounding board",
+   "pos": "noun",
+   "def": "a person who hears your ideas and reacts",
+   "ex": "I need a sounding board for this plan.",
+   "lessons": [
+    "talk_feeling_better_b2c1"
+   ]
+  },
+  "lend an ear": {
+   "w": "lend an ear",
+   "pos": "idiom",
+   "def": "to listen to someone with a problem",
+   "ex": "She is always ready to lend an ear.",
+   "lessons": [
+    "talk_feeling_better_b2c1"
+   ]
+  },
+  "perfectionist": {
+   "w": "perfectionist",
+   "pos": "noun",
+   "def": "a person who thinks everything must be without mistakes",
+   "ex": "Perfectionists often finish late.",
+   "lessons": [
+    "talk_feeling_better_b2c1",
+    "rp_11_a_job_interview",
+    "wk_06_the_interview",
+    "diagnostic_focus_b2_mixed_conditionals"
+   ]
+  },
+  "get worked up": {
+   "w": "get worked up",
+   "pos": "phrasal verb",
+   "def": "to become angry or upset",
+   "ex": "He gets worked up about football.",
+   "lessons": [
+    "talk_feeling_better_b2c1"
+   ]
+  },
+  "rough patch": {
+   "w": "rough patch",
+   "pos": "noun",
+   "def": "a difficult period",
+   "ex": "Every couple has a rough patch.",
+   "lessons": [
+    "talk_feeling_better_b2c1"
+   ]
+  },
+  "food for thought": {
+   "w": "food for thought",
+   "pos": "idiom",
+   "def": "something worth thinking about",
+   "ex": "Your question is food for thought.",
+   "lessons": [
+    "talk_feeling_better_b2c1"
+   ]
+  },
   "shy": {
    "w": "shy",
    "pos": "adjective",
@@ -101391,6 +101813,7 @@ window.WORDBANK={
    "ex": "Teenagers today have their own phones.",
    "lessons": [
     "talk_growing_up_a2b1",
+    "talk_who_am_i_a2b1",
     "su_a2_55_memorable_events",
     "short_history_tutankhamun_a2b1",
     "lesson_04_used_to_would",
@@ -102192,6 +102615,7 @@ window.WORDBANK={
    "ex": "The soldier was a national hero.\" / \"She is my hero.",
    "lessons": [
     "talk_leaders_and_heroes_a2b1",
+    "talk_the_hidden_mind_a2b1",
     "techniques_luck_a2b1",
     "epicurean_17_lucretius",
     "short_history_homers_epics_a2b1",
@@ -102375,6 +102799,101 @@ window.WORDBANK={
    "ex": "Some schools teach to the test.",
    "lessons": [
     "talk_learning_for_life_b2c1"
+   ]
+  },
+  "soft": {
+   "w": "soft",
+   "pos": "adjective",
+   "def": "nice to touch, not hard",
+   "ex": "This bed is very soft.",
+   "lessons": [
+    "talk_living_with_other_people_a2b1",
+    "qf_falsefriend_italian_morbido"
+   ]
+  },
+  "couple": {
+   "w": "couple",
+   "pos": "noun",
+   "def": "two people who are married or in love",
+   "ex": "The couple next door have a baby.",
+   "lessons": [
+    "talk_living_with_other_people_a2b1",
+    "techniques_kew_gardens_a2b1",
+    "dating_apps_c1_vocabulary"
+   ]
+  },
+  "surprised": {
+   "w": "surprised",
+   "pos": "adjective",
+   "def": "feeling that something was not what you expected",
+   "ex": "The manager was very surprised.\" / \"I was surprised to see you here.",
+   "lessons": [
+    "talk_living_with_other_people_a2b1",
+    "techniques_the_verger_a2b1"
+   ]
+  },
+  "tough love": {
+   "w": "tough love",
+   "pos": "noun",
+   "def": "being strict with someone to help them",
+   "ex": "The coach believes in tough love.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
+   ]
+  },
+  "on the rocks": {
+   "w": "on the rocks",
+   "pos": "idiom",
+   "def": "having serious problems and near the end",
+   "ex": "Their business is on the rocks.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
+   ]
+  },
+  "cross purposes": {
+   "w": "cross purposes",
+   "pos": "noun",
+   "def": "a situation where two people talk about different things without noticing",
+   "ex": "We were at cross purposes for an hour.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
+   ]
+  },
+  "bury the hatchet": {
+   "w": "bury the hatchet",
+   "pos": "idiom",
+   "def": "to stop an old argument and be friends",
+   "ex": "It is time to bury the hatchet.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1",
+    "gr_warmup_b2_hot_takes_forgiveness"
+   ]
+  },
+  "sweeping statement": {
+   "w": "sweeping statement",
+   "pos": "noun",
+   "def": "something said about everybody without enough proof",
+   "ex": "That is a sweeping statement about teenagers.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
+   ]
+  },
+  "hardwired": {
+   "w": "hardwired",
+   "pos": "adjective",
+   "def": "built into the brain from birth",
+   "ex": "Fear of falling is hardwired.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
+   ]
+  },
+  "broach": {
+   "w": "broach",
+   "pos": "verb",
+   "def": "to start talking about something difficult",
+   "ex": "He finally broached the question of money.",
+   "lessons": [
+    "talk_living_with_other_people_b2c1"
    ]
   },
   "hardest": {
@@ -103214,6 +103733,7 @@ window.WORDBANK={
    "lessons": [
     "talk_news_and_gossip_a2b1",
     "talk_science_and_inventions_a2b1",
+    "talk_who_am_i_a2b1",
     "techniques_a_piece_of_string_a2b1",
     "techniques_the_fortune_teller_a2b1"
    ]
@@ -103883,6 +104403,195 @@ window.WORDBANK={
    "ex": "Giving up sugar gave me withdrawal symptoms.",
    "lessons": [
     "talk_technology_in_daily_life_b2c1"
+   ]
+  },
+  "brain": {
+   "w": "brain",
+   "pos": "noun",
+   "def": "the part inside your head that thinks",
+   "ex": "Your brain needs water and sleep.",
+   "lessons": [
+    "talk_the_amazing_brain_a2b1"
+   ]
+  },
+  "pain": {
+   "w": "pain",
+   "pos": "noun",
+   "def": "the bad feeling when a part of your body hurts",
+   "ex": "I have a pain in my leg.",
+   "lessons": [
+    "talk_the_amazing_brain_a2b1"
+   ]
+  },
+  "hole": {
+   "w": "hole",
+   "pos": "noun",
+   "def": "an empty place in the ground",
+   "ex": "The dog made a hole in the garden.",
+   "lessons": [
+    "talk_the_amazing_brain_a2b1"
+   ]
+  },
+  "hungry": {
+   "w": "hungry",
+   "pos": "adjective",
+   "def": "wanting to eat",
+   "ex": "She kept the dog hungry and did not give it food.",
+   "lessons": [
+    "talk_the_amazing_brain_a2b1",
+    "techniques_a_vendetta_a2b1",
+    "short_history_marie_antoinette_a2b1"
+   ]
+  },
+  "brainwave": {
+   "w": "brainwave",
+   "pos": "noun",
+   "def": "a sudden clever idea",
+   "ex": "A brainwave in the bath saved the project.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1"
+   ]
+  },
+  "snap decision": {
+   "w": "snap decision",
+   "pos": "noun",
+   "def": "a choice made very quickly",
+   "ex": "It was a snap decision, but a good one.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1",
+    "split-second-decisions",
+    "bc_creative_decision_making_b2c1"
+   ]
+  },
+  "misjudge": {
+   "w": "misjudge",
+   "pos": "verb",
+   "def": "to have the wrong opinion about a person or situation",
+   "ex": "I misjudged him because of his clothes.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1",
+    "lf_55_the_car_park_scrape"
+   ]
+  },
+  "kick the habit": {
+   "w": "kick the habit",
+   "pos": "idiom",
+   "def": "to stop doing something that is bad for you",
+   "ex": "It took her three years to kick the habit.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1"
+   ]
+  },
+  "pins and needles": {
+   "w": "pins and needles",
+   "pos": "idiom",
+   "def": "the strange feeling in an arm or leg after sitting badly",
+   "ex": "I have pins and needles in my arm.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1"
+   ]
+  },
+  "knee-jerk reaction": {
+   "w": "knee-jerk reaction",
+   "pos": "noun",
+   "def": "a quick reaction without thinking",
+   "ex": "Closing the park was a knee-jerk reaction.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1",
+    "the-risks-we-choose-to-fear"
+   ]
+  },
+  "mistake for": {
+   "w": "mistake for",
+   "pos": "phrasal verb",
+   "def": "to think wrongly that someone is another person",
+   "ex": "People often mistake me for my sister.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1"
+   ]
+  },
+  "little by little": {
+   "w": "little by little",
+   "pos": "phrase",
+   "def": "slowly, in small steps",
+   "ex": "Little by little, he learned to walk again.",
+   "lessons": [
+    "talk_the_amazing_brain_b2c1"
+   ]
+  },
+  "thankful": {
+   "w": "thankful",
+   "pos": "adjective",
+   "def": "glad about something good",
+   "ex": "I am thankful for my family.",
+   "lessons": [
+    "talk_the_hidden_mind_a2b1"
+   ]
+  },
+  "secretly": {
+   "w": "secretly",
+   "pos": "adverb",
+   "def": "without telling anybody",
+   "ex": "She secretly wants a dog.",
+   "lessons": [
+    "talk_the_hidden_mind_a2b1",
+    "gr_b2_the_lie_detector",
+    "short_history_cuban_missile_crisis_a2b1",
+    "behind_the_screen_the_truman_show_a2b1"
+   ]
+  },
+  "in denial": {
+   "w": "in denial",
+   "pos": "phrase",
+   "def": "refusing to accept that something is true",
+   "ex": "The team is losing and the manager is in denial.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
+   ]
+  },
+  "kid yourself": {
+   "w": "kid yourself",
+   "pos": "idiom",
+   "def": "to make yourself believe something untrue",
+   "ex": "You are kidding yourself if you think it is easy.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
+   ]
+  },
+  "father figure": {
+   "w": "father figure",
+   "pos": "noun",
+   "def": "an older man you respect like a parent",
+   "ex": "The coach was a father figure to the team.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
+   ]
+  },
+  "sour grapes": {
+   "w": "sour grapes",
+   "pos": "idiom",
+   "def": "saying something is bad because you cannot have it",
+   "ex": "He called the party boring, but it was sour grapes.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
+   ]
+  },
+  "people pleaser": {
+   "w": "people pleaser",
+   "pos": "noun",
+   "def": "a person who always says yes so that others are happy",
+   "ex": "It is tiring to be a people pleaser.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
+   ]
+  },
+  "show off": {
+   "w": "show off",
+   "pos": "phrasal verb",
+   "def": "to try to make people admire you",
+   "ex": "Stop showing off in front of your friends.",
+   "lessons": [
+    "talk_the_hidden_mind_b2c1"
    ]
   },
   "evening": {
@@ -104660,6 +105369,200 @@ window.WORDBANK={
     "talk_truth_lies_and_secrets_b2c1"
    ]
   },
+  "outgoing": {
+   "w": "outgoing",
+   "pos": "adjective",
+   "def": "friendly and happy to meet people",
+   "ex": "My sister is very outgoing.",
+   "lessons": [
+    "talk_who_am_i_a2b1",
+    "su_a2_58_preparing_for_new_cultures"
+   ]
+  },
+  "adult": {
+   "w": "adult",
+   "pos": "noun",
+   "def": "a person who is not a child now",
+   "ex": "Tickets cost ten euros for an adult.",
+   "lessons": [
+    "talk_who_am_i_a2b1",
+    "explore_a2_harry_potter",
+    "talk_voting_at_16_a2b1"
+   ]
+  },
+  "clever": {
+   "w": "clever",
+   "pos": "adjective",
+   "def": "quick to learn and understand",
+   "ex": "She is very clever at maths.\" / \"It was a clever plan.",
+   "lessons": [
+    "talk_who_am_i_a2b1",
+    "techniques_luck_a2b1",
+    "c1_pro_24_marketing_campaigns",
+    "short_history_cleopatra_a2b1",
+    "short_history_homers_epics_a2b1"
+   ]
+  },
+  "opposite": {
+   "w": "opposite",
+   "pos": "noun",
+   "def": "something completely different",
+   "ex": "Hot is the opposite of cold.",
+   "lessons": [
+    "talk_who_am_i_a2b1",
+    "thinker_b2_02_heraclitus",
+    "thinker_b2_28_hegel",
+    "su_a2_03_getting_around_town",
+    "su_a2_85_getting_around_city",
+    "epicurean_18_vs_stoicism",
+    "sf_a1_09_a_problem_and_the_way",
+    "a1p_17_asking_directions",
+    "a1p_17_asking_directions_fr",
+    "a1_adjectives_describing_things_interactive",
+    "a1_asking_for_directions_interactive",
+    "qf_falsefriend_german_gift"
+   ]
+  },
+  "stickler": {
+   "w": "stickler",
+   "pos": "noun",
+   "def": "a person who insists on rules or details",
+   "ex": "My teacher was a stickler for spelling.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "low profile": {
+   "w": "low profile",
+   "pos": "noun",
+   "def": "a way of behaving so that people do not notice you",
+   "ex": "The actor keeps a low profile.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "identity crisis": {
+   "w": "identity crisis",
+   "pos": "noun",
+   "def": "a time when you are not sure who you are",
+   "ex": "Moving abroad gave him an identity crisis.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "midlife crisis": {
+   "w": "midlife crisis",
+   "pos": "noun",
+   "def": "a time of doubt around the age of forty-five",
+   "ex": "The sports car was his midlife crisis.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "street-wise": {
+   "w": "street-wise",
+   "pos": "adjective",
+   "def": "able to deal with real life in a big city",
+   "ex": "The street-wise boy knew where to go.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "common sense": {
+   "w": "common sense",
+   "pos": "noun",
+   "def": "the ability to make good simple decisions",
+   "ex": "Use your common sense.",
+   "lessons": [
+    "talk_who_am_i_b2c1"
+   ]
+  },
+  "danger": {
+   "w": "danger",
+   "pos": "noun",
+   "def": "a situation where something bad can happen",
+   "ex": "Cars are a bigger danger than snakes.",
+   "lessons": [
+    "talk_who_is_in_control_a2b1",
+    "techniques_the_most_dangerous_game_a2b1",
+    "world_oce_wildlife_a2",
+    "short_history_homers_epics_a2b1"
+   ]
+  },
+  "carrot and stick": {
+   "w": "carrot and stick",
+   "pos": "idiom",
+   "def": "using both rewards and punishment",
+   "ex": "Parents often use carrot and stick.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "hooked on": {
+   "w": "hooked on",
+   "pos": "adjective",
+   "def": "unable to stop doing something you enjoy",
+   "ex": "Half the office is hooked on chess.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "guilt trip": {
+   "w": "guilt trip",
+   "pos": "noun",
+   "def": "making someone feel bad so that they do what you want",
+   "ex": "Please don't give me a guilt trip.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "walk on eggshells": {
+   "w": "walk on eggshells",
+   "pos": "idiom",
+   "def": "to be very careful not to upset someone",
+   "ex": "I am tired of walking on eggshells.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "hidden agenda": {
+   "w": "hidden agenda",
+   "pos": "noun",
+   "def": "a secret reason for doing something",
+   "ex": "There is no hidden agenda. I just want to help.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "steer clear of": {
+   "w": "steer clear of",
+   "pos": "idiom",
+   "def": "to stay away from",
+   "ex": "Steer clear of the fish soup.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "fly off the handle": {
+   "w": "fly off the handle",
+   "pos": "idiom",
+   "def": "to become very angry very suddenly",
+   "ex": "He flies off the handle over nothing.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1"
+   ]
+  },
+  "read the room": {
+   "w": "read the room",
+   "pos": "idiom",
+   "def": "to notice how people in a group are feeling",
+   "ex": "A good host can read the room.",
+   "lessons": [
+    "talk_who_is_in_control_b2c1",
+    "skills_c1_trade_fair_presentations",
+    "st_pro_10_reading_the_room"
+   ]
+  },
   "get on well with": {
    "w": "get on well with",
    "pos": "phrasal verb",
@@ -104961,24 +105864,6 @@ window.WORDBANK={
     "techniques_the_body_snatcher"
    ]
   },
-  "lonely": {
-   "w": "lonely",
-   "pos": "adjective",
-   "def": "sad because you are alone, with no friends near.",
-   "ex": "He lives alone. He has no family near him and his friends never visit. He feels very lonely.",
-   "lessons": [
-    "techniques_a_jury_of_her_peers_a2b1",
-    "techniques_hands_a2b1",
-    "techniques_jekyll_and_hyde_3_a2b1",
-    "tib_maslow_a2b1",
-    "behind_the_screen_fight_club_a2b1",
-    "are_we_forgetting_how_to_be_friends",
-    "short_history_queen_victoria_a2b1",
-    "talk_working_from_home_a2b1",
-    "talk_online_dating_a2b1",
-    "talk_caring_for_older_parents_a2b1"
-   ]
-  },
   "cage": {
    "w": "cage",
    "pos": "noun",
@@ -105272,16 +106157,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_a_vendetta_a2b1"
-   ]
-  },
-  "hungry": {
-   "w": "hungry",
-   "pos": "adj",
-   "def": "needing or wanting to eat.",
-   "ex": "She kept the dog hungry and did not give it food.",
-   "lessons": [
-    "techniques_a_vendetta_a2b1",
-    "short_history_marie_antoinette_a2b1"
    ]
   },
   "fierce": {
@@ -106954,16 +107829,6 @@ window.WORDBANK={
     "techniques_the_selfish_giant_a2b1"
    ]
   },
-  "couple": {
-   "w": "couple",
-   "pos": "n",
-   "def": ". Four couples walked past the flowers.",
-   "ex": "",
-   "lessons": [
-    "techniques_kew_gardens_a2b1",
-    "dating_apps_c1_vocabulary"
-   ]
-  },
   "tavern": {
    "w": "tavern",
    "pos": "n",
@@ -107083,18 +107948,6 @@ window.WORDBANK={
    "ex": "He was carried up by phenomenal, almost unbelievable luck.",
    "lessons": [
     "techniques_luck"
-   ]
-  },
-  "clever": {
-   "w": "clever",
-   "pos": "adj",
-   "def": "Able to learn and understand things quickly; intelligent.",
-   "ex": "She is very clever at maths.\" / \"It was a clever plan.",
-   "lessons": [
-    "techniques_luck_a2b1",
-    "c1_pro_24_marketing_campaigns",
-    "short_history_cleopatra_a2b1",
-    "short_history_homers_epics_a2b1"
    ]
   },
   "exam": {
@@ -109323,20 +110176,6 @@ window.WORDBANK={
     "techniques_the_masque_of_the_red_death"
    ]
   },
-  "illness": {
-   "w": "illness",
-   "pos": "n",
-   "def": "a disease; when your body is not healthy.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_masque_of_the_red_death_a2b1",
-    "behind_the_screen_contagion_a2b1",
-    "short_history_the_aztecs_a2b1",
-    "short_history_the_spanish_flu_a2b1",
-    "short_history_vincent_van_gogh_a2b1",
-    "behind_the_screen_a_beautiful_mind_a2b1"
-   ]
-  },
   "rich": {
    "w": "rich",
    "pos": "adj",
@@ -109506,17 +110345,6 @@ window.WORDBANK={
     "lf_55_the_car_park_scrape",
     "wk_22_the_unpaid_invoice",
     "ml_12_the_money_you_lent"
-   ]
-  },
-  "danger": {
-   "w": "danger",
-   "pos": "n",
-   "def": "→ adjective dangerous. Opposite: safe (noun: safety). \"Is it safe to swim here?\"",
-   "ex": "Cars are a bigger danger than snakes.",
-   "lessons": [
-    "techniques_the_most_dangerous_game_a2b1",
-    "world_oce_wildlife_a2",
-    "short_history_homers_epics_a2b1"
    ]
   },
   "paste": {
@@ -110660,15 +111488,6 @@ window.WORDBANK={
     "sf_a1_11_the_meeting"
    ]
   },
-  "surprised": {
-   "w": "surprised",
-   "pos": "adj",
-   "def": "Feeling something when something happens that you did not expect.",
-   "ex": "The manager was very surprised.\" / \"I was surprised to see you here.",
-   "lessons": [
-    "techniques_the_verger_a2b1"
-   ]
-  },
   "recognised": {
    "w": "recognised",
    "pos": "adjective (past participle)",
@@ -111590,25 +112409,6 @@ window.WORDBANK={
     "cambridge_cae_introduction",
     "lesson_41_nuances_tense_aspect",
     "talk_tattoos_a2b1"
-   ]
-  },
-  "opposite": {
-   "w": "opposite",
-   "pos": "n",
-   "def": "a person or thing that is completely different from another",
-   "ex": "Hot is the opposite of cold.",
-   "lessons": [
-    "thinker_b2_02_heraclitus",
-    "thinker_b2_28_hegel",
-    "su_a2_03_getting_around_town",
-    "su_a2_85_getting_around_city",
-    "epicurean_18_vs_stoicism",
-    "sf_a1_09_a_problem_and_the_way",
-    "a1p_17_asking_directions",
-    "a1p_17_asking_directions_fr",
-    "a1_adjectives_describing_things_interactive",
-    "a1_asking_for_directions_interactive",
-    "qf_falsefriend_german_gift"
    ]
   },
   "gradual": {
@@ -120633,17 +121433,6 @@ window.WORDBANK={
     "sp_prep_c1_70"
    ]
   },
-  "secretly": {
-   "w": "secretly",
-   "pos": "adv",
-   "def": "in a hidden way, without other people knowing",
-   "ex": "He secretly planned a party for her birthday.",
-   "lessons": [
-    "gr_b2_the_lie_detector",
-    "short_history_cuban_missile_crisis_a2b1",
-    "behind_the_screen_the_truman_show_a2b1"
-   ]
-  },
   "scenario": {
    "w": "scenario",
    "pos": "n",
@@ -125578,15 +126367,6 @@ window.WORDBANK={
     "gr_warmup_b2_hot_takes_forgiveness"
    ]
   },
-  "bury the hatchet": {
-   "w": "bury the hatchet",
-   "pos": "phr",
-   "def": "to end a quarrel and become friendly again",
-   "ex": "The two brothers finally buried the hatchet.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_forgiveness"
-   ]
-  },
   "harbour resentment": {
    "w": "harbour resentment",
    "pos": "phr",
@@ -128843,16 +129623,6 @@ window.WORDBANK={
    "ex": "Recording yourself shows how many filler words you use.",
    "lessons": [
     "skills_c1_trade_fair_presentations"
-   ]
-  },
-  "read the room": {
-   "w": "read the room",
-   "pos": "phr",
-   "def": "to understand how a group of people is feeling",
-   "ex": "A good speaker can read the room and change direction.",
-   "lessons": [
-    "skills_c1_trade_fair_presentations",
-    "st_pro_10_reading_the_room"
    ]
   },
   "on the fly": {
@@ -133355,16 +134125,6 @@ window.WORDBANK={
    "ex": "The driver made a split-second decision to brake.",
    "lessons": [
     "split-second-decisions"
-   ]
-  },
-  "snap decision": {
-   "w": "snap decision",
-   "pos": "n",
-   "def": "a very quick choice made without long thinking",
-   "ex": "Don't make a snap decision about buying a house.",
-   "lessons": [
-    "split-second-decisions",
-    "bc_creative_decision_making_b2c1"
    ]
   },
   "go with your instinct": {
@@ -142466,16 +143226,6 @@ window.WORDBANK={
     "short_history_king_arthur_a2b1"
    ]
   },
-  "adult": {
-   "w": "adult",
-   "pos": "n",
-   "def": "a person who is fully grown, not a child",
-   "ex": "The film is popular with children and adults.",
-   "lessons": [
-    "explore_a2_harry_potter",
-    "talk_voting_at_16_a2b1"
-   ]
-  },
   "day off": {
    "w": "day off",
    "pos": "phr",
@@ -144426,15 +145176,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a small mark made by rubbing against something",
    "ex": "There is a scuff on my new shoes already.",
-   "lessons": [
-    "lf_55_the_car_park_scrape"
-   ]
-  },
-  "misjudge": {
-   "w": "misjudge",
-   "pos": "v",
-   "def": "to guess a distance or situation wrongly",
-   "ex": "I misjudged the step and nearly fell.",
    "lessons": [
     "lf_55_the_car_park_scrape"
    ]
@@ -147886,17 +148627,6 @@ window.WORDBANK={
     "rp_11_a_job_interview"
    ]
   },
-  "perfectionist": {
-   "w": "perfectionist",
-   "pos": "n",
-   "def": "someone who wants everything to be completely correct",
-   "ex": "As a perfectionist, he checks every email three times.",
-   "lessons": [
-    "rp_11_a_job_interview",
-    "wk_06_the_interview",
-    "diagnostic_focus_b2_mixed_conditionals"
-   ]
-  },
   "hear from you": {
    "w": "hear from you",
    "pos": "phr",
@@ -150119,15 +150849,6 @@ window.WORDBANK={
    "pos": "phr",
    "def": "to compare something with other things to judge its real importance",
    "ex": "Seeing the hospital put my small problems into perspective.",
-   "lessons": [
-    "the-risks-we-choose-to-fear"
-   ]
-  },
-  "knee-jerk reaction": {
-   "w": "knee-jerk reaction",
-   "pos": "n",
-   "def": "a quick reaction made without careful thought",
-   "ex": "Banning all phones was a knee-jerk reaction to one incident.",
    "lessons": [
     "the-risks-we-choose-to-fear"
    ]
@@ -153308,16 +154029,6 @@ window.WORDBANK={
    "ex": "She feels fulfilled working with young children.",
    "lessons": [
     "b2_09_happiness"
-   ]
-  },
-  "sense of purpose": {
-   "w": "sense of purpose",
-   "pos": "n",
-   "def": "a feeling that your life has a clear aim",
-   "ex": "Volunteering gave him a new sense of purpose.",
-   "lessons": [
-    "b2_09_happiness",
-    "talk_retirement_age_b2c1"
    ]
   },
   "pacing": {
@@ -157646,17 +158357,6 @@ window.WORDBANK={
    "ex": "Walk is a regular verb, so we say walked.",
    "lessons": [
     "a1p_11_what_did_you_do"
-   ]
-  },
-  "listen": {
-   "w": "listen",
-   "pos": "v",
-   "def": "to pay attention to sounds or music",
-   "ex": "We listened to the radio in the car.",
-   "lessons": [
-    "a1p_11_what_did_you_do",
-    "qf_vocab_listen_hear",
-    "qf_collocation_pay_attention"
    ]
   },
   "happen": {
@@ -163454,15 +164154,6 @@ window.WORDBANK={
     "qf_falsefriend_italian_estate"
    ]
   },
-  "soft": {
-   "w": "soft",
-   "pos": "adj",
-   "def": "not hard; pleasant to touch",
-   "ex": "This pillow is very soft and comfortable.",
-   "lessons": [
-    "qf_falsefriend_italian_morbido"
-   ]
-  },
   "morbid": {
    "w": "morbid",
    "pos": "adj",
@@ -167846,15 +168537,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "usual and accepted ways of behaving",
    "ex": "Social norms differ from country to country.",
-   "lessons": [
-    "su_a2_58_preparing_for_new_cultures"
-   ]
-  },
-  "outgoing": {
-   "w": "outgoing",
-   "pos": "adj",
-   "def": "friendly and enjoying meeting people",
-   "ex": "She is very outgoing and makes friends easily.",
    "lessons": [
     "su_a2_58_preparing_for_new_cultures"
    ]
