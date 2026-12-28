@@ -4281,6 +4281,24 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "fahrenheit_451_bookclub",
+   "title": "Fahrenheit 451 by Ray Bradbury",
+   "level": "",
+   "words": [
+    "ban",
+    "ashes",
+    "flamethrower",
+    "distraction",
+    "shallow",
+    "offend",
+    "ignorance",
+    "conscience",
+    "curious",
+    "fugitive",
+    "memorise"
+   ]
+  },
+  {
    "id": "gr_c1_either_way",
    "title": "Either Way: twelve ways to argue a choice",
    "level": "",
@@ -58857,6 +58875,7 @@ window.WORDBANK={
    "ex": "Several countries banned the novel, so shops could not sell it.",
    "lessons": [
     "bc_airbnb_a2b1",
+    "fahrenheit_451_bookclub",
     "lady_chatterley_bookclub",
     "lesson_24_environment_sustainability",
     "talk_cars_in_cities_a2b1",
@@ -61326,11 +61345,12 @@ window.WORDBANK={
   },
   "conscience": {
    "w": "conscience",
-   "pos": "n",
+   "pos": "noun",
    "def": "The inner sense that tells you whether something is right or wrong.",
    "ex": "He refused to fight in the war on grounds of conscience, saying his beliefs would not let him take part, whatever it cost him.",
    "lessons": [
     "bc_hannah_arendt_c1",
+    "fahrenheit_451_bookclub",
     "short_history_muhammad_ali",
     "short_history_the_manhattan_project",
     "thinker_b2_13_augustine",
@@ -66240,11 +66260,12 @@ window.WORDBANK={
   },
   "fugitive": {
    "w": "fugitive",
-   "pos": "n",
+   "pos": "noun",
    "def": "a person who is running away or hiding, usually from the law or from capture.",
-   "ex": "",
+   "ex": "The fugitive slept in a different place every night.",
    "lessons": [
     "behind_the_screen_blade_runner",
+    "fahrenheit_451_bookclub",
     "odyssey_robert_i",
     "short_history_db_cooper",
     "short_history_ned_kelly",
@@ -72406,6 +72427,7 @@ window.WORDBANK={
    "ex": "Turn off your messages so there are no distractions during the test.",
    "lessons": [
     "duolingo_det_practice_3",
+    "fahrenheit_451_bookclub",
     "tib_eisenhower_b2",
     "su_a2_44_working_smarter",
     "boredom_is_a_superpower_lesson",
@@ -73432,6 +73454,85 @@ window.WORDBANK={
    "lessons": [
     "exam_c1_ielts_speaking_journey",
     "sp_b2_51_idiomatic"
+   ]
+  },
+  "ashes": {
+   "w": "ashes",
+   "pos": "n, plural",
+   "def": "the soft grey powder that is left after something has burned",
+   "ex": "The fire was out. In the fireplace there was only a small grey pile of ashes. Somebody had burnt a lot of paper.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "techniques_jekyll_and_hyde_2_a2b1",
+    "rs_y8_sum2_12_04"
+   ]
+  },
+  "flamethrower": {
+   "w": "flamethrower",
+   "pos": "noun",
+   "def": "a weapon that shoots out a stream of fire",
+   "ex": "The soldier carried a heavy flamethrower on his back.",
+   "lessons": [
+    "fahrenheit_451_bookclub"
+   ]
+  },
+  "shallow": {
+   "w": "shallow",
+   "pos": "adjective",
+   "def": "not interested in serious ideas or real feelings",
+   "ex": "Their conversation was shallow: clothes, cars and nothing else.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "lesson_ocean_speaking_EXPANDED"
+   ]
+  },
+  "offend": {
+   "w": "offend",
+   "pos": "verb",
+   "def": "to make someone feel upset or insulted by what you say or do",
+   "ex": "I didn't want to offend her, so I chose my words carefully.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "speaking_c1_the_tone_desk_home_and_school",
+    "sp_b2_58_diplomatic"
+   ]
+  },
+  "ignorance": {
+   "w": "ignorance",
+   "pos": "noun",
+   "def": "not knowing something that you should know",
+   "ex": "His ignorance of history surprised the whole class.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "wp_10_shadows_on_the_wall"
+   ]
+  },
+  "curious": {
+   "w": "curious",
+   "pos": "adjective",
+   "def": "wanting to know or learn about something",
+   "ex": "The curious little boy opened every cupboard in the house.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "odyssey_james_iv_scot",
+    "explore_all_first_lesson_intro",
+    "short_history_leonardo_da_vinci_a2b1",
+    "lesson_21_reported_questions_commands"
+   ]
+  },
+  "memorise": {
+   "w": "memorise",
+   "pos": "verb",
+   "def": "to learn something so well that you can repeat it without looking",
+   "ex": "Actors have to memorise hundreds of lines.",
+   "lessons": [
+    "fahrenheit_451_bookclub",
+    "tib_blooms_b2",
+    "rs_y7_spr1_03_01",
+    "b1_59_leaving_again_goodbye",
+    "bc_explain_intuitively_c1",
+    "sp_a2_07_comparing_things",
+    "lesson-05-linking-story"
    ]
   },
   "trade-off": {
@@ -81631,18 +81732,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "odyssey_james_iv_scot"
-   ]
-  },
-  "curious": {
-   "w": "curious",
-   "pos": "adj",
-   "def": "wanting to know things.",
-   "ex": "He was curious about science.",
-   "lessons": [
-    "odyssey_james_iv_scot",
-    "explore_all_first_lesson_intro",
-    "short_history_leonardo_da_vinci_a2b1",
-    "lesson_21_reported_questions_commands"
    ]
   },
   "stepfather": {
@@ -97996,16 +98085,6 @@ window.WORDBANK={
     "acad_b1_01_classroom_english"
    ]
   },
-  "offend": {
-   "w": "offend",
-   "pos": "verb",
-   "def": "make somebody upset or annoyed, often without meaning to",
-   "ex": "I didn't want to offend her, so I chose my words carefully.",
-   "lessons": [
-    "speaking_c1_the_tone_desk_home_and_school",
-    "sp_b2_58_diplomatic"
-   ]
-  },
   "runner": {
    "w": "runner",
    "pos": "noun",
@@ -103728,16 +103807,6 @@ window.WORDBANK={
     "st_pro_01_architecture_of_story",
     "curious_conversations_02_languages",
     "ielts_task1_phrase_flip_b2"
-   ]
-  },
-  "ashes": {
-   "w": "ashes",
-   "pos": "n, plural",
-   "def": "the soft grey powder that is left after a fire. \"There were ashes on the floor near the fireplace.\"",
-   "ex": "The fire was out. In the fireplace there was only a small grey pile of ashes. Somebody had burnt a lot of paper.",
-   "lessons": [
-    "techniques_jekyll_and_hyde_2_a2b1",
-    "rs_y8_sum2_12_04"
    ]
   },
   "murderer": {
@@ -109846,20 +109915,6 @@ window.WORDBANK={
     "sp_c1_69_analytical_frameworks",
     "b2_17_a_captivating_structure",
     "acad_b1_18_listening_lectures"
-   ]
-  },
-  "memorise": {
-   "w": "memorise",
-   "pos": "",
-   "def": "“She had memorised the dates but couldn't explain what happened.”",
-   "ex": "",
-   "lessons": [
-    "tib_blooms_b2",
-    "rs_y7_spr1_03_01",
-    "b1_59_leaving_again_goodbye",
-    "bc_explain_intuitively_c1",
-    "sp_a2_07_comparing_things",
-    "lesson-05-linking-story"
    ]
   },
   "thinking": {
@@ -141573,15 +141628,6 @@ window.WORDBANK={
     "lesson_ocean_speaking_EXPANDED"
    ]
   },
-  "shallow": {
-   "w": "shallow",
-   "pos": "adj",
-   "def": "not deep, with the bottom close to the surface",
-   "ex": "The children played in the shallow water near the beach.",
-   "lessons": [
-    "lesson_ocean_speaking_EXPANDED"
-   ]
-  },
   "pile on": {
    "w": "pile on",
    "pos": "phr v",
@@ -149875,15 +149921,6 @@ window.WORDBANK={
    "ex": "The novel warns about the dangers of totalitarianism.",
    "lessons": [
     "wp_09_the_just_city"
-   ]
-  },
-  "ignorance": {
-   "w": "ignorance",
-   "pos": "n",
-   "def": "a lack of knowledge or information about something",
-   "ex": "His ignorance of the rules cost the team a point.",
-   "lessons": [
-    "wp_10_shadows_on_the_wall"
    ]
   },
   "blinding": {
