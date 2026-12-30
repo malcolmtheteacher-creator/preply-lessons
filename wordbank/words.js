@@ -52258,14 +52258,11 @@ window.WORDBANK={
    "title": "Money and Numbers at Work",
    "level": "B2/C1",
    "words": [
-    "break the news",
+    "in the region of",
+    "be down to",
+    "to put it simply",
     "bigger picture",
-    "false economy",
-    "wishful thinking",
-    "on the safe side",
-    "own up to",
-    "in plain English",
-    "pay off"
+    "hardly any"
    ]
   },
   {
@@ -52273,14 +52270,11 @@ window.WORDBANK={
    "title": "Running a Small Company",
    "level": "B2/C1",
    "words": [
-    "take the plunge",
-    "break even",
-    "hit the ground running",
-    "wear many hats",
-    "bottleneck",
-    "cash flow",
-    "put your foot down",
-    "have second thoughts"
+    "take over",
+    "follow up on",
+    "sleep on it",
+    "see how it goes",
+    "go on like this"
    ]
   },
   {
@@ -52288,14 +52282,11 @@ window.WORDBANK={
    "title": "Law and Contracts",
    "level": "B2/C1",
    "words": [
-    "small print",
-    "loophole",
+    "talk someone through",
     "put it in writing",
-    "liable for",
-    "settle out of court",
-    "cut your losses",
-    "in confidence",
-    "boil down to"
+    "as I understood it",
+    "sort something out",
+    "provided that"
    ]
   },
   {
@@ -52303,14 +52294,11 @@ window.WORDBANK={
    "title": "Customers",
    "level": "B2/C1",
    "words": [
-    "calm someone down",
-    "word of mouth",
-    "undercut",
-    "value for money",
-    "hard sell",
-    "at short notice",
-    "bend over backwards",
-    "in a nutshell"
+    "I can see why",
+    "look into",
+    "what I can do is",
+    "sound fair",
+    "exactly"
    ]
   },
   {
@@ -52318,14 +52306,11 @@ window.WORDBANK={
    "title": "Making a Deal",
    "level": "B2/C1",
    "words": [
-    "asking price",
-    "meet halfway",
-    "win-win",
-    "common ground",
-    "make a case for",
-    "hold your nerve",
-    "deal-breaker",
-    "break the ice"
+    "have in mind",
+    "room to move",
+    "meet in the middle",
+    "that doesn’t work for us",
+    "even though"
    ]
   },
   {
@@ -52333,14 +52318,11 @@ window.WORDBANK={
    "title": "Managing People",
    "level": "B2/C1",
    "words": [
-    "bring something up",
-    "beat about the bush",
-    "sugar-coat",
-    "get away with",
-    "walk on eggshells",
-    "passed over",
-    "strike a balance",
-    "soften the blow"
+    "have you got a minute",
+    "appreciate",
+    "I’ve noticed that",
+    "how do you see it",
+    "agree on"
    ]
   }
  ],
@@ -52829,8 +52811,7 @@ window.WORDBANK={
    "def": "when people tell other people about something",
    "ex": "Most of our customers come by word of mouth.",
    "lessons": [
-    "Business-Bootcamp-Lesson5-The-Branding-Challenge",
-    "talk_business_customers_b2c1"
+    "Business-Bootcamp-Lesson5-The-Branding-Challenge"
    ]
   },
   "slogan": {
@@ -59401,8 +59382,7 @@ window.WORDBANK={
    "def": "He owned up to the mistake in the first sentence of the call. Also: own up on its own.",
    "ex": "",
    "lessons": [
-    "bc_ai_report_c1",
-    "talk_business_money_and_numbers_b2c1"
+    "bc_ai_report_c1"
    ]
   },
   "get ahead of": {
@@ -73568,7 +73548,8 @@ window.WORDBANK={
    "def": "be thinking of a particular idea or plan",
    "ex": "Do you have another topic in mind?",
    "lessons": [
-    "duolingo_det_practice_4"
+    "duolingo_det_practice_4",
+    "talk_business_making_a_deal_b2c1"
    ]
   },
   "goods": {
@@ -74617,8 +74598,7 @@ window.WORDBANK={
     "gr_c1_either_way",
     "htp_c1_03_the_deal",
     "nq_02_which_c1",
-    "skills_c1_senior_interview_5_closing",
-    "talk_business_making_a_deal_b2c1"
+    "skills_c1_senior_interview_5_closing"
    ]
   },
   "toss-up": {
@@ -75395,8 +75375,7 @@ window.WORDBANK={
     "skills_b2c1_playing_a_different_game",
     "ielts_writing_advantages_disadvantages_essay",
     "sp_prep_c1_71",
-    "may_might_could_professional",
-    "talk_business_customers_b2c1"
+    "may_might_could_professional"
    ]
   },
   "evaluate": {
@@ -78108,8 +78087,7 @@ window.WORDBANK={
     "bc_software_technical_debt_c1",
     "scenario-lessons",
     "lesson-21-speed-memorization",
-    "academic_writing_error_correction_interactive",
-    "talk_business_running_a_small_company_b2c1"
+    "academic_writing_error_correction_interactive"
    ]
   },
   "diversify": {
@@ -98855,7 +98833,8 @@ window.WORDBANK={
    "def": "“If we could meet in the middle at €190,000, I would accept.” Use it only when you are ready to close: it signals that you will settle.",
    "ex": "",
    "lessons": [
-    "skills_c1_senior_interview_5_closing"
+    "skills_c1_senior_interview_5_closing",
+    "talk_business_making_a_deal_b2c1"
    ]
   },
   "rude": {
@@ -100260,8 +100239,7 @@ window.WORDBANK={
    "def": "to do something big after thinking about it for a while",
    "ex": "They took the plunge and got married.",
    "lessons": [
-    "talk_choices_and_second_chances_b2c1",
-    "talk_business_running_a_small_company_b2c1"
+    "talk_choices_and_second_chances_b2c1"
    ]
   },
   "get cold feet": {
@@ -101570,8 +101548,7 @@ window.WORDBANK={
    "def": "to stay calm in a difficult moment",
    "ex": "Hold your nerve and wait for a better offer.",
    "lessons": [
-    "talk_football_b2c1",
-    "talk_business_making_a_deal_b2c1"
+    "talk_football_b2c1"
    ]
   },
   "jump on the bandwagon": {
@@ -103017,8 +102994,7 @@ window.WORDBANK={
    "def": "each person gives a little, so you agree in the middle",
    "ex": "I wanted Italian food and he wanted pizza, so we met halfway.",
    "lessons": [
-    "talk_looking_back_on_the_year_a2b1",
-    "talk_business_making_a_deal_b2c1"
+    "talk_looking_back_on_the_year_a2b1"
    ]
   },
   "tired out": {
@@ -103659,7 +103635,8 @@ window.WORDBANK={
    "lessons": [
     "talk_money_and_spending_b2c1",
     "ml_15_the_big_favour",
-    "bc_creative_decision_making_b2c1"
+    "bc_creative_decision_making_b2c1",
+    "talk_business_running_a_small_company_b2c1"
    ]
   },
   "built to last": {
@@ -103983,8 +103960,7 @@ window.WORDBANK={
    "ex": "A silly game broke the ice.",
    "lessons": [
     "talk_rules_and_manners_b2c1",
-    "b1_23_business_travel_socialising",
-    "talk_business_making_a_deal_b2c1"
+    "b1_23_business_travel_socialising"
    ]
   },
   "awkward": {
@@ -104474,8 +104450,7 @@ window.WORDBANK={
    "def": "the details in an agreement that people often miss",
    "ex": "It was all in the small print.",
    "lessons": [
-    "talk_technology_in_daily_life_b2c1",
-    "talk_business_law_and_contracts_b2c1"
+    "talk_technology_in_daily_life_b2c1"
    ]
   },
   "undivided attention": {
@@ -105622,8 +105597,7 @@ window.WORDBANK={
    "def": "to be very careful not to upset someone",
    "ex": "I am tired of walking on eggshells.",
    "lessons": [
-    "talk_who_is_in_control_b2c1",
-    "talk_business_managing_people_b2c1"
+    "talk_who_is_in_control_b2c1"
    ]
   },
   "hidden agenda": {
@@ -110642,8 +110616,7 @@ window.WORDBANK={
    "def": "= with very little warning or preparation time. Opposite: well in advance. Also: a moment's notice, give notice.",
    "ex": "",
    "lessons": [
-    "techniques_the_open_window",
-    "talk_business_customers_b2c1"
+    "techniques_the_open_window"
    ]
   },
   "romance": {
@@ -114493,7 +114466,8 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "tib_tuckman_b2",
-    "b2_71_work_life_balance"
+    "b2_71_work_life_balance",
+    "talk_business_running_a_small_company_b2c1"
    ]
   },
   "stage": {
@@ -116795,8 +116769,7 @@ window.WORDBANK={
    "def": "and to get up to speed (also to bring someone up to speed). Worth noticing that the first is what employers say they want and the second is what actually happens — and that saying \"I'm still getting up to speed on that\" is a completely respectable sentence in week two.",
    "ex": "",
    "lessons": [
-    "work_story_first_person_to_say_red",
-    "talk_business_running_a_small_company_b2c1"
+    "work_story_first_person_to_say_red"
    ]
   },
   "mandarin": {
@@ -125305,8 +125278,7 @@ window.WORDBANK={
    "def": "good for everyone involved in a deal or situation",
    "ex": "We found a win-win solution that saved both companies money.",
    "lessons": [
-    "bc_win_win_negotiations_b2c1",
-    "talk_business_making_a_deal_b2c1"
+    "bc_win_win_negotiations_b2c1"
    ]
   },
   "preserve": {
@@ -128226,8 +128198,7 @@ window.WORDBANK={
    "def": "a small gap in a rule that lets you avoid it",
    "ex": "They found a loophole and got in for free.",
    "lessons": [
-    "rp_23_buying_tickets_for_a_show",
-    "talk_business_law_and_contracts_b2c1"
+    "rp_23_buying_tickets_for_a_show"
    ]
   },
   "ticket": {
@@ -129355,8 +129326,7 @@ window.WORDBANK={
    "lessons": [
     "skills_b1b2_trade_fair_networking",
     "b2_10_getting_a_pay_rise",
-    "sp_prep_b1_31",
-    "talk_business_making_a_deal_b2c1"
+    "sp_prep_b1_31"
    ]
   },
   "transactional": {
@@ -129547,7 +129517,8 @@ window.WORDBANK={
    "def": "space to change your position in a negotiation",
    "ex": "There is not much room to move on price.",
    "lessons": [
-    "skills_c1_trade_fair_closing_deals"
+    "skills_c1_trade_fair_closing_deals",
+    "talk_business_making_a_deal_b2c1"
    ]
   },
   "revisit": {
@@ -135890,7 +135861,8 @@ window.WORDBANK={
    "lessons": [
     "su_a2_50_getting_in_touch",
     "b2_54_persuasion_at_work",
-    "a1p_29_making_suggestions"
+    "a1p_29_making_suggestions",
+    "talk_business_managing_people_b2c1"
    ]
   },
   "occasionally": {
@@ -140930,8 +140902,7 @@ window.WORDBANK={
    "def": "the movement of money into and out of a business",
    "ex": "Late payments caused serious cash flow problems.",
    "lessons": [
-    "c1_pro_22_supply_chain",
-    "talk_business_running_a_small_company_b2c1"
+    "c1_pro_22_supply_chain"
    ]
   },
   "interaction": {
@@ -143225,8 +143196,7 @@ window.WORDBANK={
    "def": "to have as the most basic or important point",
    "ex": "The whole argument boils down to money.",
    "lessons": [
-    "epicurean_30_epicureanism_today",
-    "talk_business_law_and_contracts_b2c1"
+    "epicurean_30_epicureanism_today"
    ]
   },
   "contemporary": {
@@ -145149,8 +145119,7 @@ window.WORDBANK={
    "def": "to make bad news less painful",
    "ex": "She bought cake to soften the blow of the news.",
    "lessons": [
-    "lf_20_being_dumped",
-    "talk_business_managing_people_b2c1"
+    "lf_20_being_dumped"
    ]
   },
   "beg": {
@@ -145602,8 +145571,7 @@ window.WORDBANK={
    "def": "told privately, expecting it to stay secret",
    "ex": "She told me about her new job in confidence.",
    "lessons": [
-    "ml_13_the_apology",
-    "talk_business_law_and_contracts_b2c1"
+    "ml_13_the_apology"
    ]
   },
   "fair enough": {
@@ -148471,8 +148439,7 @@ window.WORDBANK={
    "def": "being careful to avoid any risk",
    "ex": "Leave early, just to be on the safe side.",
    "lessons": [
-    "rp_05_at_the_airport",
-    "talk_business_money_and_numbers_b2c1"
+    "rp_05_at_the_airport"
    ]
   },
   "these things happen": {
@@ -152138,8 +152105,7 @@ window.WORDBANK={
    "def": "to tell someone important and usually bad information",
    "ex": "She had to break the news about the accident to his family.",
    "lessons": [
-    "wk_27_breaking_the_news",
-    "talk_business_money_and_numbers_b2c1"
+    "wk_27_breaking_the_news"
    ]
   },
   "vagueness": {
@@ -155557,8 +155523,7 @@ window.WORDBANK={
    "def": "to find a fair middle point between two things",
    "ex": "It is hard to strike a balance between work and family.",
    "lessons": [
-    "b2_71_work_life_balance",
-    "talk_business_managing_people_b2c1"
+    "b2_71_work_life_balance"
    ]
   },
   "miss out": {
@@ -155720,7 +155685,8 @@ window.WORDBANK={
    "def": "to examine or investigate something",
    "ex": "I will look into the problem and call you back.",
    "lessons": [
-    "b2_79_making_a_complaint"
+    "b2_79_making_a_complaint",
+    "talk_business_customers_b2c1"
    ]
   },
   "humanity": {
@@ -155893,8 +155859,7 @@ window.WORDBANK={
    "def": "the feeling that what you paid was worth it",
    "ex": "Clients want to see value for money, not just a lower fee.",
    "lessons": [
-    "b2_94_accounting_fee_pushback",
-    "talk_business_customers_b2c1"
+    "b2_94_accounting_fee_pushback"
    ]
   },
   "line item": {
@@ -165760,7 +165725,8 @@ window.WORDBANK={
    "ex": "Exactly, that is what I was trying to say.",
    "lessons": [
     "sp_a2_18_agreeing_disagreeing",
-    "sp_prep_a2_18"
+    "sp_prep_a2_18",
+    "talk_business_customers_b2c1"
    ]
   },
   "thinking time": {
@@ -166637,8 +166603,7 @@ window.WORDBANK={
    "def": "in a very short and clear way",
    "ex": "In a nutshell, the project failed because of poor planning.",
    "lessons": [
-    "sp_prep_b2_51",
-    "talk_business_customers_b2c1"
+    "sp_prep_b2_51"
    ]
   },
   "evade": {
@@ -167023,7 +166988,8 @@ window.WORDBANK={
    "def": "only if a certain condition is met",
    "ex": "You can borrow my bike, provided that you return it tomorrow.",
    "lessons": [
-    "sp_prep_c1_64"
+    "sp_prep_c1_64",
+    "talk_business_law_and_contracts_b2c1"
    ]
   },
   "underlying interests": {
@@ -172667,209 +172633,191 @@ window.WORDBANK={
     "sf_a1_21_the_stock_check"
    ]
   },
+  "in the region of": {
+   "w": "in the region of",
+   "pos": "phr",
+   "def": "about; not the exact number",
+   "ex": "It costs somewhere in the region of $40,000.",
+   "lessons": [
+    "talk_business_money_and_numbers_b2c1"
+   ]
+  },
+  "be down to": {
+   "w": "be down to",
+   "pos": "phr",
+   "def": "to be because of something",
+   "ex": "This is largely down to the bad weather.",
+   "lessons": [
+    "talk_business_money_and_numbers_b2c1"
+   ]
+  },
+  "to put it simply": {
+   "w": "to put it simply",
+   "pos": "phr",
+   "def": "used before you explain something in an easy way",
+   "ex": "To put it simply, we spend more than we earn.",
+   "lessons": [
+    "talk_business_money_and_numbers_b2c1"
+   ]
+  },
   "bigger picture": {
    "w": "bigger picture",
    "pos": "n",
-   "def": "the whole situation, not just one part of it.",
-   "ex": "One bad month is not the bigger picture.",
+   "def": "the whole situation, not just one part of it",
+   "ex": "If you look at the bigger picture, it was a good year.",
    "lessons": [
     "talk_business_money_and_numbers_b2c1"
    ]
   },
-  "false economy": {
-   "w": "false economy",
-   "pos": "n",
-   "def": "something that saves money now but costs more later.",
-   "ex": "Buying cheap tools is a false economy.",
-   "lessons": [
-    "talk_business_money_and_numbers_b2c1"
-   ]
-  },
-  "wishful thinking": {
-   "w": "wishful thinking",
-   "pos": "n",
-   "def": "believing something because you want it to be true.",
-   "ex": "Double the sales? That’s wishful thinking.",
-   "lessons": [
-    "talk_business_money_and_numbers_b2c1"
-   ]
-  },
-  "in plain English": {
-   "w": "in plain English",
+  "hardly any": {
+   "w": "hardly any",
    "pos": "phr",
-   "def": "in simple, clear words.",
-   "ex": "Can you say that in plain English?",
+   "def": "almost none",
+   "ex": "There’s hardly any money left for training.",
    "lessons": [
     "talk_business_money_and_numbers_b2c1"
    ]
   },
-  "pay off": {
-   "w": "pay off",
-   "pos": "phr",
-   "def": "bring a good result after some time.",
-   "ex": "All that training has really paid off.",
-   "lessons": [
-    "talk_business_money_and_numbers_b2c1"
-   ]
-  },
-  "break even": {
-   "w": "break even",
-   "pos": "phr",
-   "def": "earn as much as you spend: no profit, no loss.",
-   "ex": "Most cafés don’t break even in the first year.",
+  "follow up on": {
+   "w": "follow up on",
+   "pos": "phr v",
+   "def": "to contact someone again about something",
+   "ex": "I’m just following up on the bill from May.",
    "lessons": [
     "talk_business_running_a_small_company_b2c1"
    ]
   },
-  "wear many hats": {
-   "w": "wear many hats",
+  "see how it goes": {
+   "w": "see how it goes",
    "pos": "phr",
-   "def": "do many different jobs.",
-   "ex": "In a small company, everyone wears many hats.",
+   "def": "to try something first, then decide",
+   "ex": "Let’s start small and see how it goes.",
    "lessons": [
     "talk_business_running_a_small_company_b2c1"
    ]
   },
-  "put your foot down": {
-   "w": "put your foot down",
+  "go on like this": {
+   "w": "go on like this",
    "pos": "phr",
-   "def": "say firmly that something must stop or change.",
-   "ex": "After three months, she put her foot down.",
+   "def": "to continue in the same bad way",
+   "ex": "I’m afraid we can’t go on like this.",
    "lessons": [
     "talk_business_running_a_small_company_b2c1"
    ]
   },
-  "have second thoughts": {
-   "w": "have second thoughts",
-   "pos": "phr",
-   "def": "start to feel unsure about a decision.",
-   "ex": "The night before, he had second thoughts.",
+  "talk someone through": {
+   "w": "talk someone through",
+   "pos": "phr v",
+   "def": "to explain something to someone, step by step",
+   "ex": "Could you talk me through this part?",
    "lessons": [
-    "talk_business_running_a_small_company_b2c1"
+    "talk_business_law_and_contracts_b2c1"
    ]
   },
   "put it in writing": {
    "w": "put it in writing",
    "pos": "phr",
-   "def": "write down what you agreed.",
-   "ex": "That sounds good. Could you put it in writing?",
+   "def": "to write down what you agreed",
+   "ex": "That sounds great. Could we put that in writing?",
    "lessons": [
     "talk_business_law_and_contracts_b2c1"
    ]
   },
-  "liable for": {
-   "w": "liable for",
+  "as I understood it": {
+   "w": "as I understood it",
    "pos": "phr",
-   "def": "have to pay for harm, by law.",
-   "ex": "The shop may be liable for the accident.",
+   "def": "a polite way to say what you think was agreed",
+   "ex": "As I understood it, we agreed on $5,000.",
    "lessons": [
     "talk_business_law_and_contracts_b2c1"
    ]
   },
-  "settle out of court": {
-   "w": "settle out of court",
-   "pos": "phr",
-   "def": "end an argument with an agreement, not a judge.",
-   "ex": "In the end, they settled out of court.",
+  "sort something out": {
+   "w": "sort something out",
+   "pos": "phr v",
+   "def": "to fix a problem",
+   "ex": "I’m sure we can sort this out between us.",
    "lessons": [
     "talk_business_law_and_contracts_b2c1"
    ]
   },
-  "cut your losses": {
-   "w": "cut your losses",
+  "I can see why": {
+   "w": "I can see why",
    "pos": "phr",
-   "def": "stop now, before you lose more.",
-   "ex": "Sometimes it’s better to cut your losses.",
-   "lessons": [
-    "talk_business_law_and_contracts_b2c1"
-   ]
-  },
-  "calm someone down": {
-   "w": "calm someone down",
-   "pos": "phr",
-   "def": "help someone to feel less angry.",
-   "ex": "She calmed him down with a cup of tea.",
+   "def": "I understand the reason for your feelings",
+   "ex": "I can see why you’re upset.",
    "lessons": [
     "talk_business_customers_b2c1"
    ]
   },
-  "hard sell": {
-   "w": "hard sell",
-   "pos": "n",
-   "def": "pushing people strongly to buy.",
-   "ex": "I walked out because of the hard sell.",
-   "lessons": [
-    "talk_business_customers_b2c1"
-   ]
-  },
-  "bend over backwards": {
-   "w": "bend over backwards",
+  "what I can do is": {
+   "w": "what I can do is",
    "pos": "phr",
-   "def": "try very hard to help someone.",
-   "ex": "We bend over backwards for our customers.",
+   "def": "a positive way to make a different offer",
+   "ex": "What I can do is send it tomorrow.",
    "lessons": [
     "talk_business_customers_b2c1"
    ]
   },
-  "asking price": {
-   "w": "asking price",
-   "pos": "n",
-   "def": "the price the seller first says.",
-   "ex": "The asking price is $7,000.",
+  "sound fair": {
+   "w": "sound fair",
+   "pos": "phr",
+   "def": "to seem right to both sides",
+   "ex": "Does that sound fair to you?",
+   "lessons": [
+    "talk_business_customers_b2c1"
+   ]
+  },
+  "that doesn’t work for us": {
+   "w": "that doesn’t work for us",
+   "pos": "phr",
+   "def": "a polite, clear way to say no",
+   "ex": "I’m afraid that doesn’t work for us.",
    "lessons": [
     "talk_business_making_a_deal_b2c1"
    ]
   },
-  "make a case for": {
-   "w": "make a case for",
-   "pos": "phr",
-   "def": "give good reasons for something.",
-   "ex": "She made a strong case for a pay rise.",
+  "even though": {
+   "w": "even though",
+   "pos": "conj",
+   "def": "used to say that one fact does not change another",
+   "ex": "Even though we love the room, it’s more than we can pay.",
    "lessons": [
     "talk_business_making_a_deal_b2c1"
    ]
   },
-  "bring something up": {
-   "w": "bring something up",
+  "have you got a minute": {
+   "w": "have you got a minute",
    "pos": "phr",
-   "def": "start to talk about a subject.",
-   "ex": "I need to bring something up, and it isn’t easy.",
+   "def": "a calm way to begin a talk",
+   "ex": "Have you got a minute? There’s something I’d like to talk about.",
    "lessons": [
     "talk_business_managing_people_b2c1"
    ]
   },
-  "beat about the bush": {
-   "w": "beat about the bush",
+  "I’ve noticed that": {
+   "w": "I’ve noticed that",
    "pos": "phr",
-   "def": "talk around a problem without saying it.",
-   "ex": "Don’t beat about the bush. Just tell me.",
+   "def": "a way to name a problem as a fact, not an attack",
+   "ex": "I’ve noticed that you’ve come in late this week.",
    "lessons": [
     "talk_business_managing_people_b2c1"
    ]
   },
-  "sugar-coat": {
-   "w": "sugar-coat",
-   "pos": "v",
-   "def": "make bad news sound better than it is.",
-   "ex": "I won’t sugar-coat it: the report had mistakes.",
+  "how do you see it": {
+   "w": "how do you see it",
+   "pos": "phr",
+   "def": "what do you think about this?",
+   "ex": "That’s how it looks to me. How do you see it?",
    "lessons": [
     "talk_business_managing_people_b2c1"
    ]
   },
-  "get away with": {
-   "w": "get away with",
-   "pos": "phr",
-   "def": "do something bad and have no trouble.",
-   "ex": "He gets away with it because he sells so much.",
-   "lessons": [
-    "talk_business_managing_people_b2c1"
-   ]
-  },
-  "passed over": {
-   "w": "passed over",
-   "pos": "phr",
-   "def": "not be chosen when you hoped to be.",
-   "ex": "He was passed over again this year.",
+  "agree on": {
+   "w": "agree on",
+   "pos": "phr v",
+   "def": "to decide something together",
+   "ex": "What can we agree on from here?",
    "lessons": [
     "talk_business_managing_people_b2c1"
    ]
