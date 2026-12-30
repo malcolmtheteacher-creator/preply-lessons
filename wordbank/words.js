@@ -4644,6 +4644,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "ielts_task1_maps_what_changed",
+   "title": "IELTS Maps: Before and After, What Changed?",
+   "level": "",
+   "words": [
+    "demolish",
+    "replace",
+    "convert",
+    "extend",
+    "opposite",
+    "beside",
+    "untouched",
+    "noticeable"
+   ]
+  },
+  {
    "id": "ielts_task1_paraphrase_paragraph2",
    "title": "Paraphrase the Question: IELTS Bar Chart, Paragraph 2 and Speaking",
    "level": "",
@@ -4672,6 +4687,36 @@ window.WORDBANK={
     "respectively",
     "percentage point",
     "paraphrase"
+   ]
+  },
+  {
+   "id": "ielts_task1_pie_charts_slices",
+   "title": "IELTS Pie Charts: Words for Slices and a Whole Answer",
+   "level": "",
+   "words": [
+    "share",
+    "proportion",
+    "account for",
+    "make up",
+    "remaining",
+    "decline",
+    "swap",
+    "fivefold"
+   ]
+  },
+  {
+   "id": "ielts_task1_process_step_by_step",
+   "title": "IELTS Process Diagram: How an Ice Rink Is Made",
+   "level": "",
+   "words": [
+    "stage",
+    "consist of",
+    "layer",
+    "surface",
+    "pump",
+    "freeze",
+    "smooth",
+    "cycle"
    ]
   },
   {
@@ -58861,6 +58906,7 @@ window.WORDBANK={
    "ex": "Add a reason to extend your answer.",
    "lessons": [
     "b1_26_ielts_speaking_practice",
+    "ielts_task1_maps_what_changed",
     "odyssey_william_iv"
    ]
   },
@@ -62108,13 +62154,14 @@ window.WORDBANK={
   },
   "replace": {
    "w": "replace",
-   "pos": "v",
+   "pos": "verb",
    "def": "To put a new thing in the place of an old one.",
-   "ex": "Would machines replace translators completely?",
+   "ex": "The market square was replaced by a shopping centre.",
    "lessons": [
     "bc_golive_a2b1",
     "bc_kodak_a2b1",
     "bc_translation_a2b1",
+    "ielts_task1_maps_what_changed",
     "rs_y8_aut1_07_03",
     "talk_robots_and_jobs_a2b1"
    ]
@@ -62937,6 +62984,7 @@ window.WORDBANK={
     "bc_microsoft_a2b1",
     "bc_onlinetherapy_a2b1",
     "bc_rivian_ev_a2b1",
+    "ielts_task1_pie_charts_slices",
     "ielts_task_1_lesson_3_bar_pie",
     "odyssey_harthacnut",
     "psyp_09_does_the_method_matter_a2b1",
@@ -73170,6 +73218,7 @@ window.WORDBANK={
    "ex": "Christians believe nobody should ever be forced to convert.",
    "lessons": [
     "discuss_c1_what_is_energy",
+    "ielts_task1_maps_what_changed",
     "odyssey_background",
     "rs_y10_spr2_22_04",
     "rs_y11_aut1_25_02",
@@ -76223,6 +76272,7 @@ window.WORDBANK={
     "ielts_spelling_four_traps",
     "ielts_task1_band8_models",
     "ielts_task1_phrase_cheatsheet",
+    "ielts_task1_pie_charts_slices",
     "ielts_task_1_lesson_3_bar_pie",
     "ielts_task_1_master_lesson",
     "tib_pareto_b2",
@@ -76276,11 +76326,12 @@ window.WORDBANK={
   },
   "decline": {
    "w": "decline",
-   "pos": "v",
+   "pos": "verb",
    "def": "to go down or become less",
    "ex": "Tormented by the injustice, he declined rapidly and wasted away.",
    "lessons": [
     "ielts_spelling_four_traps",
+    "ielts_task1_pie_charts_slices",
     "odyssey_ire_eoganacht",
     "techniques_a_piece_of_string",
     "techniques_the_yellow_wallpaper",
@@ -76317,6 +76368,7 @@ window.WORDBANK={
    "ex": "Solar power accounted for only 12% of all electricity.",
    "lessons": [
     "ielts_task1_band8_models",
+    "ielts_task1_pie_charts_slices",
     "ielts_task_1_lesson_3_bar_pie",
     "c2_01_the_way_things_are_going",
     "ielts_task1_compare_gauntlet_b2"
@@ -76328,7 +76380,8 @@ window.WORDBANK={
    "def": "five times as big",
    "ex": "Westlake saw a more than fivefold rise in international students.",
    "lessons": [
-    "ielts_task1_band8_models"
+    "ielts_task1_band8_models",
+    "ielts_task1_pie_charts_slices"
    ]
   },
   "level off": {
@@ -76351,7 +76404,58 @@ window.WORDBANK={
    "ex": "The row of small shops has been demolished.",
    "lessons": [
     "ielts_task1_band8_models",
+    "ielts_task1_maps_what_changed",
     "wp_30_the_razor"
+   ]
+  },
+  "opposite": {
+   "w": "opposite",
+   "pos": "preposition",
+   "def": "facing something, on the other side",
+   "ex": "The gallery is opposite the new homes.",
+   "lessons": [
+    "ielts_task1_maps_what_changed",
+    "talk_who_am_i_a2b1",
+    "thinker_b2_02_heraclitus",
+    "thinker_b2_28_hegel",
+    "su_a2_03_getting_around_town",
+    "su_a2_85_getting_around_city",
+    "epicurean_18_vs_stoicism",
+    "sf_a1_09_a_problem_and_the_way",
+    "a1p_17_asking_directions",
+    "a1p_17_asking_directions_fr",
+    "a1_adjectives_describing_things_interactive",
+    "a1_asking_for_directions_interactive",
+    "qf_falsefriend_german_gift"
+   ]
+  },
+  "beside": {
+   "w": "beside",
+   "pos": "preposition",
+   "def": "next to",
+   "ex": "The factory stood beside the river.",
+   "lessons": [
+    "ielts_task1_maps_what_changed",
+    "grammar_a1_09_prepositions_conjunctions_sentence_structure"
+   ]
+  },
+  "untouched": {
+   "w": "untouched",
+   "pos": "adjective",
+   "def": "not changed at all",
+   "ex": "The woods were left untouched.",
+   "lessons": [
+    "ielts_task1_maps_what_changed"
+   ]
+  },
+  "noticeable": {
+   "w": "noticeable",
+   "pos": "adjective",
+   "def": "easy to see",
+   "ex": "The most noticeable changes were on the west side.",
+   "lessons": [
+    "ielts_task1_maps_what_changed",
+    "ielts_spelling_finding_her_voice"
    ]
   },
   "illustrate": {
@@ -76425,6 +76529,125 @@ window.WORDBANK={
     "short_history_rasputin_a2b1",
     "lesson_32_inversion",
     "ielts_task1_gauntlet_b2"
+   ]
+  },
+  "make up": {
+   "w": "make up",
+   "pos": "phrasal verb",
+   "def": "to form a part of something",
+   "ex": "Reading made up only 8% of the total.",
+   "lessons": [
+    "ielts_task1_pie_charts_slices",
+    "ml_23_the_ai_mistake"
+   ]
+  },
+  "remaining": {
+   "w": "remaining",
+   "pos": "adjective",
+   "def": "still left when the other parts are gone",
+   "ex": "The remaining 10% went into savings.",
+   "lessons": [
+    "ielts_task1_pie_charts_slices"
+   ]
+  },
+  "swap": {
+   "w": "swap",
+   "pos": "verb",
+   "def": "to change one thing for another",
+   "ex": "Television and phones almost swapped places.",
+   "lessons": [
+    "ielts_task1_pie_charts_slices",
+    "talk_buying_and_selling_a2b1"
+   ]
+  },
+  "stage": {
+   "w": "stage",
+   "pos": "noun",
+   "def": "one part of a process",
+   "ex": "At this stage, the beans are still green.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "tib_tuckman_b2",
+    "ts_erikson_b2",
+    "writing_academic_english_ch5_process_essays",
+    "rp_23_buying_tickets_for_a_show_a2b1",
+    "ielts_route"
+   ]
+  },
+  "consist of": {
+   "w": "consist of",
+   "pos": "phrasal verb",
+   "def": "to be made of these parts",
+   "ex": "The answer consists of four paragraphs.",
+   "lessons": [
+    "ielts_task1_process_step_by_step"
+   ]
+  },
+  "layer": {
+   "w": "layer",
+   "pos": "noun",
+   "def": "one flat sheet of something on top of another",
+   "ex": "A thin layer of water is added.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "bp_c2_03_why_they_dont_understand_you"
+   ]
+  },
+  "surface": {
+   "w": "surface",
+   "pos": "noun",
+   "def": "the top or outside part of something",
+   "ex": "The surface becomes rough after skating.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "physics_a2b1_02_forces_motion",
+    "c1_pro_28_consulting_frameworks"
+   ]
+  },
+  "pump": {
+   "w": "pump",
+   "pos": "verb",
+   "def": "to push water, air or gas through a pipe",
+   "ex": "Cold water is pumped under the floor.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "ts_john_snow_b2"
+   ]
+  },
+  "freeze": {
+   "w": "freeze",
+   "pos": "verb",
+   "def": "to turn to ice because it is very cold",
+   "ex": "The water freezes on the cold floor.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "physics_a2b1_01_hot_and_cold",
+    "techniques_to_build_a_fire_a2b1",
+    "ct_a2_20_mastery_prep",
+    "ielts_lesson_4b_generating_ideas",
+    "grammar_a1_13_zero_conditional"
+   ]
+  },
+  "smooth": {
+   "w": "smooth",
+   "pos": "adjective",
+   "def": "flat, with no rough parts",
+   "ex": "The machine makes the ice smooth again.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "qf_pronunciation_r_sounds",
+    "qf_pronunciation_th_sounds"
+   ]
+  },
+  "cycle": {
+   "w": "cycle",
+   "pos": "noun",
+   "def": "steps that happen again and again in the same order",
+   "ex": "The last two stages form a cycle.",
+   "lessons": [
+    "ielts_task1_process_step_by_step",
+    "nq_04_what_if_c1",
+    "IELTS-Reading-Practice-Test-8"
    ]
   },
   "compulsory": {
@@ -78500,16 +78723,6 @@ window.WORDBANK={
    "lessons": [
     "nq_04_what_if_c1",
     "talk_fear_and_courage_b2c1"
-   ]
-  },
-  "cycle": {
-   "w": "cycle",
-   "pos": "",
-   "def": "a series of events that repeat. a vicious cycle is one where each bad thing causes the next.",
-   "ex": "",
-   "lessons": [
-    "nq_04_what_if_c1",
-    "IELTS-Reading-Practice-Test-8"
    ]
   },
   "symptom": {
@@ -84816,19 +85029,6 @@ window.WORDBANK={
     "grammar_a1_13_zero_conditional"
    ]
   },
-  "freeze": {
-   "w": "freeze",
-   "pos": "verb",
-   "def": "to change from liquid to solid because of cold",
-   "ex": "Water freezes at zero degrees.",
-   "lessons": [
-    "physics_a2b1_01_hot_and_cold",
-    "techniques_to_build_a_fire_a2b1",
-    "ct_a2_20_mastery_prep",
-    "ielts_lesson_4b_generating_ideas",
-    "grammar_a1_13_zero_conditional"
-   ]
-  },
   "boil": {
    "w": "boil",
    "pos": "v",
@@ -84887,16 +85087,6 @@ window.WORDBANK={
    "ex": "The car increased its speed on the empty road.",
    "lessons": [
     "physics_a2b1_02_forces_motion"
-   ]
-  },
-  "surface": {
-   "w": "surface",
-   "pos": "n",
-   "def": "the outside or top part of something",
-   "ex": "Ice is a very smooth surface.",
-   "lessons": [
-    "physics_a2b1_02_forces_motion",
-    "c1_pro_28_consulting_frameworks"
    ]
   },
   "slide": {
@@ -100449,15 +100639,6 @@ window.WORDBANK={
     "talk_boom_and_crash_b2c1"
    ]
   },
-  "swap": {
-   "w": "swap",
-   "pos": "verb",
-   "def": "to give one thing and get another",
-   "ex": "We swap books every month.",
-   "lessons": [
-    "talk_buying_and_selling_a2b1"
-   ]
-  },
   "bill": {
    "w": "bill",
    "pos": "noun",
@@ -106315,26 +106496,6 @@ window.WORDBANK={
     "c1_pro_24_marketing_campaigns",
     "short_history_cleopatra_a2b1",
     "short_history_homers_epics_a2b1"
-   ]
-  },
-  "opposite": {
-   "w": "opposite",
-   "pos": "noun",
-   "def": "something completely different",
-   "ex": "Hot is the opposite of cold.",
-   "lessons": [
-    "talk_who_am_i_a2b1",
-    "thinker_b2_02_heraclitus",
-    "thinker_b2_28_hegel",
-    "su_a2_03_getting_around_town",
-    "su_a2_85_getting_around_city",
-    "epicurean_18_vs_stoicism",
-    "sf_a1_09_a_problem_and_the_way",
-    "a1p_17_asking_directions",
-    "a1p_17_asking_directions_fr",
-    "a1_adjectives_describing_things_interactive",
-    "a1_asking_for_directions_interactive",
-    "qf_falsefriend_german_gift"
    ]
   },
   "stickler": {
@@ -115247,19 +115408,6 @@ window.WORDBANK={
     "talk_business_running_a_small_company_b2c1"
    ]
   },
-  "stage": {
-   "w": "stage",
-   "pos": "n",
-   "def": "one period in a process that has several parts.",
-   "ex": "At this stage, the beans are still green.",
-   "lessons": [
-    "tib_tuckman_b2",
-    "ts_erikson_b2",
-    "writing_academic_english_ch5_process_essays",
-    "rp_23_buying_tickets_for_a_show_a2b1",
-    "ielts_route"
-   ]
-  },
   "logician": {
    "w": "logician",
    "pos": "",
@@ -116726,15 +116874,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "the \"bad air\" theory that ruled medicine for centuries. Wrong, but not stupid: disease really was worst where the smell was worst. The story turns on why that correlation misled everyone.",
    "ex": "The official theory said disease was carried by bad air rising from dirt and rubbish — poisonous vapours called miasma.",
-   "lessons": [
-    "ts_john_snow_b2"
-   ]
-  },
-  "pump": {
-   "w": "pump",
-   "pos": "n",
-   "def": "the machine (here with a handle) that raises water from a well. The most famous pump in medical history stood in Broad Street.",
-   "ex": "",
    "lessons": [
     "ts_john_snow_b2"
    ]
@@ -137813,15 +137952,6 @@ window.WORDBANK={
     "knowledge_c1_three_layers_of_english"
    ]
   },
-  "layer": {
-   "w": "layer",
-   "pos": "n",
-   "def": "one level of something that has several levels",
-   "ex": "There is another layer of meaning beneath the joke.",
-   "lessons": [
-    "bp_c2_03_why_they_dont_understand_you"
-   ]
-  },
   "implicit": {
    "w": "implicit",
    "pos": "adj",
@@ -146337,15 +146467,6 @@ window.WORDBANK={
    "ex": "For me, the job is less about money than freedom.",
    "lessons": [
     "ml_21_the_caf_poster"
-   ]
-  },
-  "make up": {
-   "w": "make up",
-   "pos": "phr v",
-   "def": "to invent something that is not true",
-   "ex": "Some chatbots make up facts when they are unsure.",
-   "lessons": [
-    "ml_23_the_ai_mistake"
    ]
   },
   "fill the gap": {
@@ -163750,15 +163871,6 @@ window.WORDBANK={
     "ielts_spelling_finding_her_voice"
    ]
   },
-  "noticeable": {
-   "w": "noticeable",
-   "pos": "adj",
-   "def": "easy to see or notice",
-   "ex": "There has been a noticeable improvement in her speaking.",
-   "lessons": [
-    "ielts_spelling_finding_her_voice"
-   ]
-  },
   "therefore": {
    "w": "therefore",
    "pos": "adv",
@@ -165275,16 +165387,6 @@ window.WORDBANK={
    "ex": "The cat likes to curl up in front of the fire.",
    "lessons": [
     "qf_pronunciation_r_sounds"
-   ]
-  },
-  "smooth": {
-   "w": "smooth",
-   "pos": "adj",
-   "def": "even and continuous, without sudden breaks",
-   "ex": "Her voice was smooth and pleasant to listen to.",
-   "lessons": [
-    "qf_pronunciation_r_sounds",
-    "qf_pronunciation_th_sounds"
    ]
   },
   "unstressed": {
@@ -170519,15 +170621,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a hole in a door or a box where letters are delivered",
    "ex": "The postman put a parcel through the letterbox.",
-   "lessons": [
-    "grammar_a1_09_prepositions_conjunctions_sentence_structure"
-   ]
-  },
-  "beside": {
-   "w": "beside",
-   "pos": "prep",
-   "def": "next to or at the side of something",
-   "ex": "She sat beside me on the bus.",
    "lessons": [
     "grammar_a1_09_prepositions_conjunctions_sentence_structure"
    ]

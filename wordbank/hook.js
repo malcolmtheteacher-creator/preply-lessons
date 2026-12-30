@@ -37,10 +37,13 @@
     var x = document.createElement('button');
     x.textContent = '\u00d7'; x.setAttribute('aria-label', 'Hide');
     x.style.cssText = 'background:none;border:0;color:#94a3b8;font-size:20px;cursor:pointer';
-    x.onclick = function () { b.remove(); };
+    var nav = document.querySelector('nav.go');
+    function lift() { if (nav) nav.style.bottom = (b.isConnected ? b.offsetHeight : 0) + 'px'; }
+    x.onclick = function () { b.remove(); lift(); };
     b.appendChild(x);
     document.body.appendChild(b);
     document.body.style.paddingBottom = '64px';
+    lift(); window.addEventListener('resize', lift);
   }
   function go() {
     var s = document.createElement('script');
