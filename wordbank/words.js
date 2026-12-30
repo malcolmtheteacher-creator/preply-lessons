@@ -11964,6 +11964,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_a_fair_world_a2b1",
+   "title": "A Fair World",
+   "level": "A2/B1",
+   "words": [
+    "vote",
+    "rule",
+    "neighbour",
+    "noise",
+    "piece",
+    "win",
+    "news",
+    "together"
+   ]
+  },
+  {
+   "id": "talk_a_fair_world_b2c1",
+   "title": "A Fair World",
+   "level": "B2/C1",
+   "words": [
+    "justice",
+    "privilege",
+    "citizen",
+    "consent",
+    "merit",
+    "offensive",
+    "propaganda",
+    "humility"
+   ]
+  },
+  {
    "id": "talk_a_good_life_a2b1",
    "title": "A Good Life",
    "level": "A2/B1",
@@ -11991,6 +12021,36 @@ window.WORDBANK={
     "put yourself down",
     "out of sorts",
     "pick-me-up"
+   ]
+  },
+  {
+   "id": "talk_a_life_well_lived_a2b1",
+   "title": "A Life Well Lived",
+   "level": "A2/B1",
+   "words": [
+    "brave",
+    "polite",
+    "honest",
+    "middle",
+    "respect",
+    "simple",
+    "owner",
+    "practise"
+   ]
+  },
+  {
+   "id": "talk_a_life_well_lived_b2c1",
+   "title": "A Life Well Lived",
+   "level": "B2/C1",
+   "words": [
+    "decency",
+    "moderation",
+    "reckless",
+    "conscience",
+    "courtesy",
+    "self-absorbed",
+    "content",
+    "dwell on"
    ]
   },
   {
@@ -12411,6 +12471,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_fate_or_choice_a2b1",
+   "title": "Fate or Choice",
+   "level": "A2/B1",
+   "words": [
+    "choose",
+    "want",
+    "wall",
+    "river",
+    "practice",
+    "calm",
+    "free",
+    "again"
+   ]
+  },
+  {
+   "id": "talk_fate_or_choice_b2c1",
+   "title": "Fate or Choice",
+   "level": "B2/C1",
+   "words": [
+    "fate",
+    "free will",
+    "desire",
+    "limitation",
+    "inevitable",
+    "mortality",
+    "self-discipline",
+    "put off"
+   ]
+  },
+  {
    "id": "talk_fear_and_courage_a2b1",
    "title": "Fear and Courage",
    "level": "A2/B1",
@@ -12752,6 +12842,35 @@ window.WORDBANK={
     "last straw",
     "price someone out",
     "make a fresh start"
+   ]
+  },
+  {
+   "id": "talk_how_do_you_know_a2b1",
+   "title": "How Do You Know?",
+   "level": "A2/B1",
+   "words": [
+    "check",
+    "name",
+    "word",
+    "game",
+    "river",
+    "surprise",
+    "sure"
+   ]
+  },
+  {
+   "id": "talk_how_do_you_know_b2c1",
+   "title": "How Do You Know?",
+   "level": "B2/C1",
+   "words": [
+    "evidence",
+    "theory",
+    "assumption",
+    "meaningless",
+    "predict",
+    "random",
+    "flaw",
+    "certainty"
    ]
   },
   {
@@ -13296,6 +13415,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_right_and_wrong_a2b1",
+   "title": "Right and Wrong",
+   "level": "A2/B1",
+   "words": [
+    "right",
+    "wrong",
+    "truth",
+    "lie",
+    "fair",
+    "strict",
+    "stranger",
+    "poor"
+   ]
+  },
+  {
+   "id": "talk_right_and_wrong_b2c1",
+   "title": "Right and Wrong",
+   "level": "B2/C1",
+   "words": [
+    "ethics",
+    "consequence",
+    "drown",
+    "ruthless",
+    "morality",
+    "sincere",
+    "prejudice",
+    "hot air"
+   ]
+  },
+  {
    "id": "talk_rules_and_manners_a2b1",
    "title": "Rules and Manners",
    "level": "A2/B1",
@@ -13385,6 +13534,36 @@ window.WORDBANK={
     "retail therapy",
     "snap up",
     "haggle"
+   ]
+  },
+  {
+   "id": "talk_something_to_believe_in_a2b1",
+   "title": "Something to Believe In",
+   "level": "A2/B1",
+   "words": [
+    "believe",
+    "hope",
+    "quiet",
+    "path",
+    "dark",
+    "jump",
+    "push",
+    "heart"
+   ]
+  },
+  {
+   "id": "talk_something_to_believe_in_b2c1",
+   "title": "Something to Believe In",
+   "level": "B2/C1",
+   "words": [
+    "faith",
+    "doubt",
+    "sceptical",
+    "meaningful",
+    "soul",
+    "miracle",
+    "sacred",
+    "solitude"
    ]
   },
   {
@@ -13616,6 +13795,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_the_way_we_see_things_a2b1",
+   "title": "The Way We See Things",
+   "level": "A2/B1",
+   "words": [
+    "side",
+    "letter",
+    "garden",
+    "strange",
+    "normal",
+    "toy",
+    "machine",
+    "agree"
+   ]
+  },
+  {
+   "id": "talk_the_way_we_see_things_b2c1",
+   "title": "The Way We See Things",
+   "level": "B2/C1",
+   "words": [
+    "perspective",
+    "stereotype",
+    "gender",
+    "metaphor",
+    "era",
+    "bias",
+    "medium",
+    "contradict"
+   ]
+  },
+  {
    "id": "talk_the_world_of_tomorrow_a2b1",
    "title": "The World of Tomorrow",
    "level": "A2/B1",
@@ -13764,6 +13973,36 @@ window.WORDBANK={
     "smell a rat",
     "cut corners",
     "whistle-blower"
+   ]
+  },
+  {
+   "id": "talk_what_is_real_a2b1",
+   "title": "What Is Real?",
+   "level": "A2/B1",
+   "words": [
+    "real",
+    "shadow",
+    "dream",
+    "believe",
+    "memory",
+    "habit",
+    "glasses",
+    "sure"
+   ]
+  },
+  {
+   "id": "talk_what_is_real_b2c1",
+   "title": "What Is Real?",
+   "level": "B2/C1",
+   "words": [
+    "illusion",
+    "doubt",
+    "evidence",
+    "perception",
+    "identity",
+    "genuine",
+    "assume",
+    "live up to"
    ]
   },
   {
@@ -54225,11 +54464,13 @@ window.WORDBANK={
   },
   "river": {
    "w": "river",
-   "pos": "n",
+   "pos": "noun",
    "def": "long water — it moves through the town",
    "ex": "The Nile is a famous river.",
    "lessons": [
     "a1s_08_town",
+    "talk_fate_or_choice_a2b1",
+    "talk_how_do_you_know_a2b1",
     "world_mena_background_a2",
     "world_ssa_background_a2",
     "short_history_the_gold_rush_a2b1"
@@ -54690,6 +54931,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_13_party",
     "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_a_fair_world_a2b1",
     "talk_buying_and_selling_a2b1",
     "talk_living_with_other_people_a2b1"
    ]
@@ -55264,11 +55506,12 @@ window.WORDBANK={
   },
   "wall": {
    "w": "wall",
-   "pos": "n",
+   "pos": "noun",
    "def": "the side of a room",
    "ex": "He built a wall of bricks.\" / \"There was a picture on the wall.",
    "lessons": [
     "a1s_21_flat",
+    "talk_fate_or_choice_a2b1",
     "techniques_metamorphosis_2_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "techniques_the_last_leaf_a2b1",
@@ -55523,6 +55766,7 @@ window.WORDBANK={
     "discuss_a2_will_to_believe",
     "pol_02_pm_president_a2",
     "talk_a_good_life_a2b1",
+    "talk_fate_or_choice_a2b1",
     "talk_free_to_choose_a2b1",
     "world_sa_marriage_a2",
     "talk_school_uniforms_a2b1",
@@ -55672,11 +55916,12 @@ window.WORDBANK={
   },
   "right": {
    "w": "right",
-   "pos": "",
+   "pos": "adjective",
    "def": "this side →",
-   "ex": "",
+   "ex": "You did the right thing.",
    "lessons": [
     "a1s_26_lost",
+    "talk_right_and_wrong_a2b1",
     "first_lesson_v4",
     "short_history_the_suffragettes_a2b1",
     "qf_collocation_have_reason"
@@ -55882,6 +56127,7 @@ window.WORDBANK={
     "a1s_29_wish",
     "talk_success_and_ambition_a2b1",
     "talk_the_hidden_mind_a2b1",
+    "talk_what_is_real_a2b1",
     "gr_warmup_a2_hot_takes_sleep",
     "techniques_the_little_match_girl_a2b1"
    ]
@@ -55949,6 +56195,7 @@ window.WORDBANK={
    "ex": "I hope to see you again.",
    "lessons": [
     "a1s_29_wish",
+    "talk_something_to_believe_in_a2b1",
     "talk_the_world_of_tomorrow_a2b1"
    ]
   },
@@ -56045,6 +56292,7 @@ window.WORDBANK={
     "a1s_30_work",
     "bc_may_might_could_a2",
     "talk_science_and_inventions_a2b1",
+    "talk_the_way_we_see_things_a2b1",
     "behind_the_screen_the_imitation_game_a2b1",
     "explore_b1_need_for_speed",
     "short_history_leonardo_da_vinci_a2b1",
@@ -56090,6 +56338,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_31_birthday",
     "reading_a2_the_writers_magic_tricks",
+    "talk_how_do_you_know_a2b1",
     "talk_new_ideas_at_work_a2b1",
     "techniques_appointment_in_samarra_a2b1",
     "techniques_the_gift_of_the_magi_a2b1",
@@ -56509,6 +56758,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_36_walkclub",
     "rs_y10_spr2_22_03",
+    "talk_a_fair_world_a2b1",
     "talk_home_and_neighbours_a2b1",
     "talk_new_ideas_at_work_a2b1",
     "world_na_background",
@@ -56530,6 +56780,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_37_noise",
     "psyp_11_judgment_or_formula_b2c1",
+    "talk_a_fair_world_a2b1",
     "talk_the_night_a2b1",
     "ts_noise_b2",
     "rp_27_car_trouble_a2b1",
@@ -56566,12 +56817,13 @@ window.WORDBANK={
   },
   "shadow": {
    "w": "shadow",
-   "pos": "n",
+   "pos": "noun",
    "def": "a dark shape from a light",
    "ex": "My shadow is long in the evening.",
    "lessons": [
     "a1s_37_noise",
     "physics_a2b1_03_light_and_colour",
+    "talk_what_is_real_a2b1",
     "techniques_there_will_come_soft_rains_a2b1",
     "behind_the_screen_dracula_a2b1"
    ]
@@ -56675,6 +56927,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_38_storm",
     "physics_a2b1_03_light_and_colour",
+    "talk_something_to_believe_in_a2b1",
     "talk_the_night_a2b1",
     "techniques_the_cask_of_amontillado_a2b1",
     "techniques_the_signal_man_a2b1"
@@ -56790,6 +57043,7 @@ window.WORDBANK={
     "bc_airbnb_a2b1",
     "bc_lego_a2b1",
     "bc_menufoods_a2b1",
+    "talk_a_fair_world_a2b1",
     "talk_free_to_choose_a2b1",
     "talk_rules_and_manners_a2b1",
     "techniques_the_dolls_house_a2b1",
@@ -56925,9 +57179,10 @@ window.WORDBANK={
    "w": "owner",
    "pos": "noun",
    "def": "the person a thing belongs to",
-   "ex": "The owner has three shops.",
+   "ex": "The owner of the bag came back.",
    "lessons": [
     "a1s_41_scarf",
+    "talk_a_life_well_lived_a2b1",
     "talk_work_money_and_status_a2b1",
     "techniques_a_chameleon_a2b1",
     "tib_pareto_a2b1",
@@ -57272,12 +57527,13 @@ window.WORDBANK={
   },
   "jump": {
    "w": "jump",
-   "pos": "",
+   "pos": "verb",
    "def": "to push up off the ground",
-   "ex": "",
+   "ex": "The cat jumped on the table.",
    "lessons": [
     "a1s_46_race",
-    "say_missing_link_c1"
+    "say_missing_link_c1",
+    "talk_something_to_believe_in_a2b1"
    ]
   },
   "finish": {
@@ -57443,6 +57699,7 @@ window.WORDBANK={
     "a1s_48_quiz",
     "a2_lesson_tennis",
     "pol_03_parties_a2",
+    "talk_a_fair_world_a2b1",
     "talk_success_and_ambition_a2b1",
     "talk_the_hidden_mind_a2b1",
     "topic_free_time_b2",
@@ -57499,7 +57756,7 @@ window.WORDBANK={
   },
   "memory": {
    "w": "memory",
-   "pos": "n",
+   "pos": "noun",
    "def": "a thing you remember",
    "ex": "A painful memory came back to life.",
    "lessons": [
@@ -57507,6 +57764,7 @@ window.WORDBANK={
     "bc_stanislaw_lem_b1b2",
     "discuss_a2_frankl_meaning",
     "piranesi_bc_journals",
+    "talk_what_is_real_a2b1",
     "behind_the_screen_blade_runner_a2b1",
     "b1_57_going_home_trip",
     "bestiary_memory_lesson",
@@ -57686,6 +57944,7 @@ window.WORDBANK={
    "lessons": [
     "a2_lesson_tennis",
     "interview_ready_3_strengths_a2b1",
+    "talk_a_life_well_lived_a2b1",
     "talk_learning_for_life_a2b1",
     "behind_the_screen_whiplash_a2b1",
     "short_history_sparta_a2b1",
@@ -57807,6 +58066,7 @@ window.WORDBANK={
    "ex": "Behind every confident claim sits an assumption — something taken to be true without ever being proved.",
    "lessons": [
     "amst_01_what_is_american_studies",
+    "talk_how_do_you_know_b2c1",
     "thinker_b2_05_socrates",
     "two_dinners",
     "acad_b2_03_critical_thinking",
@@ -59837,6 +60097,7 @@ window.WORDBANK={
     "persepolis_truth",
     "pol_08_news",
     "psyp_09_does_the_method_matter_b2c1",
+    "talk_the_way_we_see_things_b2c1",
     "tib_ninebox_b2",
     "ts_noise_b2",
     "gr_warmup_b2_hot_takes_ai",
@@ -60124,6 +60385,7 @@ window.WORDBANK={
    "lessons": [
     "bc_airbnb_a2b1",
     "talk_kindness_and_strangers_a2b1",
+    "talk_right_and_wrong_a2b1",
     "techniques_rip_van_winkle_a2b1",
     "techniques_the_three_strangers_a2b1",
     "world_eu_greetings_a2",
@@ -61638,6 +61900,7 @@ window.WORDBANK={
    "ex": "The boy in the story only meets Africans as stereotypes — savages or comic servants.",
    "lessons": [
     "bc_chinua_achebe_c1",
+    "talk_the_way_we_see_things_b2c1",
     "world_eu_stereotypes",
     "world_eu_stereotypes_a2",
     "world_la_party",
@@ -61770,12 +62033,13 @@ window.WORDBANK={
   },
   "fate": {
    "w": "fate",
-   "pos": "n",
+   "pos": "noun",
    "def": "The idea that events are decided in advance and cannot be changed.",
    "ex": "I will ride away and avoid my fate.\" / \"She felt it was her destiny to lead.",
    "lessons": [
     "bc_connecting_the_dots_b2",
     "short_history_mutiny_on_the_bounty",
+    "talk_fate_or_choice_b2c1",
     "techniques_appointment_in_samarra",
     "techniques_the_monkeys_paw",
     "techniques_the_monkeys_paw_a2b1",
@@ -62012,6 +62276,8 @@ window.WORDBANK={
     "reading_b2c1_the_unreliable_narrator",
     "short_history_al_capone",
     "short_history_watergate",
+    "talk_how_do_you_know_b2c1",
+    "talk_what_is_real_b2c1",
     "techniques_a_jury_of_her_peers_a2b1",
     "thinker_b2_12_pyrrho",
     "thinker_b2_18_ockham",
@@ -62665,6 +62931,7 @@ window.WORDBANK={
     "fahrenheit_451_bookclub",
     "short_history_muhammad_ali",
     "short_history_the_manhattan_project",
+    "talk_a_life_well_lived_b2c1",
     "talk_kindness_and_strangers_b2c1",
     "thinker_b2_13_augustine",
     "thinker_b2_37_arendt",
@@ -62816,7 +63083,7 @@ window.WORDBANK={
   },
   "sceptical": {
    "w": "sceptical",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "Inclined to question or doubt rather than accept at face value.",
    "ex": "When the salesman promised the pills would cure everything, the old farmer folded his arms, raised one eyebrow, and gave him a long sceptical look.",
    "lessons": [
@@ -62835,6 +63102,7 @@ window.WORDBANK={
     "short_history_the_space_race",
     "short_history_the_spanish_armada",
     "short_history_the_wright_brothers",
+    "talk_something_to_believe_in_b2c1",
     "techniques_the_fortune_teller",
     "techniques_tobermory",
     "thinker_b2_12_pyrrho",
@@ -63197,11 +63465,12 @@ window.WORDBANK={
   },
   "flaw": {
    "w": "flaw",
-   "pos": "n",
+   "pos": "noun",
    "def": "A fault or weakness; something that is not perfect.",
    "ex": "There's a flaw in your plan: the shop is closed on Mondays.",
    "lessons": [
     "bc_kintsugi_b2",
+    "talk_how_do_you_know_b2c1",
     "thinker_b2_03_parmenides",
     "thinker_b2_13_augustine",
     "thinker_b2_24_leibniz",
@@ -63385,11 +63654,12 @@ window.WORDBANK={
   },
   "toy": {
    "w": "toy",
-   "pos": "n",
+   "pos": "noun",
    "def": "A thing children play with.",
    "ex": "Lego makes the most famous toy in the world.",
    "lessons": [
-    "bc_lego_a2b1"
+    "bc_lego_a2b1",
+    "talk_the_way_we_see_things_a2b1"
    ]
   },
   "debt": {
@@ -64212,6 +64482,7 @@ window.WORDBANK={
    "ex": "Always check the date on the food.",
    "lessons": [
     "bc_menufoods_a2b1",
+    "talk_how_do_you_know_a2b1",
     "ct_b1_24_clarification_building_blocks",
     "daily_life_conversations_a2"
    ]
@@ -65209,6 +65480,7 @@ window.WORDBANK={
     "persepolis_child",
     "short_history_the_renaissance",
     "talk_news_and_gossip_b2c1",
+    "talk_the_way_we_see_things_b2c1",
     "thinker_b2_06_plato",
     "thinker_b2_11_marcus",
     "thinker_b2_38_weil",
@@ -66250,6 +66522,7 @@ window.WORDBANK={
     "talk_crime_and_mysteries_a2b1",
     "talk_food_and_eating_a2b1",
     "talk_how_the_mind_works_a2b1",
+    "talk_the_way_we_see_things_a2b1",
     "behind_the_screen_2001_a_space_odyssey_a2b1",
     "b1_58_back_home_reunions",
     "short_history_rasputin_a2b1",
@@ -66662,6 +66935,7 @@ window.WORDBANK={
     "bc_wework_a2b1",
     "interview_ready_3_strengths_a2b1",
     "psy_03_follow_the_crowd_a2b1",
+    "talk_a_life_well_lived_a2b1",
     "talk_truth_lies_and_secrets_a2b1",
     "tib_johari_a2b1",
     "world_eu_directness_a2",
@@ -67242,6 +67516,7 @@ window.WORDBANK={
    "lessons": [
     "behind_the_screen_12_angry_men",
     "rs_y11_spr1_27_03",
+    "talk_right_and_wrong_b2c1",
     "tib_acculturation_b2",
     "rs_y9_spr1_15_04",
     "wk_39_the_native_speaker",
@@ -67633,11 +67908,12 @@ window.WORDBANK={
   },
   "genuine": {
    "w": "genuine",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "authentic (adj) means real, true, and not a copy or imitation.",
    "ex": "Is this a genuine leather bag or a cheap copy?",
    "lessons": [
     "behind_the_screen_blade_runner",
+    "talk_what_is_real_b2c1",
     "thinker_b2_06_plato",
     "world_na_friendly",
     "world_sa_smiles",
@@ -68940,12 +69216,13 @@ window.WORDBANK={
   },
   "reckless": {
    "w": "reckless",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "careless of danger or consequences; acting without proper thought.",
    "ex": "The aim he named sounded almost reckless: to reach the Moon within a decade, a pledge so daring that many thought it foolish to promise it at all.",
    "lessons": [
     "behind_the_screen_jurassic_park",
     "short_history_apollo_11",
+    "talk_a_life_well_lived_b2c1",
     "techniques_my_financial_career",
     "techniques_the_bet",
     "techniques_the_bottle_imp",
@@ -68979,7 +69256,7 @@ window.WORDBANK={
   },
   "ruthless": {
    "w": "ruthless",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "having no pity or compassion; hard and cruel in pursuing a goal.",
    "ex": "He showed no mercy to those who surrendered, broke every promise he made, and ordered the killings without a flicker of guilt; even his own men called him ruthless.",
    "lessons": [
@@ -69003,6 +69280,7 @@ window.WORDBANK={
     "short_history_the_terracotta_army",
     "short_history_the_tudors",
     "short_history_vlad_the_impaler",
+    "talk_right_and_wrong_b2c1",
     "thinker_b2_19_machiavelli"
    ]
   },
@@ -69857,11 +70135,12 @@ window.WORDBANK={
   },
   "illusion": {
    "w": "illusion",
-   "pos": "n",
+   "pos": "noun",
    "def": "a false appearance or belief; something that deceives the senses or the mind into seeing what isn't really there.",
    "ex": "The two lines look different lengths, but that's just a trick of the eye.",
    "lessons": [
     "behind_the_screen_the_matrix",
+    "talk_what_is_real_b2c1",
     "thinker_b2_03_parmenides",
     "thinker_b2_20_descartes",
     "behind_the_screen_the_matrix_a2b1",
@@ -70411,6 +70690,7 @@ window.WORDBANK={
     "behind_the_screen_troy",
     "short_history_the_great_serum_run",
     "talk_a_good_life_a2b1",
+    "talk_a_life_well_lived_a2b1",
     "talk_fear_and_courage_a2b1",
     "behind_the_screen_braveheart_a2b1",
     "short_history_boudica_a2b1",
@@ -70526,6 +70806,7 @@ window.WORDBANK={
    "lessons": [
     "book_jury_a2b1",
     "story_b1b2_the_body",
+    "talk_how_do_you_know_b2c1",
     "thinker_b2_01_thales",
     "thinker_b2_25_hume",
     "topic_willpower_b2",
@@ -71159,6 +71440,7 @@ window.WORDBANK={
     "discuss_c1_future_fixed",
     "ib_poetry_05_writing_the_poetry_paragraph",
     "ielts_task2_band8_models",
+    "talk_fate_or_choice_b2c1",
     "techniques_appointment_in_samarra",
     "techniques_the_masque_of_the_red_death",
     "thinker_b2_10_zeno",
@@ -71286,6 +71568,7 @@ window.WORDBANK={
    "lessons": [
     "bq_07_is_luck_fair_c1",
     "rs_y11_aut1_25_03",
+    "talk_a_fair_world_b2c1",
     "rs_y7_sum2_06_05",
     "komorebi_10_beginners_mind",
     "ois_07_danes_and_last_saxons",
@@ -71491,6 +71774,7 @@ window.WORDBANK={
    "ex": "He doesn't earn much, but he's content with his quiet life by the sea.",
    "lessons": [
     "brave_new_world_bookclub",
+    "talk_a_life_well_lived_b2c1",
     "thinker_b2_09_epicurus"
    ]
   },
@@ -72571,11 +72855,12 @@ window.WORDBANK={
   },
   "random": {
    "w": "random",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "happening by chance, with no pattern or cause we can identify",
    "ex": "A single radioactive atom decays at a random moment.",
    "lessons": [
     "discuss_c1_future_fixed",
+    "talk_how_do_you_know_b2c1",
     "st_pro_11_thought_leadership",
     "lesson-28-competitions"
    ]
@@ -73506,6 +73791,7 @@ window.WORDBANK={
     "rs_y10_aut1_19_06",
     "rs_y10_sum1_23_04",
     "rs_y10_sum1_23_05",
+    "talk_fate_or_choice_b2c1",
     "rs_y8_aut2_08_03"
    ]
   },
@@ -74049,6 +74335,7 @@ window.WORDBANK={
     "talk_health_and_wellbeing_a2b1",
     "talk_money_and_choices_a2b1",
     "talk_the_amazing_brain_a2b1",
+    "talk_what_is_real_a2b1",
     "thinker_b2_07_aristotle",
     "thinker_b2_25_hume",
     "thinker_b2_33_james",
@@ -75008,12 +75295,13 @@ window.WORDBANK={
   },
   "dwell on": {
    "w": "dwell on",
-   "pos": "phr v",
+   "pos": "phrasal verb",
    "def": "to keep thinking or talking about something unpleasant instead of moving on.",
    "ex": "Try not to dwell on one bad comment when everyone else liked your talk.",
    "lessons": [
     "grammar_c1_17_counterfactual_conditionals",
-    "second_arrow_b2c1"
+    "second_arrow_b2c1",
+    "talk_a_life_well_lived_b2c1"
    ]
   },
   "rumination": {
@@ -77022,6 +77310,7 @@ window.WORDBANK={
     "interview_ready_3_strengths_a2b1",
     "second_arrow_a2b1",
     "talk_boom_and_crash_a2b1",
+    "talk_fate_or_choice_a2b1",
     "talk_feeling_better_a2b1",
     "talk_nature_and_seasons_a2b1",
     "world_sa_smiles",
@@ -77149,6 +77438,7 @@ window.WORDBANK={
     "interview_ready_4_mock_a2b1",
     "pol_07_debate_a2",
     "speaking_b1_the_tone_desk",
+    "talk_a_life_well_lived_a2b1",
     "talk_countries_and_cultures_a2b1",
     "talk_food_and_eating_a2b1",
     "talk_language_and_communication_a2b1",
@@ -78184,6 +78474,7 @@ window.WORDBANK={
     "never_let_me_go_bookclub",
     "rs_y10_aut2_20_03",
     "rs_y10_sum2_24_01",
+    "talk_something_to_believe_in_b2c1",
     "techniques_the_egg",
     "epicurean_08_soul_and_death",
     "techniques_the_bottle_imp_a2b1",
@@ -78271,6 +78562,7 @@ window.WORDBANK={
     "persepolis_child",
     "short_history_cleopatra",
     "short_history_the_space_race",
+    "talk_a_fair_world_b2c1",
     "soft_power_hard_world",
     "lesson_world_war_2_speaking",
     "short_history_cleopatra_a2b1",
@@ -78358,6 +78650,7 @@ window.WORDBANK={
    "lessons": [
     "nineteen_eighty_four_bookclub",
     "reading_b2c1_the_unreliable_narrator",
+    "talk_the_way_we_see_things_b2c1",
     "techniques_the_emperors_new_clothes",
     "thinker_b2_16_averroes",
     "gr_b2_the_courtroom",
@@ -78836,6 +79129,7 @@ window.WORDBANK={
     "odyssey_william_mary",
     "psyp_08_should_this_study_run_a2b1",
     "rs_y11_spr1_27_02",
+    "talk_a_fair_world_b2c1",
     "techniques_eveline",
     "thinker_b2_23_locke",
     "world_sa_marriage",
@@ -81116,12 +81410,13 @@ window.WORDBANK={
   },
   "theory": {
    "w": "theory",
-   "pos": "n",
+   "pos": "noun",
    "def": "an idea that explains something.",
    "ex": "Her theory is that people are kinder when they aren't in a hurry.",
    "lessons": [
     "odyssey_edward_v",
     "short_history_stonehenge",
+    "talk_how_do_you_know_b2c1",
     "thinker_b2_01_thales",
     "behind_the_screen_everything_everywhere_all_at_once_a2b1",
     "short_history_easter_island_a2b1"
@@ -82891,7 +83186,7 @@ window.WORDBANK={
   },
   "sacred": {
    "w": "sacred",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "holy, connected with the gods.",
    "ex": "For centuries, the city of Jerusalem was sacred to Jews, Christians and Muslims alike — a place each faith regarded as blessed and set apart from all others.",
    "lessons": [
@@ -82900,6 +83195,7 @@ window.WORDBANK={
     "short_history_the_crusades",
     "short_history_the_olympic_games",
     "short_history_the_pyramids",
+    "talk_something_to_believe_in_b2c1",
     "world_sa_gestures",
     "world_sa_temples",
     "rs_y7_aut1_01_04",
@@ -84932,6 +85228,7 @@ window.WORDBANK={
    "ex": "Her identity was made of many things: her family, her language, her country and the things she loved.",
    "lessons": [
     "persepolis_worlds",
+    "talk_what_is_real_b2c1",
     "techniques_a_retrieved_reformation",
     "thinker_b2_02_heraclitus",
     "tib_acculturation_b2",
@@ -85061,11 +85358,12 @@ window.WORDBANK={
   },
   "push": {
    "w": "push",
-   "pos": "v",
+   "pos": "verb",
    "def": "to press something so that it moves away from you",
    "ex": "Push the box across the floor.",
    "lessons": [
-    "physics_a2b1_02_forces_motion"
+    "physics_a2b1_02_forces_motion",
+    "talk_something_to_believe_in_a2b1"
    ]
   },
   "gravity": {
@@ -85188,6 +85486,7 @@ window.WORDBANK={
    "ex": "He spoke in a quiet voice.\" / \"The room was very quiet.",
    "lessons": [
     "physics_a2b1_04_sound",
+    "talk_something_to_believe_in_a2b1",
     "talk_who_am_i_a2b1",
     "techniques_the_egg_a2b1",
     "world_eu_nordic_a2",
@@ -85878,6 +86177,7 @@ window.WORDBANK={
    "ex": "Thousands of people voted for their favourite word.",
    "lessons": [
     "pol_01_power_a2",
+    "talk_a_fair_world_a2b1",
     "talk_leaders_and_heroes_a2b1",
     "words_of_the_year_2026_a2b1",
     "world_eu_swiss_a2",
@@ -86064,11 +86364,12 @@ window.WORDBANK={
   },
   "citizen": {
    "w": "citizen",
-   "pos": "n",
+   "pos": "noun",
    "def": "a person who belongs to a country",
    "ex": "Every citizen over 18 can vote.",
    "lessons": [
     "pol_04_referendum_a2",
+    "talk_a_fair_world_b2c1",
     "short_history_the_roman_republic_a2b1",
     "bc_citizenship_test_c1",
     "ielts_language_accuracy_clinic_v2"
@@ -86360,11 +86661,12 @@ window.WORDBANK={
    "w": "fair",
    "pos": "adjective",
    "def": "right for everyone, with no favourite",
-   "ex": "A good law is fair to everyone.",
+   "ex": "Half for you, half for me. That's fair.",
    "lessons": [
     "pol_08_news_a2",
     "pol_09_checks_a2",
     "talk_rich_and_poor_a2b1",
+    "talk_right_and_wrong_a2b1",
     "talk_sport_and_fitness_a2b1",
     "techniques_idgah_a2b1",
     "world_oce_laidback_a2",
@@ -87774,6 +88076,7 @@ window.WORDBANK={
    "ex": "He lied about the money.",
    "lessons": [
     "reading_a2_the_writers_magic_tricks",
+    "talk_right_and_wrong_a2b1",
     "talk_truth_lies_and_secrets_a2b1",
     "techniques_god_sees_the_truth_a2b1",
     "gr_a2_two_truths",
@@ -88109,6 +88412,7 @@ window.WORDBANK={
     "rs_y11_spr2_28_01",
     "rs_y11_spr2_28_06",
     "short_history_al_capone",
+    "talk_a_fair_world_b2c1",
     "techniques_god_sees_the_truth",
     "rs_y9_spr1_15_02"
    ]
@@ -88322,6 +88626,7 @@ window.WORDBANK={
    "ex": "John says that all things were made by the Word.",
    "lessons": [
     "rs_y10_aut1_19_04",
+    "talk_how_do_you_know_a2b1",
     "world_mena_languages_a2",
     "world_na_english_a2"
    ]
@@ -88438,6 +88743,7 @@ window.WORDBANK={
    "ex": "Turning water into wine was Jesus' first miracle in John's Gospel.",
    "lessons": [
     "rs_y10_aut1_19_05",
+    "talk_something_to_believe_in_b2c1",
     "rs_y8_sum2_12_03",
     "rs_y9_aut2_14_04",
     "bc_aliens_probability_b2c1",
@@ -88711,7 +89017,8 @@ window.WORDBANK={
    "def": "trusting in God and in Jesus",
    "ex": "Protestants believe people are saved through faith alone.",
    "lessons": [
-    "rs_y10_aut2_20_04"
+    "rs_y10_aut2_20_04",
+    "talk_something_to_believe_in_b2c1"
    ]
   },
   "repentance": {
@@ -90120,6 +90427,7 @@ window.WORDBANK={
    "lessons": [
     "rs_y11_aut1_25_02",
     "speaking_c1_the_tone_desk_home_and_school",
+    "talk_right_and_wrong_b2c1",
     "b2_79_making_a_complaint"
    ]
   },
@@ -90261,6 +90569,7 @@ window.WORDBANK={
    "ex": "Fasting all day takes great self-discipline.",
    "lessons": [
     "rs_y11_aut1_25_04",
+    "talk_fate_or_choice_b2c1",
     "talk_phones_in_schools_b2c1"
    ]
   },
@@ -91386,13 +91695,14 @@ window.WORDBANK={
   },
   "mortality": {
    "w": "mortality",
-   "pos": "n",
+   "pos": "noun",
    "def": "the number of deaths in a particular group or over a particular time, usually given as a rate: so many in every hundred.",
    "ex": "The figures were grim reading: of every hundred who fell ill, several would not recover, and that mortality climbed steeply among the old and the very young.",
    "lessons": [
     "say_missing_link_c1",
     "short_history_florence_nightingale",
     "short_history_the_spanish_flu",
+    "talk_fate_or_choice_b2c1",
     "wp_18_the_inner_citadel"
    ]
   },
@@ -91454,11 +91764,13 @@ window.WORDBANK={
   },
   "doubt": {
    "w": "doubt",
-   "pos": "",
+   "pos": "noun",
    "def": "a feeling of not being sure that something is true. To cast doubt on a claim is to make it seem less certain.",
-   "ex": "",
+   "ex": "There is no doubt in my mind.",
    "lessons": [
     "say_missing_link_c1",
+    "talk_something_to_believe_in_b2c1",
+    "talk_what_is_real_b2c1",
     "topic_human_nature_b2",
     "gr_a2_two_truths",
     "behind_the_screen_12_angry_men_a2b1",
@@ -96930,11 +97242,12 @@ window.WORDBANK={
   },
   "era": {
    "w": "era",
-   "pos": "n",
+   "pos": "noun",
    "def": "a long, distinct period of history with a particular character.",
-   "ex": "",
+   "ex": "It was the end of an era.",
    "lessons": [
     "short_history_the_hindenburg",
+    "talk_the_way_we_see_things_b2c1",
     "chatterbox_5_time_machine"
    ]
   },
@@ -97854,11 +98167,12 @@ window.WORDBANK={
   },
   "solitude": {
    "w": "solitude",
-   "pos": "n",
+   "pos": "noun",
    "def": "\"He went to the mountains in search of solitude.\" Neutral or even positive — unlike loneliness, which is always painful.",
-   "ex": "",
+   "ex": "She loves the solitude of the hills.",
    "lessons": [
     "short_history_the_real_robinson_crusoe",
+    "talk_something_to_believe_in_b2c1",
     "gr_warmup_b2_hot_takes_loneliness",
     "rs_y8_sum2_12_03",
     "komorebi_05_solitude_vs_loneliness",
@@ -98391,11 +98705,12 @@ window.WORDBANK={
   },
   "privilege": {
    "w": "privilege",
-   "pos": "n",
+   "pos": "noun",
    "def": "a special right or advantage held by one person or group and not by others.",
-   "ex": "",
+   "ex": "Travel was a privilege.",
    "lessons": [
     "short_history_the_suffragettes",
+    "talk_a_fair_world_b2c1",
     "gr_warmup_b2_hot_takes_money",
     "gr_warmup_c1_hot_takes_meritocracy",
     "rs_y8_aut1_07_02",
@@ -99487,6 +99802,7 @@ window.WORDBANK={
    "ex": "The idea has some merit, but it is too expensive.",
    "lessons": [
     "speaking_b2c1_the_scales",
+    "talk_a_fair_world_b2c1",
     "cambridge_cae_writing_essay",
     "sp_b1_31_managing_disagreement",
     "sp_c1_68_devils_advocate",
@@ -100086,6 +100402,40 @@ window.WORDBANK={
     "strange_norrell_bookclub"
    ]
   },
+  "piece": {
+   "w": "piece",
+   "pos": "noun",
+   "def": "a part of something",
+   "ex": "Can I have a piece of cake?",
+   "lessons": [
+    "talk_a_fair_world_a2b1",
+    "qf_vocab_advice_advise"
+   ]
+  },
+  "news": {
+   "w": "news",
+   "pos": "noun",
+   "def": "new facts about the world",
+   "ex": "I have some good news!\" / \"She heard the news on the radio.",
+   "lessons": [
+    "talk_a_fair_world_a2b1",
+    "talk_news_and_gossip_a2b1",
+    "techniques_the_story_of_an_hour_a2b1"
+   ]
+  },
+  "offensive": {
+   "w": "offensive",
+   "pos": "adjective",
+   "def": "rude in a way that upsets people",
+   "ex": "Pointing your foot at a person is considered offensive.",
+   "lessons": [
+    "talk_a_fair_world_b2c1",
+    "world_sa_gestures",
+    "cancel_culture_interactive",
+    "b2_36_awkward_situations",
+    "lesson_48_art_literature_creativity"
+   ]
+  },
   "sense of purpose": {
    "w": "sense of purpose",
    "pos": "noun",
@@ -100149,6 +100499,86 @@ window.WORDBANK={
    "ex": "Tea is the perfect pick-me-up.",
    "lessons": [
     "talk_a_good_life_b2c1"
+   ]
+  },
+  "middle": {
+   "w": "middle",
+   "pos": "noun",
+   "def": "the part between two sides",
+   "ex": "Stand in the middle.",
+   "lessons": [
+    "talk_a_life_well_lived_a2b1",
+    "a1p_27_telling_stories"
+   ]
+  },
+  "respect": {
+   "w": "respect",
+   "pos": "noun",
+   "def": "what you show to people you value",
+   "ex": "The greeting shows respect for the person's age.",
+   "lessons": [
+    "talk_a_life_well_lived_a2b1",
+    "tib_maslow_a2b1",
+    "world_ea_politeness_a2",
+    "world_sa_gestures_a2",
+    "world_ssa_greetings",
+    "world_ssa_greetings_a2",
+    "behind_the_screen_the_last_samurai_a2b1",
+    "short_history_the_crusades_a2b1",
+    "talk_traditions_a2b1",
+    "qf_collocation_pay_attention"
+   ]
+  },
+  "simple": {
+   "w": "simple",
+   "pos": "adjective",
+   "def": "easy, with nothing extra",
+   "ex": "It was a simple room.",
+   "lessons": [
+    "talk_a_life_well_lived_a2b1"
+   ]
+  },
+  "decency": {
+   "w": "decency",
+   "pos": "noun",
+   "def": "honest, kind behaviour that people expect",
+   "ex": "He had the decency to say sorry.",
+   "lessons": [
+    "talk_a_life_well_lived_b2c1"
+   ]
+  },
+  "moderation": {
+   "w": "moderation",
+   "pos": "noun",
+   "def": "not having or doing too much",
+   "ex": "Doctors say that some foods are fine in moderation but harmful in large amounts.",
+   "lessons": [
+    "talk_a_life_well_lived_b2c1",
+    "thinker_b2_07_aristotle",
+    "thinker_b2_09_epicurus",
+    "talk_eating_less_meat_b2c1",
+    "talk_junk_food_tax_b2c1"
+   ]
+  },
+  "courtesy": {
+   "w": "courtesy",
+   "pos": "noun",
+   "def": "polite behaviour",
+   "ex": "He had the courtesy to phone first.",
+   "lessons": [
+    "talk_a_life_well_lived_b2c1",
+    "talk_rules_and_manners_b2c1",
+    "c1_pro_02_executive_summaries",
+    "curious_conversations_12_social_rules"
+   ]
+  },
+  "self-absorbed": {
+   "w": "self-absorbed",
+   "pos": "adjective",
+   "def": "interested only in your own life",
+   "ex": "He is too self-absorbed to ask how you are.",
+   "lessons": [
+    "talk_a_life_well_lived_b2c1"
    ]
   },
   "pet": {
@@ -100361,6 +100791,7 @@ window.WORDBANK={
    "ex": "The necklace was not real — it was cheap glass.",
    "lessons": [
     "talk_art_and_creativity_a2b1",
+    "talk_what_is_real_a2b1",
     "techniques_the_necklace_a2b1",
     "talk_influencers_a2b1"
    ]
@@ -101802,6 +102233,84 @@ window.WORDBANK={
     "talk_family_and_friends_b2c1"
    ]
   },
+  "want": {
+   "w": "want",
+   "pos": "verb",
+   "def": "to wish to have something",
+   "ex": "I want a cup of tea.",
+   "lessons": [
+    "talk_fate_or_choice_a2b1"
+   ]
+  },
+  "practice": {
+   "w": "practice",
+   "pos": "noun",
+   "def": "doing something many times to get better",
+   "ex": "You need more practice.",
+   "lessons": [
+    "talk_fate_or_choice_a2b1"
+   ]
+  },
+  "free": {
+   "w": "free",
+   "pos": "adjective",
+   "def": "able to do what you want",
+   "ex": "After fifteen years, he was free.\" / \"The bird is free.",
+   "lessons": [
+    "talk_fate_or_choice_a2b1",
+    "talk_free_to_choose_a2b1",
+    "techniques_the_bet_a2b1",
+    "techniques_the_story_of_an_hour_a2b1",
+    "behind_the_screen_the_last_emperor_a2b1"
+   ]
+  },
+  "again": {
+   "w": "again",
+   "pos": "adverb",
+   "def": "one more time",
+   "ex": "Try again.",
+   "lessons": [
+    "talk_fate_or_choice_a2b1"
+   ]
+  },
+  "desire": {
+   "w": "desire",
+   "pos": "noun",
+   "def": "a strong wish",
+   "ex": "She felt a sudden desire to travel somewhere warm.",
+   "lessons": [
+    "talk_fate_or_choice_b2c1",
+    "thinker_b2_29_schopenhauer",
+    "epicurean_11_classifying_desires"
+   ]
+  },
+  "limitation": {
+   "w": "limitation",
+   "pos": "noun",
+   "def": "something that stops you from doing more",
+   "ex": "Know your limitations.",
+   "lessons": [
+    "talk_fate_or_choice_b2c1",
+    "acad_b2_03_critical_thinking",
+    "bc_defending_methodology_phd",
+    "sp_b2_54_past_speculation",
+    "sp_prep_b2_48"
+   ]
+  },
+  "put off": {
+   "w": "put off",
+   "pos": "phrasal verb",
+   "def": "to decide to do something later",
+   "ex": "Stop putting off that phone call.",
+   "lessons": [
+    "talk_fate_or_choice_b2c1",
+    "techniques_the_last_class_a2b1",
+    "bc_reading_habits_c1",
+    "su_a2_02_lifestyle_changes",
+    "komorebi_08_why_we_procrastinate",
+    "lf_01_the_car_keys"
+   ]
+  },
   "fear": {
    "w": "fear",
    "pos": "noun",
@@ -102482,18 +102991,6 @@ window.WORDBANK={
     "techniques_the_selfish_giant_a2b1"
    ]
   },
-  "free": {
-   "w": "free",
-   "pos": "adjective",
-   "def": "able to do what you want",
-   "ex": "After fifteen years, he was free.\" / \"The bird is free.",
-   "lessons": [
-    "talk_free_to_choose_a2b1",
-    "techniques_the_bet_a2b1",
-    "techniques_the_story_of_an_hour_a2b1",
-    "behind_the_screen_the_last_emperor_a2b1"
-   ]
-  },
   "self-reliant": {
    "w": "self-reliant",
    "pos": "adjective",
@@ -102704,6 +103201,7 @@ window.WORDBANK={
    "lessons": [
     "talk_growing_up_a2b1",
     "talk_learning_for_life_a2b1",
+    "talk_right_and_wrong_a2b1",
     "gr_warmup_a2_hot_takes_family",
     "su_a2_64_adapting_communication",
     "behind_the_screen_whiplash_a2b1",
@@ -103080,6 +103578,70 @@ window.WORDBANK={
    "ex": "They sold the flat and made a fresh start by the coast.",
    "lessons": [
     "talk_home_and_neighbours_b2c1"
+   ]
+  },
+  "name": {
+   "w": "name",
+   "pos": "noun",
+   "def": "the word people call you",
+   "ex": "What's your name?",
+   "lessons": [
+    "talk_how_do_you_know_a2b1"
+   ]
+  },
+  "game": {
+   "w": "game",
+   "pos": "noun",
+   "def": "something you play",
+   "ex": "He plays a game from China.",
+   "lessons": [
+    "talk_how_do_you_know_a2b1",
+    "techniques_the_ransom_of_red_chief_a2b1",
+    "world_ea_popculture_a2"
+   ]
+  },
+  "sure": {
+   "w": "sure",
+   "pos": "adjective",
+   "def": "with no questions in your mind",
+   "ex": "Are you sure?",
+   "lessons": [
+    "talk_how_do_you_know_a2b1",
+    "talk_what_is_real_a2b1"
+   ]
+  },
+  "meaningless": {
+   "w": "meaningless",
+   "pos": "adjective",
+   "def": "with no sense or purpose",
+   "ex": "Without friends to share it with, the prize felt meaningless.",
+   "lessons": [
+    "talk_how_do_you_know_b2c1",
+    "thinker_b2_36_camus",
+    "speaking_naturally_teens_bonus_camus_absurd_hero",
+    "bullshit-jobs-ai-hr-c1",
+    "work_jobs_a2"
+   ]
+  },
+  "certainty": {
+   "w": "certainty",
+   "pos": "noun",
+   "def": "the state of being completely sure",
+   "ex": "Nobody can say with certainty what the world will look like in fifty years.",
+   "lessons": [
+    "talk_how_do_you_know_b2c1",
+    "thinker_b2_12_pyrrho",
+    "thinker_b2_20_descartes",
+    "su_a2_61_planning_a_project",
+    "bestiary_discourse_qualify",
+    "b2_05_dealing_with_disaster",
+    "bc_making_deductions_c1",
+    "lesson_29_modal_perfects",
+    "sp_b1_22_hedging",
+    "sp_b1_39_degrees_certainty",
+    "sp_prep_b1_39",
+    "grammar_b1_19_modals_deduction",
+    "pron_c1_05_intonation_attitude"
    ]
   },
   "voice": {
@@ -104726,16 +105288,6 @@ window.WORDBANK={
     "talk_new_ideas_at_work_b2c1"
    ]
   },
-  "news": {
-   "w": "news",
-   "pos": "noun",
-   "def": "information about things that have just happened",
-   "ex": "I have some good news!\" / \"She heard the news on the radio.",
-   "lessons": [
-    "talk_news_and_gossip_a2b1",
-    "techniques_the_story_of_an_hour_a2b1"
-   ]
-  },
   "find out": {
    "w": "find out",
    "pos": "phrasal verb",
@@ -104754,6 +105306,8 @@ window.WORDBANK={
    "lessons": [
     "talk_news_and_gossip_a2b1",
     "talk_science_and_inventions_a2b1",
+    "talk_something_to_believe_in_a2b1",
+    "talk_what_is_real_a2b1",
     "talk_who_am_i_a2b1",
     "techniques_a_piece_of_string_a2b1",
     "techniques_the_fortune_teller_a2b1"
@@ -104837,6 +105391,7 @@ window.WORDBANK={
    "ex": "The Kelvey sisters wore old, strange clothes because their family was very poor.",
    "lessons": [
     "talk_rich_and_poor_a2b1",
+    "talk_right_and_wrong_a2b1",
     "techniques_how_much_land_a2b1",
     "techniques_kong_yiji_a2b1",
     "techniques_the_dolls_house_a2b1",
@@ -104941,6 +105496,103 @@ window.WORDBANK={
     "talk_rich_and_poor_b2c1"
    ]
   },
+  "wrong": {
+   "w": "wrong",
+   "pos": "adjective",
+   "def": "not good or not correct",
+   "ex": "Every time you wronged someone, you wronged yourself.",
+   "lessons": [
+    "talk_right_and_wrong_a2b1",
+    "techniques_the_egg",
+    "first_lesson_v3"
+   ]
+  },
+  "truth": {
+   "w": "truth",
+   "pos": "noun",
+   "def": "what really happened",
+   "ex": "Please tell me the truth.",
+   "lessons": [
+    "talk_right_and_wrong_a2b1",
+    "talk_truth_lies_and_secrets_a2b1",
+    "techniques_god_sees_the_truth_a2b1",
+    "gr_warmup_a2_hot_takes_friends",
+    "behind_the_screen_shutter_island_a2b1",
+    "everyone_has_an_accent_b1b2",
+    "lesson_14_zero_first_conditional",
+    "talk_white_lies_a2b1"
+   ]
+  },
+  "ethics": {
+   "w": "ethics",
+   "pos": "noun",
+   "def": "ideas about what is good and bad to do",
+   "ex": "She teaches business ethics.",
+   "lessons": [
+    "talk_right_and_wrong_b2c1",
+    "gr_warmup_b2_hot_takes_animals",
+    "st_pro_08_stories_that_change_minds",
+    "bc_follow_the_rules_c1",
+    "rs_y11_sum2_30_06"
+   ]
+  },
+  "consequence": {
+   "w": "consequence",
+   "pos": "noun",
+   "def": "the result of something you do",
+   "ex": "One consequence of the new road was that the village became noisier.",
+   "lessons": [
+    "talk_right_and_wrong_b2c1",
+    "thinker_b2_22_spinoza",
+    "thinker_b2_27_kant",
+    "thinker_b2_33_james",
+    "tib_riskmatrix_b2",
+    "writing_academic_english_ch6_cause_and_effect_essays",
+    "gr_b2_chain_reaction",
+    "su_a2_78_choosing_a_restaurant",
+    "b1_12_life_coaching",
+    "b1_21_cause_and_effect",
+    "rs_y8_sum1_11_01",
+    "lesson_14_zero_first_conditional",
+    "lv_alevel_05_english_through_time",
+    "ml_20_the_group_admin",
+    "sp_a2_11_cause_and_effect",
+    "sp_prep_a2_11",
+    "sp_prep_b1_34",
+    "b1_33_cause_and_effect",
+    "grammar_c1_03_advanced_modals"
+   ]
+  },
+  "drown": {
+   "w": "drown",
+   "pos": "verb",
+   "def": "to die under water",
+   "ex": "The child nearly drowned.",
+   "lessons": [
+    "talk_right_and_wrong_b2c1",
+    "short_history_houdini_a2b1"
+   ]
+  },
+  "morality": {
+   "w": "morality",
+   "pos": "noun",
+   "def": "the difference between good and bad behaviour",
+   "ex": "Is morality the same in every country?",
+   "lessons": [
+    "talk_right_and_wrong_b2c1",
+    "rs_y7_aut1_01_06",
+    "rs_y7_sum2_06_01"
+   ]
+  },
+  "hot air": {
+   "w": "hot air",
+   "pos": "idiom",
+   "def": "big words with nothing behind them",
+   "ex": "His promises were hot air.",
+   "lessons": [
+    "talk_right_and_wrong_b2c1"
+   ]
+  },
   "allowed": {
    "w": "allowed",
    "pos": "adjective",
@@ -104988,17 +105640,6 @@ window.WORDBANK={
     "wk_02_working_the_room",
     "a1p_36_weather",
     "rp_21_taking_a_taxi_a2b1"
-   ]
-  },
-  "courtesy": {
-   "w": "courtesy",
-   "pos": "noun",
-   "def": "polite behaviour",
-   "ex": "He had the courtesy to call first.",
-   "lessons": [
-    "talk_rules_and_manners_b2c1",
-    "c1_pro_02_executive_summaries",
-    "curious_conversations_12_social_rules"
    ]
   },
   "jump the queue": {
@@ -105190,6 +105831,38 @@ window.WORDBANK={
    "ex": "The flats were snapped up in a day.",
    "lessons": [
     "talk_shops_and_shopping_b2c1"
+   ]
+  },
+  "path": {
+   "w": "path",
+   "pos": "noun",
+   "def": "a small way for walking",
+   "ex": "This path goes to the lake.",
+   "lessons": [
+    "talk_something_to_believe_in_a2b1",
+    "general_lesson_38_work_career_interactive"
+   ]
+  },
+  "heart": {
+   "w": "heart",
+   "pos": "noun",
+   "def": "the part of the body where people say love is",
+   "ex": "He has a good heart.",
+   "lessons": [
+    "talk_something_to_believe_in_a2b1",
+    "techniques_the_happy_prince_a2b1"
+   ]
+  },
+  "meaningful": {
+   "w": "meaningful",
+   "pos": "adjective",
+   "def": "important and full of sense",
+   "ex": "We had a meaningful talk.",
+   "lessons": [
+    "talk_something_to_believe_in_b2c1",
+    "rs_y7_sum1_05_05",
+    "b2_09_happiness",
+    "lesson-29-practice-system"
    ]
   },
   "stadium": {
@@ -105953,6 +106626,99 @@ window.WORDBANK={
     "talk_the_sea_b2c1"
    ]
   },
+  "side": {
+   "w": "side",
+   "pos": "noun",
+   "def": "the left or right part of something",
+   "ex": "This side is blue.",
+   "lessons": [
+    "talk_the_way_we_see_things_a2b1",
+    "lesson_25_b1_review_fluency"
+   ]
+  },
+  "letter": {
+   "w": "letter",
+   "pos": "noun",
+   "def": "a message on paper in an envelope",
+   "ex": "The Arabic alphabet has 28 letters.",
+   "lessons": [
+    "talk_the_way_we_see_things_a2b1",
+    "techniques_the_fortune_teller_a2b1",
+    "world_mena_languages_a2",
+    "short_history_vincent_van_gogh_a2b1"
+   ]
+  },
+  "garden": {
+   "w": "garden",
+   "pos": "noun",
+   "def": "a place with plants near a house",
+   "ex": "The garden is full of roses.",
+   "lessons": [
+    "talk_the_way_we_see_things_a2b1",
+    "techniques_kew_gardens_a2b1",
+    "techniques_the_selfish_giant_a2b1"
+   ]
+  },
+  "normal": {
+   "w": "normal",
+   "pos": "adjective",
+   "def": "as it usually is",
+   "ex": "It was a normal day.",
+   "lessons": [
+    "talk_the_way_we_see_things_a2b1"
+   ]
+  },
+  "agree": {
+   "w": "agree",
+   "pos": "verb",
+   "def": "to have the same idea as another person",
+   "ex": "Both people must agree.",
+   "lessons": [
+    "talk_the_way_we_see_things_a2b1",
+    "world_ea_group_a2",
+    "world_sa_marriage_a2",
+    "rp_22_talking_about_sport_a2b1",
+    "behind_the_screen_the_social_network_a2b1",
+    "sf_a1_11_the_meeting",
+    "a1p_23_giving_opinions"
+   ]
+  },
+  "gender": {
+   "w": "gender",
+   "pos": "noun",
+   "def": "being male, female or something else in society",
+   "ex": "The form asks for your gender.",
+   "lessons": [
+    "talk_the_way_we_see_things_b2c1"
+   ]
+  },
+  "metaphor": {
+   "w": "metaphor",
+   "pos": "noun",
+   "def": "a word picture that calls one thing another.  is a metaphor.\"",
+   "ex": "A live metaphor can be more honest than a dead technical term.",
+   "lessons": [
+    "talk_the_way_we_see_things_b2c1",
+    "the_art_of_the_analogy_c2",
+    "gr_b2_the_translator",
+    "rs_y7_spr1_03_02",
+    "bc_memorable_language_c1",
+    "IB_English_Techniques_Lesson",
+    "rhetorical_devices_british_texts_interactive",
+    "ib_lesson_techniques_story_of_an_hour",
+    "ib_lesson_01_three_levels"
+   ]
+  },
+  "medium": {
+   "w": "medium",
+   "pos": "noun",
+   "def": "a way of giving information, such as print or television",
+   "ex": "Radio is a wonderful medium.",
+   "lessons": [
+    "talk_the_way_we_see_things_b2c1",
+    "b2_60_film_criticism"
+   ]
+  },
   "planet": {
    "w": "planet",
    "pos": "noun",
@@ -106368,21 +107134,6 @@ window.WORDBANK={
     "talk_travel_and_places_b2c1"
    ]
   },
-  "truth": {
-   "w": "truth",
-   "pos": "noun",
-   "def": "what is real and really happened",
-   "ex": "Please tell me the truth.",
-   "lessons": [
-    "talk_truth_lies_and_secrets_a2b1",
-    "techniques_god_sees_the_truth_a2b1",
-    "gr_warmup_a2_hot_takes_friends",
-    "behind_the_screen_shutter_island_a2b1",
-    "everyone_has_an_accent_b1b2",
-    "lesson_14_zero_first_conditional",
-    "talk_white_lies_a2b1"
-   ]
-  },
   "trouble": {
    "w": "trouble",
    "pos": "noun",
@@ -106461,6 +107212,53 @@ window.WORDBANK={
    "ex": "Laws should protect whistle-blowers.",
    "lessons": [
     "talk_truth_lies_and_secrets_b2c1"
+   ]
+  },
+  "glasses": {
+   "w": "glasses",
+   "pos": "noun",
+   "def": "you wear these to see better",
+   "ex": "I can't read without my glasses.",
+   "lessons": [
+    "talk_what_is_real_a2b1"
+   ]
+  },
+  "perception": {
+   "w": "perception",
+   "pos": "noun",
+   "def": "the way you see and understand things",
+   "ex": "Being tired can change your perception of time.",
+   "lessons": [
+    "talk_what_is_real_b2c1",
+    "thinker_b2_12_pyrrho",
+    "c2_pro_27_brand_strategy",
+    "bc_first_impressions_c1",
+    "cpe_read_c1_11_time_perception",
+    "qf_vocab_listen_hear",
+    "grammar_c1_02_advanced_aspect"
+   ]
+  },
+  "assume": {
+   "w": "assume",
+   "pos": "verb",
+   "def": "to think something is true without checking",
+   "ex": "I assumed the train would be on time, but it was an hour late.",
+   "lessons": [
+    "talk_what_is_real_b2c1",
+    "thinker_b2_18_ockham",
+    "tib_fivewhys_b2",
+    "c2_pro_11_coaching_conversations",
+    "sp_prep_b1_38"
+   ]
+  },
+  "live up to": {
+   "w": "live up to",
+   "pos": "phrasal verb",
+   "def": "to be as good as people hoped",
+   "ex": "The film lived up to its name.",
+   "lessons": [
+    "talk_what_is_real_b2c1",
+    "bc_books_that_changed_the_world_c1"
    ]
   },
   "outgoing": {
@@ -108899,16 +109697,6 @@ window.WORDBANK={
     "techniques_kew_gardens"
    ]
   },
-  "garden": {
-   "w": "garden",
-   "pos": "n",
-   "def": "a place with flowers, grass and trees, for growing plants or for walking.",
-   "ex": "",
-   "lessons": [
-    "techniques_kew_gardens_a2b1",
-    "techniques_the_selfish_giant_a2b1"
-   ]
-  },
   "snail": {
    "w": "snail",
    "pos": "n",
@@ -110452,16 +111240,6 @@ window.WORDBANK={
     "words_of_the_year_2026_b2c1"
    ]
   },
-  "wrong": {
-   "w": "wrong",
-   "pos": "v",
-   "def": "To treat someone unfairly or do something harmful to them.",
-   "ex": "Every time you wronged someone, you wronged yourself.",
-   "lessons": [
-    "techniques_the_egg",
-    "first_lesson_v3"
-   ]
-  },
   "mortal": {
    "w": "mortal",
    "pos": "adjective / noun",
@@ -110666,17 +111444,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_fortune_teller_a2b1"
-   ]
-  },
-  "letter": {
-   "w": "letter",
-   "pos": "n",
-   "def": "a written message that you send to someone.",
-   "ex": "The Arabic alphabet has 28 letters.",
-   "lessons": [
-    "techniques_the_fortune_teller_a2b1",
-    "world_mena_languages_a2",
-    "short_history_vincent_van_gogh_a2b1"
    ]
   },
   "husband": {
@@ -111006,19 +111773,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_last_class_a2b1"
-   ]
-  },
-  "put off": {
-   "w": "put off",
-   "pos": "",
-   "def": "= to do something later, not now. \"I always put off my homework.\"",
-   "ex": "",
-   "lessons": [
-    "techniques_the_last_class_a2b1",
-    "bc_reading_habits_c1",
-    "su_a2_02_lifestyle_changes",
-    "komorebi_08_why_we_procrastinate",
-    "lf_01_the_car_keys"
    ]
   },
   "pneumonia": {
@@ -111737,16 +112491,6 @@ window.WORDBANK={
    "ex": "A blood-curdling scream came from the tent — the kind of sound that makes your whole body go cold.",
    "lessons": [
     "techniques_the_ransom_of_red_chief"
-   ]
-  },
-  "game": {
-   "w": "game",
-   "pos": "n",
-   "def": "a fun activity with rules that you play.",
-   "ex": "He plays a game from China.",
-   "lessons": [
-    "techniques_the_ransom_of_red_chief_a2b1",
-    "world_ea_popculture_a2"
    ]
   },
   "terrible": {
@@ -113158,22 +113902,6 @@ window.WORDBANK={
     "techniques_yuki_onna_a2b1"
    ]
   },
-  "metaphor": {
-   "w": "metaphor",
-   "pos": "n",
-   "def": "A figure of speech that calls one thing another directly, without \"like\" or \"as\" — \"memory is a muscle\", \"the heart is a pump\".",
-   "ex": "A live metaphor can be more honest than a dead technical term.",
-   "lessons": [
-    "the_art_of_the_analogy_c2",
-    "gr_b2_the_translator",
-    "rs_y7_spr1_03_02",
-    "bc_memorable_language_c1",
-    "IB_English_Techniques_Lesson",
-    "rhetorical_devices_british_texts_interactive",
-    "ib_lesson_techniques_story_of_an_hour",
-    "ib_lesson_01_three_levels"
-   ]
-  },
   "simile": {
    "w": "simile",
    "pos": "n",
@@ -113556,18 +114284,6 @@ window.WORDBANK={
     "thinker_b2_06_plato"
    ]
   },
-  "moderation": {
-   "w": "moderation",
-   "pos": "n",
-   "def": "the quality of not doing too much or too little of something",
-   "ex": "Doctors say that some foods are fine in moderation but harmful in large amounts.",
-   "lessons": [
-    "thinker_b2_07_aristotle",
-    "thinker_b2_09_epicurus",
-    "talk_eating_less_meat_b2c1",
-    "talk_junk_food_tax_b2c1"
-   ]
-  },
   "extreme": {
    "w": "extreme",
    "pos": "n",
@@ -113630,26 +114346,6 @@ window.WORDBANK={
     "thinker_b2_10_zeno"
    ]
   },
-  "certainty": {
-   "w": "certainty",
-   "pos": "n",
-   "def": "the state of being completely sure about something",
-   "ex": "Nobody can say with certainty what the world will look like in fifty years.",
-   "lessons": [
-    "thinker_b2_12_pyrrho",
-    "thinker_b2_20_descartes",
-    "su_a2_61_planning_a_project",
-    "bestiary_discourse_qualify",
-    "b2_05_dealing_with_disaster",
-    "bc_making_deductions_c1",
-    "lesson_29_modal_perfects",
-    "sp_b1_22_hedging",
-    "sp_b1_39_degrees_certainty",
-    "sp_prep_b1_39",
-    "grammar_b1_19_modals_deduction",
-    "pron_c1_05_intonation_attitude"
-   ]
-  },
   "biased": {
    "w": "biased",
    "pos": "adj",
@@ -113666,20 +114362,6 @@ window.WORDBANK={
    "ex": "We stayed in a tranquil village in the mountains, far from the traffic.",
    "lessons": [
     "thinker_b2_12_pyrrho"
-   ]
-  },
-  "perception": {
-   "w": "perception",
-   "pos": "n",
-   "def": "the way you notice or understand something through your senses or your mind",
-   "ex": "Being tired can change your perception of time.",
-   "lessons": [
-    "thinker_b2_12_pyrrho",
-    "c2_pro_27_brand_strategy",
-    "bc_first_impressions_c1",
-    "cpe_read_c1_11_time_perception",
-    "qf_vocab_listen_hear",
-    "grammar_c1_02_advanced_aspect"
    ]
   },
   "procrastinate": {
@@ -113795,18 +114477,6 @@ window.WORDBANK={
     "wp_11_the_master_of_logic"
    ]
   },
-  "assume": {
-   "w": "assume",
-   "pos": "v",
-   "def": "to believe that something is true without having proof",
-   "ex": "I assumed the train would be on time, but it was an hour late.",
-   "lessons": [
-    "thinker_b2_18_ockham",
-    "tib_fivewhys_b2",
-    "c2_pro_11_coaching_conversations",
-    "sp_prep_b1_38"
-   ]
-  },
   "pragmatic": {
    "w": "pragmatic",
    "pos": "adj",
@@ -113874,32 +114544,6 @@ window.WORDBANK={
    "lessons": [
     "thinker_b2_22_spinoza",
     "grammar_a1_13_zero_conditional"
-   ]
-  },
-  "consequence": {
-   "w": "consequence",
-   "pos": "n",
-   "def": "a result of an action or situation, often a bad one",
-   "ex": "One consequence of the new road was that the village became noisier.",
-   "lessons": [
-    "thinker_b2_22_spinoza",
-    "thinker_b2_27_kant",
-    "thinker_b2_33_james",
-    "tib_riskmatrix_b2",
-    "writing_academic_english_ch6_cause_and_effect_essays",
-    "gr_b2_chain_reaction",
-    "su_a2_78_choosing_a_restaurant",
-    "b1_12_life_coaching",
-    "b1_21_cause_and_effect",
-    "rs_y8_sum1_11_01",
-    "lesson_14_zero_first_conditional",
-    "lv_alevel_05_english_through_time",
-    "ml_20_the_group_admin",
-    "sp_a2_11_cause_and_effect",
-    "sp_prep_a2_11",
-    "sp_prep_b1_34",
-    "b1_33_cause_and_effect",
-    "grammar_c1_03_advanced_modals"
    ]
   },
   "infinite": {
@@ -114092,16 +114736,6 @@ window.WORDBANK={
     "bc_ai_for_phd_research_c1"
    ]
   },
-  "desire": {
-   "w": "desire",
-   "pos": "n",
-   "def": "a strong feeling of wanting something",
-   "ex": "She felt a sudden desire to travel somewhere warm.",
-   "lessons": [
-    "thinker_b2_29_schopenhauer",
-    "epicurean_11_classifying_desires"
-   ]
-  },
   "satisfy": {
    "w": "satisfy",
    "pos": "v",
@@ -114275,18 +114909,6 @@ window.WORDBANK={
     "qf_vocab_actually_currently",
     "sp_b2_59_self_monitoring",
     "b2_06_cultural_differences"
-   ]
-  },
-  "meaningless": {
-   "w": "meaningless",
-   "pos": "adj",
-   "def": "having no purpose, value or importance",
-   "ex": "Without friends to share it with, the prize felt meaningless.",
-   "lessons": [
-    "thinker_b2_36_camus",
-    "speaking_naturally_teens_bonus_camus_absurd_hero",
-    "bullshit-jobs-ai-hr-c1",
-    "work_jobs_a2"
    ]
   },
   "fulfilling": {
@@ -114898,23 +115520,6 @@ window.WORDBANK={
    "lessons": [
     "tib_maslow_a2b1",
     "talk_video_games_a2b1"
-   ]
-  },
-  "respect": {
-   "w": "respect",
-   "pos": "n",
-   "def": "“He has the respect of his team.”",
-   "ex": "The greeting shows respect for the person's age.",
-   "lessons": [
-    "tib_maslow_a2b1",
-    "world_ea_politeness_a2",
-    "world_sa_gestures_a2",
-    "world_ssa_greetings",
-    "world_ssa_greetings_a2",
-    "behind_the_screen_the_last_samurai_a2b1",
-    "short_history_the_crusades_a2b1",
-    "talk_traditions_a2b1",
-    "qf_collocation_pay_attention"
    ]
   },
   "deprived": {
@@ -117990,20 +118595,6 @@ window.WORDBANK={
     "world_ea_group_a2"
    ]
   },
-  "agree": {
-   "w": "agree",
-   "pos": "v",
-   "def": "to have the same idea",
-   "ex": "Both people must agree.",
-   "lessons": [
-    "world_ea_group_a2",
-    "world_sa_marriage_a2",
-    "rp_22_talking_about_sport_a2b1",
-    "behind_the_screen_the_social_network_a2b1",
-    "sf_a1_11_the_meeting",
-    "a1p_23_giving_opinions"
-   ]
-  },
   "individual": {
    "w": "individual",
    "pos": "adj",
@@ -120385,18 +120976,6 @@ window.WORDBANK={
     "grammar_b2_10_advanced_relative_clauses"
    ]
   },
-  "offensive": {
-   "w": "offensive",
-   "pos": "adj",
-   "def": "rude or insulting to people",
-   "ex": "Pointing your foot at a person is considered offensive.",
-   "lessons": [
-    "world_sa_gestures",
-    "cancel_culture_interactive",
-    "b2_36_awkward_situations",
-    "lesson_48_art_literature_creativity"
-   ]
-  },
   "palm": {
    "w": "palm",
    "pos": "n",
@@ -121305,18 +121884,6 @@ window.WORDBANK={
     "sp_prep_b2_44",
     "sp_prep_c1_69",
     "acad_b2_12_literature_reviews"
-   ]
-  },
-  "limitation": {
-   "w": "limitation",
-   "pos": "n",
-   "def": "a weakness or limit that reduces how useful something is",
-   "ex": "One limitation of the survey is that only ten people answered.",
-   "lessons": [
-    "acad_b2_03_critical_thinking",
-    "bc_defending_methodology_phd",
-    "sp_b2_54_past_speculation",
-    "sp_prep_b2_48"
    ]
   },
   "distinguish": {
@@ -123379,16 +123946,6 @@ window.WORDBANK={
     "rs_y7_aut1_01_05"
    ]
   },
-  "morality": {
-   "w": "morality",
-   "pos": "n",
-   "def": "ideas about what is right and wrong",
-   "ex": "Religion can shape a person's morality.",
-   "lessons": [
-    "rs_y7_aut1_01_06",
-    "rs_y7_sum2_06_01"
-   ]
-  },
   "origin": {
    "w": "origin",
    "pos": "n",
@@ -124322,17 +124879,6 @@ window.WORDBANK={
    "lessons": [
     "rs_y7_sum1_05_05",
     "rp_29_a_leaving_party"
-   ]
-  },
-  "meaningful": {
-   "w": "meaningful",
-   "pos": "adj",
-   "def": "important and having a clear purpose",
-   "ex": "Humanists aim to live a meaningful life now.",
-   "lessons": [
-    "rs_y7_sum1_05_05",
-    "b2_09_happiness",
-    "lesson-29-practice-system"
    ]
   },
   "immoral": {
@@ -126846,18 +127392,6 @@ window.WORDBANK={
    "ex": "The new model outperformed doctors in some tests.",
    "lessons": [
     "gr_warmup_b2_hot_takes_ai"
-   ]
-  },
-  "ethics": {
-   "w": "ethics",
-   "pos": "n",
-   "def": "moral ideas about what is right and wrong behaviour",
-   "ex": "The ethics of eating meat is a hot topic.",
-   "lessons": [
-    "gr_warmup_b2_hot_takes_animals",
-    "st_pro_08_stories_that_change_minds",
-    "bc_follow_the_rules_c1",
-    "rs_y11_sum2_30_06"
    ]
   },
   "factory farming": {
@@ -150295,15 +150829,6 @@ window.WORDBANK={
     "short_history_hiroshima_a2b1"
    ]
   },
-  "drown": {
-   "w": "drown",
-   "pos": "v",
-   "def": "to die because you are under water too long",
-   "ex": "The crowd was afraid he would drown.",
-   "lessons": [
-    "short_history_houdini_a2b1"
-   ]
-  },
   "breathe": {
    "w": "breathe",
    "pos": "v",
@@ -151142,15 +151667,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a pretty, expensive stone, like a red or blue one",
    "ex": "The crown was covered in jewels.",
-   "lessons": [
-    "techniques_the_happy_prince_a2b1"
-   ]
-  },
-  "heart": {
-   "w": "heart",
-   "pos": "n",
-   "def": "the part inside you that feels love",
-   "ex": "She has a warm heart and helps everyone.",
    "lessons": [
     "techniques_the_happy_prince_a2b1"
    ]
@@ -156014,15 +156530,6 @@ window.WORDBANK={
     "b2_59_digital_wellbeing"
    ]
   },
-  "medium": {
-   "w": "medium",
-   "pos": "n",
-   "def": "a way of communicating information or art to people",
-   "ex": "Radio is still a popular medium for news.",
-   "lessons": [
-    "b2_60_film_criticism"
-   ]
-  },
   "art-house": {
    "w": "art-house",
    "pos": "adj",
@@ -158383,15 +158890,6 @@ window.WORDBANK={
     "bc_books_that_changed_the_world_c1"
    ]
   },
-  "live up to": {
-   "w": "live up to",
-   "pos": "phr v",
-   "def": "to be as good as people expected",
-   "ex": "The hotel did not live up to the photos.",
-   "lessons": [
-    "bc_books_that_changed_the_world_c1"
-   ]
-  },
   "transferrable skills": {
    "w": "transferrable skills",
    "pos": "n",
@@ -159379,15 +159877,6 @@ window.WORDBANK={
    "ex": "My first thought was to call my mother.",
    "lessons": [
     "a1p_25_review_expressing_ideas"
-   ]
-  },
-  "middle": {
-   "w": "middle",
-   "pos": "n",
-   "def": "the part between the start and the end",
-   "ex": "We stopped in the middle of the bridge to take photos.",
-   "lessons": [
-    "a1p_27_telling_stories"
    ]
   },
   "after that": {
@@ -161912,15 +162401,6 @@ window.WORDBANK={
     "general_lesson_38_work_career_interactive"
    ]
   },
-  "path": {
-   "w": "path",
-   "pos": "n",
-   "def": "a way or direction in life or work",
-   "ex": "Nursing was not my first career path.",
-   "lessons": [
-    "general_lesson_38_work_career_interactive"
-   ]
-  },
   "setting": {
    "w": "setting",
    "pos": "n",
@@ -162170,15 +162650,6 @@ window.WORDBANK={
    "ex": "Petrol is an expensive fuel these days.",
    "lessons": [
     "lesson_24_environment_sustainability"
-   ]
-  },
-  "side": {
-   "w": "side",
-   "pos": "n",
-   "def": "one opinion or position in an argument",
-   "ex": "Which side of the debate are you on?",
-   "lessons": [
-    "lesson_25_b1_review_fluency"
    ]
   },
   "reach": {
@@ -165555,15 +166026,6 @@ window.WORDBANK={
    "lessons": [
     "qf_vocab_actual_current",
     "qf_falsefriend_french_actual"
-   ]
-  },
-  "piece": {
-   "w": "piece",
-   "pos": "n",
-   "def": "a single item or part of something",
-   "ex": "Let me give you a piece of information about the trip.",
-   "lessons": [
-    "qf_vocab_advice_advise"
    ]
   },
   "advise against": {
