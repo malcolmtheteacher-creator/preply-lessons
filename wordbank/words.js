@@ -12041,6 +12041,66 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_boom_and_crash_a2b1",
+   "title": "Boom and Crash",
+   "level": "A2/B1",
+   "words": [
+    "crowd",
+    "save",
+    "spend",
+    "danger",
+    "calm",
+    "expert",
+    "mistake",
+    "suddenly"
+   ]
+  },
+  {
+   "id": "talk_boom_and_crash_b2c1",
+   "title": "Boom and Crash",
+   "level": "B2/C1",
+   "words": [
+    "crash",
+    "bubble",
+    "complacent",
+    "recession",
+    "hindsight",
+    "panic",
+    "cling to",
+    "vicious circle"
+   ]
+  },
+  {
+   "id": "talk_buying_and_selling_a2b1",
+   "title": "Buying and Selling",
+   "level": "A2/B1",
+   "words": [
+    "price",
+    "customer",
+    "swap",
+    "expensive",
+    "market",
+    "bill",
+    "share",
+    "together"
+   ]
+  },
+  {
+   "id": "talk_buying_and_selling_b2c1",
+   "title": "Buying and Selling",
+   "level": "B2/C1",
+   "words": [
+    "self-interest",
+    "supply",
+    "demand",
+    "haggle",
+    "rip-off",
+    "trade-off",
+    "chip in",
+    "free rider"
+   ]
+  },
+  {
    "id": "talk_celebrations_and_parties_a2b1",
    "title": "Celebrations and Parties",
    "level": "A2/B1",
@@ -12240,6 +12300,36 @@ window.WORDBANK={
     "chill out",
     "stick to it",
     "keep yourself motivated"
+   ]
+  },
+  {
+   "id": "talk_enough_for_everyone_a2b1",
+   "title": "Enough for Everyone",
+   "level": "A2/B1",
+   "words": [
+    "world",
+    "enough",
+    "village",
+    "complain",
+    "forest",
+    "stay",
+    "count",
+    "quietly"
+   ]
+  },
+  {
+   "id": "talk_enough_for_everyone_b2c1",
+   "title": "Enough for Everyone",
+   "level": "B2/C1",
+   "words": [
+    "loyalty",
+    "shortage",
+    "self-sufficient",
+    "globalisation",
+    "jump ship",
+    "unpaid",
+    "stick to",
+    "run out"
    ]
   },
   {
@@ -12458,6 +12548,36 @@ window.WORDBANK={
     "eat into",
     "side hustle",
     "get round to"
+   ]
+  },
+  {
+   "id": "talk_free_to_choose_a2b1",
+   "title": "Free to Choose",
+   "level": "A2/B1",
+   "words": [
+    "choose",
+    "rule",
+    "tax",
+    "government",
+    "selfish",
+    "storm",
+    "sign",
+    "free"
+   ]
+  },
+  {
+   "id": "talk_free_to_choose_b2c1",
+   "title": "Free to Choose",
+   "level": "B2/C1",
+   "words": [
+    "self-reliant",
+    "duty",
+    "theft",
+    "red tape",
+    "have a say",
+    "crisis",
+    "go towards",
+    "pressure"
    ]
   },
   {
@@ -12945,6 +13065,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_money_and_choices_a2b1",
+   "title": "Money and Choices",
+   "level": "A2/B1",
+   "words": [
+    "lend",
+    "trust",
+    "habit",
+    "fine",
+    "late",
+    "note",
+    "mood",
+    "enough"
+   ]
+  },
+  {
+   "id": "talk_money_and_choices_b2c1",
+   "title": "Money and Choices",
+   "level": "B2/C1",
+   "words": [
+    "debt",
+    "incentive",
+    "backfire",
+    "inflation",
+    "loophole",
+    "on impulse",
+    "nudge",
+    "write off"
+   ]
+  },
+  {
    "id": "talk_money_and_spending_a2b1",
    "title": "Money and Spending",
    "level": "A2/B1",
@@ -13011,6 +13161,36 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "talk_new_ideas_at_work_a2b1",
+   "title": "New Ideas at Work",
+   "level": "A2/B1",
+   "words": [
+    "idea",
+    "invent",
+    "surprise",
+    "neighbour",
+    "noisy",
+    "product",
+    "building",
+    "team"
+   ]
+  },
+  {
+   "id": "talk_new_ideas_at_work_b2c1",
+   "title": "New Ideas at Work",
+   "level": "B2/C1",
+   "words": [
+    "innovation",
+    "entrepreneur",
+    "rival",
+    "gimmick",
+    "branch out",
+    "go it alone",
+    "thrive",
+    "come to an arrangement"
+   ]
+  },
+  {
    "id": "talk_news_and_gossip_a2b1",
    "title": "News and Gossip",
    "level": "A2/B1",
@@ -13038,6 +13218,36 @@ window.WORDBANK={
     "grapevine",
     "spill the beans",
     "in the public eye"
+   ]
+  },
+  {
+   "id": "talk_rich_and_poor_a2b1",
+   "title": "Rich and Poor",
+   "level": "A2/B1",
+   "words": [
+    "poor",
+    "hungry",
+    "fair",
+    "land",
+    "build",
+    "skill",
+    "gift",
+    "grow"
+   ]
+  },
+  {
+   "id": "talk_rich_and_poor_b2c1",
+   "title": "Rich and Poor",
+   "level": "B2/C1",
+   "words": [
+    "inheritance",
+    "wealth",
+    "hand to mouth",
+    "handout",
+    "inequality",
+    "priced out",
+    "discriminate",
+    "head start"
    ]
   },
   {
@@ -13569,6 +13779,36 @@ window.WORDBANK={
     "steer clear of",
     "fly off the handle",
     "read the room"
+   ]
+  },
+  {
+   "id": "talk_work_money_and_status_a2b1",
+   "title": "Work, Money and Status",
+   "level": "A2/B1",
+   "words": [
+    "worker",
+    "owner",
+    "earn",
+    "rest",
+    "rich",
+    "clever",
+    "factory",
+    "hard"
+   ]
+  },
+  {
+   "id": "talk_work_money_and_status_b2c1",
+   "title": "Work, Money and Status",
+   "level": "B2/C1",
+   "words": [
+    "profit",
+    "status",
+    "work ethic",
+    "strike",
+    "guilt",
+    "outdated",
+    "reinvent",
+    "take for granted"
    ]
   },
   {
@@ -52680,6 +52920,7 @@ window.WORDBANK={
    "lessons": [
     "Business-Bootcamp-Lesson4-The-Numbers",
     "bc_airace_a2b1",
+    "talk_buying_and_selling_a2b1",
     "talk_shops_and_shopping_a2b1",
     "world_mena_souk_a2",
     "sf_a1_11_the_meeting",
@@ -52700,6 +52941,7 @@ window.WORDBANK={
     "bc_alphabet_a2b1",
     "bc_apple1997_a2b1",
     "bc_kodak_a2b1",
+    "talk_work_money_and_status_b2c1",
     "thinker_b2_30_marx",
     "b2_30_a_good_investment"
    ]
@@ -53806,6 +54048,7 @@ window.WORDBANK={
     "a1s_07_market",
     "bc_alphabet_a2b1",
     "bc_nokia_a2b1",
+    "talk_buying_and_selling_a2b1",
     "talk_shops_and_shopping_a2b1",
     "techniques_a_piece_of_string_a2b1",
     "techniques_appointment_in_samarra_a2b1",
@@ -53882,6 +54125,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_07_market",
     "bc_orsted_bet_the_company_a2",
+    "talk_buying_and_selling_a2b1",
     "talk_free_time_a2b1",
     "talk_home_and_neighbours_a2b1",
     "talk_money_and_spending_a2b1",
@@ -54397,10 +54641,11 @@ window.WORDBANK={
    "w": "together",
    "pos": "adverb",
    "def": "with other people, not alone",
-   "ex": "We live together.",
+   "ex": "They paid for it together.",
    "lessons": [
     "a1s_13_party",
     "short_history_the_real_robinson_crusoe_a2b1",
+    "talk_buying_and_selling_a2b1",
     "talk_living_with_other_people_a2b1"
    ]
   },
@@ -55233,6 +55478,7 @@ window.WORDBANK={
     "discuss_a2_will_to_believe",
     "pol_02_pm_president_a2",
     "talk_a_good_life_a2b1",
+    "talk_free_to_choose_a2b1",
     "world_sa_marriage_a2",
     "talk_school_uniforms_a2b1",
     "sf_a1_20_three_offers"
@@ -55642,6 +55888,7 @@ window.WORDBANK={
     "a1s_29_wish",
     "bc_ikea_a2b1",
     "physics_a2b1_05_electricity",
+    "talk_boom_and_crash_a2b1",
     "talk_money_and_spending_a2b1",
     "gr_warmup_a2_hot_takes_money",
     "behind_the_screen_schindlers_list_a2b1",
@@ -55727,6 +55974,7 @@ window.WORDBANK={
     "pol_06_nordics_a2",
     "talk_family_and_friends_a2b1",
     "talk_love_and_relationships_a2b1",
+    "talk_money_and_choices_a2b1",
     "talk_science_and_inventions_a2b1",
     "techniques_jekyll_and_hyde_1_a2b1",
     "tib_johari_a2b1",
@@ -55797,6 +56045,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_31_birthday",
     "reading_a2_the_writers_magic_tricks",
+    "talk_new_ideas_at_work_a2b1",
     "techniques_appointment_in_samarra_a2b1",
     "techniques_the_gift_of_the_magi_a2b1",
     "daily_routines_a2",
@@ -56065,6 +56314,7 @@ window.WORDBANK={
     "a1s_35_because",
     "bc_intel_foundry_a2b1",
     "bc_nokia_a2b1",
+    "talk_money_and_choices_a2b1",
     "world_la_time_a2",
     "a1p_12_yesterdays_story"
    ]
@@ -56215,6 +56465,7 @@ window.WORDBANK={
     "a1s_36_walkclub",
     "rs_y10_spr2_22_03",
     "talk_home_and_neighbours_a2b1",
+    "talk_new_ideas_at_work_a2b1",
     "world_na_background",
     "world_na_background_a2",
     "rs_y7_sum2_06_02",
@@ -56329,6 +56580,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_38_storm",
     "short_history_the_great_serum_run_a2b1",
+    "talk_free_to_choose_a2b1",
     "talk_the_sea_a2b1",
     "techniques_the_last_leaf_a2b1",
     "techniques_yuki_onna_a2b1",
@@ -56449,10 +56701,11 @@ window.WORDBANK={
    "w": "rest",
    "pos": "noun",
    "def": "to stop and relax",
-   "ex": "You need a rest.",
+   "ex": "I need to rest after lunch.",
    "lessons": [
     "a1s_39_sick",
     "talk_time_and_daily_life_a2b1",
+    "talk_work_money_and_status_a2b1",
     "techniques_the_yellow_wallpaper_a2b1",
     "rp_03_at_the_doctors_a2b1",
     "qf_falsefriend_french_rester",
@@ -56492,6 +56745,7 @@ window.WORDBANK={
     "bc_airbnb_a2b1",
     "bc_lego_a2b1",
     "bc_menufoods_a2b1",
+    "talk_free_to_choose_a2b1",
     "talk_rules_and_manners_a2b1",
     "techniques_the_dolls_house_a2b1",
     "tib_foodpyramid_b2",
@@ -56624,11 +56878,12 @@ window.WORDBANK={
   },
   "owner": {
    "w": "owner",
-   "pos": "n",
+   "pos": "noun",
    "def": "the person a thing belongs to",
-   "ex": "",
+   "ex": "The owner has three shops.",
    "lessons": [
     "a1s_41_scarf",
+    "talk_work_money_and_status_a2b1",
     "techniques_a_chameleon_a2b1",
     "tib_pareto_a2b1",
     "rp_16_reporting_something_lost_a2b1",
@@ -56664,6 +56919,7 @@ window.WORDBANK={
    "ex": "Bring a small gift for the host.",
    "lessons": [
     "a1s_42_gift",
+    "talk_rich_and_poor_a2b1",
     "techniques_araby_a2b1",
     "techniques_before_the_law_a2b1",
     "techniques_the_gift_of_the_magi_a2b1",
@@ -56812,11 +57068,12 @@ window.WORDBANK={
   },
   "sign": {
    "w": "sign",
-   "pos": "",
+   "pos": "verb",
    "def": "words on a board that tell you something",
-   "ex": "",
+   "ex": "Please sign here.",
    "lessons": [
     "a1s_44_gone",
+    "talk_free_to_choose_a2b1",
     "sf_a1_14_the_phone_call"
    ]
   },
@@ -56924,7 +57181,9 @@ window.WORDBANK={
    "lessons": [
     "a1s_45_ifitrains",
     "a1s_47_toomuch",
+    "talk_enough_for_everyone_a2b1",
     "talk_how_the_mind_works_a2b1",
+    "talk_money_and_choices_a2b1",
     "techniques_how_much_land_a2b1",
     "sf_a1_21_the_stock_check"
    ]
@@ -57080,6 +57339,7 @@ window.WORDBANK={
    "lessons": [
     "a1s_48_quiz",
     "skills_a2_interview_starter",
+    "talk_new_ideas_at_work_a2b1",
     "talk_sport_and_fitness_a2b1",
     "talk_working_life_a2b1",
     "world_oce_sport_a2",
@@ -59755,6 +60015,7 @@ window.WORDBANK={
    "lessons": [
     "bc_airace_c1",
     "story_b2_use_it_or_lose_it",
+    "talk_money_and_choices_b2c1",
     "c1_pro_07_cross_functional",
     "talk_tipping_b2c1",
     "talk_basic_income_b2c1"
@@ -60007,12 +60268,13 @@ window.WORDBANK={
   },
   "product": {
    "w": "product",
-   "pos": "n",
+   "pos": "noun",
    "def": "Something that a company makes or sells.",
    "ex": "Search is Google’s most important product.",
    "lessons": [
     "bc_alphabet_a2b1",
     "bc_apple1997_a2b1",
+    "talk_new_ideas_at_work_a2b1",
     "skills_a2_trade_fair_first_contact"
    ]
   },
@@ -60052,6 +60314,7 @@ window.WORDBANK={
    "lessons": [
     "bc_alphabet_a2b1",
     "bc_lego_a2b1",
+    "talk_rich_and_poor_a2b1",
     "techniques_the_egg_a2b1",
     "tib_maslow_a2b1",
     "world_na_food",
@@ -60203,6 +60466,7 @@ window.WORDBANK={
     "short_history_the_space_race",
     "short_history_the_spanish_armada",
     "strange_norrell_bookclub",
+    "talk_new_ideas_at_work_b2c1",
     "tib_prisoners_b2",
     "tib_tuckman_b2",
     "short_history_anne_boleyn_a2b1",
@@ -60420,6 +60684,7 @@ window.WORDBANK={
    "ex": "A woman pushed me in the crowd.\" / \"There was a big crowd at the station.",
    "lessons": [
     "bc_bicester_a2b1",
+    "talk_boom_and_crash_a2b1",
     "talk_football_a2b1",
     "talk_how_the_mind_works_a2b1",
     "techniques_a_chameleon_a2b1",
@@ -60442,6 +60707,7 @@ window.WORDBANK={
    "lessons": [
     "bc_bicester_a2b1",
     "bc_openai_agi_a2b1",
+    "talk_boom_and_crash_a2b1",
     "talk_money_and_spending_a2b1",
     "talk_time_and_daily_life_a2b1",
     "techniques_idgah_a2b1",
@@ -60577,6 +60843,7 @@ window.WORDBANK={
     "bc_blockbuster_a2b1",
     "bc_intel_foundry_a2b1",
     "bc_zara_a2b1",
+    "talk_buying_and_selling_a2b1",
     "talk_shops_and_shopping_a2b1",
     "su_a2_36_buying_and_shopping",
     "sf_a1_04_a_working_day",
@@ -60863,6 +61130,7 @@ window.WORDBANK={
     "bc_postit_a2b1",
     "interview_ready_2_star_a2b1",
     "psy_03_follow_the_crowd_a2b1",
+    "talk_boom_and_crash_a2b1",
     "talk_choices_and_second_chances_a2b1",
     "talk_how_the_mind_works_a2b1",
     "talk_science_and_inventions_a2b1",
@@ -60896,6 +61164,7 @@ window.WORDBANK={
    "ex": "There were two crashes in five months.",
    "lessons": [
     "bc_boeing_a2b1",
+    "talk_boom_and_crash_b2c1",
     "behind_the_screen_gravity_a2b1",
     "short_history_the_great_depression_a2b1",
     "behind_the_screen_the_big_short_a2b1"
@@ -61110,6 +61379,7 @@ window.WORDBANK={
     "bc_menufoods_a2b1",
     "bc_novo_a2b1",
     "bc_zara_a2b1",
+    "talk_work_money_and_status_a2b1",
     "world_mena_oil_a2",
     "behind_the_screen_schindlers_list_a2b1",
     "short_history_queen_victoria_a2b1",
@@ -62012,7 +62282,7 @@ window.WORDBANK={
   },
   "pressure": {
    "w": "pressure",
-   "pos": "n",
+   "pos": "verb",
    "def": "A strong feeling of stress because something difficult or important must be done.",
    "ex": "I felt pressure to say yes because everyone was looking at me.",
    "lessons": [
@@ -62020,6 +62290,7 @@ window.WORDBANK={
     "end_hold_c1",
     "psy_03_follow_the_crowd_a2b1",
     "say_bridge_c1",
+    "talk_free_to_choose_b2c1",
     "world_ea_exams",
     "c1_pro_06_managing_upwards",
     "talk_influencers_a2b1"
@@ -62037,12 +62308,13 @@ window.WORDBANK={
   },
   "crisis": {
    "w": "crisis",
-   "pos": "n",
+   "pos": "noun",
    "def": "A very serious, urgent and sometimes dangerous situation.",
    "ex": "In a crisis, the first job is to stay calm.",
    "lessons": [
     "bc_grace_under_pressure_b1b2",
     "odyssey_edward_viii",
+    "talk_free_to_choose_b2c1",
     "ts_erikson_b2",
     "are_we_forgetting_how_to_be_friends",
     "short_history_cuban_missile_crisis_a2b1",
@@ -62647,6 +62919,7 @@ window.WORDBANK={
    "ex": "The US government gave Intel money.",
    "lessons": [
     "bc_intel_foundry_a2b1",
+    "talk_free_to_choose_a2b1",
     "talk_leaders_and_heroes_a2b1",
     "behind_the_screen_the_last_samurai_a2b1",
     "b2_84_no_free_lunch",
@@ -62668,6 +62941,7 @@ window.WORDBANK={
     "odyssey_harthacnut",
     "psyp_09_does_the_method_matter_a2b1",
     "short_history_the_first_stock_market",
+    "talk_buying_and_selling_a2b1",
     "talk_kindness_and_strangers_a2b1",
     "ts_rosalind_franklin_b2",
     "world_ssa_food_a2",
@@ -63079,6 +63353,7 @@ window.WORDBANK={
     "bc_lego_a2b1",
     "odyssey_george_iv",
     "rs_y10_spr2_22_03",
+    "talk_money_and_choices_b2c1",
     "speaking_naturally_teens_06_generation_vs_parents",
     "behind_the_screen_the_big_short_a2b1",
     "talk_university_worth_it_b2c1"
@@ -63662,11 +63937,12 @@ window.WORDBANK={
   },
   "earn": {
    "w": "earn",
-   "pos": "v",
+   "pos": "verb",
    "def": "To get money for your work or from selling something.",
    "ex": "The film earned about 585 million dollars.",
    "lessons": [
     "bc_marvel_a2b1",
+    "talk_work_money_and_status_a2b1",
     "gr_warmup_a2_hot_takes_money",
     "gr_warmup_a2_hot_takes_sport",
     "su_a2_41_my_past_story",
@@ -63686,13 +63962,14 @@ window.WORDBANK={
   },
   "bubble": {
    "w": "bubble",
-   "pos": "n",
+   "pos": "noun",
    "def": "a period when prices rise far above real value because people expect them to keep rising, followed by a sudden collapse. A speculative bubble, the bubble burst, the dot-com bubble.",
    "ex": "Many people believe there was a housing bubble before 2008.",
    "lessons": [
     "bc_marvel_c1",
     "odyssey_george_i",
     "short_history_the_first_stock_market",
+    "talk_boom_and_crash_b2c1",
     "tib_hypecycle_b2"
    ]
   },
@@ -63793,12 +64070,13 @@ window.WORDBANK={
   },
   "invent": {
    "w": "invent",
-   "pos": "v",
+   "pos": "verb",
    "def": "To make something completely new for the first time.",
    "ex": "Someone might invent a flying car.",
    "lessons": [
     "bc_may_might_could_a2",
     "bc_postit_a2b1",
+    "talk_new_ideas_at_work_a2b1",
     "explore_b1_need_for_speed",
     "lesson_18_passive_voice_present_past",
     "grammar_a2_12_passive_intro"
@@ -64280,6 +64558,7 @@ window.WORDBANK={
    "lessons": [
     "bc_novo_a2b1",
     "bc_translation_a2b1",
+    "talk_buying_and_selling_b2c1",
     "c2_pro_03_diplomatic_negotiation",
     "bc_gtd_david_allen_c1",
     "discuss_a2_taking_to_the_streets",
@@ -64293,18 +64572,20 @@ window.WORDBANK={
    "w": "supply",
    "pos": "noun / verb",
    "def": "How much of something is available; or to provide it.",
-   "ex": "The company could not supply enough.",
+   "ex": "The supply of fresh fish is low this week.",
    "lessons": [
-    "bc_novo_a2b1"
+    "bc_novo_a2b1",
+    "talk_buying_and_selling_b2c1"
    ]
   },
   "shortage": {
    "w": "shortage",
-   "pos": "n",
+   "pos": "noun",
    "def": "When there is not enough of something.",
    "ex": "There were shortages in many countries.",
    "lessons": [
     "bc_novo_a2b1",
+    "talk_enough_for_everyone_b2c1",
     "bc_supply_chain_disruptions_c1",
     "cae_essay_practice_5",
     "ielts_writing_discussion_essay",
@@ -64684,9 +64965,10 @@ window.WORDBANK={
    "w": "build",
    "pos": "verb — built, built",
    "def": "To make something big, like a house or a machine.",
-   "ex": "They built many wind farms.",
+   "ex": "They will build a new school.",
    "lessons": [
     "bc_orsted_bet_the_company_a2",
+    "talk_rich_and_poor_a2b1",
     "tib_tuckman_b2"
    ]
   },
@@ -64836,6 +65118,7 @@ window.WORDBANK={
     "persepolis_child",
     "short_history_the_first_stock_market",
     "speaking_b2c1_the_lifeboat",
+    "talk_boom_and_crash_b2c1",
     "talk_choices_and_second_chances_b2c1",
     "ts_thinking_in_bets_b2",
     "lesson_world_war_2_speaking",
@@ -65037,7 +65320,7 @@ window.WORDBANK={
   },
   "tax": {
    "w": "tax",
-   "pos": "n",
+   "pos": "noun",
    "def": "Money you must pay to the government.",
    "ex": "Analysts pointed out that the plan also avoided a lot of tax.",
    "lessons": [
@@ -65046,6 +65329,7 @@ window.WORDBANK={
     "odyssey_richard_i",
     "pol_06_nordics",
     "pol_06_nordics_a2",
+    "talk_free_to_choose_a2b1",
     "behind_the_screen_everything_everywhere_all_at_once_a2b1",
     "short_history_the_boston_tea_party_a2b1",
     "talk_basic_income_a2b1",
@@ -66303,6 +66587,7 @@ window.WORDBANK={
     "pol_05_compulsory_a2",
     "short_history_the_match_girls_strike_a2b1",
     "talk_crime_and_mysteries_a2b1",
+    "talk_money_and_choices_a2b1",
     "rp_20_at_the_library"
    ]
   },
@@ -70155,6 +70440,7 @@ window.WORDBANK={
    "lessons": [
     "book_jury_a2b1",
     "talk_family_and_friends_a2b1",
+    "talk_money_and_choices_a2b1",
     "talk_money_and_spending_a2b1",
     "gr_warmup_a2_hot_takes_friends",
     "gr_warmup_a2_hot_takes_money",
@@ -70916,12 +71202,13 @@ window.WORDBANK={
   },
   "complacent": {
    "w": "complacent",
-   "pos": "adj",
+   "pos": "adjective",
    "def": "so satisfied with how things are that you stop making an effort or noticing danger.",
    "ex": "After three good years, the firm grew complacent: nobody checked the figures, nobody questioned the plan, and then the market changed.",
    "lessons": [
     "bq_07_is_luck_fair_c1",
     "discuss_c1_the_steady_voice",
+    "talk_boom_and_crash_b2c1",
     "talk_climate_action_b2c1"
    ]
   },
@@ -73298,6 +73585,7 @@ window.WORDBANK={
    "lessons": [
     "duolingo_det_practice_2",
     "short_history_easter_island",
+    "talk_new_ideas_at_work_b2c1",
     "topic_good_life_b2",
     "ts_the_body_b2",
     "bc_nine_team_roles_belbin_b2c1",
@@ -73710,6 +73998,7 @@ window.WORDBANK={
    "lessons": [
     "duolingo_det_practice_6",
     "talk_health_and_wellbeing_a2b1",
+    "talk_money_and_choices_a2b1",
     "talk_the_amazing_brain_a2b1",
     "thinker_b2_07_aristotle",
     "thinker_b2_25_hume",
@@ -74578,6 +74867,7 @@ window.WORDBANK={
     "nq_02_which_c1",
     "skills_c1_senior_interview_4_thinking",
     "speaking_b2c1_the_scales",
+    "talk_buying_and_selling_b2c1",
     "thinker_b2_24_leibniz",
     "gr_b2_the_ranking_game",
     "bc_supply_chain_disruptions_c1",
@@ -76276,6 +76566,7 @@ window.WORDBANK={
    "lessons": [
     "interview_ready_1_about_you_a2b1",
     "skills_a2_interview_starter",
+    "talk_rich_and_poor_a2b1",
     "talk_working_life_a2b1",
     "a1p_16_can_you_help",
     "lesson-29-practice-system",
@@ -76507,6 +76798,7 @@ window.WORDBANK={
    "lessons": [
     "interview_ready_3_strengths_a2b1",
     "second_arrow_a2b1",
+    "talk_boom_and_crash_a2b1",
     "talk_feeling_better_a2b1",
     "talk_nature_and_seasons_a2b1",
     "world_sa_smiles",
@@ -77317,11 +77609,12 @@ window.WORDBANK={
   },
   "nudge": {
    "w": "nudge",
-   "pos": "v",
+   "pos": "noun",
    "def": "to push someone gently towards doing something",
    "ex": "The app nudges you to spend more.",
    "lessons": [
     "magic_lesson_b2c1",
+    "talk_money_and_choices_b2c1",
     "the_invisible_hand"
    ]
   },
@@ -80783,6 +81076,7 @@ window.WORDBANK={
     "odyssey_edward_viii",
     "pol_05_compulsory",
     "pol_05_compulsory_a2",
+    "talk_free_to_choose_b2c1",
     "thinker_b2_11_marcus",
     "thinker_b2_27_kant",
     "toeic_09_reading_multiple",
@@ -84093,7 +84387,8 @@ window.WORDBANK={
    "def": "to change yourself or something so completely that it seems new.",
    "ex": "She tried to reinvent herself in the new country, changing her clothes, her name and even her accent.",
    "lessons": [
-    "persepolis_bc_home"
+    "persepolis_bc_home",
+    "talk_work_money_and_status_b2c1"
    ]
   },
   "belonging": {
@@ -85687,11 +85982,12 @@ window.WORDBANK={
   },
   "inequality": {
    "w": "inequality",
-   "pos": "n",
+   "pos": "noun",
    "def": "a big difference in wealth or opportunity",
    "ex": "The report shows a big gap between rich and poor areas of the city, and that inequality is growing.",
    "lessons": [
     "pol_06_nordics",
+    "talk_rich_and_poor_b2c1",
     "thinker_b2_26_rousseau",
     "tib_pareto_b2",
     "world_mena_oil",
@@ -85878,6 +86174,7 @@ window.WORDBANK={
    "lessons": [
     "pol_08_news_a2",
     "pol_09_checks_a2",
+    "talk_rich_and_poor_a2b1",
     "talk_sport_and_fitness_a2b1",
     "techniques_idgah_a2b1",
     "world_oce_laidback_a2",
@@ -86633,6 +86930,7 @@ window.WORDBANK={
     "psy_06_does_money_buy_happiness_a2b1",
     "talk_a_good_life_a2b1",
     "talk_feelings_and_personality_a2b1",
+    "talk_money_and_choices_a2b1",
     "gr_warmup_a2_hot_takes_music",
     "gr_warmup_a2_hot_takes_weather",
     "qf_pronunciation_would_wood"
@@ -90945,6 +91243,7 @@ window.WORDBANK={
    "lessons": [
     "say_missing_link_c1",
     "short_history_the_stories_we_agree_on",
+    "talk_work_money_and_status_b2c1",
     "two_dinners",
     "acad_c1_07_critical_analysis",
     "komorebi_09_the_hedonic_treadmill",
@@ -93745,11 +94044,12 @@ window.WORDBANK={
   },
   "inflation": {
    "w": "inflation",
-   "pos": "n",
+   "pos": "noun",
    "def": "a general rise in prices, so that each unit of money buys less than before.",
    "ex": "When too much gold flooded the markets, prices soared and money lost its value — the merchants had never seen such inflation.",
    "lessons": [
     "short_history_mansa_musa",
+    "talk_money_and_choices_b2c1",
     "su_a2_37_budget",
     "c2_pro_14_performance_reviews",
     "b2_10_getting_a_pay_rise",
@@ -93781,9 +94081,10 @@ window.WORDBANK={
    "w": "haggle",
    "pos": "verb",
    "def": "to bargain hard, arguing back and forth over the price of something before agreeing to buy or sell.",
-   "ex": "I am too shy to haggle.",
+   "ex": "She loves to haggle at the market.",
    "lessons": [
     "short_history_marco_polo",
+    "talk_buying_and_selling_b2c1",
     "talk_shops_and_shopping_b2c1",
     "techniques_idgah",
     "techniques_the_gift_of_the_magi",
@@ -97585,11 +97886,12 @@ window.WORDBANK={
   },
   "loyalty": {
    "w": "loyalty",
-   "pos": "n",
+   "pos": "noun",
    "def": "firm, faithful support for a person or cause. (adj: loyal)",
    "ex": "Even after the team lost match after match, the old supporters showed their loyalty by filling the stands every single week.",
    "lessons": [
     "short_history_the_samurai",
+    "talk_enough_for_everyone_b2c1",
     "techniques_after_twenty_years",
     "world_ea_group",
     "su_a2_63_mapping_the_customer_journey",
@@ -99856,6 +100158,7 @@ window.WORDBANK={
    "ex": "Albert had a good idea.\" / \"I have an idea — let's open a shop!",
    "lessons": [
     "talk_art_and_creativity_a2b1",
+    "talk_new_ideas_at_work_a2b1",
     "talk_the_amazing_brain_a2b1",
     "techniques_the_verger_a2b1",
     "a1p_25_review_expressing_ideas"
@@ -100060,6 +100363,152 @@ window.WORDBANK={
    "ex": "With so many streaming services, we are spoilt for choice.",
    "lessons": [
     "talk_books_films_music_b2c1"
+   ]
+  },
+  "danger": {
+   "w": "danger",
+   "pos": "noun",
+   "def": "something that can hurt you",
+   "ex": "Cars are a bigger danger than snakes.",
+   "lessons": [
+    "talk_boom_and_crash_a2b1",
+    "talk_who_is_in_control_a2b1",
+    "techniques_the_most_dangerous_game_a2b1",
+    "world_oce_wildlife_a2",
+    "short_history_homers_epics_a2b1"
+   ]
+  },
+  "expert": {
+   "w": "expert",
+   "pos": "noun",
+   "def": "a person who knows a lot about one thing",
+   "ex": "Ask an expert about the roof.",
+   "lessons": [
+    "talk_boom_and_crash_a2b1",
+    "topic_expertise_b2",
+    "rp_27_car_trouble_a2b1"
+   ]
+  },
+  "suddenly": {
+   "w": "suddenly",
+   "pos": "adverb",
+   "def": "quickly, when you do not expect it",
+   "ex": "Suddenly, the dog jumped up.",
+   "lessons": [
+    "talk_boom_and_crash_a2b1",
+    "talk_mishaps_and_funny_stories_a2b1",
+    "su_a2_38_interesting_stories",
+    "su_a2_86_interesting_narratives",
+    "explore_b2_total_eclipse",
+    "a1p_12_yesterdays_story",
+    "qf_falsefriend_polish_realizowac",
+    "sp_prep_a2_04"
+   ]
+  },
+  "recession": {
+   "w": "recession",
+   "pos": "noun",
+   "def": "a time when a country makes and earns less",
+   "ex": "Many cafés closed in the recession.",
+   "lessons": [
+    "talk_boom_and_crash_b2c1",
+    "gr_warmup_c1_hot_takes_reductio",
+    "qf_vocab_economic_economical"
+   ]
+  },
+  "panic": {
+   "w": "panic",
+   "pos": "noun",
+   "def": "sudden strong fear that stops people thinking clearly",
+   "ex": "There was panic when the bank closed its doors.",
+   "lessons": [
+    "talk_boom_and_crash_b2c1",
+    "handling_questions_buying_time",
+    "ml_21_the_caf_poster",
+    "short_history_the_salem_witch_trials_a2b1",
+    "techniques_the_red_room",
+    "lesson-15-applications-review",
+    "grammar_b2_05_third_mixed_conditionals"
+   ]
+  },
+  "cling to": {
+   "w": "cling to",
+   "pos": "phrasal verb",
+   "def": "to refuse to let something go",
+   "ex": "She clings to old habits.",
+   "lessons": [
+    "talk_boom_and_crash_b2c1"
+   ]
+  },
+  "vicious circle": {
+   "w": "vicious circle",
+   "pos": "noun",
+   "def": "when one bad thing causes another, again and again",
+   "ex": "Debt can become a vicious circle.",
+   "lessons": [
+    "talk_boom_and_crash_b2c1"
+   ]
+  },
+  "swap": {
+   "w": "swap",
+   "pos": "verb",
+   "def": "to give one thing and get another",
+   "ex": "We swap books every month.",
+   "lessons": [
+    "talk_buying_and_selling_a2b1"
+   ]
+  },
+  "bill": {
+   "w": "bill",
+   "pos": "noun",
+   "def": "a paper that says how much you must pay",
+   "ex": "Can we have the bill, please?",
+   "lessons": [
+    "talk_buying_and_selling_a2b1",
+    "talk_truth_lies_and_secrets_a2b1",
+    "techniques_the_rocking_horse_winner_a2b1",
+    "world_na_tipping_a2",
+    "sf_a1_10_dinner_with_the_customer",
+    "a1p_31_restaurant",
+    "a1_food_eating_out_interactive",
+    "rp_12_at_the_restaurant_a2b1",
+    "talk_tipping_a2b1"
+   ]
+  },
+  "self-interest": {
+   "w": "self-interest",
+   "pos": "noun",
+   "def": "thinking about what is good for you",
+   "ex": "He helped us out of self-interest.",
+   "lessons": [
+    "talk_buying_and_selling_b2c1"
+   ]
+  },
+  "rip-off": {
+   "w": "rip-off",
+   "pos": "noun",
+   "def": "something that costs far more than it should",
+   "ex": "Five dollars for water is a rip-off.",
+   "lessons": [
+    "talk_buying_and_selling_b2c1"
+   ]
+  },
+  "chip in": {
+   "w": "chip in",
+   "pos": "phrasal verb",
+   "def": "to give some money together with other people",
+   "ex": "We all chipped in for the taxi.",
+   "lessons": [
+    "talk_buying_and_selling_b2c1"
+   ]
+  },
+  "free rider": {
+   "w": "free rider",
+   "pos": "noun",
+   "def": "a person who uses something but does not pay for it",
+   "ex": "Every shared kitchen has a free rider.",
+   "lessons": [
+    "talk_buying_and_selling_b2c1"
    ]
   },
   "fireworks": {
@@ -100903,6 +101352,155 @@ window.WORDBANK={
     "talk_end_of_year_teens"
    ]
   },
+  "world": {
+   "w": "world",
+   "pos": "noun",
+   "def": "the earth and all the people on it",
+   "ex": "She wants to see the world.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1"
+   ]
+  },
+  "village": {
+   "w": "village",
+   "pos": "noun",
+   "def": "a very small town",
+   "ex": "The village is next to the sea.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "techniques_rip_van_winkle_a2b1",
+    "techniques_the_last_class_a2b1",
+    "world_ea_technology_a2",
+    "world_oce_islands_a2",
+    "world_ssa_cities_a2",
+    "world_ssa_safari_a2",
+    "behind_the_screen_the_last_samurai_a2b1"
+   ]
+  },
+  "complain": {
+   "w": "complain",
+   "pos": "verb",
+   "def": "to say that something is not good",
+   "ex": "He complains about the food.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "problems_and_solutions",
+    "sb_03_handling_a_complaint_a2b1",
+    "b2_78_bad_restaurant",
+    "a1p_31_restaurant",
+    "ml_20_the_group_admin",
+    "grammar_a2_05_conditional_basic_passive"
+   ]
+  },
+  "forest": {
+   "w": "forest",
+   "pos": "noun",
+   "def": "a big place with many trees",
+   "ex": "The two men walked in the dark forest.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "techniques_in_a_grove_a2b1",
+    "techniques_the_interlopers_a2b1",
+    "anansi_and_the_moss_covered_rock"
+   ]
+  },
+  "stay": {
+   "w": "stay",
+   "pos": "verb",
+   "def": "to not leave a place",
+   "ex": "I want to stay here.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "su_a2_28_a_good_holiday",
+    "sf_a1_07_welcome_to_london",
+    "qf_falsefriend_french_rester"
+   ]
+  },
+  "count": {
+   "w": "count",
+   "pos": "verb",
+   "def": "to find how many there are",
+   "ex": "Count the fish in the boat.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "sf_a1_21_the_stock_check"
+   ]
+  },
+  "quietly": {
+   "w": "quietly",
+   "pos": "adverb",
+   "def": "with no noise",
+   "ex": "They left quietly.",
+   "lessons": [
+    "talk_enough_for_everyone_a2b1",
+    "b2c1_dream_before_the_mast",
+    "grammar_a2_15_adverbs_manner_frequency"
+   ]
+  },
+  "self-sufficient": {
+   "w": "self-sufficient",
+   "pos": "adjective",
+   "def": "able to produce everything you need",
+   "ex": "The family grows its own vegetables and is almost self-sufficient.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1",
+    "talk_the_world_of_tomorrow_b2c1",
+    "thinker_b2_08_diogenes",
+    "techniques_the_machine_stops"
+   ]
+  },
+  "globalisation": {
+   "w": "globalisation",
+   "pos": "noun",
+   "def": "the way trade and ideas now join all countries",
+   "ex": "Globalisation brought sushi to my village.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1",
+    "bc_global_branding_c1",
+    "IELTS-Reading-Practice-Test-8"
+   ]
+  },
+  "jump ship": {
+   "w": "jump ship",
+   "pos": "idiom",
+   "def": "to leave a group because it is in trouble",
+   "ex": "Three managers jumped ship in May.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1"
+   ]
+  },
+  "unpaid": {
+   "w": "unpaid",
+   "pos": "adjective",
+   "def": "done without receiving money",
+   "ex": "Looking after a parent is unpaid work.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1",
+    "Ielts1"
+   ]
+  },
+  "stick to": {
+   "w": "stick to",
+   "pos": "phrasal verb",
+   "def": "to keep doing what you agreed",
+   "ex": "I find it hard to stick to a diet.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1",
+    "talk_health_and_wellbeing_b2c1",
+    "topic_habits_b2"
+   ]
+  },
+  "run out": {
+   "w": "run out",
+   "pos": "phrasal verb",
+   "def": "to be finished, so that nothing is left",
+   "ex": "One day the oil will run out.",
+   "lessons": [
+    "talk_enough_for_everyone_b2c1",
+    "su_a2_02_lifestyle_changes",
+    "ielts_speaking_part2"
+   ]
+  },
   "best friend": {
    "w": "best friend",
    "pos": "noun",
@@ -101689,6 +102287,77 @@ window.WORDBANK={
     "talk_free_time_b2c1"
    ]
   },
+  "selfish": {
+   "w": "selfish",
+   "pos": "adjective",
+   "def": "thinking only of yourself",
+   "ex": "The old man had grown so selfish that he thought only of himself, keeping every good thing for his own use and sharing none of it.",
+   "lessons": [
+    "talk_free_to_choose_a2b1",
+    "techniques_the_selfish_giant",
+    "topic_human_nature_b2",
+    "bl_02_honest_truth_lying",
+    "resolution_problem",
+    "techniques_the_selfish_giant_a2b1"
+   ]
+  },
+  "free": {
+   "w": "free",
+   "pos": "adjective",
+   "def": "able to do what you want",
+   "ex": "After fifteen years, he was free.\" / \"The bird is free.",
+   "lessons": [
+    "talk_free_to_choose_a2b1",
+    "techniques_the_bet_a2b1",
+    "techniques_the_story_of_an_hour_a2b1",
+    "behind_the_screen_the_last_emperor_a2b1"
+   ]
+  },
+  "self-reliant": {
+   "w": "self-reliant",
+   "pos": "adjective",
+   "def": "able to live without help from others",
+   "ex": "Living alone made her self-reliant.",
+   "lessons": [
+    "talk_free_to_choose_b2c1"
+   ]
+  },
+  "theft": {
+   "w": "theft",
+   "pos": "noun",
+   "def": "the crime of taking something that is not yours",
+   "ex": "She reported the theft of her bike.",
+   "lessons": [
+    "talk_free_to_choose_b2c1"
+   ]
+  },
+  "red tape": {
+   "w": "red tape",
+   "pos": "idiom",
+   "def": "too many official rules and forms",
+   "ex": "The red tape drove him crazy.",
+   "lessons": [
+    "talk_free_to_choose_b2c1"
+   ]
+  },
+  "have a say": {
+   "w": "have a say",
+   "pos": "phrase",
+   "def": "to be able to give your opinion before a decision",
+   "ex": "We all want to have a say.",
+   "lessons": [
+    "talk_free_to_choose_b2c1"
+   ]
+  },
+  "go towards": {
+   "w": "go towards",
+   "pos": "phrasal verb",
+   "def": "to be used to help pay for something",
+   "ex": "The money goes towards new books.",
+   "lessons": [
+    "talk_free_to_choose_b2c1"
+   ]
+  },
   "traffic": {
    "w": "traffic",
    "pos": "noun",
@@ -102077,16 +102746,6 @@ window.WORDBANK={
     "talk_health_and_wellbeing_b2c1"
    ]
   },
-  "stick to": {
-   "w": "stick to",
-   "pos": "phrasal verb",
-   "def": "to keep doing what you planned, even when it is hard",
-   "ex": "I find it hard to stick to a diet.",
-   "lessons": [
-    "talk_health_and_wellbeing_b2c1",
-    "topic_habits_b2"
-   ]
-  },
   "cut down on": {
    "w": "cut down on",
    "pos": "phrasal verb",
@@ -102149,6 +102808,7 @@ window.WORDBANK={
    "ex": "The street is noisy at night.",
    "lessons": [
     "talk_home_and_neighbours_a2b1",
+    "talk_new_ideas_at_work_a2b1",
     "gr_warmup_a2_hot_takes_cities",
     "rp_24_a_noisy_neighbour",
     "b1_05_emotions_and_feelings",
@@ -103451,21 +104111,6 @@ window.WORDBANK={
     "qf_falsefriend_spanish_constipated"
    ]
   },
-  "suddenly": {
-   "w": "suddenly",
-   "pos": "adverb",
-   "def": "quickly, when nobody expects it",
-   "ex": "Suddenly, the dog jumped up.",
-   "lessons": [
-    "talk_mishaps_and_funny_stories_a2b1",
-    "su_a2_38_interesting_stories",
-    "su_a2_86_interesting_narratives",
-    "explore_b2_total_eclipse",
-    "a1p_12_yesterdays_story",
-    "qf_falsefriend_polish_realizowac",
-    "sp_prep_a2_04"
-   ]
-  },
   "fall over": {
    "w": "fall over",
    "pos": "phrasal verb",
@@ -103556,6 +104201,55 @@ window.WORDBANK={
    "ex": "The film had us in stitches.",
    "lessons": [
     "talk_mishaps_and_funny_stories_b2c1"
+   ]
+  },
+  "note": {
+   "w": "note",
+   "pos": "noun",
+   "def": "a piece of paper money",
+   "ex": "I found a ten-dollar note.",
+   "lessons": [
+    "talk_money_and_choices_a2b1",
+    "behind_the_screen_memento_a2b1"
+   ]
+  },
+  "backfire": {
+   "w": "backfire",
+   "pos": "verb",
+   "def": "to have the opposite result from what you wanted",
+   "ex": "His joke backfired.",
+   "lessons": [
+    "talk_money_and_choices_b2c1",
+    "techniques_the_cop_and_the_anthem",
+    "cpe_read_c1_13_urban_legends"
+   ]
+  },
+  "loophole": {
+   "w": "loophole",
+   "pos": "noun",
+   "def": "a small gap in a rule that lets you escape it",
+   "ex": "The lawyer found a loophole.",
+   "lessons": [
+    "talk_money_and_choices_b2c1",
+    "rp_23_buying_tickets_for_a_show"
+   ]
+  },
+  "on impulse": {
+   "w": "on impulse",
+   "pos": "phrase",
+   "def": "suddenly, without planning",
+   "ex": "We drove to the sea on impulse.",
+   "lessons": [
+    "talk_money_and_choices_b2c1"
+   ]
+  },
+  "write off": {
+   "w": "write off",
+   "pos": "phrasal verb",
+   "def": "to accept that money will never come back",
+   "ex": "The bank wrote off the loan.",
+   "lessons": [
+    "talk_money_and_choices_b2c1"
    ]
   },
   "pay back": {
@@ -103780,6 +104474,77 @@ window.WORDBANK={
     "talk_nature_and_seasons_b2c1"
    ]
   },
+  "building": {
+   "w": "building",
+   "pos": "noun",
+   "def": "a place with walls and a roof, like a house or a school",
+   "ex": "That building is a hundred years old.",
+   "lessons": [
+    "talk_new_ideas_at_work_a2b1"
+   ]
+  },
+  "innovation": {
+   "w": "innovation",
+   "pos": "noun",
+   "def": "a new idea or a new way to do something",
+   "ex": "The zip was a clever innovation.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1",
+    "c1_pro_30_entrepreneurial_mindset",
+    "b2_08_great_achievements",
+    "bc_business_rules_innovation_c1",
+    "cae_essay_practice_3",
+    "lesson_48_art_literature_creativity",
+    "ielts_lesson_14_paraphrasing_variety"
+   ]
+  },
+  "entrepreneur": {
+   "w": "entrepreneur",
+   "pos": "noun",
+   "def": "a person who starts businesses and takes risks",
+   "ex": "The young entrepreneur sold her first company at twenty.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1",
+    "world_ssa_cities"
+   ]
+  },
+  "gimmick": {
+   "w": "gimmick",
+   "pos": "noun",
+   "def": "a clever thing that is not really useful",
+   "ex": "The free toy is only a gimmick.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1",
+    "althist_history_c1_part1"
+   ]
+  },
+  "branch out": {
+   "w": "branch out",
+   "pos": "phrasal verb",
+   "def": "to start doing something new and different",
+   "ex": "The farm branched out into cheese.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1"
+   ]
+  },
+  "go it alone": {
+   "w": "go it alone",
+   "pos": "idiom",
+   "def": "to start working without a boss or partner",
+   "ex": "After ten years in a team, he went it alone.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1"
+   ]
+  },
+  "come to an arrangement": {
+   "w": "come to an arrangement",
+   "pos": "phrase",
+   "def": "to agree on a plan that suits both sides",
+   "ex": "We share the garage. We came to an arrangement.",
+   "lessons": [
+    "talk_new_ideas_at_work_b2c1"
+   ]
+  },
   "news": {
    "w": "news",
    "pos": "noun",
@@ -103882,6 +104647,117 @@ window.WORDBANK={
    "ex": "Life in the public eye is hard.",
    "lessons": [
     "talk_news_and_gossip_b2c1"
+   ]
+  },
+  "poor": {
+   "w": "poor",
+   "pos": "adjective",
+   "def": "having very little money",
+   "ex": "The Kelvey sisters wore old, strange clothes because their family was very poor.",
+   "lessons": [
+    "talk_rich_and_poor_a2b1",
+    "techniques_how_much_land_a2b1",
+    "techniques_kong_yiji_a2b1",
+    "techniques_the_dolls_house_a2b1",
+    "techniques_the_necklace_a2b1",
+    "behind_the_screen_parasite_a2b1",
+    "techniques_the_happy_prince_a2b1",
+    "talk_basic_income_a2b1"
+   ]
+  },
+  "hungry": {
+   "w": "hungry",
+   "pos": "adjective",
+   "def": "needing food",
+   "ex": "She kept the dog hungry and did not give it food.",
+   "lessons": [
+    "talk_rich_and_poor_a2b1",
+    "talk_the_amazing_brain_a2b1",
+    "techniques_a_vendetta_a2b1",
+    "short_history_marie_antoinette_a2b1"
+   ]
+  },
+  "land": {
+   "w": "land",
+   "pos": "noun",
+   "def": "an area of ground that a person can own",
+   "ex": "He bought more land.\" / \"They farm the land.",
+   "lessons": [
+    "talk_rich_and_poor_a2b1",
+    "techniques_how_much_land_a2b1",
+    "behind_the_screen_gravity_a2b1",
+    "st_pro_04_show_dont_tell",
+    "c1_the_quarterly_story_for_leaders",
+    "sf_a1_13_flying_home",
+    "wk_04_the_difficult_conversation"
+   ]
+  },
+  "inheritance": {
+   "w": "inheritance",
+   "pos": "noun",
+   "def": "money or things you receive from someone who has died",
+   "ex": "He spent his inheritance in a year.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1",
+    "ois_12_wars_of_the_roses",
+    "techniques_the_brazilian_cat"
+   ]
+  },
+  "wealth": {
+   "w": "wealth",
+   "pos": "noun",
+   "def": "a large amount of money and property",
+   "ex": "Her wealth comes from land.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1",
+    "tib_pareto_b2",
+    "lesson_46_globalization_economics"
+   ]
+  },
+  "hand to mouth": {
+   "w": "hand to mouth",
+   "pos": "phrase",
+   "def": "with just enough for today and nothing saved",
+   "ex": "Many artists live hand to mouth.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1"
+   ]
+  },
+  "handout": {
+   "w": "handout",
+   "pos": "noun",
+   "def": "something given for free to a poor person",
+   "ex": "He refused a handout.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1"
+   ]
+  },
+  "priced out": {
+   "w": "priced out",
+   "pos": "phrase",
+   "def": "having to leave because something costs too much",
+   "ex": "Young families are priced out of the city.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1"
+   ]
+  },
+  "discriminate": {
+   "w": "discriminate",
+   "pos": "verb",
+   "def": "to treat a person worse because of who they are",
+   "ex": "The law says you may not discriminate.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1",
+    "talk_tattoos_b2c1"
+   ]
+  },
+  "head start": {
+   "w": "head start",
+   "pos": "noun",
+   "def": "an advantage at the beginning",
+   "ex": "Music lessons gave her a head start.",
+   "lessons": [
+    "talk_rich_and_poor_b2c1"
    ]
   },
   "allowed": {
@@ -104507,17 +105383,6 @@ window.WORDBANK={
     "talk_the_amazing_brain_a2b1"
    ]
   },
-  "hungry": {
-   "w": "hungry",
-   "pos": "adjective",
-   "def": "wanting to eat",
-   "ex": "She kept the dog hungry and did not give it food.",
-   "lessons": [
-    "talk_the_amazing_brain_a2b1",
-    "techniques_a_vendetta_a2b1",
-    "short_history_marie_antoinette_a2b1"
-   ]
-  },
   "brainwave": {
    "w": "brainwave",
    "pos": "noun",
@@ -104967,17 +105832,6 @@ window.WORDBANK={
     "talk_the_world_of_tomorrow_b2c1"
    ]
   },
-  "self-sufficient": {
-   "w": "self-sufficient",
-   "pos": "adjective",
-   "def": "able to make everything you need without help",
-   "ex": "The family grows its own vegetables and is almost self-sufficient.",
-   "lessons": [
-    "talk_the_world_of_tomorrow_b2c1",
-    "thinker_b2_08_diogenes",
-    "techniques_the_machine_stops"
-   ]
-  },
   "mend": {
    "w": "mend",
    "pos": "verb",
@@ -105358,22 +106212,6 @@ window.WORDBANK={
     "techniques_the_lumber_room_a2b1"
    ]
   },
-  "bill": {
-   "w": "bill",
-   "pos": "noun",
-   "def": "the paper that shows how much you must pay",
-   "ex": "Can we have the bill, please?",
-   "lessons": [
-    "talk_truth_lies_and_secrets_a2b1",
-    "techniques_the_rocking_horse_winner_a2b1",
-    "world_na_tipping_a2",
-    "sf_a1_10_dinner_with_the_customer",
-    "a1p_31_restaurant",
-    "a1_food_eating_out_interactive",
-    "rp_12_at_the_restaurant_a2b1",
-    "talk_tipping_a2b1"
-   ]
-  },
   "white lie": {
    "w": "white lie",
    "pos": "noun",
@@ -105472,6 +106310,7 @@ window.WORDBANK={
    "ex": "She is very clever at maths.\" / \"It was a clever plan.",
    "lessons": [
     "talk_who_am_i_a2b1",
+    "talk_work_money_and_status_a2b1",
     "techniques_luck_a2b1",
     "c1_pro_24_marketing_campaigns",
     "short_history_cleopatra_a2b1",
@@ -105552,18 +106391,6 @@ window.WORDBANK={
     "talk_who_am_i_b2c1"
    ]
   },
-  "danger": {
-   "w": "danger",
-   "pos": "noun",
-   "def": "a situation where something bad can happen",
-   "ex": "Cars are a bigger danger than snakes.",
-   "lessons": [
-    "talk_who_is_in_control_a2b1",
-    "techniques_the_most_dangerous_game_a2b1",
-    "world_oce_wildlife_a2",
-    "short_history_homers_epics_a2b1"
-   ]
-  },
   "carrot and stick": {
    "w": "carrot and stick",
    "pos": "idiom",
@@ -105636,6 +106463,103 @@ window.WORDBANK={
     "talk_who_is_in_control_b2c1",
     "skills_c1_trade_fair_presentations",
     "st_pro_10_reading_the_room"
+   ]
+  },
+  "worker": {
+   "w": "worker",
+   "pos": "noun",
+   "def": "a person who does a job for money",
+   "ex": "The railway worker had a flag.\" / \"The workers go home at five.",
+   "lessons": [
+    "talk_work_money_and_status_a2b1",
+    "techniques_the_signal_man_a2b1",
+    "behind_the_screen_schindlers_list_a2b1",
+    "short_history_the_great_wall_of_china_a2b1",
+    "short_history_the_pyramids_a2b1"
+   ]
+  },
+  "rich": {
+   "w": "rich",
+   "pos": "adjective",
+   "def": "having a lot of money",
+   "ex": "The prince was very rich — he had a lot of money and a big castle.",
+   "lessons": [
+    "talk_work_money_and_status_a2b1",
+    "techniques_the_masque_of_the_red_death_a2b1",
+    "techniques_the_necklace_a2b1",
+    "techniques_the_queen_of_spades_a2b1",
+    "techniques_the_verger_a2b1",
+    "techniques_winter_dreams_a2b1",
+    "tib_pareto_a2b1",
+    "short_history_the_gold_rush_a2b1",
+    "techniques_the_model_millionaire_a2b1"
+   ]
+  },
+  "hard": {
+   "w": "hard",
+   "pos": "adverb",
+   "def": "with a lot of energy",
+   "ex": "My parents worked hard.",
+   "lessons": [
+    "talk_work_money_and_status_a2b1",
+    "topic_habits_b2",
+    "world_ea_exams_a2"
+   ]
+  },
+  "status": {
+   "w": "status",
+   "pos": "noun",
+   "def": "how important other people think you are",
+   "ex": "For some people, an expensive car is mainly about status, not about driving.",
+   "lessons": [
+    "talk_work_money_and_status_b2c1",
+    "thinker_b2_08_diogenes",
+    "b2_106_status_games"
+   ]
+  },
+  "work ethic": {
+   "w": "work ethic",
+   "pos": "noun",
+   "def": "the belief that working hard is good",
+   "ex": "The new boy has a great work ethic.",
+   "lessons": [
+    "talk_work_money_and_status_b2c1"
+   ]
+  },
+  "strike": {
+   "w": "strike",
+   "pos": "a match",
+   "def": "when people stop working together to protest",
+   "ex": "The strike lasted six days.",
+   "lessons": [
+    "talk_work_money_and_status_b2c1",
+    "techniques_the_little_match_girl",
+    "discuss_a2_taking_to_the_streets"
+   ]
+  },
+  "guilt": {
+   "w": "guilt",
+   "pos": "noun",
+   "def": "the bad feeling that you did something wrong",
+   "ex": "He rests without guilt.",
+   "lessons": [
+    "talk_work_money_and_status_b2c1",
+    "gr_b2_the_courtroom",
+    "c1_pro_03_delivering_bad_news",
+    "resolution_problem"
+   ]
+  },
+  "outdated": {
+   "w": "outdated",
+   "pos": "adjective",
+   "def": "no longer modern or useful",
+   "ex": "The office uses outdated machines.",
+   "lessons": [
+    "talk_work_money_and_status_b2c1",
+    "rs_y9_spr2_16_04",
+    "c1_pro_29_digital_transformation",
+    "talk_traditions_b2c1",
+    "talk_marriage_b2c1"
    ]
   },
   "get on well with": {
@@ -107239,35 +108163,6 @@ window.WORDBANK={
     "ielts_b2c1_the_ulysses_contract"
    ]
   },
-  "land": {
-   "w": "land",
-   "pos": "n",
-   "def": "Ground that you own or use for farming.",
-   "ex": "He bought more land.\" / \"They farm the land.",
-   "lessons": [
-    "techniques_how_much_land_a2b1",
-    "behind_the_screen_gravity_a2b1",
-    "st_pro_04_show_dont_tell",
-    "c1_the_quarterly_story_for_leaders",
-    "sf_a1_13_flying_home",
-    "wk_04_the_difficult_conversation"
-   ]
-  },
-  "poor": {
-   "w": "poor",
-   "pos": "adj",
-   "def": "Having little money. (Opposite: rich.)",
-   "ex": "The Kelvey sisters wore old, strange clothes because their family was very poor.",
-   "lessons": [
-    "techniques_how_much_land_a2b1",
-    "techniques_kong_yiji_a2b1",
-    "techniques_the_dolls_house_a2b1",
-    "techniques_the_necklace_a2b1",
-    "behind_the_screen_parasite_a2b1",
-    "techniques_the_happy_prince_a2b1",
-    "talk_basic_income_a2b1"
-   ]
-  },
   "greedy": {
    "w": "greedy",
    "pos": "adj",
@@ -107418,17 +108313,6 @@ window.WORDBANK={
     "techniques_in_a_grove",
     "rs_y9_spr1_15_03",
     "rs_y8_spr2_10_06"
-   ]
-  },
-  "forest": {
-   "w": "forest",
-   "pos": "n",
-   "def": "a large area of trees. (Here, a small forest — a grove.)",
-   "ex": "The two men walked in the dark forest.",
-   "lessons": [
-    "techniques_in_a_grove_a2b1",
-    "techniques_the_interlopers_a2b1",
-    "anansi_and_the_moss_covered_rock"
    ]
   },
   "sword": {
@@ -108735,21 +109619,6 @@ window.WORDBANK={
     "techniques_rip_van_winkle"
    ]
   },
-  "village": {
-   "w": "village",
-   "pos": "n",
-   "def": "Rip's village is small and quiet — at least, it was…",
-   "ex": "The village is next to the sea.",
-   "lessons": [
-    "techniques_rip_van_winkle_a2b1",
-    "techniques_the_last_class_a2b1",
-    "world_ea_technology_a2",
-    "world_oce_islands_a2",
-    "world_ssa_cities_a2",
-    "world_ssa_safari_a2",
-    "behind_the_screen_the_last_samurai_a2b1"
-   ]
-  },
   "inn": {
    "w": "inn",
    "pos": "",
@@ -109039,17 +109908,6 @@ window.WORDBANK={
     "world_ea_background_a2"
    ]
   },
-  "free": {
-   "w": "free",
-   "pos": "adj",
-   "def": "Able to do what you want; not in prison or controlled.",
-   "ex": "After fifteen years, he was free.\" / \"The bird is free.",
-   "lessons": [
-    "techniques_the_bet_a2b1",
-    "techniques_the_story_of_an_hour_a2b1",
-    "behind_the_screen_the_last_emperor_a2b1"
-   ]
-  },
   "clearing": {
    "w": "clearing",
    "pos": "noun",
@@ -109244,16 +110102,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_cop_and_the_anthem"
-   ]
-  },
-  "backfire": {
-   "w": "backfire",
-   "pos": "v",
-   "def": "to have the opposite effect to the one intended; to go wrong in an ironic way.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_cop_and_the_anthem",
-    "cpe_read_c1_13_urban_legends"
    ]
   },
   "valley": {
@@ -110087,16 +110935,6 @@ window.WORDBANK={
     "techniques_the_little_match_girl_a2b1"
    ]
   },
-  "strike": {
-   "w": "strike",
-   "pos": "a match",
-   "def": "(v) — to rub a match sharply so that it catches fire.",
-   "ex": "",
-   "lessons": [
-    "techniques_the_little_match_girl",
-    "discuss_a2_taking_to_the_streets"
-   ]
-  },
   "glow": {
    "w": "glow",
    "pos": "n",
@@ -110249,22 +111087,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "techniques_the_masque_of_the_red_death"
-   ]
-  },
-  "rich": {
-   "w": "rich",
-   "pos": "adj",
-   "def": "having a lot of money.",
-   "ex": "The prince was very rich — he had a lot of money and a big castle.",
-   "lessons": [
-    "techniques_the_masque_of_the_red_death_a2b1",
-    "techniques_the_necklace_a2b1",
-    "techniques_the_queen_of_spades_a2b1",
-    "techniques_the_verger_a2b1",
-    "techniques_winter_dreams_a2b1",
-    "tib_pareto_a2b1",
-    "short_history_the_gold_rush_a2b1",
-    "techniques_the_model_millionaire_a2b1"
    ]
   },
   "mask": {
@@ -110980,19 +111802,6 @@ window.WORDBANK={
     "techniques_the_selfish_giant"
    ]
   },
-  "selfish": {
-   "w": "selfish",
-   "pos": "adj",
-   "def": "caring only about your own needs and pleasures, with no thought for others.",
-   "ex": "The old man had grown so selfish that he thought only of himself, keeping every good thing for his own use and sharing none of it.",
-   "lessons": [
-    "techniques_the_selfish_giant",
-    "topic_human_nature_b2",
-    "bl_02_honest_truth_lying",
-    "resolution_problem",
-    "techniques_the_selfish_giant_a2b1"
-   ]
-  },
   "frost": {
    "w": "frost",
    "pos": "n",
@@ -111061,18 +111870,6 @@ window.WORDBANK={
     "rp_24_a_noisy_neighbour",
     "curious_conversations_07_phone_addiction",
     "qf_pronunciation_h_sound"
-   ]
-  },
-  "worker": {
-   "w": "worker",
-   "pos": "n",
-   "def": "A person who does a job.",
-   "ex": "The railway worker had a flag.\" / \"The workers go home at five.",
-   "lessons": [
-    "techniques_the_signal_man_a2b1",
-    "behind_the_screen_schindlers_list_a2b1",
-    "short_history_the_great_wall_of_china_a2b1",
-    "short_history_the_pyramids_a2b1"
    ]
   },
   "figure": {
@@ -112632,16 +113429,6 @@ window.WORDBANK={
     "rs_y8_sum1_11_01",
     "epicurean_13_virtues_as_means",
     "rs_y8_sum1_11_06"
-   ]
-  },
-  "status": {
-   "w": "status",
-   "pos": "n",
-   "def": "the position or importance a person has in society compared with others",
-   "ex": "For some people, an expensive car is mainly about status, not about driving.",
-   "lessons": [
-    "thinker_b2_08_diogenes",
-    "b2_106_status_games"
    ]
   },
   "indulge": {
@@ -114244,16 +115031,6 @@ window.WORDBANK={
     "tib_pareto_b2"
    ]
   },
-  "wealth": {
-   "w": "wealth",
-   "pos": "",
-   "def": "“Most of the family's wealth came from land.”",
-   "ex": "",
-   "lessons": [
-    "tib_pareto_b2",
-    "lesson_46_globalization_economics"
-   ]
-  },
   "vital": {
    "w": "vital",
    "pos": "",
@@ -115289,16 +116066,6 @@ window.WORDBANK={
     "lesson_28_future_perfect"
    ]
   },
-  "expert": {
-   "w": "expert",
-   "pos": "n",
-   "def": "a person with special skill or knowledge. The noun for the skill is expertise: We need your expertise.",
-   "ex": "",
-   "lessons": [
-    "topic_expertise_b2",
-    "rp_27_car_trouble_a2b1"
-   ]
-  },
   "hand": {
    "w": "hand",
    "pos": "n",
@@ -115503,16 +116270,6 @@ window.WORDBANK={
    "ex": "",
    "lessons": [
     "topic_habits_b2"
-   ]
-  },
-  "hard": {
-   "w": "hard",
-   "pos": "adj",
-   "def": "it is very difficult to stop doing something you have done for a long time.",
-   "ex": "The exam is very hard.",
-   "lessons": [
-    "topic_habits_b2",
-    "world_ea_exams_a2"
    ]
   },
   "jump scare": {
@@ -119675,15 +120432,6 @@ window.WORDBANK={
     "world_ssa_cities"
    ]
   },
-  "entrepreneur": {
-   "w": "entrepreneur",
-   "pos": "n",
-   "def": "a person who starts a business and takes financial risks",
-   "ex": "Many young entrepreneurs start in the informal market.",
-   "lessons": [
-    "world_ssa_cities"
-   ]
-  },
   "housing": {
    "w": "housing",
    "pos": "n",
@@ -121410,17 +122158,6 @@ window.WORDBANK={
    "ex": "His report was just cherry-picking the best numbers.",
    "lessons": [
     "gr_b2_the_conspiracy"
-   ]
-  },
-  "guilt": {
-   "w": "guilt",
-   "pos": "n",
-   "def": "the fact of having done something wrong or illegal",
-   "ex": "There was no clear proof of her guilt.",
-   "lessons": [
-    "gr_b2_the_courtroom",
-    "c1_pro_03_delivering_bad_news",
-    "resolution_problem"
    ]
   },
   "take a position": {
@@ -125838,15 +126575,6 @@ window.WORDBANK={
     "talk_tattoos_a2b1"
    ]
   },
-  "note": {
-   "w": "note",
-   "pos": "n",
-   "def": "a short piece of writing to help you remember something",
-   "ex": "I left a note on the fridge for my flatmate.",
-   "lessons": [
-    "behind_the_screen_memento_a2b1"
-   ]
-  },
   "killer": {
    "w": "killer",
    "pos": "n",
@@ -127398,16 +128126,6 @@ window.WORDBANK={
     "gr_warmup_c1_hot_takes_reductio"
    ]
   },
-  "recession": {
-   "w": "recession",
-   "pos": "n",
-   "def": "a period when a country economy shrinks",
-   "ex": "Many small shops closed during the recession.",
-   "lessons": [
-    "gr_warmup_c1_hot_takes_reductio",
-    "qf_vocab_economic_economical"
-   ]
-  },
   "lens": {
    "w": "lens",
    "pos": "n",
@@ -128188,15 +128906,6 @@ window.WORDBANK={
    "pos": "adj",
    "def": "a little embarrassed because you did something silly",
    "ex": "He gave a sheepish smile when he arrived late.",
-   "lessons": [
-    "rp_23_buying_tickets_for_a_show"
-   ]
-  },
-  "loophole": {
-   "w": "loophole",
-   "pos": "n",
-   "def": "a small gap in a rule that lets you avoid it",
-   "ex": "They found a loophole and got in for free.",
    "lessons": [
     "rp_23_buying_tickets_for_a_show"
    ]
@@ -132194,15 +132903,6 @@ window.WORDBANK={
     "althist_history_c1_part1"
    ]
   },
-  "gimmick": {
-   "w": "gimmick",
-   "pos": "n",
-   "def": "a clever trick used to attract attention rather than add real value",
-   "ex": "The free gift was just a gimmick to sell more magazines.",
-   "lessons": [
-    "althist_history_c1_part1"
-   ]
-  },
   "parlour game": {
    "w": "parlour game",
    "pos": "n",
@@ -134376,16 +135076,6 @@ window.WORDBANK={
     "ml_07_working_from_home"
    ]
   },
-  "run out": {
-   "w": "run out",
-   "pos": "phr v",
-   "def": "to have none of something left",
-   "ex": "We ran out of milk, so I bought some more.",
-   "lessons": [
-    "su_a2_02_lifestyle_changes",
-    "ielts_speaking_part2"
-   ]
-  },
   "turn left": {
    "w": "turn left",
    "pos": "phr",
@@ -135252,17 +135942,6 @@ window.WORDBANK={
    "ex": "That funny advert really sticks in my mind.",
    "lessons": [
     "su_a2_27_creating_a_story"
-   ]
-  },
-  "stay": {
-   "w": "stay",
-   "pos": "v",
-   "def": "to live somewhere for a short time as a visitor",
-   "ex": "We stayed with friends for a week in Rome.",
-   "lessons": [
-    "su_a2_28_a_good_holiday",
-    "sf_a1_07_welcome_to_london",
-    "qf_falsefriend_french_rester"
    ]
   },
   "windy": {
@@ -137982,20 +138661,6 @@ window.WORDBANK={
     "sb_01_the_first_enquiry_a2b1"
    ]
   },
-  "panic": {
-   "w": "panic",
-   "pos": "n",
-   "def": "a sudden strong feeling of fear that stops clear thinking",
-   "ex": "I felt a moment of panic when my mind went blank.",
-   "lessons": [
-    "handling_questions_buying_time",
-    "ml_21_the_caf_poster",
-    "short_history_the_salem_witch_trials_a2b1",
-    "techniques_the_red_room",
-    "lesson-15-applications-review",
-    "grammar_b2_05_third_mixed_conditionals"
-   ]
-  },
   "crafts": {
    "w": "crafts",
    "pos": "n",
@@ -139954,18 +140619,6 @@ window.WORDBANK={
     "rs_y9_spr2_16_04"
    ]
   },
-  "outdated": {
-   "w": "outdated",
-   "pos": "adj",
-   "def": "old-fashioned and no longer useful",
-   "ex": "Some think these teachings are outdated.",
-   "lessons": [
-    "rs_y9_spr2_16_04",
-    "c1_pro_29_digital_transformation",
-    "talk_traditions_b2c1",
-    "talk_marriage_b2c1"
-   ]
-  },
   "inclusion": {
    "w": "inclusion",
    "pos": "n",
@@ -140996,20 +141649,6 @@ window.WORDBANK={
    "ex": "The university offers a course in entrepreneurship.",
    "lessons": [
     "c1_pro_30_entrepreneurial_mindset"
-   ]
-  },
-  "innovation": {
-   "w": "innovation",
-   "pos": "n",
-   "def": "a new idea or method, or the use of one",
-   "ex": "Innovation is key to staying ahead of competitors.",
-   "lessons": [
-    "c1_pro_30_entrepreneurial_mindset",
-    "b2_08_great_achievements",
-    "bc_business_rules_innovation_c1",
-    "cae_essay_practice_3",
-    "lesson_48_art_literature_creativity",
-    "ielts_lesson_14_paraphrasing_variety"
    ]
   },
   "willingness": {
@@ -146627,16 +147266,6 @@ window.WORDBANK={
     "cpe_read_c2_05_dark_tourism"
    ]
   },
-  "inheritance": {
-   "w": "inheritance",
-   "pos": "n",
-   "def": "money or property received after someone dies",
-   "ex": "She used her inheritance to buy a small house.",
-   "lessons": [
-    "ois_12_wars_of_the_roses",
-    "techniques_the_brazilian_cat"
-   ]
-  },
   "symbols": {
    "w": "symbols",
    "pos": "n",
@@ -147256,20 +147885,6 @@ window.WORDBANK={
    "ex": "They changed the venue at the last minute.",
    "lessons": [
     "problem_solving_under_pressure"
-   ]
-  },
-  "complain": {
-   "w": "complain",
-   "pos": "v",
-   "def": "to say that you are unhappy about something",
-   "ex": "Guests often complain about the slow lifts.",
-   "lessons": [
-    "problems_and_solutions",
-    "sb_03_handling_a_complaint_a2b1",
-    "b2_78_bad_restaurant",
-    "a1p_31_restaurant",
-    "ml_20_the_group_admin",
-    "grammar_a2_05_conditional_basic_passive"
    ]
   },
   "promoted": {
@@ -156152,16 +156767,6 @@ window.WORDBANK={
     "ielts_b2c1_the_ulysses_contract"
    ]
   },
-  "quietly": {
-   "w": "quietly",
-   "pos": "adv",
-   "def": "in a calm way that is not easily noticed",
-   "ex": "The new law quietly changed how people shop.",
-   "lessons": [
-    "b2c1_dream_before_the_mast",
-    "grammar_a2_15_adverbs_manner_frequency"
-   ]
-  },
   "draw out": {
    "w": "draw out",
    "pos": "phr v",
@@ -156863,16 +157468,6 @@ window.WORDBANK={
    "ex": "The sales pitch was clever but too long.",
    "lessons": [
     "bc_gadgets_persuasion_b2c1"
-   ]
-  },
-  "globalisation": {
-   "w": "globalisation",
-   "pos": "n",
-   "def": "the process of businesses and cultures spreading worldwide",
-   "ex": "Globalisation has made products cheaper everywhere.",
-   "lessons": [
-    "bc_global_branding_c1",
-    "IELTS-Reading-Practice-Test-8"
    ]
   },
   "brand image": {
@@ -162032,15 +162627,6 @@ window.WORDBANK={
    "ex": "The roads are particularly busy on holidays.",
    "lessons": [
     "IELTS-Reading-Practice-Test-8"
-   ]
-  },
-  "unpaid": {
-   "w": "unpaid",
-   "pos": "adj",
-   "def": "done without receiving any money for the work",
-   "ex": "She did six months of unpaid work at a charity.",
-   "lessons": [
-    "Ielts1"
    ]
   },
   "volunteering": {
@@ -172273,15 +172859,6 @@ window.WORDBANK={
     "talk_tattoos_b2c1"
    ]
   },
-  "discriminate": {
-   "w": "discriminate",
-   "pos": "v",
-   "def": "to treat someone unfairly because of who they are or how they look",
-   "ex": "It is illegal to discriminate against workers because of their religion.",
-   "lessons": [
-    "talk_tattoos_b2c1"
-   ]
-  },
   "rebellious": {
    "w": "rebellious",
    "pos": "adj",
@@ -172620,15 +173197,6 @@ window.WORDBANK={
    "pos": "n",
    "def": "a flat wooden base for carrying boxes",
    "ex": "There are twelve pallets in the warehouse.",
-   "lessons": [
-    "sf_a1_21_the_stock_check"
-   ]
-  },
-  "count": {
-   "w": "count",
-   "pos": "v",
-   "def": "to say the numbers one, two, three… to find how many",
-   "ex": "Count the boxes on the shelves.",
    "lessons": [
     "sf_a1_21_the_stock_check"
    ]
