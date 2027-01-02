@@ -4780,6 +4780,21 @@ window.WORDBANK={
    ]
   },
   {
+   "id": "interview_public_service_b1b2",
+   "title": "Public Service Job Interview",
+   "level": "",
+   "words": [
+    "weigh up",
+    "raise",
+    "responsible for",
+    "urgent",
+    "confidential",
+    "fair",
+    "as a result",
+    "public"
+   ]
+  },
+  {
    "id": "interview_ready_1_about_you_a2b1",
    "title": "Job Interview English: Tell Me About Yourself",
    "level": "A2/B1",
@@ -53562,9 +53577,10 @@ window.WORDBANK={
    "w": "responsible for",
    "pos": "phrase",
    "def": "having the job of making something happen",
-   "ex": "Sam is responsible for the app.",
+   "ex": "She is responsible for a team of six.",
    "lessons": [
-    "Business-Bootcamp-Lesson7-The-Business-Plan"
+    "Business-Bootcamp-Lesson7-The-Business-Plan",
+    "interview_public_service_b1b2"
    ]
   },
   "fallacy": {
@@ -72338,12 +72354,13 @@ window.WORDBANK={
   },
   "raise": {
    "w": "raise",
-   "pos": "v",
+   "pos": "verb",
    "def": "To bring up a subject or a problem so that people discuss it.",
    "ex": "She raised the issue of overtime at the team meeting.",
    "lessons": [
     "confronting_someone_at_work_b2c1",
     "end_beat_c1",
+    "interview_public_service_b1b2",
     "tib_fivewhys_b2",
     "tib_tuckman_b2",
     "skills_b1b2_trade_fair_objections",
@@ -74012,9 +74029,10 @@ window.WORDBANK={
    "w": "as a result",
    "pos": "phrase",
    "def": "because of what was just said",
-   "ex": "He missed the bus. As a result, he was late for the exam.",
+   "ex": "We changed the form. As a result, people made fewer mistakes.",
    "lessons": [
     "duolingo_det_practice_2",
+    "interview_public_service_b1b2",
     "gr_b2_chain_reaction",
     "pss_lesson_01_explaining_clearly",
     "sp_a2_11_cause_and_effect",
@@ -77067,6 +77085,80 @@ window.WORDBANK={
     "pol_03_parties",
     "pol_03_parties_a2",
     "world_sa_background"
+   ]
+  },
+  "weigh up": {
+   "w": "weigh up",
+   "pos": "phrasal verb",
+   "def": "think carefully about the good and bad sides before you choose",
+   "ex": "She weighed up the pros and cons before accepting the offer.",
+   "lessons": [
+    "interview_public_service_b1b2",
+    "speaking_b2c1_the_scales",
+    "talk_choices_and_second_chances_b2c1",
+    "discuss_b2_taking_to_the_streets",
+    "sp_prep_b1_21",
+    "explore_b2_would_you_rather"
+   ]
+  },
+  "urgent": {
+   "w": "urgent",
+   "pos": "adjective",
+   "def": "needing to be done now, before other things",
+   "ex": "I have three urgent emails. I must answer them today.",
+   "lessons": [
+    "interview_public_service_b1b2",
+    "tib_eisenhower_a2b1",
+    "bc_planning_priorities_c1",
+    "c1_pro_01_strategic_emails",
+    "production_sme_interview_guide",
+    "think_inside_the_box_toolbox",
+    "think_inside_the_box_your_problem",
+    "grammar_a2_04_modals_obligation_request"
+   ]
+  },
+  "confidential": {
+   "w": "confidential",
+   "pos": "adjective",
+   "def": "secret, only for the people who need to know",
+   "ex": "He shared the secret in a confidential whisper.\" / \"This information is strictly confidential.",
+   "lessons": [
+    "interview_public_service_b1b2",
+    "techniques_luck"
+   ]
+  },
+  "fair": {
+   "w": "fair",
+   "pos": "adjective",
+   "def": "treating everybody in the same, right way",
+   "ex": "It wasn't an easy choice, but it was fair.",
+   "lessons": [
+    "interview_public_service_b1b2",
+    "pol_08_news_a2",
+    "pol_09_checks_a2",
+    "talk_rich_and_poor_a2b1",
+    "talk_right_and_wrong_a2b1",
+    "talk_sport_and_fitness_a2b1",
+    "techniques_idgah_a2b1",
+    "world_oce_laidback_a2",
+    "ml_19_the_comment_row",
+    "sb_02_giving_a_quote_a2b1",
+    "short_history_the_french_revolution_a2b1",
+    "behind_the_screen_bridge_of_spies_a2b1",
+    "talk_death_penalty_a2b1",
+    "talk_tipping_a2b1",
+    "talk_sports_stars_pay_a2b1",
+    "talk_sharing_housework_a2b1"
+   ]
+  },
+  "public": {
+   "w": "public",
+   "pos": "noun",
+   "def": "all the ordinary people in a country or a town",
+   "ex": "He has worked with the public for ten years.",
+   "lessons": [
+    "interview_public_service_b1b2",
+    "pol_06_nordics_a2"
    ]
   },
   "skill": {
@@ -86490,15 +86582,6 @@ window.WORDBANK={
     "rs_y9_spr1_15_06"
    ]
   },
-  "public": {
-   "w": "public",
-   "pos": "adj",
-   "def": "owned or paid for by the state, for everyone",
-   "ex": "The library is public.",
-   "lessons": [
-    "pol_06_nordics_a2"
-   ]
-  },
   "company": {
    "w": "company",
    "pos": "n",
@@ -86655,29 +86738,6 @@ window.WORDBANK={
    "lessons": [
     "pol_08_news",
     "sp_prep_c1_06"
-   ]
-  },
-  "fair": {
-   "w": "fair",
-   "pos": "adjective",
-   "def": "right for everyone, with no favourite",
-   "ex": "Half for you, half for me. That's fair.",
-   "lessons": [
-    "pol_08_news_a2",
-    "pol_09_checks_a2",
-    "talk_rich_and_poor_a2b1",
-    "talk_right_and_wrong_a2b1",
-    "talk_sport_and_fitness_a2b1",
-    "techniques_idgah_a2b1",
-    "world_oce_laidback_a2",
-    "ml_19_the_comment_row",
-    "sb_02_giving_a_quote_a2b1",
-    "short_history_the_french_revolution_a2b1",
-    "behind_the_screen_bridge_of_spies_a2b1",
-    "talk_death_penalty_a2b1",
-    "talk_tipping_a2b1",
-    "talk_sports_stars_pay_a2b1",
-    "talk_sharing_housework_a2b1"
    ]
   },
   "advertisement": {
@@ -99782,19 +99842,6 @@ window.WORDBANK={
     "grammar_c1_08_advanced_relative_clauses"
    ]
   },
-  "weigh up": {
-   "w": "weigh up",
-   "pos": "phrasal verb",
-   "def": "think carefully about the good and bad points of something before you decide",
-   "ex": "She weighed up the pros and cons before accepting the offer.",
-   "lessons": [
-    "speaking_b2c1_the_scales",
-    "talk_choices_and_second_chances_b2c1",
-    "discuss_b2_taking_to_the_streets",
-    "sp_prep_b1_21",
-    "explore_b2_would_you_rather"
-   ]
-  },
   "merit": {
    "w": "merit",
    "pos": "noun",
@@ -109840,15 +109887,6 @@ window.WORDBANK={
     "wp_10_shadows_on_the_wall"
    ]
   },
-  "confidential": {
-   "w": "confidential",
-   "pos": "adj",
-   "def": "Meant to be kept secret; spoken or written in private trust.",
-   "ex": "He shared the secret in a confidential whisper.\" / \"This information is strictly confidential.",
-   "lessons": [
-    "techniques_luck"
-   ]
-  },
   "phenomenal": {
    "w": "phenomenal",
    "pos": "adj",
@@ -115089,21 +115127,6 @@ window.WORDBANK={
     "grammar_b2_21_what_went_wrong",
     "lesson_35_subjunctive",
     "grammar_c1_16_formal_style_word_formation"
-   ]
-  },
-  "urgent": {
-   "w": "urgent",
-   "pos": "",
-   "def": "you must do it very soon.",
-   "ex": "I have three urgent emails. I must answer them today.",
-   "lessons": [
-    "tib_eisenhower_a2b1",
-    "bc_planning_priorities_c1",
-    "c1_pro_01_strategic_emails",
-    "production_sme_interview_guide",
-    "think_inside_the_box_toolbox",
-    "think_inside_the_box_your_problem",
-    "grammar_a2_04_modals_obligation_request"
    ]
   },
   "deal with": {
