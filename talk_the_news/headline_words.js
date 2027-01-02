@@ -1,5 +1,17 @@
 /* Headline English: short words that news headlines use. The list grows as new ones appear in the day's headlines. */
 window.HEADLINE_WORDS = {
+  "launch": {means: "to start something big, such as an attack", ex: "Army launch new push in the north"},
+  "raises": {means: "makes bigger or higher", ex: "Government raises tax on fuel"},
+  "escalation": {means: "a situation becoming more serious", ex: "Escalation in border dispute worries leaders"},
+  "defensive": {means: "made to protect, not to attack", ex: "Country says new ships are defensive"},
+  "bans": {means: "officially stops something from being allowed", ex: "City bans cars from the town centre"},
+  "holds": {means: "stays in place and does not break down", ex: "Fragile peace deal holds for third day"},
+  "shares": {means: "parts of a company that people can buy and sell", ex: "Shares jump after good news"},
+  "settles": {means: "ends a legal case by agreeing a deal", ex: "Airline settles passenger case for $20m"},
+  "rings in": {means: "celebrates the start of something", ex: "City rings in new year with big fireworks show"},
+  "shines": {means: "plays very well", ex: "Young goalkeeper shines as town wins cup"},
+  "straight": {means: "one after another, without a loss in between", ex: "Team wins five straight games"},
+  "sues": {means: "takes someone to court and asks for money or a decision", ex: "Teacher sues school over lost job"},
   "question": {means: "to doubt something and ask if it is true or right", ex: "Voters question mayor's new tax plan"},
   "spike": {means: "rise suddenly and by a large amount", ex: "Petrol prices spike before the holidays"},
   "jump": {means: "go up quickly", ex: "Bus fares jump by ten percent"},
